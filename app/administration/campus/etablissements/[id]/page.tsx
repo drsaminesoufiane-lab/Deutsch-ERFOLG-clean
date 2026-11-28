@@ -1,4 +1,5 @@
 'use client'
+import {useRef as useCampusResetRef,useState as useCampusResetState} from 'react'
 import {useEffect,useState,useCallback,type FormEvent} from 'react'
 import {useParams} from 'next/navigation'
 import Link from 'next/link'
@@ -14,7 +15,7 @@ const tabs=[['overview','Vue d’ensemble'],['students','Étudiants'],['contract
 function trialCard(){return <TrialOffer school={s} contract={c} status={status} reason={trialReason} busy={busy} onActivate={()=>act('trial',{request_id:crypto.randomUUID()})} onCancel={reason=>act('cancel_trial',{reason,request_id:crypto.randomUUID()})}/>}
 // DE_CAMPUS_V487
 
-function resetCommercial(){if(busy)return;const v=window.prompt('Attention : remettre à zéro l’abonnement, les licences Campus, les compteurs commerciaux et tous les encaissements de '+s.name+' ? Les dossiers et abonnements personnels sont conservés. Saisissez REINITIALISER pour confirmer.');if(v!=='REINITIALISER')return;if(window.confirm('Confirmer définitivement la remise à zéro commerciale de cet établissement ?'))void act('reset_commercial',{request_id:crypto.randomUUID(),confirmation:v})}
+
 // DE_CAMPUS_V488
 const remainingV488=['active','warning'].includes(status.state)?Math.max(0,Number(status.remaining_days??(status.days_left!=null?Number(status.days_left)+1:0))||0):0;
 const todayV488=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Casablanca',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
@@ -36,7 +37,7 @@ const since=new Date();since.setDate(1);since.setHours(0,0,0,0);return <main cla
 {(tab==='overview'||tab==='contract')&&c&&!c.trial&&(c.enabled===false||Boolean(c.terminated_at)||status.state==='terminated')&&<section className="v44-card"><h2>Contrat résilié ou désactivé</h2><p>Contrat du {date(c.starts_on)} au {date(c.ends_on)} · {c.pro_limit} licences PRO.</p>{!s.active?<p>Réactivez d’abord l’établissement.</p>:resetV488?<p>Contrat remis à zéro : activez un nouveau pack.</p>:!validV488?<p>La période initiale est expirée ou invalide. Activez un nouveau pack.</p>:<><p>Réactivation jusqu’à l’échéance initiale, sans paiement supplémentaire.</p><button type="button" disabled={busy} onClick={()=>void reactivateV488()}>Réactiver le contrat</button></>}</section>}
 
 
-{(tab==='overview'||tab==='contract')&&<section className="v44-card" style={{borderColor:'#c94b55'}}><h2>Gestion commerciale avancée</h2><p>Remet à zéro les droits Campus, le quota et les encaissements de cet établissement. Les paiements sont annulés et restent consultables dans l’historique. Les dossiers, classes et comptes personnels sont conservés.</p><button type="button" disabled={busy} style={{background:'#b42332',borderColor:'#b42332',color:'#fff'}} onClick={resetCommercial}>Réinitialiser tout</button></section>}
+
 
 {error&&<p className="v44-alert" role="alert">{error}</p>}{message&&<p className="v44-success" role="status">{message}</p>}
 {(tab==='overview'||tab==='contract')&&trialCard()}
@@ -46,4 +47,75 @@ const since=new Date();since.setDate(1);since.setHours(0,0,0,0);return <main cla
 {tab==='payments'&&<section className="v44-card"><h2>Paiements · {money(amount(d.payments))}</h2><PayTable rows={d.payments} onVoid={voidPayment} busy={busy}/></section>}
 {tab==='history'&&<section className="v44-card"><h2><History size={20}/> Historique commercial</h2>{!d.history.length&&<p>Aucun événement V4.4 enregistré. Les paiements et le contrat antérieurs sont conservés.</p>}{d.history.map((h:Row)=><details key={h.id} className="v44-event"><summary><b>{({activate:'Activation / renouvellement',trial:'Essai gratuit',cancel_trial:'Essai gratuit annulé',reactivate_contract:'Contrat réactivé',reset_commercial:'Réinitialisation commerciale',repair_paid:'Contrat payé réactivé',rename:'Informations modifiées',quota:'Quota modifié',suspend:'Abonnement suspendu',reactivate:'Abonnement réactivé',terminate:'Contrat résilié',adjust_contract:'Durée / quota corrigés',void_payment:'Paiement annulé',license_assign:'Licence attribuée',license_revoke:'Licence libérée',document_upload:'Document ajouté',document_archive:'Document archivé',import_contract_snapshot:'Contrat antérieur importé'} as Record<string,string>)[h.action]||h.action}</b> · {date(h.created_at)}</summary><p>{h.after_data?.days?`${h.after_data.days} jours · ${h.after_data.pro_limit} PRO · ${money(h.after_data.price)}`:''}</p>{h.after_data?.reason&&<p>Motif : {h.after_data.reason}</p>}<small>Auteur : {h.actor||'—'}</small><pre>{JSON.stringify({avant:h.before_data,après:h.after_data},null,2)}</pre></details>)}<h2>Journal historique Campus</h2>{d.audit.map((a:Row)=><p key={a.id}>{date(a.at)} · {a.action} · {a.actor}</p>)}</section>}
 {tab==='documents'&&<SchoolDocuments school={id}/>}
-{tab==='settings'&&<form className="v44-card" onSubmit={rename}><h2>Informations et notes privées</h2><div className="v44-fields"><label>Nom de l’établissement<input name="name" defaultValue={s.name} maxLength={150} required/></label><label>Propriétaire<input value={d.email||''} readOnly/></label><label>Notes administratives<textarea name="note" defaultValue={s.commercial_note||''} maxLength={3000}/></label></div><p>Coordonnées initiales : {[d.request?.owner_name,d.request?.phone,d.request?.address,d.request?.city,d.request?.country,d.request?.website].filter(Boolean).join(' · ')||'Non renseignées'}</p><button disabled={busy}>Enregistrer</button></form>}</main>}
+{tab==='settings'&&<form className="v44-card" onSubmit={rename}><h2>Informations et notes privées</h2><div className="v44-fields"><label>Nom de l’établissement<input name="name" defaultValue={s.name} maxLength={150} required/></label><label>Propriétaire<input value={d.email||''} readOnly/></label><label>Notes administratives<textarea name="note" defaultValue={s.commercial_note||''} maxLength={3000}/></label></div><p>Coordonnées initiales : {[d.request?.owner_name,d.request?.phone,d.request?.address,d.request?.city,d.request?.country,d.request?.website].filter(Boolean).join(' · ')||'Non renseignées'}</p><button disabled={busy}>Enregistrer</button></form>}
+<CampusResetZoneV489 key={id} schoolName={String(s.name)} busy={busy} onReset={requestId=>act('reset_commercial',{request_id:requestId,confirmation:'REINITIALISER'})}/>
+</main>}
+
+
+// DE_CAMPUS_V489 — UI only, existing authenticated commercial RPC.
+function CampusResetZoneV489({schoolName,busy,onReset}:{schoolName:string;busy:boolean;onReset:(requestId:string)=>Promise<boolean>}){
+ const dialog=useCampusResetRef<HTMLDialogElement>(null);
+ const cancel=useCampusResetRef<HTMLButtonElement>(null);
+ const request=useCampusResetRef<string|null>(null);
+ const locked=useCampusResetRef(false);
+ const [typed,setTyped]=useCampusResetState('');
+ const [sending,setSending]=useCampusResetState(false);
+ const [failure,setFailure]=useCampusResetState(false);
+ const pending=busy||sending;
+ function open(){
+  if(pending||locked.current||!dialog.current)return;
+  setTyped('');setFailure(false);request.current=null;
+  dialog.current.showModal();cancel.current?.focus();
+ }
+ function close(){if(!locked.current&&!pending)dialog.current?.close();}
+ async function submit(){
+  if(locked.current||pending||typed.trim()!=='REINITIALISER')return;
+  locked.current=true;setSending(true);setFailure(false);
+  try{
+   request.current??=crypto.randomUUID();
+   const ok=await onReset(request.current);
+   if(ok){dialog.current?.close();setTyped('');request.current=null;}
+   else setFailure(true);
+  }catch{setFailure(true)}finally{locked.current=false;setSending(false)}
+ }
+ return <section className="v44-card de-reset-zone-v489" aria-labelledby="de-reset-zone-title-v489">
+  <div className="de-reset-zone-info-v489"><span className="de-reset-eyebrow-v489">GESTION SENSIBLE</span><h2 id="de-reset-zone-title-v489">Réinitialisation commerciale</h2><p>Remettre à zéro le contrat, les droits PRO Campus et les encaissements de cet établissement. Les données pédagogiques et les traces d’audit sont conservées.</p></div>
+  <button type="button" className="de-reset-danger-v489" disabled={pending} onClick={open}>Réinitialiser l’établissement</button>
+  <dialog ref={dialog} className="de-reset-dialog-v489" aria-labelledby="de-reset-title-v489" aria-describedby="de-reset-intro-v489" onCancel={e=>{if(locked.current||pending)e.preventDefault();}}>
+   <header className="de-reset-head-v489"><div className="de-reset-symbol-v489" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M12 8v4m0 4h.01M10.3 3.8 2.6 17.2A2 2 0 0 0 4.3 20h15.4a2 2 0 0 0 1.7-2.8L13.7 3.8a2 2 0 0 0-3.4 0Z"/></svg></div><div><span className="de-reset-eyebrow-v489">DEUTSCH ERFOLG · CAMPUS</span><h2 id="de-reset-title-v489">Réinitialiser l’établissement ?</h2></div><button type="button" aria-label="Fermer" className="de-reset-close-v489" disabled={pending} onClick={close}>×</button></header>
+   <div className="de-reset-body-v489">
+    <p id="de-reset-intro-v489">Vous êtes sur le point de réinitialiser la gestion commerciale de <strong>{schoolName}</strong>. Cette action prend effet immédiatement.</p>
+    <div className="de-reset-effects-v489"><h3>Ce qui va se passer</h3><ul><li>Le contrat ou l’essai en cours sera désactivé. Campus passera en lecture seule.</li><li>Le quota PRO Campus sera ramené à zéro et les licences attribuées seront retirées.</li><li>Les encaissements du partenariat Campus seront marqués comme annulés et le total commercial reviendra à zéro. Les traces resteront dans l’historique.</li><li>Un nouveau pack ou essai devra être activé pour rétablir les droits.</li></ul></div>
+    <div className="de-reset-kept-v489"><h3>Ce qui sera conservé</h3><ul><li>Les comptes, dossiers étudiants, classes et membres de l’équipe.</li><li>Les données pédagogiques et les abonnements PRO personnels.</li><li>L’historique des opérations et des encaissements annulés.</li></ul></div>
+    <p className="de-reset-note-v489"><strong>Attention :</strong> cette opération comptable ne déclenche aucun remboursement bancaire et ne peut pas être annulée depuis cette fenêtre.</p>
+    <label htmlFor="de-reset-confirm-v489">Pour confirmer, saisissez <strong>REINITIALISER</strong></label>
+    <input id="de-reset-confirm-v489" type="text" autoComplete="off" autoCorrect="off" spellCheck={false} value={typed} disabled={pending} onChange={e=>setTyped(e.target.value)} placeholder="REINITIALISER"/>
+    {failure&&<p className="de-reset-failure-v489" role="alert">La réinitialisation n’a pas été confirmée par le serveur. Vérifiez le message d’erreur de la fiche et réessayez si nécessaire.</p>}
+   </div>
+   <footer className="de-reset-footer-v489"><button ref={cancel} type="button" className="de-reset-cancel-v489" disabled={pending} onClick={close}>Annuler</button><button type="button" className="de-reset-danger-v489" disabled={pending||typed.trim()!=='REINITIALISER'} onClick={()=>void submit()}>{sending?'Réinitialisation en cours…':'Confirmer la réinitialisation'}</button></footer>
+  </dialog>
+  <style jsx global>{`
+   .v44 .de-reset-zone-v489{margin-top:12px;border-color:#e8bfc5;border-inline-start:4px solid #b42332;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#fff}
+   .de-reset-zone-info-v489{flex:1;min-width:min(260px,100%)}
+   .de-reset-eyebrow-v489{font-size:10px;font-weight:700;letter-spacing:.12em;color:#987643;display:block;margin-bottom:6px}
+   .v44 .de-reset-zone-v489 h2{margin:0 0 6px}.v44 .de-reset-zone-v489 p{margin:0;line-height:1.6}.v44 .de-reset-zone-v489>button{margin:0}
+   .v44 .de-reset-danger-v489{background:#b42332!important;color:#fff!important;border:1px solid #b42332!important;border-radius:8px;box-shadow:none!important;min-height:42px;font-weight:650}
+   .v44 .de-reset-danger-v489:not(:disabled):hover{background:#921b28!important}.v44 .de-reset-danger-v489:disabled{opacity:.45;cursor:not-allowed}
+   .v44 .de-reset-dialog-v489{padding:0;border:1px solid #e5d9df;border-radius:18px;background:#fff;color:#391021;width:min(640px,calc(100vw - 28px));max-width:calc(100vw - 28px);max-height:calc(100dvh - 28px);margin:auto;box-shadow:0 24px 80px #230b2050;overflow:auto;font-family:inherit;box-sizing:border-box;overscroll-behavior:contain;text-align:start}
+   .v44 .de-reset-dialog-v489::backdrop{background:rgba(32,17,29,.6);backdrop-filter:blur(3px)}
+   .v44 .de-reset-head-v489{display:flex;align-items:center;gap:14px;padding:22px 24px;border-bottom:1px solid #eee1e6;background:#fbf8f9;position:sticky;top:0;z-index:1}
+   .v44 .de-reset-head-v489 h2{font-size:clamp(20px,3.5vw,25px);line-height:1.2;margin:0}.de-reset-symbol-v489{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#fce9ec;color:#b42332;flex:none}
+   .v44 .de-reset-close-v489{margin:0;margin-inline-start:auto;background:transparent!important;color:#78616c!important;border:0!important;font-size:24px;line-height:1;padding:8px;box-shadow:none!important;align-self:flex-start}
+   .de-reset-body-v489{padding:20px 24px;display:grid;gap:14px}.v44 .de-reset-body-v489 p{margin:0;color:#5c4550;line-height:1.6;font-size:14px}
+   .de-reset-effects-v489,.de-reset-kept-v489{border:1px solid #eed1d7;background:#fff7f8;border-radius:10px;padding:14px 16px}.de-reset-kept-v489{border-color:#d8e6df;background:#f5faf7}
+   .de-reset-body-v489 h3{line-height:1.4;margin:0 0 8px;font-size:14px;color:#8d2633;font-weight:700}.de-reset-kept-v489 h3{color:#276348}
+   .de-reset-body-v489 ul{list-style:disc;padding-inline-start:20px;margin:0;color:#513c48;font-size:13px;line-height:1.55}.de-reset-body-v489 li+li{margin-top:5px}
+   .v44 .de-reset-note-v489{padding:10px 12px;border-radius:8px;background:#fcf5e8;border:1px solid #ead8b0;color:#70521e;font-size:13px}.v44 .de-reset-body-v489 label{display:block;margin:0;font-weight:500;color:#391021}.v44 .de-reset-body-v489 input{margin-top:-6px;min-height:42px;letter-spacing:.03em}
+   .v44 .de-reset-failure-v489{background:#fff1f2;color:#a12626;border:1px solid #e8bfc5;border-radius:8px;padding:10px}
+   .de-reset-footer-v489{position:sticky;bottom:0;display:flex;justify-content:flex-end;gap:10px;padding:16px 24px;border-top:1px solid #eee1e6;background:#fff;z-index:1}.v44 .de-reset-footer-v489 button{margin:0;white-space:normal}.v44 .de-reset-cancel-v489{background:#fff!important;color:#391021!important;border:1px solid #e5d9df!important;box-shadow:none!important}
+   .v44 .de-reset-dialog-v489 button:focus-visible,.v44 .de-reset-zone-v489 button:focus-visible,.v44 .de-reset-dialog-v489 input:focus-visible{outline:2px solid #b49760;outline-offset:3px}
+   @media(max-width:520px){.v44 .de-reset-zone-v489>button{width:100%}.v44 .de-reset-head-v489,.de-reset-body-v489,.de-reset-footer-v489{padding:14px}.de-reset-symbol-v489{width:36px;height:36px}.de-reset-footer-v489{flex-wrap:wrap}.de-reset-footer-v489 button{flex:1 1 150px}}
+  `}</style>
+ </section>
+}
+

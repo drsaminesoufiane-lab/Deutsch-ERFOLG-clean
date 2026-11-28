@@ -17,12 +17,36 @@ export const campusCopy={
  ar:{school:'مدرستي',class:'قسمي',level:'مستواي',teacher:'الأستاذ',ranking:'ترتيب مدرستي',week:'هذا الأسبوع',month:'هذا الشهر',all:'منذ انضمامي للمدرسة',groups:'مسابقة الأقسام',view:'عرض الترتيب',choose:'اختر مدرستك',loading:'جارٍ التحميل…',noRank:'غير مصنف',notParticipating:'فعّل مشاركتك في الدوري',unavailable:'الترتيب غير متاح',empty:'لا يوجد ترتيب متاح',general:'الدوري العام',name:'المشارك',rank:'الترتيب',me:'أنا',xp:'XP',back:'مدرستي',noSchool:'لا يوجد ارتباط نشط بمدرسة',avg:'متوسط XP'}
 } as const
 export function useCampusBrand(){
+ // V490: only the authenticated account's current affiliations determine the theme.
  const [schools,setSchools]=useState<SchoolBrand[]>([])
- useEffect(()=>{let live=true,version=0;let currentUser:string|null|undefined=undefined
- async function load(){const v=++version;try{const {data,error}=await supabase.rpc('campus_student_brand');if(live&&v===version)setSchools(!error&&Array.isArray(data)?data:[])}catch{if(live&&v===version)setSchools([])}}
- const {data:{subscription}}=supabase.auth.onAuthStateChange((_event,session)=>{const id=session?.user?.id??null;if(id!==currentUser){currentUser=id;++version;setSchools([])}if(id)setTimeout(()=>{if(live)void load()},0)})
- const changed=()=>void load();window.addEventListener('de-campus-invitations-changed',changed);window.addEventListener('focus',changed);void load();const timer=window.setInterval(changed,30000)
- return()=>{live=false;++version;window.clearInterval(timer);window.removeEventListener('de-campus-invitations-changed',changed);window.removeEventListener('focus',changed);subscription.unsubscribe()}
+ useEffect(()=>{
+  let live=true,version=0;let currentUser:string|null=null
+  let pending:ReturnType<typeof setTimeout>|undefined
+  async function load(){
+   if(!live||!currentUser)return
+   const user=currentUser,v=++version
+   try{
+    const {data,error}=await supabase.rpc('campus_student_brand')
+    if(!live||v!==version||user!==currentUser)return
+    if(error||!Array.isArray(data)){setSchools([]);return}
+    setSchools(data as SchoolBrand[])
+   }catch{if(live&&v===version&&user===currentUser)setSchools([])}
+  }
+  function changed(){if(live&&currentUser)void load()}
+  function visibility(){if(document.visibilityState==='visible')changed()}
+  const {data:{subscription}}=supabase.auth.onAuthStateChange((_event,session)=>{
+   const id=session?.user?.id??null
+   if(id!==currentUser){currentUser=id;++version;setSchools([])}
+   if(pending!==undefined)clearTimeout(pending)
+   if(id)pending=setTimeout(changed,0)
+  })
+  // No dependency on contract or PRO state; retry on focus, reconnect and a short interval.
+  window.addEventListener('de-campus-invitations-changed',changed)
+  window.addEventListener('focus',changed)
+  window.addEventListener('online',changed)
+  document.addEventListener('visibilitychange',visibility)
+  const timer=window.setInterval(changed,10000)
+  return()=>{live=false;++version;currentUser=null;if(pending!==undefined)clearTimeout(pending);window.clearInterval(timer);window.removeEventListener('de-campus-invitations-changed',changed);window.removeEventListener('focus',changed);window.removeEventListener('online',changed);document.removeEventListener('visibilitychange',visibility);subscription.unsubscribe()}
  },[]);return schools
 }
 type BrandContext={schools:SchoolBrand[];school:SchoolBrand|null;select:(id:string)=>void}
