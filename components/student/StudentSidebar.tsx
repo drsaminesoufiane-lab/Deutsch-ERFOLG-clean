@@ -1,5 +1,6 @@
 
 'use client'
+import { useSchoolTheme as useCampusSchoolForMenu } from '@/components/student/CampusBrand'
 import SectionBrand from '@/components/SectionBrand'
 import { Mic as SpeakingMenuIcon } from 'lucide-react'
 // DE_SPEAKING_HUB_V1
@@ -22,6 +23,9 @@ import { useLanguage } from '@/contexts/LanguageContext'
 import { supabase } from '@/lib/supabase'
 
 export default function StudentSidebar({ isAdmin = false }: { isAdmin?: boolean }) {
+  // DE_CAMPUS_AFFILIATION_MENU_V485
+  const { schools: campusSchoolsForMenu } = useCampusSchoolForMenu()
+
   const router = useRouter()
   const pathname = usePathname()
   const { t, language } = useLanguage()
@@ -158,7 +162,7 @@ const administrationLabel = {
         </div>
 
         <nav className="student-menu">
-          {menu.map(({ label, Icon, href }) => {
+          {menu.filter(item => item.href !== '/espace-etudiant/mon-ecole' || campusSchoolsForMenu.length > 0).map(({ label, Icon, href }) => {
             const active = isActive(href)
 
             return (

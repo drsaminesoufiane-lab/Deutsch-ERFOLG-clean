@@ -20,6 +20,7 @@ export function contractMessage(d:ContractState,lang:Lang){
   unconfigured:['Abonnement Campus non activé. Contactez Deutsch Erfolg pour activer votre contrat.','Campus-Abonnement nicht aktiviert. Kontaktieren Sie Deutsch Erfolg zur Aktivierung.','Campus subscription not activated. Contact Deutsch Erfolg to activate your contract.','اشتراك كامبوس غير مفعّل. تواصلوا مع Deutsch Erfolg لتفعيل العقد.']
  }
  const raw=String(d.state||'unknown').toLowerCase();const state=['terminated','cancelled','canceled','resilié','resilie','résilié','resiliated','revoked'].includes(raw)?'terminated':raw
+ if(d.trial===true&&['suspended','terminated'].includes(state))return ['Essai gratuit Campus désactivé — Contactez Deutsch Erfolg. Accès en lecture seule.','Kostenlose Campus-Testphase deaktiviert — Bitte kontaktieren Sie Deutsch Erfolg. Nur Lesezugriff.','Campus free trial disabled — Contact Deutsch Erfolg. Read-only access.','تم إيقاف الفترة التجريبية المجانية لكامبوس — تواصلوا مع Deutsch Erfolg. الوصول للقراءة فقط.'][trialIndex];
  const key=Object.prototype.hasOwnProperty.call(messages,state)?state as keyof typeof messages:'unknown'
  return messages[key][lang==='de'?1:lang==='en'?2:lang==='ar'?3:0]
 }
