@@ -1,11 +1,11 @@
 import type {Lang} from './CampusLanguage'
-type ContractState={state?:string;days_left?:number;grace_left?:number;trial?:boolean}
+type ContractState={state?:string;days_left?:number;remaining_days?:number;grace_left?:number;trial?:boolean}
 export function contractMessage(d:ContractState,lang:Lang){
  const num=(x:unknown)=>Math.max(0,Number(x)||0)
- const n=new Intl.NumberFormat(lang).format(num(d.days_left)),g=new Intl.NumberFormat(lang).format(num(d.grace_left))
+ const n=new Intl.NumberFormat(lang).format(num(d.remaining_days??(d.days_left==null?0:Number(d.days_left)+1))),g=new Intl.NumberFormat(lang).format(num(d.grace_left))
  const trialIndex=lang==='de'?1:lang==='en'?2:lang==='ar'?3:0;
  if(d.trial===true&&['active','warning'].includes(String(d.state))){
-  const remaining=new Intl.NumberFormat(lang).format(num(d.days_left)+1);
+  const remaining=new Intl.NumberFormat(lang).format(num(d.remaining_days??(d.days_left==null?0:Number(d.days_left)+1)));
   return [`VERSION D’ESSAI GRATUIT — ${remaining} jour(s) restant(s). Contactez Deutsch Erfolg pour souscrire un abonnement.`,`KOSTENLOSE TESTVERSION — Noch ${remaining} Tag(e). Kontaktieren Sie Deutsch Erfolg für ein Abonnement.`,`FREE TRIAL — ${remaining} day(s) remaining. Contact Deutsch Erfolg to subscribe.`,`نسخة تجريبية مجانية — تبقى ${remaining} يوم. تواصلوا مع Deutsch Erfolg للاشتراك.`][trialIndex];
  }
  if(d.trial===true&&d.state==='expired')return ['Essai gratuit Campus terminé — Contactez Deutsch Erfolg pour souscrire un abonnement. Accès en lecture seule.','Kostenlose Campus-Testphase beendet — Kontaktieren Sie Deutsch Erfolg für ein Abonnement. Nur Lesezugriff.','Campus free trial ended — Contact Deutsch Erfolg to subscribe. Read-only access.','انتهت الفترة التجريبية المجانية لكامبوس — تواصلوا مع Deutsch Erfolg للاشتراك. الوصول للقراءة فقط.'][trialIndex];
