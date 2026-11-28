@@ -2,6 +2,7 @@
 'use client'
 
 // DE_AUTH_FLOATING_LANGUAGE_V1
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import FloatingPageTools from '@/components/student/FloatingPageTools'
 import { useLanguage } from '@/contexts/LanguageContext'
 
@@ -274,6 +275,10 @@ export default function ConnexionPage() {
 
     // Enregistrement de l'appareil uniquement pour les étudiants
     if (profile.role === 'student') {
+      const {data:campusAccess,error:campusError}=await supabase.rpc('campus_v4_access')
+      if(campusError||!campusAccess){setMessage(t.erreurProfil);setLoading(false);return}
+      if(campusAccess.professional===true){setLoading(false);router.replace('/campus');router.refresh();return}
+
       try {
         let deviceId = localStorage.getItem('deutsch_erfolg_device_id')
 
@@ -336,7 +341,7 @@ export default function ConnexionPage() {
       <section className="login-visual">
         <Link href="/" className="login-brand">
           <span className="login-brand-icon">
-            <GraduationCap size={27} />
+            <DeutschErfolgBrandLogo size={37}/>
           </span>
           <span>Deutsch <b>Erfolg</b></span>
         </Link>
@@ -377,7 +382,7 @@ export default function ConnexionPage() {
 
           <Link href="/" className="login-mobile-brand">
             <span className="login-brand-icon">
-              <GraduationCap size={23} />
+              <DeutschErfolgBrandLogo size={33}/>
             </span>
             Deutsch <b>Erfolg</b>
           </Link>

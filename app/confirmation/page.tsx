@@ -1,6 +1,7 @@
 
 'use client'
 
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { Suspense } from 'react'
@@ -17,7 +18,7 @@ function ConfirmationContent() {
       <div className="confirmation-card">
         <Link href="/" className="confirmation-brand">
           <span className="confirmation-logo">
-            <GraduationCap size={27} />
+            <DeutschErfolgBrandLogo size={37}/>
           </span>
           <span>Deutsch <strong>Erfolg</strong></span>
         </Link>

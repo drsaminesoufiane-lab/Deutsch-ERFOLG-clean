@@ -1,5 +1,6 @@
 
 'use client'
+import SectionBrand from '@/components/SectionBrand'
 import AdminLoader from '../AdminLoader'
 
 import { useEffect, useState } from 'react'
@@ -143,7 +144,10 @@ export default function GestionEtudiantsPage() {
       return
     }
 
-    setEtudiants((data || []) as Etudiant[])
+    const campusProfessionals=await supabase.rpc('campus_v4_professional_ids')
+    if(campusProfessionals.error){setErreur(campusProfessionals.error.message);setChargement(false);return}
+    const campusIds=new Set<string>(campusProfessionals.data||[])
+    setEtudiants(((data || []) as Etudiant[]).filter(e=>!campusIds.has(e.id)))
 
     const { data: paiementsData, error: paiementsError } = await supabase
       .from('pro_payments')
@@ -416,14 +420,7 @@ const nombrePaiements = paiementsValides.length
     <main className="admin-layout">
       {/* SIDEBAR */}
       <aside className="admin-sidebar">
-        <Link href="/" className="admin-brand">
-          <span className="brand-mark">
-            <GraduationCap size={22} />
-          </span>
-          <span>
-            Deutsch <b>Erfolg</b>
-          </span>
-        </Link>
+        <div className="admin-brand"><SectionBrand area="admin"/></div>
 
         <div className="admin-sidebar-label">MENU PRINCIPAL</div>
 
@@ -490,12 +487,7 @@ const nombrePaiements = paiementsValides.length
       {/* CONTENU PRINCIPAL */}
       <section className="admin-main">
         <header className="admin-topbar">
-          <div className="admin-mobile-brand">
-            <span className="brand-mark">
-              <GraduationCap size={21} />
-            </span>
-            Deutsch <b>Erfolg</b>
-          </div>
+          <div className="admin-mobile-brand"><SectionBrand area="admin" compact/></div>
 
           <div className="admin-search">
             <Search size={17} />

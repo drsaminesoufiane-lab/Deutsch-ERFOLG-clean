@@ -91,9 +91,9 @@ export default function ResultsClient({catalog}:{catalog:Chapter[]}) {
       <div className="de-r-duo">
         <section className="de-r-panel"><div className="de-r-heading"><div><h2>{t.trend}</h2><p>{t.trendHint}</p></div><Activity size={24}/></div>
           {recent.length?<><svg className="de-r-chart" viewBox="0 0 320 156" role="img" aria-label={`${t.trend}: ${recent.map(a=>score(a)).join(', ')}`} style={{ direction: "ltr" }}>
-            {[0,25,50,75,100].map(n=><g key={n}><line x1="35" y1={124-n} x2="306" y2={124-n} stroke="#e8e2d8" strokeDasharray="3 4"/><text x="28" y={128-n} textAnchor="end" fontSize="10" fill="#637083">{n}</text></g>)}
+            {[0,25,50,75,100].map(n=><g key={n}><line x1="35" y1={124-n} x2="306" y2={124-n} stroke="#e8e2d8" strokeDasharray="3 4"/><text x="28" y={128-n} textAnchor="end" fontSize="10" fill="var(--de-school-c-637083,#637083)">{n}</text></g>)}
             {recent.length>1&&<polyline points={recent.map((a,i)=>`${35+i*271/(recent.length-1)},${124-(score(a)??0)}`).join(' ')} fill="none" stroke="#ab884b" strokeWidth="2.6" strokeLinejoin="round"/>}
-            {recent.map((a,i)=>{const x=recent.length===1?170:35+i*271/(recent.length-1);return <g key={a.id}><circle cx={x} cy={124-(score(a)??0)} r="4.5" fill="#192b43" stroke="white" strokeWidth="1.2"><title>{date(a.created_at)}: {score(a)}/100</title></circle><text x={x} y="145" textAnchor="middle" fontSize="9" fill="#637083">{i+1}</text></g>})}
+            {recent.map((a,i)=>{const x=recent.length===1?170:35+i*271/(recent.length-1);return <g key={a.id}><circle cx={x} cy={124-(score(a)??0)} r="4.5" fill="var(--de-school-c-192b43,#192b43)" stroke="white" strokeWidth="1.2"><title>{date(a.created_at)}: {score(a)}/100</title></circle><text x={x} y="145" textAnchor="middle" fontSize="9" fill="var(--de-school-c-637083,#637083)">{i+1}</text></g>})}
           </svg><p className="de-r-muted">{t.scoreHint}</p></>:<p className="de-r-empty">{t.noScore}</p>}
         </section>
         <section className="de-r-panel"><div className="de-r-heading"><div><h2>{t.progress}</h2><p>{t.covered}</p></div><NotebookPen size={24}/></div>

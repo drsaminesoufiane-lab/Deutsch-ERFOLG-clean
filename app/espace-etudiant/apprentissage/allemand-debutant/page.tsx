@@ -846,99 +846,99 @@ export default function AllemandDebutantPage() {
       </div>
 
       <style jsx global>{`
-        .de-beginner-v3 { background:#f7f5f0; color:#192b43; min-height:100vh; }
+        .de-beginner-v3 { background:#f7f5f0; color:var(--de-school-c-192b43,#192b43); min-height:100vh; }
         .de-beginner-v3 .de-beginner-inner { max-width:1152px; margin:0 auto; padding:28px 24px; }
-        .de-beginner-v3 .de-beginner-hero { position:relative; overflow:hidden; border-radius:24px; background:#192b43; color:white; padding:28px; margin:0 0 20px; }
+        .de-beginner-v3 .de-beginner-hero { position:relative; overflow:hidden; border-radius:24px; background:var(--de-school-c-192b43,#192b43); color:white; padding:28px; margin:0 0 20px; }
         .de-beginner-v3 .de-beginner-hero h1 { color:white; font-size:clamp(26px,4vw,42px); line-height:1.15; margin:12px 0; }
         .de-beginner-v3 .de-beginner-hero p { color:inherit; margin:8px 0; }
-        .de-beginner-v3 .de-beginner-hero button { background:#b49760; color:#192b43; border:0; border-radius:12px; padding:12px 18px; font-weight:700; display:inline-flex; align-items:center; gap:6px; }
-        .de-beginner-v3 .de-beginner-hero select { background:#263b5c; color:white; border:1px solid #ffffff40; padding:8px 12px; border-radius:10px; }
+        .de-beginner-v3 .de-beginner-hero button { background:var(--de-school-c-b49760,#b49760); color:var(--de-school-c-192b43,#192b43); border:0; border-radius:12px; padding:12px 18px; font-weight:700; display:inline-flex; align-items:center; gap:6px; }
+        .de-beginner-v3 .de-beginner-hero select { background:var(--de-school-c-263b5c,#263b5c); color:white; border:1px solid #ffffff40; padding:8px 12px; border-radius:10px; }
         .de-beginner-v3 .de-beginner-hero .da-hero-top,.de-beginner-v3 .de-beginner-hero .da-hero-actions { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
         .de-beginner-v3 .de-beginner-hero .da-hero-actions { justify-content:flex-start; margin-top:18px; }
         .de-beginner-v3 .de-beginner-hero span { display:inline-flex; align-items:center; gap:7px; }
-        .de-beginner-v3 .de-beginner-hero .da-brand { color:#b49760; font-weight:700; letter-spacing:.16em; font-size:12px; }
+        .de-beginner-v3 .de-beginner-hero .da-brand { color:var(--de-school-c-b49760,#b49760); font-weight:700; letter-spacing:.16em; font-size:12px; }
         .de-beginner-v3 .de-beginner-progress { background:white; border:1px solid #e3ded3; border-radius:16px; padding:16px; margin:0 0 20px; }
         .de-beginner-v3 .da-progress-top { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; font-weight:600; }
         .de-beginner-v3 .da-progress-top > div { display:flex; align-items:center; gap:8px; }
         .de-beginner-v3 .da-progress-track { height:8px; border-radius:99px; background:#eeeae2; margin:10px 0; overflow:hidden; }
-        .de-beginner-v3 .da-progress-track > div { height:100%; background:#b49760; border-radius:99px; }
+        .de-beginner-v3 .da-progress-track > div { height:100%; background:var(--de-school-c-b49760,#b49760); border-radius:99px; }
         .de-beginner-v3 .de-beginner-progress p { font-size:12px; color:#626a75; margin:0; }
         .de-beginner-v3 .de-beginner-tabs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; margin-bottom:24px; }
         .de-beginner-v3 .de-beginner-tabs button { display:flex; align-items:center; justify-content:center; gap:7px; border:1px solid #e3ded3; border-radius:12px; background:white; color:#626a75; font:inherit; font-size:13px; font-weight:650; min-height:48px; padding:10px; cursor:pointer; }
-        .de-beginner-v3 .de-beginner-tabs button[aria-pressed=true] { background:#192b43; color:white; border-color:#192b43; }
+        .de-beginner-v3 .de-beginner-tabs button[aria-pressed=true] { background:var(--de-school-c-192b43,#192b43); color:white; border-color:var(--de-school-c-192b43,#192b43); }
         .de-beginner-v3 .de-alpha-v3 { display:grid; gap:20px; }
         .de-beginner-v3 .de-alpha-v3 * { box-sizing:border-box; }
         .de-beginner-v3 .de-alpha-v3 h2,.de-beginner-v3 .de-alpha-v3 h3,.de-beginner-v3 .de-alpha-v3 p { margin:0; }
-        .de-beginner-v3 .da-heading h2 { font-size:25px; font-weight:750; color:#192b43; }
+        .de-beginner-v3 .da-heading h2 { font-size:25px; font-weight:750; color:var(--de-school-c-192b43,#192b43); }
         .de-beginner-v3 .da-heading p { margin-top:5px; font-size:14px; color:#626a75; }
-        .de-beginner-v3 .da-lesson { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.35fr); gap:18px; padding:16px; border:1px solid #e3ded3; border-radius:22px; background:#fff; box-shadow:0 5px 22px #172b4d08; }
-        .de-beginner-v3 .da-letter-panel { background:#192b43; color:#fff; border-radius:17px; min-height:300px; padding:24px 18px 18px; display:flex; flex-direction:column; align-items:stretch; justify-content:space-between; gap:20px; min-width:0; }
+        .de-beginner-v3 .da-lesson { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.35fr); gap:18px; padding:16px; border:1px solid #e3ded3; border-radius:22px; background:#fff; box-shadow:0 5px 22px var(--de-school-c-172b4d08,#172b4d08); }
+        .de-beginner-v3 .da-letter-panel { background:var(--de-school-c-192b43,#192b43); color:#fff; border-radius:17px; min-height:300px; padding:24px 18px 18px; display:flex; flex-direction:column; align-items:stretch; justify-content:space-between; gap:20px; min-width:0; }
         .de-beginner-v3 .da-letter-content { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; }
-        .de-beginner-v3 .da-label { color:#cbd5e5; font-size:12px; font-weight:600; }
-        .de-beginner-v3 .da-letter { font-size:clamp(76px,9vw,112px); line-height:1; font-weight:800; color:#b49760; }
+        .de-beginner-v3 .da-label { color:var(--de-school-c-cbd5e5,#cbd5e5); font-size:12px; font-weight:600; }
+        .de-beginner-v3 .da-letter { font-size:clamp(76px,9vw,112px); line-height:1; font-weight:800; color:var(--de-school-c-b49760,#b49760); }
         .de-beginner-v3 .da-name { font-size:21px; font-weight:650; color:#fff; }
         .de-beginner-v3 .de-alpha-v3 button { font:inherit; cursor:pointer; }
-        .de-beginner-v3 .da-listen { display:inline-flex; align-items:center; justify-content:center; gap:8px; margin-top:5px; padding:10px 20px; min-height:42px; border:0; border-radius:11px; background:#b49760; color:#192b43; font-weight:750; }
+        .de-beginner-v3 .da-listen { display:inline-flex; align-items:center; justify-content:center; gap:8px; margin-top:5px; padding:10px 20px; min-height:42px; border:0; border-radius:11px; background:var(--de-school-c-b49760,#b49760); color:var(--de-school-c-192b43,#192b43); font-weight:750; }
         .de-beginner-v3 .da-navigation { border-top:1px solid #ffffff29; padding-top:12px; }
-        .de-beginner-v3 .da-count { text-align:center; color:#b49760; font-size:12px; font-weight:650; margin-bottom:8px; }
+        .de-beginner-v3 .da-count { text-align:center; color:var(--de-school-c-b49760,#b49760); font-size:12px; font-weight:650; margin-bottom:8px; }
         .de-beginner-v3 .da-nav-buttons { display:flex; gap:8px; }
         .de-beginner-v3 .da-nav-buttons button { flex:1; min-width:0; display:flex; align-items:center; justify-content:center; gap:4px; min-height:40px; padding:8px 6px; border:1px solid #ffffff45; border-radius:10px; background:#ffffff0b; color:#fff; font-weight:650; font-size:13px; }
-        .de-beginner-v3 .da-nav-buttons button:last-child { border-color:#b49760; background:#b49760; color:#192b43; }
+        .de-beginner-v3 .da-nav-buttons button:last-child { border-color:var(--de-school-c-b49760,#b49760); background:var(--de-school-c-b49760,#b49760); color:var(--de-school-c-192b43,#192b43); }
         .de-beginner-v3 .da-nav-buttons button:disabled { opacity:.38; cursor:not-allowed; }
         .de-beginner-v3 .da-details { display:flex; flex-direction:column; justify-content:center; gap:12px; padding:18px; background:#f7f5f0; border-radius:17px; min-width:0; }
-        .de-beginner-v3 .da-details h3,.de-beginner-v3 .da-card h3 { color:#192b43; font-size:18px; font-weight:750; }
+        .de-beginner-v3 .da-details h3,.de-beginner-v3 .da-card h3 { color:var(--de-school-c-192b43,#192b43); font-size:18px; font-weight:750; }
         .de-beginner-v3 .da-note { border:1px solid #e3ded3; border-radius:12px; background:#fff; padding:13px; }
-        .de-beginner-v3 .da-note span,.de-beginner-v3 .da-example > span { display:block; font-size:11px; font-weight:750; color:#69768a; text-transform:uppercase; letter-spacing:.05em; margin-bottom:5px; }
-        .de-beginner-v3 .da-note p { color:#192b43; font-size:15px; font-weight:600; }
+        .de-beginner-v3 .da-note span,.de-beginner-v3 .da-example > span { display:block; font-size:11px; font-weight:750; color:var(--de-school-c-69768a,#69768a); text-transform:uppercase; letter-spacing:.05em; margin-bottom:5px; }
+        .de-beginner-v3 .da-note p { color:var(--de-school-c-192b43,#192b43); font-size:15px; font-weight:600; }
         .de-beginner-v3 .da-example { border:1px solid #e6d8b8; border-radius:12px; padding:14px; background:#f4ebd8; }
-        .de-beginner-v3 .da-example > span { color:#806337; }
+        .de-beginner-v3 .da-example > span { color:var(--de-school-c-806337,#806337); }
         .de-beginner-v3 .da-word-row { display:flex; align-items:center; justify-content:space-between; gap:8px; }
-        .de-beginner-v3 .da-word-row strong { font-size:20px; color:#192b43; }
+        .de-beginner-v3 .da-word-row strong { font-size:20px; color:var(--de-school-c-192b43,#192b43); }
         .de-beginner-v3 .da-word-row p { color:#626a75; font-size:13px; margin-top:3px; }
-        .de-beginner-v3 .da-word-row button { flex:none; display:grid; place-items:center; width:40px; height:40px; border:1px solid #e6d8b8; border-radius:50%; background:#fff; color:#192b43; }
+        .de-beginner-v3 .da-word-row button { flex:none; display:grid; place-items:center; width:40px; height:40px; border:1px solid #e6d8b8; border-radius:50%; background:#fff; color:var(--de-school-c-192b43,#192b43); }
         .de-beginner-v3 .da-card { border:1px solid #e3ded3; border-radius:18px; background:#fff; padding:18px; }
         .de-beginner-v3 .da-card h3 { margin-bottom:14px; }
         .de-beginner-v3 .da-alphabet-grid { display:grid; grid-template-columns:repeat(13,minmax(0,1fr)); gap:8px; }
-        .de-beginner-v3 .da-alphabet-grid button { position:relative; display:grid; place-items:center; min-height:44px; border:1px solid #e3ded3; border-radius:10px; background:#f7f5f0; color:#192b43; font-size:19px; font-weight:750; }
-        .de-beginner-v3 .da-alphabet-grid button.da-done { border-color:#b49760; background:#f4ebd8; }
-        .de-beginner-v3 .da-alphabet-grid button[aria-pressed=true] { color:#b49760; background:#192b43; border-color:#192b43; }
-        .de-beginner-v3 .da-check { position:absolute; top:3px; right:3px; color:#806337; }
+        .de-beginner-v3 .da-alphabet-grid button { position:relative; display:grid; place-items:center; min-height:44px; border:1px solid #e3ded3; border-radius:10px; background:#f7f5f0; color:var(--de-school-c-192b43,#192b43); font-size:19px; font-weight:750; }
+        .de-beginner-v3 .da-alphabet-grid button.da-done { border-color:var(--de-school-c-b49760,#b49760); background:#f4ebd8; }
+        .de-beginner-v3 .da-alphabet-grid button[aria-pressed=true] { color:var(--de-school-c-b49760,#b49760); background:var(--de-school-c-192b43,#192b43); border-color:var(--de-school-c-192b43,#192b43); }
+        .de-beginner-v3 .da-check { position:absolute; top:3px; right:3px; color:var(--de-school-c-806337,#806337); }
         .de-beginner-v3 .da-special-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
         .de-beginner-v3 .da-special { border-radius:12px; background:#f7f5f0; padding:14px; }
-        .de-beginner-v3 .da-special-letter { font-size:26px; color:#192b43; }
+        .de-beginner-v3 .da-special-letter { font-size:26px; color:var(--de-school-c-192b43,#192b43); }
         .de-beginner-v3 .da-special p { font-size:13px; color:#626a75; margin-top:6px; }
-        .de-beginner-v3 .da-special .da-sound { color:#806337; font-weight:700; }
+        .de-beginner-v3 .da-special .da-sound { color:var(--de-school-c-806337,#806337); font-weight:700; }
         .de-beginner-v3 .da-special-word { border-top:1px solid #e3ded3; margin-top:10px; padding-top:10px; }
         .de-beginner-v3 .da-special-word strong { font-size:15px; overflow-wrap:anywhere; }
-        .de-beginner-v3 .da-tip { display:flex; gap:12px; padding:16px; border-radius:14px; background:#f4ebd8; border:1px solid #e6d8b8; color:#192b43; }
-        .de-beginner-v3 .da-tip > svg { flex:none; color:#806337; }
+        .de-beginner-v3 .da-tip { display:flex; gap:12px; padding:16px; border-radius:14px; background:#f4ebd8; border:1px solid #e6d8b8; color:var(--de-school-c-192b43,#192b43); }
+        .de-beginner-v3 .da-tip > svg { flex:none; color:var(--de-school-c-806337,#806337); }
         .de-beginner-v3 .da-tip p { font-size:13px; line-height:1.6; margin-top:4px; }
         .de-beginner-v3 .de-alpha-v3 button:not(:disabled):hover { filter:brightness(.96); }
-        .de-beginner-v3 .de-alpha-v3 button:focus-visible { outline:3px solid #806337; outline-offset:2px; }
+        .de-beginner-v3 .de-alpha-v3 button:focus-visible { outline:3px solid var(--de-school-c-806337,#806337); outline-offset:2px; }
         @media(max-width:1100px) { .de-beginner-v3 .da-alphabet-grid { grid-template-columns:repeat(9,minmax(0,1fr)); } .de-beginner-v3 .da-special-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
         @media(max-width:850px) { .de-beginner-v3 .da-lesson { grid-template-columns:1fr; } .de-beginner-v3 .de-beginner-tabs { grid-template-columns:repeat(3,minmax(0,1fr)); } }
         @media(max-width:550px) { .de-beginner-v3 .de-beginner-inner { padding:14px 10px; } .de-beginner-v3 .da-lesson { padding:10px; gap:10px; } .de-beginner-v3 .da-details { padding:12px; } .de-beginner-v3 .da-alphabet-grid { grid-template-columns:repeat(5,minmax(0,1fr)); } .de-beginner-v3 .da-special-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .de-beginner-v3 .da-card { padding:12px; } .de-beginner-v3 .de-beginner-tabs { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 
         /* DE_BEGINNER_V4 — compact student workspace */
         .de-beginner-v4 .de-beginner-inner { max-width:1440px; padding:20px 24px 32px; }
-        .de-beginner-v4 .da-v4-header { display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,300px); align-items:center; gap:24px; background:#fff; border:1px solid #e3ded3; border-inline-start:4px solid #b49760; border-radius:16px; padding:18px 22px; margin-bottom:16px; }
-        .de-beginner-v4 .da-v4-eyebrow { display:inline-flex; align-items:center; gap:7px; color:#806337; font-size:12px; font-weight:700; }
-        .de-beginner-v4 .da-v4-intro h1 { color:#192b43; font-size:clamp(22px,2.5vw,30px); line-height:1.18; font-weight:750; margin:8px 0 5px; }
-        .de-beginner-v4 .da-v4-intro p { color:#58677c; font-size:14px; margin:0; line-height:1.5; }
-        .de-beginner-v4 .da-v4-audio { display:inline-flex; align-items:center; gap:6px; color:#65748a; font-size:12px; margin-top:9px; }
-        .de-beginner-v4 .da-v4-progress { background:#f7f5f0; border:1px solid #e7eaf0; border-radius:12px; padding:12px 15px; min-width:0; }
-        .de-beginner-v4 .da-v4-progress-label { display:flex; gap:6px; align-items:center; color:#192b43; font-size:13px; font-weight:650; }
-        .de-beginner-v4 .da-v4-progress-label svg { color:#806337; flex-shrink:0; }
-        .de-beginner-v4 .da-v4-progress-number { color:#192b43; font-size:24px; font-weight:750; line-height:1.2; margin-top:6px; text-align:start; }
-        .de-beginner-v4 .da-v4-progress-number small { color:#748195; font-size:14px; font-weight:500; }
-        .de-beginner-v4 .da-v4-progress p { color:#65748a; margin:0; font-size:11px; line-height:1.4; }
+        .de-beginner-v4 .da-v4-header { display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,300px); align-items:center; gap:24px; background:#fff; border:1px solid #e3ded3; border-inline-start:4px solid var(--de-school-c-b49760,#b49760); border-radius:16px; padding:18px 22px; margin-bottom:16px; }
+        .de-beginner-v4 .da-v4-eyebrow { display:inline-flex; align-items:center; gap:7px; color:var(--de-school-c-806337,#806337); font-size:12px; font-weight:700; }
+        .de-beginner-v4 .da-v4-intro h1 { color:var(--de-school-c-192b43,#192b43); font-size:clamp(22px,2.5vw,30px); line-height:1.18; font-weight:750; margin:8px 0 5px; }
+        .de-beginner-v4 .da-v4-intro p { color:var(--de-school-c-58677c,#58677c); font-size:14px; margin:0; line-height:1.5; }
+        .de-beginner-v4 .da-v4-audio { display:inline-flex; align-items:center; gap:6px; color:var(--de-school-c-65748a,#65748a); font-size:12px; margin-top:9px; }
+        .de-beginner-v4 .da-v4-progress { background:#f7f5f0; border:1px solid var(--de-school-c-e7eaf0,#e7eaf0); border-radius:12px; padding:12px 15px; min-width:0; }
+        .de-beginner-v4 .da-v4-progress-label { display:flex; gap:6px; align-items:center; color:var(--de-school-c-192b43,#192b43); font-size:13px; font-weight:650; }
+        .de-beginner-v4 .da-v4-progress-label svg { color:var(--de-school-c-806337,#806337); flex-shrink:0; }
+        .de-beginner-v4 .da-v4-progress-number { color:var(--de-school-c-192b43,#192b43); font-size:24px; font-weight:750; line-height:1.2; margin-top:6px; text-align:start; }
+        .de-beginner-v4 .da-v4-progress-number small { color:var(--de-school-c-748195,#748195); font-size:14px; font-weight:500; }
+        .de-beginner-v4 .da-v4-progress p { color:var(--de-school-c-65748a,#65748a); margin:0; font-size:11px; line-height:1.4; }
         .de-beginner-v4 .da-v4-tabs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:5px; padding:5px; margin-bottom:18px; border:1px solid #e3ded3; background:#fff; border-radius:13px; }
         .de-beginner-v4 .da-v4-tabs button { display:flex; justify-content:center; align-items:center; gap:7px; min-height:42px; padding:8px 7px; border:1px solid transparent; border-radius:9px; background:transparent; color:#626a75; font:inherit; font-size:13px; font-weight:650; cursor:pointer; }
         .de-beginner-v4 .da-v4-tabs button svg { flex:none; }
-        .de-beginner-v4 .da-v4-tabs button[aria-pressed=true] { background:#192b43; color:#fff; }
-        .de-beginner-v4 .da-v4-tabs button[aria-pressed=true] svg { color:#b49760; }
+        .de-beginner-v4 .da-v4-tabs button[aria-pressed=true] { background:var(--de-school-c-192b43,#192b43); color:#fff; }
+        .de-beginner-v4 .da-v4-tabs button[aria-pressed=true] svg { color:var(--de-school-c-b49760,#b49760); }
         .de-beginner-v4 .da-v4-tabs button:not([aria-pressed=true]):hover { background:#f7f5f0; }
-        .de-beginner-v4 .da-v4-tabs button:focus-visible { outline:2px solid #806337; outline-offset:1px; }
+        .de-beginner-v4 .da-v4-tabs button:focus-visible { outline:2px solid var(--de-school-c-806337,#806337); outline-offset:1px; }
         .de-beginner-v4 .de-alpha-v3 { gap:14px; }
         .de-beginner-v4 .da-heading h2 { font-size:23px; }
         .de-beginner-v4 .da-lesson { padding:12px; gap:12px; border-radius:18px; grid-template-columns:minmax(0,0.88fr) minmax(0,1.4fr); }
@@ -955,8 +955,8 @@ export default function AllemandDebutantPage() {
 
         /* DE-BEGINNER-PREMIUM-V5 — same design tokens as Wörterbuch */
         .de-beginner-premium {
-          --da-navy:#192b43; --da-gold:#b49760; --da-light-gold:#e3cb96;
-          --da-ink-gold:#806337; --da-paper:#f7f5f0; --da-line:#e3ded3; --da-muted:#626a75;
+          --da-navy:var(--de-school-c-192b43,#192b43); --da-gold:var(--de-school-c-b49760,#b49760); --da-light-gold:var(--de-school-c-e3cb96,#e3cb96);
+          --da-ink-gold:var(--de-school-c-806337,#806337); --da-paper:#f7f5f0; --da-line:#e3ded3; --da-muted:#626a75;
           background:var(--da-paper); color:var(--da-navy); font-family:'Plus Jakarta Sans',Arial,sans-serif;
           font-size:14px; line-height:1.6; min-height:100vh;
         }
@@ -971,12 +971,12 @@ export default function AllemandDebutantPage() {
         }
         .de-beginner-premium[dir="rtl"] h1,.de-beginner-premium[dir="rtl"] h2,.de-beginner-premium[dir="rtl"] h3 {font-family:'Tajawal',Arial,sans-serif; font-weight:500; letter-spacing:0;}
         .de-beginner-premium .de-beginner-inner {max-width:1280px; padding:28px 24px 48px;}
-        .de-beginner-premium .da-v4-header {background:var(--da-navy);border:1px solid #34455b;border-radius:12px;box-shadow:none;padding:24px 30px;gap:24px;margin-bottom:20px;}
+        .de-beginner-premium .da-v4-header {background:var(--da-navy);border:1px solid var(--de-school-c-34455b,#34455b);border-radius:12px;box-shadow:none;padding:24px 30px;gap:24px;margin-bottom:20px;}
         .de-beginner-premium .da-v4-intro h1 {font-size:clamp(25px,3vw,36px);font-weight:400;line-height:1.2;margin:10px 0 6px;color:white;}
         .de-beginner-premium .da-v4-intro p {font-size:14px;color:#ffffffb3;}
         .de-beginner-premium .da-v4-eyebrow {color:var(--da-light-gold);font-size:12px;letter-spacing:.02em;border-radius:6px;}
         .de-beginner-premium .da-v4-audio {color:#ffffffb3;font-size:12px;}
-        .de-beginner-premium .da-v4-progress {background:transparent;border:0;border-inline-start:1px solid #506074;border-radius:0;padding:0 0 0 0;padding-inline-start:24px;box-shadow:none;}
+        .de-beginner-premium .da-v4-progress {background:transparent;border:0;border-inline-start:1px solid var(--de-school-c-506074,#506074);border-radius:0;padding:0 0 0 0;padding-inline-start:24px;box-shadow:none;}
         .de-beginner-premium .da-v4-progress-number {font-weight:400;color:white;font-size:30px;}
         .de-beginner-premium .da-v4-progress-label svg {color:var(--da-light-gold);}
         .de-beginner-premium .da-v4-tabs {border:1px solid var(--da-line);border-radius:9px;background:white;box-shadow:none;gap:4px;}
@@ -985,7 +985,7 @@ export default function AllemandDebutantPage() {
         .de-beginner-premium .da-heading h2,.de-beginner-premium .da-module h2 {font-size:26px;font-weight:400;color:var(--da-navy);line-height:1.3;}
         .de-beginner-premium .da-heading p,.de-beginner-premium .da-module > div:first-child p {color:var(--da-muted);font-size:14px;}
         .de-beginner-premium .da-lesson {border:1px solid var(--da-line);border-radius:12px;box-shadow:none;background:white;padding:12px;gap:14px;}
-        .de-beginner-premium .da-letter-panel {background:var(--da-navy);border:1px solid #34455b;border-radius:9px;min-height:285px;}
+        .de-beginner-premium .da-letter-panel {background:var(--da-navy);border:1px solid var(--de-school-c-34455b,#34455b);border-radius:9px;min-height:285px;}
         .de-beginner-premium .da-letter {font-size:clamp(74px,8vw,104px);font-weight:400;color:var(--da-light-gold);}
         .de-beginner-premium .da-name {font-weight:500;color:white;}
         .de-beginner-premium .da-listen {border-radius:7px;background:var(--da-light-gold);color:var(--da-navy);font-weight:600;}
@@ -1019,7 +1019,7 @@ export default function AllemandDebutantPage() {
         .de-beginner-premium button:focus-visible,.de-beginner-premium select:focus-visible {outline:2px solid var(--da-gold);outline-offset:3px;}
         @media(max-width:850px) {
           .de-beginner-premium .da-v4-header {padding:20px;gap:18px;}
-          .de-beginner-premium .da-v4-progress {border-inline-start:0;border-top:1px solid #506074;padding:14px 0 0;}
+          .de-beginner-premium .da-v4-progress {border-inline-start:0;border-top:1px solid var(--de-school-c-506074,#506074);padding:14px 0 0;}
         }
         @media(max-width:550px) {
           .de-beginner-premium .de-beginner-inner {padding:14px 12px 32px;}

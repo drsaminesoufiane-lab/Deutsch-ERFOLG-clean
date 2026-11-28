@@ -1,0 +1,28 @@
+
+.de-section-brand { box-sizing:border-box!important; display:inline-flex!important; flex-direction:column!important;align-items:center!important;justify-content:center!important; gap:7px!important; min-width:0!important; max-width:100%;width:auto; padding:6px!important; margin:0!important; border:0!important;background:transparent!important;box-shadow:none!important;text-decoration:none!important;color:inherit!important; cursor:pointer;line-height:1.3; }
+.de-section-brand .de-section-brand-label {display:block!important;text-align:center!important;color:inherit!important; font:700 11px/1.3 var(--de-sans,Arial,sans-serif)!important;letter-spacing:1.6px!important;white-space:normal!important;}
+.de-section-brand--campus .de-section-brand-label {color:var(--cp-accent,#D6B56D)!important;letter-spacing:3px!important;}
+.de-section-brand--student .de-adaptive-logo,.de-section-brand--admin .de-adaptive-logo {background:white!important;padding:4px!important;border-radius:8px!important;}
+.de-section-brand--student .de-adaptive-logo-original,.de-section-brand--admin .de-adaptive-logo-original {visibility:visible!important;display:block!important;}
+.de-section-brand--student .de-adaptive-logo-layer,.de-section-brand--admin .de-adaptive-logo-layer {display:none!important;}
+.de-section-brand--compact {flex-direction:row!important;gap:9px!important;padding:0!important;}
+.de-section-brand:focus-visible{outline:2px solid var(--cp-accent,#B49760)!important;outline-offset:3px;border-radius:8px;}
+:is(.student-brand,.admin-brand,.de-admin-brand-v2,.cp-side-brand):has(>.de-section-brand) {width:100%;justify-content:center;gap:8px;}
+.student-brand:has(>.de-section-brand)>.de-section-brand {flex:1;}
+.de-campus-exit {box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(460px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:28px;border:1px solid #e0e4ea;border-radius:18px;color:#172B4D;background:#fff;box-shadow:0 22px 70px #0004;text-align:start;z-index:9999;font-family:var(--de-sans,Arial,sans-serif);}
+.de-campus-exit::backdrop{background:#11182799;backdrop-filter:blur(3px);}
+.de-campus-exit-mark{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:color-mix(in srgb,var(--cp-primary,#172B4D) 10%,white);color:var(--cp-primary,#172B4D);margin-bottom:16px;}
+.de-campus-exit h2 {margin:0 0 10px!important;color:#172B4D!important;font-size:23px!important;line-height:1.25!important;}
+.de-campus-exit p {margin:0 0 20px!important;color:#465568!important;font-size:14px!important;line-height:1.6!important;}
+.de-campus-exit .de-campus-exit-error{color:#b91c1c!important;}
+.de-campus-exit-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;}
+.de-campus-exit .de-campus-exit-actions button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:10px 15px!important;border-radius:9px!important;flex:1 1 140px;font-weight:650!important;border:1px solid #dce2e9!important;background:#fff!important;color:#172B4D!important;box-shadow:none!important;cursor:pointer;}
+.de-campus-exit .de-campus-exit-actions button:last-child{background:#c91e32!important;color:#fff!important;border-color:#c91e32!important;}
+.de-campus-exit button:disabled{opacity:.6;cursor:wait;}
+@media(max-width:820px){.cp-side-brand .de-section-brand--campus{flex-direction:row!important;}.cp-side-brand .de-section-brand--campus .de-adaptive-logo{width:42px!important;height:42px!important;}}
+
+/* DE V4.8.3 — un seul logo dans le bandeau étudiant. */
+.de-shared-student-header .de-shared-mark:has(>.de-section-brand){width:48px;height:48px;background:#fff;border-radius:8px;overflow:visible;}
+.de-shared-student-header .de-shared-mark>.de-section-brand{width:48px;height:48px;min-width:0;padding:0!important;}
+.de-shared-student-header .de-shared-mark .de-adaptive-logo{width:42px!important;height:42px!important;box-sizing:border-box;padding:2px!important;}
+.de-section-brand--student .de-section-brand-label,.de-section-brand--admin .de-section-brand-label{display:none!important;}

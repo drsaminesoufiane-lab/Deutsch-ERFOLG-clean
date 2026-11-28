@@ -1,6 +1,7 @@
 
 'use client'
 
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import { useState } from 'react'
 import Link from 'next/link'
 import {
@@ -372,7 +373,7 @@ export default function PaulPage() {
         <div className="paul-header-inner">
           <Link href="/espace-etudiant/examens/b1/lesen" className="paul-brand">
             <span className="paul-brand-icon">
-              <GraduationCap size={23} />
+              <DeutschErfolgBrandLogo size={33}/>
             </span>
             <span>Deutsch Erfolg</span>
           </Link>
@@ -869,13 +870,13 @@ export default function PaulPage() {
         .paul-page {
           min-height: 100vh;
           background: #f7f5f0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-family: inherit;
           padding-bottom: 50px;
         }
 
         .paul-header {
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
           height: 68px;
           display: flex;
@@ -904,7 +905,7 @@ export default function PaulPage() {
         }
 
         .paul-brand-icon {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
           display: flex;
           align-items: center;
         }
@@ -913,14 +914,14 @@ export default function PaulPage() {
           display: flex;
           align-items: center;
           gap: 8px;
-          color: #e1e7f0;
+          color: var(--de-school-c-e1e7f0,#e1e7f0);
           font-size: 13px;
           text-decoration: none;
           transition: color 0.2s;
         }
 
         .paul-back:hover {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .paul-content {
@@ -935,13 +936,13 @@ export default function PaulPage() {
           gap: 10px;
           font-size: 11px;
           letter-spacing: 1px;
-          color: #8a96a9;
+          color: var(--de-school-c-8a96a9,#8a96a9);
           font-weight: 700;
           margin-bottom: 20px;
         }
 
         .paul-breadcrumb strong {
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
         }
 
         .paul-hero {
@@ -950,8 +951,8 @@ export default function PaulPage() {
           border-radius: 19px;
           padding: 30px 34px 27px;
           color: white;
-          background: #192b43;
-          box-shadow: 0 8px 24px rgba(23, 43, 77, 0.12);
+          background: var(--de-school-c-192b43,#192b43);
+          box-shadow: 0 8px 24px var(--de-school-c-172b4d1f,rgba(23, 43, 77, 0.12));
         }
 
         .paul-hero::after {
@@ -959,11 +960,11 @@ export default function PaulPage() {
           position: absolute;
           width: 260px;
           height: 260px;
-          border: 1px solid rgba(214, 181, 109, 0.17);
+          border: 1px solid var(--de-school-c-d6b56d2b,rgba(214, 181, 109, 0.17));
           border-radius: 50%;
           right: -60px;
           top: -140px;
-          box-shadow: 0 0 0 30px rgba(214, 181, 109, 0.035),
+          box-shadow: 0 0 0 30px var(--de-school-c-d6b56d09,rgba(214, 181, 109, 0.035)),
             0 0 0 60px rgba(214, 181, 109, 0.025);
           pointer-events: none;
         }
@@ -983,13 +984,13 @@ export default function PaulPage() {
         }
 
         .paul-eyebrow {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .paul-level {
-          background: rgba(214, 181, 109, 0.16);
-          border: 1px solid rgba(214, 181, 109, 0.45);
-          color: #e3cb96;
+          background: var(--de-school-c-d6b56d29,rgba(214, 181, 109, 0.16));
+          border: 1px solid var(--de-school-c-d6b56d73,rgba(214, 181, 109, 0.45));
+          color: var(--de-school-c-e3cb96,#e3cb96);
           padding: 6px 13px;
           border-radius: 30px;
           font-size: 11px;
@@ -1005,7 +1006,7 @@ export default function PaulPage() {
         }
 
         .paul-hero > p {
-          color: #dce4ef;
+          color: var(--de-school-c-dce4ef,#dce4ef);
           font-size: 14px;
           margin: 0;
         }
@@ -1019,12 +1020,12 @@ export default function PaulPage() {
           display: flex;
           justify-content: space-between;
           font-size: 11px;
-          color: #dce4ef;
+          color: var(--de-school-c-dce4ef,#dce4ef);
           margin-bottom: 8px;
         }
 
         .paul-progress-labels strong {
-          color: #e3cb96;
+          color: var(--de-school-c-e3cb96,#e3cb96);
         }
 
         .paul-progress-track,
@@ -1038,7 +1039,7 @@ export default function PaulPage() {
 
         .paul-progress-fill {
           height: 100%;
-          background: #b49760;
+          background: var(--de-school-c-b49760,#b49760);
           border-radius: 20px;
           transition: width 0.3s ease;
         }
@@ -1047,7 +1048,7 @@ export default function PaulPage() {
           margin: 20px 0 14px;
           padding: 12px 16px;
           background: white;
-          border: 1px solid #e8edf4;
+          border: 1px solid var(--de-school-c-e8edf4,#e8edf4);
           border-radius: 12px;
           display: flex;
           justify-content: space-between;
@@ -1061,7 +1062,7 @@ export default function PaulPage() {
           gap: 9px;
           font-size: 12px;
           font-weight: 700;
-          color: #53647d;
+          color: var(--de-school-c-53647d,#53647d);
         }
 
         .paul-language-title svg {
@@ -1071,7 +1072,7 @@ export default function PaulPage() {
         .paul-language-options {
           display: flex;
           gap: 5px;
-          background: #f1f4f8;
+          background: var(--de-school-c-f1f4f8,#f1f4f8);
           padding: 4px;
           border-radius: 9px;
         }
@@ -1079,7 +1080,7 @@ export default function PaulPage() {
         .paul-language-button {
           border: 0;
           background: transparent;
-          color: #68768a;
+          color: var(--de-school-c-68768a,#68768a);
           font-family: inherit;
           font-size: 11px;
           font-weight: 700;
@@ -1089,9 +1090,9 @@ export default function PaulPage() {
         }
 
         .paul-language-button.active {
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
-          box-shadow: 0 2px 5px rgba(23, 43, 77, 0.16);
+          box-shadow: 0 2px 5px var(--de-school-c-172b4d29,rgba(23, 43, 77, 0.16));
         }
 
         .paul-instructions {
@@ -1137,7 +1138,7 @@ export default function PaulPage() {
         .paul-section-heading h2,
         .paul-results-top h2 {
           font-size: 19px;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-weight: 800;
           margin: 0;
           letter-spacing: -0.3px;
@@ -1145,8 +1146,8 @@ export default function PaulPage() {
 
         .paul-count {
           border-radius: 30px;
-          background: #e9eef5;
-          color: #52647d;
+          background: var(--de-school-c-e9eef5,#e9eef5);
+          color: var(--de-school-c-52647d,#52647d);
           padding: 6px 10px;
           font-size: 10px;
           font-weight: 800;
@@ -1164,13 +1165,13 @@ export default function PaulPage() {
           border: 1px solid #e3ded3;
           border-radius: 14px;
           padding: 19px;
-          box-shadow: 0 3px 10px rgba(23, 43, 77, 0.035);
+          box-shadow: 0 3px 10px var(--de-school-c-172b4d09,rgba(23, 43, 77, 0.035));
           transition: border-color 0.2s, box-shadow 0.2s;
           min-width: 0;
         }
 
         .paul-text-card.has-answer {
-          border-color: #b8c7da;
+          border-color: var(--de-school-c-b8c7da,#b8c7da);
         }
 
         .paul-text-card.is-correct {
@@ -1197,7 +1198,7 @@ export default function PaulPage() {
           width: 29px;
           height: 29px;
           border-radius: 8px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
           font-weight: 800;
           font-size: 13px;
@@ -1228,7 +1229,7 @@ export default function PaulPage() {
         .paul-answer-slot {
           width: 100%;
           min-height: 42px;
-          border: 1px dashed #cbd4e0;
+          border: 1px dashed var(--de-school-c-cbd4e0,#cbd4e0);
           border-radius: 8px;
           background: #f7f5f0;
           color: #626a75;
@@ -1256,8 +1257,8 @@ export default function PaulPage() {
         }
 
         .paul-answer-slot.filled strong {
-          background: #b49760;
-          color: #192b43;
+          background: var(--de-school-c-b49760,#b49760);
+          color: var(--de-school-c-192b43,#192b43);
           width: 23px;
           height: 23px;
           border-radius: 6px;
@@ -1280,7 +1281,7 @@ export default function PaulPage() {
         }
 
         .paul-text-content {
-          color: #34445a;
+          color: var(--de-school-c-34445a,#34445a);
           font-size: 13px;
           line-height: 1.85;
           margin: 0;
@@ -1297,9 +1298,9 @@ export default function PaulPage() {
         }
 
         .translation-panel {
-          background: #f0f5fc;
-          border: 1px solid #dce7f5;
-          color: #354f70;
+          background: var(--de-school-c-f0f5fc,#f0f5fc);
+          border: 1px solid var(--de-school-c-dce7f5,#dce7f5);
+          color: var(--de-school-c-354f70,#354f70);
         }
 
         .explanation-panel {
@@ -1338,9 +1339,9 @@ export default function PaulPage() {
           gap: 6px;
           padding: 7px 9px;
           border-radius: 7px;
-          border: 1px solid #e3e8ef;
+          border: 1px solid var(--de-school-c-e3e8ef,#e3e8ef);
           background: white;
-          color: #66768c;
+          color: var(--de-school-c-66768c,#66768c);
           font-family: inherit;
           font-size: 10px;
           font-weight: 700;
@@ -1350,20 +1351,20 @@ export default function PaulPage() {
 
         .paul-small-action:hover,
         .paul-small-action.active {
-          background: #f1f5fb;
-          color: #192b43;
-          border-color: #cbd7e6;
+          background: var(--de-school-c-f1f5fb,#f1f5fb);
+          color: var(--de-school-c-192b43,#192b43);
+          border-color: var(--de-school-c-cbd7e6,#cbd7e6);
         }
 
         .paul-check-one {
           margin-left: auto;
-          background: #192b43;
-          border-color: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
+          border-color: var(--de-school-c-192b43,#192b43);
           color: white;
         }
 
         .paul-check-one:hover:not(:disabled) {
-          background: #263f67;
+          background: var(--de-school-c-263f67,#263f67);
         }
 
         .paul-check-one:disabled {
@@ -1431,11 +1432,11 @@ export default function PaulPage() {
         .paul-title-wrapper.selected {
           border-color: #c09b4e;
           background: #fffbf1;
-          box-shadow: 0 0 0 2px rgba(214, 181, 109, 0.13);
+          box-shadow: 0 0 0 2px var(--de-school-c-d6b56d21,rgba(214, 181, 109, 0.13));
         }
 
         .paul-title-wrapper.used {
-          background: #f2f5f8;
+          background: var(--de-school-c-f2f5f8,#f2f5f8);
           border-color: #e3ded3;
         }
 
@@ -1448,7 +1449,7 @@ export default function PaulPage() {
           text-align: left;
           border: 0;
           background: transparent;
-          color: #34445a;
+          color: var(--de-school-c-34445a,#34445a);
           font-family: inherit;
           font-size: 12px;
           line-height: 1.5;
@@ -1468,20 +1469,20 @@ export default function PaulPage() {
           display: flex;
           justify-content: center;
           align-items: center;
-          background: #edf1f6;
-          color: #52647d;
+          background: var(--de-school-c-edf1f6,#edf1f6);
+          color: var(--de-school-c-52647d,#52647d);
           font-weight: 800;
           font-size: 11px;
         }
 
         .paul-title-wrapper.selected .paul-title-letter {
-          background: #b49760;
-          color: #192b43;
+          background: var(--de-school-c-b49760,#b49760);
+          color: var(--de-school-c-192b43,#192b43);
         }
 
         .paul-title-wrapper.used .paul-title-letter {
-          background: #dfe6ed;
-          color: #778598;
+          background: var(--de-school-c-dfe6ed,#dfe6ed);
+          color: var(--de-school-c-778598,#778598);
         }
 
         .paul-title-text {
@@ -1501,24 +1502,24 @@ export default function PaulPage() {
           width: 100%;
           border: 0;
           border-top: 1px solid #e3ded3;
-          background: rgba(245, 247, 250, 0.7);
+          background: var(--de-school-c-f5f7fab2,rgba(245, 247, 250, 0.7));
           padding: 7px 12px;
-          color: #8290a2;
+          color: var(--de-school-c-8290a2,#8290a2);
           font-family: inherit;
           font-size: 10px;
           cursor: pointer;
         }
 
         .paul-title-info:hover {
-          color: #192b43;
-          background: #f0f4f9;
+          color: var(--de-school-c-192b43,#192b43);
+          background: var(--de-school-c-f0f4f9,#f0f4f9);
         }
 
         .paul-title-detail {
           padding: 11px 13px;
           border-top: 1px solid #e3ded3;
-          background: #fafbfd;
-          color: #52647d;
+          background: var(--de-school-c-fafbfd,#fafbfd);
+          color: var(--de-school-c-52647d,#52647d);
           font-size: 11px;
           line-height: 1.65;
         }
@@ -1526,11 +1527,11 @@ export default function PaulPage() {
         .paul-title-detail > div + div {
           margin-top: 10px;
           padding-top: 9px;
-          border-top: 1px solid #e9edf2;
+          border-top: 1px solid var(--de-school-c-e9edf2,#e9edf2);
         }
 
         .paul-title-detail strong {
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-size: 10px;
         }
 
@@ -1545,9 +1546,9 @@ export default function PaulPage() {
           gap: 7px;
           margin-top: 14px;
           padding: 11px;
-          background: #edf1f6;
+          background: var(--de-school-c-edf1f6,#edf1f6);
           border-radius: 9px;
-          color: #728096;
+          color: var(--de-school-c-728096,#728096);
           font-size: 9px;
           font-weight: 650;
         }
@@ -1561,11 +1562,11 @@ export default function PaulPage() {
         }
 
         .legend-dot.available {
-          background: #b8c4d2;
+          background: var(--de-school-c-b8c4d2,#b8c4d2);
         }
 
         .legend-dot.selected-dot {
-          background: #b49760;
+          background: var(--de-school-c-b49760,#b49760);
         }
 
         .legend-dot.used-dot {
@@ -1578,7 +1579,7 @@ export default function PaulPage() {
           border-radius: 15px;
           padding: 22px;
           margin-top: 27px;
-          box-shadow: 0 3px 10px rgba(23, 43, 77, 0.035);
+          box-shadow: 0 3px 10px var(--de-school-c-172b4d09,rgba(23, 43, 77, 0.035));
         }
 
         .paul-final-info {
@@ -1602,12 +1603,12 @@ export default function PaulPage() {
 
         .paul-final-info strong {
           font-size: 13px;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
         }
 
         .paul-final-info p {
           font-size: 11px;
-          color: #7b8798;
+          color: var(--de-school-c-7b8798,#7b8798);
           margin: 4px 0 0;
         }
 
@@ -1617,7 +1618,7 @@ export default function PaulPage() {
           min-height: 46px;
           border: 0;
           border-radius: 9px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
           display: flex;
           align-items: center;
@@ -1632,12 +1633,12 @@ export default function PaulPage() {
 
         .paul-final-button:hover:not(:disabled),
         .paul-restart-button:hover {
-          background: #263f67;
+          background: var(--de-school-c-263f67,#263f67);
           transform: translateY(-1px);
         }
 
         .paul-final-button:disabled {
-          background: #aeb9c8;
+          background: var(--de-school-c-aeb9c8,#aeb9c8);
           cursor: not-allowed;
         }
 
@@ -1645,7 +1646,7 @@ export default function PaulPage() {
           margin: 10px 0 0;
           text-align: center;
           font-size: 10px;
-          color: #929eae;
+          color: var(--de-school-c-929eae,#929eae);
         }
 
         .paul-results-top {
@@ -1685,13 +1686,13 @@ export default function PaulPage() {
 
         .paul-score-fill {
           height: 100%;
-          background: #b49760;
+          background: var(--de-school-c-b49760,#b49760);
           border-radius: 20px;
           transition: width 0.5s ease;
         }
 
         .paul-result-message {
-          color: #596b82;
+          color: var(--de-school-c-596b82,#596b82);
           font-size: 12px;
           line-height: 1.6;
           margin: 15px 0;
@@ -1724,7 +1725,7 @@ export default function PaulPage() {
         .paul-result-number {
           font-size: 11px;
           font-weight: 800;
-          color: #7d899a;
+          color: var(--de-school-c-7d899a,#7d899a);
           width: 15px;
         }
 
@@ -1746,22 +1747,22 @@ export default function PaulPage() {
 
         .paul-result-answer strong {
           font-size: 11px;
-          color: #263b58;
+          color: var(--de-school-c-263b58,#263b58);
         }
 
         .paul-result-answer span {
           font-size: 10px;
-          color: #748196;
+          color: var(--de-school-c-748196,#748196);
         }
 
         .paul-restart-button {
-          background: #f1f4f8;
-          color: #192b43;
-          border: 1px solid #dfe5ed;
+          background: var(--de-school-c-f1f4f8,#f1f4f8);
+          color: var(--de-school-c-192b43,#192b43);
+          border: 1px solid var(--de-school-c-dfe5ed,#dfe5ed);
         }
 
         .paul-restart-button:hover {
-          background: #e7edf5;
+          background: var(--de-school-c-e7edf5,#e7edf5);
         }
 
         .paul-footer {
@@ -1770,12 +1771,12 @@ export default function PaulPage() {
           align-items: center;
           gap: 8px;
           margin-top: 28px;
-          color: #9aa5b4;
+          color: var(--de-school-c-9aa5b4,#9aa5b4);
           font-size: 10px;
         }
 
         .paul-footer span:first-child {
-          color: #687991;
+          color: var(--de-school-c-687991,#687991);
           font-weight: 800;
         }
 
@@ -1907,10 +1908,10 @@ export default function PaulPage() {
         /* Deutsch Erfolg — Premium exams */
         .paul-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .paul-page, .paul-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
-        .paul-page .paul-hero { background: #192b43; border: 1px solid #314359; border-radius: 12px; box-shadow: none; text-align: start; }
+        .paul-page .paul-hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .paul-page .paul-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }
         [dir="rtl"] .paul-page .paul-hero h1, .paul-page[dir="rtl"] .paul-hero h1 { font-family: 'Tajawal', Arial, sans-serif; }
-        .paul-page a:focus-visible, .paul-page button:focus-visible, .paul-page select:focus-visible { outline: 2px solid #b49760; outline-offset: 3px; }
+        .paul-page a:focus-visible, .paul-page button:focus-visible, .paul-page select:focus-visible { outline: 2px solid var(--de-school-c-b49760,#b49760); outline-offset: 3px; }
         .paul-page .paul-text-card { border-radius: 10px; box-shadow: none; }
         @media (prefers-reduced-motion: reduce) {
           .paul-page *, .paul-page *::before, .paul-page *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }

@@ -1,0 +1,55 @@
+V4.4 installation report
+Optional anchors not applied:
+
+Remaining entitlement references (review these; not all are access controls):
+app/espace-etudiant/layout.tsx:22: is_pro: boolean | null
+app/espace-etudiant/layout.tsx:23: pro_type: string | null
+app/espace-etudiant/layout.tsx:24: pro_until: string | null
+app/espace-etudiant/layout.tsx:198: .select('is_pro, pro_type, pro_until')
+app/espace-etudiant/layout.tsx:216: const abonnementActif = profile?.is_pro === true &&
+app/espace-etudiant/layout.tsx:217: !!profile.pro_until && new Date(profile.pro_until).getTime() > Date.now()
+app/espace-etudiant/layout.tsx:219: setSubscriptionStatus(!profile ? 'unknown' : !abonnementActif ? 'free' : profile.pro_type === 'paid' ? 'paid' : profile.pro_type === 'trial' ? 'trial' : 'unknown')
+app/espace-etudiant/page.tsx:37: const {data:p}=await supabase.from('profiles').select('full_name,level,pro_until').eq('id',user.id).maybeSingle(); if(!active)return
+app/espace-etudiant/page.tsx:38: setProExpiry(p ? (p.pro_until ?? null) : undefined)
+app/espace-etudiant/pro/page.tsx:34: is_pro: boolean | null
+app/espace-etudiant/pro/page.tsx:35: pro_type: string | null
+app/espace-etudiant/pro/page.tsx:37: pro_until: string | null
+app/espace-etudiant/pro/page.tsx:487: 'full_name, is_pro, pro_type, pro_started_at, pro_until'
+app/espace-etudiant/pro/page.tsx:524: const isProActive =
+app/espace-etudiant/pro/page.tsx:525: profile?.is_pro === true &&
+app/espace-etudiant/pro/page.tsx:526: !!profile?.pro_until &&
+app/espace-etudiant/pro/page.tsx:527: new Date(profile.pro_until).getTime() > Date.now()
+app/espace-etudiant/pro/page.tsx:530: profile?.is_pro === true &&
+app/espace-etudiant/pro/page.tsx:531: !!profile?.pro_until &&
+app/espace-etudiant/pro/page.tsx:532: new Date(profile.pro_until).getTime() <= Date.now()
+app/espace-etudiant/pro/page.tsx:535: isProActive && profile?.pro_until
+app/espace-etudiant/pro/page.tsx:539: (new Date(profile.pro_until).getTime() - Date.now()) /
+app/espace-etudiant/pro/page.tsx:625: {isProActive ? (
+app/espace-etudiant/pro/page.tsx:638: {isProActive
+app/espace-etudiant/pro/page.tsx:646: {isProActive && profile?.pro_until
+app/espace-etudiant/pro/page.tsx:647: ? `${t.validUntil} ${formatDate(profile.pro_until)}.`
+app/espace-etudiant/pro/page.tsx:654: {isProActive && (
+app/espace-etudiant/pro/page.tsx:833: {isProActive && (
+app/espace-etudiant/pro/page.tsx:845: {profile?.pro_until
+app/espace-etudiant/pro/page.tsx:846: ? formatDate(profile.pro_until)
+app/espace-etudiant/examens/b1/lesen/page.tsx:105: .select('role, is_pro, pro_until')
+app/espace-etudiant/examens/b1/lesen/page.tsx:119: const isProActive =
+app/espace-etudiant/examens/b1/lesen/page.tsx:120: profil.is_pro === true &&
+app/espace-etudiant/examens/b1/lesen/page.tsx:121: !!profil.pro_until &&
+app/espace-etudiant/examens/b1/lesen/page.tsx:122: new Date(profil.pro_until).getTime() > Date.now()
+app/espace-etudiant/examens/b1/lesen/page.tsx:125: setHasFullAccess(isAdmin || isProActive)
+components/student/TrialWelcome.tsx:34: const { data: p, error: pe } = await supabase.from('profiles').select('role,is_pro,pro_type,pro_until,trial_used,created_at').eq('id', user.id).maybeSingle()
+components/student/TrialWelcome.tsx:35: if (!active || dismissed.current || pe || !p || p.role !== 'student' || p.is_pro !== true || p.pro_type !== 'trial' || p.trial_used !== true || !p.pro_until) return
+components/student/TrialWelcome.tsx:37: const end = Date.parse(p.pro_until)
+components/student/TrialWelcome.tsx:41: setOffer({ id: user.id, until: p.pro_until })
+components/student/StudentGlobalHeader.tsx:46: const { data, error } = await supabase.from('profiles').select('full_name, level, is_pro, pro_type, pro_until').eq('id',user.id).maybeSingle()
+components/student/StudentGlobalHeader.tsx:50: setProfile({name: data?.full_name || user.user_metadata?.full_name || user.email?.split('@')[0] || '', level: ['A1','A2','B1','B2'].includes(level) ? level : '', paid: !error && data?.is_pro === true && data?.pro_type === 'paid' && !!data.pro_until &
+app/api/grammar/submit/route.ts:64: .select('role, is_pro, pro_until')
+app/api/grammar/submit/route.ts:79: const isPro = profile.role === 'admin' || profile.is_pro === true &&
+app/api/grammar/submit/route.ts:80: typeof profile.pro_until === 'string' &&
+app/api/grammar/submit/route.ts:81: Date.parse(profile.pro_until) > Date.now()
+app/api/grammar/content/route.ts:21: const {data:profile,error:profileError} = await db.from('profiles').select('role,is_pro,pro_until').eq('id',auth.user.id).maybeSingle()
+app/api/grammar/content/route.ts:30: const pro = profile.role === 'admin' || profile.is_pro === true && Date.parse(profile.pro_until || '') > Date.now()
+middleware.ts:93: .select("role, is_pro, pro_until, full_name, telephone, pays, ville, level")
+middleware.ts:204: const isProActive = campusAccess.effective_pro === true;
+middleware.ts:206: if (!isProActive) {

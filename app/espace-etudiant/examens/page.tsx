@@ -418,7 +418,7 @@ export default function ExamensPage() {
         .exams-page {
           min-height: 100vh;
           background: #f7f5f0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, sans-serif;
         }
 
@@ -450,7 +450,7 @@ export default function ExamensPage() {
         }
 
         .exams-page .header-small {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           font-size: 10px;
           font-weight: 700;
           letter-spacing: 1.5px;
@@ -460,7 +460,7 @@ export default function ExamensPage() {
         .exams-page .student-header .header-title h2 {
           font-size: 19px;
           margin: 0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-weight: 700;
         }
 
@@ -475,7 +475,7 @@ export default function ExamensPage() {
           height: 41px;
           border-radius: 50%;
           background: #f1ece2;
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -489,7 +489,7 @@ export default function ExamensPage() {
         }
 
         .exams-page .profile-infos strong {
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-size: 13px;
           font-weight: 700;
         }
@@ -519,9 +519,9 @@ export default function ExamensPage() {
           justify-content: space-between;
           align-items: center;
           border-radius: 17px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
-          box-shadow: 0 12px 28px rgba(23,43,77,.12);
+          box-shadow: 0 12px 28px var(--de-school-c-172b4d1f,rgba(23,43,77,.12));
         }
 
         .hero-content {
@@ -534,7 +534,7 @@ export default function ExamensPage() {
           display: inline-flex;
           align-items: center;
           gap: 8px;
-          color: #e3cb96;
+          color: var(--de-school-c-e3cb96,#e3cb96);
           font-size: 10px;
           font-weight: 700;
           letter-spacing: 1.5px;
@@ -549,7 +549,7 @@ export default function ExamensPage() {
         }
 
         .exams-hero p {
-          color: #D2DCE9;
+          color: var(--de-school-c-d2dce9,#D2DCE9);
           font-size: 13px;
           line-height: 1.75;
           max-width: 570px;
@@ -568,7 +568,7 @@ export default function ExamensPage() {
           display: inline-flex;
           align-items: center;
           gap: 7px;
-          color: #e3cb96;
+          color: var(--de-school-c-e3cb96,#e3cb96);
           font-size: 10px;
           font-weight: 700;
         }
@@ -581,7 +581,7 @@ export default function ExamensPage() {
           align-items: center;
           justify-content: center;
           position: relative;
-          color: #e3cb96;
+          color: var(--de-school-c-e3cb96,#e3cb96);
           opacity: .9;
         }
 
@@ -593,7 +593,7 @@ export default function ExamensPage() {
 
         .hero-decoration-circle {
           position: absolute;
-          border: 1px solid rgba(230,199,127,.2);
+          border: 1px solid var(--de-school-c-e6c77f33,rgba(230,199,127,.2));
           border-radius: 50%;
         }
 
@@ -613,7 +613,7 @@ export default function ExamensPage() {
           font-size: 8px;
           font-weight: 700;
           letter-spacing: 3px;
-          color: #e3cb96;
+          color: var(--de-school-c-e3cb96,#e3cb96);
         }
 
         /* SECTIONS */
@@ -632,7 +632,7 @@ export default function ExamensPage() {
         }
 
         .eyebrow {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           font-size: 10px;
           letter-spacing: 1.5px;
           font-weight: 700;
@@ -642,7 +642,7 @@ export default function ExamensPage() {
         .section-heading h2 {
           font-size: 21px;
           margin: 7px 0 0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-weight: 700;
           letter-spacing: -.3px;
         }
@@ -682,7 +682,7 @@ export default function ExamensPage() {
 
         .mode-card:hover {
           transform: translateY(-3px);
-          box-shadow: 0 10px 24px rgba(23,43,77,.07);
+          box-shadow: 0 10px 24px var(--de-school-c-172b4d12,rgba(23,43,77,.07));
           border-color: #D8C18D;
         }
 
@@ -698,13 +698,13 @@ export default function ExamensPage() {
           height: 43px;
           border-radius: 11px;
           background: #f1ece2;
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           display: grid;
           place-items: center;
         }
 
         .mode-index {
-          color: #D5DAE2;
+          color: var(--de-school-c-d5dae2,#D5DAE2);
           font-size: 11px;
           font-weight: 700;
           letter-spacing: 1px;
@@ -714,20 +714,20 @@ export default function ExamensPage() {
           font-size: 9px;
           letter-spacing: 1.3px;
           font-weight: 700;
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           text-transform: uppercase;
         }
 
         .mode-card h3 {
           font-size: 17px;
           margin: 8px 0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
         }
 
         .mode-card p {
           font-size: 11px;
           line-height: 1.7;
-          color: #7B8798;
+          color: var(--de-school-c-7b8798,#7B8798);
           margin: 0 0 18px;
         }
 
@@ -739,17 +739,17 @@ export default function ExamensPage() {
           margin-top: auto;
           font-size: 11px;
           font-weight: 700;
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
         }
 
         .mode-simulation {
-          background: #192b43;
-          border-color: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
+          border-color: var(--de-school-c-192b43,#192b43);
         }
 
         .mode-simulation .mode-icon {
-          background: rgba(230,199,127,.15);
-          color: #e3cb96;
+          background: var(--de-school-c-e6c77f26,rgba(230,199,127,.15));
+          color: var(--de-school-c-e3cb96,#e3cb96);
         }
 
         .mode-simulation .mode-index {
@@ -758,7 +758,7 @@ export default function ExamensPage() {
 
         .mode-simulation .mode-tag,
         .mode-simulation .mode-action {
-          color: #e3cb96;
+          color: var(--de-school-c-e3cb96,#e3cb96);
         }
 
         .mode-simulation h3 {
@@ -766,7 +766,7 @@ export default function ExamensPage() {
         }
 
         .mode-simulation p {
-          color: #D2DCE9;
+          color: var(--de-school-c-d2dce9,#D2DCE9);
         }
 
         /* NIVEAUX */
@@ -788,12 +788,12 @@ export default function ExamensPage() {
         }
 
         .level-card:hover {
-          box-shadow: 0 9px 25px rgba(23,43,77,.06);
+          box-shadow: 0 9px 25px var(--de-school-c-172b4d0f,rgba(23,43,77,.06));
         }
 
         .level-card.level-current {
           border-color: #D8C18D;
-          box-shadow: 0 5px 18px rgba(214,181,109,.09);
+          box-shadow: 0 5px 18px var(--de-school-c-d6b56d17,rgba(214,181,109,.09));
         }
 
         .level-card-header {
@@ -804,7 +804,7 @@ export default function ExamensPage() {
         }
 
         .level-label {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           font-size: 9px;
           font-weight: 700;
           letter-spacing: 1.5px;
@@ -813,7 +813,7 @@ export default function ExamensPage() {
         .level-card h3 {
           font-size: 22px;
           margin: 8px 0 0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
         }
 
         .level-number {
@@ -824,7 +824,7 @@ export default function ExamensPage() {
         }
 
         .level-description {
-          color: #8490A0;
+          color: var(--de-school-c-8490a0,#8490A0);
           font-size: 11px;
           line-height: 1.6;
           margin: 11px 0;
@@ -868,7 +868,7 @@ export default function ExamensPage() {
         }
 
         .competence-count {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           background: #f1ece2;
           padding: 5px 8px;
           border-radius: 5px;
@@ -893,9 +893,9 @@ export default function ExamensPage() {
           min-width: 0;
           min-height: 66px;
           background: #f7f5f0;
-          border: 1px solid #F0F2F5;
+          border: 1px solid var(--de-school-c-f0f2f5,#F0F2F5);
           border-radius: 9px;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           text-decoration: none;
           transition: all .2s ease;
         }
@@ -904,11 +904,11 @@ export default function ExamensPage() {
           transform: translateY(-2px);
           background: white;
           border-color: #D8C18D;
-          box-shadow: 0 5px 13px rgba(23,43,77,.05);
+          box-shadow: 0 5px 13px var(--de-school-c-172b4d0d,rgba(23,43,77,.05));
         }
 
         .skill-number {
-          color: #B9C1CC;
+          color: var(--de-school-c-b9c1cc,#B9C1CC);
           font-size: 9px;
           font-weight: 700;
           flex-shrink: 0;
@@ -924,12 +924,12 @@ export default function ExamensPage() {
         }
 
         .skill-blue .skill-icon {
-          background: #EAF1FC;
-          color: #4777BD;
+          background: var(--de-school-c-eaf1fc,#EAF1FC);
+          color: var(--de-school-c-4777bd,#4777BD);
         }
 
         .skill-purple .skill-icon {
-          background: #F0ECFC;
+          background: var(--de-school-c-f0ecfc,#F0ECFC);
           color: #8066B9;
         }
 
@@ -945,7 +945,7 @@ export default function ExamensPage() {
 
         .skill-gold .skill-icon {
           background: #F8F0DE;
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
         }
 
         .skill-text {
@@ -957,7 +957,7 @@ export default function ExamensPage() {
         }
 
         .skill-text strong {
-          color: #263A57;
+          color: var(--de-school-c-263a57,#263A57);
           font-size: 11px;
           line-height: 1.3;
           overflow-wrap: anywhere;
@@ -992,7 +992,7 @@ export default function ExamensPage() {
           align-items: center;
           gap: 10px;
           padding: 13px 15px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
           text-decoration: none;
           border-radius: 8px;
@@ -1002,8 +1002,8 @@ export default function ExamensPage() {
         }
 
         .level-link:hover {
-          background: #29466E;
-          box-shadow: 0 5px 12px rgba(23,43,77,.12);
+          background: var(--de-school-c-29466e,#29466E);
+          box-shadow: 0 5px 12px var(--de-school-c-172b4d1f,rgba(23,43,77,.12));
         }
 
         /* FOOTER */
@@ -1254,10 +1254,10 @@ export default function ExamensPage() {
         /* Deutsch Erfolg — Premium exams */
         .exams-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .exams-page, .exams-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
-        .exams-page .exams-hero { background: #192b43; border: 1px solid #314359; border-radius: 12px; box-shadow: none; text-align: start; }
+        .exams-page .exams-hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .exams-page .exams-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }
         [dir="rtl"] .exams-page .exams-hero h1, .exams-page[dir="rtl"] .exams-hero h1 { font-family: 'Tajawal', Arial, sans-serif; }
-        .exams-page a:focus-visible, .exams-page button:focus-visible, .exams-page select:focus-visible { outline: 2px solid #b49760; outline-offset: 3px; }
+        .exams-page a:focus-visible, .exams-page button:focus-visible, .exams-page select:focus-visible { outline: 2px solid var(--de-school-c-b49760,#b49760); outline-offset: 3px; }
         .exams-page .mode-card,
         .exams-page .level-card { border-radius: 10px; box-shadow: none; }
         .exams-page .section-heading h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
@@ -1265,7 +1265,7 @@ export default function ExamensPage() {
         .exams-page .hero-decoration-circle { display: none; }
         .exams-page .hero-decoration > svg { opacity: .65; }
         .exams-page .hero-decoration-label { opacity: .65; }
-        .exams-page .mode-card:hover, .exams-page .level-card:hover { transform: none; box-shadow: 0 4px 14px rgba(25,43,67,.06); }
+        .exams-page .mode-card:hover, .exams-page .level-card:hover { transform: none; box-shadow: 0 4px 14px var(--de-school-c-192b430f,rgba(25,43,67,.06)); }
         @media (prefers-reduced-motion: reduce) {
           .exams-page *, .exams-page *::before, .exams-page *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
         }

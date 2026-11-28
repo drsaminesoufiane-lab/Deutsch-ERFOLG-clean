@@ -1,5 +1,6 @@
 
 'use client'
+import SectionBrand from '@/components/SectionBrand'
 import AdminLoader from './AdminLoader'
 
 import { useCallback, useEffect, useState } from 'react'
@@ -176,12 +177,13 @@ export default function AdministrationPage() {
     setChargement(true)
     setErreur('')
 
+    const campusProfessionals=await supabase.rpc('campus_v4_professional_ids')
+    if(campusProfessionals.error){setErreur(campusProfessionals.error.message);setChargement(false);return}
+    const campusIds:string[]=campusProfessionals.data||[]
+    const studentQuery=supabase.from('profiles').select('id',{count:'exact',head:true}).eq('role','student')
     const [etudiants, paiements] =
       await Promise.all([
-        supabase
-          .from('profiles')
-          .select('id', { count: 'exact', head: true })
-          .eq('role', 'student'),
+        campusIds.length?studentQuery.not('id','in','('+campusIds.join(',')+')'):studentQuery,
 
         supabase
           .from('pro_payments')
@@ -259,9 +261,12 @@ export default function AdministrationPage() {
       )
     }
 
+    const campusProfessionals=await supabase.rpc('campus_v4_professional_ids')
+    if(campusProfessionals.error){setErreurPresence(campusProfessionals.error.message);return}
+    const campusIds=new Set<string>(campusProfessionals.data||[])
     const liste: EtudiantPresence[] = (
       profils.data ?? []
-    ).map((profil) => ({
+    ).filter(p=>!campusIds.has(p.id)).map((profil) => ({
       id: profil.id,
       full_name: profil.full_name,
       email: profil.email,
@@ -358,14 +363,7 @@ export default function AdministrationPage() {
   return (
     <main className="admin-layout dashboard-page">
       <aside className="admin-sidebar">
-        <Link href="/" className="admin-brand">
-          <span className="brand-mark">
-            <GraduationCap size={22} />
-          </span>
-          <span>
-            Deutsch <b>Erfolg</b>
-          </span>
-        </Link>
+        <div className="admin-brand"><SectionBrand area="admin"/></div>
 
         <div className="admin-sidebar-label">MENU PRINCIPAL</div>
 
@@ -449,12 +447,7 @@ export default function AdministrationPage() {
 
       <section className="admin-main">
         <header className="admin-topbar">
-          <div className="admin-mobile-brand">
-            <span className="brand-mark">
-              <GraduationCap size={21} />
-            </span>
-            Deutsch <b>Erfolg</b>
-          </div>
+          <div className="admin-mobile-brand"><SectionBrand area="admin" compact/></div>
 
           <div className="admin-search topbar-search">
             <Search size={17} />

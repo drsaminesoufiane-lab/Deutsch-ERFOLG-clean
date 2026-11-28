@@ -428,7 +428,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
         .exercise-page {
           min-height: 100vh;
           background: #f7f5f0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           padding: 28px 22px 60px;
           font-family: Arial, Helvetica, sans-serif;
         }
@@ -442,7 +442,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           display: inline-flex;
           align-items: center;
           gap: 8px;
-          color: #64748b;
+          color: var(--de-school-c-64748b,#64748b);
           text-decoration: none;
           font-size: 14px;
           font-weight: 600;
@@ -452,7 +452,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
         .back-link:hover { color: #bd913e; }
 
         .hero {
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
           border-radius: 18px;
           padding: 28px 32px;
@@ -461,11 +461,11 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           align-items: center;
           gap: 20px;
           margin-bottom: 22px;
-          box-shadow: 0 10px 28px rgba(20,36,62,.12);
+          box-shadow: 0 10px 28px var(--de-school-c-14243e1f,rgba(20,36,62,.12));
         }
 
         .hero-kicker {
-          color: #e3cb96;
+          color: var(--de-school-c-e3cb96,#e3cb96);
           font-size: 11px;
           font-weight: 800;
           letter-spacing: 1.5px;
@@ -481,7 +481,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
 
         .hero p {
           margin: 0;
-          color: #d3ddec;
+          color: var(--de-school-c-d3ddec,#d3ddec);
           font-size: 13px;
         }
 
@@ -499,7 +499,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           border-radius: 7px;
           padding: 9px 12px;
           background: transparent;
-          color: #e4eaf3;
+          color: var(--de-school-c-e4eaf3,#e4eaf3);
           cursor: pointer;
           font-size: 12px;
           font-weight: 700;
@@ -507,7 +507,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
 
         .language-switch button.active {
           background: #e6c17a;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
         }
 
         .instruction {
@@ -516,7 +516,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           border-radius: 12px;
           padding: 17px 20px;
           margin-bottom: 20px;
-          color: #526178;
+          color: var(--de-school-c-526178,#526178);
           font-size: 14px;
           line-height: 1.7;
         }
@@ -533,7 +533,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           border: 1px solid #e3ded3;
           border-radius: 15px;
           padding: 22px;
-          box-shadow: 0 4px 16px rgba(20,36,62,.035);
+          box-shadow: 0 4px 16px var(--de-school-c-14243e09,rgba(20,36,62,.035));
           min-width: 0;
         }
 
@@ -549,7 +549,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           font-size: 16px;
           margin: 0;
           font-weight: 800;
-          color: #1c2b43;
+          color: var(--de-school-c-1c2b43,#1c2b43);
         }
 
         .panel-tag {
@@ -563,7 +563,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
         }
 
         .letter-text {
-          color: #35445a;
+          color: var(--de-school-c-35445a,#35445a);
           font-size: 14px;
           line-height: 2.2;
           white-space: normal;
@@ -608,9 +608,9 @@ export default function AlexUndCoraSprachbausteineTeil2() {
         }
 
         .blank.filled {
-          color: #1d5d9c;
-          border-color: #4d91ce;
-          background: #f3f8fd;
+          color: var(--de-school-c-1d5d9c,#1d5d9c);
+          border-color: var(--de-school-c-4d91ce,#4d91ce);
+          background: var(--de-school-c-f3f8fd,#f3f8fd);
         }
 
         .blank.right {
@@ -635,7 +635,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           height: 19px;
           border-radius: 5px;
           background: #e3ded3;
-          color: #607087;
+          color: var(--de-school-c-607087,#607087);
           font-size: 10px;
           flex-shrink: 0;
         }
@@ -648,8 +648,8 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           justify-content: space-between;
           align-items: center;
           border: 1px solid #e3ded3;
-          background: #fafbfd;
-          color: #43536b;
+          background: var(--de-school-c-fafbfd,#fafbfd);
+          color: var(--de-school-c-43536b,#43536b);
           border-radius: 9px;
           padding: 12px 14px;
           margin-top: 20px;
@@ -663,9 +663,9 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           padding: 20px;
           background: #f7f5f0;
           border-radius: 10px;
-          border-left: 3px solid #b49760;
+          border-left: 3px solid var(--de-school-c-b49760,#b49760);
           white-space: pre-line;
-          color: #56647a;
+          color: var(--de-school-c-56647a,#56647a);
           line-height: 1.9;
           font-size: 13px;
         }
@@ -673,7 +673,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
         .translation-content p { margin: 0; }
 
         .word-instruction {
-          color: #748197;
+          color: var(--de-school-c-748197,#748197);
           font-size: 12px;
           line-height: 1.7;
           margin: -5px 0 16px;
@@ -709,7 +709,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           border: 1px solid #e3ded3;
           border-radius: 9px;
           background: white;
-          color: #43536b;
+          color: var(--de-school-c-43536b,#43536b);
           font-size: 13px;
           font-weight: 700;
           text-align: left;
@@ -730,22 +730,22 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           height: 25px;
           flex-shrink: 0;
           border-radius: 7px;
-          background: #edf2f8;
-          color: #304765;
+          background: var(--de-school-c-edf2f8,#edf2f8);
+          color: var(--de-school-c-304765,#304765);
           font-size: 11px;
           font-weight: 900;
         }
 
         .word-option.used {
-          background: #f0f2f5;
-          color: #a0a8b5;
-          border-color: #e5e8ed;
+          background: var(--de-school-c-f0f2f5,#f0f2f5);
+          color: var(--de-school-c-a0a8b5,#a0a8b5);
+          border-color: var(--de-school-c-e5e8ed,#e5e8ed);
           cursor: not-allowed;
         }
 
         .word-option.used .word-letter {
-          background: #dfe4eb;
-          color: #7c8797;
+          background: var(--de-school-c-dfe4eb,#dfe4eb);
+          color: var(--de-school-c-7c8797,#7c8797);
         }
 
         .word-option:disabled { opacity: 1; }
@@ -764,7 +764,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           margin-top: 17px;
           padding-top: 14px;
           border-top: 1px solid #e3ded3;
-          color: #7b8798;
+          color: var(--de-school-c-7b8798,#7b8798);
           font-size: 11px;
         }
 
@@ -773,7 +773,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
         .progress-label {
           display: flex;
           justify-content: space-between;
-          color: #718096;
+          color: var(--de-school-c-718096,#718096);
           font-size: 11px;
           margin-bottom: 7px;
         }
@@ -797,7 +797,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           border: 0;
           border-radius: 9px;
           padding: 14px;
-          background: #1d3453;
+          background: var(--de-school-c-1d3453,#1d3453);
           color: white;
           font-size: 13px;
           font-weight: 800;
@@ -810,7 +810,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           transition: .15s;
         }
 
-        .primary-button:hover:not(:disabled) { background: #29496f; }
+        .primary-button:hover:not(:disabled) { background: var(--de-school-c-29496f,#29496f); }
         .primary-button:disabled { opacity: .45; cursor: not-allowed; }
 
         .result-panel {
@@ -825,7 +825,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
         .result-panel h3 {
           margin: 8px 0;
           font-size: 18px;
-          color: #293951;
+          color: var(--de-school-c-293951,#293951);
         }
 
         .result-score {
@@ -836,7 +836,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
         }
 
         .result-panel p {
-          color: #6a7587;
+          color: var(--de-school-c-6a7587,#6a7587);
           font-size: 12px;
           margin: 5px 0;
         }
@@ -857,7 +857,7 @@ export default function AlexUndCoraSprachbausteineTeil2() {
         }
 
         .section-label {
-          color: #8b98aa;
+          color: var(--de-school-c-8b98aa,#8b98aa);
           font-size: 10px;
           font-weight: 800;
           letter-spacing: 1px;
@@ -879,14 +879,14 @@ export default function AlexUndCoraSprachbausteineTeil2() {
           gap: 10px;
           font-size: 12px;
           font-weight: 800;
-          color: #30415a;
+          color: var(--de-school-c-30415a,#30415a);
         }
 
         .explanation-result {
           margin-top: 8px;
           font-size: 11px;
           line-height: 1.7;
-          color: #64748b;
+          color: var(--de-school-c-64748b,#64748b);
         }
 
         .explanation-result.good { color: #16804b; }
@@ -907,11 +907,11 @@ export default function AlexUndCoraSprachbausteineTeil2() {
 
         .explanation-box {
           background: #f7f5f0;
-          border-left: 3px solid #b49760;
+          border-left: 3px solid var(--de-school-c-b49760,#b49760);
           padding: 11px 13px;
           border-radius: 5px;
           margin-top: 9px;
-          color: #536177;
+          color: var(--de-school-c-536177,#536177);
           font-size: 12px;
           line-height: 1.8;
         }
@@ -943,10 +943,10 @@ export default function AlexUndCoraSprachbausteineTeil2() {
         /* Deutsch Erfolg — Premium exams */
         .exercise-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .exercise-page, .exercise-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
-        .exercise-page .hero { background: #192b43; border: 1px solid #314359; border-radius: 12px; box-shadow: none; text-align: start; }
+        .exercise-page .hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .exercise-page .hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }
         [dir="rtl"] .exercise-page .hero h1, .exercise-page[dir="rtl"] .hero h1 { font-family: 'Tajawal', Arial, sans-serif; }
-        .exercise-page a:focus-visible, .exercise-page button:focus-visible, .exercise-page select:focus-visible { outline: 2px solid #b49760; outline-offset: 3px; }
+        .exercise-page a:focus-visible, .exercise-page button:focus-visible, .exercise-page select:focus-visible { outline: 2px solid var(--de-school-c-b49760,#b49760); outline-offset: 3px; }
         .exercise-page .panel { border-radius: 10px; box-shadow: none; }
         @media (prefers-reduced-motion: reduce) {
           .exercise-page *, .exercise-page *::before, .exercise-page *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }

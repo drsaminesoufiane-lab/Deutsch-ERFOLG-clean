@@ -1,0 +1,35 @@
+/* Official mark: no tile, no white backing, no forced background. */
+.de-adaptive-logo {
+  --de-logo-ink: var(--cp-primary,var(--admin-ink,var(--de-navy,#172B4D)));
+  --de-logo-gold: var(--cp-accent,var(--admin-gold,var(--de-gold,#D6B56D)));
+  display:inline-block;position:relative;flex:none;vertical-align:middle;
+  background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important;
+}
+.de-adaptive-logo-original{display:block;width:100%!important;height:100%!important;object-fit:contain;background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important;}
+.de-adaptive-logo-layer{position:absolute;inset:0;display:none;pointer-events:none;background:transparent;}
+@supports ((mask-image:url('/de-logo-ink.png')) or (-webkit-mask-image:url('/de-logo-ink.png'))) {
+ .de-adaptive-logo-original{visibility:hidden;}
+ .de-adaptive-logo-layer{display:block;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;-webkit-mask-size:contain;mask-size:contain;}
+ .de-adaptive-logo-ink{background:var(--de-logo-ink);-webkit-mask-image:url('/de-logo-ink.png');mask-image:url('/de-logo-ink.png');}
+ .de-adaptive-logo-gold{background:var(--de-logo-gold);-webkit-mask-image:url('/de-logo-gold.png');mask-image:url('/de-logo-gold.png');}
+ .de-adaptive-logo-detail{background:url('/de-logo-detail.webp') center/contain no-repeat;}
+}
+/* Dark brand surfaces: use a light tint of the current primary for legibility. */
+:is(.cp-side,.cp-auth-brand,.cp-hero,.de-admin-sidebar-v2,.admin-sidebar,.de-admin-sidebar-heading) .de-adaptive-logo{
+ --de-logo-ink:color-mix(in srgb,var(--cp-primary,var(--admin-ink,var(--de-navy,#172B4D))) 17%,white);
+}
+/* Clear the legacy white tiles only for wrappers containing the official mark. */
+:is(.brand-mark,.brand-logo,.brand-icon,.logo-mark,.logo-icon,.de-bl-icon,.cp-brand-icon):has(> .de-adaptive-logo){background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;}
+.cv46-root .cp-side-brand .de-adaptive-logo{width:70px!important;height:70px!important;}
+@media(max-width:820px){.cv46-root .cp-side-brand .de-adaptive-logo{width:42px!important;height:42px!important;}}
+
+/* Campus V4.8.1 */
+/* Keep original brand colours and a clean white backing in the student and main admin routes. */
+.de-adaptive-logo.de-adaptive-logo--white {
+  box-sizing:border-box; background:#fff!important; border-radius:8px!important;
+  padding:4px!important; box-shadow:none!important; overflow:hidden;
+}
+.de-adaptive-logo.de-adaptive-logo--white .de-adaptive-logo-original {
+  visibility:visible!important; display:block!important; object-fit:contain;
+}
+.de-adaptive-logo.de-adaptive-logo--white .de-adaptive-logo-layer {display:none!important;}

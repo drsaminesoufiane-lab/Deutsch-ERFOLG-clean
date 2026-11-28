@@ -53,12 +53,12 @@ export default function StudentXP() {
       <span className="de-league-xp-info"><small>{t.title}</small><strong>{value.xp.toLocaleString(language)} <span>XP</span></strong></span>
       <ChevronRight size={16} className="de-league-xp-arrow" aria-hidden="true"/>
       <style jsx global>{`
-        .de-personal-xp { display:flex; align-items:center; gap:10px; flex-shrink:0; padding:10px 11px; margin:0 0 18px; border:1px solid rgba(227,203,150,.35); border-radius:8px; text-decoration:none; background:rgba(227,203,150,.07); color:#e3cb96; }
-        .de-personal-xp:hover { background:rgba(227,203,150,.13); }
-        .de-league-xp-icon { display:grid; place-items:center; width:34px; height:34px; border-radius:8px; background:rgba(227,203,150,.13); flex-shrink:0; }
+        .de-personal-xp { display:flex; align-items:center; gap:10px; flex-shrink:0; padding:10px 11px; margin:0 0 18px; border:1px solid var(--de-school-c-e3cb9659,rgba(227,203,150,.35)); border-radius:8px; text-decoration:none; background:var(--de-school-c-e3cb9612,rgba(227,203,150,.07)); color:var(--de-school-c-e3cb96,#e3cb96); }
+        .de-personal-xp:hover { background:var(--de-school-c-e3cb9621,rgba(227,203,150,.13)); }
+        .de-league-xp-icon { display:grid; place-items:center; width:34px; height:34px; border-radius:8px; background:var(--de-school-c-e3cb9621,rgba(227,203,150,.13)); flex-shrink:0; }
         .de-league-xp-info { display:flex; flex-direction:column; gap:3px; min-width:0; flex:1; }
-        .de-league-xp-info small { color:#c3ceda; font-size:10px; line-height:1.3; }
-        .de-league-xp-info strong { color:#e3cb96; font-size:17px; font-weight:700; line-height:1.3; font-variant-numeric:tabular-nums; }
+        .de-league-xp-info small { color:var(--de-school-c-c3ceda,#c3ceda); font-size:10px; line-height:1.3; }
+        .de-league-xp-info strong { color:var(--de-school-c-e3cb96,#e3cb96); font-size:17px; font-weight:700; line-height:1.3; font-variant-numeric:tabular-nums; }
         .de-league-xp-info strong span { font-size:11px; }
         .de-personal-xp .de-league-xp-arrow { flex-shrink:0; }
         [dir="rtl"] .de-personal-xp .de-league-xp-arrow { transform:rotate(180deg); }

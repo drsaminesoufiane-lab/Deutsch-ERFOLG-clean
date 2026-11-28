@@ -1,6 +1,10 @@
 
 'use client'
 
+import {CampusStudentTheme} from '@/components/student/CampusBrand'
+import './campus-theme.css'
+
+import CampusStudentInvitations from '@/components/student/CampusStudentInvitations'
 import TrialWelcome from '@/components/student/TrialWelcome'
 
 import ExerciseCelebration from '@/components/student/ExerciseCelebration'
@@ -29,6 +33,7 @@ export default function StudentLayout({
   const pathname = usePathname()
 
   const [subscriptionStatus, setSubscriptionStatus] = useState<SubscriptionStatus>('unknown')
+  const [campusAffiliated,setCampusAffiliated]=useState<boolean|null>(null)
   const [isAdmin, setIsAdmin] = useState(false)
 
   // SUIVI AUTOMATIQUE DE LA PRÉSENCE DE L'ÉTUDIANT
@@ -201,6 +206,12 @@ export default function StudentLayout({
         }
 
         const profile = data as ProProfile | null
+        const {data:campusAccess,error:campusError}=await supabase.rpc('campus_v4_access')
+        if(!actif||version!==abonnementVersion)return
+        if(campusError||!campusAccess){setSubscriptionStatus('unknown');setCampusAffiliated(null);return}
+        if(campusAccess.professional===true){router.replace('/campus');return}
+        setCampusAffiliated(campusAccess.affiliated===true)
+        if(campusAccess.campus_pro===true){setSubscriptionStatus('paid');return}
 
         const abonnementActif = profile?.is_pro === true &&
           !!profile.pro_until && new Date(profile.pro_until).getTime() > Date.now()
@@ -214,6 +225,8 @@ export default function StudentLayout({
     }
 
     void verifierAbonnement()
+    const campusChanged=()=>{void verifierAbonnement()}
+    window.addEventListener('de-campus-invitations-changed',campusChanged)
     const { data: { subscription } } = supabase.auth.onAuthStateChange((event) => {
       if (event === 'SIGNED_OUT' || event === 'SIGNED_IN' || event === 'USER_UPDATED') {
         ++abonnementVersion
@@ -229,6 +242,7 @@ export default function StudentLayout({
     return () => {
       actif = false
       window.clearInterval(interval)
+      window.removeEventListener('de-campus-invitations-changed',campusChanged)
       subscription.unsubscribe()
     }
   }, [pathname])
@@ -441,20 +455,22 @@ export default function StudentLayout({
 
   return (
     <>
-      <div className="student-global-layout">
+      <CampusStudentTheme>
         <StudentSidebar isAdmin={isAdmin} />
 
         <SubscriptionContext.Provider value={subscriptionStatus}>
-          <div className={`student-global-content ${!isProPage && !isAdmin && (subscriptionStatus === 'trial' || subscriptionStatus === 'free') ? 'de-has-offer' : ''}`}><StudentGlobalHeader />
+          <div className={`student-global-content ${campusAffiliated!==false?'v44-hide-expiry':''} ${!isProPage && !isAdmin && (subscriptionStatus === 'trial' || subscriptionStatus === 'free') ? 'de-has-offer' : ''}`}><StudentGlobalHeader />
+          {pathname === '/espace-etudiant' && <><CampusStudentInvitations /></>}
           <ExerciseCelebration />
           <TrialWelcome />
           {children}</div>
           <FloatingPageTools showOffer={/* DE_ADMIN_LEARNING_V1 */ !isProPage && !isAdmin} />
         </SubscriptionContext.Provider>
-      </div>
+      </CampusStudentTheme>
 
 
       <style jsx global>{`
+        .v44-hide-expiry .de-dash-expiry, [data-campus-theme] .de-dash-expiry {display:none!important;}
         .student-global-layout {
           min-height: 100vh;
         }

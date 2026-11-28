@@ -2,6 +2,7 @@
 'use client'
 
 // DE_AUTH_FLOATING_LANGUAGE_V1
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import FloatingPageTools from '@/components/student/FloatingPageTools'
 import { useLanguage } from '@/contexts/LanguageContext'
 
@@ -442,7 +443,7 @@ export default function InscriptionPage() {
       <section className="register-visual">
         <Link href="/" className="register-brand">
           <span className="register-logo">
-            <GraduationCap size={27} strokeWidth={2.2} />
+            <DeutschErfolgBrandLogo size={37}/>
           </span>
           <span>
             Deutsch <strong>Erfolg</strong>
@@ -493,7 +494,7 @@ export default function InscriptionPage() {
 
           <div className="register-mobile-brand">
             <span className="register-logo">
-              <GraduationCap size={25} />
+              <DeutschErfolgBrandLogo size={35}/>
             </span>
             <span>
               Deutsch <strong>Erfolg</strong>

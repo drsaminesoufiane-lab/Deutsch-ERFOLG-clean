@@ -1,6 +1,7 @@
 
 'use client'
 
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import Link from 'next/link'
 import { useMemo, useState } from 'react'
 import {
@@ -305,7 +306,7 @@ export default function SportIstGesundPage() {
         </Link>
 
         <Link href="/espace-etudiant" className="header-brand">
-          <GraduationCap size={25} />
+          <DeutschErfolgBrandLogo size={35}/>
           <span>
             <span>Deutsch</span>
             <span>Erfolg</span>
@@ -659,13 +660,13 @@ export default function SportIstGesundPage() {
         .exercise-page {
           min-height: 100vh;
           background: #f7f5f0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, sans-serif;
         }
 
         .exercise-header {
           height: 68px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           padding: 0 7%;
           display: flex;
           justify-content: space-between;
@@ -692,7 +693,7 @@ export default function SportIstGesundPage() {
         }
 
         .header-brand svg {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
           flex-shrink: 0;
         }
 
@@ -702,7 +703,7 @@ export default function SportIstGesundPage() {
         }
 
         .header-brand > span span:last-child {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .exercise-content {
@@ -719,11 +720,11 @@ export default function SportIstGesundPage() {
 
         .breadcrumb span {
           margin: 0 8px;
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .exercise-hero {
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           border-radius: 17px;
           color: white;
           padding: 25px 30px;
@@ -731,7 +732,7 @@ export default function SportIstGesundPage() {
         }
 
         .hero-label {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
           font-size: 11px;
           font-weight: 700;
           letter-spacing: 1.5px;
@@ -743,7 +744,7 @@ export default function SportIstGesundPage() {
         }
 
         .exercise-hero p {
-          color: #D2DAE5;
+          color: var(--de-school-c-d2dae5,#D2DAE5);
           font-size: 14px;
           line-height: 1.6;
         }
@@ -761,7 +762,7 @@ export default function SportIstGesundPage() {
         }
 
         .progress-label strong {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .progress-track {
@@ -773,7 +774,7 @@ export default function SportIstGesundPage() {
 
         .progress-fill {
           height: 100%;
-          background: #b49760;
+          background: var(--de-school-c-b49760,#b49760);
           border-radius: 10px;
           transition: width .2s;
         }
@@ -799,16 +800,16 @@ export default function SportIstGesundPage() {
         }
 
         .language-label svg {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
         }
 
         .language-bar select,
         .answer-row select {
-          border: 1px solid #D9DFE8;
+          border: 1px solid var(--de-school-c-d9dfe8,#D9DFE8);
           border-radius: 8px;
           padding: 9px 11px;
-          background: #F9FAFC;
-          color: #192b43;
+          background: var(--de-school-c-f9fafc,#F9FAFC);
+          color: var(--de-school-c-192b43,#192b43);
           font-size: 13px;
           max-width: 100%;
         }
@@ -822,7 +823,7 @@ export default function SportIstGesundPage() {
         .instructions {
           padding: 12px 16px;
           background: #FFF8EA;
-          border-left: 4px solid #b49760;
+          border-left: 4px solid var(--de-school-c-b49760,#b49760);
           border-radius: 8px;
           font-size: 12px;
           line-height: 1.7;
@@ -848,7 +849,7 @@ export default function SportIstGesundPage() {
           justify-content: center;
           gap: 8px;
           padding: 10px 15px;
-          border: 1px solid #b49760;
+          border: 1px solid var(--de-school-c-b49760,#b49760);
           border-radius: 8px;
           background: #fff;
           color: #765C2B;
@@ -894,7 +895,7 @@ export default function SportIstGesundPage() {
 
         .section-title span {
           font-size: 11px;
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           background: #F8F1E3;
           padding: 6px 10px;
           border-radius: 20px;
@@ -909,7 +910,7 @@ export default function SportIstGesundPage() {
           overflow-x: hidden;
           padding: 3px 9px 3px 2px;
           scrollbar-width: thin;
-          scrollbar-color: #C5CEDA #e3ded3;
+          scrollbar-color: var(--de-school-c-c5ceda,#C5CEDA) #e3ded3;
         }
 
         .ads-scroll::-webkit-scrollbar {
@@ -922,7 +923,7 @@ export default function SportIstGesundPage() {
         }
 
         .ads-scroll::-webkit-scrollbar-thumb {
-          background: #C5CEDA;
+          background: var(--de-school-c-c5ceda,#C5CEDA);
           border-radius: 10px;
         }
 
@@ -939,7 +940,7 @@ export default function SportIstGesundPage() {
           border-radius: 12px;
           padding: 17px 18px;
           margin: 0;
-          box-shadow: 0 2px 7px rgba(23, 43, 77, 0.035);
+          box-shadow: 0 2px 7px var(--de-school-c-172b4d09,rgba(23, 43, 77, 0.035));
           min-width: 0;
         }
 
@@ -952,7 +953,7 @@ export default function SportIstGesundPage() {
         .ad-heading h3 {
           font-size: 16px;
           margin: 0;
-          color: #24466E;
+          color: var(--de-school-c-24466e,#24466E);
           line-height: 1.4;
         }
 
@@ -963,8 +964,8 @@ export default function SportIstGesundPage() {
           display: grid;
           place-items: center;
           flex-shrink: 0;
-          background: #192b43;
-          color: #b49760;
+          background: var(--de-school-c-192b43,#192b43);
+          color: var(--de-school-c-b49760,#b49760);
           border-radius: 8px;
           font-weight: 700;
         }
@@ -972,12 +973,12 @@ export default function SportIstGesundPage() {
         .ad-card > p {
           font-size: 14px;
           line-height: 1.7;
-          color: #46556A;
+          color: var(--de-school-c-46556a,#46556A);
           margin: 12px 0;
         }
 
         .situations-section {
-          background: #EEF1F5;
+          background: var(--de-school-c-eef1f5,#EEF1F5);
           border: 1px solid #e3ded3;
           border-radius: 13px;
           padding: 13px;
@@ -1007,7 +1008,7 @@ export default function SportIstGesundPage() {
 
         .situation-card {
           background: #fff;
-          border: 1px solid #E2E7EE;
+          border: 1px solid var(--de-school-c-e2e7ee,#E2E7EE);
           border-radius: 9px;
           padding: 10px;
           margin: 0;
@@ -1032,7 +1033,7 @@ export default function SportIstGesundPage() {
           font-size: 11px;
           line-height: 1.5;
           margin: 2px 0 8px;
-          color: #344258;
+          color: var(--de-school-c-344258,#344258);
         }
 
         .answer-row {
@@ -1059,7 +1060,7 @@ export default function SportIstGesundPage() {
           padding: 7px 9px;
           border: 0;
           border-radius: 7px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: #fff;
           font-size: 11px;
           font-weight: 700;
@@ -1110,17 +1111,17 @@ export default function SportIstGesundPage() {
           align-items: center;
           gap: 5px;
           padding: 6px 8px;
-          border: 1px solid #E0E5ED;
+          border: 1px solid var(--de-school-c-e0e5ed,#E0E5ED);
           border-radius: 7px;
           background: #f7f5f0;
-          color: #53647A;
+          color: var(--de-school-c-53647a,#53647A);
           font-size: 10px;
           cursor: pointer;
         }
 
         .help-button:hover,
         .help-button.active {
-          border-color: #b49760;
+          border-color: var(--de-school-c-b49760,#b49760);
           background: #FFFCF5;
           color: #8B6C31;
         }
@@ -1135,14 +1136,14 @@ export default function SportIstGesundPage() {
         }
 
         .translation-panel {
-          background: #EEF5FC;
-          border-left: 3px solid #628DB9;
-          color: #294B70;
+          background: var(--de-school-c-eef5fc,#EEF5FC);
+          border-left: 3px solid var(--de-school-c-628db9,#628DB9);
+          color: var(--de-school-c-294b70,#294B70);
         }
 
         .explanation-panel {
           background: #FFF8EA;
-          border-left: 3px solid #b49760;
+          border-left: 3px solid var(--de-school-c-b49760,#b49760);
           color: #6D572D;
         }
 
@@ -1172,7 +1173,7 @@ export default function SportIstGesundPage() {
         }
 
         .check-button {
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
         }
 
@@ -1197,12 +1198,12 @@ export default function SportIstGesundPage() {
         }
 
         .score-result strong {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           font-size: 22px;
         }
 
         .score-result span {
-          color: #64748B;
+          color: var(--de-school-c-64748b,#64748B);
           font-size: 13px;
         }
 
@@ -1326,10 +1327,10 @@ export default function SportIstGesundPage() {
         /* Deutsch Erfolg — Premium exams */
         .exercise-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .exercise-page, .exercise-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
-        .exercise-page .exercise-hero { background: #192b43; border: 1px solid #314359; border-radius: 12px; box-shadow: none; text-align: start; }
+        .exercise-page .exercise-hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .exercise-page .exercise-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }
         [dir="rtl"] .exercise-page .exercise-hero h1, .exercise-page[dir="rtl"] .exercise-hero h1 { font-family: 'Tajawal', Arial, sans-serif; }
-        .exercise-page a:focus-visible, .exercise-page button:focus-visible, .exercise-page select:focus-visible { outline: 2px solid #b49760; outline-offset: 3px; }
+        .exercise-page a:focus-visible, .exercise-page button:focus-visible, .exercise-page select:focus-visible { outline: 2px solid var(--de-school-c-b49760,#b49760); outline-offset: 3px; }
         .exercise-page .ad-card,
         .exercise-page .situation-card { border-radius: 10px; box-shadow: none; }
         @media (prefers-reduced-motion: reduce) {

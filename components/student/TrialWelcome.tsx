@@ -29,6 +29,8 @@ export default function TrialWelcome() {
       try {
         const { data: { user }, error } = await supabase.auth.getUser()
         if (error || !user || !active || dismissed.current || user.user_metadata?.[seenKey] === true || seenLocally(user.id)) return
+        const {data:campusAccess,error:campusError}=await supabase.rpc('campus_v4_access')
+        if(campusError||!campusAccess||campusAccess.affiliated||campusAccess.professional)return
         const { data: p, error: pe } = await supabase.from('profiles').select('role,is_pro,pro_type,pro_until,trial_used,created_at').eq('id', user.id).maybeSingle()
         if (!active || dismissed.current || pe || !p || p.role !== 'student' || p.is_pro !== true || p.pro_type !== 'trial' || p.trial_used !== true || !p.pro_until) return
         const start = Date.parse(p.created_at || user.created_at)
@@ -83,10 +85,10 @@ export default function TrialWelcome() {
         <button type="button" autoFocus onClick={dismiss}>{t.start}<ArrowRight size={19} aria-hidden="true"/></button>
       </div>
       <style>{`
-        .de-trial-welcome { position:fixed; inset:0; margin:auto; width:min(480px, calc(100vw - 28px)); max-width:480px; max-height:calc(100dvh - 28px); padding:0; overflow:auto; border:1px solid #d6b56d; border-radius:20px; background:#fff; color:#192b43; box-shadow:0 24px 90px #07162d55; text-align:start; }
-        .de-trial-welcome::backdrop { background:rgba(9,22,42,.65); backdrop-filter:blur(3px); }
-        .de-trial-hero { display:flex; flex-direction:column; align-items:center; gap:10px; background:#192b43; color:white; padding:25px 22px; text-align:center; }
-        .de-trial-hero svg,.de-trial-hero>span,.de-trial-hero>strong { color:#d6b56d; }
+        .de-trial-welcome { position:fixed; inset:0; margin:auto; width:min(480px, calc(100vw - 28px)); max-width:480px; max-height:calc(100dvh - 28px); padding:0; overflow:auto; border:1px solid var(--de-school-c-d6b56d,#d6b56d); border-radius:20px; background:#fff; color:var(--de-school-c-192b43,#192b43); box-shadow:0 24px 90px var(--de-school-c-07162d55,#07162d55); text-align:start; }
+        .de-trial-welcome::backdrop { background:var(--de-school-c-09162aa6,rgba(9,22,42,.65)); backdrop-filter:blur(3px); }
+        .de-trial-hero { display:flex; flex-direction:column; align-items:center; gap:10px; background:var(--de-school-c-192b43,#192b43); color:white; padding:25px 22px; text-align:center; }
+        .de-trial-hero svg,.de-trial-hero>span,.de-trial-hero>strong { color:var(--de-school-c-d6b56d,#d6b56d); }
         .de-trial-hero>span { font-size:11px; letter-spacing:.06em; font-weight:700; }
         .de-trial-hero h2 { margin:0; font-size:23px; line-height:1.25; color:white; font-weight:700; }
         .de-trial-hero>strong { font-size:34px; line-height:1.1; }
@@ -97,8 +99,8 @@ export default function TrialWelcome() {
         .de-trial-body li svg { color:#987640; flex-shrink:0; }
         .de-trial-expiry { margin:0; font-size:13px; text-align:center; }
         .de-trial-free { background:#f7f5f0; border-radius:8px; padding:10px; text-align:center; font-weight:600; font-size:12px; margin:0; }
-        .de-trial-body button { display:flex; justify-content:center; align-items:center; gap:8px; width:100%; background:#192b43; color:white; border:0; border-radius:9px; padding:13px; font-weight:700; cursor:pointer; }
-        .de-trial-body button:focus-visible { outline:3px solid #d6b56d; outline-offset:3px; }
+        .de-trial-body button { display:flex; justify-content:center; align-items:center; gap:8px; width:100%; background:var(--de-school-c-192b43,#192b43); color:white; border:0; border-radius:9px; padding:13px; font-weight:700; cursor:pointer; }
+        .de-trial-body button:focus-visible { outline:3px solid var(--de-school-c-d6b56d,#d6b56d); outline-offset:3px; }
         .de-trial-welcome[dir=rtl] button svg { transform:rotate(180deg); }
       `}</style>
     </dialog>

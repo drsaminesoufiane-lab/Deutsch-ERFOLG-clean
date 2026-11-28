@@ -119,6 +119,16 @@ export async function middleware(request: NextRequest) {
 
   // Protection de l'espace étudiant
   if (pathname.startsWith("/espace-etudiant")) {
+    const {data: learningAllowed,error: learningError}=await supabase.rpc('admin_v46_learning_allowed');
+    if(learningError) return temporaryError();
+    if(learningAllowed!==true) return redirectWithCookies(new URL('/administration',request.url));
+
+    // CAMPUS_V44_ACCESS: verified server-side entitlement, not a client flag.
+    const {data: campusAccess,error: campusAccessError}=await supabase.rpc("campus_v4_access");
+    if(campusAccessError||!campusAccess) return temporaryError();
+    if(campusAccess.professional===true) return redirectWithCookies(new URL("/campus",request.url));
+    if(pathname==="/espace-etudiant/pro"&&campusAccess.campus_pro===true) return redirectWithCookies(new URL("/espace-etudiant",request.url));
+
     // Les étudiants et administrateurs peuvent accéder à cet espace
     if (
       profile?.role !== "student" &&
@@ -195,10 +205,7 @@ export async function middleware(request: NextRequest) {
 
       if (!isFreeExercise) {
         // Vérification de l'abonnement PRO actif
-        const isProActive =
-          profile.is_pro === true &&
-          profile.pro_until !== null &&
-          new Date(profile.pro_until).getTime() > Date.now();
+        const isProActive = campusAccess.effective_pro === true;
 
         if (!isProActive) {
           const proUrl = new URL(

@@ -1,4 +1,5 @@
 'use client'
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import { LibraryBig } from 'lucide-react'
 
 
@@ -95,7 +96,7 @@ export default function HomePageClient({ grammarStats }: { grammarStats: PublicG
       <header className="home-header">
         <div className="home-nav">
           <Link href="/" className="home-brand">
-            <span className="brand-icon"><GraduationCap size={29} /></span>
+            <span className="brand-icon"><DeutschErfolgBrandLogo size={39}/></span>
             <span>Deutsch <strong>Erfolg</strong></span>
           </Link>
 
@@ -540,7 +541,7 @@ export default function HomePageClient({ grammarStats }: { grammarStats: PublicG
         <div className="footer-main">
           <div className="footer-brand">
             <Link href="/" className="home-brand">
-              <span className="brand-icon"><GraduationCap size={29} /></span>
+              <span className="brand-icon"><DeutschErfolgBrandLogo size={39}/></span>
               <span>Deutsch <strong>Erfolg</strong></span>
             </Link>
             <p>{t.footer.description}</p>

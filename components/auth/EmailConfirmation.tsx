@@ -1,5 +1,6 @@
 'use client'
 
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import { useState } from 'react'
 import Link from 'next/link'
 import { GraduationCap, CheckCircle2, Mail, AlertCircle, ArrowRight } from 'lucide-react'
@@ -35,7 +36,7 @@ export default function EmailConfirmation({status,language,initialEmail,onContin
   return <>
     <main className="de-confirm-page" dir={language==='ar'?'rtl':'ltr'}>
       <section className="de-confirm-card" aria-labelledby="de-confirm-title">
-        <Link href="/" className="de-confirm-brand"><GraduationCap size={29}/><span>Deutsch <b>Erfolg</b></span></Link>
+        <Link href="/" className="de-confirm-brand"><DeutschErfolgBrandLogo size={39}/><span>Deutsch <b>Erfolg</b></span></Link>
         <div className={'de-confirm-icon '+(success?'is-success':'')}><Icon size={43} strokeWidth={1.7}/></div>
         <div className="de-confirm-tag">{t.tag}</div>
         <h1 id="de-confirm-title">{success?t.success:status==='pending'?t.pending:t.error}</h1>

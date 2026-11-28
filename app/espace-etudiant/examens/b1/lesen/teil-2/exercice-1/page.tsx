@@ -1,6 +1,7 @@
 
 'use client'
 
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import Link from 'next/link'
 import { useState } from 'react'
 import {
@@ -329,7 +330,7 @@ export default function AlexUndCoraPage() {
     <main className="exercise-page">
       <header className="exercise-header">
         <Link href="/espace-etudiant" className="header-brand">
-          <GraduationCap size={30} />
+          <DeutschErfolgBrandLogo size={40}/>
           <span>Deutsch <strong>Erfolg</strong></span>
         </Link>
 
@@ -671,13 +672,13 @@ export default function AlexUndCoraPage() {
           min-height: 100vh;
           padding: 0 32px 40px;
           background: #f7f5f0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, Helvetica, sans-serif;
         }
 
         .exercise-header {
           height: 68px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           padding: 0 7%;
           margin: 0 -32px 28px;
           display: flex;
@@ -696,11 +697,11 @@ export default function AlexUndCoraPage() {
         }
 
         .header-brand :global(svg) {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .header-brand strong {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .back-link {
@@ -713,11 +714,11 @@ export default function AlexUndCoraPage() {
         }
 
         .back-link :global(svg) {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .back-link:hover {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .hero {
@@ -725,7 +726,7 @@ export default function AlexUndCoraPage() {
           margin: 0 auto 24px;
           padding: 22px 28px;
           border-radius: 12px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: #FFFFFF;
         }
 
@@ -744,7 +745,7 @@ export default function AlexUndCoraPage() {
           display: flex;
           align-items: center;
           gap: 9px;
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
           font-size: 10px;
           font-weight: 800;
           letter-spacing: 1.3px;
@@ -753,8 +754,8 @@ export default function AlexUndCoraPage() {
         .level-badge {
           padding: 4px 8px;
           border-radius: 4px;
-          background: #b49760;
-          color: #192b43;
+          background: var(--de-school-c-b49760,#b49760);
+          color: var(--de-school-c-192b43,#192b43);
           font-size: 11px;
           font-weight: 900;
         }
@@ -769,7 +770,7 @@ export default function AlexUndCoraPage() {
 
         .hero-description {
           margin: 0;
-          color: #DCE5F1;
+          color: var(--de-school-c-dce5f1,#DCE5F1);
           font-size: 12px;
           line-height: 1.5;
         }
@@ -787,13 +788,13 @@ export default function AlexUndCoraPage() {
           display: flex;
           align-items: center;
           gap: 9px;
-          color: #F0F3F8;
+          color: var(--de-school-c-f0f3f8,#F0F3F8);
           font-size: 12px;
           white-space: nowrap;
         }
 
         .hero-info :global(svg) {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
           flex-shrink: 0;
         }
 
@@ -813,13 +814,13 @@ export default function AlexUndCoraPage() {
           overflow-y: auto;
           overscroll-behavior: contain;
           scrollbar-width: thin;
-          scrollbar-color: #C7CDD6 transparent;
+          scrollbar-color: var(--de-school-c-c7cdd6,#C7CDD6) transparent;
           scrollbar-gutter: stable;
           padding: 25px;
-          border: 1px solid #E8E9EC;
+          border: 1px solid var(--de-school-c-e8e9ec,#E8E9EC);
           border-radius: 13px;
           background: #fff;
-          box-shadow: 0 3px 14px rgba(23, 43, 77, .035);
+          box-shadow: 0 3px 14px var(--de-school-c-172b4d09,rgba(23, 43, 77, .035));
         }
 
         .text-card::-webkit-scrollbar,
@@ -829,7 +830,7 @@ export default function AlexUndCoraPage() {
 
         .text-card::-webkit-scrollbar-thumb,
         .questions-section::-webkit-scrollbar-thumb {
-          background: #C7CDD6;
+          background: var(--de-school-c-c7cdd6,#C7CDD6);
           border-radius: 10px;
         }
 
@@ -847,8 +848,8 @@ export default function AlexUndCoraPage() {
           display: grid;
           place-items: center;
           border-radius: 10px;
-          background: #EEF2F8;
-          color: #294B78;
+          background: var(--de-school-c-eef2f8,#EEF2F8);
+          color: var(--de-school-c-294b78,#294B78);
         }
 
         .question-icon {
@@ -867,7 +868,7 @@ export default function AlexUndCoraPage() {
 
         .section-heading h2 {
           margin: 0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-size: 20px;
           font-weight: 800;
         }
@@ -906,14 +907,14 @@ export default function AlexUndCoraPage() {
           border: 1px solid #e3ded3;
           border-radius: 12px;
           background: #FFFFFF;
-          box-shadow: 0 3px 14px rgba(23, 43, 77, .035);
+          box-shadow: 0 3px 14px var(--de-school-c-172b4d09,rgba(23, 43, 77, .035));
         }
 
         .paragraph-unit {
           position: relative;
           padding: 0 0 24px;
           margin-bottom: 23px;
-          border-bottom: 1px solid #E8EBF0;
+          border-bottom: 1px solid var(--de-school-c-e8ebf0,#E8EBF0);
         }
 
         .paragraph-unit:last-child {
@@ -952,7 +953,7 @@ export default function AlexUndCoraPage() {
 
         .german-text {
           margin: 0 0 15px;
-          color: #303B4C;
+          color: var(--de-school-c-303b4c,#303B4C);
           font-size: 13px;
           line-height: 1.9;
         }
@@ -964,7 +965,7 @@ export default function AlexUndCoraPage() {
           align-items: center;
           gap: 9px;
           padding-top: 12px;
-          border-top: 1px solid #EEF0F3;
+          border-top: 1px solid var(--de-school-c-eef0f3,#EEF0F3);
         }
 
         .action-label {
@@ -990,7 +991,7 @@ export default function AlexUndCoraPage() {
           border: 1px solid #e3ded3;
           border-radius: 20px;
           background: #FFFFFF;
-          color: #66758B;
+          color: var(--de-school-c-66758b,#66758B);
           cursor: pointer;
           font-size: 11px;
           font-weight: 600;
@@ -1005,9 +1006,9 @@ export default function AlexUndCoraPage() {
 
         .language-button.active {
           border-color: #B99758;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: #FFFFFF;
-          box-shadow: 0 3px 8px rgba(23, 43, 77, .16);
+          box-shadow: 0 3px 8px var(--de-school-c-172b4d29,rgba(23, 43, 77, .16));
         }
 
         .paragraphs-document :global(.language-buttons) {
@@ -1024,7 +1025,7 @@ export default function AlexUndCoraPage() {
           border: 1px solid #e3ded3;
           border-radius: 20px;
           background: #FFFFFF;
-          color: #66758B;
+          color: var(--de-school-c-66758b,#66758B);
           cursor: pointer;
           font-size: 11px;
           font-weight: 600;
@@ -1039,9 +1040,9 @@ export default function AlexUndCoraPage() {
 
         .paragraphs-document :global(.language-button.active) {
           border-color: #B99758;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: #FFFFFF;
-          box-shadow: 0 3px 8px rgba(23, 43, 77, .16);
+          box-shadow: 0 3px 8px var(--de-school-c-172b4d29,rgba(23, 43, 77, .16));
         }
 
         /* Les mêmes boutons de langue dans la colonne Fragen */
@@ -1061,7 +1062,7 @@ export default function AlexUndCoraPage() {
           border: 1px solid #e3ded3;
           border-radius: 20px;
           background: #FFFFFF;
-          color: #66758B;
+          color: var(--de-school-c-66758b,#66758B);
           cursor: pointer;
           font-size: 11px;
           font-weight: 600;
@@ -1078,9 +1079,9 @@ export default function AlexUndCoraPage() {
 
         .questions-section :global(.language-button.active) {
           border-color: #B99758;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: #FFFFFF;
-          box-shadow: 0 3px 8px rgba(23, 43, 77, .16);
+          box-shadow: 0 3px 8px var(--de-school-c-172b4d29,rgba(23, 43, 77, .16));
         }
 
         .translation-box {
@@ -1090,9 +1091,9 @@ export default function AlexUndCoraPage() {
           border: 1px solid #e3ded3;
           border-left: 4px solid #B99758;
           border-radius: 10px;
-          background: linear-gradient(135deg, #F8FAFD 0%, #F1F4F9 100%);
-          color: #34445B;
-          box-shadow: 0 4px 12px rgba(23, 43, 77, .045);
+          background: linear-gradient(135deg, var(--de-school-c-f8fafd,#F8FAFD) 0%, var(--de-school-c-f1f4f9,#F1F4F9) 100%);
+          color: var(--de-school-c-34445b,#34445B);
+          box-shadow: 0 4px 12px var(--de-school-c-172b4d0b,rgba(23, 43, 77, .045));
           animation: translationAppear .22s ease-out;
         }
 
@@ -1102,15 +1103,15 @@ export default function AlexUndCoraPage() {
           gap: 8px;
           margin-bottom: 11px;
           padding-bottom: 9px;
-          border-bottom: 1px solid #E1E6EE;
-          color: #192b43;
+          border-bottom: 1px solid var(--de-school-c-e1e6ee,#E1E6EE);
+          color: var(--de-school-c-192b43,#192b43);
           font-size: 11px;
           font-weight: 800;
         }
 
         .translation-box p {
           margin: 0;
-          color: #40516A;
+          color: var(--de-school-c-40516a,#40516A);
           font-size: 13px;
           line-height: 1.9;
         }
@@ -1169,7 +1170,7 @@ export default function AlexUndCoraPage() {
         .explain-button:hover,
         .understand-button.opened,
         .explain-button.opened {
-          border-color: #b49760;
+          border-color: var(--de-school-c-b49760,#b49760);
           background: #F8F1E3;
         }
 
@@ -1211,16 +1212,16 @@ export default function AlexUndCoraPage() {
         .question-progress {
           margin-bottom: 20px;
           padding: 13px;
-          border: 1px solid #EAECF0;
+          border: 1px solid var(--de-school-c-eaecf0,#EAECF0);
           border-radius: 9px;
-          background: #FAFAFB;
+          background: var(--de-school-c-fafafb,#FAFAFB);
         }
 
         .progress-info {
           display: flex;
           justify-content: space-between;
           margin-bottom: 9px;
-          color: #778295;
+          color: var(--de-school-c-778295,#778295);
           font-size: 11px;
         }
 
@@ -1232,7 +1233,7 @@ export default function AlexUndCoraPage() {
           height: 5px;
           overflow: hidden;
           border-radius: 10px;
-          background: #E9EBEF;
+          background: var(--de-school-c-e9ebef,#E9EBEF);
         }
 
         .progress-fill {
@@ -1245,7 +1246,7 @@ export default function AlexUndCoraPage() {
         .question-card {
           margin-bottom: 16px;
           padding: 17px;
-          border: 1px solid #EAECF0;
+          border: 1px solid var(--de-school-c-eaecf0,#EAECF0);
           border-radius: 10px;
           background: #fff;
         }
@@ -1284,7 +1285,7 @@ export default function AlexUndCoraPage() {
 
         .question-card h3 {
           margin: 0 0 14px;
-          color: #26364D;
+          color: var(--de-school-c-26364d,#26364D);
           font-size: 14px;
           line-height: 1.65;
         }
@@ -1305,10 +1306,10 @@ export default function AlexUndCoraPage() {
           align-items: flex-start;
           gap: 10px;
           padding: 10px;
-          border: 1px solid #E7E9ED;
+          border: 1px solid var(--de-school-c-e7e9ed,#E7E9ED);
           border-radius: 8px;
           background: #fff;
-          color: #3B485B;
+          color: var(--de-school-c-3b485b,#3B485B);
           cursor: pointer;
           text-align: left;
           font-size: 11px;
@@ -1331,9 +1332,9 @@ export default function AlexUndCoraPage() {
           flex-shrink: 0;
           display: grid;
           place-items: center;
-          border: 1px solid #E0E3E8;
+          border: 1px solid var(--de-school-c-e0e3e8,#E0E3E8);
           border-radius: 6px;
-          color: #788396;
+          color: var(--de-school-c-788396,#788396);
           font-size: 10px;
           font-weight: 800;
         }
@@ -1351,14 +1352,14 @@ export default function AlexUndCoraPage() {
           padding: 6px 9px;
           border-radius: 6px;
           background: #f7f5f0;
-          color: #66758B;
+          color: var(--de-school-c-66758b,#66758B);
           font-size: 11px;
           line-height: 1.8;
         }
 
         .option-translation.arabic-text {
           background: #f7f5f0;
-          color: #52627A;
+          color: var(--de-school-c-52627a,#52627A);
         }
 
         .option-selected {
@@ -1420,13 +1421,13 @@ export default function AlexUndCoraPage() {
         }
 
         .evidence-german {
-          color: #34445B;
+          color: var(--de-school-c-34445b,#34445B);
           font-weight: 700;
         }
 
         .evidence-french {
           margin-top: 7px !important;
-          color: #788396;
+          color: var(--de-school-c-788396,#788396);
           font-style: italic;
         }
 
@@ -1453,26 +1454,26 @@ export default function AlexUndCoraPage() {
         }
 
         .correct-button {
-          border: 1px solid #192b43;
-          background: #192b43;
+          border: 1px solid var(--de-school-c-192b43,#192b43);
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
         }
 
         .correct-button:hover:not(:disabled) {
-          border-color: #294B78;
-          background: #294B78;
+          border-color: var(--de-school-c-294b78,#294B78);
+          background: var(--de-school-c-294b78,#294B78);
         }
 
         .correct-button:disabled {
-          border-color: #D2D5DA;
-          background: #D2D5DA;
+          border-color: var(--de-school-c-d2d5da,#D2D5DA);
+          background: var(--de-school-c-d2d5da,#D2D5DA);
           cursor: not-allowed;
         }
 
         .reset-button {
-          border: 1px solid #E3E5E9;
+          border: 1px solid var(--de-school-c-e3e5e9,#E3E5E9);
           background: #fff;
-          color: #778295;
+          color: var(--de-school-c-778295,#778295);
         }
 
         .reset-button:hover {
@@ -1664,10 +1665,10 @@ export default function AlexUndCoraPage() {
         /* Deutsch Erfolg — Premium exams */
         .exercise-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .exercise-page, .exercise-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
-        .exercise-page .hero { background: #192b43; border: 1px solid #314359; border-radius: 12px; box-shadow: none; text-align: start; }
+        .exercise-page .hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .exercise-page .hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }
         [dir="rtl"] .exercise-page .hero h1, .exercise-page[dir="rtl"] .hero h1 { font-family: 'Tajawal', Arial, sans-serif; }
-        .exercise-page a:focus-visible, .exercise-page button:focus-visible, .exercise-page select:focus-visible { outline: 2px solid #b49760; outline-offset: 3px; }
+        .exercise-page a:focus-visible, .exercise-page button:focus-visible, .exercise-page select:focus-visible { outline: 2px solid var(--de-school-c-b49760,#b49760); outline-offset: 3px; }
         .exercise-page .question-card,
         .exercise-page .paragraphs-document,
         .exercise-page .questions-section { border-radius: 10px; box-shadow: none; }

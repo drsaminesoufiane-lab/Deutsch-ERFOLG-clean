@@ -429,6 +429,8 @@ function createWhatsAppMessage(
 
 export default function ProPage() {
   const [profile, setProfile] = useState<Profile | null>(null)
+  // CAMPUS_V442_ACCESS
+  const [campusEntitlement, setCampusEntitlement] = useState<{affiliated:boolean; campus_pro:boolean; effective_pro:boolean; professional:boolean}|null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
   const [selectedPlan, setSelectedPlan] = useState<string>('3-months')
@@ -466,6 +468,7 @@ export default function ProPage() {
 
     async function loadProfile() {
       setLoading(true)
+      setCampusEntitlement(null)
       setError('')
 
       const {
@@ -491,6 +494,14 @@ export default function ProPage() {
 
       if (cancelled) return
 
+      const {data: access, error: accessError} = await supabase.rpc('campus_v4_access')
+      if (cancelled) return
+      if (accessError || !access || access.professional !== false || typeof access.affiliated !== 'boolean' || typeof access.effective_pro !== 'boolean' || typeof access.campus_pro !== 'boolean') {
+        setError(translations[language].errorProfile)
+        setLoading(false)
+        return
+      }
+      setCampusEntitlement(access)
       if (profileError) {
         console.error('Erreur chargement profil PRO :', profileError)
         setError(translations[language].errorProfile)
@@ -521,13 +532,11 @@ export default function ProPage() {
     (plan) => plan.id === selectedPlan
   )
 
-  const isProActive =
-    profile?.is_pro === true &&
-    !!profile?.pro_until &&
-    new Date(profile.pro_until).getTime() > Date.now()
+  const isProActive = campusEntitlement?.effective_pro === true
+  const hideExpiry = campusEntitlement?.affiliated !== false
 
   const expired =
-    profile?.is_pro === true &&
+    !hideExpiry && !isProActive && profile?.is_pro === true &&
     !!profile?.pro_until &&
     new Date(profile.pro_until).getTime() <= Date.now()
 
@@ -643,7 +652,9 @@ export default function ProPage() {
                 </h2>
 
                 <p>
-                  {isProActive && profile?.pro_until
+                  {isProActive && hideExpiry
+                    ? ({fr:'Accès PRO actif',de:'PRO-Zugang aktiv',en:'PRO access active',ar:'اشتراك PRO نشط'}[language])
+                    : isProActive && profile?.pro_until
                     ? `${t.validUntil} ${formatDate(profile.pro_until)}.`
                     : expired
                       ? t.chooseAgain
@@ -651,7 +662,7 @@ export default function ProPage() {
                 </p>
               </div>
 
-              {isProActive && (
+              {isProActive && !hideExpiry && (
                 <div className="pro-days">
                   <strong>{remainingDays}</strong>
                   <span>{t.daysRemaining}</span>
@@ -830,7 +841,7 @@ export default function ProPage() {
               </div>
             </section>
 
-            {isProActive && (
+            {isProActive && !hideExpiry && (
               <section className="pro-current-subscription">
                 <CalendarDays size={20} />
                 <div>
@@ -861,9 +872,9 @@ export default function ProPage() {
       <style jsx global>{`
         .pro-page {
           min-height: 100vh;
-          background: #f5f7fb;
+          background: var(--de-school-c-f5f7fb,#f5f7fb);
           padding: 38px 22px 60px;
-          color: #17233c;
+          color: var(--de-school-c-17233c,#17233c);
         }
 
         .pro-container {
@@ -875,7 +886,7 @@ export default function ProPage() {
           display: inline-flex;
           align-items: center;
           gap: 9px;
-          color: #64748b;
+          color: var(--de-school-c-64748b,#64748b);
           text-decoration: none;
           font-size: 14px;
           font-weight: 600;
@@ -895,9 +906,9 @@ export default function ProPage() {
           gap: 30px;
           padding: 48px 55px;
           border-radius: 24px;
-          background: linear-gradient(120deg, #101d36, #1c3154);
+          background: linear-gradient(120deg, var(--de-school-c-101d36,#101d36), var(--de-school-c-1c3154,#1c3154));
           color: white;
-          box-shadow: 0 16px 40px rgba(15, 29, 54, .12);
+          box-shadow: 0 16px 40px var(--de-school-c-0f1d361f,rgba(15, 29, 54, .12));
         }
 
         .pro-hero::after {
@@ -943,7 +954,7 @@ export default function ProPage() {
         }
 
         .pro-hero-content > p {
-          color: #c3cede;
+          color: var(--de-school-c-c3cede,#c3cede);
           font-size: 15px;
           line-height: 1.8;
           max-width: 560px;
@@ -960,7 +971,7 @@ export default function ProPage() {
           display: inline-flex;
           align-items: center;
           gap: 7px;
-          color: #edf2f8;
+          color: var(--de-school-c-edf2f8,#edf2f8);
           font-size: 12px;
           font-weight: 600;
         }
@@ -999,7 +1010,7 @@ export default function ProPage() {
           padding: 23px 26px;
           margin-top: 24px;
           background: white;
-          border: 1px solid #e8edf4;
+          border: 1px solid var(--de-school-c-e8edf4,#e8edf4);
           border-radius: 17px;
         }
 
@@ -1030,11 +1041,11 @@ export default function ProPage() {
         .pro-status h2 {
           font-size: 18px;
           margin: 5px 0;
-          color: #17233c;
+          color: var(--de-school-c-17233c,#17233c);
         }
 
         .pro-status p {
-          color: #718096;
+          color: var(--de-school-c-718096,#718096);
           font-size: 13px;
           margin: 0;
           line-height: 1.6;
@@ -1045,7 +1056,7 @@ export default function ProPage() {
           flex-direction: column;
           align-items: center;
           padding-inline-start: 24px;
-          border-inline-start: 1px solid #e8edf4;
+          border-inline-start: 1px solid var(--de-school-c-e8edf4,#e8edf4);
         }
 
         .pro-days strong {
@@ -1054,7 +1065,7 @@ export default function ProPage() {
         }
 
         .pro-days span {
-          color: #718096;
+          color: var(--de-school-c-718096,#718096);
           font-size: 11px;
         }
 
@@ -1070,13 +1081,13 @@ export default function ProPage() {
 
         .pro-section-heading h2 {
           margin: 9px 0;
-          color: #17233c;
+          color: var(--de-school-c-17233c,#17233c);
           font-size: 27px;
           letter-spacing: -.6px;
         }
 
         .pro-section-heading p {
-          color: #7b8799;
+          color: var(--de-school-c-7b8799,#7b8799);
           font-size: 14px;
           margin: 0;
         }
@@ -1093,7 +1104,7 @@ export default function ProPage() {
           gap: 11px;
           padding: 23px 19px;
           background: white;
-          border: 1px solid #e8edf4;
+          border: 1px solid var(--de-school-c-e8edf4,#e8edf4);
           border-radius: 16px;
         }
 
@@ -1102,12 +1113,12 @@ export default function ProPage() {
         }
 
         .pro-benefit strong {
-          color: #17233c;
+          color: var(--de-school-c-17233c,#17233c);
           font-size: 14px;
         }
 
         .pro-benefit span {
-          color: #7b8799;
+          color: var(--de-school-c-7b8799,#7b8799);
           font-size: 12px;
           line-height: 1.65;
         }
@@ -1127,11 +1138,11 @@ export default function ProPage() {
           text-align: start;
           min-width: 0;
           padding: 28px 24px 22px;
-          border: 2px solid #e5eaf1;
+          border: 2px solid var(--de-school-c-e5eaf1,#e5eaf1);
           border-radius: 17px;
           background: white;
           cursor: pointer;
-          color: #17233c;
+          color: var(--de-school-c-17233c,#17233c);
           transition: .2s ease;
         }
 
@@ -1163,7 +1174,7 @@ export default function ProPage() {
         }
 
         .pro-plan-name {
-          color: #64748b;
+          color: var(--de-school-c-64748b,#64748b);
           font-size: 14px;
           font-weight: 700;
         }
@@ -1171,7 +1182,7 @@ export default function ProPage() {
         .pro-plan-price {
           display: block;
           margin: 14px 0 8px;
-          color: #17233c;
+          color: var(--de-school-c-17233c,#17233c);
           font-size: 39px;
           font-weight: 850;
           letter-spacing: -1.5px;
@@ -1184,7 +1195,7 @@ export default function ProPage() {
         }
 
         .pro-plan-description {
-          color: #8490a1;
+          color: var(--de-school-c-8490a1,#8490a1);
           font-size: 12px;
           min-height: 19px;
         }
@@ -1202,7 +1213,7 @@ export default function ProPage() {
         .pro-contact-box {
           margin-top: 28px;
           padding: 30px;
-          border: 1px solid #e7eaf0;
+          border: 1px solid var(--de-school-c-e7eaf0,#e7eaf0);
           border-radius: 19px;
           background: white;
         }
@@ -1215,14 +1226,14 @@ export default function ProPage() {
         }
 
         .pro-contact-heading h2 {
-          color: #17233c;
+          color: var(--de-school-c-17233c,#17233c);
           font-size: 21px;
           margin: 8px 0;
         }
 
         .pro-contact-heading p {
           max-width: 650px;
-          color: #7b8799;
+          color: var(--de-school-c-7b8799,#7b8799);
           font-size: 13px;
           line-height: 1.7;
           margin: 0;
@@ -1245,7 +1256,7 @@ export default function ProPage() {
           gap: 15px;
           margin-top: 22px;
           padding: 17px 19px;
-          background: #f7f8fb;
+          background: var(--de-school-c-f7f8fb,#f7f8fb);
           border-radius: 12px;
         }
 
@@ -1256,12 +1267,12 @@ export default function ProPage() {
         }
 
         .pro-order-summary span {
-          color: #8490a1;
+          color: var(--de-school-c-8490a1,#8490a1);
           font-size: 11px;
         }
 
         .pro-order-summary strong {
-          color: #17233c;
+          color: var(--de-school-c-17233c,#17233c);
           font-size: 14px;
         }
 
@@ -1297,7 +1308,7 @@ export default function ProPage() {
           align-items: flex-start;
           gap: 9px;
           margin-top: 16px;
-          color: #78869a;
+          color: var(--de-school-c-78869a,#78869a);
           font-size: 11px;
           line-height: 1.6;
         }
@@ -1320,13 +1331,13 @@ export default function ProPage() {
         }
 
         .pro-current-subscription strong {
-          color: #34445c;
+          color: var(--de-school-c-34445c,#34445c);
           font-size: 13px;
         }
 
         .pro-current-subscription p {
           margin: 5px 0 0;
-          color: #7b8799;
+          color: var(--de-school-c-7b8799,#7b8799);
           font-size: 12px;
         }
 
@@ -1340,7 +1351,7 @@ export default function ProPage() {
           padding: 30px;
           background: white;
           border-radius: 15px;
-          color: #64748b;
+          color: var(--de-school-c-64748b,#64748b);
           font-size: 14px;
         }
 
@@ -1364,7 +1375,7 @@ export default function ProPage() {
           align-items: center;
           gap: 9px;
           margin-top: 45px;
-          color: #929dad;
+          color: var(--de-school-c-929dad,#929dad);
           font-size: 11px;
         }
 
@@ -1522,9 +1533,9 @@ export default function ProPage() {
 
         /* DE_PRO_PREMIUM_V1 */
         .pro-page {
-          --p-navy: var(--de-navy, #192b43);
-          --p-gold: var(--de-gold, #b49760);
-          --p-gold-text: var(--de-gold-text, #806337);
+          --p-navy: var(--de-navy, var(--de-school-c-192b43,#192b43));
+          --p-gold: var(--de-gold, var(--de-school-c-b49760,#b49760));
+          --p-gold-text: var(--de-gold-text, var(--de-school-c-806337,#806337));
           --p-ivory: var(--de-ivory, #f7f5f0);
           --p-border: var(--de-border, #e3ded3);
           --p-muted: var(--de-muted, #626a75);
@@ -1541,8 +1552,8 @@ export default function ProPage() {
         .pro-page .pro-hero { background: var(--p-navy); border-radius: 12px; padding: clamp(24px, 4vw, 42px); box-shadow: none; }
         .pro-page .pro-hero::after { display: none; }
         .pro-page .pro-hero h1 { font-family: var(--de-serif, Georgia, serif); font-weight: 400; font-size: clamp(29px, 3.5vw, 43px); letter-spacing: -.5px; line-height: 1.2; color: white; }
-        .pro-page .pro-hero h1 span, .pro-page .pro-eyebrow, .pro-page .pro-hero-points svg, .pro-page .pro-hero-icon { color: #e3cb96; }
-        .pro-page .pro-hero-icon { width: 112px; height: 112px; border: 1px solid #b49760; background: transparent; border-radius: 10px; }
+        .pro-page .pro-hero h1 span, .pro-page .pro-eyebrow, .pro-page .pro-hero-points svg, .pro-page .pro-hero-icon { color: var(--de-school-c-e3cb96,#e3cb96); }
+        .pro-page .pro-hero-icon { width: 112px; height: 112px; border: 1px solid var(--de-school-c-b49760,#b49760); background: transparent; border-radius: 10px; }
         .pro-page .pro-hero-icon svg { width: 48px; height: 48px; }
         .pro-page .pro-hero-icon span { font-weight: 600; letter-spacing: 2px; }
         .pro-page .pro-hero-content > p { font-size: 14px; margin: 14px 0 18px; }

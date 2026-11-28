@@ -1,4 +1,6 @@
 'use client'
+import SectionBrand from '@/components/SectionBrand'
+import AdminStudentGate from '@/components/admin/AdminStudentGate'
 import AdminLoader from './AdminLoader'
 import AdminQuickNav from './AdminQuickNav'
 
@@ -8,7 +10,7 @@ import type { ReactNode } from 'react'
 import Link, { useLinkStatus } from 'next/link'
 import {usePathname} from 'next/navigation'
 import {allowedPath,has,links,parseAccess,permissions,type Access} from '@/lib/adminAccess'
-import { Bell, ShieldCheck, UserRound, RefreshCw, LayoutDashboard, Users, ClipboardList, Wallet, BarChart3, Menu, X, ArrowLeft, History, Settings, GraduationCap, ChartNoAxesColumnIncreasing, ChevronRight } from 'lucide-react'
+import { Bell, ShieldCheck, UserRound, RefreshCw, LayoutDashboard, Users, ClipboardList, Wallet, BarChart3, Menu, X, ArrowLeft, History, Settings, GraduationCap, ChartNoAxesColumnIncreasing, ChevronRight, School } from 'lucide-react'
 import { supabase } from '@/lib/supabase'
 import './admin-premium.css'
 import './admin-refined.css'
@@ -138,10 +140,11 @@ export default function AdministrationLayout({ children }: { children: ReactNode
   return <AdminContext.Provider value={{language,name:adminName,position,owner:!!access?.owner,changeLanguage}}><div className={`${classes} de-admin-workspace`} lang={language} dir={language==='ar'?'rtl':'ltr'}>
     {menuOpen&&<button className="de-admin-overlay" aria-label={t('Fermer le menu','Menü schließen','إغلاق القائمة')} onClick={()=>setMenuOpen(false)}/>}
     <aside id="de-admin-sidebar" className={`de-admin-sidebar-v2 ${menuOpen?'is-open':''}`}>
-      <div className="de-admin-sidebar-heading"><Link href="/administration" className="de-admin-brand-v2" onClick={()=>setMenuOpen(false)}><ShieldCheck size={28}/><span>Deutsch <b>Erfolg</b><small>{t('ADMINISTRATION','VERWALTUNG','الإدارة')}</small></span></Link><button className="de-admin-close-menu" aria-label={t('Fermer le menu','Menü schließen','إغلاق القائمة')} onClick={()=>setMenuOpen(false)}><X size={22}/></button></div>
+      <div className="de-admin-sidebar-heading"><div className="de-admin-brand-v2"><SectionBrand area="admin"/></div><button className="de-admin-close-menu" aria-label={t('Fermer le menu','Menü schließen','إغلاق القائمة')} onClick={()=>setMenuOpen(false)}><X size={22}/></button></div>
       <div className="de-admin-sidebar-role"><span className="de-admin-role-dot"/>{positionLabel(position,language,!!access?.owner)}</div>
-      <nav aria-label={t('Navigation administration','Verwaltungsnavigation','قائمة الإدارة')} className="de-admin-sidebar-links">{groups.map(group=>{const items=group.urls.map(url=>visible.find(l=>l.url===url)).filter((item):item is NonNullable<typeof item>=>!!item);return items.length>0?<div className="de-admin-nav-group" key={group.label}><small>{group.label}</small>{items.map(({url,label})=>{const Icon=icons[url]||ShieldCheck;const active=isActive(url);return <Link href={url} key={url} className={active?'active':''} aria-current={active?'page':undefined} onClick={()=>setMenuOpen(false)}><Icon size={19} strokeWidth={1.7}/><span>{navLabel(url,language,label)}</span><NavPending/></Link>})}</div>:null})}
-        <Link href="/espace-etudiant" className="de-admin-switch-student" onClick={()=>setMenuOpen(false)} style={{marginTop:12,border:'1px solid rgba(214,181,109,.55)',borderRadius:6,color:'#e3cb96',flexShrink:0}}><GraduationCap size={19} strokeWidth={1.7}/><span>{t('Espace étudiant','Lernbereich','فضاء الطالب')}</span></Link>
+      <nav aria-label={t('Navigation administration','Verwaltungsnavigation','قائمة الإدارة')} className="de-admin-sidebar-links">{groups.map(group=>{const items=group.urls.filter(url=>url!=='/administration/campus').map(url=>visible.find(l=>l.url===url)).filter((item):item is NonNullable<typeof item>=>!!item);return items.length>0?<div className="de-admin-nav-group" key={group.label}><small>{group.label}</small>{items.map(({url,label})=>{const Icon=icons[url]||ShieldCheck;const active=isActive(url);return <Link href={url} key={url} className={active?'active':''} aria-current={active?'page':undefined} onClick={()=>setMenuOpen(false)}><Icon size={19} strokeWidth={1.7}/><span>{navLabel(url,language,label)}</span><NavPending/></Link>})}</div>:null})}
+        {access?.owner && allowedPath(access,'/administration/campus') && <Link href="/administration/campus" className={`de-admin-switch-campus ${isActive('/administration/campus')?'active':''}`} aria-current={isActive('/administration/campus')?'page':undefined} onClick={()=>setMenuOpen(false)} style={{marginTop:12,border:'1px solid rgba(214,181,109,.55)',borderRadius:6,color:'#e3cb96',flexShrink:0}}><School size={19} strokeWidth={1.7}/><span>{t('Campus & Partenaires','Campus & Partner','المدارس والشركاء')}</span></Link>}
+        <AdminStudentGate><Link href="/espace-etudiant" className="de-admin-switch-student" onClick={()=>setMenuOpen(false)} style={{marginTop:12,border:'1px solid rgba(214,181,109,.55)',borderRadius:6,color:'#e3cb96',flexShrink:0}}><GraduationCap size={19} strokeWidth={1.7}/><span>{t('Espace étudiant','Lernbereich','فضاء الطالب')}</span></Link></AdminStudentGate>
       </nav>
       <Link className="de-admin-sidebar-home" href="/"><ArrowLeft size={18}/> {t('Retour au site','Zur Website','العودة إلى الموقع')}</Link>
     </aside>

@@ -1,6 +1,7 @@
 
 'use client'
 
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import {
@@ -349,7 +350,7 @@ export default function CorinaPage() {
 
       <header className="paul-header">
         <Link href="/espace-etudiant" className="paul-brand">
-          <GraduationCap size={27} />
+          <DeutschErfolgBrandLogo size={37}/>
           <span>
             <span>Deutsch</span>
             <strong>Erfolg</strong>
@@ -682,13 +683,13 @@ export default function CorinaPage() {
         .paul-page {
           min-height: 100vh;
           background: #f7f5f0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, sans-serif;
         }
 
         .paul-header {
           min-height: 68px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           padding: 0 7%;
           display: flex;
           justify-content: space-between;
@@ -707,7 +708,7 @@ export default function CorinaPage() {
         }
 
         .paul-brand svg {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .paul-brand span {
@@ -716,7 +717,7 @@ export default function CorinaPage() {
         }
 
         .paul-brand strong {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .back-link {
@@ -729,7 +730,7 @@ export default function CorinaPage() {
         }
 
         .back-link svg {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
           
         .paul-header-right {
@@ -751,7 +752,7 @@ export default function CorinaPage() {
         }
 
         .paul-timer svg {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .paul-timer-warning {
@@ -769,7 +770,7 @@ export default function CorinaPage() {
         }
 
         .paul-back svg {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .paul-content {
@@ -786,11 +787,11 @@ export default function CorinaPage() {
 
         .paul-breadcrumb span {
           margin: 0 8px;
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .paul-hero {
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           border-radius: 17px;
           color: white;
           padding: 30px 34px;
@@ -798,7 +799,7 @@ export default function CorinaPage() {
         }
 
         .paul-hero-label {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
           font-size: 11px;
           font-weight: 700;
           letter-spacing: 1.5px;
@@ -810,7 +811,7 @@ export default function CorinaPage() {
         }
 
         .paul-hero p {
-          color: #D2DAE5;
+          color: var(--de-school-c-d2dae5,#D2DAE5);
           font-size: 14px;
           line-height: 1.6;
         }
@@ -828,7 +829,7 @@ export default function CorinaPage() {
         }
 
         .paul-progress-label strong {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .paul-progress-track {
@@ -840,7 +841,7 @@ export default function CorinaPage() {
 
         .paul-progress-fill {
           height: 100%;
-          background: #b49760;
+          background: var(--de-school-c-b49760,#b49760);
           border-radius: 10px;
           transition: width .2s;
         }
@@ -861,21 +862,21 @@ export default function CorinaPage() {
           display: flex;
           align-items: center;
           gap: 9px;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-size: 13px;
           font-weight: 700;
         }
 
         .paul-language-label svg {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
         }
 
         .paul-language-bar select {
-          border: 1px solid #D9DFE8;
+          border: 1px solid var(--de-school-c-d9dfe8,#D9DFE8);
           border-radius: 8px;
           padding: 9px 13px;
-          background: #F9FAFC;
-          color: #192b43;
+          background: var(--de-school-c-f9fafc,#F9FAFC);
+          color: var(--de-school-c-192b43,#192b43);
           font-size: 13px;
           cursor: pointer;
         }
@@ -896,11 +897,11 @@ export default function CorinaPage() {
         .paul-titles h2 {
           font-size: 19px;
           margin: 0 0 8px;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
         }
 
         .paul-section-hint {
-          color: #7C8797;
+          color: var(--de-school-c-7c8797,#7C8797);
           font-size: 12px;
           line-height: 1.7;
           margin: 0 0 17px;
@@ -916,7 +917,7 @@ export default function CorinaPage() {
         }
 
         .paul-text-card.paul-target {
-          border: 2px dashed #b49760;
+          border: 2px dashed var(--de-school-c-b49760,#b49760);
           background: #FFFCF5;
           cursor: pointer;
         }
@@ -940,8 +941,8 @@ export default function CorinaPage() {
           flex-shrink: 0;
           display: grid;
           place-items: center;
-          background: #192b43;
-          color: #b49760;
+          background: var(--de-school-c-192b43,#192b43);
+          color: var(--de-school-c-b49760,#b49760);
           border-radius: 9px;
           font-weight: 700;
         }
@@ -954,13 +955,13 @@ export default function CorinaPage() {
           font-size: 13px;
           color: #626a75;
           background: #f7f5f0;
-          border: 2px dashed #D5DCE6;
+          border: 2px dashed var(--de-school-c-d5dce6,#D5DCE6);
           padding: 12px 16px;
           border-radius: 9px;
         }
 
         .paul-text-card.paul-target .paul-empty-slot {
-          border-color: #b49760;
+          border-color: var(--de-school-c-b49760,#b49760);
           background: #FFF8E9;
           color: #92733A;
         }
@@ -968,9 +969,9 @@ export default function CorinaPage() {
         .paul-assigned-title {
           flex: 1;
           min-height: 54px;
-          border: 1px solid #C9D9EA;
-          background: #EAF2FA;
-          color: #244D78;
+          border: 1px solid var(--de-school-c-c9d9ea,#C9D9EA);
+          background: var(--de-school-c-eaf2fa,#EAF2FA);
+          color: var(--de-school-c-244d78,#244D78);
           border-radius: 9px;
           padding: 12px 15px;
           text-align: left;
@@ -987,7 +988,7 @@ export default function CorinaPage() {
         .paul-german-text {
           font-size: 14px;
           line-height: 1.95;
-          color: #39475A;
+          color: var(--de-school-c-39475a,#39475A);
           margin: 0 0 17px;
         }
 
@@ -1003,7 +1004,7 @@ export default function CorinaPage() {
           padding: 11px 20px;
           border: 0;
           border-radius: 8px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
           font-size: 13px;
           font-weight: 700;
@@ -1074,17 +1075,17 @@ export default function CorinaPage() {
           align-items: center;
           gap: 7px;
           padding: 9px 12px;
-          border: 1px solid #E0E5ED;
+          border: 1px solid var(--de-school-c-e0e5ed,#E0E5ED);
           border-radius: 8px;
           background: #f7f5f0;
-          color: #53647A;
+          color: var(--de-school-c-53647a,#53647A);
           font-size: 12px;
           cursor: pointer;
         }
 
         .paul-help-button:hover,
         .paul-help-button.paul-active {
-          border-color: #b49760;
+          border-color: var(--de-school-c-b49760,#b49760);
           background: #FFFCF5;
           color: #8B6C31;
         }
@@ -1099,14 +1100,14 @@ export default function CorinaPage() {
         }
 
         .paul-translation {
-          background: #EEF5FC;
-          border-left: 3px solid #628DB9;
-          color: #294B70;
+          background: var(--de-school-c-eef5fc,#EEF5FC);
+          border-left: 3px solid var(--de-school-c-628db9,#628DB9);
+          color: var(--de-school-c-294b70,#294B70);
         }
 
         .paul-explanation {
           background: #FFF8EA;
-          border-left: 3px solid #b49760;
+          border-left: 3px solid var(--de-school-c-b49760,#b49760);
           color: #6D572D;
         }
 
@@ -1150,7 +1151,7 @@ export default function CorinaPage() {
 
         .paul-titles-heading span {
           font-size: 11px;
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           background: #F8F1E3;
           padding: 6px 9px;
           border-radius: 20px;
@@ -1170,7 +1171,7 @@ export default function CorinaPage() {
         }
 
         .paul-title-item.paul-chosen {
-          border-color: #b49760;
+          border-color: var(--de-school-c-b49760,#b49760);
           background: #FFFCF5;
         }
 
@@ -1185,7 +1186,7 @@ export default function CorinaPage() {
           border: 1px solid transparent;
           border-radius: 8px;
           background: white;
-          color: #344258;
+          color: var(--de-school-c-344258,#344258);
           cursor: grab;
           font-size: 13px;
           line-height: 1.6;
@@ -1204,12 +1205,12 @@ export default function CorinaPage() {
         }
 
         .paul-title-option:hover:not(:disabled) {
-          border-color: #b49760;
+          border-color: var(--de-school-c-b49760,#b49760);
           background: #FFFCF5;
         }
 
         .paul-title-option.paul-selected {
-          border: 2px solid #b49760;
+          border: 2px solid var(--de-school-c-b49760,#b49760);
           background: #FFFCF5;
         }
 
@@ -1247,7 +1248,7 @@ export default function CorinaPage() {
           padding: 12px;
           background: #f7f5f0;
           border-radius: 8px;
-          color: #45556B;
+          color: var(--de-school-c-45556b,#45556B);
           font-size: 12px;
           line-height: 1.7;
         }
@@ -1293,7 +1294,7 @@ export default function CorinaPage() {
         }
 
         .paul-check-button {
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
         }
 
@@ -1318,12 +1319,12 @@ export default function CorinaPage() {
         }
 
         .paul-score strong {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           font-size: 22px;
         }
 
         .paul-score span {
-          color: #64748B;
+          color: var(--de-school-c-64748b,#64748B);
           font-size: 13px;
         }
 
@@ -1400,10 +1401,10 @@ export default function CorinaPage() {
         /* Deutsch Erfolg — Premium exams */
         .paul-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .paul-page, .paul-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
-        .paul-page .paul-hero { background: #192b43; border: 1px solid #314359; border-radius: 12px; box-shadow: none; text-align: start; }
+        .paul-page .paul-hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .paul-page .paul-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }
         [dir="rtl"] .paul-page .paul-hero h1, .paul-page[dir="rtl"] .paul-hero h1 { font-family: 'Tajawal', Arial, sans-serif; }
-        .paul-page a:focus-visible, .paul-page button:focus-visible, .paul-page select:focus-visible { outline: 2px solid #b49760; outline-offset: 3px; }
+        .paul-page a:focus-visible, .paul-page button:focus-visible, .paul-page select:focus-visible { outline: 2px solid var(--de-school-c-b49760,#b49760); outline-offset: 3px; }
         .paul-page .paul-text-card,
         .paul-page .paul-titles { border-radius: 10px; box-shadow: none; }
         @media (prefers-reduced-motion: reduce) {

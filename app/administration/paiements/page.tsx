@@ -1,5 +1,6 @@
 
 'use client'
+import SectionBrand from '@/components/SectionBrand'
 import AdminLoader from '../AdminLoader'
 
 import { useEffect, useMemo, useState } from 'react'
@@ -30,9 +31,11 @@ import {
   Filter,
 } from 'lucide-react'
 
+// DE_ARCHIVED_PAYMENTS_V1
 type Paiement = {
   id: string
-  student_id: string
+  student_id: string | null
+  archived_student_id: string | null
   amount_dh: number
   payment_method: string
   payment_note: string | null
@@ -62,11 +65,11 @@ export default function PaiementsPage() {
     setChargement(true)
     setErreur('')
 
-    const [paiementsResult, etudiantsResult] = await Promise.all([
+    const [paiementsResult, etudiantsResult, archivesResult] = await Promise.all([
       supabase
         .from('pro_payments')
         .select(
-          'id, student_id, amount_dh, payment_method, payment_note, created_at, cancelled_at, cancellation_reason, cancelled_by, subscription_history_id'
+          'id, student_id, archived_student_id, amount_dh, payment_method, payment_note, created_at, cancelled_at, cancellation_reason, cancelled_by, subscription_history_id'
         )
         .order('created_at', { ascending: false }),
 
@@ -74,6 +77,8 @@ export default function PaiementsPage() {
         .from('profiles')
         .select('id, full_name, email')
         .eq('role', 'student'),
+
+      supabase.rpc('admin_deleted_student_payment_identities'),
     ])
 
     if (paiementsResult.error) {
@@ -85,7 +90,10 @@ export default function PaiementsPage() {
     if (etudiantsResult.error) {
       setErreur(etudiantsResult.error.message)
     } else {
-      setEtudiants((etudiantsResult.data || []) as Etudiant[])
+      setEtudiants([
+        ...((etudiantsResult.data || []) as Etudiant[]),
+        ...(!archivesResult.error && Array.isArray(archivesResult.data) ? archivesResult.data as Etudiant[] : []),
+      ])
     }
 
     setChargement(false)
@@ -129,11 +137,11 @@ export default function PaiementsPage() {
   const paiementsFiltres = useMemo(() => {
     return paiements.filter((paiement) => {
       const etudiant = etudiants.find(
-        (e) => e.id === paiement.student_id
+        (e) => e.id === (paiement.student_id || paiement.archived_student_id)
       )
 
       const texte =
-        `${etudiant?.full_name || ''} ${etudiant?.email || ''}`.toLowerCase()
+        `${etudiant?.full_name || ''} ${etudiant?.email || ''} ${paiement.archived_student_id ? 'Compte supprim\u00e9' : ''}`.toLowerCase()
 
       const correspondRecherche = texte.includes(
         recherche.toLowerCase().trim()
@@ -191,14 +199,7 @@ export default function PaiementsPage() {
   return (
     <main className="admin-layout">
       <aside className="admin-sidebar">
-        <Link href="/" className="admin-brand">
-          <span className="brand-mark">
-            <GraduationCap size={22} />
-          </span>
-          <span>
-            Deutsch <b>Erfolg</b>
-          </span>
-        </Link>
+        <div className="admin-brand"><SectionBrand area="admin"/></div>
 
         <div className="admin-sidebar-label">MENU PRINCIPAL</div>
 
@@ -267,12 +268,7 @@ export default function PaiementsPage() {
 
       <section className="admin-main">
         <header className="admin-topbar">
-          <div className="admin-mobile-brand">
-            <span className="brand-mark">
-              <GraduationCap size={21} />
-            </span>
-            Deutsch <b>Erfolg</b>
-          </div>
+          <div className="admin-mobile-brand"><SectionBrand area="admin" compact/></div>
 
           <div className="admin-search topbar-search">
             <Search size={17} />
@@ -519,7 +515,7 @@ export default function PaiementsPage() {
                   <tbody>
                     {paiementsFiltres.map((paiement) => {
                       const etudiant = etudiants.find(
-                        (e) => e.id === paiement.student_id
+                        (e) => e.id === (paiement.student_id || paiement.archived_student_id)
                       )
 
                       const estAnnule = !!paiement.cancelled_at
@@ -538,10 +534,11 @@ export default function PaiementsPage() {
                               </div>
                               <div>
                                 <strong>
-                                  {etudiant?.full_name || 'Sans nom'}
+                                  {etudiant?.full_name || (paiement.archived_student_id ? 'Compte supprim\u00e9' : 'Sans nom')}
                                 </strong>
                                 <span>
-                                  {etudiant?.email || 'E-mail indisponible'}
+                                  {etudiant?.email || (paiement.archived_student_id ? 'Historique conserv\u00e9' : 'E-mail indisponible')}
+                                  {paiement.archived_student_id && <small style={{ display: 'block', color: '#806337', fontWeight: 600 }}>{'Compte supprim\u00e9'}</small>}
                                 </span>
                               </div>
                             </div>

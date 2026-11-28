@@ -71,14 +71,17 @@ export async function POST(request: Request) {
     // DE_ADMIN_LEARNING_V1
     if (profile.role === 'admin') {
       const { data: adminLearningAccess, error: adminLearningError } = await supabase.rpc('admin_my_access')
-      if (adminLearningError || !adminLearningAccess || typeof adminLearningAccess.owner !== 'boolean' || !Array.isArray(adminLearningAccess.permissions)) {
+  const {data: v46Allowed,error: v46Error}=await supabase.rpc('admin_v46_learning_allowed')
+      if (v46Error || v46Allowed!==true || adminLearningError || !adminLearningAccess || typeof adminLearningAccess.owner !== 'boolean' || !Array.isArray(adminLearningAccess.permissions)) {
         return NextResponse.json({ error: 'Administration access denied.' }, { status: 403 })
       }
     }
 
-    const isPro = profile.role === 'admin' || profile.is_pro === true &&
-      typeof profile.pro_until === 'string' &&
-      Date.parse(profile.pro_until) > Date.now()
+    // CAMPUS_V442_ACCESS: use the authenticated caller, never a service-role client.
+    const {data: campusEntitlement, error: campusEntitlementError} = await supabase.rpc('campus_v4_access')
+    if (campusEntitlementError || !campusEntitlement || typeof campusEntitlement.effective_pro !== 'boolean' || typeof campusEntitlement.professional !== 'boolean') return NextResponse.json({error: 'Impossible de verifier les droits PRO.'}, {status: 503})
+    if (campusEntitlement.professional === true) return NextResponse.json({error: 'Compte professionnel non autorise.'}, {status: 403})
+    const isPro = profile.role === 'admin' || campusEntitlement.effective_pro === true
 
     const maxBodySize = 256 * 1024
     const reader = request.body?.getReader()

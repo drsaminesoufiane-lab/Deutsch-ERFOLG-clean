@@ -1,5 +1,6 @@
 
 'use client'
+import SectionBrand from '@/components/SectionBrand'
 import AdminLoader from '../AdminLoader'
 
 import { useEffect, useState } from 'react'
@@ -255,12 +256,7 @@ export default function TachesPage() {
     <main className="admin-layout">
 
       <aside className="admin-sidebar">
-        <Link href="/" className="admin-brand">
-          <span className="brand-mark">
-            <GraduationCap size={22} />
-          </span>
-          <span>Deutsch <b>Erfolg</b></span>
-        </Link>
+        <div className="admin-brand"><SectionBrand area="admin"/></div>
 
         <div className="admin-sidebar-label">MENU PRINCIPAL</div>
 
@@ -295,12 +291,7 @@ export default function TachesPage() {
       <section className="admin-main">
 
         <header className="admin-topbar">
-          <div className="admin-mobile-brand">
-            <span className="brand-mark">
-              <GraduationCap size={21} />
-            </span>
-            Deutsch <b>Erfolg</b>
-          </div>
+          <div className="admin-mobile-brand"><SectionBrand area="admin" compact/></div>
 
           <div className="task-topbar-title">
             <Bell size={17} />

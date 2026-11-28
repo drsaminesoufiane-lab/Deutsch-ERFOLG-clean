@@ -1,5 +1,6 @@
 
 'use client'
+import SectionBrand from '@/components/SectionBrand'
 import { Mic as SpeakingMenuIcon } from 'lucide-react'
 // DE_SPEAKING_HUB_V1
 import { NotebookPen } from 'lucide-react'
@@ -62,6 +63,7 @@ const administrationLabel = {
     dictionaryLabel.de
 
   const menu = [
+    { label: ({fr:'Mon école',de:'Meine Schule',en:'My school',ar:'مدرستي'} as Record<string,string>)[currentLanguage || 'de'] || 'Meine Schule', Icon: GraduationCap, href: '/espace-etudiant/mon-ecole' },
     {
       label: t.sidebar.dashboard,
       Icon: LayoutDashboard,
@@ -141,26 +143,13 @@ const administrationLabel = {
       </button>
 
       <aside id="student-navigation" className={`student-sidebar ${menuOpen ? 'open' : ''}`}>
-        <div className="student-brand">
-          <div className="student-brand-icon">
-            <GraduationCap size={25} strokeWidth={2.2} />
-          </div>
-
-          <div className="brand-name">
-            <div className="brand-title">
-              Deutsch <strong>Erfolg</strong>
-            </div>
-            <span>DEUTSCH LERNEN. ZIELE ERREICHEN.</span>
-          </div>
-
-          <button
+        <div className="student-brand"><SectionBrand area="student"/><button
             className="close-menu"
             onClick={() => setMenuOpen(false)}
             aria-label="Fermer le menu"
           >
             <X size={21} />
-          </button>
-        </div>
+          </button></div>
 
         <StudentXP />
 
@@ -232,13 +221,13 @@ const administrationLabel = {
           display: flex;
           flex-direction: column;
           padding: 26px 17px 18px;
-          background: var(--de-navy, #192b43);
+          background: var(--de-navy, var(--de-school-c-192b43,#192b43));
           color: #f8f6f1;
           border-inline-end: 1px solid rgba(255,255,255,.09);
           overflow-y: auto;
           overscroll-behavior: contain;
           scrollbar-width: thin;
-          scrollbar-color: #516076 transparent;
+          scrollbar-color: var(--de-school-c-516076,#516076) transparent;
           box-shadow: none;
           font-family: var(--de-sans, 'Plus Jakarta Sans', Arial, sans-serif);
         }
@@ -257,16 +246,16 @@ const administrationLabel = {
           width: 39px;
           height: 39px;
           flex-shrink: 0;
-          border: 1px solid rgba(227,203,150,.35);
+          border: 1px solid var(--de-school-c-e3cb9659,rgba(227,203,150,.35));
           border-radius: 8px;
           background: transparent;
-          color: var(--de-gold-light, #e3cb96);
+          color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96));
         }
         .student-sidebar .brand-name { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
         .student-sidebar .brand-title { font-family: var(--de-serif, Georgia, serif); font-size: 21px; font-weight: 400; line-height: 1.1; white-space: nowrap; letter-spacing: -.5px; }
-        .student-sidebar .brand-title strong { color: var(--de-gold-light, #e3cb96); font-weight: 400; }
-        .student-sidebar .brand-name > span { color: #b0bdcc; font-size: 7px; line-height: 1.5; letter-spacing: .65px; font-weight: 500; }
-        .student-sidebar .sidebar-label { padding: 0 10px 12px; color: #aebdce; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; }
+        .student-sidebar .brand-title strong { color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); font-weight: 400; }
+        .student-sidebar .brand-name > span { color: var(--de-school-c-b0bdcc,#b0bdcc); font-size: 7px; line-height: 1.5; letter-spacing: .65px; font-weight: 500; }
+        .student-sidebar .sidebar-label { padding: 0 10px 12px; color: var(--de-school-c-aebdce,#aebdce); font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; }
         .student-sidebar .student-menu { display: flex; flex-direction: column; gap: 5px; flex-shrink: 0; }
         .student-sidebar .student-menu-item {
           display: flex;
@@ -276,35 +265,35 @@ const administrationLabel = {
           padding: 11px 10px;
           border-inline-start: 2px solid transparent;
           border-radius: 5px;
-          color: #d1dae5;
+          color: var(--de-school-c-d1dae5,#d1dae5);
           text-decoration: none;
           font-size: 12px;
           line-height: 1.5;
           font-weight: 500;
           transition: background .18s ease, color .18s ease, border-color .18s ease;
         }
-        .student-sidebar .student-menu-item > svg { flex-shrink: 0; color: #adbacb; }
+        .student-sidebar .student-menu-item > svg { flex-shrink: 0; color: var(--de-school-c-adbacb,#adbacb); }
         .student-sidebar .student-menu-item > span:not(.menu-active-dot) { flex: 1; min-width: 0; overflow-wrap: anywhere; }
         .student-sidebar .student-menu-item:hover { background: rgba(255,255,255,.055); color: #fff; }
-        .student-sidebar .student-menu-item.active { background: #ffffff0d; color: var(--de-gold-light, #e3cb96); border-inline-start-color: var(--de-gold, #b49760); font-weight: 650; }
-        .student-sidebar .student-menu-item.active > svg { color: var(--de-gold-light, #e3cb96); }
-        .student-sidebar .menu-active-dot { width: 5px; height: 5px; flex-shrink: 0; border-radius: 50%; background: var(--de-gold-light, #e3cb96); margin-inline-start: auto; }
+        .student-sidebar .student-menu-item.active { background: #ffffff0d; color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); border-inline-start-color: var(--de-gold, var(--de-school-c-b49760,#b49760)); font-weight: 650; }
+        .student-sidebar .student-menu-item.active > svg { color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); }
+        .student-sidebar .menu-active-dot { width: 5px; height: 5px; flex-shrink: 0; border-radius: 50%; background: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); margin-inline-start: auto; }
         .student-sidebar .sidebar-bottom { margin-top: auto; padding-top: 25px; flex-shrink: 0; }
         .student-sidebar .student-switch-admin {
           margin-bottom: 14px;
-          border: 1px solid rgba(227,203,150,.45);
+          border: 1px solid var(--de-school-c-e3cb9673,rgba(227,203,150,.45));
           border-radius: 6px;
-          color: var(--de-gold-light, #e3cb96);
+          color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96));
         }
-        .student-sidebar .student-switch-admin > svg { color: var(--de-gold-light, #e3cb96); }
-        .student-sidebar .student-switch-admin:hover { background: rgba(227,203,150,.12); color: var(--de-gold-light, #e3cb96); }
-        .student-sidebar .sidebar-help { padding: 14px 12px; border-top: 1px solid rgba(255,255,255,.12); border-bottom: 1px solid rgba(255,255,255,.12); color: var(--de-gold-light, #e3cb96); }
+        .student-sidebar .student-switch-admin > svg { color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); }
+        .student-sidebar .student-switch-admin:hover { background: var(--de-school-c-e3cb961f,rgba(227,203,150,.12)); color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); }
+        .student-sidebar .sidebar-help { padding: 14px 12px; border-top: 1px solid rgba(255,255,255,.12); border-bottom: 1px solid rgba(255,255,255,.12); color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); }
         .student-sidebar .help-icon { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; }
         .student-sidebar .sidebar-help strong { display: block; margin-top: 7px; color: #f8f6f1; font-size: 12px; font-weight: 600; }
-        .student-sidebar .sidebar-help p { margin: 5px 0 0; color: #b8c4d2; font-size: 11px; line-height: 1.65; }
-        .student-sidebar .logout-button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 12px 10px 0; background: none; border: 0; color: #d1dae5; font-size: 12px; text-align: start; cursor: pointer; transition: color .18s ease; }
+        .student-sidebar .sidebar-help p { margin: 5px 0 0; color: var(--de-school-c-b8c4d2,#b8c4d2); font-size: 11px; line-height: 1.65; }
+        .student-sidebar .logout-button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 12px 10px 0; background: none; border: 0; color: var(--de-school-c-d1dae5,#d1dae5); font-size: 12px; text-align: start; cursor: pointer; transition: color .18s ease; }
         .student-sidebar .logout-button:hover { color: #f4bdbd; }
-        .student-sidebar :is(a,button):focus-visible, .student-sidebar-mobile-button:focus-visible { outline: 2px solid var(--de-gold-light, #e3cb96); outline-offset: 2px; }
+        .student-sidebar :is(a,button):focus-visible, .student-sidebar-mobile-button:focus-visible { outline: 2px solid var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); outline-offset: 2px; }
         .student-sidebar .close-menu, .student-sidebar-mobile-button, .student-overlay { display: none; }
         [dir="rtl"] .student-sidebar { left: auto; right: 0; font-family: 'Tajawal', Arial, sans-serif; }
         [dir="rtl"] .student-sidebar .brand-name { direction: ltr; }
@@ -312,12 +301,12 @@ const administrationLabel = {
         @media (max-width: 700px) {
           .student-sidebar { width: min(255px, 90vw); transform: translateX(-100%); visibility: hidden; transition: transform .22s ease, visibility .22s; box-shadow: none; }
           .student-sidebar.open { transform: translateX(0); visibility: visible; box-shadow: 8px 0 28px rgba(0,0,0,.16); }
-          .student-sidebar .close-menu { display: grid; place-items: center; flex-shrink: 0; width: 26px; height: 36px; margin-inline-start: auto; padding: 0; border: 0; background: transparent; color: #e3cb96; cursor: pointer; }
+          .student-sidebar .close-menu { display: grid; place-items: center; flex-shrink: 0; width: 26px; height: 36px; margin-inline-start: auto; padding: 0; border: 0; background: transparent; color: var(--de-school-c-e3cb96,#e3cb96); cursor: pointer; }
           .student-sidebar .student-brand { gap: 7px; }
           .student-sidebar .brand-title { font-size: 18px; }
           .student-sidebar .brand-name > span { font-size: 6px; letter-spacing: .35px; }
-          .student-sidebar-mobile-button { display: grid; place-items: center; position: fixed; top: 16px; left: 15px; z-index: 50; width: 42px; height: 42px; border: 1px solid var(--de-border, #e3ded3); border-radius: 8px; background: var(--de-white, #fff); color: var(--de-navy, #192b43); cursor: pointer; }
-          .student-overlay { display: block; position: fixed; inset: 0; background: rgba(10,20,35,.48); z-index: 90; }
+          .student-sidebar-mobile-button { display: grid; place-items: center; position: fixed; top: 16px; left: 15px; z-index: 50; width: 42px; height: 42px; border: 1px solid var(--de-border, #e3ded3); border-radius: 8px; background: var(--de-white, #fff); color: var(--de-navy, var(--de-school-c-192b43,#192b43)); cursor: pointer; }
+          .student-overlay { display: block; position: fixed; inset: 0; background: var(--de-school-c-0a14237a,rgba(10,20,35,.48)); z-index: 90; }
           [dir="rtl"] .student-sidebar { transform: translateX(100%); }
           [dir="rtl"] .student-sidebar.open { transform: translateX(0); }
           [dir="rtl"] .student-sidebar-mobile-button { left: auto; right: 15px; }

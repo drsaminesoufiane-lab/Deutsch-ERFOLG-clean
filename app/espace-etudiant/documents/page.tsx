@@ -1,6 +1,7 @@
 
 'use client'
 
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import Link from 'next/link'
 import {
   GraduationCap, ArrowLeft, FileText, Download,
@@ -17,7 +18,7 @@ export default function DocumentsPage() {
     <main className="documents-page">
       <header className="documents-header">
         <Link href="/espace-etudiant" className="documents-logo">
-          <GraduationCap size={27} />
+          <DeutschErfolgBrandLogo size={37}/>
           <span>Deutsch <b>Erfolg</b></span>
         </Link>
         <Link href="/espace-etudiant" className="documents-back">
@@ -59,13 +60,13 @@ export default function DocumentsPage() {
       <style jsx global>{`
         .documents-page {
           min-height: 100vh;
-          background: #f7f8fa;
-          color: #172b4d;
+          background: var(--de-school-c-f7f8fa,#f7f8fa);
+          color: var(--de-school-c-172b4d,#172b4d);
           font-family: Arial, sans-serif;
         }
         .documents-header {
           height: 76px;
-          background: #172b4d;
+          background: var(--de-school-c-172b4d,#172b4d);
           color: white;
           padding: 0 7%;
           display: flex;
@@ -80,8 +81,8 @@ export default function DocumentsPage() {
           text-decoration: none;
           font-size: 20px;
         }
-        .documents-logo svg { color: #d6b56d; }
-        .documents-logo b { color: #d6b56d; }
+        .documents-logo svg { color: var(--de-school-c-d6b56d,#d6b56d); }
+        .documents-logo b { color: var(--de-school-c-d6b56d,#d6b56d); }
         .documents-back {
           color: white;
           text-decoration: none;
@@ -102,7 +103,7 @@ export default function DocumentsPage() {
           margin-bottom: 32px;
         }
         .documents-eyebrow {
-          color: #b8954d;
+          color: var(--de-school-c-b8954d,#b8954d);
           font-size: 12px;
           font-weight: bold;
           letter-spacing: 2px;
@@ -111,29 +112,29 @@ export default function DocumentsPage() {
           font-size: 34px;
           margin: 12px 0;
         }
-        .documents-heading p { color: #778397; }
+        .documents-heading p { color: var(--de-school-c-778397,#778397); }
         .documents-heading-icon {
           width: 75px;
           height: 75px;
           border-radius: 20px;
           background: #f0e8d7;
-          color: #b8954d;
+          color: var(--de-school-c-b8954d,#b8954d);
           display: grid;
           place-items: center;
         }
         .documents-info {
           background: white;
-          border: 1px solid #e8ebf0;
+          border: 1px solid var(--de-school-c-e8ebf0,#e8ebf0);
           border-radius: 12px;
           padding: 18px;
           display: flex;
           gap: 12px;
           align-items: center;
-          color: #647187;
+          color: var(--de-school-c-647187,#647187);
           font-size: 14px;
           margin-bottom: 28px;
         }
-        .documents-info svg { color: #b8954d; flex-shrink: 0; }
+        .documents-info svg { color: var(--de-school-c-b8954d,#b8954d); flex-shrink: 0; }
         .documents-grid {
           display: grid;
           grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -141,7 +142,7 @@ export default function DocumentsPage() {
         }
         .document-card {
           background: white;
-          border: 1px solid #e8ebf0;
+          border: 1px solid var(--de-school-c-e8ebf0,#e8ebf0);
           border-radius: 16px;
           padding: 26px;
         }
@@ -152,31 +153,31 @@ export default function DocumentsPage() {
           place-items: center;
           border-radius: 13px;
           background: #f0e8d7;
-          color: #b8954d;
+          color: var(--de-school-c-b8954d,#b8954d);
           margin-bottom: 20px;
         }
         .document-level {
-          color: #b8954d;
+          color: var(--de-school-c-b8954d,#b8954d);
           font-size: 12px;
           font-weight: bold;
           letter-spacing: 1px;
         }
         .document-card h2 { font-size: 20px; margin: 9px 0; }
         .document-card p {
-          color: #778397;
+          color: var(--de-school-c-778397,#778397);
           font-size: 14px;
           line-height: 1.6;
           min-height: 44px;
         }
         .document-footer {
-          border-top: 1px solid #edf0f4;
+          border-top: 1px solid var(--de-school-c-edf0f4,#edf0f4);
           padding-top: 17px;
           margin-top: 18px;
           display: flex;
           justify-content: space-between;
           align-items: center;
           font-size: 12px;
-          color: #778397;
+          color: var(--de-school-c-778397,#778397);
         }
         .document-coming {
           background: #f4f1e9;
@@ -196,11 +197,11 @@ export default function DocumentsPage() {
         /* DE_STUDENT_ACCOUNT_PREMIUM_V1 */
 
 .documents-page {
-  --pe-navy: var(--de-navy, #192b43);
+  --pe-navy: var(--de-navy, var(--de-school-c-192b43,#192b43));
   --pe-ivory: var(--de-ivory, #f7f5f0);
   --pe-border: var(--de-border, #e3ded3);
   --pe-muted: var(--de-muted, #626a75);
-  --pe-gold: var(--de-gold-text, #806337);
+  --pe-gold: var(--de-gold-text, var(--de-school-c-806337,#806337));
   --pe-tint: var(--de-tint, #f1ece2);
   background: var(--pe-ivory); color: var(--pe-navy);
   font-family: var(--de-sans, Arial, sans-serif); text-align: start;
@@ -233,7 +234,7 @@ export default function DocumentsPage() {
 .documents-page .documents-info { border: 1px solid var(--pe-border); background: var(--pe-tint); color: var(--pe-navy); border-radius: 9px; font-size: 13px; line-height: 1.6; }
 .documents-page .documents-info svg { color: var(--pe-gold); }
 .documents-page .documents-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
-.documents-page .document-card { padding: 23px; border: 1px solid var(--pe-border); border-radius: 10px; box-shadow: var(--de-shadow, 0 3px 12px rgba(25,43,67,.045)); display: flex; flex-direction: column; min-width: 0; }
+.documents-page .document-card { padding: 23px; border: 1px solid var(--pe-border); border-radius: 10px; box-shadow: var(--de-shadow, 0 3px 12px var(--de-school-c-192b430b,rgba(25,43,67,.045))); display: flex; flex-direction: column; min-width: 0; }
 .documents-page .document-icon { width: 48px; height: 48px; margin-bottom: 16px; }
 .documents-page .document-level { color: var(--pe-gold); font-size: 11px; font-weight: 600; }
 .documents-page .document-card h2 { font-size: 24px; }

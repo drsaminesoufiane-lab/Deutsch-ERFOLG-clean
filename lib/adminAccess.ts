@@ -7,9 +7,11 @@ export const permissions = Object.keys(permissionLabels) as Permission[]
 export const has = (access: Access | null, p: Permission) => !!access && (access.owner || access.permissions.includes(p))
 export const management = (access: Access | null) => ['appoint','edit_admins','revoke_admins','audit'].some(p=>has(access,p as Permission))
 export const links: {url:string; label:string; permission?: Permission}[] = [
+ {url:'/administration/campus',label:'Campus & Partenaires'},
  {url:'/administration',label:'Tableau de bord'}, {url:'/administration/etudiants',label:'Étudiants',permission:'students'}, {url:'/administration/taches',label:'Tâches',permission:'tasks'}, {url:'/administration/paiements',label:'Paiements',permission:'finance'}, {url:'/administration/statistiques',label:'Statistiques',permission:'stats'}, {url:'/administration/administrateurs',label:'Administrateurs'}, {url:'/administration/journal',label:'Journal d’activité'}, {url:'/administration/resultats',label:'Suivi des résultats',permission:'results'}, {url:'/administration/parametres',label:'Paramètres'},
 ]
 export function allowedPath(access: Access | null, path: string) {
+ if (path==='/administration/campus'||path.startsWith('/administration/campus/')) return !!access?.owner
  if (path==='/administration/cours'||path.startsWith('/administration/cours/')) return false
  if (!access) return false
  if (path==='/administration/parametres'||path==='/administration/parametres/') return true

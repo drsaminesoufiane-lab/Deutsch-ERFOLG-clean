@@ -1,6 +1,7 @@
 
 'use client'
 
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import Link from 'next/link'
 import { useState } from 'react'
 import {
@@ -98,7 +99,7 @@ export default function SprachbausteineB1Page() {
 
       <header className="sprach-header">
         <Link href="/espace-etudiant" className="sprach-brand">
-          <GraduationCap size={27} />
+          <DeutschErfolgBrandLogo size={37}/>
           Deutsch <strong>Erfolg</strong>
         </Link>
 
@@ -323,13 +324,13 @@ export default function SprachbausteineB1Page() {
         .sprach-page {
           min-height: 100vh;
           background: #f7f5f0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, sans-serif;
         }
 
         .sprach-header {
           height: 76px;
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           display: flex;
           align-items: center;
           justify-content: space-between;
@@ -347,11 +348,11 @@ export default function SprachbausteineB1Page() {
         }
 
         .sprach-brand svg {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .sprach-brand strong {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .sprach-back {
@@ -383,20 +384,20 @@ export default function SprachbausteineB1Page() {
         }
 
         .sprach-breadcrumb strong {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
         }
 
         /* HERO */
 
         .sprach-hero {
-          background: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
           color: white;
           padding: 38px;
           border-radius: 18px;
           position: relative;
           overflow: hidden;
           margin-bottom: 38px;
-          box-shadow: 0 12px 30px rgba(23,43,77,.13);
+          box-shadow: 0 12px 30px var(--de-school-c-172b4d21,rgba(23,43,77,.13));
         }
 
         .sprach-hero-top {
@@ -411,16 +412,16 @@ export default function SprachbausteineB1Page() {
           height: 58px;
           display: grid;
           place-items: center;
-          background: rgba(214,181,109,.13);
-          border: 1px solid rgba(214,181,109,.35);
+          background: var(--de-school-c-d6b56d21,rgba(214,181,109,.13));
+          border: 1px solid var(--de-school-c-d6b56d59,rgba(214,181,109,.35));
           border-radius: 14px;
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .sprach-hero-badge {
-          color: #b49760;
-          border: 1px solid rgba(214,181,109,.45);
-          background: rgba(214,181,109,.10);
+          color: var(--de-school-c-b49760,#b49760);
+          border: 1px solid var(--de-school-c-d6b56d73,rgba(214,181,109,.45));
+          background: var(--de-school-c-d6b56d1a,rgba(214,181,109,.10));
           padding: 8px 13px;
           border-radius: 30px;
           font-size: 10px;
@@ -443,7 +444,7 @@ export default function SprachbausteineB1Page() {
         }
 
         .sprach-hero-main p {
-          color: #D2DAE5;
+          color: var(--de-school-c-d2dae5,#D2DAE5);
           font-size: 14px;
           line-height: 1.8;
           max-width: 520px;
@@ -451,7 +452,7 @@ export default function SprachbausteineB1Page() {
         }
 
         .sprach-eyebrow {
-          color: #B8954D;
+          color: var(--de-school-c-b8954d,#B8954D);
           font-size: 10px;
           font-weight: 700;
           letter-spacing: 1.4px;
@@ -488,12 +489,12 @@ export default function SprachbausteineB1Page() {
         }
 
         .sprach-stats strong {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
           font-size: 23px;
         }
 
         .sprach-stats span {
-          color: #D2DAE5;
+          color: var(--de-school-c-d2dae5,#D2DAE5);
           font-size: 11px;
         }
 
@@ -514,7 +515,7 @@ export default function SprachbausteineB1Page() {
           font-size: 30px;
           font-weight: 800;
           letter-spacing: -.7px;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           margin: 10px 0 0;
           line-height: 1.2;
         }
@@ -535,24 +536,24 @@ export default function SprachbausteineB1Page() {
           border: 1px solid #e3ded3;
           border-radius: 14px;
           background: #FFFFFF;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           text-align: left;
           cursor: pointer;
           transition: all .25s ease;
-          box-shadow: 0 3px 12px rgba(23,43,77,.035);
+          box-shadow: 0 3px 12px var(--de-school-c-172b4d09,rgba(23,43,77,.035));
         }
 
         .sprach-tab:hover {
-          border-color: #b49760;
+          border-color: var(--de-school-c-b49760,#b49760);
           transform: translateY(-4px);
-          box-shadow: 0 10px 22px rgba(23,43,77,.09);
+          box-shadow: 0 10px 22px var(--de-school-c-172b4d17,rgba(23,43,77,.09));
         }
 
         .sprach-tab.active {
-          background: #192b43;
-          border-color: #192b43;
+          background: var(--de-school-c-192b43,#192b43);
+          border-color: var(--de-school-c-192b43,#192b43);
           color: white;
-          box-shadow: 0 9px 22px rgba(23,43,77,.18);
+          box-shadow: 0 9px 22px var(--de-school-c-172b4d2e,rgba(23,43,77,.18));
         }
 
         .sprach-tab-number {
@@ -562,14 +563,14 @@ export default function SprachbausteineB1Page() {
           height: 46px;
           border-radius: 11px;
           background: #f1ece2;
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           font-size: 18px;
           font-weight: 800;
         }
 
         .sprach-tab.active .sprach-tab-number {
-          background: #b49760;
-          color: #192b43;
+          background: var(--de-school-c-b49760,#b49760);
+          color: var(--de-school-c-192b43,#192b43);
         }
 
         .sprach-tab-content {
@@ -582,7 +583,7 @@ export default function SprachbausteineB1Page() {
         .sprach-tab-content strong {
           font-size: 19px;
           font-weight: 800;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
         }
 
         .sprach-tab.active .sprach-tab-content strong {
@@ -591,22 +592,22 @@ export default function SprachbausteineB1Page() {
 
         .sprach-tab-content small {
           font-size: 11px;
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           font-weight: 600;
         }
 
         .sprach-tab.active .sprach-tab-content small {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .sprach-tab-arrow {
           font-size: 22px;
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           transition: transform .2s ease;
         }
 
         .sprach-tab.active .sprach-tab-arrow {
-          color: #b49760;
+          color: var(--de-school-c-b49760,#b49760);
         }
 
         .sprach-tab:hover .sprach-tab-arrow {
@@ -634,12 +635,12 @@ export default function SprachbausteineB1Page() {
         .sprach-list-heading h2 {
           font-size: 22px;
           font-weight: 800;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           margin: 9px 0 0;
         }
 
         .sprach-total {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           font-size: 11px;
           font-weight: 700;
           white-space: nowrap;
@@ -661,15 +662,15 @@ export default function SprachbausteineB1Page() {
           align-items: center;
           background: #FFFFFF;
           text-decoration: none;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           transition: all .22s ease;
           min-width: 0;
         }
 
         .sprach-exercise-card:hover {
-          border-color: #b49760;
+          border-color: var(--de-school-c-b49760,#b49760);
           transform: translateY(-3px);
-          box-shadow: 0 8px 20px rgba(23,43,77,.07);
+          box-shadow: 0 8px 20px var(--de-school-c-172b4d12,rgba(23,43,77,.07));
         }
 
         .sprach-exercise-number {
@@ -677,13 +678,13 @@ export default function SprachbausteineB1Page() {
           height: 40px;
           display: grid;
           place-items: center;
-          background: #192b43;
-          color: #b49760;
+          background: var(--de-school-c-192b43,#192b43);
+          color: var(--de-school-c-b49760,#b49760);
           border-radius: 11px;
           font-size: 13px;
           font-weight: 800;
           letter-spacing: .4px;
-          box-shadow: 0 3px 8px rgba(23,43,77,.12);
+          box-shadow: 0 3px 8px var(--de-school-c-172b4d1f,rgba(23,43,77,.12));
         }
 
         .sprach-exercise-info {
@@ -695,7 +696,7 @@ export default function SprachbausteineB1Page() {
 
         .sprach-exercise-info h3 {
           margin: 0;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           font-size: 14px;
           font-weight: 750;
           line-height: 1.5;
@@ -716,7 +717,7 @@ export default function SprachbausteineB1Page() {
           min-width: 38px;
           padding: 5px 10px;
           background: #f1ece2;
-          color: #192b43;
+          color: var(--de-school-c-192b43,#192b43);
           border: 1px solid #E5D4A9;
           border-radius: 20px;
           font-size: 10px;
@@ -738,7 +739,7 @@ export default function SprachbausteineB1Page() {
         }
 
         .sprach-card-arrow {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           transition: transform .2s ease;
         }
 
@@ -760,7 +761,7 @@ export default function SprachbausteineB1Page() {
         }
 
         .sprach-footer a {
-          color: #806337;
+          color: var(--de-school-c-806337,#806337);
           text-decoration: none;
         }
 
@@ -848,10 +849,10 @@ export default function SprachbausteineB1Page() {
         /* Deutsch Erfolg — Premium exams */
         .sprach-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .sprach-page, .sprach-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
-        .sprach-page .sprach-hero { background: #192b43; border: 1px solid #314359; border-radius: 12px; box-shadow: none; text-align: start; }
+        .sprach-page .sprach-hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .sprach-page .sprach-hero-main h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }
         [dir="rtl"] .sprach-page .sprach-hero-main h1, .sprach-page[dir="rtl"] .sprach-hero h1 { font-family: 'Tajawal', Arial, sans-serif; }
-        .sprach-page a:focus-visible, .sprach-page button:focus-visible, .sprach-page select:focus-visible { outline: 2px solid #b49760; outline-offset: 3px; }
+        .sprach-page a:focus-visible, .sprach-page button:focus-visible, .sprach-page select:focus-visible { outline: 2px solid var(--de-school-c-b49760,#b49760); outline-offset: 3px; }
         .sprach-page .sprach-exercise-card { border-radius: 10px; box-shadow: none; }
         .sprach-page .sprach-section-title h2,
         .sprach-page .sprach-list-heading h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }

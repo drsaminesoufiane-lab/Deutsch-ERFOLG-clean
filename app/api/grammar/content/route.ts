@@ -23,11 +23,16 @@ export async function GET(request: Request) {
     // DE_ADMIN_LEARNING_V1
     if (profile.role === 'admin') {
       const { data: adminLearningAccess, error: adminLearningError } = await db.rpc('admin_my_access')
-      if (adminLearningError || !adminLearningAccess || typeof adminLearningAccess.owner !== 'boolean' || !Array.isArray(adminLearningAccess.permissions)) {
+  const {data: v46Allowed,error: v46Error}=await db.rpc('admin_v46_learning_allowed')
+      if (v46Error || v46Allowed!==true || adminLearningError || !adminLearningAccess || typeof adminLearningAccess.owner !== 'boolean' || !Array.isArray(adminLearningAccess.permissions)) {
         return reply({error:'Administration access denied.'},403)
       }
     }
-    const pro = profile.role === 'admin' || profile.is_pro === true && Date.parse(profile.pro_until || '') > Date.now()
+    // CAMPUS_V442_ACCESS: use the authenticated caller, never a service-role client.
+    const {data: campusEntitlement, error: campusEntitlementError} = await db.rpc('campus_v4_access')
+    if (campusEntitlementError || !campusEntitlement || typeof campusEntitlement.effective_pro !== 'boolean' || typeof campusEntitlement.professional !== 'boolean') return NextResponse.json({error: 'Impossible de verifier les droits PRO.'}, {status: 503})
+    if (campusEntitlement.professional === true) return NextResponse.json({error: 'Compte professionnel non autorise.'}, {status: 403})
+    const pro = profile.role === 'admin' || campusEntitlement.effective_pro === true
     const allowed = pro ? grammarChapters : grammarChapters.slice(0,5)
     const id = new URL(request.url).searchParams.get('chapterId')
     if (!id) return reply({chapters:grammarChapters.map(({id,number,level,title,subtitle})=>({id,number,level,title,subtitle,locked:!allowed.some(c=>c.id===id)}))})

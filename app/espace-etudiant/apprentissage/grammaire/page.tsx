@@ -467,8 +467,8 @@ export default function GrammairePage() {
 
         .grammar-layout {
           min-height: 100vh;
-          background: #F7F8FA;
-          color: #172B4D;
+          background: var(--de-school-c-f7f8fa,#F7F8FA);
+          color: var(--de-school-c-172b4d,#172B4D);
           font-family: Arial, sans-serif;
         }
 
@@ -483,7 +483,7 @@ export default function GrammairePage() {
         .student-header {
           height: 83px;
           background: white;
-          border-bottom: 1px solid #E9EDF2;
+          border-bottom: 1px solid var(--de-school-c-e9edf2,#E9EDF2);
           display: flex;
           align-items: center;
           justify-content: space-between;
@@ -497,7 +497,7 @@ export default function GrammairePage() {
           font-size: 10px;
           font-weight: 700;
           letter-spacing: 1.4px;
-          color: #9BAAC0;
+          color: var(--de-school-c-9baac0,#9BAAC0);
         }
 
         .student-header h2 {
@@ -533,7 +533,7 @@ export default function GrammairePage() {
 
         .student-header-profile span {
           font-size: 10px;
-          color: #7B8798;
+          color: var(--de-school-c-7b8798,#7B8798);
           margin-top: 4px;
         }
 
@@ -546,7 +546,7 @@ export default function GrammairePage() {
         /* INTRODUCTION */
 
         .grammar-welcome {
-          background: linear-gradient(110deg, #172B4D, #243F66);
+          background: linear-gradient(110deg, var(--de-school-c-172b4d,#172B4D), var(--de-school-c-243f66,#243F66));
           color: white;
           border-radius: 15px;
           padding: 32px 38px;
@@ -565,7 +565,7 @@ export default function GrammairePage() {
           display: inline-flex;
           align-items: center;
           gap: 8px;
-          color: #D6B56D;
+          color: var(--de-school-c-d6b56d,#D6B56D);
           font-size: 10px;
           letter-spacing: 1.5px;
           font-weight: 700;
@@ -578,7 +578,7 @@ export default function GrammairePage() {
         }
 
         .grammar-welcome p {
-          color: #D2DCE9;
+          color: var(--de-school-c-d2dce9,#D2DCE9);
           font-size: 13px;
           line-height: 1.7;
           max-width: 520px;
@@ -598,7 +598,7 @@ export default function GrammairePage() {
         }
 
         .grammar-decoration {
-          color: #D6B56D;
+          color: var(--de-school-c-d6b56d,#D6B56D);
           opacity: .8;
           padding: 0 35px;
         }
@@ -617,7 +617,7 @@ export default function GrammairePage() {
           align-items: center;
           gap: 15px;
           background: white;
-          border: 1px solid #E8ECF1;
+          border: 1px solid var(--de-school-c-e8ecf1,#E8ECF1);
           border-radius: 11px;
           padding: 17px 19px;
         }
@@ -635,7 +635,7 @@ export default function GrammairePage() {
 
         .grammar-stat-card span {
           display: block;
-          color: #8B96A6;
+          color: var(--de-school-c-8b96a6,#8B96A6);
           font-size: 9px;
           font-weight: 700;
           letter-spacing: .8px;
@@ -643,14 +643,14 @@ export default function GrammairePage() {
 
         .grammar-stat-card strong {
           display: block;
-          color: #172B4D;
+          color: var(--de-school-c-172b4d,#172B4D);
           font-size: 23px;
           margin: 5px 0 2px;
         }
 
         .grammar-stat-card p {
           margin: 0;
-          color: #929CAB;
+          color: var(--de-school-c-929cab,#929CAB);
           font-size: 10px;
         }
 
@@ -681,11 +681,11 @@ export default function GrammairePage() {
         .grammar-section-heading h2 {
           font-size: 20px;
           margin: 8px 0 5px;
-          color: #172B4D;
+          color: var(--de-school-c-172b4d,#172B4D);
         }
 
         .grammar-section-heading p {
-          color: #7C8797;
+          color: var(--de-school-c-7c8797,#7C8797);
           font-size: 12px;
           margin: 0;
         }
@@ -693,10 +693,10 @@ export default function GrammairePage() {
         .grammar-count {
           white-space: nowrap;
           padding: 8px 12px;
-          border: 1px solid #E8ECF1;
+          border: 1px solid var(--de-school-c-e8ecf1,#E8ECF1);
           border-radius: 7px;
           background: white;
-          color: #7C8797;
+          color: var(--de-school-c-7c8797,#7C8797);
           font-size: 11px;
           font-weight: 700;
         }
@@ -719,15 +719,15 @@ export default function GrammairePage() {
           height: 51px;
           padding: 0 16px;
           background: white;
-          border: 1px solid #E8ECF1;
+          border: 1px solid var(--de-school-c-e8ecf1,#E8ECF1);
           border-radius: 9px;
-          color: #929CAB;
+          color: var(--de-school-c-929cab,#929CAB);
           transition: .2s;
         }
 
         .grammar-search:focus-within {
-          border-color: #D6B56D;
-          box-shadow: 0 0 0 3px rgba(214,181,109,.12);
+          border-color: var(--de-school-c-d6b56d,#D6B56D);
+          box-shadow: 0 0 0 3px var(--de-school-c-d6b56d1f,rgba(214,181,109,.12));
         }
 
         .grammar-search input {
@@ -736,13 +736,13 @@ export default function GrammairePage() {
           border: 0;
           outline: none;
           background: transparent;
-          color: #172B4D;
+          color: var(--de-school-c-172b4d,#172B4D);
           font-size: 12px;
           font-family: inherit;
         }
 
         .grammar-search input::placeholder {
-          color: #A1A9B5;
+          color: var(--de-school-c-a1a9b5,#A1A9B5);
         }
 
         .grammar-search button {
@@ -750,7 +750,7 @@ export default function GrammairePage() {
           place-items: center;
           border: 0;
           background: none;
-          color: #8B96A6;
+          color: var(--de-school-c-8b96a6,#8B96A6);
           cursor: pointer;
         }
 
@@ -763,7 +763,7 @@ export default function GrammairePage() {
 
         .filter-label {
           margin-right: 4px;
-          color: #8994A5;
+          color: var(--de-school-c-8994a5,#8994A5);
           font-size: 9px;
           font-weight: 700;
           letter-spacing: .8px;
@@ -773,10 +773,10 @@ export default function GrammairePage() {
           min-width: 39px;
           height: 34px;
           padding: 0 11px;
-          border: 1px solid #E8ECF1;
+          border: 1px solid var(--de-school-c-e8ecf1,#E8ECF1);
           border-radius: 7px;
           background: white;
-          color: #778296;
+          color: var(--de-school-c-778296,#778296);
           font-size: 10px;
           font-weight: 700;
           cursor: pointer;
@@ -784,15 +784,15 @@ export default function GrammairePage() {
         }
 
         .grammar-filter:hover {
-          border-color: #D6B56D;
+          border-color: var(--de-school-c-d6b56d,#D6B56D);
           color: #92743C;
         }
 
         .grammar-filter.active {
-          border-color: #172B4D;
-          background: #172B4D;
-          color: #D6B56D;
-          box-shadow: 0 3px 8px rgba(23,43,77,.12);
+          border-color: var(--de-school-c-172b4d,#172B4D);
+          background: var(--de-school-c-172b4d,#172B4D);
+          color: var(--de-school-c-d6b56d,#D6B56D);
+          box-shadow: 0 3px 8px var(--de-school-c-172b4d1f,rgba(23,43,77,.12));
         }
 
         /* CARTES CHAPITRES */
@@ -810,7 +810,7 @@ export default function GrammairePage() {
           min-height: 205px;
           padding: 20px;
           background: white;
-          border: 1px solid #E8ECF1;
+          border: 1px solid var(--de-school-c-e8ecf1,#E8ECF1);
           border-radius: 12px;
           text-decoration: none;
           color: inherit;
@@ -818,15 +818,15 @@ export default function GrammairePage() {
         }
 
         .grammar-chapter-card:target {
-          border-color: #D6B56D;
-          outline: 2px solid #D6B56D;
+          border-color: var(--de-school-c-d6b56d,#D6B56D);
+          outline: 2px solid var(--de-school-c-d6b56d,#D6B56D);
           outline-offset: 2px;
         }
 
         .grammar-chapter-card:hover {
           transform: translateY(-3px);
-          border-color: #D6B56D;
-          box-shadow: 0 9px 24px rgba(23,43,77,.07);
+          border-color: var(--de-school-c-d6b56d,#D6B56D);
+          box-shadow: 0 9px 24px var(--de-school-c-172b4d12,rgba(23,43,77,.07));
         }
 
         .grammar-card-top {
@@ -850,8 +850,8 @@ export default function GrammairePage() {
         .grammar-level {
           padding: 6px 10px;
           border-radius: 5px;
-          background: #F0F2F6;
-          color: #65748A;
+          background: var(--de-school-c-f0f2f6,#F0F2F6);
+          color: var(--de-school-c-65748a,#65748A);
           font-size: 10px;
           font-weight: 700;
         }
@@ -874,7 +874,7 @@ export default function GrammairePage() {
         .grammar-card-info h3 {
           overflow: hidden;
           margin: 0 0 7px;
-          color: #172B4D;
+          color: var(--de-school-c-172b4d,#172B4D);
           font-size: 16px;
           font-weight: 700;
           text-overflow: ellipsis;
@@ -884,7 +884,7 @@ export default function GrammairePage() {
         .grammar-card-info p {
           overflow: hidden;
           margin: 0;
-          color: #8792A1;
+          color: var(--de-school-c-8792a1,#8792A1);
           font-size: 11px;
           line-height: 1.6;
           text-overflow: ellipsis;
@@ -898,7 +898,7 @@ export default function GrammairePage() {
           gap: 10px;
           margin-top: 17px;
           padding-top: 13px;
-          border-top: 1px solid #EDF0F3;
+          border-top: 1px solid var(--de-school-c-edf0f3,#EDF0F3);
           color: #9A7B41;
           font-size: 11px;
           font-weight: 700;
@@ -921,14 +921,14 @@ export default function GrammairePage() {
           align-items: center;
           justify-content: center;
           gap: 13px;
-          border: 1px solid #E8ECF1;
+          border: 1px solid var(--de-school-c-e8ecf1,#E8ECF1);
           border-radius: 12px;
           background: white;
           color: #A18142;
         }
 
         .grammar-loading p {
-          color: #8792A1;
+          color: var(--de-school-c-8792a1,#8792A1);
           font-size: 12px;
         }
 
@@ -954,7 +954,7 @@ export default function GrammairePage() {
 
         .grammar-empty {
           padding: 50px 20px;
-          border: 1px solid #E8ECF1;
+          border: 1px solid var(--de-school-c-e8ecf1,#E8ECF1);
           border-radius: 12px;
           background: white;
           text-align: center;
@@ -972,13 +972,13 @@ export default function GrammairePage() {
         }
 
         .grammar-empty h3 {
-          color: #172B4D;
+          color: var(--de-school-c-172b4d,#172B4D);
           font-size: 15px;
           margin: 0 0 8px;
         }
 
         .grammar-empty p {
-          color: #8792A1;
+          color: var(--de-school-c-8792a1,#8792A1);
           font-size: 12px;
         }
 
@@ -987,7 +987,7 @@ export default function GrammairePage() {
           padding: 9px 14px;
           border: 0;
           border-radius: 7px;
-          background: #172B4D;
+          background: var(--de-school-c-172b4d,#172B4D);
           color: white;
           cursor: pointer;
           font-size: 11px;
@@ -999,11 +999,11 @@ export default function GrammairePage() {
           display: flex;
           justify-content: space-between;
           gap: 12px;
-          border-top: 1px solid #E7EBF0;
+          border-top: 1px solid var(--de-school-c-e7ebf0,#E7EBF0);
           margin-top: 42px;
           padding: 18px 0;
           font-size: 10px;
-          color: #929CAB;
+          color: var(--de-school-c-929cab,#929CAB);
         }
 
         .student-footer a {
@@ -1187,23 +1187,23 @@ export default function GrammairePage() {
 .student-header h2 {
   font-size: 18px;
   margin: 5px 0 0;
-  color: #172B4D;
+  color: var(--de-school-c-172b4d,#172B4D);
   font-weight: 700;
 }
 
         /* Deutsche Grammatik — editorial refinement v1 */
-        .grammar-layout { --ink:#192b43; --gold:#94713c; --line:#e3ded3; --paper:#f7f5f0; background:var(--paper); color:var(--ink); font-family:inherit; }
+        .grammar-layout { --ink:var(--de-school-c-192b43,#192b43); --gold:#94713c; --line:#e3ded3; --paper:#f7f5f0; background:var(--paper); color:var(--ink); font-family:inherit; }
         .grammar-layout .student-header { height:72px; border-color:var(--line); padding-inline:clamp(18px,4vw,48px); }
         .grammar-layout .header-small { color:var(--gold); font-size:10px; letter-spacing:.12em; }
         .grammar-layout .student-header h2 { font-size:17px; font-weight:600; color:var(--ink); }
         .grammar-layout .profile-avatar { background:#f1eadb; color:var(--gold); }
         .grammar-layout .student-content { max-width:1320px; padding:34px clamp(18px,4vw,48px) 24px; }
-        .grammar-layout .grammar-welcome { position:relative; isolation:isolate; min-height:0; padding:42px 44px; border-radius:12px; background:#192b43; align-items:center; gap:20px; }
+        .grammar-layout .grammar-welcome { position:relative; isolation:isolate; min-height:0; padding:42px 44px; border-radius:12px; background:var(--de-school-c-192b43,#192b43); align-items:center; gap:20px; }
         .grammar-layout .grammar-welcome-content { max-width:760px; position:relative; z-index:1; }
         .grammar-layout .welcome-tag { font-size:10px; letter-spacing:.16em; color:#e2c78e; }
         .grammar-layout .welcome-tag svg { display:none; }
         .grammar-layout .grammar-welcome h1 { color:#fffdf7; font:400 clamp(36px,5vw,60px)/1.08 Georgia, 'Times New Roman', serif; letter-spacing:-.045em; margin:15px 0; }
-        .grammar-layout .grammar-welcome p { max-width:600px; color:#d4dbe3; font-size:14px; line-height:1.8; }
+        .grammar-layout .grammar-welcome p { max-width:600px; color:var(--de-school-c-d4dbe3,#d4dbe3); font-size:14px; line-height:1.8; }
         .grammar-layout .grammar-welcome-bottom { margin-top:25px; padding-top:17px; border-top:1px solid #ffffff24; }
         .grammar-layout .grammar-welcome-bottom span { color:#e3c892; font-size:12px; }
         .grammar-layout .grammar-decoration { display:block; flex-shrink:0; opacity:1; padding:0; margin-inline-end:10px; color:#d4bc86; }
@@ -1236,7 +1236,7 @@ export default function GrammairePage() {
         .grammar-layout .grammar-level-heading > span:last-child { color:#686e75; font-size:12px; white-space:nowrap; }
         .grammar-layout .grammar-chapter-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
         .grammar-layout .grammar-chapter-card { display:grid; grid-template-columns:52px minmax(0,1fr) auto; align-items:center; gap:15px; min-height:112px; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:8px; scroll-margin-top:95px; transition:border-color .18s,background .18s,box-shadow .18s; }
-        .grammar-layout .grammar-chapter-card:hover { transform:none; border-color:#b89d68; background:#fffdf8; box-shadow:0 4px 13px #192b4308; }
+        .grammar-layout .grammar-chapter-card:hover { transform:none; border-color:#b89d68; background:#fffdf8; box-shadow:0 4px 13px var(--de-school-c-192b4308,#192b4308); }
         .grammar-layout .grammar-chapter-card:focus-visible,.grammar-layout .grammar-filter:focus-visible { outline:2px solid #94713c; outline-offset:3px; }
         .grammar-layout .grammar-chapter-card:target { border-color:#a18450; outline:2px solid #b89d68; outline-offset:2px; background:#fdf9ef; }
         .grammar-layout .grammar-card-top { align-self:center; }

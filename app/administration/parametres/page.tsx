@@ -1,4 +1,5 @@
 'use client'
+import AdminStudentAccess from './AdminStudentAccess'
 import AdminLoader from '../AdminLoader'
 
 import { Globe, Settings, ShieldCheck, UserRound, Clock, LockKeyhole, LogOut, CheckCircle2 } from 'lucide-react'
@@ -127,5 +128,6 @@ export default function AdminSettingsPage(){
       .de-settings-panel .de-settings-success{background:#edf7f1;color:#14614d;padding:12px;border-radius:8px;}
       .de-settings-panel .de-settings-error{background:#fff1f3;color:#a1273e;padding:12px;border-radius:8px;}
     `}</style>
-  </main>
+  {owner&&<AdminStudentAccess/>}
+</main>
 }

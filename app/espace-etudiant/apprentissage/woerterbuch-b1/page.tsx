@@ -192,7 +192,7 @@ export default function WoerterbuchB1Page() {
 
         /* DE-WOERTERBUCH-PREMIUM-V2 */
         .de-wb {
-          --wb-navy:#192b43; --wb-gold:#b49760; --wb-ink-gold:#806337;
+          --wb-navy:var(--de-school-c-192b43,#192b43); --wb-gold:var(--de-school-c-b49760,#b49760); --wb-ink-gold:var(--de-school-c-806337,#806337);
           --wb-paper:#f7f5f0; --wb-line:#e3ded3; --wb-muted:#626a75;
           background:var(--wb-paper); color:var(--wb-navy);
           font-family:'Plus Jakarta Sans',Arial,sans-serif;
@@ -203,16 +203,16 @@ export default function WoerterbuchB1Page() {
         }
         .de-wb .wb-heading {text-align:start;}
         .de-wb[dir="rtl"] .wb-heading {text-align:right;}
-        .de-wb .wb-hero {background:var(--wb-navy); border-radius:12px; border:1px solid #34455b; box-shadow:none;}
-        .de-wb .wb-stats {min-width:0; border-inline-start:1px solid #506074; padding-inline-start:22px;}
+        .de-wb .wb-hero {background:var(--wb-navy); border-radius:12px; border:1px solid var(--de-school-c-34455b,#34455b); box-shadow:none;}
+        .de-wb .wb-stats {min-width:0; border-inline-start:1px solid var(--de-school-c-506074,#506074); padding-inline-start:22px;}
         .de-wb .wb-stat {background:transparent; border:0; color:#fff; min-width:92px;}
-        .de-wb .wb-stat + .wb-stat {border-inline-start:1px solid #506074; padding-inline-start:20px;}
-        .de-wb .wb-stat svg {color:#e3cb96; width:18px; height:18px;}
+        .de-wb .wb-stat + .wb-stat {border-inline-start:1px solid var(--de-school-c-506074,#506074); padding-inline-start:20px;}
+        .de-wb .wb-stat svg {color:var(--de-school-c-e3cb96,#e3cb96); width:18px; height:18px;}
         .de-wb input,.de-wb select {border-color:var(--wb-line);border-radius:8px;box-shadow:none;min-width:0;}
         .de-wb select {max-width:100%;min-height:36px;}
         .de-wb button:focus-visible,.de-wb input:focus-visible,.de-wb select:focus-visible {outline:2px solid var(--wb-gold);outline-offset:3px;}
         .de-wb .wb-primary {background:var(--wb-navy);color:#fff;border-radius:8px;font-weight:600;border:1px solid var(--wb-navy);transition:background .18s;}
-        .de-wb .wb-primary:hover {background:#304056;}
+        .de-wb .wb-primary:hover {background:var(--de-school-c-304056,#304056);}
         .de-wb button.rounded-full {border-radius:7px;}
         .de-wb .woerterbuch-scroll button {border-radius:6px;min-width:32px;width:auto;height:34px;padding:0 9px;font-weight:600;}
         .de-wb .woerterbuch-scroll button[aria-pressed="true"],.de-wb button.rounded-full[aria-pressed="true"] {background:var(--wb-navy);border-color:var(--wb-navy);}
@@ -229,9 +229,9 @@ export default function WoerterbuchB1Page() {
         .de-wb .wb-card button[aria-pressed="true"] {color:var(--wb-ink-gold);background:#f3ecdd;}
         .de-wb .wb-card button[title]:hover {background:#f3ecdd;color:var(--wb-ink-gold);}
         .de-wb[dir="rtl"] .wb-card-footer svg {transform:rotate(180deg);}
-        .de-wb .wb-overlay {z-index:11000;background:rgba(16,29,50,.62);}
+        .de-wb .wb-overlay {z-index:11000;background:var(--de-school-c-101d329e,rgba(16,29,50,.62));}
         .de-wb .wb-practice-overlay {z-index:11001;}
-        .de-wb .wb-dialog {border-radius:12px;box-shadow:0 14px 50px rgba(16,29,50,.18);overflow-wrap:anywhere;}
+        .de-wb .wb-dialog {border-radius:12px;box-shadow:0 14px 50px var(--de-school-c-101d322e,rgba(16,29,50,.18));overflow-wrap:anywhere;}
         .de-wb .wb-dialog-header {background:var(--wb-navy);border-bottom:2px solid var(--wb-gold);}
         .de-wb .wb-dialog .wb-detail-section {border-color:var(--wb-line);border-radius:8px;}
         .de-wb .wb-dialog .wb-soft,.de-wb .wb-example {background:#f7f5f0;border-radius:8px;}
@@ -243,7 +243,7 @@ export default function WoerterbuchB1Page() {
         .de-wb .wb-accent {color:var(--wb-ink-gold);}
         .de-wb .wb-body {color:var(--wb-navy);}
         @media(max-width:767px) {
-          .de-wb .wb-stats {border-inline-start:0;border-top:1px solid #506074;padding-inline-start:0;padding-top:14px;}
+          .de-wb .wb-stats {border-inline-start:0;border-top:1px solid var(--de-school-c-506074,#506074);padding-inline-start:0;padding-top:14px;}
           .de-wb .wb-hero {padding:24px 20px;}
           .de-wb .wb-dialog {max-height:90dvh;}
         }

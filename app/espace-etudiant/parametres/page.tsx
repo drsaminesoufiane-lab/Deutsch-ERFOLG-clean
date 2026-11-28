@@ -1,6 +1,7 @@
 
 'use client'
 
+import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { GraduationCap, ArrowLeft, User, Mail, Globe, BookOpen, Save, CheckCircle } from 'lucide-react'
@@ -73,7 +74,7 @@ export default function ParametresPage() {
     <main className="settings-page">
       <header className="settings-header">
         <Link href="/espace-etudiant" className="settings-logo">
-          <GraduationCap size={27} />
+          <DeutschErfolgBrandLogo size={37}/>
           <span>Deutsch <b>Erfolg</b></span>
         </Link>
         <Link href="/espace-etudiant" className="settings-back">
@@ -142,43 +143,43 @@ export default function ParametresPage() {
       </section>
 
       <style jsx global>{`
-        .settings-page { min-height:100vh; background:#f7f8fa; color:#172b4d; font-family:Arial,sans-serif; }
-        .settings-loading { padding:60px; color:#172b4d; }
-        .settings-header { height:76px; background:#172b4d; color:white; padding:0 7%; display:flex; align-items:center; justify-content:space-between; }
+        .settings-page { min-height:100vh; background:var(--de-school-c-f7f8fa,#f7f8fa); color:var(--de-school-c-172b4d,#172b4d); font-family:Arial,sans-serif; }
+        .settings-loading { padding:60px; color:var(--de-school-c-172b4d,#172b4d); }
+        .settings-header { height:76px; background:var(--de-school-c-172b4d,#172b4d); color:white; padding:0 7%; display:flex; align-items:center; justify-content:space-between; }
         .settings-logo { display:flex; align-items:center; gap:10px; color:white; text-decoration:none; font-size:20px; }
-        .settings-logo svg { color:#d6b56d; }
-        .settings-logo b { color:#d6b56d; }
+        .settings-logo svg { color:var(--de-school-c-d6b56d,#d6b56d); }
+        .settings-logo b { color:var(--de-school-c-d6b56d,#d6b56d); }
         .settings-back { color:white; text-decoration:none; display:flex; align-items:center; gap:8px; font-size:14px; }
         .settings-content { max-width:760px; margin:55px auto; padding:0 24px; }
-        .settings-eyebrow { color:#b8954d; font-size:12px; font-weight:bold; letter-spacing:2px; }
+        .settings-eyebrow { color:var(--de-school-c-b8954d,#b8954d); font-size:12px; font-weight:bold; letter-spacing:2px; }
         .settings-content h1 { font-size:34px; margin:12px 0; }
-        .settings-subtitle { color:#778397; margin-bottom:30px; }
-        .settings-card { background:white; border:1px solid #e8ebf0; border-radius:16px; padding:32px; }
+        .settings-subtitle { color:var(--de-school-c-778397,#778397); margin-bottom:30px; }
+        .settings-card { background:white; border:1px solid var(--de-school-c-e8ebf0,#e8ebf0); border-radius:16px; padding:32px; }
         .settings-section-title { display:flex; align-items:center; gap:12px; margin-bottom:24px; }
-        .settings-section-title svg { color:#b8954d; }
+        .settings-section-title svg { color:var(--de-school-c-b8954d,#b8954d); }
         .settings-section-title h2 { font-size:18px; margin:0; }
         .settings-card label { display:block; font-size:14px; font-weight:bold; margin:18px 0 9px; }
-        .settings-input-wrap { display:flex; align-items:center; gap:10px; border:1px solid #dfe4eb; border-radius:9px; padding:0 13px; height:48px; }
-        .settings-input-wrap svg { color:#8994a5; flex-shrink:0; }
-        .settings-input-wrap input, .settings-input-wrap select { width:100%; border:0; outline:none; background:transparent; color:#172b4d; font-size:14px; }
-        .settings-disabled { background:#f7f8fa; }
-        .settings-card small { display:block; color:#8994a5; margin-top:7px; }
-        .settings-card > select { width:100%; height:48px; border:1px solid #dfe4eb; border-radius:9px; padding:0 13px; background:white; color:#172b4d; font-size:14px; }
-        .settings-divider { height:1px; background:#edf0f4; margin:30px 0; }
+        .settings-input-wrap { display:flex; align-items:center; gap:10px; border:1px solid var(--de-school-c-dfe4eb,#dfe4eb); border-radius:9px; padding:0 13px; height:48px; }
+        .settings-input-wrap svg { color:var(--de-school-c-8994a5,#8994a5); flex-shrink:0; }
+        .settings-input-wrap input, .settings-input-wrap select { width:100%; border:0; outline:none; background:transparent; color:var(--de-school-c-172b4d,#172b4d); font-size:14px; }
+        .settings-disabled { background:var(--de-school-c-f7f8fa,#f7f8fa); }
+        .settings-card small { display:block; color:var(--de-school-c-8994a5,#8994a5); margin-top:7px; }
+        .settings-card > select { width:100%; height:48px; border:1px solid var(--de-school-c-dfe4eb,#dfe4eb); border-radius:9px; padding:0 13px; background:white; color:var(--de-school-c-172b4d,#172b4d); font-size:14px; }
+        .settings-divider { height:1px; background:var(--de-school-c-edf0f4,#edf0f4); margin:30px 0; }
         .settings-message { display:flex; align-items:center; gap:9px; color:#28734d; background:#edf7f0; padding:13px; border-radius:9px; margin-top:22px; font-size:14px; }
-        .settings-card button { margin-top:26px; width:100%; height:49px; border:0; border-radius:9px; background:#172b4d; color:white; font-size:14px; font-weight:bold; display:flex; align-items:center; justify-content:center; gap:10px; cursor:pointer; }
-        .settings-card button:hover { background:#243e65; }
+        .settings-card button { margin-top:26px; width:100%; height:49px; border:0; border-radius:9px; background:var(--de-school-c-172b4d,#172b4d); color:white; font-size:14px; font-weight:bold; display:flex; align-items:center; justify-content:center; gap:10px; cursor:pointer; }
+        .settings-card button:hover { background:var(--de-school-c-243e65,#243e65); }
         .settings-card button:disabled { opacity:.6; cursor:wait; }
         @media(max-width:600px) { .settings-header { padding:0 18px; } .settings-content { margin:35px auto; } .settings-card { padding:22px 18px; } .settings-content h1 { font-size:28px; } }
 
         /* DE_STUDENT_ACCOUNT_PREMIUM_V1 */
 
 .settings-page {
-  --pe-navy: var(--de-navy, #192b43);
+  --pe-navy: var(--de-navy, var(--de-school-c-192b43,#192b43));
   --pe-ivory: var(--de-ivory, #f7f5f0);
   --pe-border: var(--de-border, #e3ded3);
   --pe-muted: var(--de-muted, #626a75);
-  --pe-gold: var(--de-gold-text, #806337);
+  --pe-gold: var(--de-gold-text, var(--de-school-c-806337,#806337));
   --pe-tint: var(--de-tint, #f1ece2);
   background: var(--pe-ivory); color: var(--pe-navy);
   font-family: var(--de-sans, Arial, sans-serif); text-align: start;
@@ -206,7 +207,7 @@ export default function ParametresPage() {
 
 .settings-page .settings-content { max-width: 800px; }
 .settings-page .settings-subtitle { color: var(--pe-muted); line-height: 1.65; margin: 8px 0 24px; }
-.settings-page .settings-card { background: white; border: 1px solid var(--pe-border); border-radius: 10px; padding: clamp(18px, 3.5vw, 32px); box-shadow: var(--de-shadow, 0 3px 12px rgba(25,43,67,.045)); }
+.settings-page .settings-card { background: white; border: 1px solid var(--pe-border); border-radius: 10px; padding: clamp(18px, 3.5vw, 32px); box-shadow: var(--de-shadow, 0 3px 12px var(--de-school-c-192b430b,rgba(25,43,67,.045))); }
 .settings-page .settings-section-title { padding-bottom: 14px; border-bottom: 1px solid var(--pe-border); margin-bottom: 16px; }
 .settings-page .settings-section-title svg { color: var(--pe-gold); flex-shrink: 0; }
 .settings-page .settings-section-title h2 { font-size: 21px; }
@@ -216,7 +217,7 @@ export default function ParametresPage() {
 .settings-page .settings-input-wrap svg { color: var(--pe-gold); }
 .settings-page .settings-input-wrap input, .settings-page .settings-input-wrap select { color: var(--pe-navy); font-family: inherit; min-width: 0; }
 .settings-page .settings-card > select { color: var(--pe-navy); font-family: inherit; }
-.settings-page .settings-input-wrap:focus-within { border-color: var(--pe-gold); box-shadow: 0 0 0 3px rgba(180,151,96,.15); }
+.settings-page .settings-input-wrap:focus-within { border-color: var(--pe-gold); box-shadow: 0 0 0 3px var(--de-school-c-b4976026,rgba(180,151,96,.15)); }
 .settings-page .settings-input-wrap :is(input,select):focus-visible { outline: none; }
 .settings-page .settings-disabled { background: var(--pe-ivory); }
 .settings-page .settings-disabled input { color: var(--pe-muted); }
@@ -225,7 +226,7 @@ export default function ParametresPage() {
 .settings-page .settings-message { background: var(--pe-tint); color: var(--pe-navy); border: 1px solid var(--pe-border); border-radius: 8px; line-height: 1.5; }
 .settings-page .settings-message svg { flex-shrink: 0; color: var(--pe-gold); }
 .settings-page .settings-card button { background: var(--pe-navy); border-radius: 8px; min-height: 49px; height: auto; padding: 12px; font-family: inherit; line-height: 1.5; }
-.settings-page .settings-card button:hover:not(:disabled) { background: var(--de-navy-hover, #30465f); }
+.settings-page .settings-card button:hover:not(:disabled) { background: var(--de-navy-hover, var(--de-school-c-30465f,#30465f)); }
 
       `}</style>
     </main>

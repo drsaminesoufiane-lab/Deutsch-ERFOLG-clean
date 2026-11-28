@@ -1,8 +1,12 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import SectionBrand from '@/components/SectionBrand'
+import CampusPaymentNotices from '@/components/student/CampusPaymentNotices'
+import {CampusInvitationBell} from '@/components/student/CampusStudentInvitations'
+import { useEffect, useState, useContext } from 'react'
+import { SubscriptionContext } from '@/components/student/FloatingPageTools'
 import { usePathname } from 'next/navigation'
-import { GraduationCap, UserRound, Crown } from 'lucide-react'
+import { UserRound, Crown } from 'lucide-react'
 import { supabase } from '@/lib/supabase'
 import { useLanguage } from '@/contexts/LanguageContext'
 
@@ -27,6 +31,7 @@ const sections: Record<string, Labels> = {
 const skills: Record<string,string> = {lesen:'Lesen',hoeren:'Hören',horen:'Hören',schreiben:'Schreiben',sprechen:'Sprechen',sprachbausteine:'Sprachbausteine'}
 
 export default function StudentGlobalHeader() {
+  const campusSubscription=useContext(SubscriptionContext)
   const path = usePathname() || '/espace-etudiant'
   const { language, t } = useLanguage()
   const lang: Lang = language || 'de'
@@ -67,32 +72,33 @@ export default function StudentGlobalHeader() {
   return (
     <header className="de-shared-student-header" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
       <div className="de-shared-title">
-        <span className="de-shared-mark"><GraduationCap size={19} aria-hidden="true" /></span>
-        <div><span className="de-shared-brand" dir="ltr">DEUTSCH ERFOLG</span><h2>{title}</h2></div>
+        <span className="de-shared-mark"><SectionBrand area="student" compact/></span>
+        <div><span className="de-shared-brand">{({fr:"ESPACE ÉTUDIANT",de:"LERNBEREICH",en:"STUDENT AREA",ar:"فضاء الطالب"} as const)[lang]}</span><h2>{title}</h2></div>
       </div>
+      <><CampusInvitationBell /><CampusPaymentNotices bell/></>
       {profile && <div className="de-shared-profile">
         <span className="de-shared-avatar"><UserRound size={20} aria-hidden="true" /></span>
         <div className="de-shared-info">
           <strong dir="auto">{profile.name || t.dashboard.studentFallback}</strong>
           <div className="de-shared-meta"><span>{t.header.student}</span>{profile.level && <b dir="ltr">{profile.level}</b>}</div>
-          {profile.paid && <span className="de-shared-pro"><Crown size={17} aria-hidden="true" />{labels('Version PRO','PRO-Version','PRO version','نسخة PRO')[lang]}</span>}
+          {(profile.paid || campusSubscription==='paid') && <span className="de-shared-pro"><Crown size={17} aria-hidden="true" />{labels('Version PRO','PRO-Version','PRO version','نسخة PRO')[lang]}</span>}
         </div>
       </div>}
       <style jsx global>{`
         /* DE_SHARED_STUDENT_HEADER_V1 */
         .student-global-content .student-header:has(.header-title):has(.student-header-profile) { display:none !important; }
-        .student-global-layout .de-shared-student-header { box-sizing:border-box; position:sticky; top:0; z-index:25; display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:76px; padding:12px 5%; background:rgba(255,255,255,.96); border-bottom:1px solid #e3ded3; backdrop-filter:blur(12px); color:#192b43; font-family:var(--de-sans,'Plus Jakarta Sans',Arial,sans-serif); }
+        .student-global-layout .de-shared-student-header { box-sizing:border-box; position:sticky; top:0; z-index:25; display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:76px; padding:12px 5%; background:rgba(255,255,255,.96); border-bottom:1px solid #e3ded3; backdrop-filter:blur(12px); color:var(--de-school-c-192b43,#192b43); font-family:var(--de-sans,'Plus Jakarta Sans',Arial,sans-serif); }
         .de-shared-student-header[dir="rtl"] { font-family:'Tajawal',Arial,sans-serif; }
         .de-shared-student-header .de-shared-title { display:flex; align-items:center; gap:12px; min-width:0; }
         .de-shared-student-header .de-shared-mark,.de-shared-student-header .de-shared-avatar { display:grid; place-items:center; flex-shrink:0; width:38px; height:38px; border-radius:8px; background:#f4ebd8; color:#9b7834; }
         .de-shared-student-header .de-shared-avatar { border-radius:50%; width:36px; height:36px; }
-        .de-shared-student-header .de-shared-brand { display:block; color:#806337; font-size:9px; font-weight:700; letter-spacing:1.6px; line-height:1.4; }
-        .de-shared-student-header .de-shared-title h2 { margin:3px 0 0; color:#192b43; font-size:17px; font-weight:650; line-height:1.3; overflow-wrap:anywhere; }
+        .de-shared-student-header .de-shared-brand { display:block; color:var(--de-school-c-806337,#806337); font-size:9px; font-weight:700; letter-spacing:1.6px; line-height:1.4; }
+        .de-shared-student-header .de-shared-title h2 { margin:3px 0 0; color:var(--de-school-c-192b43,#192b43); font-size:17px; font-weight:650; line-height:1.3; overflow-wrap:anywhere; }
         .de-shared-student-header .de-shared-profile { display:flex; align-items:center; gap:12px; min-width:0; padding:8px 14px; border:1px solid #e3ded3; background:#fff; border-radius:9px; }
         .de-shared-student-header .de-shared-info { display:flex; align-items:center; flex-wrap:wrap; gap:12px; min-width:0; }
-        .de-shared-student-header .de-shared-info > strong { color:#192b43; font-size:13px; font-weight:700; line-height:1.4; overflow-wrap:anywhere; }
+        .de-shared-student-header .de-shared-info > strong { color:var(--de-school-c-192b43,#192b43); font-size:13px; font-weight:700; line-height:1.4; overflow-wrap:anywhere; }
         .de-shared-student-header .de-shared-meta { display:flex; align-items:center; gap:9px; padding-inline-start:12px; border-inline-start:1px solid #e3ded3; font-size:12px; color:#626a75; }
-        .de-shared-student-header .de-shared-meta b { padding:4px 8px; min-width:30px; text-align:center; border:1px solid #e3ded3; border-radius:6px; background:#f7f5f0; color:#192b43; font-size:12px; }
+        .de-shared-student-header .de-shared-meta b { padding:4px 8px; min-width:30px; text-align:center; border:1px solid #e3ded3; border-radius:6px; background:#f7f5f0; color:var(--de-school-c-192b43,#192b43); font-size:12px; }
         .de-shared-student-header .de-shared-pro { display:flex; align-items:center; gap:6px; padding-inline-start:12px; border-inline-start:1px solid #e3ded3; color:#936a23; font-size:12px; white-space:nowrap; }
         @media(max-width:1000px) { .de-shared-student-header .de-shared-info { gap:6px; } .de-shared-student-header .de-shared-meta,.de-shared-student-header .de-shared-pro { padding-inline-start:0; border:0; } }
         @media(max-width:700px) { .student-global-layout .de-shared-student-header { position:relative; padding:14px 16px; gap:10px; flex-wrap:wrap; } .de-shared-student-header .de-shared-title { padding-inline-start:44px; } .de-shared-student-header .de-shared-profile { max-width:100%; padding:7px 10px; } .de-shared-student-header .de-shared-title h2 { font-size:16px; } }

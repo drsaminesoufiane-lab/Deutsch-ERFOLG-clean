@@ -1,0 +1,9 @@
+/* One sticky stack: utility bar + unresolved subscription notices. */
+.cv46-root .cp-campus-layout,.cv46-root .cp-workspace{overflow:visible;}
+.cv46-root .cp .cv48-chrome{position:sticky;inset-block-start:0;z-index:70;display:flex;flex-direction:column;gap:8px;background:#f3f5f6;padding:0 0 12px;margin:0 0 12px;min-width:0;isolation:isolate;}
+.cv46-root .cp .cv48-chrome>.cv45-top{position:relative;inset:auto;z-index:2;margin:0;flex-shrink:0;}
+.cv46-root .cp .cv48-chrome .cv45-pop{z-index:5;}
+.cv46-root .cp .cv48-contract{margin:0!important;flex-shrink:0;line-height:1.5;font-size:13px;overflow-wrap:anywhere;}
+.cv46-root .cp .cv48-contract svg{flex:none;}
+.cv46-root .cp .cv48-chrome .cv48-contract{border-radius:9px;position:relative;z-index:1;}
+@media(max-width:820px){.cv46-root .cp .cv48-chrome{gap:6px;padding-bottom:8px;margin-bottom:8px;}.cv46-root .cp .cv48-contract{font-size:12px;padding:10px 12px!important;}}

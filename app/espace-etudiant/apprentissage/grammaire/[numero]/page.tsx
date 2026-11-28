@@ -157,7 +157,7 @@ export default function ChapitreGrammairePage() {
         .premium-page {
           min-height: 100vh;
           background: #f7f6f2;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
         }
 
         .error-card {
@@ -197,7 +197,7 @@ export default function ChapitreGrammairePage() {
           overflow: hidden;
           padding: 35px 38px;
           border-radius: 13px;
-          background: #263348;
+          background: var(--de-school-c-263348,#263348);
           color: white;
         }
 
@@ -211,7 +211,7 @@ export default function ChapitreGrammairePage() {
           letter-spacing: .15em;
         }
 
-        .header-separator { color: #758092; }
+        .header-separator { color: var(--de-school-c-758092,#758092); }
 
         .level-label {
           display: inline-block;
@@ -233,7 +233,7 @@ export default function ChapitreGrammairePage() {
         .chapter-description {
           max-width: 650px;
           margin-top: 12px;
-          color: #c5cad2;
+          color: var(--de-school-c-c5cad2,#c5cad2);
           font-size: 14px;
           line-height: 1.8;
         }
@@ -249,7 +249,7 @@ export default function ChapitreGrammairePage() {
           display: inline-flex;
           align-items: center;
           gap: 8px;
-          color: #e1e3e7;
+          color: var(--de-school-c-e1e3e7,#e1e3e7);
           font-size: 12px;
         }
 
@@ -287,7 +287,7 @@ export default function ChapitreGrammairePage() {
 
         .progress-topline h2 {
           margin-top: 5px;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 16px;
           font-weight: 650;
         }
@@ -369,14 +369,14 @@ export default function ChapitreGrammairePage() {
 
         .chapter-tab:hover {
           background: rgba(255,255,255,.65);
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
         }
 
         .chapter-tab-active {
           background: #fff;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-weight: 650;
-          box-shadow: 0 1px 4px rgba(30,40,55,.07);
+          box-shadow: 0 1px 4px var(--de-school-c-1e283712,rgba(30,40,55,.07));
         }
 
         .chapter-tab-active svg { color: #a18450; }
@@ -421,7 +421,7 @@ export default function ChapitreGrammairePage() {
 
         .section-title {
           margin-top: 6px;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 27px;
           font-weight: 650;
           letter-spacing: -.03em;
@@ -473,7 +473,7 @@ export default function ChapitreGrammairePage() {
         }
 
         .lesson-heading strong {
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 15px;
           font-weight: 600;
         }
@@ -522,7 +522,7 @@ export default function ChapitreGrammairePage() {
   text-align: center;
 }
         .premium-prose {
-          color: #505967;
+          color: var(--de-school-c-505967,#505967);
           font-size: 14px;
           line-height: 1.9;
         }
@@ -533,7 +533,7 @@ export default function ChapitreGrammairePage() {
         .premium-prose :global(h4) {
           margin-top: 1.5em;
           margin-bottom: .65em;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-weight: 650;
         }
 
@@ -542,7 +542,7 @@ export default function ChapitreGrammairePage() {
         .premium-prose :global(p) { margin: 12px 0; }
 
         .premium-prose :global(strong) {
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-weight: 700;
         }
 
@@ -568,7 +568,7 @@ export default function ChapitreGrammairePage() {
 
         .premium-prose :global(th) {
           padding: 11px;
-          background: #263348;
+          background: var(--de-school-c-263348,#263348);
           color: white;
           text-align: left;
         }
@@ -591,7 +591,7 @@ export default function ChapitreGrammairePage() {
 
         .lesson-extra h4 {
           margin-bottom: 10px;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 15px;
           font-weight: 600;
         }
@@ -618,7 +618,7 @@ export default function ChapitreGrammairePage() {
 
         .next-section p {
           margin-top: 5px;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 13px;
           font-weight: 500;
         }
@@ -632,7 +632,7 @@ export default function ChapitreGrammairePage() {
           min-height: 44px;
           padding: 11px 18px;
           border-radius: 7px;
-          background: #263348;
+          background: var(--de-school-c-263348,#263348);
           color: white;
           font-size: 12px;
           font-weight: 600;
@@ -641,7 +641,7 @@ export default function ChapitreGrammairePage() {
 
         .next-button:hover,
         .premium-button:hover:not(:disabled) {
-          background: #3b4b63;
+          background: var(--de-school-c-3b4b63,#3b4b63);
         }
 
         /* EXERCISES */
@@ -652,12 +652,12 @@ export default function ChapitreGrammairePage() {
           border: 1px solid #ded8ca;
           border-radius: 14px;
           background: #fff;
-          box-shadow: 0 4px 14px rgba(35,45,60,.045);
+          box-shadow: 0 4px 14px var(--de-school-c-232d3c0b,rgba(35,45,60,.045));
         }
 
         .exercise-card-open {
           border-color: #b9a47b;
-          box-shadow: 0 5px 18px rgba(35,45,60,.07);
+          box-shadow: 0 5px 18px var(--de-school-c-232d3c12,rgba(35,45,60,.07));
         }
 
         .exercise-toggle {
@@ -693,7 +693,7 @@ export default function ChapitreGrammairePage() {
 
         .exercise-title {
           margin-top: 5px;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 19px;
           font-weight: 700;
         }
@@ -765,7 +765,7 @@ export default function ChapitreGrammairePage() {
         }
 
         .record-heading strong {
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 13px;
         }
 
@@ -799,7 +799,7 @@ export default function ChapitreGrammairePage() {
         .record-stat strong {
           display: block;
           margin-top: 6px;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 18px;
           font-weight: 700;
         }
@@ -845,7 +845,7 @@ export default function ChapitreGrammairePage() {
 
         .history-index { color: #a18450; font-weight: 700; }
         .history-date { color: #85847e; }
-        .history-row strong { color: #263348; }
+        .history-row strong { color: var(--de-school-c-263348,#263348); }
 
         /* QUESTIONS */
 
@@ -859,10 +859,10 @@ export default function ChapitreGrammairePage() {
         .question-card {
           min-width: 0;
           padding: 17px;
-          border: 1px solid #dcdfe4;
+          border: 1px solid var(--de-school-c-dcdfe4,#dcdfe4);
           border-radius: 12px;
           background: #fff;
-          box-shadow: 0 2px 7px rgba(35,45,60,.035);
+          box-shadow: 0 2px 7px var(--de-school-c-232d3c09,rgba(35,45,60,.035));
         }
 
         .question-meta {
@@ -898,7 +898,7 @@ export default function ChapitreGrammairePage() {
 
         .question-title {
           margin-bottom: 16px;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 14px;
           font-weight: 600;
           line-height: 1.65;
@@ -914,10 +914,10 @@ export default function ChapitreGrammairePage() {
           width: 100%;
           min-height: 43px;
           padding: 10px 11px;
-          border: 1px solid #d9dee7;
+          border: 1px solid var(--de-school-c-d9dee7,#d9dee7);
           border-radius: 8px;
-          background: #f6f8fb;
-          color: #39465a;
+          background: var(--de-school-c-f6f8fb,#f6f8fb);
+          color: var(--de-school-c-39465a,#39465a);
           font-size: 12px;
           text-align: left;
           transition: all .18s ease;
@@ -926,7 +926,7 @@ export default function ChapitreGrammairePage() {
         .answer-option:hover:not(:disabled) {
           border-color: #b49b70;
           background: #fbf9f4;
-          box-shadow: 0 2px 7px rgba(35,45,60,.04);
+          box-shadow: 0 2px 7px var(--de-school-c-232d3c0a,rgba(35,45,60,.04));
         }
 
         .answer-option:disabled { cursor: default; }
@@ -961,7 +961,7 @@ export default function ChapitreGrammairePage() {
           border-radius: 8px;
           outline: none;
           background: white;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 13px;
           transition: border-color .2s, box-shadow .2s;
         }
@@ -978,7 +978,7 @@ export default function ChapitreGrammairePage() {
           border: 1px solid #e7e3da;
           border-radius: 8px;
           background: white;
-          color: #34415a;
+          color: var(--de-school-c-34415a,#34415a);
           font-size: 13px;
         }
 
@@ -1001,14 +1001,14 @@ export default function ChapitreGrammairePage() {
         .feedback-box {
           margin-top: 18px;
           padding: 16px;
-          border: 1px solid #dfe3e7;
+          border: 1px solid var(--de-school-c-dfe3e7,#dfe3e7);
           border-radius: 9px;
-          background: #f5f6f7;
+          background: var(--de-school-c-f5f6f7,#f5f6f7);
         }
 
         .feedback-neutral {
-          border-color: #d9dfe8;
-          background: #f1f3f6;
+          border-color: var(--de-school-c-d9dfe8,#d9dfe8);
+          background: var(--de-school-c-f1f3f6,#f1f3f6);
         }
 
         .feedback-success {
@@ -1026,7 +1026,7 @@ export default function ChapitreGrammairePage() {
           align-items: center;
           gap: 9px;
           margin-bottom: 10px;
-          color: #344761;
+          color: var(--de-school-c-344761,#344761);
           font-size: 13px;
           font-weight: 650;
         }
@@ -1104,7 +1104,7 @@ export default function ChapitreGrammairePage() {
 
         .locked-panel h3 {
           margin-top: 9px;
-          color: #263348;
+          color: var(--de-school-c-263348,#263348);
           font-size: 22px;
           font-weight: 700;
         }
@@ -1149,7 +1149,7 @@ export default function ChapitreGrammairePage() {
           gap: 12px;
           padding: 11px 4px;
           border-bottom: 1px solid #efede7;
-          color: #4e596a;
+          color: var(--de-school-c-4e596a,#4e596a);
           font-size: 12px;
         }
 
@@ -1340,7 +1340,7 @@ export default function ChapitreGrammairePage() {
   border: 1px solid #eeece6;
   border-radius: 15px;
   background: #fff;
-  box-shadow: 0 3px 12px rgba(38, 51, 72, 0.025);
+  box-shadow: 0 3px 12px var(--de-school-c-26334806,rgba(38, 51, 72, 0.025));
 }
 
 .lesson-block-title {
@@ -1348,7 +1348,7 @@ export default function ChapitreGrammairePage() {
   align-items: center;
   gap: 13px;
   margin: 0 0 20px;
-  color: #263348;
+  color: var(--de-school-c-263348,#263348);
   font-size: 19px;
   font-weight: 700;
   line-height: 1.5;
@@ -1402,7 +1402,7 @@ export default function ChapitreGrammairePage() {
 
 .lesson-objective p {
   margin: 0;
-  color: #465064;
+  color: var(--de-school-c-465064,#465064);
   font-size: 14px;
   line-height: 1.75;
 }
@@ -1450,14 +1450,14 @@ export default function ChapitreGrammairePage() {
 }
 
 .lesson-callout-info {
-  border-color: #dce5ee;
-  background: #f5f8fb;
-  color: #344c68;
+  border-color: var(--de-school-c-dce5ee,#dce5ee);
+  background: var(--de-school-c-f5f8fb,#f5f8fb);
+  color: var(--de-school-c-344c68,#344c68);
 }
 
 .lesson-callout-info .lesson-callout-symbol {
-  background: #e2ebf4;
-  color: #476783;
+  background: var(--de-school-c-e2ebf4,#e2ebf4);
+  color: var(--de-school-c-476783,#476783);
 }
 
 .lesson-callout-warning {
@@ -1468,7 +1468,7 @@ export default function ChapitreGrammairePage() {
 
 .lesson-callout-warning .lesson-callout-symbol {
   background: #f1e5ca;
-  color: #98733b;
+  color: var(--de-school-c-98733b,#98733b);
 }
 
 .lesson-callout-success {
@@ -1513,7 +1513,7 @@ export default function ChapitreGrammairePage() {
 .lesson-table td {
   padding: 14px 18px;
   border-top: 1px solid #eeece6;
-  color: #4d5665;
+  color: var(--de-school-c-4d5665,#4d5665);
   font-size: 14px;
   line-height: 1.6;
 }
@@ -1543,7 +1543,7 @@ export default function ChapitreGrammairePage() {
   border: 1px solid #eeece6;
   border-radius: 12px;
   background: #fcfbf9;
-  color: #465064;
+  color: var(--de-school-c-465064,#465064);
   font-size: 14px;
   line-height: 1.75;
   transition: border-color .2s, transform .2s;
@@ -1652,7 +1652,7 @@ export default function ChapitreGrammairePage() {
         .grammar-pager-heading { padding: 18px 22px; background: white; border: 1px solid #e8e4dc; border-radius: 14px; }
         .grammar-step-list { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
         .grammar-step-list button { min-width:40px; min-height:40px; padding:8px 12px; border:1px solid #e8e4dc; border-radius:9px; color:#80683f; background:#faf8f3; }
-        .grammar-step-list button.current { background:#263348; color:white; border-color:#263348; }
+        .grammar-step-list button.current { background:var(--de-school-c-263348,#263348); color:white; border-color:var(--de-school-c-263348,#263348); }
         .grammar-step-list button:focus-visible { outline:2px solid #a18450; outline-offset:3px; }
         .grammar-paged-card { background:#faf9f6; padding:24px !important; }
         .grammar-exercise-layout { grid-template-columns:minmax(0,1fr) minmax(190px,230px); gap:24px; }
@@ -1666,8 +1666,8 @@ export default function ChapitreGrammairePage() {
         .grammar-question-grid > article > div:first-child { margin-bottom:8px; }
         .grammar-question-grid > article > div:first-child > span { background:#f3ede0; color:#92743c; }
         .grammar-question-grid > article[data-wide="true"] { grid-column:1/-1; }
-        .grammar-renderer > button { background:#263348; border-radius:10px; }
-        .grammar-renderer > button:hover:not(:disabled) { background:#3b4b63; }
+        .grammar-renderer > button { background:var(--de-school-c-263348,#263348); border-radius:10px; }
+        .grammar-renderer > button:hover:not(:disabled) { background:var(--de-school-c-3b4b63,#3b4b63); }
         @container (min-width: 560px) { .grammar-question-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
         
         @media(max-width: 900px) { .grammar-exercise-layout { grid-template-columns:minmax(0,1fr); } .grammar-paged-card { padding:14px !important; } }
@@ -1675,43 +1675,43 @@ export default function ChapitreGrammairePage() {
       
 /* Deutsch-Erfolg Studio — scoped visual layer */
 .premium-page { background:#f5f3ee; }
-.premium-page .chapter-header { background:linear-gradient(115deg,#192b43,#263d57); padding:30px 36px; isolation:isolate; }
+.premium-page .chapter-header { background:linear-gradient(115deg,var(--de-school-c-192b43,#192b43),var(--de-school-c-263d57,#263d57)); padding:30px 36px; isolation:isolate; }
 .studio-brand { display:block; color:#d8be87; font-size:10px; font-weight:750; letter-spacing:.18em; }
 .studio-chapter-number { position:absolute; inset-inline-end:30px; bottom:-35px; font: 180px Georgia,serif; color:#ffffff0c; z-index:-1; }
 .premium-page .chapter-title { font-family:Georgia,serif; font-weight:500; }
-.premium-page .chapter-progress { border:0; box-shadow:0 2px 12px #192b4308; }
+.premium-page .chapter-progress { border:0; box-shadow:0 2px 12px var(--de-school-c-192b4308,#192b4308); }
 .premium-page .grammar-pager { max-width:1280px; }
 .premium-page .grammar-paged-card { background:transparent; border:0; box-shadow:none; overflow:visible; padding:0 !important; }
 .premium-page .grammar-exercise-layout { grid-template-columns:minmax(0,1fr) 220px; gap:24px; }
 .studio-exercise-header { padding:8px 0 22px; border-bottom:1px solid #dcd5c7; }
-.studio-exercise-header h2 { font:500 clamp(25px,3vw,36px)/1.2 Georgia,serif; color:#192b43; }
+.studio-exercise-header h2 { font:500 clamp(25px,3vw,36px)/1.2 Georgia,serif; color:var(--de-school-c-192b43,#192b43); }
 .studio-exercise-header p { color:#666c74; line-height:1.7; }
 /* Studio exercise masthead */
-.premium-page .studio-exercise-header { position:relative; overflow:hidden; padding:24px 26px 28px; border:1px solid #e3d9c5; border-radius:18px; background:linear-gradient(120deg,#fffdf8,#f5efe3); box-shadow:0 5px 18px #192b4308; }
+.premium-page .studio-exercise-header { position:relative; overflow:hidden; padding:24px 26px 28px; border:1px solid #e3d9c5; border-radius:18px; background:linear-gradient(120deg,#fffdf8,#f5efe3); box-shadow:0 5px 18px var(--de-school-c-192b4308,#192b4308); }
 .premium-page .studio-exercise-header > div:first-child { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:22px; }
-.premium-page .studio-exercise-header > div:first-child > span:first-child { display:inline-flex; align-items:center; gap:8px; background:#192b43; color:#f0d8a4; border-radius:9px; padding:10px 14px; font-size:11px; letter-spacing:.07em; text-transform:uppercase; }
-.premium-page .studio-exercise-header > div:first-child > span:last-child { border:1px solid #ded4c1; border-radius:999px; padding:7px 12px; color:#192b43; background:#ffffff80; font-weight:600; }
-.premium-page .studio-exercise-header h2 { font:500 clamp(26px,3vw,38px)/1.15 Georgia,serif; letter-spacing:-.025em; margin:0; color:#192b43; }
-.premium-page .studio-exercise-header p { border-inline-start:3px solid #b49760; padding-inline-start:12px; margin-top:12px; font-size:15px; color:#626a75; }
-.premium-page .studio-exercise-header::after { content:''; position:absolute; inset-inline-start:26px; bottom:0; width:64px; height:3px; background:#b49760; border-radius:3px 3px 0 0; }
+.premium-page .studio-exercise-header > div:first-child > span:first-child { display:inline-flex; align-items:center; gap:8px; background:var(--de-school-c-192b43,#192b43); color:#f0d8a4; border-radius:9px; padding:10px 14px; font-size:11px; letter-spacing:.07em; text-transform:uppercase; }
+.premium-page .studio-exercise-header > div:first-child > span:last-child { border:1px solid #ded4c1; border-radius:999px; padding:7px 12px; color:var(--de-school-c-192b43,#192b43); background:#ffffff80; font-weight:600; }
+.premium-page .studio-exercise-header h2 { font:500 clamp(26px,3vw,38px)/1.15 Georgia,serif; letter-spacing:-.025em; margin:0; color:var(--de-school-c-192b43,#192b43); }
+.premium-page .studio-exercise-header p { border-inline-start:3px solid var(--de-school-c-b49760,#b49760); padding-inline-start:12px; margin-top:12px; font-size:15px; color:#626a75; }
+.premium-page .studio-exercise-header::after { content:''; position:absolute; inset-inline-start:26px; bottom:0; width:64px; height:3px; background:var(--de-school-c-b49760,#b49760); border-radius:3px 3px 0 0; }
 @media(max-width:640px){ .premium-page .studio-exercise-header { padding:18px 16px 22px; } .premium-page .studio-exercise-header > div:first-child { margin-bottom:16px; } .premium-page .studio-exercise-header > div:first-child > span:first-child { padding:8px 10px; letter-spacing:0; } }
 
 .studio-renderer .grammar-question-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
-.studio-renderer .studio-question { border:1px solid #e4dfd4; border-radius:12px; box-shadow:0 3px 12px #192b4305; padding:20px; }
+.studio-renderer .studio-question { border:1px solid #e4dfd4; border-radius:12px; box-shadow:0 3px 12px var(--de-school-c-192b4305,#192b4305); padding:20px; }
 .studio-renderer .studio-question[data-wide=true] { grid-column:1/-1; }
 .studio-renderer .studio-question[data-kind=fill_blank] { background:#fffefa; }
 .studio-number { display:grid; place-items:center; width:30px; height:30px; flex-shrink:0; border-radius:7px; background:#f0eadc; color:#967744; font:600 13px Georgia,serif; }
-.studio-blank { width:clamp(64px,12vw,110px); max-width:100%; border:0; border-bottom:2px solid #b49760; background:#f5f1e8; border-radius:5px 5px 0 0; padding:3px 7px; text-align:center; color:#192b43; font-weight:650; }
-.studio-renderer input:focus-visible,.studio-renderer select:focus-visible,.studio-renderer textarea:focus-visible { outline:2px solid #b49760; outline-offset:2px; }
-.studio-renderer label:has(input:checked) { background:#f4eee1; border-color:#b49760; }
+.studio-blank { width:clamp(64px,12vw,110px); max-width:100%; border:0; border-bottom:2px solid var(--de-school-c-b49760,#b49760); background:#f5f1e8; border-radius:5px 5px 0 0; padding:3px 7px; text-align:center; color:var(--de-school-c-192b43,#192b43); font-weight:650; }
+.studio-renderer input:focus-visible,.studio-renderer select:focus-visible,.studio-renderer textarea:focus-visible { outline:2px solid var(--de-school-c-b49760,#b49760); outline-offset:2px; }
+.studio-renderer label:has(input:checked) { background:#f4eee1; border-color:var(--de-school-c-b49760,#b49760); }
 .studio-renderer input[type=radio],.studio-renderer input[type=checkbox] { accent-color:#967744; }
-.studio-submit { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:16px; border-radius:9px; background:#192b43; color:white; font-weight:650; }
-.studio-submit:hover:not(:disabled) { background:#304b69; }
+.studio-submit { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:16px; border-radius:9px; background:var(--de-school-c-192b43,#192b43); color:white; font-weight:650; }
+.studio-submit:hover:not(:disabled) { background:var(--de-school-c-304b69,#304b69); }
 .studio-submit:disabled { opacity:.5; }
-.premium-page .grammar-history-sidebar { border:1px solid #e4dfd4; border-radius:14px; padding:18px; margin-top:0; box-shadow:0 4px 18px #192b4306; }
+.premium-page .grammar-history-sidebar { border:1px solid #e4dfd4; border-radius:14px; padding:18px; margin-top:0; box-shadow:0 4px 18px var(--de-school-c-192b4306,#192b4306); }
 .studio-score { width:112px; height:112px; margin:0 auto 20px; border-radius:50%; display:grid; place-items:center; }
 .studio-score>div { width:98px; height:98px; border-radius:50%; background:white; display:flex; flex-direction:column; align-items:center; justify-content:center; }
-.studio-score strong { font:500 30px Georgia,serif; color:#192b43; }
+.studio-score strong { font:500 30px Georgia,serif; color:var(--de-school-c-192b43,#192b43); }
 .studio-score small { color:#77766f; font-size:11px; }
 .premium-page .grammar-pager-nav { border-top:1px solid #dcd5c7; padding-top:20px; }
 @media(max-width:900px){ .premium-page .grammar-exercise-layout { grid-template-columns:minmax(0,1fr); } }
@@ -1721,23 +1721,23 @@ export default function ChapitreGrammairePage() {
 
 .premium-page .grammar-exercise-layout { grid-template-columns:minmax(0,1fr) 280px; gap:24px; }
 .premium-page .performance-panel { padding:12px; max-height:none; overflow:visible; background:#fff; }
-.performance-hero { background:#192b43; color:white; border-radius:11px; padding:18px; display:grid; gap:10px; }
+.performance-hero { background:var(--de-school-c-192b43,#192b43); color:white; border-radius:11px; padding:18px; display:grid; gap:10px; }
 .performance-hero > span { color:#d8be87; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
 .performance-hero small { color:#e0d5bd; font-size:12px; }
 .performance-hero strong { font:500 42px Georgia,serif; }
-.performance-track { height:6px; background:#405068; border-radius:8px; overflow:hidden; }
+.performance-track { height:6px; background:var(--de-school-c-405068,#405068); border-radius:8px; overflow:hidden; }
 .performance-track i { display:block; height:100%; background:#d8be87; }
 .performance-stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:12px 0; }
 .performance-stats > div { padding:10px; background:#f5f3ee; border-radius:8px; display:grid; gap:5px; }
 .performance-stats small { font-size:11px; color:#666; overflow-wrap:anywhere; }
-.performance-stats strong { font-size:21px; color:#192b43; }
-.performance-panel h3 { font-size:13px; font-weight:700; margin:14px 0 8px; color:#263348; }
+.performance-stats strong { font-size:21px; color:var(--de-school-c-192b43,#192b43); }
+.performance-panel h3 { font-size:13px; font-weight:700; margin:14px 0 8px; color:var(--de-school-c-263348,#263348); }
 .performance-trend svg { width:100%; display:block; }
 .performance-rows { max-height:300px; overflow-y:auto; }
 .performance-row { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:12px 2px; border-bottom:1px solid #eeeae1; }
 .performance-row b,.performance-row time { display:block; font-size:12px; }
 .performance-row time { color:#77766f; font-size:11px; margin-top:4px; }
-.performance-row > strong { font-size:16px; white-space:nowrap; color:#192b43; }
+.performance-row > strong { font-size:16px; white-space:nowrap; color:var(--de-school-c-192b43,#192b43); }
 .performance-row > strong.perfect { color:#36734b; }
 .performance-row > strong small { font-size:10px; font-weight:400; }
 @media(max-width:900px){ .premium-page .grammar-exercise-layout { grid-template-columns:minmax(0,1fr); } .premium-page .performance-panel { position:static; } }
@@ -1748,10 +1748,10 @@ export default function ChapitreGrammairePage() {
         .studio-summary-item summary::-webkit-details-marker { display:none; }
         .studio-summary-item summary:focus-visible { outline:2px solid #a18450; outline-offset:-3px; }
         .studio-summary-item summary small { color:#746b5c; font-size:12px; font-weight:600; }
-        .studio-summary-item summary strong { color:#263348; font-size:clamp(20px,2.5vw,30px); font-variant-numeric:tabular-nums; }
+        .studio-summary-item summary strong { color:var(--de-school-c-263348,#263348); font-size:clamp(20px,2.5vw,30px); font-variant-numeric:tabular-nums; }
         .studio-summary-item summary span { color:#8e7549; font-size:12px; display:flex; justify-content:space-between; }
         .studio-summary-item[open] summary b { transform:rotate(180deg); }
-        .studio-summary-detail { border-top:1px solid #eeeae1; padding:15px 20px; font-size:12px; line-height:1.7; color:#505967; overflow-wrap:anywhere; }
+        .studio-summary-detail { border-top:1px solid #eeeae1; padding:15px 20px; font-size:12px; line-height:1.7; color:var(--de-school-c-505967,#505967); overflow-wrap:anywhere; }
         .studio-summary-row { display:flex; justify-content:space-between; gap:8px; padding:8px 0; border-bottom:1px solid #eeeae1; }
         .studio-summary-row b { white-space:nowrap; }
         @media(max-width:640px) { .studio-progress-summary { grid-template-columns:1fr; } }
@@ -1765,7 +1765,7 @@ export default function ChapitreGrammairePage() {
 }
 .premium-page .de-compact-progress > .de-compact-progress-title {
   grid-column:1/-1; margin:0 0 1px; font-size:11px; font-weight:650;
-  color:#687482; text-align:start; line-height:1.4;
+  color:var(--de-school-c-687482,#687482); text-align:start; line-height:1.4;
 }
 .premium-page .de-compact-progress .studio-summary-item {
   min-width:0; margin:0; border-radius:8px; border:1px solid #e4dfd4;
@@ -1776,11 +1776,11 @@ export default function ChapitreGrammairePage() {
   gap:3px 8px; padding:9px 11px; min-height:44px; box-sizing:border-box;
 }
 .premium-page .de-compact-progress .studio-summary-item > summary small {
-  font-size:11px; line-height:1.35; color:#647184; font-weight:600;
+  font-size:11px; line-height:1.35; color:var(--de-school-c-647184,#647184); font-weight:600;
   overflow-wrap:anywhere; margin:0;
 }
 .premium-page .de-compact-progress .studio-summary-item > summary strong {
-  font-size:17px; line-height:1.25; font-weight:700; color:#192b43;
+  font-size:17px; line-height:1.25; font-weight:700; color:var(--de-school-c-192b43,#192b43);
   font-variant-numeric:tabular-nums; white-space:nowrap; direction:ltr; margin:0;
 }
 .premium-page .de-compact-progress .studio-summary-item > summary > span {

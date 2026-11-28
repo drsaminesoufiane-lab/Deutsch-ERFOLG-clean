@@ -1,5 +1,6 @@
 
 'use client'
+import SectionBrand from '@/components/SectionBrand'
 import AdminLoader from '../AdminLoader'
 
 import { useEffect, useMemo, useState } from 'react'
@@ -163,11 +164,10 @@ export default function StatistiquesPage() {
           historiqueResult.error.message
       )
     } else {
-      setEtudiants(
-        ((etudiantsResult.data || []) as Etudiant[]).filter(
-          (e) => e.role !== 'admin'
-        )
-      )
+      const campusProfessionals=await supabase.rpc('campus_v4_professional_ids')
+      if(campusProfessionals.error){setErreur(campusProfessionals.error.message);setChargement(false);setActualisation(false);return}
+      const campusIds=new Set<string>(campusProfessionals.data||[])
+      setEtudiants(((etudiantsResult.data||[]) as Etudiant[]).filter(e=>e.role==='student'&&!campusIds.has(e.id)))
       setPaiements((paiementsResult.data || []) as Paiement[])
       setHistorique((historiqueResult.data || []) as Historique[])
     }
@@ -428,15 +428,7 @@ export default function StatistiquesPage() {
   return (
     <div className="admin-layout">
       <aside className="admin-sidebar">
-        <Link href="/administration" className="admin-brand">
-          <span className="brand-mark">
-            <GraduationCap size={23} />
-          </span>
-          <span>
-            <strong>Deutsch Erfolg</strong>
-            <small>Administration</small>
-          </span>
-        </Link>
+        <div className="admin-brand"><SectionBrand area="admin"/></div>
 
         <div className="admin-sidebar-label">MENU PRINCIPAL</div>
 
