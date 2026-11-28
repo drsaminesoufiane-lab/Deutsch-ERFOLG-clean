@@ -4,74 +4,13 @@
 import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import Link from 'next/link'
 import { useState } from 'react'
+import {useExamCatalog} from '../../_shared/useExamCatalog'
 import {
   GraduationCap,
   ArrowLeft,
   Languages,
   ArrowRight,
 } from 'lucide-react'
-
-const sprach1 = [
-  'Alex Und Cora',
-  'Rita',
-  'Caroline',
-  'Vera',
-  'Eva',
-  'Paul',
-  'Iris',
-  'Jan',
-  'Miroslav',
-  'Andreas 1',
-  'Annika 2',
-  'Sonja',
-  'Nadja / Claudia',
-  'Karla',
-  'Viktor',
-  'Moritz',
-  'Corina',
-  'Petra',
-  'Tamara / Jakob',
-  'Nicole',
-  'Andreas 2',
-  'Thomas / Anna',
-  'Sophie',
-  'Alicia',
-  'Annika 1',
-  'Jennifer',
-  'Mara',
-  'Liebe Olivia.',
-]
-
-const sprach2 = [
-  'Alex Und Cora',
-  'Rita',
-  'Caroline',
-  'Vera',
-  'Eva',
-  'Paul',
-  'Iris',
-  'Jan',
-  'Miroslav',
-  'Andreas 1',
-  'Annika 2',
-  'Sonja',
-  'Nadja / Claudia',
-  'Karla',
-  'Viktor',
-  'Moritz',
-  'Petra',
-  'Corina',
-  'Tamara / Jakob',
-  'Nicole',
-  'Andreas 2',
-  'Thomas / Anna',
-  'Sophie',
-  'Alicia',
-  'Annika 1',
-  'Jennifer',
-  'Mara',
-  'Miroslav 2.',
-]
 
 const parties = [
   {
@@ -89,6 +28,8 @@ const parties = [
 export default function SprachbausteineB1Page() {
   const [activeTeil, setActiveTeil] = useState('sprach-1')
 
+  const {rows,loading,error,retry}=useExamCatalog()
+  const sprach1=rows.filter(r=>r.group==='sprachbausteine-1'),sprach2=rows.filter(r=>r.group==='sprachbausteine-2')
   const exercicesActifs =
     activeTeil === 'sprach-1' ? sprach1 : sprach2
 
@@ -108,7 +49,7 @@ export default function SprachbausteineB1Page() {
           className="sprach-back"
         >
           <ArrowLeft size={17} />
-          TELC B1
+          B1
         </Link>
       </header>
 
@@ -138,7 +79,7 @@ export default function SprachbausteineB1Page() {
             </div>
 
             <span className="sprach-hero-badge">
-              TELC DEUTSCH B1
+              DEUTSCH B1
             </span>
           </div>
 
@@ -154,7 +95,7 @@ export default function SprachbausteineB1Page() {
               <p>
                 Trainieren Sie Grammatik und Wortschatz
                 und bereiten Sie sich Schritt für Schritt
-                auf die TELC B1 Prüfung vor.
+                auf die B1 Prüfung vor.
               </p>
             </div>
 
@@ -242,7 +183,7 @@ export default function SprachbausteineB1Page() {
 
             <div>
               <span className="sprach-eyebrow">
-                TELC DEUTSCH B1
+                DEUTSCH B1
               </span>
 
               <h2>
@@ -260,18 +201,20 @@ export default function SprachbausteineB1Page() {
 
           <div className="sprach-exercise-grid">
 
-            {exercicesActifs.map((titre, index) => (
+            {error&&<p role="alert">Catalogue indisponible. <button onClick={retry}>Réessayer</button></p>}
+            {loading&&<p>Chargement…</p>}{!loading&&!error&&!exercicesActifs.length&&<p>Aucun exercice publié.</p>}
+            {exercicesActifs.map(({title:titre,number}) => (
 
               <Link
                 href={`/espace-etudiant/examens/b1/sprachbausteine/teil-${
                   activeTeil === 'sprach-1' ? '1' : '2'
-                }/exercice-${index + 1}`}
+                }/exercice-${number}`}
                 className="sprach-exercise-card"
-                key={`${titre}-${index}`}
+                key={number}
               >
 
                 <div className="sprach-exercise-number">
-                  {String(index + 1).padStart(2, '0')}
+                  {String(number).padStart(2, '0')}
                 </div>
 
                 <div className="sprach-exercise-info">

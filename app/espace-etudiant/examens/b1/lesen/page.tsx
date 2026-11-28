@@ -11,56 +11,8 @@ import {
   Lock,
   Loader2,
 } from 'lucide-react'
-import { supabase } from '@/lib/supabase'
-
-const teil3 = [
-  'Alex Und Cora', 'Rita', 'Caroline', 'Vera', 'Eva', 'Paul',
-  'Iris', 'Jan', 'Miroslav', 'Andreas 1', 'Annika 2', 'Sonja',
-  'Nadja / Claudia', 'Karla', 'Viktor', 'Moritz', 'Corina',
-  'Petra', 'Tamara / Jakob', 'Nicole', 'Andreas 2',
-  'Thomas / Anna', 'Sophie', 'Alicia', 'Annika 1', 'Jennifer',
-  'Mara', 'Miroslav 2',
-]
-
-const teil2 = [
-  'Alex Und Cora', 'Rita', 'Caroline', 'Vera', 'Eva', 'Paul',
-  'Iris', 'Jan', 'Miroslav', 'Andreas 1', 'Annika 2', 'Sonja',
-  'Nadja / Claudia', 'Karla', 'Viktor', 'Moritz', 'Corina',
-  'Petra', 'Tamara / Jakob', 'Nicole', 'Andreas 2',
-  'Thomas / Anna', 'Sophie', 'Alicia', 'Annika 1', 'Jennifer',
-  'Mara',
-]
-
-const teil1 = [
-  { titre: 'Alex Und Cora' },
-  { titre: 'Rita' },
-  { titre: 'Caroline' },
-  { titre: 'Vera' },
-  { titre: 'Eva' },
-  { titre: 'Paul' },
-  { titre: 'Iris' },
-  { titre: 'Jan' },
-  { titre: 'Miroslav' },
-  { titre: 'Andreas 1' },
-  { titre: 'Annika 2' },
-  { titre: 'Sonja' },
-  { titre: 'Nadja / Claudia' },
-  { titre: 'Karla' },
-  { titre: 'Viktor' },
-  { titre: 'Moritz' },
-  { titre: 'Corina' },
-  { titre: 'Petra' },
-  { titre: 'Tamara / Jakob' },
-  { titre: 'Nicole' },
-  { titre: 'Andreas 2' },
-  { titre: 'Thomas / Anna' },
-  { titre: 'Sophie' },
-  { titre: 'Alicia' },
-  { titre: 'Annika 1' },
-  { titre: 'Jennifer' },
-  { titre: 'Mara' },
-  { titre: 'Miroslav 2' },
-]
+import {useExamCatalog} from '../../_shared/useExamCatalog'
+import type {Entry} from '@/lib/examsV51'
 
 const parties = [
   {
@@ -82,78 +34,18 @@ const parties = [
 
 export default function LesenB1Page() {
   const [activeTeil, setActiveTeil] = useState('teil-1')
-  const [hasFullAccess, setHasFullAccess] = useState(false)
-  const [profileLoaded, setProfileLoaded] = useState(false)
-
-  useEffect(() => {
-    let cancelled = false
-
-    async function checkAccess() {
-      try {
-        const { data: authData, error: authError } =
-          await supabase.auth.getUser()
-
-        if (authError || !authData.user) {
-          if (!cancelled) {
-            setHasFullAccess(false)
-            setProfileLoaded(true)
-          }
-          return
-        }
-
-        const { data: profil, error } = await supabase
-          .from('profiles')
-          .select('role, is_pro, pro_until')
-          .eq('id', authData.user.id)
-          .single()
-
-        if (error || !profil) {
-          if (!cancelled) {
-            setHasFullAccess(false)
-            setProfileLoaded(true)
-          }
-          return
-        }
-
-        const isAdmin = profil.role === 'admin'
-
-        // CAMPUS_V442_ACCESS
-        const {data: campusEntitlement, error: campusEntitlementError} = await supabase.rpc('campus_v4_access')
-        const isProActive = !campusEntitlementError && campusEntitlement?.professional === false && campusEntitlement?.effective_pro === true
-        if (!cancelled) {
-          setHasFullAccess(!campusEntitlementError && campusEntitlement?.professional === false && (isAdmin || isProActive))
-          setProfileLoaded(true)
-        }
-      } catch (error) {
-        console.error('Erreur de vérification PRO :', error)
-
-        if (!cancelled) {
-          setHasFullAccess(false)
-          setProfileLoaded(true)
-        }
-      }
-    }
-
-    checkAccess()
-
-    return () => {
-      cancelled = true
-    }
-  }, [])
-
-  const exercicesActuels =
-    activeTeil === 'teil-1'
-      ? teil1
-      : activeTeil === 'teil-2'
-        ? teil2
-        : teil3
+  const {rows,loading,error,retry}=useExamCatalog()
+  const teil1=rows.filter(r=>r.group==='lesen-1'),teil2=rows.filter(r=>r.group==='lesen-2'),teil3=rows.filter(r=>r.group==='lesen-3')
+  const exercicesActuels=activeTeil==='teil-1'?teil1:activeTeil==='teil-2'?teil2:teil3
+  const profileLoaded=!loading
+  const hasFullAccess=!rows.some(r=>r.group.startsWith('lesen-')&&!r.unlocked)
 
   const nombreExercices = exercicesActuels.length
 
-  function renderExercise(titre: string, index: number, teil: string) {
-    const unlocked = index < 5 || hasFullAccess
+  function renderExercise(item: Entry, teil: string) {
+    const {title:titre,unlocked,number}=item
 
-    const href = `/espace-etudiant/examens/b1/lesen/${teil}/exercice-${index + 1}`
+    const href = `/espace-etudiant/examens/b1/lesen/${teil}/exercice-${number}`
 
     const destination = unlocked
       ? href
@@ -163,15 +55,15 @@ export default function LesenB1Page() {
       <Link
         href={destination}
         className={`lesen-exercise-card ${!unlocked ? 'locked' : ''}`}
-        key={`${teil}-${titre}-${index}`}
+        key={`${teil}-${titre}-${number}`}
         aria-label={
           unlocked
-            ? `Ouvrir l'exercice ${index + 1} : ${titre}`
-            : `Exercice ${index + 1} réservé aux membres PRO. Voir les abonnements`
+            ? `Ouvrir l'exercice ${number} : ${titre}`
+            : `Exercice ${number} réservé aux membres PRO. Voir les abonnements`
         }
       >
         <div className="lesen-exercise-number">
-          {String(index + 1).padStart(2, '0')}
+          {String(number).padStart(2, '0')}
         </div>
 
         <div className="lesen-exercise-info">
@@ -204,7 +96,7 @@ export default function LesenB1Page() {
 
         <Link href="/espace-etudiant/examens/b1" className="lesen-back">
           <ArrowLeft size={17} />
-          TELC B1
+          B1
         </Link>
       </header>
 
@@ -222,7 +114,7 @@ export default function LesenB1Page() {
             <div className="lesen-hero-icon">
               <BookOpen size={36} />
             </div>
-            <span className="lesen-hero-badge">TELC DEUTSCH B1</span>
+            <span className="lesen-hero-badge">DEUTSCH B1</span>
           </div>
 
           <div className="lesen-hero-main">
@@ -233,7 +125,7 @@ export default function LesenB1Page() {
               <h1>Lesen</h1>
               <p>
                 Verbessern Sie Ihr Leseverständnis und bereiten Sie sich
-                Schritt für Schritt auf die TELC B1 Prüfung vor.
+                Schritt für Schritt auf die B1 Prüfung vor.
               </p>
             </div>
 
@@ -299,17 +191,16 @@ export default function LesenB1Page() {
         </section>
 
         <section className="lesen-exercises">
-          {!profileLoaded ? (
+          {error ? <div role="alert">Catalogue indisponible. <button onClick={retry}>Réessayer</button></div> : !profileLoaded ? (
             <div className="lesen-loading">
               <Loader2 size={23} className="lesen-spinner" />
               <span>Vérification de votre accès...</span>
             </div>
           ) : (
             <div className="lesen-exercise-grid">
-              {exercicesActuels.map((item, index) => {
-  const titre = typeof item === 'string' ? item : item.titre
-
-  return renderExercise(titre, index, activeTeil)
+              {!exercicesActuels.length&&<p>Aucun exercice publié.</p>}
+              {exercicesActuels.map((item) => {
+  return renderExercise(item, activeTeil)
 })}
             </div>
           )}
