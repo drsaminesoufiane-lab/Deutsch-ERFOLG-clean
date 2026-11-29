@@ -462,7 +462,8 @@ export default function StudentLayout({
         <SubscriptionContext.Provider value={subscriptionStatus}>
           <div className={`student-global-content ${campusAffiliated!==false?'v44-hide-expiry':''} ${!isProPage && !isAdmin && (subscriptionStatus === 'trial' || subscriptionStatus === 'free') ? 'de-has-offer' : ''}`}><StudentGlobalHeader />
           {pathname === '/espace-etudiant' && <><CampusStudentInvitations /></>}
-          {pathname === '/espace-etudiant' && !isAdmin && <BirthdayCelebration />}
+          {/* DE_BIRTHDAY_V12 */}
+          <BirthdayCelebration showWelcome={pathname?.replace(/\/+$/, '') === '/espace-etudiant' && !isAdmin} />
           <ExerciseCelebration />
           <TrialWelcome />
           {children}</div>
