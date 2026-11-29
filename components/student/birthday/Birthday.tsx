@@ -12,6 +12,13 @@ const copy = {
   ar: {label:'عيد ميلادي (اختياري)', month:'الشهر', day:'اليوم', help:'أدخل اليوم والشهر فقط لتتلقى مفاجأة في عيد ميلادك. يمكنك حذف هذه المعلومة في أي وقت.', save:'حفظ عيد ميلادي', saved:'تم حفظ التفضيل.', error:'تعذر الحفظ. يرجى المحاولة مرة أخرى.', invalid:'اختر يوماً وشهراً صحيحين أو اتركهما فارغين.', preview:'معاينة الاحتفال', close:'إغلاق المعاينة', title:'عيد ميلاد سعيد!', wishes:'يتمنى لك فريق Deutsch Erfolg بأكمله عيد ميلاد سعيداً، ودوام الصحة والسعادة والنجاح في دراستك ومشاريعك!', dismiss:'إخفاء المؤثرات', replay:'إعادة الاحتفال', hide:'إغلاق الرسالة'},
 } as const
 const KEY = 'de_birthday_md'
+const ASKED = 'de_birthday_prompt_answered_v1'
+const welcome = {
+  fr: ['Bienvenue sur Deutsch Erfolg !','Quand est ton anniversaire ?','Notre équipe te réserve une surprise chaque année. Ce choix est facultatif.','Plus tard'],
+  de: ['Willkommen bei Deutsch Erfolg!','Wann hast du Geburtstag?','Unser Team hat jedes Jahr eine Überraschung für dich. Die Angabe ist freiwillig.','Später'],
+  en: ['Welcome to Deutsch Erfolg!','When is your birthday?','Our team has a surprise for you every year. This is optional.','Later'],
+  ar: ['مرحباً بك في Deutsch Erfolg!','متى عيد ميلادك؟','فريقنا يحضّر لك مفاجأة كل عام. الإجابة اختيارية.','لاحقاً'],
+} as const
 const maxDays = (m: number) => [31,29,31,30,31,30,31,31,30,31,30,31][m-1] || 31
 const pad = (n: number) => String(n).padStart(2,'0')
 export function validBirthday(value: string) {
@@ -51,17 +58,45 @@ export function BirthdaySettings() {
   const {language}=useLanguage(),t=copy[language]
   const [value,setValue]=useState(''),[status,setStatus]=useState<'loading'|'ready'|'saving'|'saved'|'error'|'unavailable'>('loading'),[preview,setPreview]=useState(false)
   useEffect(()=>{let alive=true;void supabase.auth.getUser().then(({data,error})=>{if(!alive)return;if(error||!data.user){setStatus('unavailable');return}const v=data.user.user_metadata?.[KEY];setValue(typeof v==='string'&&validBirthday(v)?v:'');setStatus('ready')}).catch(()=>{if(alive)setStatus('unavailable')});return()=>{alive=false}},[])
-  async function save(e:React.FormEvent) {e.preventDefault();if(!birthdayInputValid(value)||status==='saving'||status==='loading'||status==='unavailable')return;setStatus('saving');try {const {error}=await supabase.auth.updateUser({data:{[KEY]:value||null}});setStatus(error?'error':'saved')}catch{setStatus('error')}}
+  async function save(e:React.FormEvent) {e.preventDefault();if(!birthdayInputValid(value)||status==='saving'||status==='loading'||status==='unavailable')return;setStatus('saving');try {const {error}=await supabase.auth.updateUser({data:{[KEY]:value||null,[ASKED]:true}});setStatus(error?'error':'saved')}catch{setStatus('error')}}
   return <><form className="settings-card de-bday-settings" onSubmit={save}><BirthdayField value={value} onChange={v=>{setValue(v);setStatus('ready')}} disabled={status==='loading'||status==='saving'||status==='unavailable'}/>{!birthdayInputValid(value)&&<p role="alert">{t.invalid}</p>}{(status==='saved'||status==='error'||status==='unavailable')&&<p role="status">{status==='saved'?t.saved:t.error}</p>}<button type="submit" disabled={!birthdayInputValid(value)||status==='loading'||status==='saving'||status==='unavailable'}>{t.save}</button><button type="button" onClick={()=>setPreview(v=>!v)}>{preview?t.close:t.preview}</button></form>{preview&&<BirthdayCard preview onClose={()=>setPreview(false)}/>}</>
 }
+function BirthdayWelcome({accountId,onSaved}:{accountId:string;onSaved:(date:string)=>void}) {
+  const {language}=useLanguage(),t=copy[language],w=welcome[language]
+  const [value,setValue]=useState(''),[busy,setBusy]=useState(false),[error,setError]=useState(false)
+  async function finish(skip:boolean) {
+    if(busy||(!skip&&!validBirthday(value)))return
+    setBusy(true);setError(false)
+    try {
+      const {data,error:authError}=await supabase.auth.getUser()
+      if(authError||data.user?.id!==accountId)throw new Error('Session changed')
+      const saved=data.user.user_metadata?.[KEY]
+      if(typeof saved==='string'&&validBirthday(saved)){onSaved(saved);return}
+      const date=skip?'':value
+      const {data:updated,error:saveError}=await supabase.auth.updateUser({data:{[KEY]:date||null,[ASKED]:true}})
+      if(saveError||updated.user?.id!==accountId)throw new Error('Save failed')
+      onSaved(date)
+    }catch{setError(true)}finally{setBusy(false)}
+  }
+  return <section className="de-bday-card de-bday-welcome" lang={language} dir={language==='ar'?'rtl':'ltr'} aria-label={w[1]}>
+    <Decorations animated={true}/>
+    <div className="de-bday-welcome-body"><span className="de-bday-welcome-brand">DEUTSCH ERFOLG · ✦</span><h2>{w[0]}</h2><p><strong>{w[1]}</strong></p><p>{w[2]}</p>
+    <BirthdayField value={value} onChange={setValue} disabled={busy}/>
+    {error&&<p role="alert">{t.error}</p>}
+    <div className="de-bday-actions"><button type="button" disabled={busy||!validBirthday(value)} onClick={()=>void finish(false)}>{t.save}</button><button type="button" disabled={busy} onClick={()=>void finish(true)}>{w[3]}</button></div></div>
+  </section>
+}
+type BirthdayAccount={id:string;date:string;name:string;answered:boolean}
 export default function BirthdayCelebration() {
-  const [birthday,setBirthday]=useState<{id:string;date:string;name:string}|null>(null), [now,setNow]=useState(()=>new Date()),[closed,setClosed]=useState(false)
-  useEffect(()=>{let alive=true;let version=0;async function load(){const v=++version;try{const {data,error}=await supabase.auth.getUser();if(!alive||v!==version)return;const user=data.user, date=user?.user_metadata?.[KEY];if(error||!user||typeof date!=='string'||!validBirthday(date)){setBirthday(null);return}const {data:profile,error:pe}=await supabase.from('profiles').select('role,full_name').eq('id',user.id).maybeSingle();if(!alive||v!==version)return;if(pe||profile?.role!=='student'){setBirthday(null);return}setBirthday({id:user.id,date,name:typeof profile.full_name==='string'?profile.full_name.trim().split(/\s+/)[0]:''})}catch{if(alive&&v===version)setBirthday(null)}}void load();const {data:{subscription}}=supabase.auth.onAuthStateChange((event)=>{if(event==='SIGNED_OUT'){version++;setBirthday(null)}else if(event==='USER_UPDATED'||event==='SIGNED_IN')window.setTimeout(()=>{if(alive)void load()},0)});const timer=window.setInterval(()=>setNow(new Date()),30000);return()=>{alive=false;subscription.unsubscribe();window.clearInterval(timer)}},[])
+  const [birthday,setBirthday]=useState<BirthdayAccount|null>(null), [now,setNow]=useState(()=>new Date()),[closed,setClosed]=useState(false)
+  useEffect(()=>{let alive=true;let version=0;async function load(){const v=++version;try{const {data,error}=await supabase.auth.getUser();if(!alive||v!==version)return;const user=data.user;if(error||!user){setBirthday(null);return}const raw=user.user_metadata?.[KEY];const date=typeof raw==='string'&&validBirthday(raw)?raw:'';const {data:profile,error:pe}=await supabase.from('profiles').select('role,full_name').eq('id',user.id).maybeSingle();if(!alive||v!==version)return;if(pe||profile?.role!=='student'){setBirthday(null);return}setBirthday({id:user.id,date,answered:user.user_metadata?.[ASKED]===true,name:typeof profile.full_name==='string'?profile.full_name.trim().split(/\s+/)[0]:''})}catch{if(alive&&v===version)setBirthday(null)}}void load();const {data:{subscription}}=supabase.auth.onAuthStateChange((event)=>{if(event==='SIGNED_OUT'){version++;setBirthday(null)}else if(event==='USER_UPDATED'||event==='SIGNED_IN')window.setTimeout(()=>{if(alive)void load()},0)});const timer=window.setInterval(()=>setNow(new Date()),30000);return()=>{alive=false;subscription.unsubscribe();window.clearInterval(timer)}},[])
   const year=now.getFullYear()
   const storageKey=birthday?`de_birthday_seen_${birthday.id}_${year}`:''
   useEffect(()=>{try{setClosed(!!storageKey&&localStorage.getItem(storageKey)==='1')}catch{setClosed(false)}},[storageKey])
   const {language}=useLanguage(),t=copy[language]
-  if(!birthday||!isBirthday(birthday.date,now))return null
+  if(!birthday)return null
+  if(!birthday.date&&!birthday.answered)return <BirthdayWelcome key={birthday.id} accountId={birthday.id} onSaved={date=>setBirthday(old=>old?.id===birthday.id?{...old,date,answered:true}:old)}/>
+  if(!isBirthday(birthday.date,now))return null
   if(closed)return <div className="de-bday-reopen"><button type="button" onClick={()=>{try{localStorage.removeItem(storageKey)}catch{}setClosed(false)}}>🎁 {t.title} · {t.replay}</button></div>
   return <BirthdayCard name={birthday.name} onClose={()=>{try{localStorage.setItem(storageKey,'1')}catch{}setClosed(true)}}/>
 }
