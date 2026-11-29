@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useId, useRef, useState } from 'react'
+import { useRouter } from 'next/navigation'
 import { useLanguage } from '@/contexts/LanguageContext'
 
 // DE_COMPACT_LANGUAGE_V1
@@ -13,8 +14,10 @@ const languages = [
 
 const labels = { de: 'Sprache auswählen', fr: 'Choisir la langue', en: 'Select language', ar: 'اختر اللغة' }
 
-export default function LanguageSwitcher() {
-  const { language, setLanguage } = useLanguage()
+export default function LanguageSwitcher({ routeLanguage }: { routeLanguage?: 'de' | 'fr' | 'en' | 'ar' } = {}) {
+  const { language: preferredLanguage, setLanguage } = useLanguage()
+  const language = routeLanguage ?? preferredLanguage
+  const router = useRouter()
   const [open, setOpen] = useState(false)
   const root = useRef<HTMLDivElement>(null)
   const trigger = useRef<HTMLButtonElement>(null)
@@ -52,7 +55,12 @@ export default function LanguageSwitcher() {
           <button key={item.code} type="button" dir="ltr" lang={item.code}
             className={`language-switcher-option${item.code === language ? ' active' : ''}`}
             aria-label={item.name} title={item.name} aria-pressed={item.code === language}
-            onClick={() => { setLanguage(item.code); setOpen(false); trigger.current?.focus() }}>
+            onClick={() => {
+              setOpen(false); trigger.current?.focus()
+              if (routeLanguage) {
+                if (item.code !== routeLanguage) router.push(`/apprendre-allemand/${item.code}`)
+              } else setLanguage(item.code)
+            }}>
             <span className="language-switcher-flag" aria-hidden="true">{item.flag}</span>
             <span>{item.code.toUpperCase()}</span>
           </button>

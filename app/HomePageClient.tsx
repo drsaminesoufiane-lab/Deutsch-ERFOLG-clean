@@ -45,8 +45,13 @@ function getStudentName(user: User | null) {
   return user.email?.split('@')[0] || 'Étudiant'
 }
 
-export default function HomePageClient({ grammarStats }: { grammarStats: PublicGrammarStats }) {
-  const { language } = useLanguage()
+export default function HomePageClient({ grammarStats, learningLanguage, children }: { grammarStats: PublicGrammarStats; learningLanguage?: 'de' | 'fr' | 'en' | 'ar'; children?: React.ReactNode }) {
+  const { language: preferredLanguage, setLanguage } = useLanguage()
+  const language = learningLanguage ?? preferredLanguage
+  useEffect(() => {
+    if (learningLanguage && preferredLanguage !== learningLanguage) setLanguage(learningLanguage)
+  }, [learningLanguage, preferredLanguage, setLanguage])
+  const sectionHref = (anchor: string) => learningLanguage ? `/${anchor}` : anchor
   const t = homeTranslations[language]
   const premium = homePremiumText[language]
   const [user, setUser] = useState<User | null>(null)
@@ -91,7 +96,7 @@ export default function HomePageClient({ grammarStats }: { grammarStats: PublicG
   const welcomeMessage = t.cta.welcome.replace('{name}', studentName)
 
   return (
-    <main className="home-page" dir={language === 'ar' ? 'rtl' : 'ltr'}>
+    <main className="home-page" lang={language} dir={language === 'ar' ? 'rtl' : 'ltr'}>
       {/* NAVIGATION */}
       <header className="home-header">
         <div className="home-nav">
@@ -101,13 +106,13 @@ export default function HomePageClient({ grammarStats }: { grammarStats: PublicG
           </Link>
 
           <nav className="desktop-nav">
-            <a href="#accueil">{t.nav.home}</a>
-            <a href="#formation">{t.nav.formation}</a>
-            <a href="#grammatik" lang="de">Grammatik</a>
-            <a href="#methode">{t.nav.method}</a>
-            <a href="#niveaux">{t.nav.levels}</a>
-            <a href="#avantages">{t.nav.benefits}</a>
-            <a href="#tarifs">{premium.pricing}</a>
+            <a href={sectionHref("#accueil")}>{t.nav.home}</a>
+            <a href={sectionHref("#formation")}>{t.nav.formation}</a>
+            <a href={sectionHref("#grammatik")} lang="de">Grammatik</a>
+            <a href={sectionHref("#methode")}>{t.nav.method}</a>
+            <a href={sectionHref("#niveaux")}>{t.nav.levels}</a>
+            <a href={sectionHref("#avantages")}>{t.nav.benefits}</a>
+            <a href={sectionHref("#tarifs")}>{premium.pricing}</a>
           </nav>
 
           <div className="nav-actions">
@@ -139,8 +144,9 @@ export default function HomePageClient({ grammarStats }: { grammarStats: PublicG
           </div>
         </div>
       </header>
-      <FloatingPageTools />
+      <FloatingPageTools routeLanguage={learningLanguage} />
 
+      {learningLanguage ? children : <>
       {/* HERO */}
       <section className="hero-section" id="accueil">
         <div className="hero-container">
@@ -536,6 +542,8 @@ export default function HomePageClient({ grammarStats }: { grammarStats: PublicG
         </div>
       </section>
 
+      </>}
+
       {/* FOOTER */}
       <footer className="home-footer">
         <div className="footer-main">
@@ -549,13 +557,14 @@ export default function HomePageClient({ grammarStats }: { grammarStats: PublicG
 
           <div className="footer-links">
             <strong>{t.footer.navigation}</strong>
-            <a href="#accueil">{t.footer.home}</a>
-            <a href="#formation">{t.footer.formation}</a>
-            <a href="#grammatik" lang="de">Grammatik</a>
-            <a href="#methode">{t.footer.method}</a>
-            <a href="#niveaux">{t.footer.levels}</a>
-            <a href="#avantages">{t.footer.about}</a>
-            <a href="#tarifs">{premium.pricing}</a>
+            <a href={sectionHref("#accueil")}>{t.footer.home}</a>
+            <a href={sectionHref("#formation")}>{t.footer.formation}</a>
+            <a href={sectionHref("#grammatik")} lang="de">Grammatik</a>
+            <a href={sectionHref("#methode")}>{t.footer.method}</a>
+            <a href={sectionHref("#niveaux")}>{t.footer.levels}</a>
+            <a href={sectionHref("#avantages")}>{t.footer.about}</a>
+            <a href={sectionHref("#tarifs")}>{premium.pricing}</a>
+            <Link href={`/apprendre-allemand/${language}`}>{({de:'Deutsch üben',fr:'Exercices gratuits',en:'Free practice',ar:'تمارين مجانية'})[language]}</Link>
           </div>
 
           <div className="footer-links">

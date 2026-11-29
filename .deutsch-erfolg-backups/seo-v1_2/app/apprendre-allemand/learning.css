@@ -1,0 +1,20 @@
+/* SEO V1.1 : shell et tokens Premium partagés avec HomePageClient. */
+.home-page .de-public-learning { color:var(--h-navy); background:white; }
+.de-public-learning .visual-card-top {gap:12px;align-items:center}
+.de-public-learning .visual-card-top h2 {font-size:clamp(20px,2vw,28px);margin:0;line-height:1.25}
+.de-public-learning .visual-level {align-items:flex-start;gap:12px}
+.de-public-learning .visual-level .level-circle,.de-public-learning .visual-level svg,.de-public-learning .visual-trophy {flex-shrink:0}
+.de-public-learning .visual-level p {font-size:13px;line-height:1.6;margin:0;color:var(--h-muted)}
+.de-public-learning .de-seo-questions {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.de-public-learning .de-seo-question {min-width:0;padding:24px;overflow-wrap:anywhere}
+.de-public-learning .de-seo-question h3 {line-height:1.5;font-size:21px;min-height:70px}
+.de-public-learning .de-seo-question .level-card-top svg {color:var(--h-gold-text)}
+.de-public-learning .de-seo-question ol {padding-inline-start:24px;display:grid;gap:8px;font-size:15px;line-height:1.6;margin:18px 0}
+.de-public-learning details {border-top:1px solid var(--h-border);padding-top:14px;margin-top:18px}
+.de-public-learning summary {cursor:pointer;color:var(--h-gold-text);font-weight:600;font-size:14px}
+.de-public-learning .de-seo-question details p {min-height:0;margin:12px 0 0;font-size:14px}
+.de-public-learning :is(a,summary):focus-visible {outline:2px solid var(--h-gold-text);outline-offset:4px}
+.de-public-learning .skills-section .section-heading {margin-bottom:0}
+.de-public-learning .de-seo-actions {display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px;margin-top:18px}
+.de-public-learning .de-seo-login {color:white;text-decoration:underline;text-underline-offset:3px;font-size:14px}
+@media(max-width:900px){.de-public-learning .de-seo-questions {grid-template-columns:1fr}.de-public-learning .de-seo-question h3 {min-height:0}}

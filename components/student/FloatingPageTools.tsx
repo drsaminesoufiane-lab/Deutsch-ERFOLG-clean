@@ -25,8 +25,9 @@ export function ProNameBadge() {
   return <span className="de-pro-name-badge"><Crown size={15} aria-hidden="true" />{labels[language].pro}</span>
 }
 
-export default function FloatingPageTools({ showOffer = false }: { showOffer?: boolean }) {
-  const { language } = useLanguage()
+export default function FloatingPageTools({ showOffer = false, routeLanguage }: { showOffer?: boolean; routeLanguage?: 'de' | 'fr' | 'en' | 'ar' }) {
+  const { language: preferredLanguage } = useLanguage()
+  const language = routeLanguage ?? preferredLanguage
 
   // DE_FLOATING_CHAPTER_BACK_RTL_V1
   const deFloatingPath = usePathname()
@@ -60,7 +61,7 @@ export default function FloatingPageTools({ showOffer = false }: { showOffer?: b
           onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' })}>
           <ArrowUp size={20} aria-hidden="true" />
         </button>
-        <LanguageSwitcher />
+        <LanguageSwitcher routeLanguage={routeLanguage} />
       </div>
     </div>
   )
