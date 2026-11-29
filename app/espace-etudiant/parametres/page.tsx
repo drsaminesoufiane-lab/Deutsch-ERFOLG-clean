@@ -6,12 +6,15 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { GraduationCap, ArrowLeft, User, Mail, Globe, BookOpen, Save, CheckCircle } from 'lucide-react'
 import { supabase } from '@/lib/supabase'
+import { useLanguage, isLanguage, type Language } from '@/contexts/LanguageContext'
 
 export default function ParametresPage() {
   const [nom, setNom] = useState('')
   const [email, setEmail] = useState('')
   const [niveau, setNiveau] = useState('B1')
-  const [langue, setLangue] = useState('fr')
+  const { preferredLanguage, saveLanguage } = useLanguage()
+  const [langue, setLangue] = useState<Language>(preferredLanguage)
+  useEffect(() => setLangue(preferredLanguage), [preferredLanguage])
   const [chargement, setChargement] = useState(true)
   const [enregistrement, setEnregistrement] = useState(false)
   const [message, setMessage] = useState('')
@@ -24,14 +27,13 @@ export default function ParametresPage() {
         setEmail(user.email || '')
         const { data } = await supabase
           .from('profiles')
-          .select('full_name, level, language')
+          .select('full_name, level')
           .eq('id', user.id)
           .single()
 
         if (data) {
           setNom(data.full_name || '')
           setNiveau(data.level || 'B1')
-          setLangue(data.language || 'fr')
         }
       }
       setChargement(false)
@@ -57,12 +59,15 @@ export default function ParametresPage() {
       .from('profiles')
       .update({
         full_name: nom,
-        level: niveau,
-        language: langue
+        level: niveau
       })
       .eq('id', user.id)
 
-    setMessage(error ? 'Erreur lors de l’enregistrement.' : 'Vos paramètres ont été enregistrés.')
+    if (error) setMessage('Erreur lors de l’enregistrement du profil.')
+    else {
+      const saved = await saveLanguage(langue)
+      setMessage(saved ? 'Vos paramètres ont été enregistrés.' : 'Profil enregistré. Langue appliquée localement, mais synchronisation du compte indisponible. Réessayez.')
+    }
     setEnregistrement(false)
   }
 
@@ -122,10 +127,11 @@ export default function ParametresPage() {
           <label>Langue de l'interface</label>
           <div className="settings-input-wrap">
             <Globe size={18} />
-            <select value={langue} onChange={e => setLangue(e.target.value)}>
+            <select value={langue} onChange={e => { if (isLanguage(e.target.value)) setLangue(e.target.value) }}>
               <option value="fr">🇫🇷 FR</option>
               <option value="ar">🇲🇦 AR</option>
               <option value="de">🇩🇪 DE</option>
+              <option value="en">🇬🇧 EN</option>
             </select>
           </div>
 

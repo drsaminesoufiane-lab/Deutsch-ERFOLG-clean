@@ -46,11 +46,12 @@ function getStudentName(user: User | null) {
 }
 
 export default function HomePageClient({ grammarStats, learningLanguage, children }: { grammarStats: PublicGrammarStats; learningLanguage?: 'de' | 'fr' | 'en' | 'ar'; children?: React.ReactNode }) {
-  const { language: preferredLanguage, setLanguage } = useLanguage()
+  const { language: preferredLanguage } = useLanguage()
   const language = learningLanguage ?? preferredLanguage
   useEffect(() => {
-    if (learningLanguage && preferredLanguage !== learningLanguage) setLanguage(learningLanguage)
-  }, [learningLanguage, preferredLanguage, setLanguage])
+    if (learningLanguage) return // Keep server-generated SEO metadata on explicit routes.
+    document.title = ({fr: 'Deutsch Erfolg – Apprendre l’allemand A1–B2', de: 'Deutsch Erfolg – Deutsch lernen A1–B2', en: 'Deutsch Erfolg – Learn German A1–B2', ar: 'Deutsch Erfolg – تعلم اللغة الألمانية A1–B2'})[language]
+  }, [learningLanguage, language])
   const sectionHref = (anchor: string) => learningLanguage ? `/${anchor}` : anchor
   const t = homeTranslations[language]
   const premium = homePremiumText[language]
@@ -565,6 +566,9 @@ export default function HomePageClient({ grammarStats, learningLanguage, childre
             <a href={sectionHref("#avantages")}>{t.footer.about}</a>
             <a href={sectionHref("#tarifs")}>{premium.pricing}</a>
             <Link href={`/apprendre-allemand/${language}`}>{({de:'Deutsch üben',fr:'Exercices gratuits',en:'Free practice',ar:'تمارين مجانية'})[language]}</Link>
+            <div aria-label="Languages" style={{display:'flex',flexWrap:'wrap',gap:'8px',marginTop:'8px'}}>
+              {(['de','fr','en','ar'] as const).map(code => <Link key={code} href={`/apprendre-allemand/${code}`} hrefLang={code} lang={code} aria-current={learningLanguage===code?'page':undefined}>{({de:'Deutsch',fr:'Français',en:'English',ar:'العربية'})[code]}</Link>)}
+            </div>
           </div>
 
           <div className="footer-links">

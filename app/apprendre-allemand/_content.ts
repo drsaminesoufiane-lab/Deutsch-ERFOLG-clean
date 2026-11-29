@@ -1,7 +1,7 @@
 export const content = {
   "fr": {
     "title": "Apprendre l’allemand A1, A2, B1 et B2 | Deutsch Erfolg",
-    "desc": "Préparez votre allemand avec des exercices de grammaire, du vocabulaire et un mini-quiz gratuit. Découvrez Deutsch Erfolg.",
+    "desc": "Apprenez l’allemand A1–B2 en ligne : grammaire, vocabulaire, exercices interactifs et préparation aux examens. Découvrez 7 jours PRO offerts.",
     "eyebrow": "APPRENDRE L’ALLEMAND",
     "heading": "Apprenez l’allemand, étape par étape",
     "intro": "De la première phrase au niveau B2, construisez des bases solides et entraînez-vous régulièrement. Commencez avec ces exercices originaux, sans compte.",
@@ -57,7 +57,7 @@ export const content = {
   },
   "de": {
     "title": "Deutsch lernen A1, A2, B1 und B2 | Deutsch Erfolg",
-    "desc": "Deutsch lernen mit Grammatik, Wortschatz und einem kostenlosen Mini-Quiz. Entdecken Sie Deutsch Erfolg.",
+    "desc": "Deutsch online lernen A1–B2: Grammatik, Wortschatz, interaktive Übungen und Prüfungsvorbereitung. Entdecken Sie 7 Tage PRO kostenlos.",
     "eyebrow": "DEUTSCH LERNEN",
     "heading": "Schritt für Schritt Deutsch lernen",
     "intro": "Vom ersten Satz bis zum Niveau B2: Bauen Sie solide Grundlagen auf und üben Sie regelmäßig. Beginnen Sie mit diesen eigenen Übungen ohne Anmeldung.",
@@ -113,7 +113,7 @@ export const content = {
   },
   "en": {
     "title": "Learn German A1, A2, B1 and B2 | Deutsch Erfolg",
-    "desc": "Practise German grammar and vocabulary with a free mini quiz. Discover Deutsch Erfolg.",
+    "desc": "Learn German online A1–B2 with grammar, vocabulary, interactive exercises and exam preparation. Discover 7 days of PRO free.",
     "eyebrow": "LEARN GERMAN",
     "heading": "Learn German step by step",
     "intro": "From your first sentence to B2, build strong foundations and practise regularly. Start with these original exercises without signing in.",
@@ -169,7 +169,7 @@ export const content = {
   },
   "ar": {
     "title": "تعلم اللغة الألمانية A1 A2 B1 B2 | Deutsch Erfolg",
-    "desc": "تعلم قواعد اللغة الألمانية والمفردات مع اختبار قصير مجاني. اكتشف منصة Deutsch Erfolg.",
+    "desc": "تعلم الألمانية عبر الإنترنت من A1 إلى B2 مع القواعد والمفردات والتمارين التفاعلية والتحضير للامتحانات. جرّب PRO مجانًا لمدة 7 أيام.",
     "eyebrow": "تعلم اللغة الألمانية",
     "heading": "تعلم الألمانية خطوة بخطوة",
     "intro": "من أول جملة إلى المستوى B2، ابنِ أساسًا قويًا وتدرب بانتظام. ابدأ بهذه التمارين الأصلية دون تسجيل الدخول.",
