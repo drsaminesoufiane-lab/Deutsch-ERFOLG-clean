@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { GraduationCap, ArrowLeft, User, Mail, Globe, BookOpen, Save, CheckCircle } from 'lucide-react'
 import { supabase } from '@/lib/supabase'
+import { BirthdaySettings } from '@/components/student/birthday/Birthday' // DE_BIRTHDAY_V1
 import { useLanguage, isLanguage, type Language } from '@/contexts/LanguageContext'
 
 export default function ParametresPage() {
@@ -146,6 +147,7 @@ export default function ParametresPage() {
             {enregistrement ? 'Enregistrement...' : 'Enregistrer les modifications'}
           </button>
         </form>
+        <BirthdaySettings />
       </section>
 
       <style jsx global>{`

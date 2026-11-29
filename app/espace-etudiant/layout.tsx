@@ -16,6 +16,7 @@ import StudentSidebar from '@/components/student/StudentSidebar'
 import { useEffect, useState, type ReactNode } from 'react'
 import { usePathname, useRouter } from 'next/navigation'
 import { supabase } from '@/lib/supabase'
+import BirthdayCelebration from '@/components/student/birthday/Birthday' // DE_BIRTHDAY_V1
 import { parseAccess } from '@/lib/adminAccess'
 
 type ProProfile = {
@@ -461,6 +462,7 @@ export default function StudentLayout({
         <SubscriptionContext.Provider value={subscriptionStatus}>
           <div className={`student-global-content ${campusAffiliated!==false?'v44-hide-expiry':''} ${!isProPage && !isAdmin && (subscriptionStatus === 'trial' || subscriptionStatus === 'free') ? 'de-has-offer' : ''}`}><StudentGlobalHeader />
           {pathname === '/espace-etudiant' && <><CampusStudentInvitations /></>}
+          {pathname === '/espace-etudiant' && !isAdmin && <BirthdayCelebration />}
           <ExerciseCelebration />
           <TrialWelcome />
           {children}</div>

@@ -9,6 +9,7 @@ import { useLanguage } from '@/contexts/LanguageContext'
 import GoogleAuthButton from '@/components/auth/GoogleAuthButton'
 
 import { useState } from 'react'
+import { BirthdayField, birthdayInputValid, birthdayError } from '@/components/student/birthday/Birthday' // DE_BIRTHDAY_V1
 import Link from 'next/link'
 import {
   GraduationCap,
@@ -336,6 +337,7 @@ type RegistrationError = { field: string; reason: "required" | "email" | "length
 
 export default function InscriptionPage() {
   const [nom, setNom] = useState('')
+  const [birthday, setBirthday] = useState('')
   const [pseudo, setPseudo] = useState('')
   const [pseudoError, setPseudoError] = useState<'invalid' | 'taken' | 'checkError' | ''>('')
   const [telephone, setTelephone] = useState('')
@@ -361,6 +363,7 @@ export default function InscriptionPage() {
   async function inscrire(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     if (chargement) return
+    if (!birthdayInputValid(birthday)) { setMessage(birthdayError(lang)); return }
     setRegistrationError(null)
     setMessage('')
     const form = e.currentTarget
@@ -414,6 +417,7 @@ export default function InscriptionPage() {
           emailRedirectTo: `${window.location.origin}/auth/confirm`,
           data: {
             full_name: nom.trim(),
+            ...(birthday ? { de_birthday_md: birthday } : {}),
             ...(pseudoChoisi ? { league_pseudonym: pseudoChoisi } : {}),
             telephone: telephone.trim(),
             niveau,
@@ -581,6 +585,8 @@ export default function InscriptionPage() {
               {pseudoError && (
                 <p id="league-pseudo-error" className="register-pseudo-error" role="alert">{pt[pseudoError]}</p>
               )}
+
+              <BirthdayField value={birthday} onChange={setBirthday} disabled={chargement} />
 
               <label htmlFor="telephone">{t.telephone}<span aria-hidden="true" style={{ color: "#b44d4d" }}> *</span></label>
               <input
