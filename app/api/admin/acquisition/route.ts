@@ -43,10 +43,48 @@ export async function GET(req: NextRequest) {
         const formatter=new Intl.DateTimeFormat('en-GB',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'})
         let start=target
         for(let i=0;i<3;i++){const f=formatter.formatToParts(new Date(start));const n=(k:string)=>Number(f.find(p=>p.type===k)?.value);start+=target-Date.UTC(n('year'),n('month')-1,n('day'),n('hour'),n('minute'),n('second'))}
-        let active=supabase.from('profiles').select('id,full_name,last_seen_at',{count:'exact'}).eq('role','student').gt('last_seen_at',cutoff).lte('last_seen_at',stamp).order('last_seen_at',{ascending:false}).limit(50)
+        // Presence is stored in student_presence, not profiles.
+        async function loadActiveStudents() {
+          type ActiveStudent = {id:string; full_name:string|null; last_seen_at:string}
+          const unavailable = {error:true, count:null, data:null}
+          try {
+            const excluded = new Set<string>(ids)
+            const presence = new Map<string,string>()
+            const size = 200
+            for (let offset=0;;) {
+              const result = await supabase.from('student_presence')
+                .select('user_id,last_seen_at',{count:'exact'})
+                .gt('last_seen_at',cutoff).lte('last_seen_at',stamp)
+                .order('user_id',{ascending:true}).range(offset,offset+size-1)
+              if(result.error || result.count===null || !Array.isArray(result.data)) return unavailable
+              for(const row of result.data) {
+                if(typeof row.user_id==='string' && typeof row.last_seen_at==='string' && !excluded.has(row.user_id)) {
+                  const previous=presence.get(row.user_id)
+                  if(!previous || Date.parse(row.last_seen_at)>Date.parse(previous)) presence.set(row.user_id,row.last_seen_at)
+                }
+              }
+              offset+=result.data.length
+              if(offset>=result.count) break
+              if(!result.data.length || offset>=100000) return unavailable
+            }
+            const keys=Array.from(presence.keys())
+            const students:ActiveStudent[]=[]
+            for(let i=0;i<keys.length;i+=100) {
+              const result=await supabase.from('profiles').select('id,full_name')
+                .eq('role','student').in('id',keys.slice(i,i+100))
+              if(result.error || !Array.isArray(result.data)) return unavailable
+              for(const row of result.data) {
+                const last=presence.get(row.id)
+                if(last) students.push({id:row.id,full_name:row.full_name,last_seen_at:last})
+              }
+            }
+            students.sort((a,b)=>Date.parse(b.last_seen_at)-Date.parse(a.last_seen_at))
+            return {error:false,count:students.length,data:students.slice(0,50)}
+          } catch { return unavailable }
+        }
         let today=supabase.from('profiles').select('id',{count:'exact',head:true}).eq('role','student').gte('created_at',new Date(start).toISOString()).lte('created_at',stamp)
-        if(ids.length){const excluded='('+ids.join(',')+')';active=active.not('id','in',excluded);today=today.not('id','in',excluded)}
-        const [a,b]=await Promise.all([active,today])
+        if(ids.length)today=today.not('id','in','('+ids.join(',')+')')
+        const [a,b]=await Promise.all([loadActiveStudents(),today])
         return reply({studentsActive:a.error?null:a.count, students:a.error?null:(a.data||[]), registrationsToday:b.error?null:b.count,updatedAt:stamp})
       }catch{return reply({error:'Présence indisponible.'},502)}
     }
