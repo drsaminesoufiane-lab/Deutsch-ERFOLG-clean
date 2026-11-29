@@ -36,8 +36,13 @@ export async function GET(req: NextRequest) {
     const client = await auth.getClient()
     const endpoint = `https://analyticsdata.googleapis.com/v1beta/properties/${property}`
     if (req.nextUrl.searchParams.get('mode') === 'live') {
-      const live = await client.request<Report>({url: endpoint+':runRealtimeReport',method:'POST',data:{metrics:[{name:'activeUsers'}]},timeout:15000})
-      return reply({activeUsers:metric(live.data.rows?.[0]),updatedAt:new Date().toISOString()})
+      const real = (dimensions: string[], name: string, limit=20) => client.request<Report>({url:endpoint+':runRealtimeReport',method:'POST',data:{dimensions:dimensions.map(name=>({name})),metrics:[{name}],limit,orderBys:[{metric:{metricName:name},desc:true}]},timeout:10000}).then(r=>r.data)
+      const breakdown = (dimensions:string[], name:string, limit=20) => real(dimensions,name,limit).then(r=>dimensions.length===1?table(r):(r.rows||[]).map(row=>({name:(row.dimensionValues||[]).map(d=>d.value||'(not set)').reverse().join(' · '),value:metric(row)}))).catch(()=>null)
+      const [live,countries,cities,devices,pages]=await Promise.all([
+        client.request<Report>({url:endpoint+':runRealtimeReport',method:'POST',data:{metrics:[{name:'activeUsers'}]},timeout:15000}),
+        breakdown(['countryId'],'activeUsers',250), breakdown(['country','city'],'activeUsers'), breakdown(['deviceCategory'],'activeUsers'), breakdown(['unifiedScreenName'],'screenPageViews')
+      ])
+      return reply({activeUsers:metric(live.data.rows?.[0]),countries,cities,devices,pages,updatedAt:new Date().toISOString()})
     }
     const dateRanges = [{ startDate: ranges[period], endDate: 'today' }]
     const base = { dateRanges }
@@ -77,8 +82,24 @@ export async function GET(req: NextRequest) {
         return {registrations:a.error?null:a.count,activePaid:b.error?null:b.count,payments:c.error?null:c.count}
       }catch{return null}
     })()
-    const [additional,commerce]=await Promise.all([extra,business])
-    return reply({ additional,commerce, users:metric(summary,0), sessions:metric(summary,1), views:metric(summary,2), newUsers:metric(summary,3), daily:table(reports[1]), sources:table(reports[2]), countries:table(reports[3]), pages:table(reports[4]), updatedAt:new Date().toISOString() })
+    const reportGroup = async (specs:{key:string;request:ReturnType<typeof by>}[]) => {
+      try {
+        const result=await client.request<{reports?:Report[]}>({url:endpoint+':batchRunReports',method:'POST',data:{requests:specs.map(x=>x.request)},timeout:15000})
+        if(result.data.reports?.length!==specs.length)return null
+        return Object.fromEntries(specs.map((x,i)=>[x.key,table(result.data.reports?.[i])]))
+      }catch{return null}
+    }
+    const mobileFilter={filter:{fieldName:'deviceCategory',inListFilter:{values:['mobile','tablet'],caseSensitive:false}}}
+    const tech=reportGroup([
+      {key:'systems',request:by('operatingSystem','sessions',20)},
+      {key:'brands',request:{...by('mobileDeviceBranding','sessions',20),...{dimensionFilter:mobileFilter}} as ReturnType<typeof by>},
+      {key:'models',request:{...by('mobileDeviceModel','sessions',20),...{dimensionFilter:mobileFilter}} as ReturnType<typeof by>},
+      {key:'resolutions',request:by('screenResolution','sessions',20)},
+      {key:'languages',request:by('language','sessions',20)},
+    ])
+    const geography=reportGroup([{key:'countries',request:by('countryId','totalUsers',250)},{key:'cities',request:by('city','totalUsers',20)}])
+    const [additional,commerce,technology,geo]=await Promise.all([extra,business,tech,geography])
+    return reply({ additional,commerce,technology,geo, users:metric(summary,0), sessions:metric(summary,1), views:metric(summary,2), newUsers:metric(summary,3), daily:table(reports[1]), sources:table(reports[2]), countries:table(reports[3]), pages:table(reports[4]), updatedAt:new Date().toISOString() })
   } catch (e) {
     // Never log the OAuth response, request headers or credentials.
     const status = (e as {response?:{status?:number}})?.response?.status
