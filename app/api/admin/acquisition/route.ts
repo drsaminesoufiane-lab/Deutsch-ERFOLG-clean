@@ -26,6 +26,30 @@ export async function GET(req: NextRequest) {
     const period = req.nextUrl.searchParams.get('period') || '7'
     const ranges: Record<string,string> = { '1':'today', '7':'6daysAgo', '30':'29daysAgo', '90':'89daysAgo' }
     if (!Object.prototype.hasOwnProperty.call(ranges, period)) return reply({error:'Période invalide.'},400)
+    // Supabase presence is separate from GA4. Never correlate users with GA locations.
+    if (req.nextUrl.searchParams.get('mode') === 'presence') {
+      const now = new Date()
+      const stamp = now.toISOString()
+      const cutoff = new Date(now.getTime()-120000).toISOString()
+      try {
+        const campus = await supabase.rpc('campus_v4_professional_ids')
+        if (campus.error || !Array.isArray(campus.data)) return reply({error:'Présence indisponible.'},502)
+        const ids = campus.data.filter((v:unknown):v is string=>typeof v==='string'&&/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(v))
+        if(ids.length!==campus.data.length)return reply({error:'Présence indisponible.'},502)
+        const zone='Africa/Casablanca'
+        const dateParts=new Intl.DateTimeFormat('en-GB',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now)
+        const value=(k:string)=>Number(dateParts.find(p=>p.type===k)?.value)
+        const target=Date.UTC(value('year'),value('month')-1,value('day'))
+        const formatter=new Intl.DateTimeFormat('en-GB',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'})
+        let start=target
+        for(let i=0;i<3;i++){const f=formatter.formatToParts(new Date(start));const n=(k:string)=>Number(f.find(p=>p.type===k)?.value);start+=target-Date.UTC(n('year'),n('month')-1,n('day'),n('hour'),n('minute'),n('second'))}
+        let active=supabase.from('profiles').select('id,full_name,last_seen_at',{count:'exact'}).eq('role','student').gt('last_seen_at',cutoff).lte('last_seen_at',stamp).order('last_seen_at',{ascending:false}).limit(50)
+        let today=supabase.from('profiles').select('id',{count:'exact',head:true}).eq('role','student').gte('created_at',new Date(start).toISOString()).lte('created_at',stamp)
+        if(ids.length){const excluded='('+ids.join(',')+')';active=active.not('id','in',excluded);today=today.not('id','in',excluded)}
+        const [a,b]=await Promise.all([active,today])
+        return reply({studentsActive:a.error?null:a.count, students:a.error?null:(a.data||[]), registrationsToday:b.error?null:b.count,updatedAt:stamp})
+      }catch{return reply({error:'Présence indisponible.'},502)}
+    }
     const property = process.env.GA4_PROPERTY_ID || ''
     const raw = process.env.GOOGLE_ANALYTICS_CREDENTIALS
     if (!/^\d+$/.test(property) || !raw) return reply({error:'Variables GA4 manquantes ou invalides sur Vercel.'},503)
