@@ -1,3 +1,4 @@
+import AnalyticsConsent from "@/components/analytics/AnalyticsConsent";
 
 import type { Metadata } from "next";
 import "./globals.css";
@@ -21,6 +22,7 @@ export default function RootLayout({
       <body>
         <LanguageProvider>
           {children}
+          <AnalyticsConsent />
         </LanguageProvider>
       </body>
     </html>
