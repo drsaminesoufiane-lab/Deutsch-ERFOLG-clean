@@ -2,9 +2,10 @@
 
 import {useId, type CSSProperties, type ReactNode} from 'react'
 
-type Motif = 'clock'|'rocket'|'lantern'|'crescent'|'rosette'|'gift'|'arch'|'star'|'book'|'calligraphy'|'pine'|'bauble'|'blossom'|'butterfly'|'maple'|'acorn'|'germanFlag'|'gate'|'pretzel'|'diamond'|'scroll'|'seal'|'amazigh'|'woven'|'gear'|'hands'|'crown'|'zellige'|'dune'|'compass'|'torch'|'laurel'|'kite'|'ribbon'|'interlace'|'footsteps'|'flagMa'|'tower'|'olive'
+type Motif = 'sheep'|'cake'|'party'|'clock'|'rocket'|'lantern'|'crescent'|'rosette'|'gift'|'arch'|'star'|'book'|'calligraphy'|'pine'|'bauble'|'blossom'|'butterfly'|'maple'|'acorn'|'germanFlag'|'gate'|'pretzel'|'diamond'|'scroll'|'seal'|'amazigh'|'woven'|'gear'|'hands'|'crown'|'zellige'|'dune'|'compass'|'torch'|'laurel'|'kite'|'ribbon'|'interlace'|'footsteps'|'flagMa'|'tower'|'olive'
 const motifs:Record<string,[Motif,Motif,string,string,string]>={
- newyear:['clock','rocket','#d6a74a','#fff0bc','burst'],
+ birthday:['cake','gift','#b55880','#d6b56d','bloom'],
+ newyear:['clock','party','#d6a74a','#fff0bc','burst'],
  spring:['blossom','butterfly','#b74f7d','#86b85b','bloom'],
  autumn:['maple','acorn','#b75c27','#f1b15b','drift'],
  'unity-de':['germanFlag','gate','#181818','#e5b728','wave'],
@@ -16,13 +17,13 @@ const motifs:Record<string,[Motif,Motif,string,string,string]>={
  oued:['dune','compass','#b96e31','#1c7650','drift'],
  revolution:['torch','laurel','#c42436','#d6ac56','rise'],
  youth:['kite','ribbon','#0d8d64','#e34f5e','fly'],
- 'unity-ma':['interlace','zellige','#a92131','#16815b','weave'],
+ 'unity-ma':['flagMa','zellige','#a92131','#16815b','weave'],
  march:['footsteps','flagMa','#178044','#d23c40','march'],
  independence:['tower','flagMa','#be2038','#c9a251','rise'],
  christmas:['pine','bauble','#1a7751','#c83940','swing'],
  ramadan:['crescent','lantern','#b98326','#f6d278','sway'],
  fitr:['rosette','gift','#187960','#e5b34d','bloom'],
- adha:['arch','olive','#46724e','#c5a565','glint'],
+ adha:['arch','sheep','#46724e','#c5a565','glint'],
  hijri:['crescent','star','#465d87','#c99e45','orbit'],
  mawlid:['book','calligraphy','#167159','#d2a84c','glint'],
 }
@@ -32,6 +33,9 @@ function Ornament({kind,a,b}:{kind:Motif;a:string;b:string}){
  const outline={stroke:a,strokeWidth:2.5,strokeLinejoin:'round' as const,strokeLinecap:'round' as const}
  let art:ReactNode
  switch(kind){
+ case 'sheep':art=<><path d="M33 82v23m17-22v22m24-22v22m13-25v25" stroke="#765940" strokeWidth="7" strokeLinecap="round"/><path d="M16 54Q4 44 12 35" stroke="#d8c5a5" strokeWidth="7" fill="none" strokeLinecap="round"/><path d="M21 41Q12 24 32 24Q41 12 54 25Q72 13 81 29Q102 23 103 43Q115 55 104 70Q108 89 88 89Q77 103 62 92Q44 103 34 91Q13 94 16 75Q3 60 21 41Z" fill="#fff9ed" stroke="#c6ac80" strokeWidth="2.5"/><path d="M79 42Q64 31 61 45Q67 56 82 52M100 42Q117 30 117 46Q112 57 101 52" fill="#b5956d" stroke="#785d40" strokeWidth="2"/><ellipse cx="92" cy="57" rx="21" ry="25" fill="#c8aa85" stroke="#785d40" strokeWidth="2"/><path d="M73 42Q71 26 83 30Q90 19 98 30Q110 28 111 43" fill="#fff9ed" stroke="#c6ac80" strokeWidth="2"/><circle cx="84" cy="53" r="2.8" fill="#372c24"/><circle cx="100" cy="53" r="2.8" fill="#372c24"/><path d="M88 65l4 3 4-3M92 68v5m-6 1q6 5 12 0" fill="none" stroke="#785d40" strokeWidth="2" strokeLinecap="round"/><path d="M25 48q6-7 12 0m4-10q7-7 14 0m-18 25q7-7 14 0m3 14q7-7 14 0" fill="none" stroke="#d9c8ac" strokeWidth="2.5" strokeLinecap="round"/></>;break
+ case 'cake':art=<><ellipse cx="60" cy="108" rx="52" ry="7" fill={gold}/><rect x="16" y="65" width="88" height="40" rx="9" fill={a} stroke={b} strokeWidth="2"/><rect x="29" y="38" width="62" height="30" rx="8" fill="#f4d4bb" stroke={b} strokeWidth="2"/><path d="M17 77q11 13 22 0t22 0t22 0t21 0" fill="none" stroke="#fff2cb" strokeWidth="4"/><path d="M43 39V18M60 39V11M77 39V18" stroke={gold} strokeWidth="6" strokeLinecap="round"/>{[43,60,77].map((x,i)=><path key={x} d={`M${x} ${i===1?0:7}q-9 12 0 14q9-2 0-14Z`} fill="#f5b548"/>)}</>;break
+ case 'party':art=<><path d="M13 108 42 46 80 82Z" fill={gold} stroke={a} strokeWidth="2"/><path d="M23 88 63 66M31 71l18-12" stroke="#fff8e7" strokeWidth="5"/><path d="M48 43Q40 13 66 18T83 4M67 53Q100 31 111 54M76 72Q101 72 110 88" fill="none" stroke={b} strokeWidth="5" strokeLinecap="round"/><path d="M25 15l7 8m65-9-6 9m15 15 8-5" stroke="#d6a74a" strokeWidth="5" strokeLinecap="round"/><polygon points={points(5,13,6)} transform="translate(37 -35)" fill={gold}/></>;break
  case 'clock':art=<><circle cx="60" cy="60" r="48" fill="none" stroke={gold} strokeWidth="7"/><circle cx="60" cy="60" r="39" fill="none" stroke={a} strokeWidth="1.2"/>{Array.from({length:12},(_,i)=><path key={i} transform={`rotate(${i*30} 60 60)`} d="M60 17v8" stroke={a} strokeWidth="2.6"/>)}<path d="M60 60V33m0 27-8-25" stroke={gold} strokeWidth="5" strokeLinecap="round"/><circle cx="60" cy="60" r="5" fill={a}/><text x="60" y="91" textAnchor="middle" fill={a} fontSize="12" fontWeight="bold">XII</text></>;break
  case 'rocket':art=<><path d="M60 10Q87 35 71 76H49Q33 35 60 10Z" fill={gold} {...outline}/><circle cx="60" cy="43" r="9" fill="#fff" stroke={a} strokeWidth="2"/><path d="M48 64 29 82 49 79M72 64 91 82 71 79" fill={a}/><path d="M52 80Q40 102 60 115Q80 102 68 80" fill={shine}/><path d="M60 85v20" stroke={a} strokeWidth="3"/></>;break
  case 'crescent':art=<><path d="M81 9A51 51 0 1 0 109 83 46 46 0 0 1 81 9Z" fill={gold} stroke={a} strokeWidth="1.4"/><path d="M67 15A43 43 0 0 0 93 95" fill="none" stroke="#fff1c6" strokeWidth="2.2" strokeDasharray="2 5"/>{[0,1,2,3].map(i=><polygon key={i} transform={`translate(${29+i*3} ${39+i*13}) scale(.11) translate(-60 -60)`} points={points(8,50,25)} fill="#fff0c7"/>)}<polygon points={points(5,19,8)} transform="translate(40 -23)" fill={gold}/></>;break
@@ -73,7 +77,7 @@ export default function SignatureDecor({id,intensity,paused}:{id:string;intensit
  const design=motifs[id];if(!design)return null
  const [left,right,a,b,motion]=design
  return <div aria-hidden="true" className={`de-signature de-signature-${motion}${paused?' de-signature-paused':''}`} style={{'--sig-a':a,'--sig-b':b} as CSSProperties}>
-  <div className="de-signature-rail"><svg viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 2Q250 90 500 13T1000 2" stroke={a} strokeWidth="1.5" fill="none"/><path d="M0 8Q250 96 500 19T1000 8" stroke={b} strokeWidth="1" strokeDasharray="3 8" fill="none"/></svg></div>
+  <div className="de-signature-rail"><svg viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 2Q250 90 500 13Q750 90 1000 2" stroke={a} strokeWidth="1.5" fill="none"/><path d="M0 8Q250 96 500 19Q750 96 1000 8" stroke={b} strokeWidth="1" strokeDasharray="3 8" fill="none"/>{(id==='newyear'||id==='birthday'||id==='christmas'||id==='unity-de'||id==='throne'||id==='independence'||id==='march'||id==='unity-ma')&&Array.from({length:20},(_,i)=>{const x=25+i*50;const t=(x%500)/500;const y= x<500?2*(1-t)*(1-t)+180*t*(1-t)+13*t*t:13*(1-t)*(1-t)+180*t*(1-t)+2*t*t;const c=id==='unity-de'?['#242424','#c92133','#e9bc32'][i%3]:['throne','independence','march','unity-ma'].includes(id)?['#b92336','#178044','#d6b56d'][i%3]:i%2?a:b;return <g key={i} transform={`translate(${x} ${y})`}>{id==='christmas'||id==='newyear'?<><path d="M0 0v8" stroke={a} strokeWidth="1.5"/><ellipse cy="12" rx="4" ry="6" fill={c} stroke="#d6b56d" strokeWidth="1"/></>:<path d="M-10 0h20L0 20Z" fill={c} stroke="#d6b56d" strokeWidth=".7"/>}</g>})}</svg></div>
   <div className="de-signature-piece de-signature-left"><Ornament kind={left} a={a} b={b}/></div>
   <div className="de-signature-piece de-signature-right"><Ornament kind={right} a={a} b={b}/></div>
   {intensity>1&&<><div className="de-signature-small de-signature-small-left"><Ornament kind={right} a={a} b={b}/></div><div className="de-signature-small de-signature-small-right"><Ornament kind={left} a={a} b={b}/></div></>}

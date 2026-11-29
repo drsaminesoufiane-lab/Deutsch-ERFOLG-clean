@@ -1,0 +1,14 @@
+/* Global overlay; no background and no interception of page clicks. */
+.de-fest-global{position:fixed;inset:0;z-index:35;pointer-events:none;overflow:hidden;contain:strict}
+.de-fest-global *{pointer-events:none!important}
+.de-fest-global .de-signature-piece{width:clamp(65px,8vw,105px);top:12px;opacity:.94}
+.de-fest-global .de-signature-small{width:clamp(36px,4vw,54px);bottom:20px;opacity:.9}
+.de-fest-global .de-signature-hanging{width:clamp(40px,5vw,64px)}
+.de-fest-global .de-fest-particles{opacity:.55}
+.de-fest-global-greeting{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:36;pointer-events:none;color:#98722c;text-shadow:0 1px 2px #fff,0 -1px 2px #fff;font-size:clamp(12px,1.8vw,19px);font-weight:800;text-align:center;max-width:70vw;line-height:1.25}
+.de-fest-global-controls{position:fixed;bottom:12px;left:calc(50% + min(37vw,300px));z-index:70;font:12px Arial,sans-serif;color:#172b4d}
+.de-fest-global-controls>button{width:30px;height:30px;border:1px solid #d6b56d;border-radius:50%;color:#98722c;background:#fff;cursor:pointer;font-size:17px}
+.de-fest-global-controls section{position:absolute;bottom:38px;right:0;width:230px;max-width:78vw;background:#fff;color:#172b4d;border:1px solid #d6b56d;border-radius:12px;box-shadow:0 5px 20px #172b4d26;padding:13px;display:grid;gap:10px}
+.de-fest-global-controls label{display:flex;gap:8px;align-items:center;cursor:pointer}.de-fest-global-controls section button{border:1px solid #d6b56d;background:#fff;color:#172b4d;padding:6px;border-radius:6px;cursor:pointer}
+@media(max-width:520px){.de-fest-global .de-signature-piece{width:53px;top:4px}.de-fest-global .de-signature-small{width:29px;bottom:44px}.de-fest-global-controls{bottom:36px;left:auto;right:12px}.de-fest-global-greeting{bottom:8px}}
+@media(prefers-reduced-motion:reduce){.de-fest-global *{animation:none!important}.de-fest-global .de-fest-particles{display:none}}
