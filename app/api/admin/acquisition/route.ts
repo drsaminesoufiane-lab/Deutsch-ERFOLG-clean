@@ -34,6 +34,11 @@ export async function GET(req: NextRequest) {
     if (credentials.type !== 'service_account' || !credentials.client_email || !credentials.private_key) return reply({error:'Identifiants du compte de service incomplets.'},503)
     const auth = new GoogleAuth({credentials: {client_email: credentials.client_email, private_key: credentials.private_key}, scopes:['https://www.googleapis.com/auth/analytics.readonly']})
     const client = await auth.getClient()
+    const endpoint = `https://analyticsdata.googleapis.com/v1beta/properties/${property}`
+    if (req.nextUrl.searchParams.get('mode') === 'live') {
+      const live = await client.request<Report>({url: endpoint+':runRealtimeReport',method:'POST',data:{metrics:[{name:'activeUsers'}]},timeout:15000})
+      return reply({activeUsers:metric(live.data.rows?.[0]),updatedAt:new Date().toISOString()})
+    }
     const dateRanges = [{ startDate: ranges[period], endDate: 'today' }]
     const base = { dateRanges }
     const by = (dimension: string, name: string, limit = 12) => ({...base, dimensions:[{name:dimension}],metrics:[{name}],limit,orderBys:[{metric:{metricName:name},desc:true}]})
@@ -46,7 +51,34 @@ export async function GET(req: NextRequest) {
     const reports = result.data.reports
     if (!reports || reports.length !== 5) return reply({error:'Réponse Google Analytics incomplète.'},502)
     const summary = reports[0].rows?.[0]
-    return reply({ users:metric(summary,0), sessions:metric(summary,1), views:metric(summary,2), newUsers:metric(summary,3), daily:table(reports[1]), sources:table(reports[2]), countries:table(reports[3]), pages:table(reports[4]), updatedAt:new Date().toISOString() })
+    // Auxiliary reports are independent: a failure must never turn into a zero.
+    const extra = client.request<{reports?:Report[]}>({url:endpoint+':batchRunReports',method:'POST',data:{requests:[by('deviceCategory','sessions'),by('browser','sessions'),by('sessionSourceMedium','sessions',20)]},timeout:15000})
+      .then(x=>{const a=x.data.reports;if(!a||a.length!==3)return null;return {devices:table(a[0]),browsers:table(a[1]),details:table(a[2])}}).catch(()=>null)
+    const business = (async()=>{
+      try {
+        // Morocco calendar, independent of the Analytics property's timezone.
+        const zone='Africa/Casablanca'
+        const parts=new Intl.DateTimeFormat('en-GB',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date())
+        const val=(k:string)=>Number(parts.find(p=>p.type===k)?.value)
+        const target=Date.UTC(val('year'),val('month')-1,val('day')-Number(period)+1)
+        const formatter=new Intl.DateTimeFormat('en-GB',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'})
+        let stamp=target
+        for(let i=0;i<3;i++){const f=formatter.formatToParts(new Date(stamp));const n=(k:string)=>Number(f.find(p=>p.type===k)?.value);stamp+=target-Date.UTC(n('year'),n('month')-1,n('day'),n('hour'),n('minute'),n('second'))}
+        const since=new Date(stamp).toISOString(), now=new Date().toISOString()
+        const campus=await supabase.rpc('campus_v4_professional_ids')
+        if(campus.error||!Array.isArray(campus.data))return null
+        const ids=campus.data.filter((v:unknown):v is string=>typeof v==='string'&&/^[0-9a-f-]{36}$/i.test(v))
+        if(ids.length!==campus.data.length)return null
+        let registrations=supabase.from('profiles').select('id',{count:'exact',head:true}).eq('role','student').gte('created_at',since).lte('created_at',now)
+        let paid=supabase.from('profiles').select('id',{count:'exact',head:true}).eq('role','student').eq('is_pro',true).eq('pro_type','paid').gt('pro_until',now)
+        let payments=supabase.from('pro_payments').select('id',{count:'exact',head:true}).is('cancelled_at',null).gte('created_at',since).lte('created_at',now).gt('amount_dh',0)
+        if(ids.length){const excluded='('+ids.join(',')+')';registrations=registrations.not('id','in',excluded);paid=paid.not('id','in',excluded);payments=payments.not('student_id','in',excluded)}
+        const [a,b,c]=await Promise.all([registrations,paid,payments])
+        return {registrations:a.error?null:a.count,activePaid:b.error?null:b.count,payments:c.error?null:c.count}
+      }catch{return null}
+    })()
+    const [additional,commerce]=await Promise.all([extra,business])
+    return reply({ additional,commerce, users:metric(summary,0), sessions:metric(summary,1), views:metric(summary,2), newUsers:metric(summary,3), daily:table(reports[1]), sources:table(reports[2]), countries:table(reports[3]), pages:table(reports[4]), updatedAt:new Date().toISOString() })
   } catch (e) {
     // Never log the OAuth response, request headers or credentials.
     const status = (e as {response?:{status?:number}})?.response?.status
