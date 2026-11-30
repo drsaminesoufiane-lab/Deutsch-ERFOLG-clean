@@ -1,5 +1,7 @@
 
 'use client'
+import GlobalDictionary from '@/components/student/GlobalDictionary'
+
 
 import {CampusStudentTheme} from '@/components/student/CampusBrand'
 import './campus-theme.css'
@@ -466,6 +468,7 @@ export default function StudentLayout({
           <BirthdayCelebration showWelcome={pathname?.replace(/\/+$/, '') === '/espace-etudiant' && !isAdmin} />
           <ExerciseCelebration />
           <TrialWelcome />
+          <GlobalDictionary />
           {children}</div>
           <FloatingPageTools showOffer={/* DE_ADMIN_LEARNING_V1 */ !isProPage && !isAdmin} />
         </SubscriptionContext.Provider>
