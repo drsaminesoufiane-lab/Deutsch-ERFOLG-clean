@@ -1,3 +1,5 @@
+export type Level = 'B1' | 'B2'
+
 export const topics = {
   B1: [
     {
@@ -76,7 +78,8 @@ export const topics = {
     },
   ],
 }
-export type SpeakingLevel = keyof typeof topics
-export type SpeakingLanguage = keyof (typeof topics)[SpeakingLevel][number]
-export const modes = ["telc", "oesd", "goethe", "free"] as const
-export type SpeakingMode = typeof modes[number]
+
+/** Server-side check: the topic must be one of the official German topic strings. */
+export function isValidTopic(level: Level, topic: string) {
+  return topics[level].some((item) => item.de === topic)
+}
