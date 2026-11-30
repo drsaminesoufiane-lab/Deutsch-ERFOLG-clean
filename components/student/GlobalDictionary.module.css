@@ -115,3 +115,21 @@
  .search, .setting { margin-inline: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .root *, .root *::before, .root *::after { animation: none !important; transition: none !important; } }
+
+/* DE_DICTIONARY_DOCK_V3: align above the existing language selector. */
+.launch {
+  inset-inline-start: auto;
+  inset-inline-end: var(--gd-launch-edge, 30px);
+  bottom: var(--gd-launch-bottom, calc(74px + env(safe-area-inset-bottom, 0px)));
+}
+.panel {
+  inset-inline-start: auto;
+  inset-inline-end: var(--gd-panel-edge, 20px);
+  bottom: var(--gd-panel-bottom, calc(136px + env(safe-area-inset-bottom, 0px)));
+  max-height: min(620px, calc(100vh - var(--gd-panel-bottom, 136px) - 12px));
+  max-height: min(620px, calc(100dvh - var(--gd-panel-bottom, 136px) - 12px));
+}
+@media (max-width: 480px) {
+  .launch { inset-inline-end: var(--gd-launch-edge, 24px); }
+  .panel { inset-inline-end: 12px; }
+}

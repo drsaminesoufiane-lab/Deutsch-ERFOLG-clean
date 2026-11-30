@@ -44,7 +44,42 @@ export default function GlobalDictionary(){
  const paused=/\/espace-etudiant\/(examens(?:\/|$)|speaking-training\/session(?:\/|$)|apprentissage\/grundlagen\/coach(?:\/|$))/.test(path)
  const [mounted,setMounted]=useState(false),[opened,setOpened]=useState(false),[hover,setHover]=useState(true),[query,setQuery]=useState(''),[index,setIndex]=useState<ReturnType<typeof buildIndex>|null>(null),[failed,setFailed]=useState(false),[tip,setTip]=useState<Tip|null>(null)
  const input=useRef<HTMLInputElement>(null),button=useRef<HTMLButtonElement>(null)
+ const dock=useRef<HTMLDivElement>(null)
  useEffect(()=>{setMounted(true);try{setHover(localStorage.getItem('de-quick-dictionary-hover')!=='off')}catch{}},[])
+ // Align the dictionary to the existing student language trigger, including RTL.
+ useEffect(()=>{
+  if(!mounted||!dock.current)return
+  const root=dock.current
+  const tools=document.querySelector('.de-floating-tools')
+  const trigger=tools?.querySelector('.language-switcher-trigger')
+  if(!tools||!trigger)return
+  let frame=0
+  const update=()=>{
+   const a=trigger.getBoundingClientRect(), b=button.current?.getBoundingClientRect()
+   if(!a.width||!a.height||!b?.width)return
+   const vw=document.documentElement.clientWidth, vh=window.innerHeight
+   const left=Math.max(8,Math.min(vw-b.width-8,a.left+(a.width-b.width)/2))
+   let top=a.top-10-b.height
+   // Clear the existing subscription card and the expanded language menu.
+   for(const el of tools.querySelectorAll('.de-subscription-offer, .language-switcher-menu')){
+    const r=el.getBoundingClientRect()
+    if(r.width&&r.height&&r.left<left+b.width&&r.right>left&&r.top<top+b.height&&r.bottom>top)top=Math.min(top,r.top-10-b.height)
+   }
+   top=Math.max(8,top)
+   const panelBottom=top>=250?vh-top+10:12
+   root.style.setProperty('--gd-launch-edge',`${lang==='ar'?left:vw-left-b.width}px`)
+   root.style.setProperty('--gd-launch-bottom',`${Math.max(8,vh-top-b.height)}px`)
+   root.style.setProperty('--gd-panel-edge',`${Math.max(8,lang==='ar'?a.left:vw-a.right)}px`)
+   root.style.setProperty('--gd-panel-bottom',`${panelBottom}px`)
+  }
+  const schedule=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(update)}
+  update()
+  const ro=typeof ResizeObserver==='undefined'?null:new ResizeObserver(schedule)
+  ro?.observe(tools);ro?.observe(trigger);if(button.current)ro?.observe(button.current)
+  const mo=new MutationObserver(schedule);mo.observe(tools,{childList:true,subtree:true,attributes:true,attributeFilter:['class','aria-expanded','dir']})
+  window.addEventListener('resize',schedule);window.visualViewport?.addEventListener('resize',schedule)
+  return()=>{cancelAnimationFrame(frame);ro?.disconnect();mo.disconnect();window.removeEventListener('resize',schedule);window.visualViewport?.removeEventListener('resize',schedule)}
+ },[mounted,path,lang])
  useEffect(()=>{setTip(null);setOpened(false)},[path])
  useEffect(()=>{setTip(null)},[lang])
  useEffect(()=>{if(opened)input.current?.focus()},[opened])
@@ -76,7 +111,7 @@ export default function GlobalDictionary(){
  function toggle(v:boolean){setHover(v);try{localStorage.setItem('de-quick-dictionary-hover',v?'on':'off')}catch{}}
  if(!mounted)return null
  const tipWidth=Math.min(320,window.innerWidth-24)
- return createPortal(<div data-de-quick-dictionary className={styles.root} dir={lang==='ar'?'rtl':'ltr'}>
+ return createPortal(<div ref={dock} data-de-quick-dictionary className={styles.root} dir={lang==='ar'?'rtl':'ltr'}>
   {tip&&tip.lang===lang&&!opened&&<div className={styles.tip} role="tooltip" style={{width:tipWidth,left:Math.max(12,Math.min(tip.rect.left,window.innerWidth-tipWidth-12)),...(tip.rect.top>180?{bottom:window.innerHeight-tip.rect.top+8}:{top:tip.rect.bottom+8})}}>
     <strong dir="ltr">{tip.term}</strong>{tip.entries.map((w,i)=><div key={w.id+'-'+i}><span dir="ltr" className={styles.lemma}>{w.de}</span><span>{translation(w,lang)}</span></div>)}
   </div>}
