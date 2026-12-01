@@ -61,7 +61,7 @@ export function BirthdaySettings() {
   async function save(e:React.FormEvent) {e.preventDefault();if(!birthdayInputValid(value)||status==='saving'||status==='loading'||status==='unavailable')return;setStatus('saving');try {const {error}=await supabase.auth.updateUser({data:{[KEY]:value||null,[ASKED]:true}});setStatus(error?'error':'saved')}catch{setStatus('error')}}
   return <><form className="settings-card de-bday-settings" onSubmit={save}><BirthdayField value={value} onChange={v=>{setValue(v);setStatus('ready')}} disabled={status==='loading'||status==='saving'||status==='unavailable'}/>{!birthdayInputValid(value)&&<p role="alert">{t.invalid}</p>}{(status==='saved'||status==='error'||status==='unavailable')&&<p role="status">{status==='saved'?t.saved:t.error}</p>}<button type="submit" disabled={!birthdayInputValid(value)||status==='loading'||status==='saving'||status==='unavailable'}>{t.save}</button><button type="button" onClick={()=>setPreview(v=>!v)}>{preview?t.close:t.preview}</button></form>{preview&&<BirthdayCard preview onClose={()=>setPreview(false)}/>}</>
 }
-function BirthdayWelcome({accountId,onSaved}:{accountId:string;onSaved:(date:string)=>void}) {
+export function BirthdayWelcome({accountId,onSaved}:{accountId:string;onSaved:(date:string)=>void}) {
   const {language}=useLanguage(),t=copy[language],w=welcome[language]
   const [value,setValue]=useState(''),[busy,setBusy]=useState(false),[error,setError]=useState(false)
   async function finish(skip:boolean) {

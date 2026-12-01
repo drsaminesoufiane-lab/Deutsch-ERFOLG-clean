@@ -298,7 +298,7 @@ const ar = {
     noResults: 'لا توجد نتائج متاحة',
     emptyDescription: 'ستظهر امتحاناتك المكتملة ونقاطك في هذا القسم.',
     discoverExams: 'اكتشف الامتحانات التجريبية',
-        dictionaryTitle: 'Wörterbuch A1–B2',
+        dictionaryTitle: 'Wörterbuch',
     dictionarySubtitle: 'قاموس المفردات الألمانية للمستوى B1',
     dictionaryDescription: 'اكتشف وابحث واحفظ أهم مفردات اللغة الألمانية الخاصة بالمستوى B1.',
     dictionaryBadge: 'المستوى B1',

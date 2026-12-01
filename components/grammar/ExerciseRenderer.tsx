@@ -121,13 +121,17 @@ function QuestionContent({
 
   if (question.type === 'fill_blank') {
     const values = Array.isArray(value) ? value : [value]
-    const segments = question.sentence.split('___')
+    // DE_GRAMMAR_PRESENTATION_V21
+    const hintMatch = question.sentence.match(/\s*(\((?:Artikel|Pronomen|Verb|Kasus|Tempus|Genus|Numerus|Adjektiv|Präposition|Form|Article|Pronom|Verbe|Tense|Case)\s*:[^()]*\))\s*$/iu)
+    const hint = hintMatch && !hintMatch[1].includes('___') ? hintMatch[1] : ''
+    const sentence = hint && hintMatch?.index !== undefined ? question.sentence.slice(0, hintMatch.index) : question.sentence
+    const segments = sentence.split('___')
     return (
       <div className="mt-4 space-y-3">
-        <div className="flex flex-wrap items-center gap-2 text-lg leading-9 text-slate-800" dir="ltr">
+        <div className="de21-sentence" lang="de" dir="ltr">
           {segments.map((segment, index) => (
             <span key={`${question.id}-segment-${index}`} className="contents">
-              <span>{segment}</span>
+              <span>{segment.replace(/\s+/g, ' ')}</span>
               {index < segments.length - 1 && (
                 <input
                   aria-label={`Réponse ${index + 1}`}
@@ -146,6 +150,7 @@ function QuestionContent({
             </span>
           ))}
         </div>
+        {hint && <span className="de21-context" lang="de" dir="ltr">{hint}</span>}
       </div>
     )
   }
@@ -371,7 +376,7 @@ export default function ExerciseRenderer({
           <span className="text-xs text-slate-500">{exerciseSet.questions.length} {language === 'fr' ? 'questions' : language === 'de' ? 'Fragen' : language === 'ar' ? 'أسئلة' : 'questions'}</span>
         </div>
         <h2 className="text-2xl font-bold text-slate-900">{title}</h2>
-        <p className="mt-2 text-slate-600">{description}</p>
+        <p className="de21-description mt-2">{description}</p>
       </header>
 
       <div className="grammar-question-grid">
@@ -380,12 +385,12 @@ export default function ExerciseRenderer({
         const invalid = showValidation && !result && incomplete(question, answers[question.id])
         return (
           <article data-kind={question.type} data-wide={question.type === 'matching' || question.type === 'writing' || question.type === 'reorder' || question.prompt[language].length > 110 || (question.type === 'fill_blank' && question.blanks > 2)} key={question.id} id={`question-${exerciseSet.id}-${index + 1}`} className={`studio-question rounded-2xl border bg-white p-5 sm:p-6 ${invalid ? 'border-rose-500' : 'border-slate-200'}`}>
-            <div className="flex items-start gap-3">
+            <div className="de21-question-head flex items-start gap-3">
               <span className="studio-number">{index + 1}</span>
               <div className="min-w-0 flex-1">
-                <h3 className="font-semibold leading-7 text-slate-900">{question.prompt[language]}</h3>
-                {question.instruction && <p className="mt-1 text-sm text-slate-500">{question.instruction[language]}</p>}
-                {question.type === 'true_false' && <p className="mt-3 rounded-lg bg-slate-50 p-3 font-medium text-slate-800" dir="ltr">{question.statement}</p>}
+                <h3 className="de21-prompt">{question.prompt[language]}</h3>
+                {question.instruction && <p className="de21-instruction">{question.instruction[language]}</p>}
+                {question.type === 'true_false' && <p className="de21-statement mt-3 rounded-lg p-3" lang="de" dir="ltr">{question.statement}</p>}
               </div>
             </div>
 

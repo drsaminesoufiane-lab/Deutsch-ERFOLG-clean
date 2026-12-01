@@ -33,18 +33,11 @@ export default function StudentSidebar({ isAdmin = false }: { isAdmin?: boolean 
 
   const [menuOpen, setMenuOpen] = useState(false)
 
-  const beginnerLabel = {
-    fr: 'Allemand débutant A1',
-    de: 'Deutsch für Anfänger A1',
-    en: 'German for Beginners A1',
-    ar: 'الألمانية للمبتدئين A1',
-  }
-
   const dictionaryLabel = {
-    fr: 'Dictionnaire B1',
-    de: 'Wörterbuch B1',
-    en: 'B1 Dictionary',
-    ar: 'قاموس B1',
+    fr: 'Dictionnaire',
+    de: 'Wörterbuch',
+    en: 'Dictionary',
+    ar: 'القاموس',
   }
 
   const currentLanguage = language // DE_SIDEBAR_REACTIVE_LANGUAGE_V1
@@ -58,10 +51,6 @@ const administrationLabel = {
     administrationLabel[currentLanguage as keyof typeof administrationLabel] ||
     administrationLabel.de
 
-  const beginnerText =
-    beginnerLabel[currentLanguage as keyof typeof beginnerLabel] ||
-    beginnerLabel.de
-
   const dictionaryText =
     dictionaryLabel[currentLanguage as keyof typeof dictionaryLabel] ||
     dictionaryLabel.de
@@ -73,11 +62,8 @@ const administrationLabel = {
       Icon: LayoutDashboard,
       href: '/espace-etudiant',
     },
-    {
-      label: beginnerText,
-      Icon: BookOpen,
-      href: '/espace-etudiant/apprentissage/allemand-debutant',
-    },
+    // DE_GRUNDLAGEN_NAV_THEME_V2
+    { label: ({fr:'Apprendre l’allemand',de:'Deutsch lernen',en:'Learn German',ar:'تعلّم الألمانية'} as Record<string,string>)[currentLanguage || 'de'] || 'Deutsch lernen', Icon: BookOpen, href: '/espace-etudiant/apprentissage/grundlagen' },
     {
       label: grammarModuleTitle,
       Icon: NotebookPen,
@@ -126,6 +112,7 @@ const administrationLabel = {
       return pathname === href
     }
 
+    if (href === '/espace-etudiant/apprentissage/grundlagen' && (pathname === '/espace-etudiant/apprentissage/allemand-debutant' || pathname.startsWith('/espace-etudiant/apprentissage/allemand-debutant/'))) return true
     return pathname === href || pathname.startsWith(`${href}/`)
   }
 

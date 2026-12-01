@@ -2617,3 +2617,427 @@ html .de-floating-tools[dir="rtl"] .de-floating-back:is(:hover,:focus-visible) .
 }
 .premium-page .de-trial-lesson-body :is(.lesson-objective,.studio-lesson-objective,.lesson-objective-card) :is(p,span,strong,small) {color:var(--de-school-c-192b43,#192b43) !important;}
 
+
+/* DE_GRAMMAR_PROGRESSIVE_V19 — restore all original theme colours and full-size navigation. */
+.premium-page .de19-grammar-anchor{height:0;pointer-events:none;overflow-anchor:none}
+.premium-page .de19-grammar-sticky{position:sticky;top:var(--de19-top,calc(var(--de16-header-bottom,0px) + 8px));z-index:28;isolation:isolate;min-width:0;box-sizing:border-box;display:flow-root;background:var(--de19-page-bg,#f5f3ee);border-radius:14px;margin:0 0 18px;overflow-anchor:none;--de19-p:0}
+.premium-page .de19-grammar-sticky .de17-grammar-caption{background:var(--de19-title-bg,#192b43);color:var(--de19-title-color,#fff);font-size:clamp(1rem,1.8vw,1.4rem);font-weight:650;line-height:1.35;padding:14px 22px;margin:0 0 10px;border-radius:12px;text-align:start;overflow-wrap:anywhere}
+/* Expanded state: no overrides of the pre-V17 cards, tabs or numbered buttons. */
+.premium-page .de19-grammar-sticky[data-de19-compress]{max-height:var(--de19-available,75vh);overflow-y:auto;overscroll-behavior:auto;scrollbar-width:thin}
+.premium-page .de19-grammar-sticky[data-de19-compress] :is(.de17-grammar-caption,.de-journey-panel,.chapter-tabs,.chapter-tab,.grammar-pager-heading){padding-top:calc(var(--de19-base-padding-top,14px)*(1 - var(--de19-p)) + 7px*var(--de19-p))!important;padding-bottom:calc(var(--de19-base-padding-bottom,14px)*(1 - var(--de19-p)) + 7px*var(--de19-p))!important;margin-top:calc(var(--de19-base-margin-top,0px)*(1 - var(--de19-p)))!important;margin-bottom:calc(var(--de19-base-margin-bottom,10px)*(1 - var(--de19-p)) + 5px*var(--de19-p))!important}
+.premium-page .de19-grammar-sticky[data-de19-compress] .de17-grammar-caption{font-size:calc(var(--de19-base-font-size,20px)*(1 - var(--de19-p)) + 15px*var(--de19-p));}
+.premium-page .de19-grammar-sticky[data-de19-compress] .chapter-tab{min-height:calc(var(--de19-base-min-height,51px)*(1 - var(--de19-p)) + 42px*var(--de19-p))!important;row-gap:calc(var(--de19-base-row-gap,7px)*(1 - var(--de19-p)) + 3px*var(--de19-p))!important;font-size:calc(var(--de19-base-font-size,13px)*(1 - var(--de19-p)) + 12px*var(--de19-p))!important}
+.premium-page .de19-grammar-sticky[data-de19-compress] .chapter-tabs{column-gap:calc(var(--de19-base-column-gap,8px)*(1 - var(--de19-p)) + 5px*var(--de19-p))!important}
+.premium-page .de19-grammar-sticky[data-de19-compress] .de-journey-tab strong{font-size:calc(var(--de19-base-font-size,16px)*(1 - var(--de19-p)) + 13px*var(--de19-p))!important}
+.premium-page .de19-grammar-sticky[data-de19-compress] .de-journey-tab svg{width:calc(var(--de19-base-width,25px)*(1 - var(--de19-p)) + 18px*var(--de19-p))!important;height:calc(var(--de19-base-height,25px)*(1 - var(--de19-p)) + 18px*var(--de19-p))!important}
+.premium-page .de19-grammar-sticky[data-de19-compress] :is(.de-journey-panel > .de-journey-eyebrow,.de-journey-panel > h2,.de-journey-panel > p,.de-journey-step,.de-journey-detail,.de-journey-action){max-height:calc(var(--de19-base-box-height,40px)*(1 - var(--de19-p)))!important;min-height:0!important;opacity:calc(1 - var(--de19-p));overflow:hidden;margin-top:calc(var(--de19-base-margin-top,0px)*(1 - var(--de19-p)))!important;margin-bottom:calc(var(--de19-base-margin-bottom,0px)*(1 - var(--de19-p)))!important;padding-top:calc(var(--de19-base-padding-top,0px)*(1 - var(--de19-p)))!important;padding-bottom:calc(var(--de19-base-padding-bottom,0px)*(1 - var(--de19-p)))!important;}
+.premium-page .de19-grammar-sticky[data-de19-compress] .grammar-pager-heading{row-gap:calc(var(--de19-base-row-gap,10px)*(1 - var(--de19-p)) + 4px*var(--de19-p))!important;}
+.premium-page .de19-grammar-sticky[data-de19-compress] .grammar-step-list{gap:calc(var(--de19-base-column-gap,8px)*(1 - var(--de19-p)) + 4px*var(--de19-p))!important;}
+.premium-page .de19-grammar-sticky[data-de19-compress] .grammar-step-list button{min-width:calc(var(--de19-base-min-width,40px)*(1 - var(--de19-p)) + 32px*var(--de19-p))!important;min-height:calc(var(--de19-base-min-height,40px)*(1 - var(--de19-p)) + 32px*var(--de19-p))!important;padding:calc(var(--de19-base-padding-top,8px)*(1 - var(--de19-p)) + 4px*var(--de19-p)) calc(var(--de19-base-padding-left,12px)*(1 - var(--de19-p)) + 8px*var(--de19-p))!important;}
+.premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-step-list{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto!important;padding:3px;scrollbar-width:thin}
+.premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-step-list button{flex:0 0 auto}
+.premium-page .de19-grammar-sticky[data-de19-compress="compact"] :is(.de-journey-panel > .de-journey-eyebrow,.de-journey-panel > h2,.de-journey-panel > p,.de-journey-step,.de-journey-detail,.de-journey-action){display:none!important}
+.premium-page .de19-grammar-sticky[data-de19-compress="compact"] .de-journey-panel .de-journey-tab{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;flex-wrap:wrap;gap:5px!important;text-align:center!important;}
+.premium-page .grammar-page-shell:has(.de19-grammar-sticky) :is(.grammar-paged-card,.de-trial-lesson-body h2,.de-trial-lesson-body h3){scroll-margin-top:var(--de19-navigation-height,220px)}
+@media(max-width:740px){.premium-page .de19-grammar-sticky[data-de19-compress]{max-height:min(var(--de19-available,65vh),60vh)}.premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs{grid-template-columns:repeat(3,minmax(0,1fr))!important}.premium-page .de19-grammar-sticky[data-de19-compress="compact"] .de-journey-tab strong{font-size:11px!important;overflow-wrap:anywhere}.premium-page .de19-grammar-sticky[data-de19-compress="compact"] .de-journey-tab svg{display:none!important}.premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tab{padding-inline:4px!important;min-width:0!important}}
+
+
+/* DE_GRAMMAR_PRESENTATION_V21 */
+/* Normal inline flow: text may wrap between words, never at arbitrary segment boundaries. */
+html body .grammar-renderer .studio-question .de21-sentence {
+ display:block!important; white-space:normal!important; direction:ltr; text-align:left;
+ line-height:2.05!important; font-size:clamp(1.02rem,1.4vw,1.19rem)!important;
+ font-weight:550; color:var(--de-navy,#243447); overflow-wrap:break-word; word-break:normal;
+ padding:13px 15px; border-radius:11px; background:var(--de-soft,#f7f5ef);
+ border:1px solid var(--de-border,#e7e0d3); margin:0;
+}
+html body .grammar-renderer .de21-sentence > span {display:contents!important;white-space:normal!important;}
+html body .grammar-renderer .de21-sentence .studio-blank {
+ display:inline-block!important; width:clamp(4.5rem,8ch,6.5rem)!important; max-width:100%;
+ min-width:0!important; height:auto!important; min-height:32px; vertical-align:baseline;
+ margin:0 3px!important; padding:2px 6px!important; line-height:1.5!important;
+ font-size:inherit!important; font-weight:650; box-sizing:border-box;
+ background:var(--de-white,#fffdf8); border:1px solid var(--de-border,#d9cdb6)!important;
+ border-bottom:2px solid var(--de-gold,#b49760)!important; border-radius:6px;
+}
+html body .grammar-renderer .de21-sentence .studio-blank:focus {outline:2px solid var(--de-gold,#b49760);outline-offset:2px;}
+html body .grammar-renderer .de21-context {display:block!important;width:fit-content;max-width:100%;margin:8px 0 0;padding:5px 10px;border-radius:6px;background:var(--de-gold-soft,#f1eadc);color:var(--de-gold-text,#765c32);font-size:.78rem!important;line-height:1.5;font-weight:550;overflow-wrap:anywhere;}
+html body .grammar-renderer .studio-question .de21-prompt {margin:0!important;font-size:1.05rem!important;font-weight:700!important;line-height:1.55!important;overflow-wrap:anywhere;}
+html body .grammar-renderer .studio-question:is([data-kind="fill_blank"],[data-kind="matching"],[data-kind="reorder"],[data-kind="true_false"]) .de21-prompt {font-size:.9rem!important;font-weight:550!important;color:var(--de-muted,#657185)!important;}
+html body .grammar-renderer .studio-question .de21-instruction {margin:6px 0 0!important;font-size:.79rem!important;font-weight:500!important;color:var(--de-muted,#657185)!important;line-height:1.6!important;}
+html body .grammar-renderer .studio-question .de21-statement {font-size:1.08rem!important;font-weight:600!important;line-height:1.7!important;background:var(--de-soft,#f7f5ef)!important;}
+html body .grammar-renderer .studio-question .de21-question-head {align-items:flex-start;gap:12px;}
+html body .grammar-renderer .studio-question .studio-number {flex-shrink:0;}
+html body .grammar-renderer .studio-exercise-header .de21-description {font-size:.9rem!important;font-weight:500!important;color:var(--de-muted,#657185)!important;line-height:1.6;}
+/* Move only the grammar return, to the inner edge by the sidebar. */
+html body:has(.de19-grammar-sticky) .premium-page .grammar-page-shell:has(.de19-grammar-sticky) {padding-inline-start:72px!important;padding-inline-end:16px!important;}
+html body:has(.de19-grammar-sticky) .de-floating-tools .de-floating-back,
+html body:has(.de19-grammar-sticky) .de-floating-tools[dir="rtl"] .de-floating-back {
+ position:fixed!important;top:var(--de21-back-top,120px)!important;bottom:auto!important;
+ left:var(--de21-back-left,0px)!important;right:auto!important;transform:none!important;
+ width:55px!important;min-height:56px!important;max-height:65vh;box-sizing:border-box;
+ padding:14px 8px!important;gap:12px!important;display:flex!important;flex-direction:column!important;
+ align-items:center;justify-content:center;background:rgba(255,253,248,.97)!important;
+ color:var(--de-navy,#30363b)!important;border:1px solid var(--de-gold,#b49760)!important;
+ border-radius:0 14px 14px 0!important;box-shadow:0 4px 16px #172b4d12;z-index:2;
+}
+html body:has(.de19-grammar-sticky) .de-floating-tools[dir="rtl"] .de-floating-back {border-radius:14px 0 0 14px!important;}
+html body:has(.de19-grammar-sticky) .de-floating-tools .de-floating-back svg {width:24px!important;height:24px!important;flex-shrink:0;color:var(--de-gold,#b49760)!important;}
+html body:has(.de19-grammar-sticky) .de-floating-tools .de-floating-back .de-floating-back-label,
+html body:has(.de19-grammar-sticky) .de-floating-tools .de-floating-back:is(:hover,:focus-visible) .de-floating-back-label {
+ display:block!important;position:static!important;inset:auto!important;transform:none!important;
+ writing-mode:vertical-rl;text-orientation:mixed;font-size:12px!important;font-weight:650!important;
+ line-height:1.2;white-space:nowrap;background:transparent!important;box-shadow:none!important;
+ border:0!important;color:inherit!important;padding:0!important;pointer-events:none;
+}
+html body:has(.de19-grammar-sticky) .de-floating-tools .de-floating-back:hover {background:var(--de-gold-soft,#f1eadc)!important;}
+@media(max-width:740px){
+ html body:has(.de19-grammar-sticky) .premium-page .grammar-page-shell:has(.de19-grammar-sticky){padding-inline-start:54px!important;padding-inline-end:10px!important;}
+ html body:has(.de19-grammar-sticky) .de-floating-tools .de-floating-back,html body:has(.de19-grammar-sticky) .de-floating-tools[dir="rtl"] .de-floating-back{width:42px!important;padding:10px 5px!important;gap:8px!important;}
+ html body:has(.de19-grammar-sticky) .de-floating-tools .de-floating-back .de-floating-back-label{font-size:10px!important;}
+ html body .grammar-renderer .studio-question .de21-sentence{padding:10px;line-height:1.95!important;}
+}
+
+/* DE_ORIGINAL_TYPOGRAPHY_V22 — legacy design extended to Grundlagen */
+/* The existing global typography variables remain the source of truth. */
+html:root body .degrund.degrund {
+  --de22-ui:var(--de-typography-ui,var(--de-sans,'Plus Jakarta Sans',Arial,sans-serif));
+  --de22-heading:var(--de-typography-heading,var(--de-serif,Georgia,'Times New Roman',serif));
+  --de22-heading-weight:var(--de-typography-heading-weight,400);
+  --de22-tracking:var(--de-typography-heading-tracking,-.025em);
+  font-family:var(--de22-ui)!important;
+}
+html:root body .degrund.degrund[dir="rtl"] {
+  --de22-ui:var(--de-typography-arabic,'Tajawal',Arial,sans-serif);
+  --de22-heading:var(--de-typography-arabic,'Tajawal',Arial,sans-serif);
+  --de22-heading-weight:500;--de22-tracking:0;
+}
+html:root body .degrund.degrund :not(:where(svg,svg *,math,math *,pre,pre *,code,code *,kbd,samp,.katex,.katex *,.MathJax,.MathJax *,mjx-container,mjx-container *,[class^="fa-"],[class*=" fa-"],.material-icons,.material-symbols-outlined,[data-icon-font],[data-icon-font] *)) {
+  font-family:var(--de22-ui)!important;
+}
+html:root body .degrund.degrund :is(h1,h2,h3):not(:where(nav *,aside *,form *,[role="dialog"] *,button *,a *, .dg5-question *, .dg20-progress-metrics *)) {
+  font-family:var(--de22-heading)!important;
+  font-weight:var(--de22-heading-weight)!important;
+  letter-spacing:var(--de22-tracking)!important;
+}
+/* Same German teaching typography as the original alphabet and dictionary. */
+html:root body .degrund.degrund :is(.dg5-word-main>strong,.dg-v4-term) {
+  font-family:var(--de-typography-serif,var(--de-serif,Georgia,'Times New Roman',serif))!important;
+  font-weight:400!important;
+}
+/* Preserve the interface font in interactive controls and exercise instructions. */
+html:root body .degrund.degrund :is(button,input,textarea,select,label,nav *, .dg5-question *) :not(:where(svg,svg *,code,code *,pre,pre *,math,math *,[data-icon-font],[data-icon-font] *)),
+html:root body .degrund.degrund :is(button,input,textarea,select,label,summary) {font-family:var(--de22-ui)!important;}
+/* FIN_DE_ORIGINAL_TYPOGRAPHY_V22 */
+
+/* DE_DESIGN_DICTIONARY_V23 */
+/* Keep the original fonts and school palette. Use accessible ink on pale surfaces. */
+html body {--de23-ink:var(--de-school-c-192b43,var(--de-navy,#30363b));--de23-gold:var(--de-school-c-b49760,var(--de-gold,#b49760));--de23-line:var(--de-border,#d8d3c8);--de23-paper:#fffdf9;--de23-sky:#e6f2fa;--de23-sky-ink:#245572;--de23-sky-light:#bce2fa;}
+html:root body select:not([multiple]):is(:not([size]),[size="1"]) {
+  -webkit-appearance:none!important;appearance:none!important;box-sizing:border-box;min-height:42px;max-width:100%;font-family:var(--de-typography-ui,var(--de-sans,'Plus Jakarta Sans',Arial,sans-serif))!important;
+  color:var(--de23-ink,#30363b)!important;background-color:var(--de23-paper,#fffdf9)!important;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Cpath d='m5 8 5 5 5-5' stroke='%235b6771' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-size:19px!important;background-position:right 12px center!important;
+  padding-block:9px!important;padding-inline:13px 38px!important;border:1px solid var(--de23-line,#d8d3c8)!important;border-radius:10px!important;box-shadow:0 2px 5px #192b4309;cursor:pointer;transition:border-color .16s,box-shadow .16s;
+}
+html:root body select:dir(rtl):not([multiple]){background-position:left 12px center!important}
+html:root body select:not([multiple]):hover:not(:disabled){border-color:var(--de23-gold,#b49760)!important}
+html:root body select:not([multiple]):focus-visible{outline:2px solid #497898!important;outline-offset:2px;box-shadow:0 0 0 3px #e6f2fa!important}
+html:root body select:disabled{cursor:not-allowed;opacity:.65}
+html:root body select option,html:root body select optgroup{background:#fffdf9;color:#30363b;font-family:inherit}
+/* Existing custom menu shells, excluding accordions and unrelated popovers. */
+html body :is(.language-switcher-menu,[role="listbox"],[role="menu"]):not(select):not(datalist){border-color:var(--de23-line,#d8d3c8);border-radius:12px;box-shadow:0 8px 28px #192b431a}
+html body :is([role="listbox"],[role="menu"]) :is([role="option"],[role="menuitem"]):focus-visible{outline:2px solid #497898;outline-offset:-2px}
+/* Grammar navigation: no dimension overrides; V19 still compresses progressively. */
+html body .premium-page .de19-grammar-sticky .de-journey-panel{background:var(--de23-ink,#30363b)!important;color:#fff!important;border-color:var(--de23-line,#d8d3c8)!important}
+html body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab{background:#fffdf9!important;color:var(--de23-ink,#30363b)!important;border-color:#d8d3c8!important;box-shadow:none!important}
+html body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab :is(strong,svg,.de-journey-step,.de-journey-detail,.de-journey-action){color:inherit!important}
+html body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab svg{color:#806337!important}
+html body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:hover:not(:disabled):not(.chapter-tab-active){background:#e6f2fa!important;color:#245572!important;border-color:#6c98b5!important}
+html body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:is(.chapter-tab-active,[aria-pressed="true"]){background:#e6f2fa!important;color:#245572!important;border-color:#6c98b5!important;box-shadow:inset 0 -3px 0 #497898!important}
+html body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:is(.chapter-tab-active,[aria-pressed="true"]) svg{color:#245572!important}
+html body .premium-page .de19-grammar-sticky .chapter-tab .de-journey-action{border-color:#d8d3c8!important}
+/* Lesson hero explicitly contrasting with the actual light/dark surface. */
+html body .studio-lesson .studio-lesson-hero{background:var(--de23-ink,#30363b)!important;color:#fff!important}
+html body .studio-lesson .studio-lesson-hero .text-blue-200{color:#bce2fa!important}
+html body .studio-lesson .studio-lesson-hero .text-slate-300{color:#e7edf3!important}
+html body .studio-lesson .studio-lesson-hero h2{color:#fff!important;line-height:1.28}
+html body .studio-lesson .studio-lesson-hero .de-lesson-title-original{display:block!important;color:#fff!important}
+html body .studio-lesson .studio-lesson-hero .de-lesson-title-translation{display:block!important;margin-block-start:9px;color:#bce2fa!important;font-family:var(--de-typography-ui,var(--de-sans,'Plus Jakarta Sans',Arial,sans-serif))!important;font-size:clamp(.95rem,1.7vw,1.2rem)!important;font-weight:500!important;line-height:1.55}
+html body .studio-lesson .studio-lesson-hero > div{background:#ffffff10!important;border-color:#a7c3d655!important}
+html body .studio-lesson .studio-lesson-hero > div > p:last-child{color:#f4f7fa!important}
+html body .studio-lesson :is(section,aside,nav) .de-lesson-title-translation{display:block!important;margin-block-start:4px;color:#245572!important;font-size:.72em!important;font-weight:500!important;line-height:1.5}
+html body .studio-lesson .studio-lesson-nav-title .de-lesson-title-translation{display:block;color:#245572!important}
+html body .studio-lesson .text-blue-800{color:#245572!important}
+/* Keep corrected/error states meaningful; only neutral sky callouts and hints. */
+html body :is(.studio-lesson,.grammar-renderer,.degrund) :is(.bg-sky-50,.bg-sky-100){background:#e6f2fa!important;color:#245572!important}
+@media(prefers-reduced-motion:reduce){html:root body select{transition:none!important}}
+/* Center the entire Übung navigation in expanded and compressed states. */
+html body .premium-page .de19-grammar-sticky .grammar-pager-heading {
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;text-align:center!important;min-width:0!important;width:100%;
+}
+html body .premium-page .de19-grammar-sticky .grammar-pager-heading>strong{text-align:center!important;align-self:center!important;}
+html body .premium-page .de19-grammar-sticky .grammar-step-list {
+ display:flex!important;flex-wrap:nowrap!important;justify-content:safe center!important;align-items:center!important;margin-inline:auto!important;width:100%;max-width:100%;overflow-x:auto!important;scrollbar-width:thin;
+}
+html body .premium-page .de19-grammar-sticky .grammar-step-list button{flex:0 0 auto;}
+html body .premium-page .de19-grammar-sticky .grammar-pager-heading .progress-track{width:100%;max-width:480px;margin-inline:auto!important;}
+/* One palette across every exercise type. Preserve validation borders and correction colors. */
+html body .grammar-renderer .studio-question {background:#fffdf9!important;color:var(--de23-ink,#30363b)!important;}
+html body .grammar-renderer .studio-question:not(.border-rose-500):not(.border-red-500){border-color:var(--de23-line,#d8d3c8)!important;}
+html body .grammar-renderer .studio-question :is(.de21-prompt,.de21-instruction){color:var(--de23-ink,#30363b)!important;}
+html body .grammar-renderer .studio-question .de21-instruction {opacity:.84;}
+html body .grammar-renderer .studio-question .studio-number{background:var(--de23-ink,#30363b)!important;color:#fff!important;border-color:transparent!important;}
+html body .grammar-renderer .studio-question :is(.de21-sentence,.de21-statement){background:#f5f2eb!important;color:var(--de23-ink,#30363b)!important;border-color:var(--de23-line,#d8d3c8)!important;}
+html body .grammar-renderer .studio-question[data-kind="matching"] .grid:has(>select){background:#f5f2eb!important;border-color:var(--de23-line,#d8d3c8)!important;}
+html body .grammar-renderer .studio-question[data-kind="matching"] .grid:has(>select)>span{color:var(--de23-ink,#30363b)!important;}
+html body .grammar-renderer .studio-question :is(.border-blue-500,.bg-blue-50):not(input):not(select){border-color:#6c98b5!important;background:#e6f2fa!important;color:#245572!important;}
+html body .studio-lesson .studio-lesson-hero .de-lesson-title-translation{color:#bce2fa!important;display:block!important;}
+html body .studio-lesson-nav .de-lesson-title-translation{display:block!important;line-height:1.5;}
+/* End DE_DESIGN_DICTIONARY_V23 */
+
+html body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-step-list{justify-content:safe center!important;}
+
+/* DE_GRAMMAR_LESSON_TOC_V24 — responsive sticky table of contents, independently scrollable. */
+html body .premium-page:has(.de24-lesson-layout) :is(.grammar-page-shell,.de-trial-lesson-body){overflow:visible!important;}
+html body .studio-lesson-layout.de24-lesson-layout{--de24-toc-stacked:0;min-width:0;align-items:start;overflow:visible;}
+html body .de24-lesson-layout .studio-lesson-nav{
+  position:sticky!important;top:var(--de24-toc-top,var(--de19-navigation-height,88px))!important;align-self:start;
+  z-index:12;box-sizing:border-box;min-width:0;min-height:0;
+  max-height:var(--de24-toc-space,calc(75vh - 20px))!important;
+  display:flex!important;flex-direction:column;gap:8px;overflow:hidden!important;
+}
+html body .de24-lesson-layout .studio-lesson-nav>strong{flex:0 0 auto;margin:0;padding-block-end:9px;border-bottom:1px solid var(--de23-line,#e4dac7);}
+html body .de24-lesson-layout .de24-lesson-nav-scroll{display:flex;flex-direction:column;gap:5px;flex:1 1 auto;min-height:0;min-width:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scrollbar-width:thin;padding:2px;}
+html body .de24-lesson-layout .de24-lesson-nav-scroll>a{flex:0 0 auto;min-width:0;}
+html body .de24-lesson-layout .de24-lesson-nav-scroll>a[aria-current="location"]{background:var(--de23-sky,#e6f2fa);color:var(--de23-sky-ink,#245572);box-shadow:inset 0 0 0 1px #6c98b5;}
+html body .de24-lesson-layout .de24-lesson-nav-scroll>a:focus-visible{outline:2px solid var(--de23-gold,#b49760);outline-offset:-2px;}
+html body .de24-lesson-layout .studio-lesson>[id^="lesson-"]{scroll-margin-top:var(--de24-anchor-offset,240px)!important;}
+@media(max-width:900px){
+  html body .studio-lesson-layout.de24-lesson-layout{--de24-toc-stacked:1;}
+  html body .de24-lesson-layout .studio-lesson-nav{width:100%;max-height:min(26vh,var(--de24-toc-space,220px))!important;padding:12px;}
+  html body .de24-lesson-layout .de24-lesson-nav-scroll{gap:2px;}
+  html body .de24-lesson-layout .de24-lesson-nav-scroll>a{padding-block:6px;}
+}
+/* On tiny viewports keep the list usable without taking the entire reading area. */
+@media(max-height:480px){html body .de24-lesson-layout .studio-lesson-nav{max-height:min(30vh,var(--de24-toc-space,120px))!important;padding:8px;}}
+/* End DE_GRAMMAR_LESSON_TOC_V24 */
+
+/* DE_GRAMMAR_TITLES_V26 — colour only; preserve V19 sizing and V24 scrolling. */
+html:root body .premium-page .de19-grammar-sticky .de-journey-panel {
+  background:var(--de-school-c-30363b,#30363b)!important;
+  color:#fff!important;
+}
+/* Three distinct stages, even when not selected. All titles remain legible. */
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(1){
+  --de26-card:#e4edf7;--de26-title:#263e60;--de26-edge:#829bb9;--de26-active:#2f4a6d;--de26-active-text:#fff;--de26-hover:#d1e0f0;
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(2){
+  --de26-card:#edf0f4;--de26-title:#303a48;--de26-edge:#9da8b7;--de26-active:#c3cad4;--de26-active-text:#202b39;--de26-hover:#dce2e9;
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(3){
+  --de26-card:#fbf0d6;--de26-title:#65490f;--de26-edge:#c9a64b;--de26-active:#dbb65e;--de26-active-text:#30230b;--de26-hover:#f4e2b1;
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3){
+  background:var(--de26-card)!important;color:var(--de26-title)!important;
+  border-color:var(--de26-edge)!important;
+  box-shadow:inset 0 3px 0 var(--de26-edge)!important;
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3) :is(strong,svg,.de-journey-step,.de-journey-detail,.de-journey-action){color:inherit!important;}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3) .de-journey-action{border-color:currentColor!important;}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3):hover:not(:disabled):not(.chapter-tab-active):not([aria-pressed="true"]){background:var(--de26-hover)!important;color:var(--de26-title)!important;border-color:var(--de26-active)!important;}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3):is(.chapter-tab-active,[aria-pressed="true"]){
+  background:var(--de26-active)!important;color:var(--de26-active-text)!important;
+  border-color:var(--de26-edge)!important;box-shadow:inset 0 -3px 0 var(--de26-edge),0 0 0 1px var(--de26-edge)!important;
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3):is(.chapter-tab-active,[aria-pressed="true"]) :is(strong,svg,.de-journey-step,.de-journey-detail,.de-journey-action){color:inherit!important;}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:focus-visible{outline:2px solid #fff!important;outline-offset:3px;}
+/* V23 incorrectly paired pale text with an ivory lesson hero in some school themes.
+   Give the actual hero an explicit light palette, including direct children and bilingual spans. */
+html:root body .premium-page .studio-lesson-layout .studio-lesson .studio-lesson-hero{
+  background:#fffdf9!important;color:#243444!important;border-color:#d9e4eb!important;
+  box-shadow:inset 0 4px 0 #76a9c8!important;
+}
+html:root body .premium-page .studio-lesson-layout .studio-lesson .studio-lesson-hero>p:first-child{color:#286487!important;}
+html:root body .premium-page .studio-lesson-layout .studio-lesson .studio-lesson-hero h2,
+html:root body .premium-page .studio-lesson-layout .studio-lesson .studio-lesson-hero h2 .de-lesson-title-original{color:#243444!important;}
+html:root body .premium-page .studio-lesson-layout .studio-lesson .studio-lesson-hero h2 .de-lesson-title-translation{color:#286487!important;opacity:1!important;}
+html:root body .premium-page .studio-lesson-layout .studio-lesson .studio-lesson-hero>p:not(:first-child){color:#4b5f70!important;}
+html:root body .premium-page .studio-lesson-layout .studio-lesson .studio-lesson-hero>div{background:#e8f3fa!important;border-color:#b6d3e4!important;color:#243444!important;}
+html:root body .premium-page .studio-lesson-layout .studio-lesson .studio-lesson-hero>div>p:first-child{color:#286487!important;}
+html:root body .premium-page .studio-lesson-layout .studio-lesson .studio-lesson-hero>div>p:last-child{color:#243444!important;}
+/* Contrast for the original journey heading, not for nested exercise cards. */
+html:root body .premium-page .de19-grammar-sticky .de-journey-panel > .de-journey-eyebrow{color:#f0d28e!important;opacity:1!important;}
+html:root body .premium-page .de19-grammar-sticky .de-journey-panel > h2{color:#fffdf9!important;opacity:1!important;}
+html:root body .premium-page .de19-grammar-sticky .de-journey-panel > p{color:#d6e0eb!important;opacity:1!important;}
+/* End DE_GRAMMAR_TITLES_V26 */
+
+/* DE_GRAMMAR_MINI_NAV_V27 — compact on scroll only, V26 colours untouched. */
+@media screen {
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] {display:grid!important;grid-template-columns:auto minmax(0,1fr);align-items:center;justify-content:center;gap:8px!important;padding:5px 8px!important;margin-bottom:12px!important;border:1px solid #dcd5c9;border-radius:11px!important;box-shadow:0 4px 15px #192b4314;overflow:visible!important;max-height:none!important;background:var(--de19-page-bg,#f5f3ee)!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"]:not(:has(.grammar-pager-heading)){grid-template-columns:max-content;justify-content:center;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .de17-grammar-caption {display:none!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .de-journey-panel {display:block!important;padding:0!important;margin:0!important;min-width:0!important;min-height:0!important;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .de-journey-panel > :is(.de-journey-eyebrow,h2,p){display:none!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs {display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:center!important;gap:5px!important;padding:0!important;margin:0!important;border:0!important;background:transparent!important;box-shadow:none!important;min-width:0!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs .chapter-tab {position:relative;display:inline-flex!important;flex:0 0 38px!important;align-items:center!important;justify-content:center!important;gap:0!important;min-width:38px!important;max-width:38px!important;width:38px!important;min-height:38px!important;max-height:38px!important;height:38px!important;padding:0!important;margin:0!important;border-radius:8px!important;line-height:1!important;font-size:0!important;overflow:hidden!important;white-space:nowrap!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs .chapter-tab > :not(svg){display:none!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs .chapter-tab svg {display:block!important;flex:0 0 20px!important;width:20px!important;height:20px!important;min-width:20px!important;min-height:20px!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs .chapter-tab:focus-visible {outline:2px solid #2f4a6d!important;outline-offset:2px!important;}
+/* Legacy tabs contain plain labels, not SVGs. A mask provides the same small icon. */
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs .chapter-tab:not(:has(svg))::before {content:'';display:block;width:20px;height:20px;flex:0 0 20px;background:currentColor;mask:var(--de27-icon) center/contain no-repeat;-webkit-mask:var(--de27-icon) center/contain no-repeat;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-pager-heading {display:grid!important;grid-template-columns:max-content minmax(0,1fr)!important;align-items:center!important;gap:2px 8px!important;padding:0 0 0 8px!important;padding-inline-start:8px!important;padding-inline-end:0!important;margin:0!important;min-width:0!important;width:100%!important;border:0!important;border-inline-start:1px solid #dcd5c9!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;color:#30363b!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-pager-heading > strong {font-size:12px!important;font-weight:650!important;line-height:1.2!important;white-space:nowrap!important;align-self:center!important;text-align:center!important;margin:0!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-step-list {display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:flex-start!important;justify-content:safe center!important;gap:4px!important;padding:3px 2px!important;margin:0 auto!important;min-width:0!important;width:100%!important;max-width:100%!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:thin;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-step-list button {flex:0 0 auto!important;width:auto!important;min-width:32px!important;height:32px!important;min-height:32px!important;max-height:32px!important;padding:3px 6px!important;margin:0!important;line-height:1!important;font-size:12px!important;white-space:nowrap!important;border-radius:7px!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-pager-heading .progress-track {grid-column:1/-1;width:100%!important;max-width:none!important;height:3px!important;min-height:3px!important;padding:0!important;margin:0!important;}
+}
+@media(max-width:740px){
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] {grid-template-columns:minmax(0,1fr);gap:4px!important;padding:4px 6px!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-pager-heading {border-inline-start:0!important;padding:0!important;grid-template-columns:max-content minmax(0,1fr)!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs .chapter-tab {flex-basis:38px!important;}
+}
+@media(max-width:390px){
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-pager-heading {grid-template-columns:minmax(0,1fr)!important;gap:1px!important;}
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .grammar-pager-heading > strong {font-size:11px!important;}
+}
+/* End DE_GRAMMAR_MINI_NAV_V27 */
+
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs .chapter-tab:nth-child(1){--de27-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%207v14M3%2018V5c3-1%206%200%209%202%203-2%206-3%209-2v13c-3-1-6%200-9%203-3-3-6-4-9-3Z%22%2F%3E%3C%2Fsvg%3E");}
+
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs .chapter-tab:nth-child(2){--de27-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m15%205%204%204M4%2020l4-1L20%207a2%202%200%200%200-3-3L5%2016l-1%204Z%22%2F%3E%3C%2Fsvg%3E");}
+
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs .chapter-tab:nth-child(3){--de27-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m12%202%202.3%207.7L22%2012l-7.7%202.3L12%2022l-2.3-7.7L2%2012l7.7-2.3L12%202Z%22%2F%3E%3C%2Fsvg%3E");}
+
+html:root body .premium-page .de19-grammar-sticky[data-de19-compress="compact"] .chapter-tabs .chapter-tab[data-de27-locked="true"]{--de27-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%225%22%20y%3D%2211%22%20width%3D%2214%22%20height%3D%2210%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M8%2011V7a4%204%200%200%201%208%200v4%22%2F%3E%3C%2Fsvg%3E");}
+
+/* DE_GRAMMAR_METAL_V28 — preserve the V27 compact layout. */
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(1){
+ --de26-card:linear-gradient(135deg,#e8f1fa 0%,#b4cde3 24%,#91b1ce 48%,#d6e6f4 65%,#a6c1d8 100%);
+ --de26-title:#142c46;--de26-edge:#7799b8;
+ --de26-active:linear-gradient(135deg,#234465 0%,#456e93 31%,#2c5379 53%,#416c94 74%,#244668 100%);
+ --de26-active-text:#ffffff;
+ --de26-hover:linear-gradient(135deg,#f0f7fd,#c2d8eb 36%,#a3c2dc 55%,#e3eff9 72%,#aec9df);
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(2){
+ --de26-card:linear-gradient(135deg,#fafbfc 0%,#d6dce2 21%,#aeb8c4 43%,#f4f6f8 58%,#c2cad3 80%,#aab5c1 100%);
+ --de26-title:#202c3a;--de26-edge:#8795a5;
+ --de26-active:linear-gradient(135deg,#f7f9fb 0%,#b7c1cc 23%,#9ca9b7 43%,#eef2f6 57%,#b4bec9 78%,#a0adbb 100%);
+ --de26-active-text:#182534;
+ --de26-hover:linear-gradient(135deg,#ffffff,#e3e7ec 24%,#bcc6d0 45%,#ffffff 62%,#c3ccd5);
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(3){
+ --de26-card:linear-gradient(135deg,#fff4cc 0%,#e5c66e 23%,#c39a44 43%,#fff1b9 58%,#d6b354 79%,#b99444 100%);
+ --de26-title:#352307;--de26-edge:#b58a37;
+ --de26-active:linear-gradient(135deg,#fff0b6 0%,#e2bb56 24%,#bc9039 43%,#ffedaa 59%,#d9ad45 79%,#bd9039 100%);
+ --de26-active-text:#302008;
+ --de26-hover:linear-gradient(135deg,#fff8dc,#f1d78f 24%,#d5b157 45%,#fff4c6 64%,#dbb65f);
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3):hover:not(:disabled):not(.chapter-tab-active):not([aria-pressed="true"]){border-color:var(--de26-edge)!important;}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3):is(.chapter-tab-active,[aria-pressed="true"]){box-shadow:inset 0 0 0 2px var(--de26-edge),0 0 0 2px var(--de26-edge)!important;}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:focus-visible{outline:2px solid #233f5b!important;outline-offset:3px!important;}
+html:root body:has(.de19-grammar-sticky) .de-floating-tools .de-floating-back{margin:0!important;border-inline-start:0!important;}
+/* End DE_GRAMMAR_METAL_V28 */
+
+/* DE_GRAMMAR_SATIN_V29 — satin bronze, silver and champagne gold. */
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(1){
+ --de26-card:linear-gradient(145deg,#f1ddc6 0%,#d1a37f 56%,#bb8964 100%);
+ --de26-title:#402619;--de26-edge:#a47754;
+ --de26-active:linear-gradient(145deg,#a66f4a 0%,#855333 55%,#67432d 100%);
+ --de26-active-text:#fff9f1;
+ --de26-hover:linear-gradient(145deg,#f6e7d7,#ddbb9b 56%,#c99b77);
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(2){
+ --de26-card:linear-gradient(145deg,#fafbfc 0%,#dce1e6 55%,#b9c2cc 100%);
+ --de26-title:#273341;--de26-edge:#9ba7b4;
+ --de26-active:linear-gradient(145deg,#e4e8ed 0%,#b7c1cc 56%,#99a6b4 100%);
+ --de26-active-text:#192532;
+ --de26-hover:linear-gradient(145deg,#fff,#e7ebef 56%,#cbd3db);
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(3){
+ --de26-card:linear-gradient(145deg,#fff3d2 0%,#e6cc88 55%,#c9a55a 100%);
+ --de26-title:#473415;--de26-edge:#b69450;
+ --de26-active:linear-gradient(145deg,#f2d995 0%,#d6b45e 55%,#bd984d 100%);
+ --de26-active-text:#372508;
+ --de26-hover:linear-gradient(145deg,#fff8e3,#efdaa2 56%,#dabb73);
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3){box-shadow:inset 0 1px 0 #ffffff80,0 3px 8px #18232f15!important;}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3):is(.chapter-tab-active,[aria-pressed="true"]){box-shadow:inset 0 1px 0 #ffffff90,0 0 0 2px var(--de26-edge),0 4px 10px #18232f26!important;}
+/* No intermediate size: only the expanded and docked states. */
+html:root body .premium-page .de19-grammar-sticky,
+html:root body .premium-page .de19-grammar-sticky :is(.de-journey-panel,.chapter-tabs,.chapter-tab,.grammar-pager-heading,.grammar-step-list,.grammar-step-list button){transition-property:background,color,border-color,box-shadow!important;}
+html:root body .premium-page .grammar-page-shell:has(.de19-grammar-sticky){overflow-anchor:none;}
+/* The live navigation bottom already includes the global header and clearance. */
+html:root body .premium-page:has(.de19-grammar-sticky) :is(.grammar-page-shell,.grammar-pager,.grammar-paged-card,.grammar-exercise-layout){overflow:visible!important;}
+html:root body .premium-page .grammar-exercise-layout{align-items:start;}
+html:root body .premium-page .grammar-exercise-layout .grammar-history-sidebar.performance-panel{
+ position:sticky!important;top:var(--de19-navigation-height,90px)!important;align-self:start;z-index:15;
+ box-sizing:border-box;min-width:0;min-height:0;margin-block:0!important;
+ max-height:max(76px,calc(100vh - var(--de19-navigation-height,90px) - 12px))!important;
+ max-height:max(76px,calc(100dvh - var(--de19-navigation-height,90px) - 12px))!important;
+ overflow:auto!important;overscroll-behavior-y:contain;scrollbar-width:thin;scroll-padding:8px;
+}
+html:root body .premium-page .performance-panel .performance-rows{max-height:none;overflow:visible;}
+@media (min-width:901px) and (min-height:700px){
+ html:root body .premium-page .performance-panel .performance-hero{position:sticky;top:0;z-index:1;}
+}
+@media(max-width:900px){
+ html:root body .premium-page .grammar-exercise-layout{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;}
+ html:root body .premium-page .grammar-exercise-layout>.grammar-exercise-main{grid-row:2;min-width:0;}
+ html:root body .premium-page .grammar-exercise-layout>.performance-panel{grid-row:1;width:100%;max-height:max(78px,min(28vh,calc(100vh - var(--de19-navigation-height,90px) - 110px)))!important;max-height:max(78px,min(28dvh,calc(100dvh - var(--de19-navigation-height,90px) - 110px)))!important;padding:7px!important;}
+ html:root body .premium-page .performance-panel .performance-hero{padding:8px 10px;gap:3px 10px;grid-template-columns:minmax(0,1fr) auto;align-items:center;}
+ html:root body .premium-page .performance-panel .performance-hero>span{grid-column:1;grid-row:1;}
+ html:root body .premium-page .performance-panel .performance-hero>small:first-of-type{grid-column:1;grid-row:2;}
+ html:root body .premium-page .performance-panel .performance-hero>div:not(.performance-track){grid-column:2;grid-row:1/3;white-space:nowrap;}
+ html:root body .premium-page .performance-panel .performance-hero strong{font-size:24px;}
+ html:root body .premium-page .performance-panel .performance-track{grid-column:1/-1;height:4px;}
+ html:root body .premium-page .performance-panel .performance-hero>small:last-child{grid-column:1/-1;}
+ html:root body .premium-page .grammar-exercise-layout .performance-stats{margin:6px 0;}
+}
+/* End DE_GRAMMAR_SATIN_V29 */
+
+/* DE_QUESTION_LOGO_V35 */
+/* V21 gave non-QCM prompts a different ink; use one ink regardless of type. */
+html:root body .grammar-renderer .studio-question[data-kind] :is(.de21-prompt,.de21-instruction),
+html:root body .grammar-renderer .studio-question[data-kind] :is(.de21-prompt,.de21-instruction) :not(svg,svg *) {
+ color:#192b43!important;opacity:1!important;
+}
+html:root body .grammar-renderer .studio-question[data-kind] .de21-prompt {color:#192b43!important;}
+/* White official mark on all surfaces, including the two auth pages. */
+html:root body img[src*="deutsch-erfolg-logo-officiel"],
+html:root body :is(.login-page,.register-page) :is(.login-logo,.register-logo,.auth-logo,.de-auth-logo,.login-brand-logo,.register-brand-logo),
+html:root body :is(.login-page,.register-page) :is(.login-brand,.login-mobile-brand,.register-brand,.register-mobile-brand) img {
+ background-color:#fff!important;
+}
+html:root body :is(.login-page,.register-page) :is(.login-logo,.register-logo,.auth-logo,.de-auth-logo,.login-brand-logo,.register-brand-logo) img {
+ background-color:#fff!important;object-fit:contain!important;
+}
+/* FIN_DE_QUESTION_LOGO_V35 */
+
+/* DE_GRAMMAR_LIGHT_METALS_V36 — finition satinée lumineuse */
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(1){
+ --de26-card:linear-gradient(145deg,#fff9f3 0%,#f5e3d3 58%,#e8c9b3 100%);
+ --de26-title:#593923;--de26-edge:#c29a7d;
+ --de26-active:linear-gradient(145deg,#fff5eb 0%,#efd5bf 58%,#dfb597 100%);
+ --de26-active-text:#50321e;
+ --de26-hover:linear-gradient(145deg,#fffaf5,#f7e8db 58%,#edd2bd);
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(2){
+ --de26-card:linear-gradient(145deg,#ffffff 0%,#f0f2f5 58%,#dfe5eb 100%);
+ --de26-title:#354352;--de26-edge:#b1bdc9;
+ --de26-active:linear-gradient(145deg,#fcfdff 0%,#e7ecf1 58%,#cfd8e2 100%);
+ --de26-active-text:#2d3b49;
+ --de26-hover:linear-gradient(145deg,#ffffff,#f5f7fa 58%,#e6ebf0);
+}
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(3){
+ --de26-card:linear-gradient(145deg,#fffdf3 0%,#fbefd0 58%,#f1dca2 100%);
+ --de26-title:#674b1b;--de26-edge:#d7b96f;
+ --de26-active:linear-gradient(145deg,#fff9e7 0%,#f7e5b3 58%,#edd18b 100%);
+ --de26-active-text:#5a4115;
+ --de26-hover:linear-gradient(145deg,#fffef8,#fcf3dd 58%,#f5e4b5);
+}
+/* Use the same pigments in the miniature navigation. The active card
+   has a slightly richer light finish, never a dark background. */
+html:root body .premium-page .de19-grammar-sticky .chapter-tabs .chapter-tab:nth-child(-n+3):hover:not(:disabled):not(.chapter-tab-active):not([aria-pressed="true"]){
+ border-color:var(--de26-edge)!important;
+}
+/* End DE_GRAMMAR_LIGHT_METALS_V36 */

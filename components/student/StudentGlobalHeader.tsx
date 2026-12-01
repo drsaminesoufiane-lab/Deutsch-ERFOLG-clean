@@ -1,8 +1,9 @@
 'use client'
 
+import StudentNotificationsV16 from '@/components/student/StudentNotificationsV16'
 import SectionBrand from '@/components/SectionBrand'
-import CampusPaymentNotices from '@/components/student/CampusPaymentNotices'
-import {CampusInvitationBell} from '@/components/student/CampusStudentInvitations'
+
+
 import { useEffect, useState, useContext } from 'react'
 import { SubscriptionContext } from '@/components/student/FloatingPageTools'
 import { usePathname } from 'next/navigation'
@@ -19,7 +20,7 @@ const sections: Record<string, Labels> = {
   'apprentissage': labels('Apprentissage','Lernen','Learning','التعلم'),
   'allemand-debutant': labels('Allemand débutant','Deutsch für Anfänger','German for beginners','الألمانية للمبتدئين'),
   'grammaire': labels('Grammaire allemande','Deutsche Grammatik','German grammar','قواعد اللغة الألمانية'),
-  'woerterbuch-b1': labels('Wörterbuch A1–B2','Wörterbuch A1–B2','Wörterbuch A1–B2','Wörterbuch A1–B2'),
+  'woerterbuch-b1': labels('Wörterbuch','Wörterbuch','Wörterbuch','Wörterbuch'),
   'examens': labels('Examens','Prüfungen','Exams','الامتحانات'),
   'resultats': labels('Résultats','Ergebnisse','Results','النتائج'),
   'documents': labels('Documents','Dokumente','Documents','الوثائق'),
@@ -70,20 +71,13 @@ export default function StudentGlobalHeader() {
     title += (level ? ` · ${level.toUpperCase()}` : '') + (skill ? ` · ${skills[skill]}` : '')
   }
   return (
-    <header className="de-shared-student-header" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+    <header className="de-shared-student-header" dir={lang === 'ar' ? 'rtl' : 'ltr'} data-de16-header="true">
       <div className="de-shared-title">
         <span className="de-shared-mark"><SectionBrand area="student" compact/></span>
         <div><span className="de-shared-brand">{({fr:"ESPACE ÉTUDIANT",de:"LERNBEREICH",en:"STUDENT AREA",ar:"فضاء الطالب"} as const)[lang]}</span><h2>{title}</h2></div>
       </div>
-      <><CampusInvitationBell /><CampusPaymentNotices bell/></>
-      {profile && <div className="de-shared-profile">
-        <span className="de-shared-avatar"><UserRound size={20} aria-hidden="true" /></span>
-        <div className="de-shared-info">
-          <strong dir="auto">{profile.name || t.dashboard.studentFallback}</strong>
-          <div className="de-shared-meta"><span>{t.header.student}</span>{profile.level && <b dir="ltr">{profile.level}</b>}</div>
-          {(profile.paid || campusSubscription==='paid') && <span className="de-shared-pro"><Crown size={17} aria-hidden="true" />{labels('Version PRO','PRO-Version','PRO version','نسخة PRO')[lang]}</span>}
-        </div>
-      </div>}
+      
+      
       <style jsx global>{`
         /* DE_SHARED_STUDENT_HEADER_V1 */
         .student-global-content .student-header:has(.header-title):has(.student-header-profile) { display:none !important; }
@@ -103,6 +97,15 @@ export default function StudentGlobalHeader() {
         @media(max-width:1000px) { .de-shared-student-header .de-shared-info { gap:6px; } .de-shared-student-header .de-shared-meta,.de-shared-student-header .de-shared-pro { padding-inline-start:0; border:0; } }
         @media(max-width:700px) { .student-global-layout .de-shared-student-header { position:relative; padding:14px 16px; gap:10px; flex-wrap:wrap; } .de-shared-student-header .de-shared-title { padding-inline-start:44px; } .de-shared-student-header .de-shared-profile { max-width:100%; padding:7px 10px; } .de-shared-student-header .de-shared-title h2 { font-size:16px; } }
       `}</style>
-    </header>
+    
+<div className="de18-header-actions">{profile && <div className="de-shared-profile">
+        <span className="de-shared-avatar"><UserRound size={20} aria-hidden="true" /></span>
+        <div className="de-shared-info">
+          <strong dir="auto">{profile.name || t.dashboard.studentFallback}</strong>
+          <div className="de-shared-meta"><span>{t.header.student}</span>{profile.level && <b dir="ltr">{profile.level}</b>}</div>
+          {(profile.paid || campusSubscription==='paid') && <span className="de-shared-pro"><Crown size={17} aria-hidden="true" />{labels('Version PRO','PRO-Version','PRO version','نسخة PRO')[lang]}</span>}
+        </div>
+      </div>}<StudentNotificationsV16 /></div>
+</header>
   )
 }

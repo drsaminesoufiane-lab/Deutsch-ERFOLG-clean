@@ -11,7 +11,7 @@ import { vocabulary, type Word } from './vocabulary'
 
 const uiText = {
   fr: {
-    title:'Wörterbuch A1–B2', subtitle:'Ton compagnon de vocabulaire allemand',
+    title:'Dictionnaire', subtitle:'Ton compagnon de vocabulaire allemand',
     search:'Rechercher en allemand, français, anglais ou arabe...',
     all:'Tous', favorites:'Favoris', words:'mots', result:'résultats',
     categories:'Catégories', alphabet:'Alphabet', noResult:'Aucun mot trouvé',
@@ -26,7 +26,7 @@ const uiText = {
     previous:'Précédent', definition:'Définition', level:'A1–B2'
   },
   de: {
-    title:'Wörterbuch A1–B2', subtitle:'Dein Begleiter für deutschen Wortschatz',
+    title:'Wörterbuch', subtitle:'Dein Begleiter für deutschen Wortschatz',
     search:'Auf Deutsch, Französisch, Englisch oder Arabisch suchen...',
     all:'Alle', favorites:'Favoriten', words:'Wörter', result:'Ergebnisse',
     categories:'Kategorien', alphabet:'Alphabet', noResult:'Keine Wörter gefunden',
@@ -41,7 +41,7 @@ const uiText = {
     previous:'Zurück', definition:'Definition', level:'A1–B2'
   },
   en: {
-    title:'Wörterbuch A1–B2', subtitle:'Your German vocabulary companion',
+    title:'Dictionary', subtitle:'Your German vocabulary companion',
     search:'Search in German, French, English or Arabic...',
     all:'All', favorites:'Favorites', words:'words', result:'results',
     categories:'Categories', alphabet:'Alphabet', noResult:'No words found',
@@ -56,7 +56,7 @@ const uiText = {
     previous:'Previous', definition:'Definition', level:'A1–B2'
   },
   ar: {
-    title:'Wörterbuch A1–B2', subtitle:'رفيقك لتعلم المفردات الألمانية',
+    title:'القاموس', subtitle:'رفيقك لتعلم المفردات الألمانية',
     search:'ابحث بالألمانية أو الفرنسية أو الإنجليزية أو العربية...',
     all:'الكل', favorites:'المفضلة', words:'كلمة', result:'نتيجة',
     categories:'التصنيفات', alphabet:'الأبجدية', noResult:'لم يتم العثور على كلمات',

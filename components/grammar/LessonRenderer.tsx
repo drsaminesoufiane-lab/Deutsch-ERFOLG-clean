@@ -1,6 +1,7 @@
 'use client'
 
 import Image from 'next/image'
+import { useEffect, useRef } from 'react'
 import { useLanguage } from '@/contexts/LanguageContext'
 import type { LessonDefinition, LocalizedText } from '@/lib/grammar/types'
 
@@ -78,13 +79,72 @@ function BilingualTitle({ value, language }: { value: LocalizedText; language: k
   return <><span className="de-lesson-title-original" lang="de" dir="ltr">{german}</span>{localized && <span className="de-lesson-title-translation" lang={language} dir={language === 'ar' ? 'rtl' : 'ltr'}>{localized}</span>}</>
 }
 
+// DE_GRAMMAR_LESSON_TOC_V24 — one shared implementation for every chapter.
+function useLessonStickyContents(chapter: LessonDefinition) {
+  const root = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const layout = root.current
+    if (!layout) return
+    const toc = layout.querySelector<HTMLElement>('.studio-lesson-nav')
+    const content = layout.querySelector<HTMLElement>('.studio-lesson')
+    if (!toc || !content) return
+    const page = layout.closest('.premium-page')
+    const header = document.querySelector<HTMLElement>('[data-de16-header]')
+    const panel = page?.querySelector<HTMLElement>('.de19-grammar-sticky, .de17-grammar-sticky')
+    const links = Array.from(toc.querySelectorAll<HTMLAnchorElement>('a[href^="#lesson-"]'))
+    const targets = links.map(link => ({link, target: document.getElementById(link.hash.slice(1))}))
+    let frame = 0, disposed = false
+    const render = () => {
+      frame = 0
+      if (disposed || !layout.isConnected) return
+      const viewport = document.documentElement.clientHeight || window.innerHeight
+      const headerBottom = header?.getBoundingClientRect().bottom ?? 0
+      const panelRect = panel?.getBoundingClientRect()
+      const top = Math.max(8, headerBottom + 8, (panelRect?.bottom ?? 0) + 10)
+      // The existing grammar navigation shrinks with scroll; use its measured edge, not a hard-coded height.
+      layout.style.setProperty('--de24-toc-top', Math.ceil(top) + 'px')
+      layout.style.setProperty('--de24-toc-space', Math.max(96, Math.floor(viewport - top - 16)) + 'px')
+      const mobile = getComputedStyle(layout).getPropertyValue('--de24-toc-stacked').trim() === '1'
+      const tocHeight = mobile ? toc.getBoundingClientRect().height + 10 : 0
+      layout.style.setProperty('--de24-anchor-offset', Math.ceil(top + tocHeight + 12) + 'px')
+      const line = top + tocHeight + 35
+      let current: HTMLAnchorElement | null = null
+      for (const {link,target} of targets) {
+        if (target && target.getBoundingClientRect().top <= line) current = link
+      }
+      for (const link of links) {
+        if (link === current) link.setAttribute('aria-current','location')
+        else link.removeAttribute('aria-current')
+      }
+    }
+    const schedule = () => { if (!disposed && !frame) frame = requestAnimationFrame(render) }
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(schedule)
+    for (const el of [header,panel,toc,content]) if (el) observer?.observe(el)
+    window.addEventListener('scroll',schedule,true)
+    window.addEventListener('resize',schedule)
+    window.addEventListener('hashchange',schedule)
+    schedule()
+    return () => {
+      disposed = true
+      if (frame) cancelAnimationFrame(frame)
+      observer?.disconnect()
+      window.removeEventListener('scroll',schedule,true)
+      window.removeEventListener('resize',schedule)
+      window.removeEventListener('hashchange',schedule)
+      for (const name of ['--de24-toc-top','--de24-toc-space','--de24-anchor-offset']) layout.style.removeProperty(name)
+    }
+  }, [chapter])
+  return root
+}
+
 export default function LessonRenderer({ lesson, onStart }: { lesson: LessonDefinition; onStart?: () => void }) {
   const { language, isRTL } = useLanguage()
+  const lessonLayout = useLessonStickyContents(lesson)
 
   const labels = {fr:['Sommaire','Section','Commencer le Meistertraining'],de:['Inhalt','Abschnitt','Meistertraining starten'],ar:['المحتويات','القسم','ابدأ التدريب الأساسي'],en:['Contents','Section','Start Meistertraining']}[language]
   return (
-    <div className="studio-lesson-layout" dir={isRTL ? 'rtl' : 'ltr'}>
-      <nav className="studio-lesson-nav" aria-label={labels[0]}><strong>{labels[0]}</strong>{lesson.blocks.map((block,i)=><a key={block.id} href={`#lesson-${block.id}`}><span>{String(i+1).padStart(2,'0')}</span>{'title' in block && block.title ? <span className="studio-lesson-nav-title"><BilingualTitle value={block.title} language={language} /></span> : `${labels[1]} ${i+1}`}</a>)}</nav>
+    <div ref={lessonLayout} className="studio-lesson-layout de24-lesson-layout" dir={isRTL ? 'rtl' : 'ltr'}>
+      <nav className="studio-lesson-nav" aria-label={labels[0]}><strong>{labels[0]}</strong><div className="de24-lesson-nav-scroll">{lesson.blocks.map((block,i)=><a key={block.id} href={`#lesson-${block.id}`}><span>{String(i+1).padStart(2,'0')}</span>{'title' in block && block.title ? <span className="studio-lesson-nav-title"><BilingualTitle value={block.title} language={language} /></span> : `${labels[1]} ${i+1}`}</a>)}</div></nav>
     <article className="studio-lesson mx-auto w-full max-w-5xl space-y-6" dir={isRTL ? 'rtl' : 'ltr'}>
       <header className="studio-lesson-hero">
         <p className="text-sm font-semibold tracking-wide text-blue-200">Lektion</p>

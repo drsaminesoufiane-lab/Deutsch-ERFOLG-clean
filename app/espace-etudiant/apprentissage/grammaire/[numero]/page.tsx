@@ -1,5 +1,6 @@
 'use client'
 
+import GrammarFloatingNavigation from '@/components/grammar/GrammarFloatingNavigation'
 import DeutschErfolgLoader from '@/components/student/DeutschErfolgLoader'
 import { useCallback, useEffect, useState } from 'react'
 import Link from 'next/link'
@@ -95,7 +96,7 @@ export default function ChapitreGrammairePage() {
     <header className="chapter-header my-8"><span className="studio-brand">DEUTSCH · ERFOLG / GRAMMATIK</span><span className="studio-chapter-number" aria-hidden="true">{String(chapter.number).padStart(2,'0')}.</span><span className="level-label">KAPITEL {String(chapter.number).padStart(2,'0')} · {chapter.level}</span><h1 className="chapter-title" lang="de" dir="ltr">{chapter.title.de}</h1><p className="chapter-description">{chapter.subtitle[language]}</p></header>
     
     {error && <p role="alert">{error} <button onClick={() => void refresh()}>Réessayer</button></p>}
-    <section className="de-journey-panel" aria-label={deJourney[1]}>
+    <GrammarFloatingNavigation><div className="de17-grammar-caption" lang="de" dir="ltr">{chapter.title.de}</div><section className="de-journey-panel" aria-label={deJourney[1]}>
       <span className="de-journey-eyebrow">{deJourney[0]}</span>
       <h2>{deJourney[1]}</h2><p>{deJourney[2]}</p>
       <nav className="chapter-tabs de-journey-tabs" aria-label={deJourney[1]}>
@@ -111,6 +112,8 @@ export default function ChapitreGrammairePage() {
         </button>)}
       </nav>
     </section>
+{tab !== 'lesson' && !(tab === 'extra_kick' && !unlocked) && entries.length > 0 && <div className="grammar-pager-heading"><strong>Übung {index + 1} / {entries.length}</strong><div className="grammar-step-list">{entries.map((entry,i)=><button type="button" key={entry.id} aria-current={i===index ? "step" : undefined} className={i===index ? "current" : ""} onClick={()=>setExerciseIndex(i)}>{i+1}{entry.locked ? " 🔒" : Number(best(entry.id)?.score)>=80 ? " ✓" : ""}</button>)}</div><div className="progress-track"><div className="progress-fill" style={{width: `${(index+1)/entries.length*100}%`}}/></div></div>}
+</GrammarFloatingNavigation>
     
 
     {tab !== 'lesson' && (
@@ -129,7 +132,7 @@ export default function ChapitreGrammairePage() {
     </section>
     )}
     {tab === 'lesson' ? <div className="de-trial-lesson-body"><LessonRenderer lesson={chapter.lesson} onStart={() => { setTab('meistertraining'); setExerciseIndex(0); window.scrollTo({top:0,behavior:'smooth'}) }}/></div> : tab === 'extra_kick' && !unlocked ? <p className="locked-panel">Obtenez 80/100 dans chaque Übung Meistertraining.</p> : entries.length === 0 ? <p className="empty-state">{labels.empty}</p> : <div className="grammar-pager">
-      <div className="grammar-pager-heading"><strong>Übung {index + 1} / {entries.length}</strong><div className="grammar-step-list">{entries.map((entry,i)=><button type="button" key={entry.id} aria-current={i===index ? "step" : undefined} className={i===index ? "current" : ""} onClick={()=>setExerciseIndex(i)}>{i+1}{entry.locked ? " 🔒" : Number(best(entry.id)?.score)>=80 ? " ✓" : ""}</button>)}</div><div className="progress-track"><div className="progress-fill" style={{width: `${(index+1)/entries.length*100}%`}}/></div></div>
+      
       {availableSets.map(s => <section key={s.id} className="exercise-card grammar-paged-card" hidden={active?.id !== s.id}><div className="grammar-exercise-layout"><div className="grammar-exercise-main"><ExerciseRenderer chapterId={chapter.id} exerciseSet={s} onAttempt={() => void refresh()}/></div><PerformanceHistory key={`${chapter.id}:${s.id}:${history[s.id]?.count ?? 0}:${history[s.id]?.recent[0]?.id ?? ""}`} stats={history[s.id] ?? emptyHistory} chapterId={chapter.id} setId={s.id} language={language}/></div></section>)}
       {active?.locked && <section className="locked-panel">🔒 {active.title[language]} — <Link href="/espace-etudiant/pro">PRO</Link></section>}
       <nav className="grammar-pager-nav" aria-label="Übungen">
