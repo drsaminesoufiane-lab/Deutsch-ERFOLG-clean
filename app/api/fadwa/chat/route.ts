@@ -2,7 +2,7 @@ import { grammarChapters } from '@/lib/grammar/chapterRegistry'
 import { createClient } from '@supabase/supabase-js'
 import { NextResponse } from 'next/server'
 
-// V40E: private development pilot with separated diagnostics. No production inference.
+// V58: authenticated student/admin access in development and production.
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
 const model = process.env.FADWA_TEXT_MODEL?.trim() || 'gemini-3.5-flash-lite'
@@ -25,7 +25,7 @@ function safeFailure(stage:string,error:unknown){
  return timeout?'timeout':'network'
 }
 export async function POST(req:Request){
- if(process.env.NODE_ENV !== 'development') return reply('pilot_disabled',403)
+ 
  const url=process.env.NEXT_PUBLIC_SUPABASE_URL
  const anon=process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
  const service=process.env.SUPABASE_SERVICE_ROLE_KEY
@@ -48,7 +48,7 @@ export async function POST(req:Request){
   const server=createClient(url,service,{auth:{persistSession:false,autoRefreshToken:false}})
   const {data:profile,error:profileError}=await server.from('profiles').select('*').eq('id',user.id).maybeSingle()
   if(profileError){console.warn('[Fadwa V40E] supabase_profile',/^[A-Z0-9]{5}$/.test(profileError.code||'')?profileError.code:'error');return reply('supabase_profile_error',503)}
-  if(profile?.role!=='admin') return reply('admin_only',403)
+  if(!profile||(profile.role!=='admin'&&profile.role!=='student')) return reply('forbidden',403)
   // Server-side level: profile first, account metadata only as fallback. Never send profile fields.
   const candidates=[profile?.level,profile?.niveau,profile?.german_level,profile?.student_level,profile?.current_level,user.user_metadata?.level,user.user_metadata?.niveau]
   const level=candidates.map(v=>typeof v==='string'?v.trim().toUpperCase():'').find(v=>levels.includes(v as typeof levels[number]))||'A1'
@@ -77,7 +77,7 @@ export async function POST(req:Request){
   if(personal.test(question)||contents.some(c=>personal.test(c.parts[0].text)))return reply('personal_data',400)
   const now=Date.now(),day=new Date(now).toISOString().slice(0,10)
   if(day!==windowDay){windowDay=day;dailyCalls=0}
-  // DE52_PEDAGOGICAL_INTELLIGENCE: configurable, bounded local pilot quota (UTC day, per process).
+  // DE52_PEDAGOGICAL_INTELLIGENCE: configurable, bounded quota (UTC day, per process).
   const configured=Number(process.env.FADWA_CHAT_DAILY_LIMIT||100)
   const dailyLimit=Number.isFinite(configured)?Math.max(20,Math.min(500,Math.floor(configured))):100
   if(inFlight||now-lastCall<750||dailyCalls>=dailyLimit)return reply('pilot_limit',429)
@@ -124,3 +124,5 @@ For grammar-related questions, including follow-up questions about a previous gr
   return reply(code,503)
  }
 }
+
+// DE58_FADWA_STUDENT_ACCESS
