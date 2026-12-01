@@ -1,6 +1,7 @@
 'use client'
 
 import { supabase } from '@/lib/supabase'
+import {notifyCoinPayment,COIN_CHANGE} from '@/lib/de-coin/client'
 import type { SpeakingMode } from './topics'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import {
@@ -19,6 +20,7 @@ type StartOptions = {
   topic: string
   voiceGender: 'male' | 'female'
   mode: SpeakingMode
+  expectedCost: number
 }
 
 // Runs in an AudioWorklet: converts mic samples to 16-bit PCM chunks (2048 samples).
@@ -170,7 +172,7 @@ export function useGeminiLive() {
   )
 
   const start = useCallback(
-    async ({ level, topic, voiceGender,mode }: StartOptions): Promise<boolean> => {
+    async ({ level, topic, voiceGender,mode,expectedCost }: StartOptions): Promise<boolean> => {
       // DE_SPEAKING_START_V54 — keep the user gesture for Safari, request token after mic readiness.
       if(startingRef.current||sessionRef.current)return false
       cleanup()
@@ -206,15 +208,17 @@ export function useGeminiLive() {
         const {data}=await supabase.auth.getSession();check()
         if(!data.session?.access_token)throw new Error(stage)
         stage='TOKEN_REQUEST'
-        const response=await fetch('/api/speaking/token',{method:'POST',headers:{'Content-Type':'application/json',Authorization:`Bearer ${data.session.access_token}`},body:JSON.stringify({level,topic,voiceGender,mode}),signal:AbortSignal.timeout(25000),cache:'no-store'})
+        const response=await fetch('/api/speaking/token',{method:'POST',headers:{'Content-Type':'application/json',Authorization:`Bearer ${data.session.access_token}`},body:JSON.stringify({level,topic,voiceGender,mode,expectedCost}),signal:AbortSignal.timeout(25000),cache:'no-store'})
         check()
         const payload=await response.json().catch(()=>null);check()
         if(!response.ok){
-          stage=response.status===401?'AUTH_SESSION':payload?.error==='missing_gemini_key'?'MISSING_GEMINI_KEY':response.status===429?'GEMINI_QUOTA':payload?.error==='provider_token'?'TOKEN_PROVIDER_'+(Number.isInteger(payload.providerStatus)?payload.providerStatus:0):'TOKEN_HTTP_'+response.status
+          stage=payload?.error==='insufficient_coins'?'COIN_LOW':payload?.error==='price_changed'?'COIN_PRICE':response.status===401?'AUTH_SESSION':payload?.error==='missing_gemini_key'?'MISSING_GEMINI_KEY':response.status===429?'GEMINI_QUOTA':payload?.error==='provider_token'?'TOKEN_PROVIDER_'+(Number.isInteger(payload.providerStatus)?payload.providerStatus:0):'TOKEN_HTTP_'+response.status
           throw new Error(stage)
         }
         const {token,model}=payload||{}
         if(typeof token!=='string'||!token||typeof model!=='string'||!model){stage='INVALID_TOKEN';throw new Error(stage)}
+        if(payload.payment&&typeof payload.payment.charged==='number'&&payload.payment.charged>0)notifyCoinPayment(payload.payment)
+        else window.dispatchEvent(new Event(COIN_CHANGE))
         stage='LIVE_CONNECT'
         const ai=new GoogleGenAI({apiKey:token,httpOptions:{apiVersion:'v1beta'}})
         let ready:(ok:boolean)=>void=()=>{}

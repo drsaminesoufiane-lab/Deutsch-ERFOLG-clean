@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server'
 import { GoogleGenAI, Modality } from '@google/genai'
-import { speakingAuth } from '@/lib/speaking/server-auth'
+import { coinAccount, CoinError } from '@/lib/de-coin/server'
 import { isValidTopic,isValidMode } from '@/lib/speaking/topics'
 import { buildExaminerPrompt } from '@/lib/speaking/prompt'
 
@@ -15,14 +15,14 @@ const MODEL = process.env.GEMINI_LIVE_MODEL?.trim() || 'gemini-3.8-live'
 const VOICES = { male: 'Charon', female: 'Kore' } as const
 
 export async function POST(req: Request) {
-  const auth=await speakingAuth(req)
-  if(auth!==200)return NextResponse.json({error:auth===401?'Unauthorized':'Authentication unavailable'},{status:auth})
+  let account:Awaited<ReturnType<typeof coinAccount>>
+  try{account=await coinAccount(req)}catch(e){return NextResponse.json({error:e instanceof CoinError?e.code:'wallet_unavailable'},{status:e instanceof CoinError?e.status:503})}
   const apiKey = process.env.GEMINI_API_KEY?.trim()
   if (!apiKey) {
     return NextResponse.json({ error: 'missing_gemini_key' }, { status: 503 })
   }
 
-  let body: { level?: unknown; topic?: unknown; voiceGender?: unknown; mode?:unknown }
+  let body: { level?: unknown; topic?: unknown; voiceGender?: unknown; mode?:unknown; expectedCost?:unknown }
   try {
     body = await req.json()
   } catch {
@@ -39,6 +39,16 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Invalid topic' }, { status: 400 })
   }
   const voice = voiceGender === 'female' ? VOICES.female : VOICES.male
+  const expectedCost=body.expectedCost
+  if(typeof expectedCost!=='number'||!Number.isInteger(expectedCost)||expectedCost<0||expectedCost>1000000)return NextResponse.json({error:'price_changed'},{status:409})
+  let reservation:string
+  try{
+    const debit=await account.debit(expectedCost)
+    if(!debit?.allowed)return NextResponse.json({error:debit?.priceChanged?'price_changed':'insufficient_coins'},{status:409,headers:{'Cache-Control':'no-store'}})
+    if(typeof debit.reservation!=='string')throw new CoinError(503,'wallet_unavailable')
+    reservation=debit.reservation
+  }catch(e){return NextResponse.json({error:e instanceof CoinError?e.code:'wallet_unavailable'},{status:e instanceof CoinError?e.status:503})}
+  let issued=false
 
   try {
     const client = new GoogleGenAI({
@@ -70,9 +80,12 @@ export async function POST(req: Request) {
       },
     })
 
-    if (!token.name) return NextResponse.json({error:'missing_token'},{status:502})
-    return NextResponse.json({ token: token.name, model: MODEL },{headers:{'Cache-Control':'no-store'}})
+    if (!token.name) throw Error('missing_token')
+    const wallet=await account.finalize(reservation,true)
+    issued=true
+    return NextResponse.json({token:token.name,model:MODEL,payment:{charged:wallet.charged,balance:wallet.balance}},{headers:{'Cache-Control':'no-store'}})
   } catch (error) {
+    if(!issued){try{await account.finalize(reservation,false)}catch{console.warn('[DE Coin] reservation recovery pending')}}
     const status = Number((error as {status?:unknown})?.status)
     const code = [400,401,403,404,429,500,503].includes(status) ? status : 0
     console.warn('[speaking/token] provider status:', code || 'unknown', 'model:', MODEL)

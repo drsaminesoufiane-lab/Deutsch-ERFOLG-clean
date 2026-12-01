@@ -6,6 +6,8 @@ import GlobalDictionary from '@/components/student/GlobalDictionary'
 import {CampusStudentTheme} from '@/components/student/CampusBrand'
 import './campus-theme.css'
 
+
+import './campus-theme-v60.css'
 import CampusStudentInvitations from '@/components/student/CampusStudentInvitations'
 import TrialWelcome from '@/components/student/TrialWelcome'
 

@@ -438,7 +438,7 @@ export default function LesenTeil3({content,number}:{content:Lesen3Content;numbe
       <style jsx global>{`
         .exercise-page {
           min-height: 100vh;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, sans-serif;
         }
@@ -564,7 +564,7 @@ export default function LesenTeil3({content,number}:{content:Lesen3Content;numbe
           gap: 14px;
           flex-wrap: wrap;
           background: white;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 12px;
           padding: 11px 16px;
           margin-bottom: 14px;
@@ -689,7 +689,7 @@ export default function LesenTeil3({content,number}:{content:Lesen3Content;numbe
           overflow-x: hidden;
           padding: 3px 9px 3px 2px;
           scrollbar-width: thin;
-          scrollbar-color: var(--de-school-c-c5ceda,#C5CEDA) #e3ded3;
+          scrollbar-color: var(--de-school-c-c5ceda,#C5CEDA) var(--de-school-c-e3ded3,#e3ded3);
         }
 
         .ads-scroll::-webkit-scrollbar {
@@ -697,7 +697,7 @@ export default function LesenTeil3({content,number}:{content:Lesen3Content;numbe
         }
 
         .ads-scroll::-webkit-scrollbar-track {
-          background: #e3ded3;
+          background: var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 10px;
         }
 
@@ -715,7 +715,7 @@ export default function LesenTeil3({content,number}:{content:Lesen3Content;numbe
 
         .ad-card {
           background: #fff;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 12px;
           padding: 17px 18px;
           margin: 0;
@@ -759,7 +759,7 @@ export default function LesenTeil3({content,number}:{content:Lesen3Content;numbe
 
         .situations-section {
           background: var(--de-school-c-eef1f5,#EEF1F5);
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 13px;
           padding: 13px;
           min-width: 0;
@@ -893,7 +893,7 @@ export default function LesenTeil3({content,number}:{content:Lesen3Content;numbe
           padding: 6px 8px;
           border: 1px solid var(--de-school-c-e0e5ed,#E0E5ED);
           border-radius: 7px;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-53647a,#53647A);
           font-size: 10px;
           cursor: pointer;
@@ -1105,7 +1105,7 @@ export default function LesenTeil3({content,number}:{content:Lesen3Content;numbe
         }
       
         /* Deutsch Erfolg — Premium exams */
-        .exercise-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
+        .exercise-page { background: var(--de-school-c-f7f5f0,#f7f5f0); font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .exercise-page, .exercise-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
         .exercise-page .exercise-hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .exercise-page .exercise-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }

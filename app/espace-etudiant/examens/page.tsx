@@ -417,7 +417,7 @@ export default function ExamensPage() {
 
         .exams-page {
           min-height: 100vh;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, sans-serif;
         }
@@ -432,7 +432,7 @@ export default function ExamensPage() {
           min-height: 82px;
           padding: 12px 42px;
           background: rgba(255,255,255,.96);
-          border-bottom: 1px solid #e3ded3;
+          border-bottom: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           display: flex;
           align-items: center;
           justify-content: space-between;
@@ -669,7 +669,7 @@ export default function ExamensPage() {
 
         .mode-card {
           background: white;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 13px;
           padding: 21px;
           min-height: 225px;
@@ -780,7 +780,7 @@ export default function ExamensPage() {
 
         .level-card {
           background: white;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 15px;
           padding: 23px;
           transition: all .22s ease;
@@ -854,7 +854,7 @@ export default function ExamensPage() {
           display: flex;
           align-items: center;
           justify-content: space-between;
-          border-top: 1px solid #e3ded3;
+          border-top: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           padding-top: 15px;
           margin-top: 12px;
           margin-bottom: 12px;
@@ -892,7 +892,7 @@ export default function ExamensPage() {
           padding: 11px 10px;
           min-width: 0;
           min-height: 66px;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           border: 1px solid var(--de-school-c-f0f2f5,#F0F2F5);
           border-radius: 9px;
           color: var(--de-school-c-192b43,#192b43);
@@ -1009,7 +1009,7 @@ export default function ExamensPage() {
         /* FOOTER */
 
         .exams-footer {
-          border-top: 1px solid #e3ded3;
+          border-top: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           padding: 20px 0;
           margin-top: 40px;
           color: #626a75;
@@ -1252,7 +1252,7 @@ export default function ExamensPage() {
 }
       
         /* Deutsch Erfolg — Premium exams */
-        .exams-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
+        .exams-page { background: var(--de-school-c-f7f5f0,#f7f5f0); font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .exams-page, .exams-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
         .exams-page .exams-hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .exams-page .exams-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }

@@ -272,7 +272,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
 
         .exercise-page {
           min-height: 100vh;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-192b43,#192b43);
           padding: 28px 22px 60px;
           font-family: Arial, Helvetica, sans-serif;
@@ -357,7 +357,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
 
         .instruction {
           background: white;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 12px;
           padding: 17px 20px;
           margin-bottom: 20px;
@@ -375,7 +375,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
 
         .panel {
           background: white;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 15px;
           padding: 22px;
           box-shadow: 0 4px 16px var(--de-school-c-14243e09,rgba(20,36,62,.035));
@@ -479,7 +479,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
           width: 19px;
           height: 19px;
           border-radius: 5px;
-          background: #e3ded3;
+          background: var(--de-school-c-e3ded3,#e3ded3);
           color: var(--de-school-c-607087,#607087);
           font-size: 10px;
           flex-shrink: 0;
@@ -492,7 +492,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
           display: flex;
           justify-content: space-between;
           align-items: center;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           background: var(--de-school-c-fafbfd,#fafbfd);
           color: var(--de-school-c-43536b,#43536b);
           border-radius: 9px;
@@ -506,7 +506,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
         .translation-content {
           margin-top: 18px;
           padding: 20px;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           border-radius: 10px;
           border-left: 3px solid var(--de-school-c-b49760,#b49760);
           white-space: pre-line;
@@ -551,7 +551,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
           gap: 9px;
           min-height: 43px;
           padding: 8px 10px;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 9px;
           background: white;
           color: var(--de-school-c-43536b,#43536b);
@@ -608,7 +608,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
           gap: 10px;
           margin-top: 17px;
           padding-top: 14px;
-          border-top: 1px solid #e3ded3;
+          border-top: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           color: var(--de-school-c-7b8798,#7b8798);
           font-size: 11px;
         }
@@ -625,7 +625,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
 
         .progress-track {
           height: 6px;
-          background: #e3ded3;
+          background: var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 10px;
           overflow: hidden;
         }
@@ -710,7 +710,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
         }
 
         .explanation-card {
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 10px;
           padding: 13px;
           margin-top: 11px;
@@ -751,7 +751,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
         }
 
         .explanation-box {
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           border-left: 3px solid var(--de-school-c-b49760,#b49760);
           padding: 11px 13px;
           border-radius: 5px;
@@ -786,7 +786,7 @@ export default function SprachTeil2({content,number}:{content:Sprach2Content;num
         }
       
         /* Deutsch Erfolg — Premium exams */
-        .exercise-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
+        .exercise-page { background: var(--de-school-c-f7f5f0,#f7f5f0); font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .exercise-page, .exercise-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
         .exercise-page .hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .exercise-page .hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }

@@ -3,6 +3,8 @@
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import { useLanguage } from '@/contexts/LanguageContext'
+import {useCoinWallet} from '@/lib/de-coin/client'
+import {CoinQuote} from '@/components/student/de-coin/WalletUI'
 import {
   Mic,
   Headphones,
@@ -171,6 +173,7 @@ const translations = {
 export default function SpeakingSessionPage() {
   const { language, isRTL } = useLanguage()
   const t = translations[language]
+  const {wallet,failed,refresh}=useCoinWallet()
 
   const [level, setLevel] = useState('')
   const [topic, setTopic] = useState('')
@@ -247,6 +250,7 @@ export default function SpeakingSessionPage() {
   }, [secondsLeft, isRunning])
 
   const startSession = async () => {
+    if(!wallet?.allowed)return
     setSecondsLeft(600)
     setFollowLive(true)
     const ok = await live.start({
@@ -254,8 +258,10 @@ export default function SpeakingSessionPage() {
       topic,
       voiceGender,
       mode,
+      expectedCost:wallet.tier==='admin'?0:wallet.cost,
     })
     if (ok) setIsRunning(true)
+    void refresh()
   }
 
   const formatTime = (seconds: number) => {
@@ -273,7 +279,7 @@ export default function SpeakingSessionPage() {
   const connecting = live.status === 'connecting'
   const cancelLabel = {fr:'Annuler',de:'Abbrechen',en:'Cancel',ar:'إلغاء'}[language]
   const endSession = () => { live.stop(); setIsRunning(false); setSecondsLeft(0) }
-  const diagnosticLabel = live.diagnostic === 'MISSING_GEMINI_KEY' ? {fr:'Clé GEMINI_API_KEY absente sur le serveur.',de:'GEMINI_API_KEY fehlt auf dem Server.',en:'GEMINI_API_KEY is missing on the server.',ar:'مفتاح Gemini غير موجود على الخادم.'}[language] : live.diagnostic === 'AUTH_SESSION' ? {fr:'Reconnectez-vous à votre compte.',de:'Bitte erneut anmelden.',en:'Please sign in again.',ar:'يرجى تسجيل الدخول من جديد.'}[language] : live.diagnostic === 'GEMINI_QUOTA' ? {fr:'Quota Gemini atteint.',de:'Gemini-Kontingent erreicht.',en:'Gemini quota reached.',ar:'تم بلوغ حصة Gemini.'}[language] : t.connectionError
+  const diagnosticLabel = live.diagnostic === 'COIN_LOW' ? {fr:'Solde DE Coin insuffisant.',de:'Nicht genügend DE Coin.',en:'Insufficient DE Coin.',ar:'رصيد DE Coin غير كافٍ.'}[language] : live.diagnostic === 'COIN_PRICE' ? {fr:'Tarif modifié. Vérifiez le nouveau prix.',de:'Preis geändert. Bitte prüfe den neuen Preis.',en:'Price changed. Check the new price.',ar:'تغير السعر. تحقق من السعر الجديد.'}[language] : live.diagnostic === 'MISSING_GEMINI_KEY' ? {fr:'Clé GEMINI_API_KEY absente sur le serveur.',de:'GEMINI_API_KEY fehlt auf dem Server.',en:'GEMINI_API_KEY is missing on the server.',ar:'مفتاح Gemini غير موجود على الخادم.'}[language] : live.diagnostic === 'AUTH_SESSION' ? {fr:'Reconnectez-vous à votre compte.',de:'Bitte erneut anmelden.',en:'Please sign in again.',ar:'يرجى تسجيل الدخول من جديد.'}[language] : live.diagnostic === 'GEMINI_QUOTA' ? {fr:'Quota Gemini atteint.',de:'Gemini-Kontingent erreicht.',en:'Gemini quota reached.',ar:'تم بلوغ حصة Gemini.'}[language] : t.connectionError
   const isValid = loaded && level && topic
 
   if (!loaded) {
@@ -365,6 +371,7 @@ export default function SpeakingSessionPage() {
               {live.diagnostic&&<div role="alert" className="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-2 text-xs text-[#65512d]">{diagnosticLabel}<code dir="ltr" className="mt-1 block break-all">{live.diagnostic}</code></div>}
             </div>
           </div>
+          {!isRunning&&!isFinished&&<div className="px-3 pb-3 sm:px-5"><CoinQuote wallet={wallet} failed={failed} refresh={refresh} confirm/></div>}
           <footer className="flex flex-wrap items-center justify-between gap-3 border-t border-[#E1DCD0] bg-white px-3 py-3 sm:px-5">
             <div className="flex min-w-0 flex-1 items-center gap-2 text-xs leading-relaxed text-[#596577]"><Radio size={18} className="shrink-0 text-[#927744]"/>{helpLabels[2]}</div>
             <div className="grid w-full grid-cols-2 gap-2 sm:flex sm:w-auto sm:flex-wrap sm:items-center">
@@ -372,7 +379,7 @@ export default function SpeakingSessionPage() {
                 <button type="button" onClick={()=>live.sendText('Ich brauche Hilfe. Gib mir einen passenden Satzanfang für den aktuellen Schritt.')} disabled={!connected} className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#D6B56D] bg-[#FCFAF5] px-4 py-2 text-sm font-semibold text-[#755A2D] disabled:opacity-50"><Sparkles size={18}/>{helpLabels[0]}</button>
                 <button type="button" onClick={endSession} className="flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#B91C1C] px-4 py-2 text-sm font-bold text-white hover:bg-red-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-700"><PhoneOff size={18}/>{t.end}</button>
               </>:isFinished?<Link href="/espace-etudiant/speaking-training" className="col-span-full rounded-xl bg-[#172B4D] px-5 py-3 text-center text-sm font-semibold text-white">{t.back}</Link>:<>
-                <button type="button" onClick={startSession} disabled={connecting} className={`${connecting?'':'col-span-full'} flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#172B4D] px-5 py-2 text-sm font-semibold text-white disabled:opacity-50`}><Mic size={18}/>{connecting?t.connecting:t.start}</button>
+                <button type="button" onClick={startSession} disabled={connecting||!wallet?.allowed} className={`${connecting?'':'col-span-full'} flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#172B4D] px-5 py-2 text-sm font-semibold text-white disabled:opacity-50`}><Mic size={18}/>{connecting?t.connecting:t.start}</button>
                 {connecting&&<button type="button" onClick={()=>live.stop()} className="min-h-12 rounded-xl border border-red-200 px-4 py-2 text-sm font-semibold text-red-700">{cancelLabel}</button>}
               </>}
             </div>

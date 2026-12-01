@@ -187,7 +187,7 @@ export default function WoerterbuchB1Page() {
         /* DE-WOERTERBUCH-PREMIUM-V2 */
         .de-wb {
           --wb-navy:var(--de-school-c-192b43,#192b43); --wb-gold:var(--de-school-c-b49760,#b49760); --wb-ink-gold:var(--de-school-c-806337,#806337);
-          --wb-paper:#f7f5f0; --wb-line:#e3ded3; --wb-muted:#626a75;
+          --wb-paper:var(--de-school-c-f7f5f0,#f7f5f0); --wb-line:var(--de-school-c-e3ded3,#e3ded3); --wb-muted:#626a75;
           background:var(--wb-paper); color:var(--wb-navy);
           font-family:'Plus Jakarta Sans',Arial,sans-serif;
         }
@@ -228,12 +228,12 @@ export default function WoerterbuchB1Page() {
         .de-wb .wb-dialog {border-radius:12px;box-shadow:0 14px 50px var(--de-school-c-101d322e,rgba(16,29,50,.18));overflow-wrap:anywhere;}
         .de-wb .wb-dialog-header {background:var(--wb-navy);border-bottom:2px solid var(--wb-gold);}
         .de-wb .wb-dialog .wb-detail-section {border-color:var(--wb-line);border-radius:8px;}
-        .de-wb .wb-dialog .wb-soft,.de-wb .wb-example {background:#f7f5f0;border-radius:8px;}
+        .de-wb .wb-dialog .wb-soft,.de-wb .wb-example {background:var(--de-school-c-f7f5f0,#f7f5f0);border-radius:8px;}
         .de-wb .wb-dialog [lang="ar"] {font-family:'Tajawal',Arial,sans-serif;text-align:right;}
         .de-wb .wb-dialog [lang="fr"],.de-wb .wb-dialog [lang="en"],.de-wb .wb-dialog [lang="de"] {text-align:left;}
         .de-wb .wb-dialog .divide-y > * + * {border-color:var(--wb-line);}
         .de-wb .wb-dialog .text-slate-400,.de-wb .wb-dialog .text-slate-500 {color:var(--wb-muted);}
-        .de-wb .wb-note {background:#f7f5f0;border-color:var(--wb-line);border-radius:8px;}
+        .de-wb .wb-note {background:var(--de-school-c-f7f5f0,#f7f5f0);border-color:var(--wb-line);border-radius:8px;}
         .de-wb .wb-accent {color:var(--wb-ink-gold);}
         .de-wb .wb-body {color:var(--wb-navy);}
         @media(max-width:767px) {

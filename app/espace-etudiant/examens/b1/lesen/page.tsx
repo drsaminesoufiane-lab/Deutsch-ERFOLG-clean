@@ -219,7 +219,7 @@ export default function LesenB1Page() {
       <style jsx global>{`
         .lesen-page {
           min-height: 100vh;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, sans-serif;
         }
@@ -421,7 +421,7 @@ export default function LesenB1Page() {
           gap: 14px;
           min-height: 105px;
           padding: 18px;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 13px;
           background: white;
           color: var(--de-school-c-192b43,#192b43);
@@ -496,7 +496,7 @@ export default function LesenB1Page() {
 
         .lesen-exercises {
           background: white;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 13px;
           padding: 23px;
           margin-bottom: 22px;
@@ -509,7 +509,7 @@ export default function LesenB1Page() {
         }
 
         .lesen-exercise-card {
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 12px;
           padding: 17px;
           display: grid;
@@ -530,7 +530,7 @@ export default function LesenB1Page() {
         }
 
         .lesen-exercise-card.locked {
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           border-color: var(--de-school-c-e5e8ed,#e5e8ed);
           opacity: 0.9;
         }
@@ -721,7 +721,7 @@ export default function LesenB1Page() {
         }
       
         /* Deutsch Erfolg — Premium exams */
-        .lesen-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
+        .lesen-page { background: var(--de-school-c-f7f5f0,#f7f5f0); font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .lesen-page, .lesen-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
         .lesen-page .lesen-hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .lesen-page .lesen-hero-main h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }

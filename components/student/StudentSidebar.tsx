@@ -17,6 +17,7 @@ import { useGrammarModuleTitle } from '@/components/student/GrammarModuleTitle'
 import { useState } from 'react'
 import Link from 'next/link'
 import StudentXP from '@/components/student/StudentXP'
+import {SidebarCoin} from '@/components/student/de-coin/WalletUI'
 import { usePathname, useRouter } from 'next/navigation'
 import { LayoutDashboard, ClipboardList, Trophy, FileText, Settings, LogOut, GraduationCap, Menu, X, BookOpen, ShieldCheck } from 'lucide-react'
 import { House } from 'lucide-react'
@@ -144,7 +145,7 @@ const administrationLabel = {
             <X size={21} />
           </button></div>
 
-        <StudentXP />
+        <div className="decoin-sidebar-group"><StudentXP /><SidebarCoin /></div>
 
         <div className="sidebar-label">
           {t.sidebar.mainMenu}
@@ -273,10 +274,10 @@ const administrationLabel = {
         .student-sidebar .student-menu-item.active { background: #ffffff0d; color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); border-inline-start-color: var(--de-gold, var(--de-school-c-b49760,#b49760)); font-weight: 650; }
         .student-sidebar .student-menu-item.active > svg { color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); }
         /* DE56_SPEAKING_FEATURE — first navigation entry */
-        .student-sidebar .student-menu-item.de56-speaking-feature { color:#F0D79D; background:rgba(214,181,109,.10); border:1px solid rgba(214,181,109,.56); border-inline-start:3px solid #D6B56D; border-radius:9px; padding:8px 10px; min-height:46px; margin-bottom:4px; font-size:14px; font-weight:700; }
+        .student-sidebar .student-menu-item.de56-speaking-feature { color:#F0D79D; background:var(--de-school-c-d6b56d1a,rgba(214,181,109,.10)); border:1px solid var(--de-school-c-d6b56d8f,rgba(214,181,109,.56)); border-inline-start:3px solid var(--de-school-c-d6b56d,#D6B56D); border-radius:9px; padding:8px 10px; min-height:46px; margin-bottom:4px; font-size:14px; font-weight:700; }
         .student-sidebar .student-menu-item.de56-speaking-feature > svg { color:#F0D79D; width:20px; height:20px; }
-        .student-sidebar .student-menu-item.de56-speaking-feature:hover, .student-sidebar .student-menu-item.de56-speaking-feature.active { color:#FFE9B7; background:rgba(214,181,109,.19); border-color:#D6B56D; }
-        .student-sidebar .de56-feature-label { display:block; font-size:9px; line-height:1.25; font-weight:600; color:#E8CD92; letter-spacing:.25px; }
+        .student-sidebar .student-menu-item.de56-speaking-feature:hover, .student-sidebar .student-menu-item.de56-speaking-feature.active { color:#FFE9B7; background:var(--de-school-c-d6b56d30,rgba(214,181,109,.19)); border-color:var(--de-school-c-d6b56d,#D6B56D); }
+        .student-sidebar .de56-feature-label { display:block; font-size:9px; line-height:1.25; font-weight:600; color:var(--de-school-c-e8cd92,#E8CD92); letter-spacing:.25px; }
         .student-sidebar .menu-active-dot { width: 5px; height: 5px; flex-shrink: 0; border-radius: 50%; background: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); margin-inline-start: auto; }
         .student-sidebar .sidebar-bottom { margin-top: auto; padding-top: 25px; flex-shrink: 0; }
         .student-sidebar .student-switch-admin {

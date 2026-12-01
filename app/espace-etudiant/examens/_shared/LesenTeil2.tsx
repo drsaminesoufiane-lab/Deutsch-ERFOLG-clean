@@ -430,7 +430,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
         .exercise-page {
           min-height: 100vh;
           padding: 0 32px 40px;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, Helvetica, sans-serif;
         }
@@ -646,7 +646,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
           padding: 13px 14px;
           border: 1px solid #EEE6D7;
           border-radius: 9px;
-          background: #FCFAF5;
+          background: var(--de-school-c-fcfaf5,#FCFAF5);
           color: #80663C;
         }
 
@@ -663,7 +663,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
 
         .paragraphs-document {
           padding: 22px 24px;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 12px;
           background: #FFFFFF;
           box-shadow: 0 3px 14px var(--de-school-c-172b4d09,rgba(23, 43, 77, .035));
@@ -747,7 +747,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
           align-items: center;
           gap: 6px;
           padding: 8px 11px;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 20px;
           background: #FFFFFF;
           color: var(--de-school-c-66758b,#66758B);
@@ -781,7 +781,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
           align-items: center;
           gap: 6px;
           padding: 8px 11px;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 20px;
           background: #FFFFFF;
           color: var(--de-school-c-66758b,#66758B);
@@ -818,7 +818,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
           justify-content: center;
           gap: 6px;
           padding: 8px 11px;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 20px;
           background: #FFFFFF;
           color: var(--de-school-c-66758b,#66758B);
@@ -847,7 +847,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
           position: relative;
           margin-top: 13px;
           padding: 17px 18px;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-left: 4px solid #B99758;
           border-radius: 10px;
           background: linear-gradient(135deg, var(--de-school-c-f8fafd,#F8FAFD) 0%, var(--de-school-c-f1f4f9,#F1F4F9) 100%);
@@ -882,7 +882,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
         }
 
         .translation-box.arabic {
-          border-left: 1px solid #e3ded3;
+          border-left: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-right: 4px solid #B99758;
         }
 
@@ -916,7 +916,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
           padding: 10px 12px;
           border: 1px solid #E9DFC9;
           border-radius: 7px;
-          background: #FCFAF5;
+          background: var(--de-school-c-fcfaf5,#FCFAF5);
           color: #88672F;
           cursor: pointer;
           font-size: 11px;
@@ -948,7 +948,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
           padding: 14px;
           border: 1px solid #E9DFC9;
           border-radius: 9px;
-          background: #FCFAF5;
+          background: var(--de-school-c-fcfaf5,#FCFAF5);
           color: #5F513A;
         }
 
@@ -1078,7 +1078,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
 
         .option-button:not(:disabled):hover {
           border-color: #C7B17F;
-          background: #FCFAF5;
+          background: var(--de-school-c-fcfaf5,#FCFAF5);
         }
 
         .option-button:disabled {
@@ -1110,14 +1110,14 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
           margin-top: 5px;
           padding: 6px 9px;
           border-radius: 6px;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-66758b,#66758B);
           font-size: 11px;
           line-height: 1.8;
         }
 
         .option-translation.arabic-text {
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-52627a,#52627A);
         }
 
@@ -1237,7 +1237,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
 
         .reset-button:hover {
           border-color: #CBB98F;
-          background: #FCFAF5;
+          background: var(--de-school-c-fcfaf5,#FCFAF5);
           color: #80602D;
         }
 
@@ -1422,7 +1422,7 @@ export default function LesenTeil2({content,number}:{content:Lesen2Content;numbe
         }
       
         /* Deutsch Erfolg — Premium exams */
-        .exercise-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
+        .exercise-page { background: var(--de-school-c-f7f5f0,#f7f5f0); font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .exercise-page, .exercise-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
         .exercise-page .hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .exercise-page .hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }

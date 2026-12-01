@@ -3,6 +3,8 @@
 import { useState, useTransition } from 'react'
 import { useRouter } from 'next/navigation'
 import { useLanguage } from '@/contexts/LanguageContext'
+import {useCoinWallet} from '@/lib/de-coin/client'
+import {CoinQuote} from '@/components/student/de-coin/WalletUI'
 import { topics, modes, modeIds, type SpeakingMode } from '@/lib/speaking/topics'
 import {
   Mic,
@@ -108,6 +110,7 @@ const translations = {
 export default function SpeakingTrainingPage() {
   const { language, isRTL } = useLanguage()
   const t = translations[language]
+  const {wallet,failed,refresh}=useCoinWallet()
   const router = useRouter()
   const [navigating, startNavigation] = useTransition()
 
@@ -121,7 +124,7 @@ export default function SpeakingTrainingPage() {
   const opening = {fr:'Ouverture de la salle…',de:'Sprechraum wird geöffnet…',en:'Opening speaking room…',ar:'جارٍ فتح قاعة المحادثة…'}[language]
   const selectionHint = {fr:'Sélectionnez un sujet',de:'Wähle ein Thema',en:'Choose a topic',ar:'اختر موضوعاً'}[language]
   function enterRoom() {
-    if (!selectedTopic || navigating) return
+    if (!selectedTopic || navigating || !wallet?.allowed) return
     const params = new URLSearchParams({level,topic:selectedTopic.de,mode})
     startNavigation(() => router.push(`/espace-etudiant/speaking-training/session?${params.toString()}`))
   }
@@ -147,6 +150,7 @@ export default function SpeakingTrainingPage() {
             <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-2.5 py-1.5"><Headphones size={13}/>{t.examiner}</span>
           </div>
         </header>
+        <CoinQuote wallet={wallet} failed={failed} refresh={refresh}/>
         <div className="grid min-w-0 items-start gap-3 lg:grid-cols-[minmax(235px,0.83fr)_minmax(0,1.5fr)]">
           <section className="min-w-0 rounded-xl border border-[#E3DED3] bg-white p-3 sm:p-4">
             <h2 className="mb-2 text-sm font-semibold">{t.chooseLevel}</h2>
@@ -183,7 +187,7 @@ export default function SpeakingTrainingPage() {
             </div>
             <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-lg bg-[#F8F6F0] p-2.5">
               <div className="min-w-0 flex-1"><span className="block text-[10px] font-semibold text-[#806337]">{level} · {modes[mode].de}</span><strong className="block break-words text-xs">{selectedTopic?selectedTopic[language]:selectionHint}</strong></div>
-              <button type="button" disabled={!selectedTopic||navigating} aria-busy={navigating} onClick={enterRoom} className="shrink-0 rounded-lg bg-[#172B4D] px-3 py-2.5 text-xs font-semibold text-white transition hover:bg-[#263F60] disabled:cursor-not-allowed disabled:opacity-40 sm:text-sm">{navigating?opening:t.continue}</button>
+              <button type="button" disabled={!selectedTopic||navigating||!wallet?.allowed} aria-busy={navigating} onClick={enterRoom} className="shrink-0 rounded-lg bg-[#172B4D] px-3 py-2.5 text-xs font-semibold text-white transition hover:bg-[#263F60] disabled:cursor-not-allowed disabled:opacity-40 sm:text-sm">{navigating?opening:t.continue}</button>
             </div>
             <p className="mt-2 text-[10px] leading-snug text-[#626A75]">{t.footer}</p>
           </section>

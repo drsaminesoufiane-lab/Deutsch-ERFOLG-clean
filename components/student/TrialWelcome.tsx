@@ -98,7 +98,7 @@ export default function TrialWelcome() {
         .de-trial-body li { display:flex; align-items:center; gap:9px; font-size:14px; }
         .de-trial-body li svg { color:#987640; flex-shrink:0; }
         .de-trial-expiry { margin:0; font-size:13px; text-align:center; }
-        .de-trial-free { background:#f7f5f0; border-radius:8px; padding:10px; text-align:center; font-weight:600; font-size:12px; margin:0; }
+        .de-trial-free { background:var(--de-school-c-f7f5f0,#f7f5f0); border-radius:8px; padding:10px; text-align:center; font-weight:600; font-size:12px; margin:0; }
         .de-trial-body button { display:flex; justify-content:center; align-items:center; gap:8px; width:100%; background:var(--de-school-c-192b43,#192b43); color:white; border:0; border-radius:9px; padding:13px; font-weight:700; cursor:pointer; }
         .de-trial-body button:focus-visible { outline:3px solid var(--de-school-c-d6b56d,#d6b56d); outline-offset:3px; }
         .de-trial-welcome[dir=rtl] button svg { transform:rotate(180deg); }

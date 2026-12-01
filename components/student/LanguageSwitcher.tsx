@@ -51,7 +51,7 @@ export default function LanguageSwitcher({ routeLanguage }: { routeLanguage?: 'd
         <span className="language-switcher-flag" aria-hidden="true">{selected.flag}</span>
         <span>{selected.code.toUpperCase()}</span>
       </button>
-      {syncError && <span role="status" style={{position:'absolute',insetInlineEnd:0,bottom:'100%',width:180,padding:8,background:'#fff',color:'#172b4d',border:'1px solid #d6b56d',borderRadius:6,fontSize:12}}>{({fr:'Langue locale enregistrée. Synchronisation indisponible.',de:'Lokal gespeichert. Synchronisierung nicht verfügbar.',en:'Saved locally. Sync unavailable.',ar:'تم الحفظ محليًا. المزامنة غير متاحة.'})[language]}</span>}
+      {syncError && <span role="status" style={{position:'absolute',insetInlineEnd:0,bottom:'100%',width:180,padding:8,background:'#fff',color:"var(--de-school-c-172b4d,#172b4d)",border:"1px solid var(--de-school-c-d6b56d,#d6b56d)",borderRadius:6,fontSize:12}}>{({fr:'Langue locale enregistrée. Synchronisation indisponible.',de:'Lokal gespeichert. Synchronisierung nicht verfügbar.',en:'Saved locally. Sync unavailable.',ar:'تم الحفظ محليًا. المزامنة غير متاحة.'})[language]}</span>}
       {open && <div id={menuId} className="language-switcher-menu" role="group" aria-label={labels[selected.code]}>
         {languages.map(item => (
           <button key={item.code} type="button" dir="ltr" lang={item.code}

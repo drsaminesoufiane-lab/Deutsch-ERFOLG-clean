@@ -1,4 +1,5 @@
 'use client'
+import '@/components/student/de-coin/coin.css'
 import SectionBrand from '@/components/SectionBrand'
 import AdminStudentGate from '@/components/admin/AdminStudentGate'
 import AdminLoader from './AdminLoader'
@@ -129,7 +130,7 @@ export default function AdministrationLayout({ children }: { children: ReactNode
   const denied=!allowedPath(access,path)
   const groups=[
     {label:t('VUE D’ENSEMBLE','ÜBERSICHT','نظرة عامة'),urls:['/administration','/administration/statistiques','/administration/grundlagen']},
-    {label:t('GESTION & PÉDAGOGIE','VERWALTUNG & LERNEN','الإدارة والتعلم'),urls:['/administration/etudiants','/administration/resultats','/administration/taches','/administration/paiements']},
+    {label:t('GESTION & PÉDAGOGIE','VERWALTUNG & LERNEN','الإدارة والتعلم'),urls:['/administration/etudiants','/administration/resultats','/administration/taches','/administration/paiements','/administration/de-coin']},
     {label:t('SYSTÈME & SÉCURITÉ','SYSTEM & SICHERHEIT','النظام والأمان'),urls:['/administration/administrateurs','/administration/journal','/administration/parametres']},
   ]
   const current=visible.find(l=>l.url!='/administration'&&(path===l.url||path.startsWith(l.url+'/')))||visible.find(l=>l.url==='/administration')

@@ -582,14 +582,14 @@ export default function ChapitreGrammairePage() {
         }
 
         .premium-prose :global(tr:nth-child(even)) {
-          background: #f8f7f3;
+          background: var(--de-school-c-f8f7f3,#f8f7f3);
         }
 
         .lesson-extra {
           padding: 17px;
           border: 1px solid #e9e6df;
           border-radius: 8px;
-          background: #f8f7f3;
+          background: var(--de-school-c-f8f7f3,#f8f7f3);
         }
 
         .lesson-extra h4 {
@@ -729,7 +729,7 @@ export default function ChapitreGrammairePage() {
           height: 36px;
           border: 1px solid #e8e1d3;
           border-radius: 50%;
-          background: #f8f6f0;
+          background: var(--de-school-c-f8f6f0,#f8f6f0);
           color: #9b8050;
         }
 
@@ -816,7 +816,7 @@ export default function ChapitreGrammairePage() {
           gap: 8px;
           padding: 12px;
           border-radius: 7px;
-          background: #f8f7f3;
+          background: var(--de-school-c-f8f7f3,#f8f7f3);
           color: #85847e;
           font-size: 12px;
         }
@@ -1677,7 +1677,7 @@ export default function ChapitreGrammairePage() {
         @media(max-width: 480px) { .grammar-question-grid > article { padding:14px; } .grammar-pager-nav .premium-button { padding:10px; } }
       
 /* Deutsch-Erfolg Studio — scoped visual layer */
-.premium-page { background:#f5f3ee; }
+.premium-page { background:var(--de-school-c-f5f3ee,#f5f3ee); }
 .premium-page .chapter-header { background:linear-gradient(115deg,var(--de-school-c-192b43,#192b43),var(--de-school-c-263d57,#263d57)); padding:30px 36px; isolation:isolate; }
 .studio-brand { display:block; color:#d8be87; font-size:10px; font-weight:750; letter-spacing:.18em; }
 .studio-chapter-number { position:absolute; inset-inline-end:30px; bottom:-35px; font: 180px Georgia,serif; color:#ffffff0c; z-index:-1; }
@@ -1731,7 +1731,7 @@ export default function ChapitreGrammairePage() {
 .performance-track { height:6px; background:var(--de-school-c-405068,#405068); border-radius:8px; overflow:hidden; }
 .performance-track i { display:block; height:100%; background:#d8be87; }
 .performance-stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:12px 0; }
-.performance-stats > div { padding:10px; background:#f5f3ee; border-radius:8px; display:grid; gap:5px; }
+.performance-stats > div { padding:10px; background:var(--de-school-c-f5f3ee,#f5f3ee); border-radius:8px; display:grid; gap:5px; }
 .performance-stats small { font-size:11px; color:#666; overflow-wrap:anywhere; }
 .performance-stats strong { font-size:21px; color:var(--de-school-c-192b43,#192b43); }
 .performance-panel h3 { font-size:13px; font-weight:700; margin:14px 0 8px; color:var(--de-school-c-263348,#263348); }

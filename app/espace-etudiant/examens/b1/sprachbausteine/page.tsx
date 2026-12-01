@@ -266,7 +266,7 @@ export default function SprachbausteineB1Page() {
 
         .sprach-page {
           min-height: 100vh;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, sans-serif;
         }
@@ -476,7 +476,7 @@ export default function SprachbausteineB1Page() {
           gap: 14px;
           min-height: 112px;
           padding: 20px;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 14px;
           background: #FFFFFF;
           color: var(--de-school-c-192b43,#192b43);
@@ -561,7 +561,7 @@ export default function SprachbausteineB1Page() {
 
         .sprach-exercises {
           background: white;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 13px;
           padding: 23px;
           margin-bottom: 22px;
@@ -596,7 +596,7 @@ export default function SprachbausteineB1Page() {
         }
 
         .sprach-exercise-card {
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 12px;
           padding: 17px;
           display: grid;
@@ -693,7 +693,7 @@ export default function SprachbausteineB1Page() {
         /* FOOTER */
 
         .sprach-footer {
-          border-top: 1px solid #e3ded3;
+          border-top: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           padding-top: 20px;
           color: #626a75;
           font-size: 11px;
@@ -790,7 +790,7 @@ export default function SprachbausteineB1Page() {
 
       
         /* Deutsch Erfolg — Premium exams */
-        .sprach-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
+        .sprach-page { background: var(--de-school-c-f7f5f0,#f7f5f0); font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .sprach-page, .sprach-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
         .sprach-page .sprach-hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .sprach-page .sprach-hero-main h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }

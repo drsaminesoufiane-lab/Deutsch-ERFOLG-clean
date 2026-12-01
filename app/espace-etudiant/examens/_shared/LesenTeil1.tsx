@@ -522,7 +522,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
       <style jsx global>{`
         .paul-page {
           min-height: 100vh;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-192b43,#192b43);
           font-family: Arial, sans-serif;
         }
@@ -652,7 +652,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
           gap: 16px;
           flex-wrap: wrap;
           background: white;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 12px;
           padding: 14px 18px;
           margin-bottom: 24px;
@@ -709,7 +709,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
 
         .paul-text-card {
           background: white;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 13px;
           padding: 22px;
           margin-bottom: 18px;
@@ -754,7 +754,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
           flex: 1;
           font-size: 13px;
           color: #626a75;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           border: 2px dashed var(--de-school-c-d5dce6,#D5DCE6);
           padding: 12px 16px;
           border-radius: 9px;
@@ -874,7 +874,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
           padding: 9px 12px;
           border: 1px solid var(--de-school-c-e0e5ed,#E0E5ED);
           border-radius: 8px;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           color: var(--de-school-c-53647a,#53647A);
           font-size: 12px;
           cursor: pointer;
@@ -933,7 +933,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
 
         .paul-titles {
           background: white;
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 13px;
           padding: 20px;
           position: sticky;
@@ -961,7 +961,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
         }
 
         .paul-title-item {
-          border: 1px solid #e3ded3;
+          border: 1px solid var(--de-school-c-e3ded3,#e3ded3);
           border-radius: 10px;
           padding: 9px;
           background: #fff;
@@ -1014,7 +1014,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
         .paul-title-option.paul-used {
           opacity: .55;
           cursor: default;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
         }
 
         .paul-title-option:disabled {
@@ -1047,7 +1047,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
         .paul-title-detail {
           margin-top: 7px;
           padding: 12px;
-          background: #f7f5f0;
+          background: var(--de-school-c-f7f5f0,#f7f5f0);
           border-radius: 8px;
           color: var(--de-school-c-45556b,#45556B);
           font-size: 12px;
@@ -1060,7 +1060,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
 
         .paul-title-translation {
           padding-bottom: 10px;
-          border-bottom: 1px solid #e3ded3;
+          border-bottom: 1px solid var(--de-school-c-e3ded3,#e3ded3);
         }
 
         .paul-title-explanation {
@@ -1194,7 +1194,7 @@ export default function LesenTeil1({content,number}:{content:Lesen1Content;numbe
         }
       
         /* Deutsch Erfolg — Premium exams */
-        .paul-page { background: #f7f5f0; font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
+        .paul-page { background: var(--de-school-c-f7f5f0,#f7f5f0); font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
         [dir="rtl"] .paul-page, .paul-page[dir="rtl"] { font-family: 'Tajawal', Arial, sans-serif; }
         .paul-page .paul-hero { background: var(--de-school-c-192b43,#192b43); border: 1px solid var(--de-school-c-314359,#314359); border-radius: 12px; box-shadow: none; text-align: start; }
         .paul-page .paul-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.025em; line-height: 1.24; overflow-wrap: anywhere; }

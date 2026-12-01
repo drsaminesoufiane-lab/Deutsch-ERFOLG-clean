@@ -31,7 +31,7 @@ export default function DeutschErfolgLoader({ kind = 'page', inline = false }: {
         <p className="de-bl-message">{t[kind]}</p>
       </div>
       <style jsx global>{`
-        .de-branded-loading{box-sizing:border-box;display:grid;place-items:center;min-height:65vh;min-height:65svh;padding:32px 18px;background:#f7f5f0;color:var(--de-school-c-192b43,#192b43);text-align:center}
+        .de-branded-loading{box-sizing:border-box;display:grid;place-items:center;min-height:65vh;min-height:65svh;padding:32px 18px;background:var(--de-school-c-f7f5f0,#f7f5f0);color:var(--de-school-c-192b43,#192b43);text-align:center}
         .de-branded-loading.de-bl-inline{min-height:260px;border:1px solid #e4ded1;border-radius:12px;background:#fcfbf8;padding:24px 12px}
         .de-branded-loading .de-bl-card{display:flex;flex-direction:column;align-items:center;gap:11px;width:min(100%,380px);padding:28px 12px;box-sizing:border-box}
         .de-branded-loading .de-bl-emblem{position:relative;width:80px;height:80px;display:grid;place-items:center;margin-bottom:7px}
