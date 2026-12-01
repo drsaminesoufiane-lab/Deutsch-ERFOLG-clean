@@ -1,4 +1,6 @@
 'use client'
+import {FadwaFloating} from '@/components/student/fadwa/Fadwa'
+import {speakFadwa} from '@/lib/fadwa/voice'
 import {useEffect,useMemo,useRef,useState} from 'react'
 import {createPortal} from 'react-dom'
 import {usePathname} from 'next/navigation'
@@ -59,11 +61,14 @@ function wordAt(x:number,y:number,target:EventTarget|null):Hit|null{
  }
  return null
 }
-function say(s:string){if(typeof window.speechSynthesis==='undefined')return; const u=new SpeechSynthesisUtterance(s);u.lang='de-DE';window.speechSynthesis.speak(u)}
+function say(s:string){speakFadwa(s,{rate:.85})}
 export default function GlobalDictionary(){
  const {language}=useLanguage() as {language?:DictLanguage}; const lang:DictLanguage=language&&language in labels?language:'de';const t=labels[lang];const d=detailLabels[lang]
  const path=usePathname()||''
  const paused=/\/espace-etudiant\/(examens(?:\/|$)|speaking-training\/session(?:\/|$)|apprentissage\/grundlagen\/coach(?:\/|$))/.test(path)
+ const [toolsOpen,setToolsOpen]=useState(false)
+ useEffect(()=>{setToolsOpen(false)},[path])
+ useEffect(()=>{if(!toolsOpen)return;const outside=(e:PointerEvent)=>{if(e.target instanceof Element&&!e.target.closest('.de48-tools'))setToolsOpen(false)};const key=(e:KeyboardEvent)=>{if(e.key==='Escape')setToolsOpen(false)};document.addEventListener('pointerdown',outside);document.addEventListener('keydown',key);return()=>{document.removeEventListener('pointerdown',outside);document.removeEventListener('keydown',key)}},[toolsOpen])
  const [mounted,setMounted]=useState(false),[opened,setOpened]=useState(false),[hover,setHover]=useState(true),[query,setQuery]=useState(''),[index,setIndex]=useState<ReturnType<typeof buildIndex>|null>(null),[failed,setFailed]=useState(false),[tip,setTip]=useState<Tip|null>(null)
  const [selected,setSelected]=useState<Word|null>(null)
  const resultsRef=useRef<HTMLDivElement>(null)
@@ -162,7 +167,7 @@ export default function GlobalDictionary(){
     <button type="button" className={styles.guideClose} title={t.close} aria-label={t.close} onClick={()=>setGuide(false)}><X size={14}/></button>
   </aside>}
   {tip&&tip.lang===lang&&!opened&&<span aria-hidden="true" className={styles.wordMarker} style={{left:tip.rect.left,top:tip.rect.bottom-1,width:tip.rect.width}}/>}
-  <button type="button" ref={button} className={styles.launch} aria-label={t.title} title={t.title} aria-expanded={opened} onClick={open}><DictionaryMark/></button>
+  <div className="de48-tools" onPointerEnter={e=>{if(e.pointerType==='mouse')setToolsOpen(true)}} onPointerLeave={e=>{if(e.pointerType==='mouse')setToolsOpen(false)}} onBlur={e=>{if(e.relatedTarget instanceof Node&&!e.currentTarget.contains(e.relatedTarget))setToolsOpen(false)}}><button type="button" ref={button} className={styles.launch+" de51-help-launch"} aria-label={({fr:"Aide",de:"Hilfe",en:"Help",ar:"مساعدة"})[lang]} title={({fr:"Aide",de:"Hilfe",en:"Help",ar:"مساعدة"})[lang]} aria-expanded={toolsOpen} onClick={e=>{if(e.detail!==0&&window.matchMedia('(hover: hover) and (pointer: fine)').matches)setToolsOpen(true);else setToolsOpen(v=>!v)}}><svg className="de51-help-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.5"/><path d="M9.6 9.1a2.5 2.5 0 0 1 5 .1c0 1.7-2.6 2.1-2.6 3.7" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"/><circle cx="12" cy="16" r=".95" fill="currentColor"/></svg><span>{({fr:"Aide",de:"Hilfe",en:"Help",ar:"مساعدة"})[lang]}</span></button><div className="de48-tool-list" hidden={!toolsOpen}><FadwaFloating preview={toolsOpen} onSelect={()=>{setOpened(false);setTip(null);setToolsOpen(false)}}/><button type="button" className="de48-tool-option" onClick={()=>{window.dispatchEvent(new Event('de48-open-dictionary'));setToolsOpen(false);open()}}><span className="de50-dictionary-mark" aria-hidden="true"><DictionaryMark/></span><span>Wörterbuch</span></button></div></div>
   {opened&&<section role="dialog" aria-label={t.title} className={styles.panel}>
     <header className={styles.header}><DictionaryMark/><strong>{t.title}</strong><span className={styles.badge}>{lang.toUpperCase()}</span><button type="button" className={styles.icon} title={t.close} aria-label={t.close} onClick={()=>{setOpened(false);button.current?.focus()}}><X size={20}/></button></header>
     <div className={styles.search}><Search size={19}/><input ref={input} aria-label={t.search} placeholder={t.search} value={query} maxLength={90} onChange={e=>{setSelected(null);setQuery(e.target.value)}}/>{query.length>0&&<button type="button" className={styles.clear} aria-label={d.clear} title={d.clear} onClick={()=>{setQuery('');setSelected(null);input.current?.focus()}}><X size={17}/></button>}</div>
@@ -194,3 +199,9 @@ export default function GlobalDictionary(){
   </section>}
  </div>,document.body)
 }
+
+// DE48_PR_FADWA
+
+// DE50_SHARED_TOOLS_AVATAR
+
+// DE51_HELP_CHAT_PORTRAIT

@@ -1,7 +1,9 @@
 
 'use client'
 
+import {speakFadwa,playFadwaRecording,cancelFadwa} from '@/lib/fadwa/voice'
 import { celebratePerfectScore } from '@/components/student/ExerciseCelebration'
+import { reportLenaExercise } from '@/lib/fadwa/exercise-events'
 
 import { useEffect, useRef, useState } from 'react'
 import { useLanguage } from '@/contexts/LanguageContext'
@@ -18,6 +20,128 @@ import {
   Headphones,
   Lightbulb,
 } from 'lucide-react'
+const fadwaAlphabetClips: Record<string,string> = {
+  "A": "/audio/lena/alphabet/3dfc752f60bfb874e82dd459.wav",
+  "Apfel": "/audio/lena/alphabet/d0171ba2001b81da171c4f02.wav",
+  "B": "/audio/lena/alphabet/bfe1ad453874656de48d6001.wav",
+  "Ball": "/audio/lena/alphabet/e791cd4f7b41860e9bc9440c.wav",
+  "C": "/audio/lena/alphabet/1a251b8c6c703216390f0363.wav",
+  "Computer": "/audio/lena/alphabet/ed91a42e53b8be2be037715e.wav",
+  "D": "/audio/lena/alphabet/9e565780cede80646b7c1a21.wav",
+  "Danke": "/audio/lena/alphabet/5c8c2e52a110ca379860035b.wav",
+  "E": "/audio/lena/alphabet/c98f04928af441f56216d69d.wav",
+  "Elefant": "/audio/lena/alphabet/50c961210161d38cb81fc829.wav",
+  "F": "/audio/lena/alphabet/81efc72d506a6cc754268b0e.wav",
+  "Fisch": "/audio/lena/alphabet/074a1cbb3c2c77cc75ca03ec.wav",
+  "G": "/audio/lena/alphabet/d73cfe6348b54085ea74f44f.wav",
+  "Garten": "/audio/lena/alphabet/415b3ae9c2da9e4a64d2b966.wav",
+  "H": "/audio/lena/alphabet/6b8416fc4df70e9ec88792be.wav",
+  "Haus": "/audio/lena/alphabet/e7723288fad23e0bacd04e88.wav",
+  "I": "/audio/lena/alphabet/d8d2e6110f046d74034a21da.wav",
+  "Igel": "/audio/lena/alphabet/5b3f01927e983ea3681d5c44.wav",
+  "J": "/audio/lena/alphabet/66280a888bd94a2539d1f04a.wav",
+  "Ja": "/audio/lena/alphabet/53a77b5304e11d0f91331ed6.wav",
+  "K": "/audio/lena/alphabet/b495d964f248d86efd1c9467.wav",
+  "Kind": "/audio/lena/alphabet/5e676ff6d061eb1843af2c56.wav",
+  "L": "/audio/lena/alphabet/7f7d8089da07b2e569ada2c0.wav",
+  "Lampe": "/audio/lena/alphabet/791084431850301f6c87085b.wav",
+  "M": "/audio/lena/alphabet/cdc83559c00ef87705f73088.wav",
+  "Mutter": "/audio/lena/alphabet/8fcf2b3954557ffb580c021a.wav",
+  "N": "/audio/lena/alphabet/db55195c1380fc02eae58a96.wav",
+  "Nase": "/audio/lena/alphabet/a85b7fc1f61d339bfaecd00f.wav",
+  "O": "/audio/lena/alphabet/8a37cee11df6456b31a37719.wav",
+  "Oma": "/audio/lena/alphabet/d45d2515123059de7e3ce1c3.wav",
+  "P": "/audio/lena/alphabet/edf32173dc18452a00b912bb.wav",
+  "Papa": "/audio/lena/alphabet/5cf5f848a5f17924cea8206d.wav",
+  "Q": "/audio/lena/alphabet/b7ec0d570541c3318f06e88e.wav",
+  "Quelle": "/audio/lena/alphabet/ba4ed40c8d8373265a1ad22a.wav",
+  "R": "/audio/lena/alphabet/21278efb6a486980b88dd95e.wav",
+  "Rot": "/audio/lena/alphabet/a0f008476396969ce1ab63a0.wav",
+  "S": "/audio/lena/alphabet/ed863cf4264e224a735e7a7c.wav",
+  "Sonne": "/audio/lena/alphabet/d57d840b002e5657fd40d7d8.wav",
+  "T": "/audio/lena/alphabet/678e970fff8b8559abba4ec1.wav",
+  "Tisch": "/audio/lena/alphabet/145125082dea57eb8bc752c0.wav",
+  "U": "/audio/lena/alphabet/edc35bdffd66e80f0906a14c.wav",
+  "Uhr": "/audio/lena/alphabet/1ae89e5c67733944981f3af8.wav",
+  "V": "/audio/lena/alphabet/f77ee72c9c7c354a3653d43b.wav",
+  "Vater": "/audio/lena/alphabet/a6e94e989334e24ccd77fa86.wav",
+  "W": "/audio/lena/alphabet/b1d9426c32df1a57558e72da.wav",
+  "Wasser": "/audio/lena/alphabet/17cfec433d72f2d8d4b539fa.wav",
+  "X": "/audio/lena/alphabet/c8184efdc04dfeab1d3a329c.wav",
+  "Taxi": "/audio/lena/alphabet/74e801bea5516580b58000df.wav",
+  "Y": "/audio/lena/alphabet/a454515bdb6e1e738b3cc464.wav",
+  "Yoga": "/audio/lena/alphabet/be9c91eb4d455d831b3147ff.wav",
+  "Z": "/audio/lena/alphabet/021a45027ca79199e7927a61.wav",
+  "Zeit": "/audio/lena/alphabet/39f5a1e32b91ee9146e3f6ab.wav",
+  "Mädchen": "/audio/lena/alphabet/b4edc4eb95b96575b877be85.wav",
+  "schön": "/audio/lena/alphabet/db408d53602c563fad6021a5.wav",
+  "Tür": "/audio/lena/alphabet/6637d8fd930a7dd3e307d9a2.wav",
+  "Straße": "/audio/lena/alphabet/d3e36ae47923c92d6f6bf9b7.wav"
+};
+
+
+const lena469Clips: Record<string,string> = {
+  "letter-a": "/audio/deutsch-erfolg/beginner/slow/letter-a.mp3",
+  "letter-b": "/audio/deutsch-erfolg/beginner/slow/letter-b.mp3",
+  "letter-c": "/audio/deutsch-erfolg/beginner/slow/letter-c.mp3",
+  "letter-d": "/audio/deutsch-erfolg/beginner/slow/letter-d.mp3",
+  "letter-e": "/audio/deutsch-erfolg/beginner/slow/letter-e.mp3",
+  "letter-f": "/audio/deutsch-erfolg/beginner/slow/letter-f.mp3",
+  "letter-g": "/audio/deutsch-erfolg/beginner/slow/letter-g.mp3",
+  "letter-h": "/audio/deutsch-erfolg/beginner/slow/letter-h.mp3",
+  "letter-i": "/audio/deutsch-erfolg/beginner/slow/letter-i.mp3",
+  "letter-j": "/audio/deutsch-erfolg/beginner/slow/letter-j.mp3",
+  "letter-k": "/audio/deutsch-erfolg/beginner/slow/letter-k.mp3",
+  "letter-l": "/audio/deutsch-erfolg/beginner/slow/letter-l.mp3",
+  "letter-m": "/audio/deutsch-erfolg/beginner/slow/letter-m.mp3",
+  "letter-n": "/audio/deutsch-erfolg/beginner/slow/letter-n.mp3",
+  "letter-o": "/audio/deutsch-erfolg/beginner/slow/letter-o.mp3",
+  "letter-p": "/audio/deutsch-erfolg/beginner/slow/letter-p.mp3",
+  "letter-q": "/audio/deutsch-erfolg/beginner/slow/letter-q.mp3",
+  "letter-r": "/audio/deutsch-erfolg/beginner/slow/letter-r.mp3",
+  "letter-s": "/audio/deutsch-erfolg/beginner/slow/letter-s.mp3",
+  "letter-t": "/audio/deutsch-erfolg/beginner/slow/letter-t.mp3",
+  "letter-u": "/audio/deutsch-erfolg/beginner/slow/letter-u.mp3",
+  "letter-v": "/audio/deutsch-erfolg/beginner/slow/letter-v.mp3",
+  "letter-w": "/audio/deutsch-erfolg/beginner/slow/letter-w.mp3",
+  "letter-x": "/audio/deutsch-erfolg/beginner/slow/letter-x.mp3",
+  "letter-y": "/audio/deutsch-erfolg/beginner/slow/letter-y.mp3",
+  "letter-z": "/audio/deutsch-erfolg/beginner/slow/letter-z.mp3",
+  "Ä": "/audio/deutsch-erfolg/beginner/slow/ae.mp3",
+  "Ö": "/audio/deutsch-erfolg/beginner/slow/oe.mp3",
+  "Ü": "/audio/deutsch-erfolg/beginner/slow/ue.mp3",
+  "SS": "/audio/deutsch-erfolg/beginner/slow/ss.mp3",
+  "word:Apfel": "/audio/lena/alphabet/d0171ba2001b81da171c4f02.wav",
+  "word:Ball": "/audio/lena/alphabet/e791cd4f7b41860e9bc9440c.wav",
+  "word:Computer": "/audio/lena/alphabet/ed91a42e53b8be2be037715e.wav",
+  "word:Danke": "/audio/lena/alphabet/5c8c2e52a110ca379860035b.wav",
+  "word:Elefant": "/audio/lena/alphabet/50c961210161d38cb81fc829.wav",
+  "word:Fisch": "/audio/lena/alphabet/074a1cbb3c2c77cc75ca03ec.wav",
+  "word:Garten": "/audio/lena/alphabet/415b3ae9c2da9e4a64d2b966.wav",
+  "word:Haus": "/audio/lena/alphabet/e7723288fad23e0bacd04e88.wav",
+  "word:Igel": "/audio/lena/alphabet/5b3f01927e983ea3681d5c44.wav",
+  "word:Ja": "/audio/lena/alphabet/53a77b5304e11d0f91331ed6.wav",
+  "word:Kind": "/audio/lena/alphabet/5e676ff6d061eb1843af2c56.wav",
+  "word:Lampe": "/audio/lena/alphabet/791084431850301f6c87085b.wav",
+  "word:Mutter": "/audio/lena/alphabet/8fcf2b3954557ffb580c021a.wav",
+  "word:Nase": "/audio/lena/alphabet/a85b7fc1f61d339bfaecd00f.wav",
+  "word:Oma": "/audio/lena/alphabet/d45d2515123059de7e3ce1c3.wav",
+  "word:Papa": "/audio/lena/alphabet/5cf5f848a5f17924cea8206d.wav",
+  "word:Quelle": "/audio/lena/alphabet/ba4ed40c8d8373265a1ad22a.wav",
+  "word:Rot": "/audio/lena/alphabet/a0f008476396969ce1ab63a0.wav",
+  "word:Sonne": "/audio/lena/alphabet/d57d840b002e5657fd40d7d8.wav",
+  "word:Tisch": "/audio/lena/alphabet/145125082dea57eb8bc752c0.wav",
+  "word:Uhr": "/audio/lena/alphabet/1ae89e5c67733944981f3af8.wav",
+  "word:Vater": "/audio/lena/alphabet/a6e94e989334e24ccd77fa86.wav",
+  "word:Wasser": "/audio/lena/alphabet/17cfec433d72f2d8d4b539fa.wav",
+  "word:Taxi": "/audio/lena/alphabet/74e801bea5516580b58000df.wav",
+  "word:Yoga": "/audio/lena/alphabet/be9c91eb4d455d831b3147ff.wav",
+  "word:Zeit": "/audio/lena/alphabet/39f5a1e32b91ee9146e3f6ab.wav",
+  "word:Mädchen": "/audio/lena/alphabet/b4edc4eb95b96575b877be85.wav",
+  "word:schön": "/audio/lena/alphabet/db408d53602c563fad6021a5.wav",
+  "word:Tür": "/audio/lena/alphabet/6637d8fd930a7dd3e307d9a2.wav",
+  "word:Straße": "/audio/lena/alphabet/d3e36ae47923c92d6f6bf9b7.wav"
+};
 
 type Tab = 'alphabet' | 'syllables' | 'combinations' | 'words' | 'quiz'
 
@@ -315,32 +439,29 @@ export default function AllemandDebutantPage() {
   const direction = language === 'ar' ? 'rtl' : 'ltr'
 
   const soundPlayer = useRef<HTMLAudioElement | null>(null)
-  useEffect(() => () => { soundPlayer.current?.pause(); if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel() }, [])
+  // DE469_ALPHABET_AUDIO
+  const [lena469Error,setLena469Error] = useState(false)
+  const playLena469 = (url: string, label: string) => {
+    setLena469Error(false)
+    const audio = new Audio(url)
+    soundPlayer.current = audio
+    playFadwaRecording(audio,label,()=>{if(soundPlayer.current===audio){setLena469Error(true);console.warn('[Lena alphabet] Lecture impossible :',url)}})
+  }
+  useEffect(() => () => { soundPlayer.current?.pause(); cancelFadwa() }, [])
   const speakSound = (key: string) => {
     const file = /^letter-[a-z]$/.test(key) ? key : deSoundFiles[key]
     if (!file || typeof window === 'undefined') return
-    soundPlayer.current?.pause()
-    if ('speechSynthesis' in window) window.speechSynthesis.cancel()
-    const audio = new Audio(`/audio/deutsch-erfolg/beginner/slow/${file}.mp3`)
-    soundPlayer.current = audio
-    void audio.play().catch(() => { if (soundPlayer.current === audio && !audio.paused) return; if (soundPlayer.current === audio) console.warn(tr.noAudio) })
+    const url = tab === 'alphabet' ? lena469Clips[key] : '/audio/deutsch-erfolg/beginner/slow/' + file + '.mp3'
+    if (!url) { console.warn('[Lena alphabet] Fichier audio absent :',key); setLena469Error(true); return }
+    playLena469(url,key)
   }
   const speak = (text: string) => {
-    soundPlayer.current?.pause()
-    if (typeof window === 'undefined') return
-
-    if (!('speechSynthesis' in window)) {
-      console.warn(tr.noAudio)
-      return
+    if (tab === 'alphabet') {
+      const clip = lena469Clips['word:' + text.trim()]
+      if (!clip) { console.warn('[Lena alphabet] Fichier audio absent :',text); setLena469Error(true); return }
+      playLena469(clip,text); return
     }
-
-    window.speechSynthesis.cancel()
-
-    const utterance = new SpeechSynthesisUtterance(text)
-    utterance.lang = 'de-DE'
-    utterance.rate = 0.78
-
-    window.speechSynthesis.speak(utterance)
+    soundPlayer.current?.pause(); speakFadwa(text,{rate:0.78})
   }
 
   const markCompleted = (index: number) => {
@@ -350,18 +471,27 @@ export default function AllemandDebutantPage() {
   const changeLetter = (index: number) => {
     setSelectedLetter(index)
     markCompleted(index)
+    speakSound('letter-' + alphabet[index].letter.toLowerCase())
   }
 
   const checkAnswer = () => {
     if (answer === null || answered) return
     setAnswered(true)
     // DE_PERFECT_BEGINNER_V1
-    if (answer === quizQuestions[selectedQuiz].answer) {
+    // DE468_ALPHABET_FEEDBACK: use the existing answer key, only after validation.
+    const question = quizQuestions[selectedQuiz]
+    const correct = answer === question.answer
+    const final = selectedQuiz === quizQuestions.length - 1
+    const total = score + (correct ? 1 : 0)
+    if (correct) {
       setScore(prev => prev + 1)
-      if (selectedQuiz === quizQuestions.length - 1) {
-        celebratePerfectScore(score + 1, quizQuestions.length)
-      }
+      if (final) celebratePerfectScore(total, quizQuestions.length)
     }
+    const perfect = final && total === quizQuestions.length
+    const feedback = (perfect ? 'Ausgezeichnet! ' : correct ? 'Sehr gut! ' : 'Nicht ganz richtig. ')
+      + (!correct ? question.explanation.de + ' ' : '')
+      + (final ? 'Du hast ' + total + ' von ' + quizQuestions.length + ' Fragen richtig beantwortet.' : '')
+    reportLenaExercise({id:'alphabet-' + Date.now() + '-' + selectedQuiz, kind:perfect?'result':correct?'correct':'incorrect', feedback:feedback.trim(), validated:true})
   }
 
   const nextQuestion = () => {
@@ -422,6 +552,7 @@ export default function AllemandDebutantPage() {
           <section className="de-alpha-v3">
             <header className="da-heading">
               <h2>{tr.alphabetTitle}</h2>
+              {lena469Error && <p role="status" className="text-sm text-amber-800">{{fr:'Enregistrement indisponible.',de:'Aufnahme nicht verfügbar.',en:'Recording unavailable.',ar:'التسجيل غير متاح.'}[language]}</p>}
               <p>{tr.alphabetIntro}</p>
             </header>
             <div className="da-lesson">

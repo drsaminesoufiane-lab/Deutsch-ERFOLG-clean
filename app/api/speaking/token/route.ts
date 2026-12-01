@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server'
 import { GoogleGenAI, Modality } from '@google/genai'
-import { isValidTopic } from '@/lib/speaking/topics'
+import { speakingAuth } from '@/lib/speaking/server-auth'
+import { isValidTopic,isValidMode } from '@/lib/speaking/topics'
 import { buildExaminerPrompt } from '@/lib/speaking/prompt'
 
 export const runtime = 'nodejs'
@@ -8,22 +9,20 @@ export const dynamic = 'force-dynamic'
 
 // Model names for the Live API change often. Check the current name at
 // https://ai.google.dev/gemini-api/docs/live and override it in .env.local.
-const MODEL = process.env.GEMINI_LIVE_MODEL ?? 'gemini-3.1-flash-live-preview'
+// DE_SPEAKING_START_V54 — current Live ephemeral token API
+const MODEL = process.env.GEMINI_LIVE_MODEL?.trim() || 'gemini-3.8-live'
 
 const VOICES = { male: 'Charon', female: 'Kore' } as const
 
 export async function POST(req: Request) {
-  const apiKey = process.env.GEMINI_API_KEY
+  const auth=await speakingAuth(req)
+  if(auth!==200)return NextResponse.json({error:auth===401?'Unauthorized':'Authentication unavailable'},{status:auth})
+  const apiKey = process.env.GEMINI_API_KEY?.trim()
   if (!apiKey) {
-    return NextResponse.json({ error: 'Server is not configured' }, { status: 500 })
+    return NextResponse.json({ error: 'missing_gemini_key' }, { status: 503 })
   }
 
-  // TODO: protect this route. Only logged-in students should get a token, e.g.
-  // with Supabase: const { data: { user } } = await supabase.auth.getUser()
-  // if (!user) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
-  // Also add a per-user rate limit (each token = one 10-minute paid session).
-
-  let body: { level?: unknown; topic?: unknown; voiceGender?: unknown }
+  let body: { level?: unknown; topic?: unknown; voiceGender?: unknown; mode?:unknown }
   try {
     body = await req.json()
   } catch {
@@ -31,10 +30,12 @@ export async function POST(req: Request) {
   }
 
   const { level, topic, voiceGender } = body
+  const mode=body.mode??'discussion'
+  if(!isValidMode(mode))return NextResponse.json({error:'Invalid mode'},{status:400})
   if (level !== 'B1' && level !== 'B2') {
     return NextResponse.json({ error: 'Invalid level' }, { status: 400 })
   }
-  if (typeof topic !== 'string' || !isValidTopic(level, topic)) {
+  if (typeof topic !== 'string' || !isValidTopic(level, topic, mode)) {
     return NextResponse.json({ error: 'Invalid topic' }, { status: 400 })
   }
   const voice = voiceGender === 'female' ? VOICES.female : VOICES.male
@@ -42,7 +43,7 @@ export async function POST(req: Request) {
   try {
     const client = new GoogleGenAI({
       apiKey,
-      httpOptions: { apiVersion: 'v1alpha' },
+      httpOptions: { apiVersion: 'v1beta' },
     })
 
     const now = Date.now()
@@ -57,7 +58,7 @@ export async function POST(req: Request) {
           model: MODEL,
           config: {
             responseModalities: [Modality.AUDIO],
-            systemInstruction: buildExaminerPrompt({ level, topic }),
+            systemInstruction: buildExaminerPrompt({ level, topic, mode }),
             speechConfig: {
               voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } },
             },
@@ -65,13 +66,16 @@ export async function POST(req: Request) {
             outputAudioTranscription: {},
           },
         },
-        httpOptions: { apiVersion: 'v1alpha' },
+        httpOptions: { apiVersion: 'v1beta' },
       },
     })
 
-    return NextResponse.json({ token: token.name, model: MODEL })
+    if (!token.name) return NextResponse.json({error:'missing_token'},{status:502})
+    return NextResponse.json({ token: token.name, model: MODEL },{headers:{'Cache-Control':'no-store'}})
   } catch (error) {
-    console.error('[speaking/token]', error)
-    return NextResponse.json({ error: 'Could not create session' }, { status: 502 })
+    const status = Number((error as {status?:unknown})?.status)
+    const code = [400,401,403,404,429,500,503].includes(status) ? status : 0
+    console.warn('[speaking/token] provider status:', code || 'unknown', 'model:', MODEL)
+    return NextResponse.json({ error: 'provider_token', providerStatus: code }, { status: code===429?429:502 })
   }
 }

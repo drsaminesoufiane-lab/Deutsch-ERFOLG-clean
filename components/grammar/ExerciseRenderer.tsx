@@ -1,5 +1,6 @@
 'use client'
 
+import {speakFadwa} from '@/lib/fadwa/voice'
 import { celebratePerfectScore } from '@/components/student/ExerciseCelebration'
 
 import { useMemo, useState } from 'react'
@@ -122,16 +123,15 @@ function QuestionContent({
   if (question.type === 'fill_blank') {
     const values = Array.isArray(value) ? value : [value]
     // DE_GRAMMAR_PRESENTATION_V21
-    const hintMatch = question.sentence.match(/\s*(\((?:Artikel|Pronomen|Verb|Kasus|Tempus|Genus|Numerus|Adjektiv|Präposition|Form|Article|Pronom|Verbe|Tense|Case)\s*:[^()]*\))\s*$/iu)
-    const hint = hintMatch && !hintMatch[1].includes('___') ? hintMatch[1] : ''
-    const sentence = hint && hintMatch?.index !== undefined ? question.sentence.slice(0, hintMatch.index) : question.sentence
-    const segments = sentence.split('___')
+    const de49Display = de49Sentence(question.sentence)
+    const segments = de49Display.phrase.split('___')
     return (
       <div className="mt-4 space-y-3">
-        <div className="de21-sentence" lang="de" dir="ltr">
+        {de49Display.directives.map(t=><p key={t} className="de49-directive" dir="auto">{t}</p>)}
+        <div className="de21-sentence de49-sentence" lang="de" dir="ltr">
           {segments.map((segment, index) => (
             <span key={`${question.id}-segment-${index}`} className="contents">
-              <span>{segment.replace(/\s+/g, ' ')}</span>
+              <span>{segment}</span>
               {index < segments.length - 1 && (
                 <input
                   aria-label={`Réponse ${index + 1}`}
@@ -150,7 +150,7 @@ function QuestionContent({
             </span>
           ))}
         </div>
-        {hint && <span className="de21-context" lang="de" dir="ltr">{hint}</span>}
+        {de49Display.hints.map(t=><span key={t} className="de49-hint" dir="auto">{t}</span>)}
       </div>
     )
   }
@@ -282,6 +282,75 @@ function PedagogicalFeedback({ correction, question, answer, language }: {
   )
 }
 
+// DE_GRAMMAR_MOBILE_V47 — presentation only, never grade or mutate question data.
+
+
+
+// DE_GRAMMAR_ALL_QUESTIONS_V49 — presentation only.
+const de49InstructionStart = /^(?:Choisissez|Sélectionnez|Cochez|Complétez|Remplissez|Associez|Reliez|Classez|Remettez|Ordonnez|Indiquez|Écrivez|Ecrivez|Rédigez|Dites|Corrigez|Conjuguez|Transformez|Formez|Wählen\s+Sie|Wähle|Kreuzen\s+Sie|Kreuze|Ergänzen\s+Sie|Ergänze|Ordnen\s+Sie|Ordne|Verbinden\s+Sie|Verbinde|Schreiben\s+Sie|Schreibe|Setzen\s+Sie|Setze|Bilden\s+Sie|Bilde|Entscheiden\s+Sie|Entscheide|Korrigieren\s+Sie|Korrigiere|Choose|Select|Complete|Fill\s+in|Match|Connect|Put\s+the|Reorder|Arrange|Write|Decide|Correct|Conjugate|Tick|اختر|اختَر|أكمل|أكْمِل|حدد|حدّد|رتب|رتّب|صل|اكتب|صحح|صحّح)(?=\s|[:：.!?؟]|$)/iu
+const de49HintEnd = /\s*(\((?:Artikel|Pronomen|Verb|Kasus|Tempus|Genus|Numerus|Adjektiv|Präposition|Form|Nomen|Person|Plural|Singular|Modus|Article|Pronom|Verbe|Nom|Adjectif|Préposition|Temps|Cas|Tense|Case|Noun|Adjective|Preposition)\s*:[^()]+\))\s*$/iu
+function de49Parts(raw: string, allowPrefix = true) {
+  let phrase = raw.trim(); const directives: string[] = [], hints: string[] = []
+  // Only explicit separator boundaries. Never infer a translation or rewrite a sentence.
+  const boundaries = /\s+[—–]\s+|\r?\n+/gu
+  for (const m of phrase.matchAll(boundaries)) {
+    const at = m.index ?? 0, tail = phrase.slice(at + m[0].length).trim()
+    if (at > 0 && de49InstructionStart.test(tail) && !/_{3,}/.test(tail) && !de49InstructionStart.test(phrase.slice(0,at).trim())) {
+      directives.push(tail); phrase = phrase.slice(0,at).trim(); break
+    }
+  }
+  if (allowPrefix && de49InstructionStart.test(phrase)) {
+    // A complete command followed by an explicit separator and content, not arbitrary punctuation.
+    const prefix = /^([^\r\n—–]+?[.!?؟])\s*(?:[—–]\s+|\r?\n+)([\s\S]+)$/u.exec(phrase)
+    const colon = /^([^:\r\n]{1,160})[:：]\s+([\s\S]+)$/u.exec(phrase)
+    const match = prefix || (colon && /_{3,}/.test(colon[2]) ? colon : null)
+    if (match && !/_{3,}/.test(match[1]) && !de49InstructionStart.test(match[2].trim())) {
+      directives.unshift(match[1].trim() + (match === colon ? ':' : '')); phrase=match[2].trim()
+    } else if (!/_{3,}/.test(phrase) && !/[\r\n]/.test(phrase) && !de49HintEnd.test(phrase)) {
+      directives.unshift(phrase); phrase=''
+    }
+  }
+  // Repeated trailing labels are separated only if they cannot contain an answer slot.
+  for (;;) {
+    const m = de49HintEnd.exec(phrase)
+    if (!m || !m.index || /_{3,}/.test(m[1])) break
+    hints.unshift(m[1]); phrase=phrase.slice(0,m.index).trim()
+  }
+  return {phrase,directives,hints}
+}
+function de49Sentence(raw:string) {
+  // Structured sentences/statements always retain their role as content.
+  const p=de49Parts(raw,false)
+  return p.phrase && p.phrase.split('___').length===raw.split('___').length ? p : {phrase:raw,directives:[],hints:[]}
+}
+const de49Unique=(values:string[])=>Array.from(new Set(values.map(v=>v.trim()).filter(Boolean)))
+function De49QuestionHeading({question,language}:{question:PublicQuestion;language:keyof PublicQuestion['prompt']}) {
+  const raw=question.prompt[language]||''
+  const instruction=question.instruction?.[language]||''
+  const parts=de49Parts(raw), separate=de49Parts(instruction)
+  const directives=de49Unique([...parts.directives,...separate.directives, separate.phrase])
+  const hints=de49Unique([...parts.hints,...separate.hints])
+  // These formats already supply their own content; avoid only exact duplicates.
+  const structured=question.type==='fill_blank'?question.sentence:question.type==='true_false'?question.statement:question.type==='writing'?question.promptText[language]:''
+  const same=structured && parts.phrase.trim()===structured.trim()
+  const phrase=same?'':parts.phrase
+  const writing=question.type==='writing' && structured && structured.trim()!==raw.trim() && !directives.includes(structured.trim()) ? structured : ''
+  return <div className="de49-heading">
+    {directives.map(t=><p key={t} className="de49-directive" dir="auto">{t}</p>)}
+    {phrase&&<h3 className="de49-phrase" dir="auto">{phrase}</h3>}
+    {question.type==='writing'&&<p className="de49-phrase" dir="auto">{writing || (same?structured:'')}</p>}
+    {hints.map(t=><span key={t} className="de49-hint" dir="auto">{t}</span>)}
+  </div>
+}
+function De49Statement({text}:{text:string}) {
+  const p=de49Sentence(text)
+  return <div className="de49-heading de49-statement">
+    {p.directives.map(t=><p key={t} className="de49-directive" dir="auto">{t}</p>)}
+    <p className="de49-phrase" lang="de" dir="ltr">{p.phrase}</p>
+    {p.hints.map(t=><span key={t} className="de49-hint" dir="auto">{t}</span>)}
+  </div>
+}
+
 export default function ExerciseRenderer({
   chapterId,
   exerciseSet,
@@ -343,6 +412,7 @@ export default function ExerciseRenderer({
       const data = await response.json()
       if (!response.ok) throw new Error(data.error || labels.error)
       setResult(data as SubmitResult)
+      if(typeof data?.attempt?.score==='number'&&Number.isFinite(data.attempt.score)){const fadwaScore=Math.max(0,Math.min(100,data.attempt.score));speakFadwa(`${fadwaScore===100?'Ausgezeichnet!':'Gut, du hast die Übung beendet.'} Dein Ergebnis: ${fadwaScore} von 100 Punkten.`,{kind:fadwaScore===100?'correct':'result',rate:.8})}
       // DE_PERFECT_GRAMMAR_V1
       const perfectAttempt = (data as SubmitResult).attempt
       if (Number(perfectAttempt.score) === 100 && perfectAttempt.manual_questions === 0) {
@@ -388,9 +458,8 @@ export default function ExerciseRenderer({
             <div className="de21-question-head flex items-start gap-3">
               <span className="studio-number">{index + 1}</span>
               <div className="min-w-0 flex-1">
-                <h3 className="de21-prompt">{question.prompt[language]}</h3>
-                {question.instruction && <p className="de21-instruction">{question.instruction[language]}</p>}
-                {question.type === 'true_false' && <p className="de21-statement mt-3 rounded-lg p-3" lang="de" dir="ltr">{question.statement}</p>}
+                <De49QuestionHeading question={question} language={language} />
+                {question.type === 'true_false' && <De49Statement text={question.statement} />}
               </div>
             </div>
 

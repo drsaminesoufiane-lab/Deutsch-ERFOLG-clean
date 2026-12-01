@@ -7,22 +7,22 @@ import { useLanguage } from '@/contexts/LanguageContext'
 
 const translations = {
   fr: {
-    dash: 'Entraînement oral Goethe',
+    dash: 'Exam Sprechen',
     dashSub: 'Entraînez-vous à parler allemand',
     offline: 'Entraînement B1 · B2',
   },
   de: {
-    dash: 'Goethe Sprechtraining',
+    dash: 'Exam Sprechen',
     dashSub: 'Übe deine Deutschkenntnisse',
     offline: 'B1 · B2 Training',
   },
   en: {
-    dash: 'Goethe Speaking Training',
+    dash: 'Exam Sprechen',
     dashSub: 'Practice your German speaking skills',
     offline: 'B1 · B2 Training',
   },
   ar: {
-    dash: 'التدريب على المحادثة Goethe',
+    dash: 'التدريب على المحادثة Exam Sprechen',
     dashSub: 'طوّر مهاراتك في التحدث بالألمانية',
     offline: 'تدريب B1 · B2',
   },

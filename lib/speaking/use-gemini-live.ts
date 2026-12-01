@@ -1,5 +1,7 @@
 'use client'
 
+import { supabase } from '@/lib/supabase'
+import type { SpeakingMode } from './topics'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import {
   GoogleGenAI,
@@ -16,6 +18,7 @@ type StartOptions = {
   level: 'B1' | 'B2'
   topic: string
   voiceGender: 'male' | 'female'
+  mode: SpeakingMode
 }
 
 // Runs in an AudioWorklet: converts mic samples to 16-bit PCM chunks (2048 samples).
@@ -66,6 +69,9 @@ function fromBase64(base64: string) {
 export function useGeminiLive() {
   const [status, setStatus] = useState<LiveStatus>('idle')
   const [error, setError] = useState<LiveError>('')
+  const [diagnostic,setDiagnostic]=useState('')
+  const attemptRef=useRef(0)
+  const startingRef=useRef(false)
   const [transcript, setTranscript] = useState<TranscriptLine[]>([])
 
   const sessionRef = useRef<Session | null>(null)
@@ -87,6 +93,8 @@ export function useGeminiLive() {
   }, [])
 
   const cleanup = useCallback(() => {
+    attemptRef.current++
+    startingRef.current=false
     try {
       sessionRef.current?.close()
     } catch {}
@@ -162,114 +170,97 @@ export function useGeminiLive() {
   )
 
   const start = useCallback(
-    async ({ level, topic, voiceGender }: StartOptions): Promise<boolean> => {
+    async ({ level, topic, voiceGender,mode }: StartOptions): Promise<boolean> => {
+      // DE_SPEAKING_START_V54 — keep the user gesture for Safari, request token after mic readiness.
+      if(startingRef.current||sessionRef.current)return false
       cleanup()
-      setError('')
-      setTranscript([])
-      lastRoleRef.current = null
-      setStatus('connecting')
-
+      const attempt=attemptRef.current
+      startingRef.current=true
+      const active=()=>attempt===attemptRef.current
+      const check=()=>{if(!active())throw new Error('CANCELLED')}
+      setError('');setDiagnostic('');setTranscript([])
+      lastRoleRef.current=null;setStatus('connecting')
+      let stage='AUDIO_CONTEXT'
+      let setupTimer:ReturnType<typeof setTimeout>|undefined
+      let connectTimer:ReturnType<typeof setTimeout>|undefined
       try {
-        // 1) Ask our server for a one-time token (API key never reaches the browser).
-        const response = await fetch('/api/speaking/token', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ level, topic, voiceGender }),
-        })
-        if (!response.ok) throw new Error(`token:${response.status}`)
-        const { token, model } = (await response.json()) as { token: string; model: string }
-
-        // 2) Microphone.
-        let stream: MediaStream
-        try {
-          stream = await navigator.mediaDevices.getUserMedia({
-            audio: {
-              channelCount: 1,
-              echoCancellation: true,
-              noiseSuppression: true,
-              autoGainControl: true,
-            },
-          })
-        } catch {
-          setError('mic')
-          setStatus('error')
-          return false
+        if(!navigator.mediaDevices?.getUserMedia){stage='MIC_UNAVAILABLE';throw new Error(stage)}
+        // Create and resume both contexts directly from the click, before network requests.
+        const playCtx=new AudioContext({sampleRate:24000});playCtxRef.current=playCtx
+        const micCtx=new AudioContext({sampleRate:16000});micCtxRef.current=micCtx
+        const resumes=Promise.all([playCtx.resume(),micCtx.resume()]).then(()=>true,()=>false)
+        stage='MIC_PERMISSION'
+        const stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true,autoGainControl:true}})
+        if(!active()){stream.getTracks().forEach(t=>t.stop());return false}
+        streamRef.current=stream
+        stage='AUDIO_CONTEXT'
+        const resumed=await Promise.race([resumes,new Promise<false>(resolve=>setTimeout(()=>resolve(false),8000))])
+        check();if(!resumed)throw new Error(stage)
+        stage='MIC_WORKLET'
+        const url=URL.createObjectURL(new Blob([WORKLET_CODE],{type:'application/javascript'}))
+        try{await micCtx.audioWorklet.addModule(url)}finally{URL.revokeObjectURL(url)}
+        check()
+        if(micCtx.sampleRate!==16000){stage='MIC_SAMPLE_RATE';throw new Error(stage)}
+        nextTimeRef.current=0
+        stage='AUTH_SESSION'
+        const {data}=await supabase.auth.getSession();check()
+        if(!data.session?.access_token)throw new Error(stage)
+        stage='TOKEN_REQUEST'
+        const response=await fetch('/api/speaking/token',{method:'POST',headers:{'Content-Type':'application/json',Authorization:`Bearer ${data.session.access_token}`},body:JSON.stringify({level,topic,voiceGender,mode}),signal:AbortSignal.timeout(25000),cache:'no-store'})
+        check()
+        const payload=await response.json().catch(()=>null);check()
+        if(!response.ok){
+          stage=response.status===401?'AUTH_SESSION':payload?.error==='missing_gemini_key'?'MISSING_GEMINI_KEY':response.status===429?'GEMINI_QUOTA':payload?.error==='provider_token'?'TOKEN_PROVIDER_'+(Number.isInteger(payload.providerStatus)?payload.providerStatus:0):'TOKEN_HTTP_'+response.status
+          throw new Error(stage)
         }
-        streamRef.current = stream
-
-        const playCtx = new AudioContext({ sampleRate: 24000 })
-        playCtxRef.current = playCtx
-        await playCtx.resume()
-        nextTimeRef.current = 0
-
-        // 3) Connect directly to Gemini Live with the ephemeral token.
-        const ai = new GoogleGenAI({
-          apiKey: token,
-          httpOptions: { apiVersion: 'v1alpha' },
-        })
-
-        const session = await ai.live.connect({
-          model,
-          // Prompt and voice are locked inside the token on the server.
-          config: { responseModalities: [Modality.AUDIO] },
-          callbacks: {
-            onmessage: handleMessage,
-            onerror: () => {
-              setError('connection')
-              setStatus('error')
-            },
-            onclose: () => setStatus((current) => (current === 'error' ? current : 'ended')),
-          },
-        })
-        sessionRef.current = session
-
-        // 4) Stream the microphone at 16 kHz PCM.
-        const micCtx = new AudioContext({ sampleRate: 16000 })
-        micCtxRef.current = micCtx
-        await micCtx.resume()
-
-        const workletUrl = URL.createObjectURL(
-          new Blob([WORKLET_CODE], { type: 'application/javascript' }),
-        )
-        await micCtx.audioWorklet.addModule(workletUrl)
-        URL.revokeObjectURL(workletUrl)
-
-        const source = micCtx.createMediaStreamSource(stream)
-        const worklet = new AudioWorkletNode(micCtx, 'pcm-capture')
-        worklet.port.onmessage = (event: MessageEvent<ArrayBuffer>) => {
-          sessionRef.current?.sendRealtimeInput({
-            audio: { data: toBase64(event.data), mimeType: 'audio/pcm;rate=16000' },
-          })
+        const {token,model}=payload||{}
+        if(typeof token!=='string'||!token||typeof model!=='string'||!model){stage='INVALID_TOKEN';throw new Error(stage)}
+        stage='LIVE_CONNECT'
+        const ai=new GoogleGenAI({apiKey:token,httpOptions:{apiVersion:'v1beta'}})
+        let ready:(ok:boolean)=>void=()=>{}
+        const setup=new Promise<boolean>(resolve=>{ready=resolve;setupTimer=setTimeout(()=>resolve(false),18000)})
+        let failed=false
+        const failSocket=(code:string)=>{
+          if(!active())return
+          failed=true;ready(false)
+          if(!startingRef.current){cleanup();setDiagnostic(code);setError('connection');setStatus('error')}
         }
-
-        // Keep the worklet running without playing the mic back to the speakers.
-        const silent = micCtx.createGain()
-        silent.gain.value = 0
-        source.connect(worklet)
-        worklet.connect(silent)
-        silent.connect(micCtx.destination)
-
-        // 5) Let the examiner speak first.
-        session.sendRealtimeInput({
-          text: 'Die Prüfung beginnt jetzt. Bitte begrüße den Prüfling.',
-        })
-
-        setStatus('live')
-        return true
-      } catch (err) {
-        console.error('[useGeminiLive]', err)
-        cleanup()
-        setError('connection')
-        setStatus('error')
+        const pending=ai.live.connect({model,config:{responseModalities:[Modality.AUDIO]},callbacks:{
+          onmessage:(msg)=>{if(!active())return;if(msg.setupComplete!==undefined)ready(true);handleMessage(msg)},
+          onerror:()=>failSocket('LIVE_SOCKET_ERROR'),
+          onclose:()=>failSocket('LIVE_SOCKET_CLOSED'),
+        }}).then(session=>{if(!active()){try{session.close()}catch{}}return session})
+        const session=await Promise.race([pending,new Promise<never>((_,reject)=>{connectTimer=setTimeout(()=>reject(new Error('timeout')),18000)})])
+        check();sessionRef.current=session
+        stage='LIVE_SETUP'
+        const setupOk=await setup;check();if(!setupOk||failed)throw new Error(stage)
+        stage='MIC_STREAM'
+        const source=micCtx.createMediaStreamSource(stream)
+        const worklet=new AudioWorkletNode(micCtx,'pcm-capture')
+        worklet.port.onmessage=(event:MessageEvent<ArrayBuffer>)=>{
+          if(!active()||failed)return
+          try{sessionRef.current?.sendRealtimeInput({audio:{data:toBase64(event.data),mimeType:'audio/pcm;rate=16000'}})}catch{failSocket('LIVE_STREAM_ERROR')}
+        }
+        const silent=micCtx.createGain();silent.gain.value=0
+        source.connect(worklet);worklet.connect(silent);silent.connect(micCtx.destination)
+        stage='LIVE_GREETING'
+        session.sendRealtimeInput({text:'Die Prüfung beginnt jetzt. Erkläre kurz die gewählte Übung und beginne.'})
+        startingRef.current=false;setStatus('live');return true
+      }catch{
+        if(!active())return false
+        cleanup();setDiagnostic(stage)
+        setError(stage.startsWith('MIC_PERMISSION')||stage==='MIC_UNAVAILABLE'?'mic':'connection');setStatus('error')
+        // Log only fixed diagnostic codes; never the API key, temporary token or student transcript.
+        console.warn('[Sprechen V54]',stage)
         return false
-      }
+      }finally{if(setupTimer)clearTimeout(setupTimer);if(connectTimer)clearTimeout(connectTimer)}
     },
     [cleanup, handleMessage],
   )
 
   const sendText = useCallback((text: string) => {
-    sessionRef.current?.sendRealtimeInput({ text })
-  }, [])
+    try { sessionRef.current?.sendRealtimeInput({ text }) } catch { cleanup(); setDiagnostic('LIVE_SOCKET_CLOSED'); setError('connection'); setStatus('error') }
+  }, [cleanup])
 
   const stop = useCallback(() => {
     cleanup()
@@ -279,5 +270,5 @@ export function useGeminiLive() {
   // Close everything when the student leaves the page.
   useEffect(() => cleanup, [cleanup])
 
-  return { status, error, transcript, start, stop, sendText }
+  return { status, error, diagnostic, transcript, start, stop, sendText }
 }

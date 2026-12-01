@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { usePathname } from 'next/navigation'
 import { useLanguage } from '@/contexts/LanguageContext'
 
 const KEY = 'deutsch_erfolg_analytics_consent_v1'
@@ -43,6 +44,9 @@ function removeAnalyticsCookies() {
 }
 export default function AnalyticsConsent() {
   const { language } = useLanguage()
+  const path = usePathname() || ""
+  const student = path.startsWith("/espace-etudiant")
+  const settings = path === "/espace-etudiant/parametres"
   const t = copy[language] || copy.de
   const [choice, setChoice] = useState<Choice | null>(null)
   const [ready, setReady] = useState(false)
@@ -73,7 +77,7 @@ export default function AnalyticsConsent() {
     removeAnalyticsCookies()
     if (document.getElementById('de-consented-gtm')) location.reload()
   }
-  if (!ready) return null
+  if (!ready || (!open && choice && student && !settings)) return null
   return <div className="de-analytics-consent" lang={language} dir={language === 'ar' ? 'rtl' : 'ltr'}>
     {open ? <section className="de-cookie-panel" role="region" aria-label={t.title}>
       <div className="de-cookie-heading"><strong>{t.title}</strong>{choice && <button type="button" className="de-cookie-close" onClick={() => setOpen(false)} aria-label={t.close}>×</button>}</div>
@@ -92,3 +96,5 @@ export default function AnalyticsConsent() {
     `}</style>
   </div>
 }
+
+// DE48_PR_FADWA

@@ -1,5 +1,6 @@
 
 'use client'
+import {speakFadwa} from '@/lib/fadwa/voice'
 import { LibraryBig } from 'lucide-react'
 
 
@@ -127,14 +128,7 @@ export default function WoerterbuchB1Page() {
     setFavorites(old=>old.includes(id)?old.filter(x=>x!==id):[...old,id])
   }
 
-  const speak = (word:string) => {
-    if(typeof window==='undefined' || !('speechSynthesis' in window)) return
-    window.speechSynthesis.cancel()
-    const utterance = new SpeechSynthesisUtterance(word)
-    utterance.lang='de-DE'
-    utterance.rate=0.85
-    window.speechSynthesis.speak(utterance)
-  }
+  const speak = (word:string) => {speakFadwa(word,{rate:0.85})}
 
   const openPractice = () => {
     setPractice(true)

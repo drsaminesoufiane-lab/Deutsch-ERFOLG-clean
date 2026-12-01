@@ -1,5 +1,6 @@
 
 'use client'
+
 import { useSchoolTheme as useCampusSchoolForMenu } from '@/components/student/CampusBrand'
 import SectionBrand from '@/components/SectionBrand'
 import { Mic as SpeakingMenuIcon } from 'lucide-react'
@@ -56,6 +57,11 @@ const administrationLabel = {
     dictionaryLabel.de
 
   const menu = [
+    {
+      label: 'Exam Sprechen',
+      Icon: SpeakingMenuIcon,
+      href: '/espace-etudiant/speaking-training',
+    },
     { label: ({fr:'Mon école',de:'Meine Schule',en:'My school',ar:'مدرستي'} as Record<string,string>)[currentLanguage || 'de'] || 'Meine Schule', Icon: GraduationCap, href: '/espace-etudiant/mon-ecole' },
     {
       label: t.sidebar.dashboard,
@@ -74,11 +80,7 @@ const administrationLabel = {
       Icon: LibraryBig,
       href: '/espace-etudiant/apprentissage/woerterbuch-b1',
     },
-    {
-      label: 'Sprechen',
-      Icon: SpeakingMenuIcon,
-      href: '/espace-etudiant/speaking-training',
-    },
+    
     {
       label: t.sidebar.exams,
       Icon: ClipboardList,
@@ -149,6 +151,7 @@ const administrationLabel = {
         </div>
 
         <nav className="student-menu">
+          
           {menu.filter(item => item.href !== '/espace-etudiant/mon-ecole' || campusSchoolsForMenu.length > 0).map(({ label, Icon, href }) => {
             const active = isActive(href)
 
@@ -157,11 +160,11 @@ const administrationLabel = {
                 href={href}
                 key={href}
                 aria-current={active ? "page" : undefined}
-                className={`student-menu-item ${active ? 'active' : ''}`}
+                className={`student-menu-item ${active ? 'active' : ''}${href === '/espace-etudiant/speaking-training' ? ' de56-speaking-feature' : ''}`}
                 onClick={() => setMenuOpen(false)}
               >
                 <Icon size={18} strokeWidth={1.65} aria-hidden="true" />
-                <span>{label}</span>
+                <span>{label}{href === '/espace-etudiant/speaking-training' && <small className="de56-feature-label">{({fr:'Nouvelle fonctionnalité',de:'Neue Funktion',en:'New feature',ar:'ميزة جديدة'} as const)[language]}</small>}</span>
                 {active && <span className="menu-active-dot" />}
               </Link>
             )
@@ -194,6 +197,7 @@ const administrationLabel = {
           </button>
         </div>
       </aside>
+      
 
       {menuOpen && (
         <div
@@ -268,6 +272,11 @@ const administrationLabel = {
         .student-sidebar .student-menu-item:hover { background: rgba(255,255,255,.055); color: #fff; }
         .student-sidebar .student-menu-item.active { background: #ffffff0d; color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); border-inline-start-color: var(--de-gold, var(--de-school-c-b49760,#b49760)); font-weight: 650; }
         .student-sidebar .student-menu-item.active > svg { color: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); }
+        /* DE56_SPEAKING_FEATURE — first navigation entry */
+        .student-sidebar .student-menu-item.de56-speaking-feature { color:#F0D79D; background:rgba(214,181,109,.10); border:1px solid rgba(214,181,109,.56); border-inline-start:3px solid #D6B56D; border-radius:9px; padding:8px 10px; min-height:46px; margin-bottom:4px; font-size:14px; font-weight:700; }
+        .student-sidebar .student-menu-item.de56-speaking-feature > svg { color:#F0D79D; width:20px; height:20px; }
+        .student-sidebar .student-menu-item.de56-speaking-feature:hover, .student-sidebar .student-menu-item.de56-speaking-feature.active { color:#FFE9B7; background:rgba(214,181,109,.19); border-color:#D6B56D; }
+        .student-sidebar .de56-feature-label { display:block; font-size:9px; line-height:1.25; font-weight:600; color:#E8CD92; letter-spacing:.25px; }
         .student-sidebar .menu-active-dot { width: 5px; height: 5px; flex-shrink: 0; border-radius: 50%; background: var(--de-gold-light, var(--de-school-c-e3cb96,#e3cb96)); margin-inline-start: auto; }
         .student-sidebar .sidebar-bottom { margin-top: auto; padding-top: 25px; flex-shrink: 0; }
         .student-sidebar .student-switch-admin {
@@ -312,3 +321,5 @@ const administrationLabel = {
     </>
   )
 }
+
+// DE48_PR_FADWA
