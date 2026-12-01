@@ -1,7 +1,6 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { usePathname } from 'next/navigation'
 import { useLanguage } from '@/contexts/LanguageContext'
 
 const KEY = 'deutsch_erfolg_analytics_consent_v1'
@@ -44,9 +43,6 @@ function removeAnalyticsCookies() {
 }
 export default function AnalyticsConsent() {
   const { language } = useLanguage()
-  const path = usePathname() || ""
-  const student = path.startsWith("/espace-etudiant")
-  const settings = path === "/espace-etudiant/parametres"
   const t = copy[language] || copy.de
   const [choice, setChoice] = useState<Choice | null>(null)
   const [ready, setReady] = useState(false)
@@ -68,6 +64,11 @@ export default function AnalyticsConsent() {
     window.addEventListener('storage', sync)
     return () => window.removeEventListener('storage', sync)
   }, [])
+  useEffect(() => {
+    const reopen = () => setOpen(true)
+    window.addEventListener('de-cookie-preferences-open', reopen)
+    return () => window.removeEventListener('de-cookie-preferences-open', reopen)
+  }, [])
   function choose(next: Choice) {
     try { localStorage.setItem(KEY, next) } catch { /* choice applies for this document */ }
     setChoice(next); setOpen(false)
@@ -77,7 +78,7 @@ export default function AnalyticsConsent() {
     removeAnalyticsCookies()
     if (document.getElementById('de-consented-gtm')) location.reload()
   }
-  if (!ready || (!open && choice && student && !settings)) return null
+  if (!ready || (!open && choice)) return null
   return <div className="de-analytics-consent" lang={language} dir={language === 'ar' ? 'rtl' : 'ltr'}>
     {open ? <section className="de-cookie-panel" role="region" aria-label={t.title}>
       <div className="de-cookie-heading"><strong>{t.title}</strong>{choice && <button type="button" className="de-cookie-close" onClick={() => setOpen(false)} aria-label={t.close}>×</button>}</div>

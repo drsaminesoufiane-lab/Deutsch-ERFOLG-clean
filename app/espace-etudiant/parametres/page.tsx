@@ -1,5 +1,6 @@
 
 'use client'
+import CookiePreferencesButton from '@/components/analytics/CookiePreferencesButton'
 
 import DeutschErfolgBrandLogo from '@/components/DeutschErfolgBrandLogo'
 import { useEffect, useState } from 'react'
@@ -237,6 +238,8 @@ export default function ParametresPage() {
 .settings-page .settings-card button:hover:not(:disabled) { background: var(--de-navy-hover, var(--de-school-c-30465f,#30465f)); }
 
       `}</style>
+    
+      <div className="de-cookie-preferences-inline" style={{padding:"8px 16px",textAlign:"center"}}><CookiePreferencesButton /></div>
     </main>
   )
 }

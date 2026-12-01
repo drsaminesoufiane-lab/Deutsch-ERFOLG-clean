@@ -59,7 +59,7 @@ const administrationLabel = {
 
   const menu = [
     {
-      label: 'Exam Sprechen',
+      label: 'AI Sprechen',
       Icon: SpeakingMenuIcon,
       href: '/espace-etudiant/speaking-training',
     },

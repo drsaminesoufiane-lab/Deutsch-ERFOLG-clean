@@ -26,7 +26,7 @@ import { useGeminiLive,type TranscriptLine } from '@/lib/speaking/use-gemini-liv
 const translations = {
   en: {
     back: 'Back to topic selection',
-    feature: 'Exam Sprechen · SPEAKING PRACTICE',
+    feature: 'AI Sprechen · SPEAKING PRACTICE',
     title: 'Exam Room',
     subtitle: 'Your German speaking simulation is ready.',
     level: 'EXAM LEVEL',
@@ -62,7 +62,7 @@ const translations = {
   },
   fr: {
     back: 'Retour au choix du sujet',
-    feature: 'Exam Sprechen · ENTRAÎNEMENT ORAL',
+    feature: 'AI Sprechen · ENTRAÎNEMENT ORAL',
     title: 'Salle d’examen',
     subtitle: 'Votre simulation orale en allemand est prête.',
     level: 'NIVEAU',
@@ -98,7 +98,7 @@ const translations = {
   },
   de: {
     back: 'Zurück zur Themenauswahl',
-    feature: 'Exam Sprechen · SPRECHTRAINING',
+    feature: 'AI Sprechen · SPRECHTRAINING',
     title: 'Prüfungsraum',
     subtitle: 'Deine mündliche Deutschprüfung ist bereit.',
     level: 'PRÜFUNGSNIVEAU',
@@ -134,7 +134,7 @@ const translations = {
   },
   ar: {
     back: 'العودة إلى اختيار الموضوع',
-    feature: 'Exam Sprechen · التدريب الشفهي',
+    feature: 'AI Sprechen · التدريب الشفهي',
     title: 'قاعة الامتحان',
     subtitle: 'محاكاة الامتحان الشفهي باللغة الألمانية جاهزة.',
     level: 'مستوى الامتحان',
@@ -321,7 +321,7 @@ export default function SpeakingSessionPage() {
                 <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl border border-[#D6B56D]/45 bg-white/5 text-[#D6B56D]"><Headphones size={25}/></span>
                 <div className="min-w-0">
                   <p className="text-[10px] font-bold uppercase tracking-[.2em] text-[#D6B56D]">Deutsch Erfolg · Speaking Studio</p>
-                  <h1 className="text-xl font-semibold tracking-tight sm:text-2xl">Exam Sprechen</h1>
+                  <h1 className="text-xl font-semibold tracking-tight sm:text-2xl">AI Sprechen</h1>
                   <p className="mt-0.5 text-xs text-white/75" lang="de">{level} · {modes[mode].de}</p>
                 </div>
               </div>

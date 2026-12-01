@@ -23,7 +23,7 @@ import {
 const translations = {
   en: {
     back: 'Back to Dashboard',
-    feature: 'NEW FEATURE · Exam Sprechen',
+    feature: 'NEW FEATURE · AI Sprechen',
     title: 'Speaking Training',
     description: 'Improve your German speaking skills with a realistic AI examiner and prepare for your oral exam.',
     live: 'Live Voice',
@@ -40,11 +40,11 @@ const translations = {
     notSelected: 'Not selected',
     continue: 'Continue to Exam Room →',
     footer: 'The examination simulation will be conducted entirely in German.',
-    practice: 'Exam Sprechen',
+    practice: 'AI Sprechen',
   },
   fr: {
     back: 'Retour au tableau de bord',
-    feature: 'NOUVELLE FONCTIONNALITÉ · Exam Sprechen',
+    feature: 'NOUVELLE FONCTIONNALITÉ · AI Sprechen',
     title: 'Entraînement oral',
     description: 'Améliorez votre expression orale en allemand avec un examinateur IA et préparez-vous à l’examen oral.',
     live: 'Voix en direct',
@@ -61,11 +61,11 @@ const translations = {
     notSelected: 'Non sélectionné',
     continue: 'Continuer vers l’examen →',
     footer: 'La simulation de l’examen se déroulera entièrement en allemand.',
-    practice: 'Exam Sprechen',
+    practice: 'AI Sprechen',
   },
   de: {
     back: 'Zurück zum Dashboard',
-    feature: 'NEUE FUNKTION · Exam Sprechen',
+    feature: 'NEUE FUNKTION · AI Sprechen',
     title: 'Sprechtraining',
     description: 'Verbessere deine Deutschkenntnisse mit einem realistischen KI-Prüfer und bereite dich auf deine mündliche Prüfung vor.',
     live: 'Live-Stimme',
@@ -82,11 +82,11 @@ const translations = {
     notSelected: 'Nicht ausgewählt',
     continue: 'Weiter zum Prüfungsraum →',
     footer: 'Die Prüfungssimulation findet ausschließlich auf Deutsch statt.',
-    practice: 'Exam Sprechen',
+    practice: 'AI Sprechen',
   },
   ar: {
     back: 'العودة إلى لوحة التحكم',
-    feature: 'ميزة جديدة · Exam Sprechen',
+    feature: 'ميزة جديدة · AI Sprechen',
     title: 'التدريب على المحادثة',
     description: 'طوّر مهاراتك في التحدث بالألمانية مع ممتحن ذكاء اصطناعي واستعد للامتحان الشفهي.',
     live: 'محادثة صوتية مباشرة',
@@ -103,7 +103,7 @@ const translations = {
     notSelected: 'لم يتم الاختيار',
     continue: 'المتابعة إلى قاعة الامتحان ←',
     footer: 'ستُجرى محاكاة الامتحان باللغة الألمانية بالكامل.',
-    practice: 'Exam Sprechen',
+    practice: 'AI Sprechen',
   },
 }
 
@@ -141,7 +141,7 @@ export default function SpeakingTrainingPage() {
             <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-[#D6B56D]/50 bg-white/5 text-[#D6B56D] sm:h-14 sm:w-14"><Mic size={27} strokeWidth={1.7}/></div>
             <div className="min-w-0">
               <div className="flex items-center gap-1.5 text-[10px] font-bold tracking-wider text-[#E8CD92] sm:text-xs"><Sparkles size={12}/>{t.feature.split(' · ')[0]}</div>
-              <h1 className="m-0 font-serif text-[clamp(1.8rem,3vw,2.7rem)] font-semibold leading-tight text-white" lang="de">Exam <span className="text-[#E8CD92]">Sprechen</span></h1>
+              <h1 className="m-0 font-serif text-[clamp(1.8rem,3vw,2.7rem)] font-semibold leading-tight text-white" lang="de">AI <span className="text-[#E8CD92]">Sprechen</span></h1>
             </div>
           </div>
           <div className="flex flex-wrap items-center gap-2 text-xs text-[#F3E8CE]">

@@ -1,4 +1,5 @@
 'use client'
+import CookiePreferencesButton from '@/components/analytics/CookiePreferencesButton'
 import AdminStudentAccess from './AdminStudentAccess'
 import AdminLoader from '../AdminLoader'
 
@@ -129,5 +130,7 @@ export default function AdminSettingsPage(){
       .de-settings-panel .de-settings-error{background:#fff1f3;color:#a1273e;padding:12px;border-radius:8px;}
     `}</style>
   {owner&&<AdminStudentAccess/>}
-</main>
+
+      <div className="de-cookie-preferences-inline" style={{padding:"8px 16px",textAlign:"center"}}><CookiePreferencesButton /></div>
+    </main>
 }

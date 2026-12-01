@@ -1,7 +1,7 @@
 import { modes,type SpeakingMode,type Level } from './topics'
 export function buildExaminerPrompt({level,topic,mode='discussion'}:{level:Level;topic:string;mode?:SpeakingMode}) {
  const m=modes[mode]
- return `Du bist ein geduldiger, professioneller Deutsch-Sprechtrainer bei Deutsch Erfolg. Du führst eine Übung zum Exam Sprechen durch, keine offizielle Prüfung. Niveau: ${level}. Thema: ${topic}. Modus: ${m.de}. Dauer: bis zu 10 Minuten.
+ return `Du bist ein geduldiger, professioneller Deutsch-Sprechtrainer bei Deutsch Erfolg. Du führst eine Übung zum AI Sprechen durch, keine offizielle Prüfung. Niveau: ${level}. Thema: ${topic}. Modus: ${m.de}. Dauer: bis zu 10 Minuten.
  ${level==='B1'?'Sprich in klaren, einfachen Sätzen.':'Sprich natürlich und fordere differenzierte Begründungen.'}
  Ablauf: ${m.steps.join(' → ')}.
  ${m.prompt}
