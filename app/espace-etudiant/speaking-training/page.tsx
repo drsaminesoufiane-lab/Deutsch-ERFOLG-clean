@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation'
 import { useLanguage } from '@/contexts/LanguageContext'
 import {useCoinWallet} from '@/lib/de-coin/client'
 import {CoinQuote} from '@/components/student/de-coin/WalletUI'
-import { topics, modes, modeIds, type SpeakingMode } from '@/lib/speaking/topics'
+import {topics, modes, modeIds, type SpeakingMode, speakingLevels, speakingSteps, type Level} from '@/lib/speaking/topics'
 import {
   Mic,
   Clock,
@@ -114,7 +114,7 @@ export default function SpeakingTrainingPage() {
   const router = useRouter()
   const [navigating, startNavigation] = useTransition()
 
-  const [level, setLevel] = useState<'B1' | 'B2'>('B1')
+  const [level, setLevel] = useState<Level>('B1')
   const [topic, setTopic] = useState('')
 
   const [mode,setMode]=useState<SpeakingMode>('presentation')
@@ -155,7 +155,7 @@ export default function SpeakingTrainingPage() {
           <section className="min-w-0 rounded-xl border border-[#E3DED3] bg-white p-3 sm:p-4">
             <h2 className="mb-2 text-sm font-semibold">{t.chooseLevel}</h2>
             <div className="mb-3 grid grid-cols-2 gap-2">
-              {(['B1','B2'] as const).map(item=><button key={item} type="button" aria-pressed={level===item} disabled={navigating} onClick={()=>{if(level!==item){setLevel(item);setTopic('');setSearch('')}}} className={`flex min-h-10 items-center justify-center gap-2 rounded-lg border px-2 py-2 text-lg font-bold transition ${level===item?'border-[#B49760] bg-[#F5EBD4] text-[#654B25]':'border-[#E3DED3] text-[#172B4D] hover:border-[#B49760]'}`}>
+              {speakingLevels.map(item=><button key={item} type="button" aria-pressed={level===item} disabled={navigating} onClick={()=>{if(level!==item){setLevel(item);setTopic('');setSearch('')}}} className={`flex min-h-10 items-center justify-center gap-2 rounded-lg border px-2 py-2 text-lg font-bold transition ${level===item?'border-[#B49760] bg-[#F5EBD4] text-[#654B25]':'border-[#E3DED3] text-[#172B4D] hover:border-[#B49760]'}`}>
                 {item}{level===item&&<CheckCircle2 size={15}/>}
               </button>)}
             </div>
@@ -169,7 +169,7 @@ export default function SpeakingTrainingPage() {
             </div>
             <details className="mt-2 rounded-lg border border-[#E3DED3] bg-[#FCFAF5] px-3 py-2">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-2 text-xs font-semibold text-[#806337]">{labels[3]}<ChevronDown size={14}/></summary>
-              <ol className="mt-2 list-decimal space-y-1 ps-5 text-xs" lang="de">{modes[mode].steps.map(step=><li key={step}>{step}</li>)}</ol>
+              <ol className="mt-2 list-decimal space-y-1 ps-5 text-xs" lang="de">{speakingSteps(level,mode).map(step=><li key={step}>{step}</li>)}</ol>
             </details>
           </section>
           <section className="min-w-0 rounded-xl border border-[#E3DED3] bg-white p-3 sm:p-4">
@@ -196,3 +196,5 @@ export default function SpeakingTrainingPage() {
     </main>
   )
 }
+
+// DE_SPEAKING_V71

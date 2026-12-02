@@ -20,7 +20,7 @@ import {
   Radio,
 } from 'lucide-react'
 import SpeakingEvaluation from '@/components/student/SpeakingEvaluation'
-import {modes,isValidMode,isValidTopic,type SpeakingMode} from '@/lib/speaking/topics'
+import {modes,isValidMode,isValidTopic,type SpeakingMode, isValidLevel, speakingSteps, type Level} from '@/lib/speaking/topics'
 import { useGeminiLive,type TranscriptLine } from '@/lib/speaking/use-gemini-live'
 
 const translations = {
@@ -183,7 +183,7 @@ export default function SpeakingSessionPage() {
   const [isRunning, setIsRunning] = useState(false)
   const [secondsLeft, setSecondsLeft] = useState(600)
   const [voiceGender, setVoiceGender] = useState<'male' | 'female'>('male')
-  const partnerName = voiceGender === 'female' ? 'Frau Zvenia' : 'Herr Müller'
+  const partnerName = voiceGender === 'female' ? 'Frau Fadwa' : 'Herr Müller'
   const finalReminder = useRef(false)
   const live = useGeminiLive()
   const transcriptRef = useRef<HTMLDivElement>(null)
@@ -213,7 +213,7 @@ export default function SpeakingSessionPage() {
     const selectedMode=params.get('mode')||'discussion'
 
     if (
-      (selectedLevel === 'B1' || selectedLevel === 'B2') &&
+      (isValidLevel(selectedLevel)) &&
       isValidMode(selectedMode) && isValidTopic(selectedLevel,selectedTopic,selectedMode)
     ) {
       setLevel(selectedLevel)
@@ -251,7 +251,7 @@ export default function SpeakingSessionPage() {
     setSecondsLeft(600)
     setFollowLive(true)
     const ok = await live.start({
-      level: level as 'B1' | 'B2',
+      level: level as Level,
       topic,
       voiceGender,
       mode,
@@ -342,9 +342,9 @@ export default function SpeakingSessionPage() {
               <div className="mt-3 flex flex-wrap gap-2"><span className="rounded-md border border-[#D6B56D]/60 bg-white px-2 py-1 text-xs font-bold">{level}</span><span lang="de" className="rounded-md bg-[#EEE8DA] px-2 py-1 text-xs font-semibold text-[#6E552E]">{modes[mode].de}</span></div>
               <details className="mt-4 rounded-xl border border-[#E1DCD0] bg-white px-3 py-3">
                 <summary className="cursor-pointer text-sm font-semibold text-[#172B4D]"><ListChecks size={17} className="me-2 inline text-[#927744]"/>{studio.steps}</summary>
-                <ol lang="de" dir="ltr" className="mt-3 space-y-2.5">{modes[mode].steps.map((step,index)=><li key={step} className="flex items-start gap-2 text-xs leading-relaxed text-[#35445B]"><span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#F1EADB] text-[11px] font-bold text-[#806337]">{index+1}</span><span className="pt-1">{step}</span></li>)}</ol>
+                <ol lang="de" dir="ltr" className="mt-3 space-y-2.5">{speakingSteps(level as Level,mode).map((step,index)=><li key={step} className="flex items-start gap-2 text-xs leading-relaxed text-[#35445B]"><span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#F1EADB] text-[11px] font-bold text-[#806337]">{index+1}</span><span className="pt-1">{step}</span></li>)}</ol>
               </details>
-              {!isRunning&&!isFinished&&!connecting&&<div className="mt-4"><p className="mb-2 text-xs font-semibold text-[#806337]">{studio.voice}</p><div className="grid grid-cols-2 gap-2 lg:grid-cols-1 xl:grid-cols-2">{(['male','female'] as const).map(gender=><button key={gender} type="button" aria-pressed={voiceGender===gender} onClick={()=>setVoiceGender(gender)} className={`rounded-lg border px-2.5 py-2.5 text-xs font-semibold ${voiceGender===gender?'border-[#172B4D] bg-[#172B4D] text-white':'border-[#E1DCD0] bg-white text-[#35445B]'}`}>{gender==='male'?'Herr Müller':'Frau Zvenia'}</button>)}</div></div>}
+              {!isRunning&&!isFinished&&!connecting&&<div className="mt-4"><p className="mb-2 text-xs font-semibold text-[#806337]">{studio.voice}</p><div className="grid grid-cols-2 gap-2 lg:grid-cols-1 xl:grid-cols-2">{(['male','female'] as const).map(gender=><button key={gender} type="button" aria-pressed={voiceGender===gender} onClick={()=>setVoiceGender(gender)} className={`rounded-lg border px-2.5 py-2.5 text-xs font-semibold ${voiceGender===gender?'border-[#172B4D] bg-[#172B4D] text-white':'border-[#E1DCD0] bg-white text-[#35445B]'}`}>{gender==='male'?'Herr Müller':'Frau Fadwa'}</button>)}</div></div>}
               <p className="mt-4 text-xs leading-relaxed text-[#596577]">{t.germanOnly}</p>
             </aside>
             <div className="flex min-w-0 flex-col p-3 sm:p-5">
@@ -382,9 +382,11 @@ export default function SpeakingSessionPage() {
             </div>
           </footer>
         </section>
-        {isFinished&&finalTranscript!==null&&<SpeakingEvaluation level={level as 'B1'|'B2'} mode={mode} topic={topic} language={language} transcript={finalTranscript}/>}
+        {isFinished&&finalTranscript!==null&&<SpeakingEvaluation level={level as Level} mode={mode} topic={topic} language={language} transcript={finalTranscript}/>}
         <p className="mt-3 text-center text-[11px] text-[#596577]">{t.notice}</p>
       </div>
     </main>
   )
 }
+
+// DE_SPEAKING_V71

@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server'
 import { GoogleGenAI, Modality } from '@google/genai'
 import { coinAccount, CoinError } from '@/lib/de-coin/server'
-import { isValidTopic,isValidMode } from '@/lib/speaking/topics'
+import {isValidTopic,isValidMode, isValidLevel} from '@/lib/speaking/topics'
 import { buildExaminerPrompt } from '@/lib/speaking/prompt'
 
 export const runtime = 'nodejs'
@@ -32,7 +32,7 @@ export async function POST(req: Request) {
   const { level, topic, voiceGender } = body
   const mode=body.mode??'discussion'
   if(!isValidMode(mode))return NextResponse.json({error:'Invalid mode'},{status:400})
-  if (level !== 'B1' && level !== 'B2') {
+  if (!isValidLevel(level)) {
     return NextResponse.json({ error: 'Invalid level' }, { status: 400 })
   }
   if (typeof topic !== 'string' || !isValidTopic(level, topic, mode)) {
@@ -92,3 +92,4 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'provider_token', providerStatus: code }, { status: code===429?429:502 })
   }
 }
+// DE_SPEAKING_V71

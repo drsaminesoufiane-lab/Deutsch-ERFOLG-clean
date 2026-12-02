@@ -1,4 +1,4 @@
-export type Level = 'B1' | 'B2'
+export type Level = 'A1' | 'A2' | 'B1' | 'B2'
 
 const originalTopics = {
   B1: [
@@ -957,8 +957,1199 @@ const addedTopics: Topic[] = [
     "ar": "فرص الهجرة وتحدياتها"
   }
 ]
+const v71Topics:Topic[] = [
+  {
+    "level": "A1",
+    "mode": "repeat",
+    "de": "Alphabet und Buchstabieren",
+    "fr": "Alphabet et épellation",
+    "en": "Alphabet and spelling",
+    "ar": "الأبجدية والتهجئة"
+  },
+  {
+    "level": "A1",
+    "mode": "repeat",
+    "de": "Zahlen und Preise",
+    "fr": "Nombres et prix",
+    "en": "Numbers and prices",
+    "ar": "الأعداد والأسعار"
+  },
+  {
+    "level": "A1",
+    "mode": "repeat",
+    "de": "Wochentage und Monate",
+    "fr": "Jours et mois",
+    "en": "Days and months",
+    "ar": "أيام الأسبوع والشهور"
+  },
+  {
+    "level": "A1",
+    "mode": "repeat",
+    "de": "Begrüßung und Abschied",
+    "fr": "Salutations et au revoir",
+    "en": "Greetings and farewells",
+    "ar": "التحية والوداع"
+  },
+  {
+    "level": "A1",
+    "mode": "roleplay",
+    "de": "Im Café bestellen",
+    "fr": "Commander au café",
+    "en": "Ordering at a café",
+    "ar": "الطلب في المقهى"
+  },
+  {
+    "level": "A1",
+    "mode": "roleplay",
+    "de": "Im Supermarkt",
+    "fr": "Au supermarché",
+    "en": "At the supermarket",
+    "ar": "في المتجر"
+  },
+  {
+    "level": "A1",
+    "mode": "roleplay",
+    "de": "Nach der Uhrzeit fragen",
+    "fr": "Demander l'heure",
+    "en": "Asking the time",
+    "ar": "السؤال عن الوقت"
+  },
+  {
+    "level": "A1",
+    "mode": "roleplay",
+    "de": "Nach dem Weg fragen",
+    "fr": "Demander son chemin",
+    "en": "Asking for directions",
+    "ar": "السؤال عن الطريق"
+  },
+  {
+    "level": "A1",
+    "mode": "planning",
+    "de": "Einen Kaffee trinken gehen",
+    "fr": "Aller prendre un café",
+    "en": "Going for coffee",
+    "ar": "الذهاب لشرب القهوة"
+  },
+  {
+    "level": "A1",
+    "mode": "planning",
+    "de": "Ein Treffen im Park",
+    "fr": "Une rencontre au parc",
+    "en": "Meeting in the park",
+    "ar": "لقاء في الحديقة"
+  },
+  {
+    "level": "A1",
+    "mode": "planning",
+    "de": "Ein einfaches Frühstück planen",
+    "fr": "Préparer un petit déjeuner",
+    "en": "Planning a simple breakfast",
+    "ar": "التخطيط لفطور بسيط"
+  },
+  {
+    "level": "A1",
+    "mode": "planning",
+    "de": "Zusammen Deutsch üben",
+    "fr": "Pratiquer l'allemand ensemble",
+    "en": "Practising German together",
+    "ar": "ممارسة الألمانية معًا"
+  },
+  {
+    "level": "A1",
+    "mode": "discussion",
+    "de": "Was essen Sie gern?",
+    "fr": "Que mangez-vous volontiers ?",
+    "en": "What do you like to eat?",
+    "ar": "ماذا تحب أن تأكل؟"
+  },
+  {
+    "level": "A1",
+    "mode": "discussion",
+    "de": "Welche Musik mögen Sie?",
+    "fr": "Quelle musique aimez-vous ?",
+    "en": "What music do you like?",
+    "ar": "ما الموسيقى التي تحبها؟"
+  },
+  {
+    "level": "A1",
+    "mode": "discussion",
+    "de": "Was machen Sie am Sonntag?",
+    "fr": "Que faites-vous le dimanche ?",
+    "en": "What do you do on Sunday?",
+    "ar": "ماذا تفعل يوم الأحد؟"
+  },
+  {
+    "level": "A1",
+    "mode": "discussion",
+    "de": "Welche Farbe mögen Sie?",
+    "fr": "Quelle couleur aimez-vous ?",
+    "en": "What colour do you like?",
+    "ar": "ما اللون الذي تحبه؟"
+  },
+  {
+    "level": "A1",
+    "mode": "presentation",
+    "de": "Meine Familie",
+    "fr": "Ma famille",
+    "en": "My family",
+    "ar": "عائلتي"
+  },
+  {
+    "level": "A1",
+    "mode": "presentation",
+    "de": "Mein Zimmer",
+    "fr": "Ma chambre",
+    "en": "My room",
+    "ar": "غرفتي"
+  },
+  {
+    "level": "A1",
+    "mode": "presentation",
+    "de": "Mein Tag",
+    "fr": "Ma journée",
+    "en": "My day",
+    "ar": "يومي"
+  },
+  {
+    "level": "A1",
+    "mode": "presentation",
+    "de": "Mein Hobby",
+    "fr": "Mon loisir",
+    "en": "My hobby",
+    "ar": "هوايتي"
+  },
+  {
+    "level": "A2",
+    "mode": "repeat",
+    "de": "Vergangenheit mit dem Perfekt",
+    "fr": "Le passé avec le Perfekt",
+    "en": "Past tense with the Perfekt",
+    "ar": "الماضي بصيغة Perfekt"
+  },
+  {
+    "level": "A2",
+    "mode": "repeat",
+    "de": "Trennbare Verben im Alltag",
+    "fr": "Verbes séparables au quotidien",
+    "en": "Separable verbs in daily life",
+    "ar": "الأفعال المنفصلة في الحياة اليومية"
+  },
+  {
+    "level": "A2",
+    "mode": "repeat",
+    "de": "Höfliche Bitten mit können",
+    "fr": "Demandes polies avec können",
+    "en": "Polite requests with können",
+    "ar": "الطلبات المهذبة باستعمال können"
+  },
+  {
+    "level": "A2",
+    "mode": "repeat",
+    "de": "Vergleiche mit als und wie",
+    "fr": "Comparaisons avec als et wie",
+    "en": "Comparisons with als and wie",
+    "ar": "المقارنة باستعمال als وwie"
+  },
+  {
+    "level": "A2",
+    "mode": "repeat",
+    "de": "Sätze mit weil",
+    "fr": "Phrases avec weil",
+    "en": "Sentences with weil",
+    "ar": "جمل باستعمال weil"
+  },
+  {
+    "level": "A2",
+    "mode": "roleplay",
+    "de": "Beim Friseur einen Termin machen",
+    "fr": "Prendre rendez-vous chez le coiffeur",
+    "en": "Making a hairdresser appointment",
+    "ar": "حجز موعد عند الحلاق"
+  },
+  {
+    "level": "A2",
+    "mode": "roleplay",
+    "de": "Ein Fahrrad ausleihen",
+    "fr": "Louer un vélo",
+    "en": "Renting a bicycle",
+    "ar": "استئجار دراجة"
+  },
+  {
+    "level": "A2",
+    "mode": "roleplay",
+    "de": "Ein Paket abholen",
+    "fr": "Récupérer un colis",
+    "en": "Picking up a parcel",
+    "ar": "استلام طرد"
+  },
+  {
+    "level": "A2",
+    "mode": "roleplay",
+    "de": "Im Geschäft nach einer Größe fragen",
+    "fr": "Demander une taille en magasin",
+    "en": "Asking for a size in a shop",
+    "ar": "السؤال عن مقاس في المتجر"
+  },
+  {
+    "level": "A2",
+    "mode": "roleplay",
+    "de": "Eine Einladung absagen",
+    "fr": "Décliner une invitation",
+    "en": "Declining an invitation",
+    "ar": "الاعتذار عن دعوة"
+  },
+  {
+    "level": "A2",
+    "mode": "planning",
+    "de": "Ein Picknick vorbereiten",
+    "fr": "Préparer un pique-nique",
+    "en": "Preparing a picnic",
+    "ar": "التحضير لنزهة"
+  },
+  {
+    "level": "A2",
+    "mode": "planning",
+    "de": "Einen Kinobesuch vereinbaren",
+    "fr": "Organiser une sortie au cinéma",
+    "en": "Arranging a cinema visit",
+    "ar": "تنظيم زيارة للسينما"
+  },
+  {
+    "level": "A2",
+    "mode": "planning",
+    "de": "Ein Geschenk kaufen",
+    "fr": "Acheter un cadeau",
+    "en": "Buying a gift",
+    "ar": "شراء هدية"
+  },
+  {
+    "level": "A2",
+    "mode": "planning",
+    "de": "Eine Stadt gemeinsam besuchen",
+    "fr": "Visiter une ville ensemble",
+    "en": "Visiting a city together",
+    "ar": "زيارة مدينة معًا"
+  },
+  {
+    "level": "A2",
+    "mode": "planning",
+    "de": "Einen Freund zum Abendessen einladen",
+    "fr": "Inviter un ami à dîner",
+    "en": "Inviting a friend to dinner",
+    "ar": "دعوة صديق للعشاء"
+  },
+  {
+    "level": "A2",
+    "mode": "discussion",
+    "de": "Sommer oder Winter?",
+    "fr": "Été ou hiver ?",
+    "en": "Summer or winter?",
+    "ar": "الصيف أم الشتاء؟"
+  },
+  {
+    "level": "A2",
+    "mode": "discussion",
+    "de": "Allein oder mit Freunden einkaufen?",
+    "fr": "Faire les courses seul ou entre amis ?",
+    "en": "Shopping alone or with friends?",
+    "ar": "التسوق وحدك أم مع الأصدقاء؟"
+  },
+  {
+    "level": "A2",
+    "mode": "discussion",
+    "de": "Lieber zu Hause oder draußen?",
+    "fr": "À la maison ou dehors ?",
+    "en": "At home or outside?",
+    "ar": "في المنزل أم خارجه؟"
+  },
+  {
+    "level": "A2",
+    "mode": "discussion",
+    "de": "Was ist ein guter Urlaub?",
+    "fr": "Quelles sont de bonnes vacances ?",
+    "en": "What makes a good holiday?",
+    "ar": "كيف تكون العطلة جيدة؟"
+  },
+  {
+    "level": "A2",
+    "mode": "discussion",
+    "de": "Was machen Sie gern nach der Arbeit?",
+    "fr": "Que faites-vous volontiers après le travail ?",
+    "en": "What do you like doing after work?",
+    "ar": "ماذا تحب أن تفعل بعد العمل؟"
+  },
+  {
+    "level": "A2",
+    "mode": "presentation",
+    "de": "Mein letzter Urlaub",
+    "fr": "Mes dernières vacances",
+    "en": "My last holiday",
+    "ar": "عطلتي الأخيرة"
+  },
+  {
+    "level": "A2",
+    "mode": "presentation",
+    "de": "Mein Lieblingsessen",
+    "fr": "Mon plat préféré",
+    "en": "My favourite food",
+    "ar": "طبقي المفضل"
+  },
+  {
+    "level": "A2",
+    "mode": "presentation",
+    "de": "Meine Stadt",
+    "fr": "Ma ville",
+    "en": "My city",
+    "ar": "مدينتي"
+  },
+  {
+    "level": "A2",
+    "mode": "presentation",
+    "de": "Mein Deutschkurs",
+    "fr": "Mon cours d'allemand",
+    "en": "My German course",
+    "ar": "دورة اللغة الألمانية"
+  },
+  {
+    "level": "A2",
+    "mode": "presentation",
+    "de": "Ein besonderer Tag",
+    "fr": "Une journée particulière",
+    "en": "A special day",
+    "ar": "يوم مميز"
+  },
+  {
+    "level": "B1",
+    "mode": "repeat",
+    "de": "Wünsche mit würde ausdrücken",
+    "fr": "Exprimer des souhaits avec würde",
+    "en": "Expressing wishes with würde",
+    "ar": "التعبير عن الأمنيات باستعمال würde"
+  },
+  {
+    "level": "B1",
+    "mode": "repeat",
+    "de": "Erlebnisse in der Vergangenheit erzählen",
+    "fr": "Raconter des expériences passées",
+    "en": "Talking about past experiences",
+    "ar": "سرد تجارب سابقة"
+  },
+  {
+    "level": "B1",
+    "mode": "repeat",
+    "de": "Sätze mit obwohl",
+    "fr": "Phrases avec obwohl",
+    "en": "Sentences with obwohl",
+    "ar": "جمل باستعمال obwohl"
+  },
+  {
+    "level": "B1",
+    "mode": "repeat",
+    "de": "Indirekte Fragen im Alltag",
+    "fr": "Questions indirectes au quotidien",
+    "en": "Indirect questions in everyday life",
+    "ar": "الأسئلة غير المباشرة في الحياة اليومية"
+  },
+  {
+    "level": "B1",
+    "mode": "repeat",
+    "de": "Relativsätze über Personen",
+    "fr": "Propositions relatives sur les personnes",
+    "en": "Relative clauses about people",
+    "ar": "الجمل الموصولة عن الأشخاص"
+  },
+  {
+    "level": "B1",
+    "mode": "repeat",
+    "de": "Termine verschieben und begründen",
+    "fr": "Reporter des rendez-vous et expliquer pourquoi",
+    "en": "Rescheduling appointments and giving reasons",
+    "ar": "تأجيل المواعيد وتبرير ذلك"
+  },
+  {
+    "level": "B1",
+    "mode": "repeat",
+    "de": "Unterschiede beschreiben",
+    "fr": "Décrire des différences",
+    "en": "Describing differences",
+    "ar": "وصف الاختلافات"
+  },
+  {
+    "level": "B1",
+    "mode": "repeat",
+    "de": "Ratschläge mit sollte geben",
+    "fr": "Donner des conseils avec sollte",
+    "en": "Giving advice with sollte",
+    "ar": "تقديم النصائح باستعمال sollte"
+  },
+  {
+    "level": "B1",
+    "mode": "repeat",
+    "de": "Ziele mit um zu ausdrücken",
+    "fr": "Exprimer des objectifs avec um zu",
+    "en": "Expressing aims with um zu",
+    "ar": "التعبير عن الأهداف باستعمال um zu"
+  },
+  {
+    "level": "B1",
+    "mode": "repeat",
+    "de": "Über Pläne für die Zukunft sprechen",
+    "fr": "Parler de projets futurs",
+    "en": "Talking about future plans",
+    "ar": "الحديث عن الخطط المستقبلية"
+  },
+  {
+    "level": "B1",
+    "mode": "roleplay",
+    "de": "Ein verlorenes Handy melden",
+    "fr": "Signaler un téléphone perdu",
+    "en": "Reporting a lost phone",
+    "ar": "الإبلاغ عن هاتف ضائع"
+  },
+  {
+    "level": "B1",
+    "mode": "roleplay",
+    "de": "Einen Handwerker bestellen",
+    "fr": "Faire appel à un artisan",
+    "en": "Booking a repair professional",
+    "ar": "طلب خدمات عامل صيانة"
+  },
+  {
+    "level": "B1",
+    "mode": "roleplay",
+    "de": "Eine falsche Lieferung reklamieren",
+    "fr": "Réclamer une livraison incorrecte",
+    "en": "Complaining about a wrong delivery",
+    "ar": "الشكوى من طلبية خاطئة"
+  },
+  {
+    "level": "B1",
+    "mode": "roleplay",
+    "de": "Eine Bibliothekskarte beantragen",
+    "fr": "Demander une carte de bibliothèque",
+    "en": "Applying for a library card",
+    "ar": "طلب بطاقة مكتبة"
+  },
+  {
+    "level": "B1",
+    "mode": "roleplay",
+    "de": "Ein Gespräch mit dem Lehrer führen",
+    "fr": "Parler avec l'enseignant",
+    "en": "Talking to a teacher",
+    "ar": "الحديث مع المعلم"
+  },
+  {
+    "level": "B1",
+    "mode": "roleplay",
+    "de": "Ein Bankkonto eröffnen",
+    "fr": "Ouvrir un compte bancaire",
+    "en": "Opening a bank account",
+    "ar": "فتح حساب بنكي"
+  },
+  {
+    "level": "B1",
+    "mode": "roleplay",
+    "de": "Einen Besuch wegen Krankheit absagen",
+    "fr": "Annuler une visite pour maladie",
+    "en": "Cancelling a visit due to illness",
+    "ar": "إلغاء زيارة بسبب المرض"
+  },
+  {
+    "level": "B1",
+    "mode": "roleplay",
+    "de": "Am Flughafen nach dem Gepäck fragen",
+    "fr": "Se renseigner sur ses bagages à l'aéroport",
+    "en": "Asking about luggage at the airport",
+    "ar": "السؤال عن الأمتعة في المطار"
+  },
+  {
+    "level": "B1",
+    "mode": "roleplay",
+    "de": "Ein Probetraining im Fitnessstudio vereinbaren",
+    "fr": "Réserver une séance d'essai à la salle de sport",
+    "en": "Booking a trial gym session",
+    "ar": "حجز حصة تجريبية في النادي الرياضي"
+  },
+  {
+    "level": "B1",
+    "mode": "roleplay",
+    "de": "Beim Fundbüro nachfragen",
+    "fr": "Se renseigner aux objets trouvés",
+    "en": "Enquiring at the lost property office",
+    "ar": "الاستفسار في مكتب المفقودات"
+  },
+  {
+    "level": "B1",
+    "mode": "planning",
+    "de": "Eine Klassenfahrt organisieren",
+    "fr": "Organiser un voyage scolaire",
+    "en": "Organising a class trip",
+    "ar": "تنظيم رحلة مدرسية"
+  },
+  {
+    "level": "B1",
+    "mode": "planning",
+    "de": "Ein Schulfest vorbereiten",
+    "fr": "Préparer une fête scolaire",
+    "en": "Preparing a school festival",
+    "ar": "التحضير لحفل مدرسي"
+  },
+  {
+    "level": "B1",
+    "mode": "planning",
+    "de": "Einen Flohmarkt veranstalten",
+    "fr": "Organiser une brocante",
+    "en": "Organising a flea market",
+    "ar": "تنظيم سوق للمستعمل"
+  },
+  {
+    "level": "B1",
+    "mode": "planning",
+    "de": "Ein gemeinsames Geschenk für den Lehrer",
+    "fr": "Un cadeau commun pour l'enseignant",
+    "en": "A joint gift for the teacher",
+    "ar": "هدية مشتركة للمعلم"
+  },
+  {
+    "level": "B1",
+    "mode": "planning",
+    "de": "Einen Museumsbesuch planen",
+    "fr": "Planifier une visite au musée",
+    "en": "Planning a museum visit",
+    "ar": "التخطيط لزيارة متحف"
+  },
+  {
+    "level": "B1",
+    "mode": "planning",
+    "de": "Eine kranke Nachbarin unterstützen",
+    "fr": "Aider une voisine malade",
+    "en": "Helping a sick neighbour",
+    "ar": "مساعدة جارة مريضة"
+  },
+  {
+    "level": "B1",
+    "mode": "planning",
+    "de": "Einen Kochkurs organisieren",
+    "fr": "Organiser un cours de cuisine",
+    "en": "Organising a cooking class",
+    "ar": "تنظيم دورة للطبخ"
+  },
+  {
+    "level": "B1",
+    "mode": "planning",
+    "de": "Einen Sprachpartner finden",
+    "fr": "Trouver un partenaire linguistique",
+    "en": "Finding a language partner",
+    "ar": "إيجاد شريك للمحادثة"
+  },
+  {
+    "level": "B1",
+    "mode": "planning",
+    "de": "Eine Überraschungsparty vorbereiten",
+    "fr": "Préparer une fête surprise",
+    "en": "Preparing a surprise party",
+    "ar": "التحضير لحفلة مفاجئة"
+  },
+  {
+    "level": "B1",
+    "mode": "planning",
+    "de": "Einen Büchertausch organisieren",
+    "fr": "Organiser un échange de livres",
+    "en": "Organising a book swap",
+    "ar": "تنظيم تبادل الكتب"
+  },
+  {
+    "level": "B1",
+    "mode": "discussion",
+    "de": "Sollten Kinder Hausaufgaben bekommen?",
+    "fr": "Les enfants devraient-ils avoir des devoirs ?",
+    "en": "Should children get homework?",
+    "ar": "هل ينبغي للأطفال أداء واجبات منزلية؟"
+  },
+  {
+    "level": "B1",
+    "mode": "discussion",
+    "de": "Markenkleidung oder günstige Kleidung?",
+    "fr": "Vêtements de marque ou bon marché ?",
+    "en": "Brand-name or affordable clothing?",
+    "ar": "ملابس ماركات أم ملابس رخيصة؟"
+  },
+  {
+    "level": "B1",
+    "mode": "discussion",
+    "de": "Bücher lesen oder Filme schauen?",
+    "fr": "Lire des livres ou regarder des films ?",
+    "en": "Reading books or watching films?",
+    "ar": "قراءة الكتب أم مشاهدة الأفلام؟"
+  },
+  {
+    "level": "B1",
+    "mode": "discussion",
+    "de": "Ist Fast Food ein Problem?",
+    "fr": "Le fast-food est-il un problème ?",
+    "en": "Is fast food a problem?",
+    "ar": "هل الوجبات السريعة مشكلة؟"
+  },
+  {
+    "level": "B1",
+    "mode": "discussion",
+    "de": "Sollten Jugendliche einen Nebenjob haben?",
+    "fr": "Les jeunes devraient-ils travailler à temps partiel ?",
+    "en": "Should teenagers have a part-time job?",
+    "ar": "هل ينبغي للشباب العمل بدوام جزئي؟"
+  },
+  {
+    "level": "B1",
+    "mode": "discussion",
+    "de": "Lohnt sich eine Mitgliedschaft im Fitnessstudio?",
+    "fr": "L'abonnement à une salle de sport vaut-il la peine ?",
+    "en": "Is a gym membership worthwhile?",
+    "ar": "هل يستحق الاشتراك في النادي الرياضي؟"
+  },
+  {
+    "level": "B1",
+    "mode": "discussion",
+    "de": "Sollte man secondhand kaufen?",
+    "fr": "Devrait-on acheter d'occasion ?",
+    "en": "Should we buy second-hand?",
+    "ar": "هل ينبغي شراء الأشياء المستعملة؟"
+  },
+  {
+    "level": "B1",
+    "mode": "discussion",
+    "de": "Allein wohnen oder in einer Wohngemeinschaft?",
+    "fr": "Vivre seul ou en colocation ?",
+    "en": "Living alone or in a shared flat?",
+    "ar": "السكن بمفردك أم في سكن مشترك؟"
+  },
+  {
+    "level": "B1",
+    "mode": "discussion",
+    "de": "Sind Schuluniformen eine gute Idee?",
+    "fr": "Les uniformes scolaires sont-ils une bonne idée ?",
+    "en": "Are school uniforms a good idea?",
+    "ar": "هل الزي المدرسي فكرة جيدة؟"
+  },
+  {
+    "level": "B1",
+    "mode": "discussion",
+    "de": "Früh aufstehen oder spät arbeiten?",
+    "fr": "Se lever tôt ou travailler tard ?",
+    "en": "Getting up early or working late?",
+    "ar": "الاستيقاظ مبكرًا أم العمل لوقت متأخر؟"
+  },
+  {
+    "level": "B1",
+    "mode": "presentation",
+    "de": "Mein Traumberuf",
+    "fr": "Mon métier de rêve",
+    "en": "My dream job",
+    "ar": "مهنة أحلامي"
+  },
+  {
+    "level": "B1",
+    "mode": "presentation",
+    "de": "Geschenke und Konsum",
+    "fr": "Cadeaux et consommation",
+    "en": "Gifts and consumption",
+    "ar": "الهدايا والاستهلاك"
+  },
+  {
+    "level": "B1",
+    "mode": "presentation",
+    "de": "Zeit mit der Familie",
+    "fr": "Passer du temps en famille",
+    "en": "Spending time with family",
+    "ar": "قضاء الوقت مع العائلة"
+  },
+  {
+    "level": "B1",
+    "mode": "presentation",
+    "de": "Freiwilligenarbeit in meiner Stadt",
+    "fr": "Bénévolat dans ma ville",
+    "en": "Volunteering in my city",
+    "ar": "العمل التطوعي في مدينتي"
+  },
+  {
+    "level": "B1",
+    "mode": "presentation",
+    "de": "Lernen mit Musik",
+    "fr": "Apprendre avec la musique",
+    "en": "Learning with music",
+    "ar": "التعلم بالموسيقى"
+  },
+  {
+    "level": "B1",
+    "mode": "presentation",
+    "de": "Mein Umgang mit Geld",
+    "fr": "Ma gestion de l'argent",
+    "en": "How I manage money",
+    "ar": "كيف أدير أموالي"
+  },
+  {
+    "level": "B1",
+    "mode": "presentation",
+    "de": "Gesund bleiben im Winter",
+    "fr": "Rester en bonne santé en hiver",
+    "en": "Staying healthy in winter",
+    "ar": "الحفاظ على الصحة في الشتاء"
+  },
+  {
+    "level": "B1",
+    "mode": "presentation",
+    "de": "Öffentliche Parks und Grünflächen",
+    "fr": "Parcs et espaces verts",
+    "en": "Public parks and green spaces",
+    "ar": "الحدائق والمساحات الخضراء"
+  },
+  {
+    "level": "B1",
+    "mode": "presentation",
+    "de": "Ein neues Hobby anfangen",
+    "fr": "Commencer un nouveau loisir",
+    "en": "Starting a new hobby",
+    "ar": "بدء هواية جديدة"
+  },
+  {
+    "level": "B1",
+    "mode": "presentation",
+    "de": "Fehler beim Sprachenlernen",
+    "fr": "Les erreurs dans l'apprentissage des langues",
+    "en": "Mistakes in language learning",
+    "ar": "الأخطاء في تعلم اللغات"
+  },
+  {
+    "level": "B2",
+    "mode": "repeat",
+    "de": "Konzessivsätze mit auch wenn und selbst wenn",
+    "fr": "Concessives avec auch wenn et selbst wenn",
+    "en": "Concessive clauses with auch wenn and selbst wenn",
+    "ar": "جمل التنازل باستعمال auch wenn وselbst wenn"
+  },
+  {
+    "level": "B2",
+    "mode": "repeat",
+    "de": "Indirekte Rede mit Konjunktiv I",
+    "fr": "Discours indirect au Konjunktiv I",
+    "en": "Reported speech with Konjunktiv I",
+    "ar": "الكلام غير المباشر بصيغة Konjunktiv I"
+  },
+  {
+    "level": "B2",
+    "mode": "repeat",
+    "de": "Ursache und Folge präzise verbinden",
+    "fr": "Relier précisément cause et conséquence",
+    "en": "Linking cause and effect precisely",
+    "ar": "الربط الدقيق بين السبب والنتيجة"
+  },
+  {
+    "level": "B2",
+    "mode": "repeat",
+    "de": "Einwände anerkennen und entkräften",
+    "fr": "Reconnaître et réfuter les objections",
+    "en": "Acknowledging and addressing objections",
+    "ar": "الاعتراف بالاعتراضات والرد عليها"
+  },
+  {
+    "level": "B2",
+    "mode": "repeat",
+    "de": "Vermutungen vorsichtig formulieren",
+    "fr": "Formuler des hypothèses avec prudence",
+    "en": "Expressing assumptions cautiously",
+    "ar": "صياغة الافتراضات بحذر"
+  },
+  {
+    "level": "B2",
+    "mode": "repeat",
+    "de": "Nominalstil mündlich vereinfachen",
+    "fr": "Simplifier oralement le style nominal",
+    "en": "Simplifying nominal style in speech",
+    "ar": "تبسيط الأسلوب الاسمي شفهيًا"
+  },
+  {
+    "level": "B2",
+    "mode": "repeat",
+    "de": "Bedingungen mit sofern und falls",
+    "fr": "Conditions avec sofern et falls",
+    "en": "Conditions with sofern and falls",
+    "ar": "الشروط باستعمال sofern وfalls"
+  },
+  {
+    "level": "B2",
+    "mode": "repeat",
+    "de": "Vor- und Nachteile gegenüberstellen",
+    "fr": "Mettre en balance avantages et inconvénients",
+    "en": "Comparing advantages and disadvantages",
+    "ar": "الموازنة بين المزايا والعيوب"
+  },
+  {
+    "level": "B2",
+    "mode": "repeat",
+    "de": "Zitate und Quellen mündlich wiedergeben",
+    "fr": "Rapporter oralement des citations et sources",
+    "en": "Reporting quotes and sources orally",
+    "ar": "نقل الاقتباسات والمصادر شفهيًا"
+  },
+  {
+    "level": "B2",
+    "mode": "repeat",
+    "de": "Komplexe Sachverhalte verständlich erklären",
+    "fr": "Expliquer clairement des faits complexes",
+    "en": "Explaining complex matters clearly",
+    "ar": "شرح الأمور المعقدة بوضوح"
+  },
+  {
+    "level": "B2",
+    "mode": "roleplay",
+    "de": "Über eine Beförderung sprechen",
+    "fr": "Parler d'une promotion",
+    "en": "Discussing a promotion",
+    "ar": "الحديث عن ترقية"
+  },
+  {
+    "level": "B2",
+    "mode": "roleplay",
+    "de": "Eine Vertragsklausel klären",
+    "fr": "Clarifier une clause contractuelle",
+    "en": "Clarifying a contract clause",
+    "ar": "توضيح بند تعاقدي"
+  },
+  {
+    "level": "B2",
+    "mode": "roleplay",
+    "de": "Eine Sitzung moderieren",
+    "fr": "Animer une réunion",
+    "en": "Moderating a meeting",
+    "ar": "إدارة اجتماع"
+  },
+  {
+    "level": "B2",
+    "mode": "roleplay",
+    "de": "Mit einer Versicherung verhandeln",
+    "fr": "Négocier avec une assurance",
+    "en": "Negotiating with an insurer",
+    "ar": "التفاوض مع شركة التأمين"
+  },
+  {
+    "level": "B2",
+    "mode": "roleplay",
+    "de": "Einen Projektverzug besprechen",
+    "fr": "Discuter d'un retard de projet",
+    "en": "Discussing a project delay",
+    "ar": "مناقشة تأخر مشروع"
+  },
+  {
+    "level": "B2",
+    "mode": "roleplay",
+    "de": "Ein schwieriges Feedbackgespräch führen",
+    "fr": "Mener un entretien de feedback difficile",
+    "en": "Handling a difficult feedback meeting",
+    "ar": "إجراء محادثة صعبة حول الأداء"
+  },
+  {
+    "level": "B2",
+    "mode": "roleplay",
+    "de": "Eine Bürgerbeschwerde im Rathaus erklären",
+    "fr": "Expliquer une réclamation à la mairie",
+    "en": "Explaining a complaint at city hall",
+    "ar": "شرح شكوى في البلدية"
+  },
+  {
+    "level": "B2",
+    "mode": "roleplay",
+    "de": "Über barrierefreie Angebote beraten",
+    "fr": "Conseiller sur les offres accessibles",
+    "en": "Advising on accessible services",
+    "ar": "تقديم المشورة بشأن الخدمات الميسرة"
+  },
+  {
+    "level": "B2",
+    "mode": "roleplay",
+    "de": "Einen Liefervertrag aushandeln",
+    "fr": "Négocier un contrat de livraison",
+    "en": "Negotiating a supply contract",
+    "ar": "التفاوض على عقد توريد"
+  },
+  {
+    "level": "B2",
+    "mode": "roleplay",
+    "de": "Ein Missverständnis im internationalen Team klären",
+    "fr": "Résoudre un malentendu dans une équipe internationale",
+    "en": "Resolving a misunderstanding in an international team",
+    "ar": "حل سوء تفاهم داخل فريق دولي"
+  },
+  {
+    "level": "B2",
+    "mode": "planning",
+    "de": "Ein Mentoringprogramm aufbauen",
+    "fr": "Mettre en place un programme de mentorat",
+    "en": "Setting up a mentoring programme",
+    "ar": "إنشاء برنامج إرشاد"
+  },
+  {
+    "level": "B2",
+    "mode": "planning",
+    "de": "Eine Diskussionsrunde zur künstlichen Intelligenz organisieren",
+    "fr": "Organiser un débat sur l'intelligence artificielle",
+    "en": "Organising a debate on artificial intelligence",
+    "ar": "تنظيم نقاش حول الذكاء الاصطناعي"
+  },
+  {
+    "level": "B2",
+    "mode": "planning",
+    "de": "Ein Konzept für barrierefreie Veranstaltungen entwickeln",
+    "fr": "Concevoir des événements accessibles",
+    "en": "Designing accessible events",
+    "ar": "وضع تصور لفعاليات ميسرة"
+  },
+  {
+    "level": "B2",
+    "mode": "planning",
+    "de": "Eine Kampagne gegen Lebensmittelverschwendung planen",
+    "fr": "Planifier une campagne contre le gaspillage alimentaire",
+    "en": "Planning a campaign against food waste",
+    "ar": "التخطيط لحملة ضد هدر الطعام"
+  },
+  {
+    "level": "B2",
+    "mode": "planning",
+    "de": "Eine Berufsinformationsmesse organisieren",
+    "fr": "Organiser un salon d'orientation professionnelle",
+    "en": "Organising a careers fair",
+    "ar": "تنظيم معرض للتوجيه المهني"
+  },
+  {
+    "level": "B2",
+    "mode": "planning",
+    "de": "Ein Programm für betriebliche Integration erstellen",
+    "fr": "Créer un programme d'intégration professionnelle",
+    "en": "Creating a workplace integration programme",
+    "ar": "إنشاء برنامج للاندماج المهني"
+  },
+  {
+    "level": "B2",
+    "mode": "planning",
+    "de": "Einen Gemeinschaftsgarten gründen",
+    "fr": "Créer un jardin partagé",
+    "en": "Starting a community garden",
+    "ar": "إنشاء حديقة جماعية"
+  },
+  {
+    "level": "B2",
+    "mode": "planning",
+    "de": "Eine Konferenz mit kleinem Budget planen",
+    "fr": "Planifier une conférence à petit budget",
+    "en": "Planning a low-budget conference",
+    "ar": "التخطيط لمؤتمر بميزانية محدودة"
+  },
+  {
+    "level": "B2",
+    "mode": "planning",
+    "de": "Einen digitalen Lernraum gestalten",
+    "fr": "Concevoir un espace d'apprentissage numérique",
+    "en": "Designing a digital learning space",
+    "ar": "تصميم فضاء للتعلم الرقمي"
+  },
+  {
+    "level": "B2",
+    "mode": "planning",
+    "de": "Ein Nachbarschaftsprojekt für ältere Menschen planen",
+    "fr": "Planifier un projet de quartier pour les seniors",
+    "en": "Planning a neighbourhood project for older people",
+    "ar": "التخطيط لمشروع حي لكبار السن"
+  },
+  {
+    "level": "B2",
+    "mode": "discussion",
+    "de": "Sollte künstliche Intelligenz in Schulen erlaubt sein?",
+    "fr": "L'IA devrait-elle être autorisée à l'école ?",
+    "en": "Should AI be allowed in schools?",
+    "ar": "هل ينبغي السماح بالذكاء الاصطناعي في المدارس؟"
+  },
+  {
+    "level": "B2",
+    "mode": "discussion",
+    "de": "Ist ein bedingungsloses Grundeinkommen sinnvoll?",
+    "fr": "Un revenu de base universel est-il pertinent ?",
+    "en": "Is universal basic income worthwhile?",
+    "ar": "هل الدخل الأساسي الشامل مفيد؟"
+  },
+  {
+    "level": "B2",
+    "mode": "discussion",
+    "de": "Sollten Innenstädte autofrei werden?",
+    "fr": "Les centres-villes devraient-ils être sans voitures ?",
+    "en": "Should city centres be car-free?",
+    "ar": "هل ينبغي منع السيارات في مراكز المدن؟"
+  },
+  {
+    "level": "B2",
+    "mode": "discussion",
+    "de": "Sind Tierversuche in der Forschung vertretbar?",
+    "fr": "L'expérimentation animale est-elle justifiable en recherche ?",
+    "en": "Is animal testing in research justifiable?",
+    "ar": "هل التجارب على الحيوانات مبررة في البحث؟"
+  },
+  {
+    "level": "B2",
+    "mode": "discussion",
+    "de": "Sollten Universitäten Studiengebühren erheben?",
+    "fr": "Les universités devraient-elles facturer des frais de scolarité ?",
+    "en": "Should universities charge tuition fees?",
+    "ar": "هل ينبغي للجامعات فرض رسوم دراسية؟"
+  },
+  {
+    "level": "B2",
+    "mode": "discussion",
+    "de": "Ist Werbung für Kinderprodukte zu streng oder zu wenig reguliert?",
+    "fr": "La publicité pour les produits pour enfants est-elle trop ou pas assez réglementée ?",
+    "en": "Is advertising for children's products over- or under-regulated?",
+    "ar": "هل إعلانات منتجات الأطفال منظمة بشكل مفرط أم غير كافٍ؟"
+  },
+  {
+    "level": "B2",
+    "mode": "discussion",
+    "de": "Sollten Unternehmen die Umweltkosten ihrer Produkte offenlegen?",
+    "fr": "Les entreprises devraient-elles publier les coûts environnementaux de leurs produits ?",
+    "en": "Should companies disclose the environmental costs of their products?",
+    "ar": "هل ينبغي للشركات الإفصاح عن التكاليف البيئية لمنتجاتها؟"
+  },
+  {
+    "level": "B2",
+    "mode": "discussion",
+    "de": "Sollte man im Beruf regelmäßig die Stelle wechseln?",
+    "fr": "Faut-il changer régulièrement d'emploi ?",
+    "en": "Should people change jobs regularly?",
+    "ar": "هل ينبغي تغيير الوظيفة بانتظام؟"
+  },
+  {
+    "level": "B2",
+    "mode": "discussion",
+    "de": "Sind Noten in der Schule noch zeitgemäß?",
+    "fr": "Les notes scolaires sont-elles encore adaptées ?",
+    "en": "Are school grades still appropriate today?",
+    "ar": "هل الدرجات المدرسية لا تزال ملائمة؟"
+  },
+  {
+    "level": "B2",
+    "mode": "discussion",
+    "de": "Wie sinnvoll ist ein verpflichtendes soziales Jahr?",
+    "fr": "Quelle est l'utilité d'une année de service social obligatoire ?",
+    "en": "How useful is a compulsory year of social service?",
+    "ar": "ما فائدة سنة إلزامية من الخدمة الاجتماعية؟"
+  },
+  {
+    "level": "B2",
+    "mode": "presentation",
+    "de": "Berufliche Chancen durch Mehrsprachigkeit",
+    "fr": "Opportunités professionnelles grâce au plurilinguisme",
+    "en": "Career opportunities through multilingualism",
+    "ar": "الفرص المهنية بفضل تعدد اللغات"
+  },
+  {
+    "level": "B2",
+    "mode": "presentation",
+    "de": "Strategien gegen Einsamkeit",
+    "fr": "Stratégies contre la solitude",
+    "en": "Strategies against loneliness",
+    "ar": "استراتيجيات لمواجهة الوحدة"
+  },
+  {
+    "level": "B2",
+    "mode": "presentation",
+    "de": "Digitale Sicherheit im Alltag",
+    "fr": "Sécurité numérique au quotidien",
+    "en": "Digital safety in everyday life",
+    "ar": "الأمن الرقمي في الحياة اليومية"
+  },
+  {
+    "level": "B2",
+    "mode": "presentation",
+    "de": "Die Rolle von Weiterbildung im Erwachsenenalter",
+    "fr": "Le rôle de la formation à l'âge adulte",
+    "en": "The role of adult education",
+    "ar": "دور التكوين في سن الرشد"
+  },
+  {
+    "level": "B2",
+    "mode": "presentation",
+    "de": "Der Einfluss von Werbung auf Kaufentscheidungen",
+    "fr": "L'influence de la publicité sur les achats",
+    "en": "The influence of advertising on purchasing decisions",
+    "ar": "تأثير الإعلانات على قرارات الشراء"
+  },
+  {
+    "level": "B2",
+    "mode": "presentation",
+    "de": "Möglichkeiten der Vereinbarkeit von Familie und Beruf",
+    "fr": "Concilier vie familiale et professionnelle",
+    "en": "Ways of balancing family and work",
+    "ar": "سبل التوفيق بين الأسرة والعمل"
+  },
+  {
+    "level": "B2",
+    "mode": "presentation",
+    "de": "Nachhaltige Ernährung im Alltag",
+    "fr": "Alimentation durable au quotidien",
+    "en": "Sustainable eating in everyday life",
+    "ar": "التغذية المستدامة في الحياة اليومية"
+  },
+  {
+    "level": "B2",
+    "mode": "presentation",
+    "de": "Kulturelle Vielfalt am Arbeitsplatz",
+    "fr": "Diversité culturelle au travail",
+    "en": "Cultural diversity at work",
+    "ar": "التنوع الثقافي في مكان العمل"
+  },
+  {
+    "level": "B2",
+    "mode": "presentation",
+    "de": "Lebenslanges Lernen mit digitalen Werkzeugen",
+    "fr": "Apprendre tout au long de la vie avec les outils numériques",
+    "en": "Lifelong learning with digital tools",
+    "ar": "التعلم مدى الحياة بالأدوات الرقمية"
+  },
+  {
+    "level": "B2",
+    "mode": "presentation",
+    "de": "Die Bedeutung von Medienkompetenz für junge Menschen",
+    "fr": "L'importance de l'éducation aux médias pour les jeunes",
+    "en": "The importance of media literacy for young people",
+    "ar": "أهمية الثقافة الإعلامية للشباب"
+  }
+]
 export const topics:Record<Level,Topic[]> = {
- B1:[...originalTopics.B1.map(item=>({...item,level:'B1' as const,mode:'discussion' as const})),...addedTopics.filter(t=>t.level==='B1')],
- B2:[...originalTopics.B2.map(item=>({...item,level:'B2' as const,mode:'discussion' as const})),...addedTopics.filter(t=>t.level==='B2')],
+ A1:v71Topics.filter(t=>t.level==='A1'),
+ A2:v71Topics.filter(t=>t.level==='A2'),
+ B1:[...originalTopics.B1.map(item=>({...item,level:'B1' as const,mode:'discussion' as const})),...addedTopics.filter(t=>t.level==='B1'),...v71Topics.filter(t=>t.level==='B1'&&!addedTopics.some(x=>x.level===t.level&&x.mode===t.mode&&x.de===t.de)&&!(t.mode==='discussion'&&originalTopics.B1.some(x=>x.de===t.de)))],
+ B2:[...originalTopics.B2.map(item=>({...item,level:'B2' as const,mode:'discussion' as const})),...addedTopics.filter(t=>t.level==='B2'),...v71Topics.filter(t=>t.level==='B2'&&!addedTopics.some(x=>x.level===t.level&&x.mode===t.mode&&x.de===t.de)&&!(t.mode==='discussion'&&originalTopics.B2.some(x=>x.de===t.de)))],
 }
 export function isValidTopic(level:Level,topic:string,mode?:SpeakingMode){return topics[level].some(t=>t.de===topic&&(!mode||t.mode===mode))}
+
+
+export const speakingLevels = ['A1','A2','B1','B2'] as const
+export function isValidLevel(value:unknown):value is Level {return typeof value==='string' && (speakingLevels as readonly string[]).includes(value)}
+export const speakingLevelGuide:Record<Level,string>={
+ A1:'Sprich langsam, deutlich, in sehr kurzen Sätzen mit häufigen Wörtern. Frage nur eine einfache Sache auf einmal. Akzeptiere kurze passende Antworten und hilf mit Satzanfängen. Keine komplexe Argumentation. Bei einer Präsentation genügen wenige einfache Sätze über den Alltag.',
+ A2:'Sprich klar und einfach über vertraute Situationen. Bitte um kurze zusammenhängende Antworten, einfache Gründe und Erlebnisse. Hilf bei Wortfindung. Keine komplexe Argumentation oder abstrakten Anforderungen.',
+ B1:'Sprich in klaren, einfachen Sätzen. Bitte um zusammenhängende Antworten, eigene Erfahrungen, Gründe, Beispiele und einfache Begründungen.',
+ B2:'Sprich natürlich, klar und auf B2-Niveau. Fordere differenzierte Gründe, Beispiele, Alternativen und zusammenhängende Argumente; vereinfache bei Schwierigkeiten.'
+}
+export const speakingAssessmentGuide:Record<Level,string>={
+ A1:'A1: reward intelligible basic words and short simple sentences about familiar needs, personal information, simple questions and requests. Accept short relevant answers and normal beginner support. Do not require complex syntax, extended speeches or developed arguments.',
+ A2:'A2: reward simple everyday communication, short connected descriptions, routine exchanges, basic past experiences and simple reasons. Do not demand B1/B2 argumentation; normal simple prompts are acceptable.',
+ B1:'B1: reward connected speech on familiar topics, descriptions of experiences, clear reasons and opinions, and ability to sustain routine interaction. Some mistakes are compatible with strong B1 performance.',
+ B2:'B2: reward clear detailed connected speech, appropriate vocabulary, grammatical control, structured reasons and examples, weighing alternatives and spontaneous relevant interaction. Do not demand C1/C2 performance.'
+}
+const beginnerSteps:Record<SpeakingMode,readonly string[]>={
+ repeat:['Kurzen Satz hören','Nachsprechen','Wörter üben','Noch einmal sprechen'],
+ roleplay:['Situation verstehen','Begrüßen','Einfache Fragen und Antworten','Lösung und Abschied'],
+ planning:['Was machen wir?','Wann und wo?','Was brauchen wir?','Plan vereinbaren'],
+ discussion:['Einfache Frage verstehen','Eigene Antwort geben','Ein Beispiel oder einen Grund nennen','Weitere kurze Fragen beantworten'],
+ presentation:['Thema nennen','Einfache Sätze zum Thema sprechen','Kurze Fragen beantworten']
+}
+export function speakingSteps(level:Level,mode:SpeakingMode):readonly string[]{return level==='A1'||level==='A2'?beginnerSteps[mode]:modes[mode].steps}
+export function speakingModePrompt(level:Level,mode:SpeakingMode):string {return level==='A1'||level==='A2'?'Übe die gewählte Aufgabe Schritt für Schritt entsprechend der einfachen Struktur und dem Niveau. Keine langen Vorträge oder komplexe Begründungen; hilf mit kurzen Fragen, einfachen Beispielen und Satzanfängen.':modes[mode].prompt}
+
+// DE_SPEAKING_V71

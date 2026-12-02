@@ -16,7 +16,7 @@ export type TranscriptLine = { role: 'examiner' | 'student'; text: string }
 export type LiveError = '' | 'mic' | 'connection'
 
 type StartOptions = {
-  level: 'B1' | 'B2'
+  level: 'A1' | 'A2' | 'B1' | 'B2'
   topic: string
   voiceGender: 'male' | 'female'
   mode: SpeakingMode
@@ -331,3 +331,5 @@ export function useGeminiLive() {
 // DE_V65_PRUEFER
 
 // DE_V70_IMMERSION
+
+// DE_SPEAKING_V71
