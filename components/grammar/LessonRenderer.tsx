@@ -1,5 +1,6 @@
 'use client'
 
+import MobileGrammarToggle from '@/components/grammar/MobileGrammarToggle'
 import Image from 'next/image'
 import { useEffect, useRef } from 'react'
 import { useLanguage } from '@/contexts/LanguageContext'
@@ -144,7 +145,7 @@ export default function LessonRenderer({ lesson, onStart }: { lesson: LessonDefi
   const labels = {fr:['Sommaire','Section','Commencer le Meistertraining'],de:['Inhalt','Abschnitt','Meistertraining starten'],ar:['المحتويات','القسم','ابدأ التدريب الأساسي'],en:['Contents','Section','Start Meistertraining']}[language]
   return (
     <div ref={lessonLayout} className="studio-lesson-layout de24-lesson-layout" dir={isRTL ? 'rtl' : 'ltr'}>
-      <nav className="studio-lesson-nav" aria-label={labels[0]}><strong>{labels[0]}</strong><div className="de24-lesson-nav-scroll">{lesson.blocks.map((block,i)=><a key={block.id} href={`#lesson-${block.id}`}><span>{String(i+1).padStart(2,'0')}</span>{'title' in block && block.title ? <span className="studio-lesson-nav-title"><BilingualTitle value={block.title} language={language} /></span> : `${labels[1]} ${i+1}`}</a>)}</div></nav>
+      <nav className="studio-lesson-nav" aria-label={labels[0]}><MobileGrammarToggle kind="lesson"/><strong>{labels[0]}</strong><div className="de24-lesson-nav-scroll">{lesson.blocks.map((block,i)=><a key={block.id} href={`#lesson-${block.id}`}><span>{String(i+1).padStart(2,'0')}</span>{'title' in block && block.title ? <span className="studio-lesson-nav-title"><BilingualTitle value={block.title} language={language} /></span> : `${labels[1]} ${i+1}`}</a>)}</div></nav>
     <article className="studio-lesson mx-auto w-full max-w-5xl space-y-6" dir={isRTL ? 'rtl' : 'ltr'}>
       <header className="studio-lesson-hero">
         <p className="text-sm font-semibold tracking-wide text-blue-200">Lektion</p>
@@ -242,3 +243,5 @@ export default function LessonRenderer({ lesson, onStart }: { lesson: LessonDefi
     </div>
   )
 }
+
+// DE_GRAMMAR_MOBILE_MINI_V68

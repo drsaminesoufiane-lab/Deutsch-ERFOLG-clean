@@ -1,9 +1,12 @@
 'use client'
+import {useLanguage as useDe68Language} from '@/contexts/LanguageContext'
 import MobileGrammarToggle from '@/components/grammar/MobileGrammarToggle'
 import {useEffect,useRef,type ReactNode} from 'react'
 
 // The original chapter styles remain the source of colours and expanded dimensions.
 export default function GrammarFloatingNavigation({children}:{children:ReactNode}){
+ const {language:de68Lang}=useDe68Language() // DE_GRAMMAR_MOBILE_MINI_V68
+
  const anchor=useRef<HTMLDivElement>(null),panel=useRef<HTMLElement>(null)
  useEffect(()=>{
   const el=panel.current,marker=anchor.current;if(!el||!marker)return
@@ -43,7 +46,7 @@ export default function GrammarFloatingNavigation({children}:{children:ReactNode
    // DE_GRAMMAR_MOBILE_PREMIUM_V67: no sticky overlay on mobile; preserve global header offset.
    if(window.matchMedia('(max-width: 900px)').matches){
     el.removeAttribute('data-de19-compress');el.style.setProperty('--de19-p','0');dirty=true;
-    el.closest<HTMLElement>('.grammar-page-shell')?.style.setProperty('--de19-navigation-height',Math.ceil(floor+12)+'px');
+    el.closest<HTMLElement>('.grammar-page-shell')?.style.setProperty('--de19-navigation-height',Math.ceil(floor+el.getBoundingClientRect().height+12)+'px');
     return
    }
    // DE_GRAMMAR_METAL_V28 — dock to the actual sidebar and align the first chapter hero.
@@ -122,9 +125,9 @@ export default function GrammarFloatingNavigation({children}:{children:ReactNode
   }
   el.addEventListener('click',onTabClick,true)
   const observer=new MutationObserver(recapture);observer.observe(el,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','aria-pressed','aria-current','hidden']})
-  const ro=typeof ResizeObserver==='undefined'?null:new ResizeObserver(schedule);const header=document.querySelector<HTMLElement>('[data-de16-header]');if(header)ro?.observe(header);document.querySelectorAll<HTMLElement>('.student-sidebar,.de-student-sidebar,.sidebar').forEach(node=>ro?.observe(node))
+  const ro=typeof ResizeObserver==='undefined'?null:new ResizeObserver(schedule);const header=document.querySelector<HTMLElement>('[data-de16-header]');if(header)ro?.observe(header);ro?.observe(el);document.querySelectorAll<HTMLElement>('.student-sidebar,.de-student-sidebar,.sidebar').forEach(node=>ro?.observe(node))
   window.addEventListener('scroll',schedule,true);window.addEventListener('resize',recapture);schedule()
   return()=>{document.documentElement.style.removeProperty('--de21-back-left');document.documentElement.style.removeProperty('--de21-back-top');disposed=true;if(frame)cancelAnimationFrame(frame);if(jumpFrame)cancelAnimationFrame(jumpFrame);el.removeEventListener('click',onTabClick,true);observer.disconnect();ro?.disconnect();window.removeEventListener('scroll',schedule,true);window.removeEventListener('resize',recapture);el.closest<HTMLElement>('.grammar-page-shell')?.style.removeProperty('--de19-navigation-height')}
  },[])
- return <><div ref={anchor} className="de19-grammar-anchor" aria-hidden="true"/><section ref={panel} className="de17-grammar-sticky de19-grammar-sticky" aria-label="Lektion · Meistertraining · Extra-Kick">{children}<MobileGrammarToggle kind="summary"/></section></>
+ return <><div ref={anchor} className="de19-grammar-anchor" aria-hidden="true"/><section ref={panel} className="de17-grammar-sticky de19-grammar-sticky" data-de68-lang={de68Lang} aria-label="Lektion · Meistertraining · Extra-Kick">{children}<MobileGrammarToggle kind="summary"/></section></>
 }
