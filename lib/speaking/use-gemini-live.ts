@@ -248,7 +248,7 @@ export function useGeminiLive() {
         const silent=micCtx.createGain();silent.gain.value=0
         source.connect(worklet);worklet.connect(silent);silent.connect(micCtx.destination)
         stage='LIVE_GREETING'
-        session.sendRealtimeInput({text:'Die Übung beginnt jetzt. Stelle dich mit deinem festgelegten Namen vor, nenne Thema und ersten Schritt und beginne.'})
+        session.sendRealtimeInput({text:'Die mündliche Prüfungssimulation beginnt jetzt. Begrüße mich als Prüfer oder Prüferin mit deinem festgelegten Namen. Bitte mich zuerst, mich kurz vorzustellen, und warte auf meine Antwort. Erst danach leite zum ausgewählten Thema und ersten Schritt über.'})
         startingRef.current=false;setStatus('live');return true
       }catch{
         if(!active())return false
@@ -276,3 +276,4 @@ export function useGeminiLive() {
 
   return { status, error, diagnostic, transcript, start, stop, sendText }
 }
+// DE_V65_PRUEFER

@@ -289,22 +289,25 @@ function PedagogicalFeedback({ correction, question, answer, language }: {
 // DE_GRAMMAR_ALL_QUESTIONS_V49 — presentation only.
 const de49InstructionStart = /^(?:Choisissez|Sélectionnez|Cochez|Complétez|Remplissez|Associez|Reliez|Classez|Remettez|Ordonnez|Indiquez|Écrivez|Ecrivez|Rédigez|Dites|Corrigez|Conjuguez|Transformez|Formez|Wählen\s+Sie|Wähle|Kreuzen\s+Sie|Kreuze|Ergänzen\s+Sie|Ergänze|Ordnen\s+Sie|Ordne|Verbinden\s+Sie|Verbinde|Schreiben\s+Sie|Schreibe|Setzen\s+Sie|Setze|Bilden\s+Sie|Bilde|Entscheiden\s+Sie|Entscheide|Korrigieren\s+Sie|Korrigiere|Choose|Select|Complete|Fill\s+in|Match|Connect|Put\s+the|Reorder|Arrange|Write|Decide|Correct|Conjugate|Tick|اختر|اختَر|أكمل|أكْمِل|حدد|حدّد|رتب|رتّب|صل|اكتب|صحح|صحّح)(?=\s|[:：.!?؟]|$)/iu
 const de49HintEnd = /\s*(\((?:Artikel|Pronomen|Verb|Kasus|Tempus|Genus|Numerus|Adjektiv|Präposition|Form|Nomen|Person|Plural|Singular|Modus|Article|Pronom|Verbe|Nom|Adjectif|Préposition|Temps|Cas|Tense|Case|Noun|Adjective|Preposition)\s*:[^()]+\))\s*$/iu
+// DE_GRAMMAR_TYPOGRAPHY_V64 — recognize grammatical questions as instructions, not example sentences.
+const de64MetaStart = /^(?:(?:La|Cette)\s+(?:phrase|proposition|forme|réponse|construction|formulation|affirmation)\s+(?:est(?:[- ]elle)?|contient|respecte|convient)|(?:Le|Ce)\s+(?:mot|verbe|pronom|texte|groupe)\s+(?:est(?:[- ]il)?|convient|correspond)|(?:Les|Ces)\s+(?:phrases|formes|réponses|affirmations)\s+sont(?:[- ]elles)?|(?:Quel(?:le)?s?|Dans quel(?:le)?|Avec quel(?:le)?|À quel(?:le)?|Comment|Pourquoi)\s+(?:[\s\S]{0,100}\b(?:pronom|verbe|article|phrase|forme|accord|cas|temps|mot|préposition|réponse|adjectif|conjugaison|terminaison|ordre|genre|pluriel|singulier)\b)|Est-ce\s+que\s+(?:la|le|cette|ce)\s+(?:phrase|forme|mot|verbe|pronom|réponse)|Vrai\s+ou\s+faux|Correct\s+ou\s+incorrect|(?:Ist|Sind)\s+(?:(?:der|die|das|dieser|diese|dieses)\s+(?:Satz|Sätze|Aussage|Aussagen|Form|Formen|Antwort|Antworten|Wort|Wörter|Verb|Verben|Pronomen|Artikel))|(?:Welche[rns]?|Welches|Mit welchem|In welchem|Wie)\s+(?:[\s\S]{0,100}\b(?:Pronomen|Verb|Artikel|Satz|Form|Kasus|Tempus|Wort|Präposition|Antwort|Adjektiv|Endung|Wortstellung|Plural|Singular)\b)|Richtig\s+oder\s+falsch|(?:Is|Are)\s+(?:the|this|these)\s+(?:sentence|sentences|statement|statements|form|forms|answer|answers|word|words|verb|verbs|pronoun|pronouns|article|articles)|(?:Which|What|How)\s+(?:[\s\S]{0,100}\b(?:pronoun|verb|article|sentence|form|case|tense|word|preposition|answer|adjective|ending|word order|plural|singular)\b)|True\s+or\s+false|Correct\s+or\s+incorrect|هل\s+(?:هذه\s+)?(?:الجملة|العبارة|الصيغة|الإجابة|الكلمة|الفعل|الضمير)|(?:ما|أي|أين|كيف)\s+(?:[\s\S]{0,70}(?:الضمير|الفعل|الجملة|الكلمة|الصيغة|الإجابة|الترتيب|الحرف))|صحيح\s+أم\s+خطأ)(?=\s|[:：.!?؟]|$)/iu
+function de64IsInstruction(text:string) { return de49InstructionStart.test(text) || de64MetaStart.test(text) }
 function de49Parts(raw: string, allowPrefix = true) {
   let phrase = raw.trim(); const directives: string[] = [], hints: string[] = []
   // Only explicit separator boundaries. Never infer a translation or rewrite a sentence.
   const boundaries = /\s+[—–]\s+|\r?\n+/gu
   for (const m of phrase.matchAll(boundaries)) {
     const at = m.index ?? 0, tail = phrase.slice(at + m[0].length).trim()
-    if (at > 0 && de49InstructionStart.test(tail) && !/_{3,}/.test(tail) && !de49InstructionStart.test(phrase.slice(0,at).trim())) {
+    if (at > 0 && de64IsInstruction(tail) && !/_{3,}/.test(tail) && !de64IsInstruction(phrase.slice(0,at).trim())) {
       directives.push(tail); phrase = phrase.slice(0,at).trim(); break
     }
   }
-  if (allowPrefix && de49InstructionStart.test(phrase)) {
+  if (allowPrefix && de64IsInstruction(phrase)) {
     // A complete command followed by an explicit separator and content, not arbitrary punctuation.
     const prefix = /^([^\r\n—–]+?[.!?؟])\s*(?:[—–]\s+|\r?\n+)([\s\S]+)$/u.exec(phrase)
     const colon = /^([^:\r\n]{1,160})[:：]\s+([\s\S]+)$/u.exec(phrase)
     const match = prefix || (colon && /_{3,}/.test(colon[2]) ? colon : null)
-    if (match && !/_{3,}/.test(match[1]) && !de49InstructionStart.test(match[2].trim())) {
+    if (match && !/_{3,}/.test(match[1]) && !de64IsInstruction(match[2].trim())) {
       directives.unshift(match[1].trim() + (match === colon ? ':' : '')); phrase=match[2].trim()
     } else if (!/_{3,}/.test(phrase) && !/[\r\n]/.test(phrase) && !de49HintEnd.test(phrase)) {
       directives.unshift(phrase); phrase=''
@@ -333,7 +336,9 @@ function De49QuestionHeading({question,language}:{question:PublicQuestion;langua
   // These formats already supply their own content; avoid only exact duplicates.
   const structured=question.type==='fill_blank'?question.sentence:question.type==='true_false'?question.statement:question.type==='writing'?question.promptText[language]:''
   const same=structured && parts.phrase.trim()===structured.trim()
-  const phrase=same?'':parts.phrase
+  const metaOnly = question.type==='true_false' && !!structured && !same && !directives.length && !!parts.phrase && !/_{3,}/.test(parts.phrase)
+  if (metaOnly) directives.push(parts.phrase)
+  const phrase=same||metaOnly?'':parts.phrase
   const writing=question.type==='writing' && structured && structured.trim()!==raw.trim() && !directives.includes(structured.trim()) ? structured : ''
   return <div className="de49-heading">
     {directives.map(t=><p key={t} className="de49-directive" dir="auto">{t}</p>)}

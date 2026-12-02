@@ -3183,3 +3183,27 @@ html body .de39-chat .de51-chat-head .de51-subtitle{display:block;margin:3px 0 0
 html body .de39-chat .de51-chat-head .de453-icon{align-self:center;flex:0 0 28px;min-width:28px!important;width:28px!important;height:28px!important;color:#736c60!important}
 @media(max-height:480px){html body .de39-chat .de51-chat-head .de51-portrait{width:42px;height:44px;flex-basis:42px!important}html body .de39-chat .de39-head.de51-chat-head{padding:4px 8px!important}}
 /* FIN DE51_HELP_CHAT_PORTRAIT */
+
+
+/* DE_GRAMMAR_TYPOGRAPHY_V64 — shared exercise hierarchy; Campus colours inherited. */
+html:root body .grammar-renderer .studio-question .de49-heading .de49-directive,
+html:root body .grammar-renderer .studio-question .de49-directive.de49-directive {
+  font-family:inherit!important;font-size:.86rem!important;font-weight:550!important;line-height:1.55!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;
+  padding:0!important;margin:0!important;text-align:start!important;white-space:pre-wrap;overflow-wrap:anywhere;
+}
+html:root body .grammar-renderer .studio-question .de49-heading .de49-phrase,
+html:root body .grammar-renderer .studio-question .de49-sentence.de49-sentence {
+  font-family:inherit!important;font-size:1.06rem!important;font-weight:600!important;letter-spacing:normal!important;
+  line-height:1.7!important;text-transform:none!important;
+}
+html:root body .grammar-renderer .studio-question .de49-sentence.de49-sentence {line-height:2!important;}
+html:root body .grammar-renderer .studio-question .de49-sentence.de49-sentence span,
+html:root body .grammar-renderer .studio-question .de49-sentence.de49-sentence .studio-blank {
+  font-family:inherit!important;font-size:inherit!important;font-weight:inherit!important;letter-spacing:normal!important;
+}
+@media(max-width:900px){
+ html:root body .grammar-renderer .studio-question .de49-heading .de49-phrase,
+ html:root body .grammar-renderer .studio-question .de49-sentence.de49-sentence{font-size:1rem!important;}
+}
+/* FIN_DE_GRAMMAR_TYPOGRAPHY_V64 */
