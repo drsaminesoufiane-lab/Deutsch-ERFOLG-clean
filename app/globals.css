@@ -3455,3 +3455,47 @@ html:root body .grammar-renderer .studio-question .de49-sentence.de49-sentence .
 .student-global-layout .de73-sidebar-rank small{margin-inline-start:auto;text-align:end;font-size:9px;color:#d5dce6;overflow-wrap:anywhere;}
 .de73-sidebar-track{height:4px;border-radius:4px;background:#ffffff24;overflow:hidden;}
 .de73-sidebar-track i{display:block;height:100%;background:#d6b56d;border-radius:4px;transition:width .4s ease;}
+
+/* DE_STUDENT_EXPERIENCE_V73_2 — refinements only; preserve live theme variables. */
+.student-global-layout .student-sidebar .student-menu :is(a.student-menu-item,button.student-menu-item){font-family:var(--de-typography-ui,inherit)!important;font-size:13px!important;font-weight:550!important;line-height:1.35!important;letter-spacing:0!important;min-height:40px!important;padding-block:8px!important;color:#f0f3f6!important;box-sizing:border-box;}
+.student-global-layout .student-sidebar .student-menu :is(a.student-menu-item,button.student-menu-item)>svg:first-child{width:18px!important;height:18px!important;flex:none;color:#d8e0e9!important;}
+.student-global-layout .student-sidebar .student-menu .student-menu-item.active{background:#ffffff12!important;color:#fff!important;font-weight:700!important;border-inline-start:2px solid #d6b56d!important;}
+.student-global-layout .student-sidebar .student-menu .de73-speaking-link{background:#d6b56d!important;color:#172b4d!important;font-weight:750!important;}
+.student-global-layout .student-sidebar .student-menu .de73-speaking-link>svg:first-child{color:#172b4d!important;}
+.student-global-layout .student-sidebar .student-menu .de73-menu-child{font-size:12px!important;font-weight:500!important;}
+.student-global-layout .student-sidebar .de73-sidebar-rank small{font-size:10px!important;color:#e5eaf0!important;}
+.student-global-layout .student-sidebar .de73-sidebar-rank .de732-xp-left{font-size:10px;color:#dfe5ec!important;text-align:center;line-height:1.35;padding-top:2px;}
+.student-global-layout [data-de16-header]{min-height:64px!important;padding:7px clamp(12px,2vw,22px)!important;border-bottom:1px solid #d6b56d90!important;}
+.student-global-layout [data-de16-header] .de-shared-brand{color:#e2e8f0!important;letter-spacing:.12em!important;font-size:10px!important;font-weight:650!important;}
+.student-global-layout [data-de16-header] :is(h1,h2){color:#fff!important;}
+.student-global-layout [data-de16-header] .de18-header-actions{gap:12px!important;align-items:center!important;}
+.student-global-layout [data-de16-header] .de-n16-bell{width:42px!important;height:42px!important;background:#ffffff0d!important;border:1px solid #ffffff30!important;border-radius:12px!important;color:#fff!important;box-shadow:none!important;}
+.student-global-layout [data-de16-header] .de-n16-bell svg{color:#fff!important;}
+.student-global-layout [data-de16-header] .de73-profile-trigger{width:auto;height:auto;min-height:46px;border-radius:10px;gap:10px;display:flex;align-items:center;text-align:start;color:#fff!important;}
+.de732-avatar-wrap{position:relative;display:inline-flex;flex:none;overflow:visible;}
+.de732-avatar-wrap .de73-avatar-badge{right:-4px;bottom:-4px;}
+.de732-profile-copy{display:grid;gap:4px;min-width:0;max-width:180px;}
+.student-global-layout [data-de16-header] .de732-profile-name{font-size:13px!important;font-weight:700!important;color:#fff!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.de732-profile-meta{display:flex;align-items:center;gap:8px;line-height:1.15;font-size:11px;}
+.student-global-layout [data-de16-header] .de732-pro{display:inline-flex;align-items:center;gap:4px;color:#f5dca3!important;font-weight:700!important;}
+.student-global-layout [data-de16-header] .de732-pro svg{color:#f5dca3!important;}
+.student-global-layout [data-de16-header] .de732-level{color:#e6edf5!important;background:transparent!important;border:0!important;font-weight:600!important;}
+.student-global-layout [data-de16-header] .de732-chevron{color:#e6edf5!important;flex:none;}
+.de73-profile-pop{width:min(292px,calc(100vw - 24px));max-height:calc(100dvh - 82px);overflow:auto;overscroll-behavior:contain;}
+.de73-profile-pop .de732-pop-progress{padding:12px 14px 10px;background:var(--de73-primary);color:#fff!important;border-top:1px solid #ffffff20;}
+.de732-pop-progress>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;}
+.student-global-layout [data-de16-header] .de732-pop-progress small{color:#e7d6ab!important;font-size:10px;}
+.de73-profile-pop .de732-pop-progress .de73-progress{margin:8px 0 5px;}
+.student-global-layout [data-de16-header] .de73-profile-pop-hero strong{color:#fff!important;overflow-wrap:anywhere;}
+.student-global-layout [data-de16-header] .de73-profile-pop>button:last-child{color:#9d3b39!important;}
+.de73-badge .de732-gold-emblem{position:absolute;left:22%;top:23%;width:56%;height:49%;object-fit:contain;display:block;pointer-events:none;filter:drop-shadow(0 1px 0 #0008);}
+.de73-reward-card[data-unlocked=false] .de73-badge{filter:grayscale(.6);opacity:.55;}
+@media(min-width:901px){.student-global-layout [data-de16-header] .de-shared-mark{display:none!important;}}
+@media(max-width:900px){.student-global-layout [data-de16-header]{min-height:60px!important;padding:6px 10px!important;gap:6px!important;}.student-global-layout [data-de16-header] .de18-header-actions{gap:8px!important;flex-shrink:0!important;}.student-global-layout [data-de16-header] .de-shared-profile{max-width:none!important;flex-shrink:0!important;}.student-global-layout [data-de16-header] .de732-profile-copy,.student-global-layout [data-de16-header] .de732-chevron{display:none!important;}.student-global-layout [data-de16-header] .de73-profile-trigger{min-width:44px;min-height:44px;}.student-global-layout [data-de16-header] .de73-profile-pop{inset-inline-end:-44px;}.student-global-layout [data-de16-header] .de-shared-brand{font-size:9px!important;}.student-global-layout [data-de16-header] .de-n16-bell{width:40px!important;height:40px!important;}}
+
+/* Fallback for a header whose original profile fields have a different structure. */
+.student-global-layout [data-de16-header] .de-shared-profile>:not(.de73-profile){color:#edf2f7!important;}
+.student-global-layout [data-de16-header] .de-shared-profile>:not(.de73-profile) :is(span,small){color:#edf2f7!important;}
+.student-global-layout [data-de16-header] .de-shared-profile :is(span,div,a):has(>svg.lucide-crown){color:#f5dca3!important;}
+@media(max-width:900px){.student-global-layout [data-de16-header] .de-shared-profile>:not(.de73-profile){display:none!important;}}
+

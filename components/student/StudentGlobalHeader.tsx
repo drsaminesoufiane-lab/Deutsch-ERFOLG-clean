@@ -99,14 +99,7 @@ export default function StudentGlobalHeader() {
         @media(max-width:700px) { .student-global-layout .de-shared-student-header { position:relative; padding:14px 16px; gap:10px; flex-wrap:wrap; } .de-shared-student-header .de-shared-title { padding-inline-start:44px; } .de-shared-student-header .de-shared-profile { max-width:100%; padding:7px 10px; } .de-shared-student-header .de-shared-title h2 { font-size:16px; } }
       `}</style>
     
-<div className="de18-header-actions">{profile && <div className="de-shared-profile">
-        <ProfileAvatarV73/>
-        <div className="de-shared-info">
-          <strong dir="auto">{profile.name || t.dashboard.studentFallback}</strong>
-          <div className="de-shared-meta"><span>{t.header.student}</span>{profile.level && <b dir="ltr">{profile.level}</b>}</div>
-          {(profile.paid || campusSubscription==='paid') && <span className="de-shared-pro"><Crown size={17} aria-hidden="true" />{labels('Version PRO','PRO-Version','PRO version','نسخة PRO')[lang]}</span>}
-        </div>
-      </div>}<StudentNotificationsV16 /></div>
+<div className="de18-header-actions">{profile && <div className="de-shared-profile"><ProfileAvatarV73 name={String(profile.name ?? "")} level={String(profile.level ?? "")} pro={Boolean((profile.paid || campusSubscription==='paid'))}/></div>}<StudentNotificationsV16 /></div>
 </header>
   )
 }
