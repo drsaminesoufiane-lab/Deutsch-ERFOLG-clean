@@ -1,5 +1,6 @@
 import {NextResponse} from 'next/server'
-import {speakingAuth} from '@/lib/speaking/server-auth'
+import {coinAccount} from '@/lib/de-coin/server'
+import {verifySpeakingRewardTicket,awardSpeakingXp} from '@/lib/speaking/reward-server'
 import {isValidMode,isValidTopic,modes, isValidLevel, speakingAssessmentGuide, speakingSteps} from '@/lib/speaking/topics'
 export const runtime='nodejs'
 export const dynamic='force-dynamic'
@@ -7,16 +8,17 @@ const languages={de:'German',fr:'French',en:'English',ar:'Arabic'} as const
 const criteria=['task','grammar','vocabulary','coherence','interaction'] as const
 const json=(body:unknown,status=200)=>NextResponse.json(body,{status,headers:{'Cache-Control':'no-store'}})
 export async function POST(req:Request){
- const auth=await speakingAuth(req);if(auth!==200)return json({error:'auth'},auth)
+ let account:Awaited<ReturnType<typeof coinAccount>>;try{account=await coinAccount(req)}catch{return json({error:'auth'},401)}
  const key=process.env.GEMINI_API_KEY?.trim()
  const model=(process.env.GEMINI_SPEAKING_EVALUATION_MODEL||process.env.FADWA_TEXT_MODEL||'gemini-3.5-flash-lite').trim()
  if(!key||!/^gemini-[a-z0-9.-]+$/i.test(model))return json({error:'configuration'},503)
  try{
  const raw=await req.text();if(raw.length>85000)return json({error:'too_long'},413)
  const body=JSON.parse(raw)
- const {level,mode,topic,language,transcript}=body
+ const {level,mode,topic,language,transcript,rewardEvidence}=body
  if((!isValidLevel(level))||!isValidMode(mode)||typeof topic!=='string'||!isValidTopic(level,topic,mode)||!Object.prototype.hasOwnProperty.call(languages,language)||!Array.isArray(transcript)||transcript.length>500)return json({error:'invalid'},400)
  if(transcript.some((l:unknown)=>!l||typeof l!=='object'||!('role' in l)||!('text' in l)||(l.role!=='student'&&l.role!=='examiner')||typeof l.text!=='string'||l.text.length>20000))return json({error:'invalid'},400)
+ const rewardContext=verifySpeakingRewardTicket(rewardEvidence?.ticket,{user:account.user,level,mode,topic})
  const learner=transcript.filter((l:{role:string})=>l.role==='student').map((l:{text:string})=>l.text).join(' ')
  const norm=(v:string)=>v.normalize('NFC').replace(/\s+/g,' ').trim().toLowerCase()
  if(learner.trim().split(/\s+/).filter(Boolean).length<(level==='A1'?6:level==='A2'?8:12))return json({error:'insufficient'},422)
@@ -32,8 +34,13 @@ ${JSON.stringify(transcript)}`
  const list=(v:unknown)=>Array.isArray(v)?v.map(safe).filter(Boolean).slice(0,5):[]
  const errors=Array.isArray(report.errors)?report.errors.filter((e:unknown)=>e&&typeof e==='object'&&'original' in e&&typeof e.original==='string'&&norm(e.original).length>=2&&norm(learner).includes(norm(e.original))).slice(0,12).map((e:Record<string,unknown>)=>({original:safe(e.original),corrected:safe(e.corrected),category:safe(e.category),explanation:safe(e.explanation)})).filter((e:{corrected:string;explanation:string})=>e.corrected&&e.explanation):[]
  const scores=Object.fromEntries(criteria.map(c=>[c,Math.round(report.criteria[c]*2)/2]))
- return json({score:criteria.reduce((sum,c)=>sum+scores[c],0),criteria:scores,summary:safe(report.summary),strengths:list(report.strengths),errors,nextSteps:list(report.nextSteps)})
+ const score=criteria.reduce((sum,c)=>sum+scores[c],0)
+ let reward=null;let rewardError=false
+ if(rewardContext){try{reward=await awardSpeakingXp(account,rewardContext,score,rewardEvidence?.duration,rewardEvidence?.voice,learner.trim().split(/\s+/).filter(Boolean).length)}catch{rewardError=true}}else rewardError=true
+ return json({score,criteria:scores,summary:safe(report.summary),strengths:list(report.strengths),errors,nextSteps:list(report.nextSteps),reward,rewardError})
  }catch{console.warn('[speaking/evaluate] assessment unavailable');return json({error:'evaluation_failed'},502)}
 }
 
 // DE_SPEAKING_V71
+
+// DE_SPEAKING_XP_V72

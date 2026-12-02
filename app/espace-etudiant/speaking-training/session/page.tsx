@@ -382,7 +382,7 @@ export default function SpeakingSessionPage() {
             </div>
           </footer>
         </section>
-        {isFinished&&finalTranscript!==null&&<SpeakingEvaluation level={level as Level} mode={mode} topic={topic} language={language} transcript={finalTranscript}/>}
+        {isFinished&&finalTranscript!==null&&<SpeakingEvaluation level={level as Level} mode={mode} topic={topic} language={language} transcript={finalTranscript} rewardEvidence={live.getRewardEvidence()}/>}
         <p className="mt-3 text-center text-[11px] text-[#596577]">{t.notice}</p>
       </div>
     </main>
@@ -390,3 +390,5 @@ export default function SpeakingSessionPage() {
 }
 
 // DE_SPEAKING_V71
+
+// DE_SPEAKING_XP_V72

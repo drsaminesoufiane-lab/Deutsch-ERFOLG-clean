@@ -100,6 +100,7 @@ export function useGeminiLive() {
   const lastRoleRef = useRef<TranscriptLine['role'] | null>(null)
   const coachRef=useRef({started:0,lastActivity:0,pending:false,stage:0,final:0})
   const coachTimer=useRef<ReturnType<typeof setInterval>|null>(null)
+  const rewardRef=useRef({ticket:"",started:0,duration:0,voice:0})
 
   const stopPlayback = useCallback(() => {
     sourcesRef.current.forEach((source) => {
@@ -112,6 +113,7 @@ export function useGeminiLive() {
   }, [])
 
   const cleanup = useCallback(() => {
+    const reward=rewardRef.current;if(reward.started){reward.duration=Math.max(0,Math.min(600,(Date.now()-reward.started)/1000));reward.started=0}
     if(coachTimer.current!==null){clearInterval(coachTimer.current);coachTimer.current=null}
     coachRef.current={started:0,lastActivity:0,pending:false,stage:0,final:0}
     attemptRef.current++
@@ -198,6 +200,7 @@ export function useGeminiLive() {
       // DE_SPEAKING_START_V54 — keep the user gesture for Safari, request token after mic readiness.
       if(startingRef.current||sessionRef.current)return false
       cleanup()
+      rewardRef.current={ticket:"",started:0,duration:0,voice:0}
       const attempt=attemptRef.current
       startingRef.current=true
       const active=()=>attempt===attemptRef.current
@@ -238,6 +241,7 @@ export function useGeminiLive() {
           throw new Error(stage)
         }
         const {token,model}=payload||{}
+        rewardRef.current.ticket=typeof payload?.rewardTicket==='string'?payload.rewardTicket:''
         if(typeof token!=='string'||!token||typeof model!=='string'||!model){stage='INVALID_TOKEN';throw new Error(stage)}
         if(payload.payment&&typeof payload.payment.charged==='number'&&payload.payment.charged>0)notifyCoinPayment(payload.payment)
         else window.dispatchEvent(new Event(COIN_CHANGE))
@@ -268,13 +272,13 @@ export function useGeminiLive() {
           // Conservative local voice activity estimate: do not nudge while the learner speaks.
           const samples=new Int16Array(event.data);let energy=0
           for(let i=0;i<samples.length;i+=4){const x=samples[i]/32768;energy+=x*x}
-          if(samples.length&&Math.sqrt(energy/Math.ceil(samples.length/4))>.022)coachRef.current.lastActivity=Date.now()
+          if(samples.length&&Math.sqrt(energy/Math.ceil(samples.length/4))>.022){coachRef.current.lastActivity=Date.now();if(rewardRef.current.started&&playCtx.currentTime>=nextTimeRef.current)rewardRef.current.voice=Math.min(600,rewardRef.current.voice+samples.length/16000)}
           try{sessionRef.current?.sendRealtimeInput({audio:{data:toBase64(event.data),mimeType:'audio/pcm;rate=16000'}})}catch{failSocket('LIVE_STREAM_ERROR')}
         }
         const silent=micCtx.createGain();silent.gain.value=0
         source.connect(worklet);worklet.connect(silent);silent.connect(micCtx.destination)
         stage='LIVE_GREETING'
-        const now=Date.now();coachRef.current={started:now,lastActivity:now,pending:true,stage:0,final:0}
+        const now=Date.now();rewardRef.current.started=now;coachRef.current={started:now,lastActivity:now,pending:true,stage:0,final:0}
         try{nextTimeRef.current=de70Tone(playCtx,false)}catch{}
         session.sendRealtimeInput({text:'Die mündliche Prüfungssimulation beginnt jetzt. Begrüße mich als Prüfer oder Prüferin mit deinem festgelegten Namen. Bitte mich zuerst, mich kurz vorzustellen, und warte auf meine Antwort. Erst danach leite zum ausgewählten Thema und ersten Schritt über.'})
         coachTimer.current=setInterval(()=>{
@@ -326,10 +330,13 @@ export function useGeminiLive() {
   // Close everything when the student leaves the page.
   useEffect(() => cleanup, [cleanup])
 
-  return { status, error, diagnostic, transcript, start, stop, sendText }
+  const getRewardEvidence=useCallback(()=>({ticket:rewardRef.current.ticket,duration:Math.floor(rewardRef.current.duration),voice:Math.floor(rewardRef.current.voice)}),[])
+  return { status, error, diagnostic, transcript, start, stop, sendText,getRewardEvidence }
 }
 // DE_V65_PRUEFER
 
 // DE_V70_IMMERSION
 
 // DE_SPEAKING_V71
+
+// DE_SPEAKING_XP_V72

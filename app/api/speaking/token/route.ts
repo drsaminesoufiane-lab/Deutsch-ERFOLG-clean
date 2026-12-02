@@ -3,6 +3,7 @@ import { GoogleGenAI, Modality } from '@google/genai'
 import { coinAccount, CoinError } from '@/lib/de-coin/server'
 import {isValidTopic,isValidMode, isValidLevel} from '@/lib/speaking/topics'
 import { buildExaminerPrompt } from '@/lib/speaking/prompt'
+import {speakingRewardTicket} from '@/lib/speaking/reward-server'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -83,7 +84,7 @@ export async function POST(req: Request) {
     if (!token.name) throw Error('missing_token')
     const wallet=await account.finalize(reservation,true)
     issued=true
-    return NextResponse.json({token:token.name,model:MODEL,payment:{charged:wallet.charged,balance:wallet.balance}},{headers:{'Cache-Control':'no-store'}})
+    return NextResponse.json({token:token.name,model:MODEL,rewardTicket:speakingRewardTicket({user:account.user,session:reservation,level,mode,topic,issued:Date.now()}),payment:{charged:wallet.charged,balance:wallet.balance}},{headers:{'Cache-Control':'no-store'}})
   } catch (error) {
     if(!issued){try{await account.finalize(reservation,false)}catch{console.warn('[DE Coin] reservation recovery pending')}}
     const status = Number((error as {status?:unknown})?.status)
@@ -93,3 +94,5 @@ export async function POST(req: Request) {
   }
 }
 // DE_SPEAKING_V71
+
+// DE_SPEAKING_XP_V72
