@@ -1,4 +1,8 @@
 'use client'
+import {useRef as useArenaRefV79} from 'react'
+import {ArenaProvider as AdminArenaProviderV79} from '@/components/student/arena-v74/Arena'
+import ArenaToastV78,{useArenaPendingV78,arenaFormatDetail} from '@/components/student/arena-v74/ArenaToastV78'
+import {Swords as AdminArenaSwordsV79} from 'lucide-react'
 import '@/components/student/de-coin/coin.css'
 import SectionBrand from '@/components/SectionBrand'
 import AdminStudentGate from '@/components/admin/AdminStudentGate'
@@ -20,9 +24,11 @@ import {AdminContext,useAdmin,translate,positionLabel,navLabel,type AdminLanguag
 
 type Registration = { id: string; full_name: string | null; email: string | null; level: string | null; created_at: string | null }
 
-function RegistrationNotifications({ adminId, canReadStudents }: { adminId: string; canReadStudents:boolean }) {
+function RegistrationNotifications(props:{adminId:string;canReadStudents:boolean;canReadRegistrations:boolean}){return <AdminArenaProviderV79><RegistrationNotificationsV79Inner {...props}/></AdminArenaProviderV79>}
+function RegistrationNotificationsV79Inner({ adminId, canReadStudents, canReadRegistrations }: { adminId: string; canReadStudents:boolean;canReadRegistrations:boolean }) {
   const {language}=useAdmin()
   const t=(fr:string,de:string,ar:string)=>translate(language,fr,de,ar)
+  const arenaTrigger=useArenaRefV79<HTMLButtonElement>(null);const {pending:arenaPending,inboxError:arenaInboxError}=useArenaPendingV78();
   const dateFormat=new Intl.DateTimeFormat(language==='ar'?'ar-MA':language==='de'?'de-DE':'fr-FR',{timeZone:'Africa/Casablanca',dateStyle:'medium',timeStyle:'short'})
   const [rows,setRows] = useState<Registration[]>([])
   const [read,setRead] = useState<string[]>([])
@@ -41,6 +47,7 @@ function RegistrationNotifications({ adminId, canReadStudents }: { adminId: stri
     let running = false
     async function load() {
       if (running || !active) return
+      if(!canReadRegistrations){setRows([]);setLoaded(true);setError(false);return}
       running = true
       try {
         const { data, error: queryError } = await supabase.rpc('admin_registrations')
@@ -53,22 +60,25 @@ function RegistrationNotifications({ adminId, canReadStudents }: { adminId: stri
     const timer = window.setInterval(onVisible,30000)
     document.addEventListener('visibilitychange',onVisible)
     return () => {active=false;window.clearInterval(timer);document.removeEventListener('visibilitychange',onVisible)}
-  },[adminId,refresh])
+  },[adminId,refresh,canReadRegistrations])
   function mark(ids: string[]) {
     setRead(old => {const next = Array.from(new Set([...old,...ids])).slice(-1000); return next})
   }
   useEffect(()=> {if(!readLoaded)return;try {localStorage.setItem(storageKey,JSON.stringify(read))} catch {}},[read,storageKey,readLoaded])
   useEffect(()=> {if(!open)return; const close=(e:KeyboardEvent)=>{if(e.key==='Escape')setOpen(false)};window.addEventListener('keydown',close);return ()=>window.removeEventListener('keydown',close)},[open])
-  const unread = rows.filter(r=>!read.includes(r.id)).length
+  const arenaUnread=arenaPending.filter(m=>!read.includes('arena:'+m.id)).length;
+  const unread = (canReadRegistrations?rows.filter(r=>!read.includes(r.id)).length:0)+arenaUnread
   return <div className="de-admin-notices">
-    <button type="button" className="de-admin-bell" onClick={()=>setOpen(v=>!v)} aria-expanded={open} aria-controls="de-admin-notice-panel"><Bell size={19}/><span>{t("Inscriptions","Anmeldungen","التسجيلات")}</span>{loaded&&!error&&unread>0&&<strong aria-label={`${unread} ${t('non lues','ungelesen','غير مقروءة')}`}>{unread}</strong>}</button>
+    <button ref={arenaTrigger} type="button" className="de-admin-bell" onClick={()=>setOpen(v=>!v)} aria-expanded={open} aria-controls="de-admin-notice-panel"><Bell size={19}/><span>{t("Notifications","Mitteilungen","الإشعارات")}</span>{unread>0&&<strong aria-label={`${unread} ${t('non lues','ungelesen','غير مقروءة')}`}>{unread}</strong>}</button><ArenaToastV78 account={adminId} trigger={arenaTrigger} panelOpen={open} seen={read} noticeLanguage={language}/>
     {open&&<section id="de-admin-notice-panel" className="de-admin-notice-panel" aria-label={t("Notifications d’inscription","Anmeldebenachrichtigungen","إشعارات التسجيل")}>
       <div className="de-admin-notice-heading"><div><h2>{t("Nouvelles inscriptions","Neue Anmeldungen","تسجيلات جديدة")}</h2><p>{t("50 dernières inscriptions · Heure du Maroc","Letzte 50 Anmeldungen · Marokkanische Zeit","آخر 50 تسجيلاً · توقيت المغرب")}</p></div><button type="button" onClick={()=>setRefresh(n=>n+1)} aria-label={t("Actualiser","Aktualisieren","تحديث")}><RefreshCw size={17}/></button></div>
-      <div className="de-admin-notice-actions"><button type="button" disabled={!loaded||error||unread===0} onClick={()=>mark(rows.map(r=>r.id))}>{t("Tout marquer comme lu","Alle als gelesen markieren","تحديد الكل كمقروء")}</button><button type="button" onClick={()=>setOpen(false)}>{t("Fermer","Schließen","إغلاق")}</button></div>
-      {!loaded?<AdminLoader inline />:error?<p className="de-admin-notice-empty" role="alert">{t("Notifications indisponibles. Actualisez pour réessayer.","Benachrichtigungen nicht verfügbar. Bitte aktualisieren.","الإشعارات غير متاحة. يرجى التحديث.")}</p>:rows.length===0?<p className="de-admin-notice-empty">{t("Aucune inscription.","Keine Anmeldungen.","لا توجد تسجيلات.")}</p>:<div className="de-admin-notice-list">{rows.map(r=>{
+      <div className="de-admin-notice-actions"><button type="button" disabled={unread===0} onClick={()=>mark([...rows.map(r=>r.id),...arenaPending.map(m=>'arena:'+m.id)])}>{t("Tout marquer comme lu","Alle als gelesen markieren","تحديد الكل كمقروء")}</button><button type="button" onClick={()=>setOpen(false)}>{t("Fermer","Schließen","إغلاق")}</button></div>
+      {arenaInboxError&&<p role="alert" className="de-admin-notice-empty">{t('Invitations Arena indisponibles.','Arena-Einladungen nicht verfügbar.','دعوات التحدي غير متاحة.')}</p>}
+      {arenaPending.length>0&&<div className="de-admin-notice-list">{arenaPending.map(m=><Link key={m.id} className={'de-admin-notice-item '+(!read.includes('arena:'+m.id)?'unread':'')} href={'/espace-etudiant/arena?duel='+encodeURIComponent(m.id)} onClick={()=>{mark(['arena:'+m.id]);setOpen(false)}}><AdminArenaSwordsV79 size={19}/><span><strong><bdi>{m.name||'Deutsch Arena'}</bdi></strong><small>{t('Nouveau défi','Neue Herausforderung','تحد جديد')} · {arenaFormatDetail(m,t('questions','Fragen','أسئلة'))}</small></span></Link>)}</div>}
+      {canReadRegistrations&&(!loaded?<AdminLoader inline />:error?<p className="de-admin-notice-empty" role="alert">{t("Notifications indisponibles. Actualisez pour réessayer.","Benachrichtigungen nicht verfügbar. Bitte aktualisieren.","الإشعارات غير متاحة. يرجى التحديث.")}</p>:rows.length===0?<p className="de-admin-notice-empty">{t("Aucune inscription.","Keine Anmeldungen.","لا توجد تسجيلات.")}</p>:<div className="de-admin-notice-list">{rows.map(r=>{
         const date = r.created_at ? new Date(r.created_at) : null
         const cls=`de-admin-notice-item ${read.includes(r.id)?'':'unread'}`; const content=<><UserRound size={19}/><span><strong>{r.full_name||r.email||t('Étudiant','Lernende','طالب')}</strong>{r.full_name&&r.email&&<small>{r.email}</small>}<small>{date&&!Number.isNaN(date.getTime())?dateFormat.format(date):t('Date inconnue','Unbekanntes Datum','تاريخ غير معروف')}{r.level?` · ${r.level}`:''}</small></span>{!read.includes(r.id)&&<i aria-label={t("Non lue","Ungelesen","غير مقروء")}/>}</>; return canReadStudents?<Link key={r.id} href={`/administration/etudiants/${encodeURIComponent(r.id)}`} onClick={()=>{mark([r.id]);setOpen(false)}} className={cls}>{content}</Link>:<button key={r.id} type="button" className={cls} onClick={()=>mark([r.id])}>{content}</button>
-      })}</div>}
+      })}</div>)}
       <p className="de-admin-notice-foot">{t("Actualisation toutes les 30 secondes lorsque la page est visible. Lecture mémorisée sur cet appareil.","Aktualisierung alle 30 Sekunden bei sichtbarer Seite. Lesestatus auf diesem Gerät gespeichert.","تحديث كل 30 ثانية عندما تكون الصفحة مرئية. تُحفظ حالة القراءة على هذا الجهاز.")}</p>
     </section>}
   </div>
@@ -150,7 +160,7 @@ export default function AdministrationLayout({ children }: { children: ReactNode
       <Link className="de-admin-sidebar-home" href="/"><ArrowLeft size={18}/> {t('Retour au site','Zur Website','العودة إلى الموقع')}</Link>
     </aside>
     <div className="de-admin-workspace-main">
-      <header className="de-admin-utility de-admin-top-v2"><div className="de-admin-identity"><button type="button" className="de-admin-open-menu" onClick={()=>setMenuOpen(v=>!v)} aria-expanded={menuOpen} aria-controls="de-admin-sidebar" aria-label={t('Ouvrir le menu','Menü öffnen','فتح القائمة')}><Menu size={23}/></button><div className="de-admin-breadcrumb"><Link href="/administration">{t('Administration','Verwaltung','الإدارة')}</Link><ChevronRight size={14} aria-hidden="true"/><strong>{denied?t('Accès restreint','Zugriff beschränkt','وصول مقيد'):current?(current.url==='/administration/grundlagen'?t('Suivi Grundlagen','Grundlagen-Fortschritt','متابعة الأساسيات'):navLabel(current.url,language,current.label)):t('Tableau de bord','Übersicht','لوحة التحكم')}</strong></div></div><AdminQuickNav key={path} items={visible} language={language}/><div className="de-admin-top-account"><span className="de-admin-account-avatar" aria-hidden="true"><UserRound size={17}/></span><span><b>{adminName}</b><small>{positionLabel(position,language,!!access?.owner)}</small></span></div>{has(access,'notifications')&&<RegistrationNotifications key={adminId} adminId={adminId} canReadStudents={has(access,'students')}/>}</header>
+      <header className="de-admin-utility de-admin-top-v2"><div className="de-admin-identity"><button type="button" className="de-admin-open-menu" onClick={()=>setMenuOpen(v=>!v)} aria-expanded={menuOpen} aria-controls="de-admin-sidebar" aria-label={t('Ouvrir le menu','Menü öffnen','فتح القائمة')}><Menu size={23}/></button><div className="de-admin-breadcrumb"><Link href="/administration">{t('Administration','Verwaltung','الإدارة')}</Link><ChevronRight size={14} aria-hidden="true"/><strong>{denied?t('Accès restreint','Zugriff beschränkt','وصول مقيد'):current?(current.url==='/administration/grundlagen'?t('Suivi Grundlagen','Grundlagen-Fortschritt','متابعة الأساسيات'):navLabel(current.url,language,current.label)):t('Tableau de bord','Übersicht','لوحة التحكم')}</strong></div></div><AdminQuickNav key={path} items={visible} language={language}/><div className="de-admin-top-account"><span className="de-admin-account-avatar" aria-hidden="true"><UserRound size={17}/></span><span><b>{adminName}</b><small>{positionLabel(position,language,!!access?.owner)}</small></span></div><RegistrationNotifications key={adminId} adminId={adminId} canReadStudents={has(access,'students')} canReadRegistrations={has(access,'notifications')}/></header>
       {!denied&&access?.owner&&(path==='/administration/parametres'||path==='/administration/parametres/')&&<div style={{padding:'16px 24px 0'}}><Link href="/administration/parametres/apparence" style={{display:'inline-block',border:'1px solid var(--admin-gold,#d6b56d)',borderRadius:9,padding:'12px 18px',background:'var(--admin-ink,#361020)',color:'#fff',fontWeight:600,textDecoration:'none'}}>{t('Apparence & Evenements','Design & Ereignisse','المظهر والمناسبات')} <span aria-hidden="true">↗</span></Link></div>}
       {denied?<main className="rbac-page"><h1>{t('Accès non autorisé','Zugriff verweigert','الوصول غير مصرح به')}</h1><Link href="/administration">{t('Retour au tableau de bord','Zurück zur Übersicht','العودة إلى لوحة التحكم')}</Link></main>:!access?.owner&&path==='/administration'?<main className="rbac-page"><AdminDashboardBanner onRefresh={()=>{setStatus('loading');setRetry(n=>n+1)}} /><p>{t('Accès selon vos autorisations.','Zugang gemäß Ihren Berechtigungen.','الوصول حسب صلاحياتك.')}</p><div className="rbac-checks">{visible.filter(l=>l.url!='/administration').map(l=><Link key={l.url} href={l.url}>{navLabel(l.url,language,l.label)} →</Link>)}</div><Link href="/">{t('Retour au site','Zur Website','العودة إلى الموقع')}</Link></main>:children}
     </div>
