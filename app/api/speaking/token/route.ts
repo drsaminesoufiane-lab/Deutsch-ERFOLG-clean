@@ -68,7 +68,7 @@ export async function POST(req: Request) {
           model: MODEL,
           config: {
             responseModalities: [Modality.AUDIO],
-            systemInstruction: buildExaminerPrompt({ level, topic, mode }),
+            systemInstruction: buildExaminerPrompt({ level, topic, mode, voiceGender: voiceGender === 'female' ? 'female' : 'male' }),
             speechConfig: {
               voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } },
             },

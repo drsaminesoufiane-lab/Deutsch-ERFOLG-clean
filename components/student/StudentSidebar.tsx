@@ -137,7 +137,7 @@ const administrationLabel = {
       </button>
 
       <aside id="student-navigation" className={`student-sidebar ${menuOpen ? 'open' : ''}`}>
-        <div className="student-brand"><SectionBrand area="student"/><button
+        <div className="student-brand decoin-brand-row"><SectionBrand area="student"/><SidebarCoin /><button
             className="close-menu"
             onClick={() => setMenuOpen(false)}
             aria-label="Fermer le menu"
@@ -145,7 +145,7 @@ const administrationLabel = {
             <X size={21} />
           </button></div>
 
-        <div className="decoin-sidebar-group"><StudentXP /><SidebarCoin /></div>
+        <div className="decoin-xp-only"><StudentXP /></div>
 
         <div className="sidebar-label">
           {t.sidebar.mainMenu}

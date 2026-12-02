@@ -248,7 +248,7 @@ export function useGeminiLive() {
         const silent=micCtx.createGain();silent.gain.value=0
         source.connect(worklet);worklet.connect(silent);silent.connect(micCtx.destination)
         stage='LIVE_GREETING'
-        session.sendRealtimeInput({text:'Die Prüfung beginnt jetzt. Erkläre kurz die gewählte Übung und beginne.'})
+        session.sendRealtimeInput({text:'Die Übung beginnt jetzt. Stelle dich mit deinem festgelegten Namen vor, nenne Thema und ersten Schritt und beginne.'})
         startingRef.current=false;setStatus('live');return true
       }catch{
         if(!active())return false

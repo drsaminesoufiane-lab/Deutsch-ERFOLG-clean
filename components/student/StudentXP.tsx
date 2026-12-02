@@ -9,7 +9,7 @@ import { Zap, ChevronRight } from 'lucide-react'
 import { useLanguage } from '@/contexts/LanguageContext'
 import { supabase } from '@/lib/supabase'
 
-type PersonalXP = { xp: number; completed: number }
+type PersonalXP = {xp: number; completed: number; streak?: number }
 const labels = {
   fr: { title: 'Mes points', league: 'Voir le classement', total: 'XP cumulés' },
   de: { title: 'Meine Punkte', league: 'Rangliste ansehen', total: 'XP insgesamt' },
@@ -82,7 +82,7 @@ export default function StudentXP() {
   return (
     <Link href="/espace-etudiant/classement" className="de-personal-xp" aria-label={t.league} title={t.league}>
       <span className="de-league-xp-icon"><Zap size={20} strokeWidth={1.8}/></span>
-      <span className="de-league-xp-info"><small>{t.title}</small><strong>{(displayXP??value.xp).toLocaleString(language)} <span>XP</span></strong></span>
+      <span className="de-league-xp-info"><small>{t.title}</small><strong>{(displayXP??value.xp).toLocaleString(language)} <span>XP</span></strong>{Number(value.streak||0)>=2&&<small style={{color:'inherit',fontWeight:800,letterSpacing:'.04em'}} aria-label={`XP ×${Math.min(3,Number(value.streak))}`}>⚡ ×{Math.min(3,Number(value.streak))} · {value.streak} × 100/100</small>}</span>
       <ChevronRight size={16} className="de-league-xp-arrow" aria-hidden="true"/>
       {gain&&typeof document!=='undefined'&&createPortal(<div className="de-xp-gain-v15" role="status" aria-live="polite"><span className="de-xp-gain-icon"><Zap size={24} aria-hidden="true"/></span><span><small>{gainLabel}</small><strong>+{gain.amount.toLocaleString(language)} XP</strong><small>{gain.total.toLocaleString(language)} XP · {t.total}</small></span></div>,document.body)}
       <style jsx global>{`

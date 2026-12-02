@@ -183,6 +183,8 @@ export default function SpeakingSessionPage() {
   const [isRunning, setIsRunning] = useState(false)
   const [secondsLeft, setSecondsLeft] = useState(600)
   const [voiceGender, setVoiceGender] = useState<'male' | 'female'>('male')
+  const partnerName = voiceGender === 'female' ? 'Frau Zvenia' : 'Herr Müller'
+  const finalReminder = useRef(false)
   const live = useGeminiLive()
   const transcriptRef = useRef<HTMLDivElement>(null)
   const [followLive, setFollowLive] = useState(true)
@@ -243,7 +245,8 @@ export default function SpeakingSessionPage() {
 
   // One minute left: ask the examiner to wrap up politely.
   useEffect(() => {
-    if (isRunning && secondsLeft === 60) {
+    if (isRunning && secondsLeft <= 60 && secondsLeft > 0 && !finalReminder.current) {
+      finalReminder.current = true
       live.sendText('Noch eine Minute.')
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -251,6 +254,7 @@ export default function SpeakingSessionPage() {
 
   const startSession = async () => {
     if(!wallet?.allowed)return
+    finalReminder.current = false
     setSecondsLeft(600)
     setFollowLive(true)
     const ok = await live.start({
@@ -347,7 +351,7 @@ export default function SpeakingSessionPage() {
                 <summary className="cursor-pointer text-sm font-semibold text-[#172B4D]"><ListChecks size={17} className="me-2 inline text-[#927744]"/>{studio.steps}</summary>
                 <ol lang="de" dir="ltr" className="mt-3 space-y-2.5">{modes[mode].steps.map((step,index)=><li key={step} className="flex items-start gap-2 text-xs leading-relaxed text-[#35445B]"><span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#F1EADB] text-[11px] font-bold text-[#806337]">{index+1}</span><span className="pt-1">{step}</span></li>)}</ol>
               </details>
-              {!isRunning&&!isFinished&&!connecting&&<div className="mt-4"><p className="mb-2 text-xs font-semibold text-[#806337]">{studio.voice}</p><div className="grid grid-cols-2 gap-2 lg:grid-cols-1 xl:grid-cols-2">{(['male','female'] as const).map(gender=><button key={gender} type="button" aria-pressed={voiceGender===gender} onClick={()=>setVoiceGender(gender)} className={`rounded-lg border px-2.5 py-2.5 text-xs font-semibold ${voiceGender===gender?'border-[#172B4D] bg-[#172B4D] text-white':'border-[#E1DCD0] bg-white text-[#35445B]'}`}>{gender==='male'?t.maleVoice:t.femaleVoice}</button>)}</div></div>}
+              {!isRunning&&!isFinished&&!connecting&&<div className="mt-4"><p className="mb-2 text-xs font-semibold text-[#806337]">{studio.voice}</p><div className="grid grid-cols-2 gap-2 lg:grid-cols-1 xl:grid-cols-2">{(['male','female'] as const).map(gender=><button key={gender} type="button" aria-pressed={voiceGender===gender} onClick={()=>setVoiceGender(gender)} className={`rounded-lg border px-2.5 py-2.5 text-xs font-semibold ${voiceGender===gender?'border-[#172B4D] bg-[#172B4D] text-white':'border-[#E1DCD0] bg-white text-[#35445B]'}`}>{gender==='male'?'Herr Müller':'Frau Zvenia'}</button>)}</div></div>}
               <p className="mt-4 text-xs leading-relaxed text-[#596577]">{t.germanOnly}</p>
             </aside>
             <div className="flex min-w-0 flex-col p-3 sm:p-5">
@@ -361,7 +365,7 @@ export default function SpeakingSessionPage() {
                   return <article key={index} className={`flex w-full items-start gap-2.5 sm:gap-3 ${ai?'':'flex-row-reverse'}`}>
                     <span className={`mt-1 grid h-9 w-9 shrink-0 place-items-center rounded-xl sm:h-10 sm:w-10 ${ai?'bg-[#172B4D] text-[#D6B56D]':'border border-[#E2D7BE] bg-[#F0E7D4] text-[#806337]'}`} aria-hidden="true">{ai?<Sparkles size={19}/>:<UserRound size={19}/>}</span>
                     <div className={`min-w-0 max-w-[92%] flex-1 sm:max-w-[88%] ${ai?'':'text-end'}`}>
-                      <div className={`mb-1.5 flex flex-wrap items-center gap-2 ${ai?'':'justify-end'}`}><span className="text-xs font-bold text-[#172B4D]">{ai?studio.ai:t.you}</span>{latest&&connected&&<span className="rounded-full bg-[#EEE8DA] px-2 py-0.5 text-[10px] font-semibold text-[#755A2D]">{studio.latest}</span>}</div>
+                      <div className={`mb-1.5 flex flex-wrap items-center gap-2 ${ai?'':'justify-end'}`}><span className="text-xs font-bold text-[#172B4D]">{ai?partnerName:t.you}</span>{latest&&connected&&<span className="rounded-full bg-[#EEE8DA] px-2 py-0.5 text-[10px] font-semibold text-[#755A2D]">{studio.latest}</span>}</div>
                       <div lang="de" dir="ltr" className={`whitespace-pre-wrap break-words rounded-2xl border px-4 py-3 text-left text-base leading-[1.7] sm:px-5 sm:py-4 sm:text-[17px] ${ai?'rounded-ss-sm border-[#E2DCD0] bg-white text-[#172B4D]':'rounded-se-sm border-[#DFD5C0] bg-[#F1EBDD] text-[#172B4D]'} ${latest?'ring-1 ring-[#D6B56D]/60':''}`} style={{overflowWrap:'anywhere'}}>{line.text}</div>
                     </div>
                   </article>
@@ -376,7 +380,7 @@ export default function SpeakingSessionPage() {
             <div className="flex min-w-0 flex-1 items-center gap-2 text-xs leading-relaxed text-[#596577]"><Radio size={18} className="shrink-0 text-[#927744]"/>{helpLabels[2]}</div>
             <div className="grid w-full grid-cols-2 gap-2 sm:flex sm:w-auto sm:flex-wrap sm:items-center">
               {isRunning?<>
-                <button type="button" onClick={()=>live.sendText('Ich brauche Hilfe. Gib mir einen passenden Satzanfang für den aktuellen Schritt.')} disabled={!connected} className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#D6B56D] bg-[#FCFAF5] px-4 py-2 text-sm font-semibold text-[#755A2D] disabled:opacity-50"><Sparkles size={18}/>{helpLabels[0]}</button>
+                <button type="button" onClick={()=>live.sendText(`Ich brauche Hilfe. Verbleibende Zeit: ${secondsLeft} Sekunden. Erinnere mich an den aktuellen Schritt und gib mir einen passenden Satzanfang zum Thema.`)} disabled={!connected} className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#D6B56D] bg-[#FCFAF5] px-4 py-2 text-sm font-semibold text-[#755A2D] disabled:opacity-50"><Sparkles size={18}/>{helpLabels[0]}</button>
                 <button type="button" onClick={endSession} className="flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#B91C1C] px-4 py-2 text-sm font-bold text-white hover:bg-red-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-700"><PhoneOff size={18}/>{t.end}</button>
               </>:isFinished?<Link href="/espace-etudiant/speaking-training" className="col-span-full rounded-xl bg-[#172B4D] px-5 py-3 text-center text-sm font-semibold text-white">{t.back}</Link>:<>
                 <button type="button" onClick={startSession} disabled={connecting||!wallet?.allowed} className={`${connecting?'':'col-span-full'} flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#172B4D] px-5 py-2 text-sm font-semibold text-white disabled:opacity-50`}><Mic size={18}/>{connecting?t.connecting:t.start}</button>
