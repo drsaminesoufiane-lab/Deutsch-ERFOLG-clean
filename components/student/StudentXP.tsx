@@ -80,7 +80,7 @@ export default function StudentXP() {
   useEffect(()=>{window.dispatchEvent(new Event('de-xp-refresh-v15'))},[pathname])
   if (!value) return null
   return (
-    <Link href="/espace-etudiant/classement" className="de-personal-xp" aria-label={t.league} title={t.league}>
+    <Link href="/espace-etudiant/resultats/league" className="de-personal-xp" aria-label={t.league} title={t.league}>
       <span className="de-league-xp-icon"><Zap size={20} strokeWidth={1.8}/></span>
       <span className="de-league-xp-info"><small>{t.title}</small><strong>{(displayXP??value.xp).toLocaleString(language)} <span>XP</span></strong>{Number(value.streak||0)>=2&&<small style={{color:'inherit',fontWeight:800,letterSpacing:'.04em'}} aria-label={`XP ×${Math.min(3,Number(value.streak))}`}>⚡ ×{Math.min(3,Number(value.streak))} · {value.streak} × 100/100</small>}</span>
       <ChevronRight size={16} className="de-league-xp-arrow" aria-hidden="true"/>

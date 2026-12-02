@@ -1,5 +1,6 @@
 
 'use client'
+import {RewardsProvider} from '@/components/student/rewards-v73/RewardsProvider'
 import GlobalDictionary from '@/components/student/GlobalDictionary'
 
 
@@ -461,6 +462,7 @@ export default function StudentLayout({
   return (
     <>
       <CampusStudentTheme>
+<RewardsProvider>
         <StudentSidebar isAdmin={isAdmin} />
 
         <SubscriptionContext.Provider value={subscriptionStatus}>
@@ -474,7 +476,9 @@ export default function StudentLayout({
           {children}</div>
           <FloatingPageTools showOffer={/* DE_ADMIN_LEARNING_V1 */ !isProPage && !isAdmin} />
         </SubscriptionContext.Provider>
-      </CampusStudentTheme>
+      
+</RewardsProvider>
+</CampusStudentTheme>
 
 
       <style jsx global>{`

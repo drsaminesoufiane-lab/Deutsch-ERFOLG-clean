@@ -1,5 +1,6 @@
 'use client'
 
+import GrammarScrollV73 from '@/components/grammar/GrammarScrollV73'
 import MobileGrammarToggle from '@/components/grammar/MobileGrammarToggle'
 import GrammarFloatingNavigation from '@/components/grammar/GrammarFloatingNavigation'
 import DeutschErfolgLoader from '@/components/student/DeutschErfolgLoader'
@@ -92,7 +93,7 @@ export default function ChapitreGrammairePage() {
   const index = Math.min(exerciseIndex, Math.max(0, entries.length - 1))
   const active = entries[index]
   const labels = ({fr:{prev:'Précédent',next:'Suivant',empty:'Aucune Übung disponible'},de:{prev:'Zurück',next:'Weiter',empty:'Keine Übungen verfügbar'},ar:{prev:'السابق',next:'التالي',empty:'لا توجد تمارين'},en:{prev:'Previous',next:'Next',empty:'No exercises available'}})[language]
-  return <main className="premium-page min-h-screen" dir={isRTL ? 'rtl' : 'ltr'}><div className="grammar-page-shell mx-auto px-4 py-8">
+  return <main className="premium-page min-h-screen" dir={isRTL ? 'rtl' : 'ltr'}><GrammarScrollV73/><div className="grammar-page-shell mx-auto px-4 py-8">
     {/* DE_FLOATING_CHAPTER_BACK_RTL_V1: return link is in FloatingPageTools */}
     <header className="chapter-header my-8"><span className="studio-brand">DEUTSCH · ERFOLG / GRAMMATIK</span><span className="studio-chapter-number" aria-hidden="true">{String(chapter.number).padStart(2,'0')}.</span><span className="level-label">KAPITEL {String(chapter.number).padStart(2,'0')} · {chapter.level}</span><h1 className="chapter-title" lang="de" dir="ltr">{chapter.title.de}</h1><p className="chapter-description">{chapter.subtitle[language]}</p></header>
     

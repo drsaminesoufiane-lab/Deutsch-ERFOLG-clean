@@ -1,6 +1,8 @@
 
 'use client'
 
+import StudentMenuV73 from '@/components/student/rewards-v73/StudentMenuV73'
+import {SidebarRankV73} from '@/components/student/rewards-v73/RewardsProvider'
 import { useSchoolTheme as useCampusSchoolForMenu } from '@/components/student/CampusBrand'
 import SectionBrand from '@/components/SectionBrand'
 import { Mic as SpeakingMenuIcon } from 'lucide-react'
@@ -145,7 +147,7 @@ const administrationLabel = {
             <X size={21} />
           </button></div>
 
-        <div className="decoin-xp-only"><StudentXP /></div>
+        <div className="decoin-xp-only"><StudentXP /><SidebarRankV73/></div>
 
         <div className="sidebar-label">
           {t.sidebar.mainMenu}
@@ -153,23 +155,7 @@ const administrationLabel = {
 
         <nav className="student-menu">
           
-          {menu.filter(item => item.href !== '/espace-etudiant/mon-ecole' || campusSchoolsForMenu.length > 0).map(({ label, Icon, href }) => {
-            const active = isActive(href)
-
-            return (
-              <Link
-                href={href}
-                key={href}
-                aria-current={active ? "page" : undefined}
-                className={`student-menu-item ${active ? 'active' : ''}${href === '/espace-etudiant/speaking-training' ? ' de56-speaking-feature' : ''}`}
-                onClick={() => setMenuOpen(false)}
-              >
-                <Icon size={18} strokeWidth={1.65} aria-hidden="true" />
-                <span>{label}{href === '/espace-etudiant/speaking-training' && <small className="de56-feature-label">{({fr:'Nouvelle fonctionnalité',de:'Neue Funktion',en:'New feature',ar:'ميزة جديدة'} as const)[language]}</small>}</span>
-                {active && <span className="menu-active-dot" />}
-              </Link>
-            )
-          })}
+          <StudentMenuV73 items={menu.filter(item => item.href !== '/espace-etudiant/mon-ecole' || campusSchoolsForMenu.length > 0)} onNavigate={()=>setMenuOpen(false)}/>
         </nav>
 
         <div className="sidebar-bottom">

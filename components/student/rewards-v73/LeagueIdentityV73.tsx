@@ -1,0 +1,9 @@
+'use client'
+import {useEffect,useState} from 'react'
+import {supabase} from '@/lib/supabase'
+import {RankBadge,AvatarArt} from './RewardsCatalog'
+type Decoration={pseudonym:string;avatar:string;rank_key:string}
+type Pending={name:string;done:(value:Decoration|null)=>void}
+let pending:Pending[]=[];let scheduled=false;const cache=new Map<string,{value:Decoration|null;until:number}>()
+function fetchDecoration(name:string):Promise<Decoration|null>{const cached=cache.get(name);if(cached&&cached.until>Date.now())return Promise.resolve(cached.value);return new Promise(resolve=>{pending.push({name,done:resolve});if(!scheduled){scheduled=true;window.setTimeout(()=>{scheduled=false;const batch=pending;pending=[];const names=[...new Set(batch.map(x=>x.name))];for(let i=0;i<names.length;i+=100){const part=names.slice(i,i+100);void (async()=>{try{const {data,error}=await supabase.rpc('de_rewards_league_v73',{p_names:part});if(error)throw error;const rows=(Array.isArray(data)?data:[]) as Decoration[];for(const n of part){const value=rows.find(r=>r.pseudonym===n)||null;cache.set(n,{value,until:Date.now()+45000});for(const p of batch.filter(p=>p.name===n))p.done(value)}}catch{for(const p of batch.filter(p=>part.includes(p.name)))p.done(null)}})()}},0)}})}
+export default function LeagueIdentityV73({name,disabled=false}:{name:string;disabled?:boolean}){const [d,setD]=useState<Decoration|null>(null);useEffect(()=>{setD(null);if(disabled)return;let active=true;const refresh=()=>{void fetchDecoration(name).then(v=>{if(active)setD(v)})};refresh();const timer=window.setInterval(refresh,60000);return()=>{active=false;window.clearInterval(timer)}},[name,disabled]);return <span className="de73-league-identity">{!disabled&&d&&<span className="de73-league-avatar"><AvatarArt id={d.avatar} size={32}/><span className="de73-avatar-badge"><RankBadge id={d.rank_key} size={16}/></span></span>}<bdi>{name}</bdi></span>}

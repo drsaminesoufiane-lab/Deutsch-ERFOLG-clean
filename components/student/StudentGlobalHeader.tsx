@@ -1,5 +1,6 @@
 'use client'
 
+import {ProfileAvatarV73} from '@/components/student/rewards-v73/RewardsProvider'
 import StudentNotificationsV16 from '@/components/student/StudentNotificationsV16'
 import SectionBrand from '@/components/SectionBrand'
 
@@ -99,7 +100,7 @@ export default function StudentGlobalHeader() {
       `}</style>
     
 <div className="de18-header-actions">{profile && <div className="de-shared-profile">
-        <span className="de-shared-avatar"><UserRound size={20} aria-hidden="true" /></span>
+        <ProfileAvatarV73/>
         <div className="de-shared-info">
           <strong dir="auto">{profile.name || t.dashboard.studentFallback}</strong>
           <div className="de-shared-meta"><span>{t.header.student}</span>{profile.level && <b dir="ltr">{profile.level}</b>}</div>
