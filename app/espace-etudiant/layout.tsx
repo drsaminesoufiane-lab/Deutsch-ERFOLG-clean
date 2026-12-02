@@ -1,5 +1,6 @@
 
 'use client'
+import {ArenaProvider,ArenaDashboard} from '@/components/student/arena-v74/Arena'
 import {RewardsProvider} from '@/components/student/rewards-v73/RewardsProvider'
 import GlobalDictionary from '@/components/student/GlobalDictionary'
 
@@ -462,11 +463,11 @@ export default function StudentLayout({
   return (
     <>
       <CampusStudentTheme>
-<RewardsProvider>
+<RewardsProvider><ArenaProvider>
         <StudentSidebar isAdmin={isAdmin} />
 
         <SubscriptionContext.Provider value={subscriptionStatus}>
-          <div className={`student-global-content ${campusAffiliated!==false?'v44-hide-expiry':''} ${!isProPage && !isAdmin && (subscriptionStatus === 'trial' || subscriptionStatus === 'free') ? 'de-has-offer' : ''}`}><StudentGlobalHeader />
+          <div className={`student-global-content ${campusAffiliated!==false?'v44-hide-expiry':''} ${!isProPage && !isAdmin && (subscriptionStatus === 'trial' || subscriptionStatus === 'free') ? 'de-has-offer' : ''}`}><StudentGlobalHeader /><ArenaDashboard/>
           {pathname === '/espace-etudiant' && <><CampusStudentInvitations /></>}
           {/* DE_BIRTHDAY_V12 */}
           <BirthdayCelebration showWelcome={false} />
@@ -477,7 +478,7 @@ export default function StudentLayout({
           <FloatingPageTools showOffer={/* DE_ADMIN_LEARNING_V1 */ !isProPage && !isAdmin} />
         </SubscriptionContext.Provider>
       
-</RewardsProvider>
+</ArenaProvider></RewardsProvider>
 </CampusStudentTheme>
 
 
