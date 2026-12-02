@@ -3499,3 +3499,15 @@ html:root body .grammar-renderer .studio-question .de49-sentence.de49-sentence .
 .student-global-layout [data-de16-header] .de-shared-profile :is(span,div,a):has(>svg.lucide-crown){color:#f5dca3!important;}
 @media(max-width:900px){.student-global-layout [data-de16-header] .de-shared-profile>:not(.de73-profile){display:none!important;}}
 
+
+/* DE_PRESTIGE_V733 — scope rank art only; preserve rank and reward data. */
+.de73-badge.de733-prestige{overflow:visible;flex:none;isolation:isolate;line-height:0;}
+.student-global-layout .de73-badge.de733-prestige>.de733-art,.de73-badge.de733-prestige>.de733-art{display:block!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:contain;flex:none;border:0!important;background:transparent!important;filter:drop-shadow(0 1px 1px #0005);pointer-events:none;}
+/* Preserve the original colours of future ranks while indicating locked state. */
+.student-global-layout .de73-reward-card[data-unlocked=false] .de73-badge.de733-prestige{filter:saturate(.76)!important;opacity:.73!important;}
+.de73-avatar-badge .de733-prestige{filter:drop-shadow(0 1px 1px #10152299);}
+/* Subtle premium glow for Legend, only in large display and celebration. */
+.de73-reward-card[data-unlocked=true] .de733-prestige[data-rank=legend]>.de733-art,.de73-reward-modal .de733-prestige[data-rank=legend]>.de733-art{animation:de733-legend-glow 3s ease-in-out infinite;}
+@keyframes de733-legend-glow{0%,100%{filter:drop-shadow(0 0 2px #dfb96366)}50%{filter:drop-shadow(0 0 7px #f8d878bb)}}
+@media(prefers-reduced-motion:reduce){.de733-prestige>.de733-art{animation:none!important;}}
+
