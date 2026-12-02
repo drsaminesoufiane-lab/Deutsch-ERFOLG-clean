@@ -1,4 +1,5 @@
 'use client'
+import MobileGrammarToggle from '@/components/grammar/MobileGrammarToggle'
 import {useEffect,useRef,type ReactNode} from 'react'
 
 // The original chapter styles remain the source of colours and expanded dimensions.
@@ -39,6 +40,12 @@ export default function GrammarFloatingNavigation({children}:{children:ReactNode
    const header=document.querySelector<HTMLElement>('[data-de16-header]')
    const floor=Math.max(8,(header?.getBoundingClientRect().bottom??0)+8)
    el.style.setProperty('--de19-top',floor+'px')
+   // DE_GRAMMAR_MOBILE_PREMIUM_V67: no sticky overlay on mobile; preserve global header offset.
+   if(window.matchMedia('(max-width: 900px)').matches){
+    el.removeAttribute('data-de19-compress');el.style.setProperty('--de19-p','0');dirty=true;
+    el.closest<HTMLElement>('.grammar-page-shell')?.style.setProperty('--de19-navigation-height',Math.ceil(floor+12)+'px');
+    return
+   }
    // DE_GRAMMAR_METAL_V28 — dock to the actual sidebar and align the first chapter hero.
    const box=el.getBoundingClientRect(),rtl=getComputedStyle(el).direction==='rtl'
    const w=window.matchMedia('(max-width:740px)').matches?42:55
@@ -119,5 +126,5 @@ export default function GrammarFloatingNavigation({children}:{children:ReactNode
   window.addEventListener('scroll',schedule,true);window.addEventListener('resize',recapture);schedule()
   return()=>{document.documentElement.style.removeProperty('--de21-back-left');document.documentElement.style.removeProperty('--de21-back-top');disposed=true;if(frame)cancelAnimationFrame(frame);if(jumpFrame)cancelAnimationFrame(jumpFrame);el.removeEventListener('click',onTabClick,true);observer.disconnect();ro?.disconnect();window.removeEventListener('scroll',schedule,true);window.removeEventListener('resize',recapture);el.closest<HTMLElement>('.grammar-page-shell')?.style.removeProperty('--de19-navigation-height')}
  },[])
- return <><div ref={anchor} className="de19-grammar-anchor" aria-hidden="true"/><section ref={panel} className="de17-grammar-sticky de19-grammar-sticky" aria-label="Lektion · Meistertraining · Extra-Kick">{children}</section></>
+ return <><div ref={anchor} className="de19-grammar-anchor" aria-hidden="true"/><section ref={panel} className="de17-grammar-sticky de19-grammar-sticky" aria-label="Lektion · Meistertraining · Extra-Kick">{children}<MobileGrammarToggle kind="summary"/></section></>
 }

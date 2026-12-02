@@ -1,5 +1,6 @@
 'use client'
 
+import MobileGrammarToggle from '@/components/grammar/MobileGrammarToggle'
 import GrammarFloatingNavigation from '@/components/grammar/GrammarFloatingNavigation'
 import DeutschErfolgLoader from '@/components/student/DeutschErfolgLoader'
 import { useCallback, useEffect, useState } from 'react'
@@ -52,7 +53,7 @@ function PerformanceHistory({stats, language, chapterId, setId}: {stats: History
     <h3>{t[5]}</h3><div className="performance-rows">{rows.length===0?<p className="record-empty">{t[6]}</p>:rows.map((a,i)=><div className="performance-row" key={a.id}><div><b>{t[8]} {stats.count-i}</b><time dateTime={a.created_at}>{new Date(a.created_at).toLocaleString(language,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</time></div><strong className={Number(a.score)===100?'perfect':''}>{a.score ?? '—'}<small>/100</small></strong></div>)}</div>
     {!exhausted && rows.length < stats.count && <button type="button" className="premium-button" style={{marginTop:12,width:'100%'}} disabled={loadingMore} onClick={()=>void loadMore()}>{loadingMore ? moreLabels[1] : moreLabels[0]}</button>}
     {historyError && <p role="alert" className="submission-error">{historyError}</p>}
-  </aside>
+  <MobileGrammarToggle kind="history" score={best ?? "—"}/></aside>
 }
 export default function ChapitreGrammairePage() {
   const { language, isRTL } = useLanguage()
@@ -1811,3 +1812,5 @@ export default function ChapitreGrammairePage() {
 `}</style>
 </main>
 }
+
+// DE_GRAMMAR_MOBILE_PREMIUM_V67
