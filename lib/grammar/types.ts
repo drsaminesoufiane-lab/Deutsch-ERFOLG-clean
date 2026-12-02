@@ -134,6 +134,8 @@ export interface ChapterDefinition {
 /** Les réponses et explications de correction ne doivent jamais être importées côté client. */
 export interface AnswerKeyEntry {
   acceptedAnswers?: string | string[]
+  /** Alternative complete responses, kept server-side. */
+  acceptedVariants?: (string | string[])[] // DE_GRAMMAR_VARIANTS_V66
   explanation: LocalizedText
 }
 

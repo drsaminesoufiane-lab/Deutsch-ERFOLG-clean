@@ -84,12 +84,12 @@ function isCorrect(
   if (
     question.type === 'matching' ||
     question.type === 'reorder' ||
-    (question.type === 'fill_blank' && expectedArray.length > 1)
+    (question.type === 'fill_blank' && question.blanks > 1)
   ) {
     return sameOrderedArray(actualArray, expectedArray)
   }
 
-  return actualArray.length === 1 && actualArray[0] === expectedArray[0]
+  return actualArray.length === 1 && ((question.type === 'qcm' && question.selection === 'single') || (question.type === 'fill_blank' && question.blanks === 1) ? expectedArray.includes(actualArray[0]) : actualArray[0] === expectedArray[0])
 }
 
 function expectedAnswerForFeedback(
@@ -219,6 +219,35 @@ function localizedFeedback(question: PublicQuestion, submitted: SubmittedAnswer 
   return result
 }
 
+// DE_GRAMMAR_VARIANTS_V66: variants are complete answers, never a Cartesian product.
+function de66Variants(question: PublicQuestion, expected: string | string[] | undefined, explicit: (string | string[])[] = []): (string | string[])[] {
+  if (expected === undefined || question.type === 'writing') return []
+  const single = (question.type === 'fill_blank' && question.blanks === 1) || (question.type === 'qcm' && question.selection === 'single')
+  const variants: (string | string[])[] = single && Array.isArray(expected) ? [...expected] : [expected]
+  for (const v of explicit) {
+    if (single ? typeof v === 'string' : Array.isArray(v) && Array.isArray(expected) && v.length === expected.length) variants.push(v)
+  }
+  // Narrow, reviewed subject-pronoun templates. No named referent, dialogue, hint,
+  // translation or additional instruction may be present. All other cases require
+  // explicit acceptedVariants in the private answer key.
+  if (single && typeof expected === 'string') {
+    const clean=(s:string)=>s.trim().replace(/\s+/gu,' ').replace(/[.!?؟]$/u,'').trim()
+    const generic = new Set(['Complétez avec le pronom personnel sujet','Complétez avec le pronom personnel','Ergänzen Sie das Personalpronomen','Ergänzen Sie das passende Personalpronomen','Complete with the subject personal pronoun','Complete with the personal pronoun','Fill in the correct personal pronoun','أكمل بضمير الفاعل المناسب','أكمل بالضمير الشخصي المناسب','اختر الضمير الشخصي المناسب'].map(clean))
+    const values = [...Object.values(question.prompt), ...Object.values(question.instruction || {})].map(clean).filter(Boolean)
+    const sentence = question.type === 'fill_blank' ? clean(question.sentence) : clean(question.prompt.de)
+    const safeContext = values.length > 0 && values.every(v => v === sentence || generic.has(v))
+    const m = /^___ (ist|hat|war|sind|haben|waren) (müde|krank|zu Hause|hier|dort|heute hier|heute zu Hause|Hunger|Durst|Zeit)$/u.exec(sentence)
+    if (safeContext && m) {
+      const singular = ['ist','hat','war'].includes(m[1]); const hasObject = ['Hunger','Durst','Zeit'].includes(m[2]);
+      if (hasObject === ['hat','haben'].includes(m[1])) {
+        const group = singular ? ['Er','Sie','Es'] : ['Wir','Sie']
+        if (group.includes(expected)) for (const p of group) if (question.type !== 'qcm' || question.options.includes(p)) variants.push(p)
+      }
+    }
+  }
+  return Array.from(new Map(variants.map(v=>[JSON.stringify(v),v])).values())
+}
+
 export function gradeExercise(
   exerciseSet: ExerciseSetDefinition,
   answerKey: AnswerKey,
@@ -245,7 +274,10 @@ export function gradeExercise(
 
     totalQuestions += 1
     const key = answerKey[question.id]
-    const correct = isCorrect(question, submitted, key?.acceptedAnswers)
+    const variants = de66Variants(question, key?.acceptedAnswers, key?.acceptedVariants)
+    const correct = variants.some(v => isCorrect(question, submitted, v) === true)
+    const hasVariants = variants.length > 1
+    const variantLabel = ({fr:'Plusieurs réponses sont admises selon le contexte.',de:'Je nach Kontext sind mehrere Antworten zulässig.',en:'Several answers are accepted depending on the context.',ar:'يمكن قبول عدة إجابات وفق السياق.'})[language]
 
     if (correct) correctAnswers += 1
     const explanations = localizedFeedback(question, submitted, key?.acceptedAnswers, correct, key?.explanation)
@@ -254,8 +286,8 @@ export function gradeExercise(
       questionId: question.id,
       correct,
       manualReview: false,
-      correctAnswer: expectedAnswerForFeedback(question, key?.acceptedAnswers),
-      explanation: explanations[language],
+      correctAnswer: hasVariants ? variants.map(v=>Array.isArray(v)?v.join(' · '):v).join(' / ') : (expectedAnswerForFeedback(question, key?.acceptedAnswers)),
+      explanation: hasVariants ? variantLabel : (explanations[language]),
       explanations,
     })
   }
