@@ -68,6 +68,21 @@ function fromBase64(base64: string) {
   return bytes
 }
 
+// DE_V70_IMMERSION — tonalités originales, sans fichier audio ni service tiers.
+function de70Tone(ctx: AudioContext, ending: boolean) {
+  const notes = ending ? [620, 420] : [440, 660]
+  const begin = ctx.currentTime + .015
+  notes.forEach((hz,i)=>{
+    const o=ctx.createOscillator(),g=ctx.createGain(),t=begin+i*.12
+    o.type='sine';o.frequency.value=hz;g.gain.setValueAtTime(.0001,t)
+    g.gain.exponentialRampToValueAtTime(.075,t+.012)
+    g.gain.exponentialRampToValueAtTime(.0001,t+.105)
+    o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.11)
+    o.onended=()=>{o.disconnect();g.disconnect()}
+  })
+  return begin+.25
+}
+
 export function useGeminiLive() {
   const [status, setStatus] = useState<LiveStatus>('idle')
   const [error, setError] = useState<LiveError>('')
@@ -83,6 +98,8 @@ export function useGeminiLive() {
   const nextTimeRef = useRef(0)
   const sourcesRef = useRef<Set<AudioBufferSourceNode>>(new Set())
   const lastRoleRef = useRef<TranscriptLine['role'] | null>(null)
+  const coachRef=useRef({started:0,lastActivity:0,pending:false,stage:0,final:0})
+  const coachTimer=useRef<ReturnType<typeof setInterval>|null>(null)
 
   const stopPlayback = useCallback(() => {
     sourcesRef.current.forEach((source) => {
@@ -95,6 +112,8 @@ export function useGeminiLive() {
   }, [])
 
   const cleanup = useCallback(() => {
+    if(coachTimer.current!==null){clearInterval(coachTimer.current);coachTimer.current=null}
+    coachRef.current={started:0,lastActivity:0,pending:false,stage:0,final:0}
     attemptRef.current++
     startingRef.current=false
     try {
@@ -154,19 +173,22 @@ export function useGeminiLive() {
       if (!content) return
 
       // The student started talking over the examiner: drop queued audio.
-      if (content.interrupted) stopPlayback()
+      const coach=coachRef.current
+      if (content.interrupted) { stopPlayback(); coach.pending=false;coach.lastActivity=Date.now() }
+      if(content.modelTurn?.parts?.length){coach.pending=true;coach.lastActivity=Date.now()}
 
       for (const part of content.modelTurn?.parts ?? []) {
         if (part.inlineData?.data) playChunk(part.inlineData.data)
       }
 
       if (content.inputTranscription?.text) {
+        coach.lastActivity=Date.now();coach.stage=0
         appendTranscript('student', content.inputTranscription.text)
       }
       if (content.outputTranscription?.text) {
         appendTranscript('examiner', content.outputTranscription.text)
       }
-      if (content.turnComplete) lastRoleRef.current = null
+      if (content.turnComplete) {lastRoleRef.current = null;coach.pending=false;coach.lastActivity=Date.now()}
     },
     [appendTranscript, playChunk, stopPlayback],
   )
@@ -243,12 +265,35 @@ export function useGeminiLive() {
         const worklet=new AudioWorkletNode(micCtx,'pcm-capture')
         worklet.port.onmessage=(event:MessageEvent<ArrayBuffer>)=>{
           if(!active()||failed)return
+          // Conservative local voice activity estimate: do not nudge while the learner speaks.
+          const samples=new Int16Array(event.data);let energy=0
+          for(let i=0;i<samples.length;i+=4){const x=samples[i]/32768;energy+=x*x}
+          if(samples.length&&Math.sqrt(energy/Math.ceil(samples.length/4))>.022)coachRef.current.lastActivity=Date.now()
           try{sessionRef.current?.sendRealtimeInput({audio:{data:toBase64(event.data),mimeType:'audio/pcm;rate=16000'}})}catch{failSocket('LIVE_STREAM_ERROR')}
         }
         const silent=micCtx.createGain();silent.gain.value=0
         source.connect(worklet);worklet.connect(silent);silent.connect(micCtx.destination)
         stage='LIVE_GREETING'
+        const now=Date.now();coachRef.current={started:now,lastActivity:now,pending:true,stage:0,final:0}
+        try{nextTimeRef.current=de70Tone(playCtx,false)}catch{}
         session.sendRealtimeInput({text:'Die mündliche Prüfungssimulation beginnt jetzt. Begrüße mich als Prüfer oder Prüferin mit deinem festgelegten Namen. Bitte mich zuerst, mich kurz vorzustellen, und warte auf meine Antwort. Erst danach leite zum ausgewählten Thema und ersten Schritt über.'})
+        coachTimer.current=setInterval(()=>{
+          if(!active()||failed||startingRef.current)return
+          const c=coachRef.current, now=Date.now(), elapsed=now-c.started
+          if(!c.started||elapsed>=600000)return
+          // Never talk over queued examiner audio or recently detected student audio.
+          if(c.pending||sourcesRef.current.size>0||now-c.lastActivity<2500)return
+          let hint=''
+          if(elapsed>=575000&&c.final<2){c.final=2;hint='ENDE_BALD'}
+          else if(elapsed>=540000&&c.final===0){c.final=1;hint='ABSCHLUSSPHASE'}
+          else if(elapsed<540000&&now-c.lastActivity>=[12000,15000,18000,22000][Math.min(c.stage,3)]){
+            hint=['PAUSE_1','PAUSE_2','PAUSE_3','WEITERE_PAUSE'][Math.min(c.stage,3)];c.stage=Math.min(3,c.stage+1)
+          }
+          if(!hint)return
+          c.pending=true;c.lastActivity=now
+          try{sessionRef.current?.sendRealtimeInput({text:'[DE_V70] '+hint+'. Verbleibende Sekunden: '+Math.max(0,Math.ceil((600000-elapsed)/1000))+'.'})}
+          catch{failSocket('LIVE_STREAM_ERROR')}
+        },1000)
         startingRef.current=false;setStatus('live');return true
       }catch{
         if(!active())return false
@@ -263,11 +308,18 @@ export function useGeminiLive() {
   )
 
   const sendText = useCallback((text: string) => {
-    try { sessionRef.current?.sendRealtimeInput({ text }) } catch { cleanup(); setDiagnostic('LIVE_SOCKET_CLOSED'); setError('connection'); setStatus('error') }
+    try { if(sessionRef.current){coachRef.current.pending=true;coachRef.current.lastActivity=Date.now();sessionRef.current.sendRealtimeInput({ text })} } catch { cleanup(); setDiagnostic('LIVE_SOCKET_CLOSED'); setError('connection'); setStatus('error') }
   }, [cleanup])
 
   const stop = useCallback(() => {
-    cleanup()
+    // Detach the existing unlocked playback context only for the final sound.
+    // Cleanup closes the socket and microphone immediately; no additional AI audio.
+    const ctx=sessionRef.current&&!startingRef.current?playCtxRef.current:null
+    if(ctx&&ctx.state==='running'){
+      playCtxRef.current=null
+      cleanup()
+      try{de70Tone(ctx,true);setTimeout(()=>{void ctx.close().catch(()=>{})},360)}catch{void ctx.close().catch(()=>{})}
+    }else cleanup()
     setStatus((current) => (current === 'idle' || current === 'error' ? current : 'ended'))
   }, [cleanup])
 
@@ -277,3 +329,5 @@ export function useGeminiLive() {
   return { status, error, diagnostic, transcript, start, stop, sendText }
 }
 // DE_V65_PRUEFER
+
+// DE_V70_IMMERSION

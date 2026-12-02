@@ -243,14 +243,7 @@ export default function SpeakingSessionPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isRunning])
 
-  // One minute left: ask the examiner to wrap up politely.
-  useEffect(() => {
-    if (isRunning && secondsLeft <= 60 && secondsLeft > 0 && !finalReminder.current) {
-      finalReminder.current = true
-      live.sendText('Noch eine Minute.')
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [secondsLeft, isRunning])
+  // DE_V70_IMMERSION: final reminders are managed by the live hook.
 
   const startSession = async () => {
     if(!wallet?.allowed)return
