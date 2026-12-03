@@ -1,1 +1,1 @@
-export {default} from '@/components/student/arena-v74/Arena'
+export {default} from './CommandCenter84'
