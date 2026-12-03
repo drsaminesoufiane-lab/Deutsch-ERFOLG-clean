@@ -7,6 +7,7 @@ import {useLanguage} from '@/contexts/LanguageContext'
 import './hall851.css'
 import Rank852 from './Rank852'
 import Campus853 from './Campus853'
+import Seasons854 from './Seasons854'
 const sources=['duel','battle','championship','campus'] as const
 const levels=['A1','A2','B1','B2'] as const
 const names:Record<string,string>={duel:'Deutsch Duel',battle:'DE Battle',championship:'DE Championship',campus:'Campus Battle',solo:'DE Solo Challenge',speed:'Speed Run',survival:'Survival',perfect:'Perfect Run',daily:'Daily Challenge','5':'Blitz','10':'Classic','20':'Master',classic:'Classic',royale:'Royale'}
@@ -29,6 +30,7 @@ export default function Hall851(){
  <div className="h851-filters">{sources.map(s=><button type="button" key={s} aria-pressed={source===s} onClick={()=>setSource(s)}>{names[s]}</button>)}<div>{levels.map(l=><button type="button" key={l} aria-pressed={level===l} onClick={()=>setLevel(l)}>{l}</button>)}</div></div>
  <Rank852 key={level} level={level} lang={lang}/>
  <Campus853 lang={lang}/>
+ <Seasons854 lang={lang}/>
  {error?<section role="alert">{w[18]} <button type="button" onClick={()=>setRetry(x=>x+1)}>{w[19]}</button></section>:!data?<section aria-live="polite">{w[17]}</section>:<>
  <div className="h851-stats">{[[w[3],data.stats.games],[w[4],data.stats.wins],[w[5],data.streak]].map(([label,v],i)=><section key={i}>{i===2?<Flame/>:<Target/>}<strong>{v}</strong><span>{label}</span>{i===2&&<small>{names[source]} · {level}</small>}</section>)}</div>
  <section><h2><Medal/>{w[6]}</h2><div className="h851-trophies">{trophies.map((v,i)=><article key={i} className={v>0?'earned':'locked'}><Trophy size={32}/><strong>{w[28+i]}</strong><small>{v>0?w[36]+' · '+v:'—'}</small></article>)}</div></section>
