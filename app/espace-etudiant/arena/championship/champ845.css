@@ -2,3 +2,21 @@
 .champ845-count{color:#d6b56d;justify-content:space-between;font-variant-numeric:tabular-nums}.champ845-count b{font-size:24px;letter-spacing:.05em}
 
 .champ845 .champ846-enter{display:block;text-align:center;padding:12px;border-radius:10px;margin:12px 0;background:#d6b56d;color:#172b4d;font-weight:800;text-decoration:none}.champ845 .t846-rules{margin:12px 0;border:1px solid #d6b56d55;border-radius:10px;padding:10px}.champ845 .t846-rules p{white-space:normal;line-height:1.65}
+
+/* DE_ARENA_V86_COMPLETE - scoped presentation only */
+.student-global-layout .champ845{--de86-accent:#c7adff;--de86-panel:#162740;min-width:0;max-width:1320px;margin-inline:auto;color:#eff5ff;isolation:isolate;}
+.student-global-layout .champ845 :is(button,a,summary,select,input):focus-visible{outline:2px solid var(--de86-accent);outline-offset:3px;}
+.student-global-layout .champ845 button:not(:disabled){transition:box-shadow .18s ease,border-color .18s ease,transform .18s ease;}
+@media(hover:hover){.student-global-layout .champ845 button:not(:disabled):hover{box-shadow:0 0 0 1px var(--de86-accent),0 5px 16px #0004;}}
+.student-global-layout .champ845 :is(h1,h2,h3,strong,p,small){overflow-wrap:anywhere;}
+.student-global-layout .champ845 :is(progress,meter){accent-color:var(--de86-accent);}
+@media(max-width:640px){.student-global-layout .champ845{padding:10px;border-radius:16px;}.student-global-layout .champ845 :is(button,summary){min-height:40px;}}
+@media(prefers-reduced-motion:reduce){.student-global-layout .champ845 *,.student-global-layout .champ845 *::before,.student-global-layout .champ845 *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+
+.student-global-layout .champ845 header{background:radial-gradient(ellipse at 10% 0,#654b9277,transparent 55%),linear-gradient(125deg,#111d32,#25364f);border-color:#c7adff77;}
+.student-global-layout .champ845 header>svg{padding:10px;width:72px;height:72px;border:1px solid #d6b56d88;border-radius:19px;background:#e8c87c12;filter:drop-shadow(0 0 10px #d6b56d55);}
+.student-global-layout .champ845 article{background:linear-gradient(145deg,#182b45,#101c30);border-color:#9c86c355;box-shadow:0 8px 22px #0002;}
+.student-global-layout .champ845 .champ845-count{font-variant-numeric:tabular-nums;color:#f4dfa8;}
+.student-global-layout .champ845 .champ845-top{border-bottom:1px solid #9c86c344;padding-bottom:10px;}
+.student-global-layout .champ845 details{border:1px solid #b9a2ec66;}
+
