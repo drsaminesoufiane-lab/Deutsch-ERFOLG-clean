@@ -65,6 +65,7 @@ export default function StudentGlobalHeader() {
   },[path])
   const parts = path.split('/').filter(Boolean).slice(1)
   const key = parts[0] === 'apprentissage' ? (parts[1] || 'apprentissage') : (parts[0] || '')
+  const examHome = path === '/espace-etudiant/examens'
   let title = key === '' ? t.header.dashboard : (sections[key] || sections.apprentissage)[lang]
   if (key === 'examens') {
     const level = parts.find(p => /^[ab][12]$/i.test(p))
@@ -75,7 +76,7 @@ export default function StudentGlobalHeader() {
     <header className="de-shared-student-header" dir={lang === 'ar' ? 'rtl' : 'ltr'} data-de16-header="true">
       <div className="de-shared-title">
         <span className="de-shared-mark"><SectionBrand area="student" compact/></span>
-        <div><span className="de-shared-brand">{({fr:"ESPACE ÉTUDIANT",de:"LERNBEREICH",en:"STUDENT AREA",ar:"فضاء الطالب"} as const)[lang]}</span><h2>{title}</h2></div>
+        <div><span className="de-shared-brand">{({fr:"ESPACE ÉTUDIANT",de:"LERNBEREICH",en:"STUDENT AREA",ar:"فضاء الطالب"} as const)[lang]}</span>{!examHome&&<h2>{title}</h2>}</div>
       </div>
       
       

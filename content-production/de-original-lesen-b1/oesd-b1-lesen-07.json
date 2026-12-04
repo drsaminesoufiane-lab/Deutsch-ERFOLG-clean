@@ -1,0 +1,2627 @@
+{
+  "model": "oesd-b1-lesen-07",
+  "providers": [
+    "oesd"
+  ],
+  "level": "b1",
+  "free_access": false,
+  "content": {
+    "title": "Modelltest 07 – Stadt und Alltag",
+    "minutes": 65,
+    "pass": 60,
+    "precision": 0,
+    "parts": [
+      {
+        "title": "Teil 1",
+        "minutes": 10,
+        "instruction": "Lesen Sie den Text und die Aussagen 1 bis 6. Sind sie richtig oder falsch?",
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le texte et les affirmations 1 à 6. Les affirmations sont-elles vraies ou fausses ?",
+            "titles": [
+              "Une eau propre à la piscine municipale"
+            ],
+            "texts": [
+              "La piscine municipale de Lienz s’est équipée d’un nouveau système de filtration. Les travaux ont duré trois semaines et se sont achevés en mai. Pendant cette période, le bassin extérieur est resté accessible ; seule la piscine couverte était fermée. Selon la ville, le système permet d’économiser environ vingt pour cent d’énergie. La température de l’eau ne change pas. Chaque matin, un employé mesure la qualité de l’eau et les résultats sont aussi affichés à l’entrée. Les familles avec enfants peuvent obtenir gratuitement une couche de bain à la caisse. Le cours pour débutants a désormais lieu le lundi et le mercredi, et non plus le vendredi. L’inscription est nécessaire uniquement pour le cours. En été, la piscine ouvre tous les jours à 8 h ; en hiver, elle ouvre une heure plus tard. Le café est resté ouvert pendant toute la durée des travaux."
+            ]
+          },
+          "en": {
+            "instruction": "Read the text and statements 1 to 6. Are the statements true or false?",
+            "titles": [
+              "Clean Water at the Municipal Pool"
+            ],
+            "texts": [
+              "Lienz municipal pool has received a new filtration system. The work took three weeks and was completed in May. During this period, visitors could still use the outdoor pool; only the indoor pool was closed. According to the city, the new system saves about twenty per cent of energy. The water temperature remains unchanged. Every morning, a staff member measures water quality, and the results are also posted on a board at the entrance. Families with children can get a free swim nappy at the desk. The beginner course now takes place on Mondays and Wednesdays, not Fridays. Registration is needed only for the course. In summer, the pool opens daily from 8 am; in winter, it opens one hour later. The café remained open throughout the construction period."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ النص والعبارات من 1 إلى 6. هل العبارات صحيحة أم خاطئة؟",
+            "titles": [
+              "مياه نظيفة في مسبح المدينة"
+            ],
+            "texts": [
+              "حصل مسبح مدينة لينتس على نظام ترشيح جديد. استمرت الأعمال ثلاثة أسابيع وانتهت في مايو. وخلالها ظل المسبح الخارجي مفتوحًا، بينما أُغلق المسبح الداخلي فقط. ووفقًا للمدينة يوفر النظام الجديد نحو عشرين بالمئة من الطاقة. لم تتغير حرارة الماء. يقيس أحد الموظفين جودة الماء كل صباح وتُنشر النتائج أيضًا على لوحة عند المدخل. تستطيع الأسر التي لديها أطفال الحصول على حفاضة سباحة مجانية عند الشباك. تقام دورة المبتدئين الآن الاثنين والأربعاء بدل الجمعة. التسجيل مطلوب للدورة فقط. يفتح المسبح يوميًا في الصيف من الثامنة، وفي الشتاء بعد ساعة. وظل المقهى مفتوحًا طوال فترة البناء."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Sauberes Wasser im Stadtbad",
+            "body": "Das Stadtbad in Lienz hat ein neues Filtersystem bekommen. Die Arbeiten dauerten drei Wochen und wurden im Mai abgeschlossen. Während dieser Zeit konnten Besucher das Außenbecken weiter benutzen; nur das Hallenbad war geschlossen. Das neue System spart nach Angaben der Stadt etwa zwanzig Prozent Energie. Die Wassertemperatur bleibt unverändert. Jeden Morgen misst ein Mitarbeiter die Wasserqualität, zusätzlich werden die Werte auf einer Tafel am Eingang veröffentlicht. Familien mit Kindern können eine kostenlose Schwimmwindel an der Kasse erhalten. Der bisherige Kurs für Anfänger findet jetzt am Montag und Mittwoch statt, nicht mehr am Freitag. Eine Anmeldung ist nur für den Kurs nötig. Das Bad öffnet im Sommer täglich ab 8 Uhr; im Winter beginnt der Betrieb eine Stunde später. Das Café bleibt während der gesamten Bauzeit geöffnet."
+          }
+        ],
+        "questions": [
+          {
+            "id": "osd07-p1q1",
+            "kind": "boolean",
+            "prompt": "Die Arbeiten am Filtersystem waren im Mai beendet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die Arbeiten wurden im Mai abgeschlossen.",
+            "evidence": "wurden im Mai abgeschlossen",
+            "notes": "Achten Sie auf die Zeitangaben und Ausnahmen.\n\nWortschatz: Die Textstelle „wurden im Mai abgeschlossen“ begründet die Erklärung „Die Arbeiten wurden im Mai abgeschlossen.“; achten Sie auf die sinngemäße Umschreibung. Grammatik: Im wenn-Nebensatz „wenn es weniger Verkehr gibt“ steht das konjugierte Verb am Ende.",
+            "translations": {
+              "fr": {
+                "prompt": "Les travaux du système de filtration étaient terminés en mai.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Les travaux se sont achevés en mai.",
+                "notes": "Repérez les indications de temps et les exceptions.\n\nVocabulaire : l’extrait allemand « wurden im Mai abgeschlossen » justifie l’explication « Die Arbeiten wurden im Mai abgeschlossen. » ; repérez la reformulation de sens. Grammaire : dans la subordonnée allemande « wenn es weniger Verkehr gibt » introduite par « wenn », le verbe conjugué se place à la fin."
+              },
+              "en": {
+                "prompt": "The filter-system work was completed in May.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The work was completed in May.",
+                "notes": "Check time references and exceptions.\n\nVocabulary: the German passage “wurden im Mai abgeschlossen” supports the explanation “Die Arbeiten wurden im Mai abgeschlossen.”; notice the paraphrase. Grammar: in the German wenn-clause “wenn es weniger Verkehr gibt”, the finite verb comes at the end."
+              },
+              "ar": {
+                "prompt": "انتهت أعمال نظام الترشيح في مايو.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "انتهت الأعمال في مايو.",
+                "notes": "انتبه إلى الأوقات والاستثناءات.\n\nمفردات: يبرر المقطع الألماني «wurden im Mai abgeschlossen» التفسير «Die Arbeiten wurden im Mai abgeschlossen.»؛ انتبه إلى إعادة الصياغة. قواعد: في الجملة الفرعية الألمانية «wenn es weniger Verkehr gibt» التي تبدأ بـ wenn يأتي الفعل المصرف في النهاية."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Falsch“ ist falsch. Im Text steht „wurden im Mai abgeschlossen“. Das bedeutet: Die Arbeiten wurden im Mai abgeschlossen."
+              ],
+              "fr": [
+                "",
+                "« Faux » est incorrect. Le texte indique « wurden im Mai abgeschlossen » ; cela signifie : Les travaux se sont achevés en mai."
+              ],
+              "en": [
+                "",
+                "“False” is incorrect. The passage says “wurden im Mai abgeschlossen”; this means: The work was completed in May."
+              ],
+              "ar": [
+                "",
+                "الخيار «خطأ» غير صحيح. يذكر النص «wurden im Mai abgeschlossen»، وهذا يعني: انتهت الأعمال في مايو."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p1q2",
+            "kind": "boolean",
+            "prompt": "Während der Bauarbeiten war das Außenbecken geschlossen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Das Außenbecken konnte weiter benutzt werden.",
+            "evidence": "das Außenbecken weiter benutzen",
+            "notes": "Achten Sie auf die Zeitangaben und Ausnahmen.",
+            "translations": {
+              "fr": {
+                "prompt": "Le bassin extérieur était fermé pendant les travaux.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Le bassin extérieur est resté accessible.",
+                "notes": "Repérez les indications de temps et les exceptions."
+              },
+              "en": {
+                "prompt": "The outdoor pool was closed during the work.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The outdoor pool remained available.",
+                "notes": "Check time references and exceptions."
+              },
+              "ar": {
+                "prompt": "كان المسبح الخارجي مغلقًا أثناء الأعمال.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "ظل المسبح الخارجي متاحًا.",
+                "notes": "انتبه إلى الأوقات والاستثناءات."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Richtig“ ist falsch. Im Text steht „das Außenbecken weiter benutzen“. Das bedeutet: Das Außenbecken konnte weiter benutzt werden.",
+                ""
+              ],
+              "fr": [
+                "« Vrai » est incorrect. Le texte indique « das Außenbecken weiter benutzen » ; cela signifie : Le bassin extérieur est resté accessible.",
+                ""
+              ],
+              "en": [
+                "“True” is incorrect. The passage says “das Außenbecken weiter benutzen”; this means: The outdoor pool remained available.",
+                ""
+              ],
+              "ar": [
+                "الخيار «صحيح» غير صحيح. يذكر النص «das Außenbecken weiter benutzen»، وهذا يعني: ظل المسبح الخارجي متاحًا.",
+                ""
+              ]
+            }
+          },
+          {
+            "id": "osd07-p1q3",
+            "kind": "boolean",
+            "prompt": "Die Wassertemperatur wurde gesenkt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Die Temperatur bleibt gleich.",
+            "evidence": "Die Wassertemperatur bleibt unverändert",
+            "notes": "Achten Sie auf die Zeitangaben und Ausnahmen.",
+            "translations": {
+              "fr": {
+                "prompt": "La température de l’eau a été abaissée.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La température reste inchangée.",
+                "notes": "Repérez les indications de temps et les exceptions."
+              },
+              "en": {
+                "prompt": "The water temperature was lowered.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The temperature remains unchanged.",
+                "notes": "Check time references and exceptions."
+              },
+              "ar": {
+                "prompt": "انخفضت حرارة الماء.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "تبقى الحرارة دون تغيير.",
+                "notes": "انتبه إلى الأوقات والاستثناءات."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Richtig“ ist falsch. Im Text steht „Die Wassertemperatur bleibt unverändert“. Das bedeutet: Die Temperatur bleibt gleich.",
+                ""
+              ],
+              "fr": [
+                "« Vrai » est incorrect. Le texte indique « Die Wassertemperatur bleibt unverändert » ; cela signifie : La température reste inchangée.",
+                ""
+              ],
+              "en": [
+                "“True” is incorrect. The passage says “Die Wassertemperatur bleibt unverändert”; this means: The temperature remains unchanged.",
+                ""
+              ],
+              "ar": [
+                "الخيار «صحيح» غير صحيح. يذكر النص «Die Wassertemperatur bleibt unverändert»، وهذا يعني: تبقى الحرارة دون تغيير.",
+                ""
+              ]
+            }
+          },
+          {
+            "id": "osd07-p1q4",
+            "kind": "boolean",
+            "prompt": "Die Wasserwerte werden am Eingang veröffentlicht.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die Werte stehen auf einer Tafel am Eingang.",
+            "evidence": "auf einer Tafel am Eingang veröffentlicht",
+            "notes": "Achten Sie auf die Zeitangaben und Ausnahmen.",
+            "translations": {
+              "fr": {
+                "prompt": "Les résultats sur l’eau sont affichés à l’entrée.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Les résultats sont affichés sur un panneau à l’entrée.",
+                "notes": "Repérez les indications de temps et les exceptions."
+              },
+              "en": {
+                "prompt": "Water results are posted at the entrance.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The results are displayed on a board at the entrance.",
+                "notes": "Check time references and exceptions."
+              },
+              "ar": {
+                "prompt": "تُنشر نتائج الماء عند المدخل.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "تُعرض النتائج على لوحة عند المدخل.",
+                "notes": "انتبه إلى الأوقات والاستثناءات."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Falsch“ ist falsch. Im Text steht „auf einer Tafel am Eingang veröffentlicht“. Das bedeutet: Die Werte stehen auf einer Tafel am Eingang."
+              ],
+              "fr": [
+                "",
+                "« Faux » est incorrect. Le texte indique « auf einer Tafel am Eingang veröffentlicht » ; cela signifie : Les résultats sont affichés sur un panneau à l’entrée."
+              ],
+              "en": [
+                "",
+                "“False” is incorrect. The passage says “auf einer Tafel am Eingang veröffentlicht”; this means: The results are displayed on a board at the entrance."
+              ],
+              "ar": [
+                "",
+                "الخيار «خطأ» غير صحيح. يذكر النص «auf einer Tafel am Eingang veröffentlicht»، وهذا يعني: تُعرض النتائج على لوحة عند المدخل."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p1q5",
+            "kind": "boolean",
+            "prompt": "Der Anfängerkurs findet jetzt freitags statt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Der Kurs findet montags und mittwochs statt.",
+            "evidence": "am Montag und Mittwoch statt, nicht mehr am Freitag",
+            "notes": "Achten Sie auf die Zeitangaben und Ausnahmen.",
+            "translations": {
+              "fr": {
+                "prompt": "Le cours débutant a maintenant lieu le vendredi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Le cours a lieu le lundi et le mercredi.",
+                "notes": "Repérez les indications de temps et les exceptions."
+              },
+              "en": {
+                "prompt": "The beginner course is now on Fridays.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The course is on Mondays and Wednesdays.",
+                "notes": "Check time references and exceptions."
+              },
+              "ar": {
+                "prompt": "تقام دورة المبتدئين الآن الجمعة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "تقام الدورة الاثنين والأربعاء.",
+                "notes": "انتبه إلى الأوقات والاستثناءات."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Richtig“ ist falsch. Im Text steht „am Montag und Mittwoch statt, nicht mehr am Freitag“. Das bedeutet: Der Kurs findet montags und mittwochs statt.",
+                ""
+              ],
+              "fr": [
+                "« Vrai » est incorrect. Le texte indique « am Montag und Mittwoch statt, nicht mehr am Freitag » ; cela signifie : Le cours a lieu le lundi et le mercredi.",
+                ""
+              ],
+              "en": [
+                "“True” is incorrect. The passage says “am Montag und Mittwoch statt, nicht mehr am Freitag”; this means: The course is on Mondays and Wednesdays.",
+                ""
+              ],
+              "ar": [
+                "الخيار «صحيح» غير صحيح. يذكر النص «am Montag und Mittwoch statt, nicht mehr am Freitag»، وهذا يعني: تقام الدورة الاثنين والأربعاء.",
+                ""
+              ]
+            }
+          },
+          {
+            "id": "osd07-p1q6",
+            "kind": "boolean",
+            "prompt": "Im Winter öffnet das Bad eine Stunde später als im Sommer.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Im Winter beginnt der Betrieb eine Stunde später.",
+            "evidence": "im Winter beginnt der Betrieb eine Stunde später",
+            "notes": "Achten Sie auf die Zeitangaben und Ausnahmen.",
+            "translations": {
+              "fr": {
+                "prompt": "En hiver, la piscine ouvre une heure plus tard qu’en été.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "En hiver, l’ouverture est décalée d’une heure.",
+                "notes": "Repérez les indications de temps et les exceptions."
+              },
+              "en": {
+                "prompt": "In winter the pool opens an hour later than in summer.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "In winter, opening is one hour later.",
+                "notes": "Check time references and exceptions."
+              },
+              "ar": {
+                "prompt": "يفتح المسبح شتاءً بعد ساعة من موعد الصيف.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "يتأخر الافتتاح ساعة في الشتاء.",
+                "notes": "انتبه إلى الأوقات والاستثناءات."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Falsch“ ist falsch. Im Text steht „im Winter beginnt der Betrieb eine Stunde später“. Das bedeutet: Im Winter beginnt der Betrieb eine Stunde später."
+              ],
+              "fr": [
+                "",
+                "« Faux » est incorrect. Le texte indique « im Winter beginnt der Betrieb eine Stunde später » ; cela signifie : En hiver, l’ouverture est décalée d’une heure."
+              ],
+              "en": [
+                "",
+                "“False” is incorrect. The passage says “im Winter beginnt der Betrieb eine Stunde später”; this means: In winter, opening is one hour later."
+              ],
+              "ar": [
+                "",
+                "الخيار «خطأ» غير صحيح. يذكر النص «im Winter beginnt der Betrieb eine Stunde später»، وهذا يعني: يتأخر الافتتاح ساعة في الشتاء."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "title": "Teil 2",
+        "minutes": 15,
+        "instruction": "Lesen Sie beide Texte und wählen Sie bei den Aufgaben 7 bis 12 die richtige Lösung.",
+        "translations": {
+          "fr": {
+            "instruction": "Lisez les textes et choisissez la bonne réponse aux questions 7 à 12.",
+            "titles": [
+              "Conseil en énergie à la mairie",
+              "Un magasin d’objets d’occasion"
+            ],
+            "texts": [
+              "À partir d’octobre, la commune de Landeck proposera une consultation énergétique gratuite. Un conseiller indépendant répondra aux questions sur le chauffage, l’isolation et les installations solaires. Les entretiens auront lieu un jeudi sur deux entre 15 h et 18 h et dureront au maximum trente minutes. Il sera possible de prendre rendez-vous par téléphone ou sur le portail municipal. Les personnes souhaitant faire vérifier leur facture d’électricité devront en apporter une copie. Le conseiller ne réalise pas de plans de construction et ne recommande pas d’artisans. Les propriétaires pourront aussi assister chaque trimestre à une conférence en soirée. Les locataires sont également les bienvenus. La conférence aura lieu dans la grande salle ; les consultations se tiendront dans une pièce plus petite au rez-de-chaussée. Des toilettes accessibles sont disponibles.",
+              "Le magasin social d’Innsbruck vend à bas prix des meubles, des vêtements et des articles ménagers d’occasion. Les dons ne sont acceptés qu’après accord préalable. L’équipe peut récupérer les grands meubles contre des frais de transport ; les petits objets doivent être apportés par les donateurs. Les appareils électriques sont vérifiés avant la vente. Le magasin est fermé le lundi et ouvert du mardi au samedi de 10 h à 18 h. Les personnes venant en bus peuvent descendre à l’arrêt « Museumstraße ». Les détenteurs d’une carte sociale valide bénéficient d’une réduction de dix pour cent chaque premier mercredi du mois. Le paiement est possible en espèces ou par carte. La livraison à domicile est proposée uniquement pour les meubles dans la ville. Les recettes financent les services de conseil de l’association."
+            ]
+          },
+          "en": {
+            "instruction": "Read the texts and choose the correct answer for questions 7 to 12.",
+            "titles": [
+              "Energy Advice at the Town Hall",
+              "A Second-Hand Department Store"
+            ],
+            "texts": [
+              "From October, the municipality of Landeck will offer a free energy advice session. An independent adviser will answer questions about heating, insulation and solar panels. Meetings take place every other Thursday between 3 and 6 pm and last no more than thirty minutes. People can register by phone or through the town portal. Anyone wishing to have an electricity bill checked should bring a copy. The adviser does not draw up building plans or recommend tradespeople. Homeowners can also attend an evening talk once every quarter. Tenants are welcome too. The talk is held in the large hall; individual advice takes place in a smaller ground-floor room. An accessible toilet is available.",
+              "The social department store in Innsbruck sells second-hand furniture, clothes and household goods at low prices. Donations are accepted only by prior arrangement. The team collects large pieces of furniture for a transport fee; small items must be brought in by donors. Electrical appliances are tested before sale. The shop is closed on Mondays and open Tuesday to Saturday from 10 am to 6 pm. Bus passengers can use the “Museumstraße” stop. Holders of a valid social pass receive a ten per cent discount on the first Wednesday of each month. Payment is possible in cash or by card. Home delivery is offered only for furniture within the city. Proceeds fund the association’s advice services."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ النصوص واختر الإجابة الصحيحة عن الأسئلة من 7 إلى 12.",
+            "titles": [
+              "استشارات الطاقة في البلدية",
+              "متجر للأغراض المستعملة"
+            ],
+            "texts": [
+              "ابتداءً من أكتوبر ستنظم بلدية لانديك استشارات مجانية للطاقة. يجيب مستشار مستقل عن الأسئلة المتعلقة بالتدفئة والعزل والطاقة الشمسية. تُعقد المقابلات كل خميسين بين الثالثة والسادسة ولا تتجاوز مدتها ثلاثين دقيقة. يمكن التسجيل هاتفيًا أو عبر بوابة البلدية. على من يريد فحص فاتورة الكهرباء إحضار نسخة منها. لا يرسم المستشار مخططات بناء ولا يوصي بحرفيين. ويمكن لأصحاب المنازل حضور محاضرة مسائية إضافية كل ثلاثة أشهر. والمستأجرون مرحب بهم أيضًا. تُعقد المحاضرة في القاعة الكبيرة والاستشارات في غرفة أصغر بالطابق الأرضي. توجد دورة مياه مهيأة.",
+              "يبيع المتجر الاجتماعي في إنسبروك أثاثًا وملابس وأدوات منزلية مستعملة بأسعار منخفضة. لا تُقبل التبرعات إلا بعد الاتفاق مسبقًا. ينقل الفريق قطع الأثاث الكبيرة مقابل رسوم، وعلى المتبرعين إحضار الأغراض الصغيرة بأنفسهم. تُفحص الأجهزة الكهربائية قبل البيع. يغلق المتجر الاثنين ويفتح من الثلاثاء إلى السبت من العاشرة حتى السادسة. يستطيع ركاب الحافلة النزول عند محطة موزيوم شتراسه. يحصل حاملو بطاقة اجتماعية سارية على خصم عشرة بالمئة أول أربعاء من كل شهر. يمكن الدفع نقدًا أو بالبطاقة. يقتصر التوصيل إلى المنزل على الأثاث داخل المدينة. تمول الأرباح خدمات الاستشارة التابعة للجمعية."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Energieberatung im Rathaus",
+            "body": "Die Gemeinde Landeck richtet ab Oktober eine kostenlose Energiesprechstunde ein. Ein unabhängiger Berater beantwortet Fragen zum Heizen, zu Dämmung und zu Solaranlagen. Die Gespräche finden jeden zweiten Donnerstag zwischen 15 und 18 Uhr statt und dauern höchstens dreißig Minuten. Eine Anmeldung ist telefonisch oder über das Gemeindeportal möglich. Wer eine Stromrechnung prüfen lassen möchte, soll eine Kopie mitbringen. Der Berater erstellt keine Baupläne und vermittelt keine Handwerker. Für Eigentümer gibt es zusätzlich einmal im Quartal einen Vortrag am Abend. Mieter können ebenfalls teilnehmen. Der Vortrag wird im großen Saal gehalten; die Beratung findet in einem kleineren Raum im Erdgeschoss statt. Eine barrierefreie Toilette ist vorhanden."
+          },
+          {
+            "title": "Ein Kaufhaus für gebrauchte Dinge",
+            "body": "Das Sozialkaufhaus in Innsbruck verkauft gebrauchte Möbel, Kleidung und Haushaltswaren zu niedrigen Preisen. Spenden werden nur nach vorheriger Absprache angenommen. Große Möbelstücke holt das Team gegen eine Transportgebühr ab, kleine Gegenstände müssen selbst gebracht werden. Elektrogeräte werden vor dem Verkauf geprüft. Der Laden ist montags geschlossen und öffnet dienstags bis samstags von 10 bis 18 Uhr. Wer mit dem Bus kommt, kann die Haltestelle „Museumstraße“ benutzen. Für Menschen mit gültigem Sozialpass gibt es jeden ersten Mittwoch im Monat zehn Prozent Rabatt. Die Zahlung ist bar oder mit Karte möglich. Eine Lieferung nach Hause wird nur für Möbel im Stadtgebiet angeboten. Der Erlös finanziert Beratungsangebote des Vereins."
+          }
+        ],
+        "questions": [
+          {
+            "id": "osd07-p2q1",
+            "kind": "mc",
+            "prompt": "Wie lange dauert ein Beratungsgespräch höchstens?",
+            "options": [
+              "Eine Stunde.",
+              "Zwei Stunden.",
+              "Dreißig Minuten."
+            ],
+            "answer": 2,
+            "why": "Ein Gespräch dauert höchstens dreißig Minuten.",
+            "evidence": "dauern höchstens dreißig Minuten",
+            "notes": "Unterscheiden Sie die beiden Angebote und ihre Regeln.",
+            "translations": {
+              "fr": {
+                "prompt": "Combien de temps dure au maximum un entretien ?",
+                "options": [
+                  "Une heure.",
+                  "Deux heures.",
+                  "Trente minutes."
+                ],
+                "why": "Un entretien dure au maximum trente minutes.",
+                "notes": "Distinguez les deux services et leurs règles."
+              },
+              "en": {
+                "prompt": "What is the maximum length of an advice meeting?",
+                "options": [
+                  "One hour.",
+                  "Two hours.",
+                  "Thirty minutes."
+                ],
+                "why": "A meeting lasts no more than thirty minutes.",
+                "notes": "Distinguish the two services and their rules."
+              },
+              "ar": {
+                "prompt": "ما الحد الأقصى لمدة الاستشارة؟",
+                "options": [
+                  "ساعة واحدة.",
+                  "ساعتان.",
+                  "ثلاثون دقيقة."
+                ],
+                "why": "لا تتجاوز المقابلة ثلاثين دقيقة.",
+                "notes": "ميّز بين الخدمتين وقواعدهما."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Eine Stunde.“ ist falsch. Im Text steht „dauern höchstens dreißig Minuten“. Das bedeutet: Ein Gespräch dauert höchstens dreißig Minuten.",
+                "„Zwei Stunden.“ ist falsch. Im Text steht „dauern höchstens dreißig Minuten“. Das bedeutet: Ein Gespräch dauert höchstens dreißig Minuten.",
+                ""
+              ],
+              "fr": [
+                "« Une heure. » est incorrect. Le texte indique « dauern höchstens dreißig Minuten » ; cela signifie : Un entretien dure au maximum trente minutes.",
+                "« Deux heures. » est incorrect. Le texte indique « dauern höchstens dreißig Minuten » ; cela signifie : Un entretien dure au maximum trente minutes.",
+                ""
+              ],
+              "en": [
+                "“One hour.” is incorrect. The passage says “dauern höchstens dreißig Minuten”; this means: A meeting lasts no more than thirty minutes.",
+                "“Two hours.” is incorrect. The passage says “dauern höchstens dreißig Minuten”; this means: A meeting lasts no more than thirty minutes.",
+                ""
+              ],
+              "ar": [
+                "الخيار «ساعة واحدة.» غير صحيح. يذكر النص «dauern höchstens dreißig Minuten»، وهذا يعني: لا تتجاوز المقابلة ثلاثين دقيقة.",
+                "الخيار «ساعتان.» غير صحيح. يذكر النص «dauern höchstens dreißig Minuten»، وهذا يعني: لا تتجاوز المقابلة ثلاثين دقيقة.",
+                ""
+              ]
+            }
+          },
+          {
+            "id": "osd07-p2q2",
+            "kind": "mc",
+            "prompt": "Was soll man zur Prüfung der Stromrechnung mitbringen?",
+            "options": [
+              "Ein Solarmodul.",
+              "Eine Kopie der Rechnung.",
+              "Einen Bauplan."
+            ],
+            "answer": 1,
+            "why": "Man soll eine Kopie der Stromrechnung mitbringen.",
+            "evidence": "eine Kopie mitbringen",
+            "notes": "Unterscheiden Sie die beiden Angebote und ihre Regeln.",
+            "translations": {
+              "fr": {
+                "prompt": "Que faut-il apporter pour vérifier sa facture d’électricité ?",
+                "options": [
+                  "Un panneau solaire.",
+                  "Une copie de la facture.",
+                  "Un plan de construction."
+                ],
+                "why": "Il faut apporter une copie de la facture.",
+                "notes": "Distinguez les deux services et leurs règles."
+              },
+              "en": {
+                "prompt": "What should you bring to have an electricity bill checked?",
+                "options": [
+                  "A solar panel.",
+                  "A copy of the bill.",
+                  "A building plan."
+                ],
+                "why": "A copy of the electricity bill should be brought.",
+                "notes": "Distinguish the two services and their rules."
+              },
+              "ar": {
+                "prompt": "ماذا ينبغي إحضاره لفحص فاتورة الكهرباء؟",
+                "options": [
+                  "لوح شمسي.",
+                  "نسخة من الفاتورة.",
+                  "مخطط بناء."
+                ],
+                "why": "ينبغي إحضار نسخة من فاتورة الكهرباء.",
+                "notes": "ميّز بين الخدمتين وقواعدهما."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Ein Solarmodul.“ ist falsch. Im Text steht „eine Kopie mitbringen“. Das bedeutet: Man soll eine Kopie der Stromrechnung mitbringen.",
+                "",
+                "„Einen Bauplan.“ ist falsch. Im Text steht „eine Kopie mitbringen“. Das bedeutet: Man soll eine Kopie der Stromrechnung mitbringen."
+              ],
+              "fr": [
+                "« Un panneau solaire. » est incorrect. Le texte indique « eine Kopie mitbringen » ; cela signifie : Il faut apporter une copie de la facture.",
+                "",
+                "« Un plan de construction. » est incorrect. Le texte indique « eine Kopie mitbringen » ; cela signifie : Il faut apporter une copie de la facture."
+              ],
+              "en": [
+                "“A solar panel.” is incorrect. The passage says “eine Kopie mitbringen”; this means: A copy of the electricity bill should be brought.",
+                "",
+                "“A building plan.” is incorrect. The passage says “eine Kopie mitbringen”; this means: A copy of the electricity bill should be brought."
+              ],
+              "ar": [
+                "الخيار «لوح شمسي.» غير صحيح. يذكر النص «eine Kopie mitbringen»، وهذا يعني: ينبغي إحضار نسخة من فاتورة الكهرباء.",
+                "",
+                "الخيار «مخطط بناء.» غير صحيح. يذكر النص «eine Kopie mitbringen»، وهذا يعني: ينبغي إحضار نسخة من فاتورة الكهرباء."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p2q3",
+            "kind": "mc",
+            "prompt": "Wann ist das Sozialkaufhaus geschlossen?",
+            "options": [
+              "Samstags.",
+              "Montags.",
+              "Mittwochs."
+            ],
+            "answer": 1,
+            "why": "Am Montag bleibt der Laden geschlossen.",
+            "evidence": "montags geschlossen",
+            "notes": "Unterscheiden Sie die beiden Angebote und ihre Regeln.",
+            "translations": {
+              "fr": {
+                "prompt": "Quand le magasin social est-il fermé ?",
+                "options": [
+                  "Le samedi.",
+                  "Le lundi.",
+                  "Le mercredi."
+                ],
+                "why": "Le magasin est fermé le lundi.",
+                "notes": "Distinguez les deux services et leurs règles."
+              },
+              "en": {
+                "prompt": "When is the social department store closed?",
+                "options": [
+                  "On Saturdays.",
+                  "On Mondays.",
+                  "On Wednesdays."
+                ],
+                "why": "The shop is closed on Mondays.",
+                "notes": "Distinguish the two services and their rules."
+              },
+              "ar": {
+                "prompt": "متى يغلق المتجر الاجتماعي؟",
+                "options": [
+                  "السبت.",
+                  "الاثنين.",
+                  "الأربعاء."
+                ],
+                "why": "يغلق المتجر يوم الاثنين.",
+                "notes": "ميّز بين الخدمتين وقواعدهما."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Samstags.“ ist falsch. Im Text steht „montags geschlossen“. Das bedeutet: Am Montag bleibt der Laden geschlossen.",
+                "",
+                "„Mittwochs.“ ist falsch. Im Text steht „montags geschlossen“. Das bedeutet: Am Montag bleibt der Laden geschlossen."
+              ],
+              "fr": [
+                "« Le samedi. » est incorrect. Le texte indique « montags geschlossen » ; cela signifie : Le magasin est fermé le lundi.",
+                "",
+                "« Le mercredi. » est incorrect. Le texte indique « montags geschlossen » ; cela signifie : Le magasin est fermé le lundi."
+              ],
+              "en": [
+                "“On Saturdays.” is incorrect. The passage says “montags geschlossen”; this means: The shop is closed on Mondays.",
+                "",
+                "“On Wednesdays.” is incorrect. The passage says “montags geschlossen”; this means: The shop is closed on Mondays."
+              ],
+              "ar": [
+                "الخيار «السبت.» غير صحيح. يذكر النص «montags geschlossen»، وهذا يعني: يغلق المتجر يوم الاثنين.",
+                "",
+                "الخيار «الأربعاء.» غير صحيح. يذكر النص «montags geschlossen»، وهذا يعني: يغلق المتجر يوم الاثنين."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p2q4",
+            "kind": "mc",
+            "prompt": "Wann erhalten Sozialpass-Inhaber einen Rabatt?",
+            "options": [
+              "Am ersten Mittwoch im Monat.",
+              "Jeden Samstag.",
+              "Am letzten Montag."
+            ],
+            "answer": 0,
+            "why": "Der Rabatt gilt jeden ersten Mittwoch.",
+            "evidence": "jeden ersten Mittwoch im Monat zehn Prozent Rabatt",
+            "notes": "Unterscheiden Sie die beiden Angebote und ihre Regeln.",
+            "translations": {
+              "fr": {
+                "prompt": "Quand les détenteurs de la carte sociale obtiennent-ils une réduction ?",
+                "options": [
+                  "Le premier mercredi du mois.",
+                  "Tous les samedis.",
+                  "Le dernier lundi."
+                ],
+                "why": "La réduction s’applique chaque premier mercredi.",
+                "notes": "Distinguez les deux services et leurs règles."
+              },
+              "en": {
+                "prompt": "When do social-pass holders receive a discount?",
+                "options": [
+                  "On the first Wednesday of the month.",
+                  "Every Saturday.",
+                  "On the last Monday."
+                ],
+                "why": "The discount applies on the first Wednesday.",
+                "notes": "Distinguish the two services and their rules."
+              },
+              "ar": {
+                "prompt": "متى يحصل حاملو البطاقة الاجتماعية على خصم؟",
+                "options": [
+                  "أول أربعاء من الشهر.",
+                  "كل سبت.",
+                  "آخر اثنين."
+                ],
+                "why": "يسري الخصم أول أربعاء.",
+                "notes": "ميّز بين الخدمتين وقواعدهما."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Jeden Samstag.“ ist falsch. Im Text steht „jeden ersten Mittwoch im Monat zehn Prozent Rabatt“. Das bedeutet: Der Rabatt gilt jeden ersten Mittwoch.",
+                "„Am letzten Montag.“ ist falsch. Im Text steht „jeden ersten Mittwoch im Monat zehn Prozent Rabatt“. Das bedeutet: Der Rabatt gilt jeden ersten Mittwoch."
+              ],
+              "fr": [
+                "",
+                "« Tous les samedis. » est incorrect. Le texte indique « jeden ersten Mittwoch im Monat zehn Prozent Rabatt » ; cela signifie : La réduction s’applique chaque premier mercredi.",
+                "« Le dernier lundi. » est incorrect. Le texte indique « jeden ersten Mittwoch im Monat zehn Prozent Rabatt » ; cela signifie : La réduction s’applique chaque premier mercredi."
+              ],
+              "en": [
+                "",
+                "“Every Saturday.” is incorrect. The passage says “jeden ersten Mittwoch im Monat zehn Prozent Rabatt”; this means: The discount applies on the first Wednesday.",
+                "“On the last Monday.” is incorrect. The passage says “jeden ersten Mittwoch im Monat zehn Prozent Rabatt”; this means: The discount applies on the first Wednesday."
+              ],
+              "ar": [
+                "",
+                "الخيار «كل سبت.» غير صحيح. يذكر النص «jeden ersten Mittwoch im Monat zehn Prozent Rabatt»، وهذا يعني: يسري الخصم أول أربعاء.",
+                "الخيار «آخر اثنين.» غير صحيح. يذكر النص «jeden ersten Mittwoch im Monat zehn Prozent Rabatt»، وهذا يعني: يسري الخصم أول أربعاء."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p2q5",
+            "kind": "mc",
+            "prompt": "Wie werden große Möbel abgeholt?",
+            "options": [
+              "Gegen eine Transportgebühr.",
+              "Immer kostenlos.",
+              "Sie müssen selbst getragen werden."
+            ],
+            "answer": 0,
+            "why": "Das Team holt große Möbel gegen eine Gebühr ab.",
+            "evidence": "gegen eine Transportgebühr ab",
+            "notes": "Unterscheiden Sie die beiden Angebote und ihre Regeln.",
+            "translations": {
+              "fr": {
+                "prompt": "Comment les grands meubles sont-ils récupérés ?",
+                "options": [
+                  "Contre des frais de transport.",
+                  "Toujours gratuitement.",
+                  "Il faut les porter soi-même."
+                ],
+                "why": "L’équipe récupère les grands meubles contre paiement.",
+                "notes": "Distinguez les deux services et leurs règles."
+              },
+              "en": {
+                "prompt": "How are large pieces of furniture collected?",
+                "options": [
+                  "For a transport fee.",
+                  "Always free.",
+                  "They must be carried in by donors."
+                ],
+                "why": "The team collects large furniture for a fee.",
+                "notes": "Distinguish the two services and their rules."
+              },
+              "ar": {
+                "prompt": "كيف يتم نقل الأثاث الكبير؟",
+                "options": [
+                  "مقابل رسوم نقل.",
+                  "مجانًا دائمًا.",
+                  "يجب إحضارها ذاتيًا."
+                ],
+                "why": "ينقل الفريق الأثاث الكبير مقابل رسوم.",
+                "notes": "ميّز بين الخدمتين وقواعدهما."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Immer kostenlos.“ ist falsch. Im Text steht „gegen eine Transportgebühr ab“. Das bedeutet: Das Team holt große Möbel gegen eine Gebühr ab.",
+                "„Sie müssen selbst getragen werden.“ ist falsch. Im Text steht „gegen eine Transportgebühr ab“. Das bedeutet: Das Team holt große Möbel gegen eine Gebühr ab."
+              ],
+              "fr": [
+                "",
+                "« Toujours gratuitement. » est incorrect. Le texte indique « gegen eine Transportgebühr ab » ; cela signifie : L’équipe récupère les grands meubles contre paiement.",
+                "« Il faut les porter soi-même. » est incorrect. Le texte indique « gegen eine Transportgebühr ab » ; cela signifie : L’équipe récupère les grands meubles contre paiement."
+              ],
+              "en": [
+                "",
+                "“Always free.” is incorrect. The passage says “gegen eine Transportgebühr ab”; this means: The team collects large furniture for a fee.",
+                "“They must be carried in by donors.” is incorrect. The passage says “gegen eine Transportgebühr ab”; this means: The team collects large furniture for a fee."
+              ],
+              "ar": [
+                "",
+                "الخيار «مجانًا دائمًا.» غير صحيح. يذكر النص «gegen eine Transportgebühr ab»، وهذا يعني: ينقل الفريق الأثاث الكبير مقابل رسوم.",
+                "الخيار «يجب إحضارها ذاتيًا.» غير صحيح. يذكر النص «gegen eine Transportgebühr ab»، وهذا يعني: ينقل الفريق الأثاث الكبير مقابل رسوم."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p2q6",
+            "kind": "mc",
+            "prompt": "Wofür wird der Verkaufserlös verwendet?",
+            "options": [
+              "Für neue Busse.",
+              "Für den Bau eines Kaufhauses.",
+              "Für Beratungsangebote des Vereins."
+            ],
+            "answer": 2,
+            "why": "Die Einnahmen finanzieren Beratungsangebote.",
+            "evidence": "Der Erlös finanziert Beratungsangebote des Vereins",
+            "notes": "Unterscheiden Sie die beiden Angebote und ihre Regeln.",
+            "translations": {
+              "fr": {
+                "prompt": "À quoi servent les recettes des ventes ?",
+                "options": [
+                  "Pour de nouveaux bus.",
+                  "Pour construire un magasin.",
+                  "Pour les services de conseil de l’association."
+                ],
+                "why": "Les recettes financent les services de conseil.",
+                "notes": "Distinguez les deux services et leurs règles."
+              },
+              "en": {
+                "prompt": "What are the sales proceeds used for?",
+                "options": [
+                  "For new buses.",
+                  "To build a department store.",
+                  "For the association’s advice services."
+                ],
+                "why": "The proceeds fund advice services.",
+                "notes": "Distinguish the two services and their rules."
+              },
+              "ar": {
+                "prompt": "فيم تُستخدم أرباح البيع؟",
+                "options": [
+                  "لحافلات جديدة.",
+                  "لبناء متجر.",
+                  "لخدمات الاستشارة التابعة للجمعية."
+                ],
+                "why": "تمول الأرباح خدمات الاستشارة.",
+                "notes": "ميّز بين الخدمتين وقواعدهما."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Für neue Busse.“ ist falsch. Im Text steht „Der Erlös finanziert Beratungsangebote des Vereins“. Das bedeutet: Die Einnahmen finanzieren Beratungsangebote.",
+                "„Für den Bau eines Kaufhauses.“ ist falsch. Im Text steht „Der Erlös finanziert Beratungsangebote des Vereins“. Das bedeutet: Die Einnahmen finanzieren Beratungsangebote.",
+                ""
+              ],
+              "fr": [
+                "« Pour de nouveaux bus. » est incorrect. Le texte indique « Der Erlös finanziert Beratungsangebote des Vereins » ; cela signifie : Les recettes financent les services de conseil.",
+                "« Pour construire un magasin. » est incorrect. Le texte indique « Der Erlös finanziert Beratungsangebote des Vereins » ; cela signifie : Les recettes financent les services de conseil.",
+                ""
+              ],
+              "en": [
+                "“For new buses.” is incorrect. The passage says “Der Erlös finanziert Beratungsangebote des Vereins”; this means: The proceeds fund advice services.",
+                "“To build a department store.” is incorrect. The passage says “Der Erlös finanziert Beratungsangebote des Vereins”; this means: The proceeds fund advice services.",
+                ""
+              ],
+              "ar": [
+                "الخيار «لحافلات جديدة.» غير صحيح. يذكر النص «Der Erlös finanziert Beratungsangebote des Vereins»، وهذا يعني: تمول الأرباح خدمات الاستشارة.",
+                "الخيار «لبناء متجر.» غير صحيح. يذكر النص «Der Erlös finanziert Beratungsangebote des Vereins»، وهذا يعني: تمول الأرباح خدمات الاستشارة.",
+                ""
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "title": "Teil 3",
+        "minutes": 10,
+        "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen A bis J. Welche Anzeige passt? Eine Anzeige bleibt übrig.",
+        "translations": {
+          "fr": {
+            "instruction": "Lisez les situations 13 à 19 et les annonces A à J. Quelle annonce convient ? Une annonce reste sans correspondance.",
+            "titles": [
+              "Événements dans le district"
+            ],
+            "texts": [
+              "A Apiculture : débutants samedi de 9 h à 12 h ; vêtements de protection compris.\nB Atelier d’écriture : rédiger de courtes histoires le lundi à 18 h ; adultes.\nC Entraînement de natation : technique avancée le mercredi à 7 h ; entrée payante.\nD Visite du jardin : reconnaître les herbes du parc dimanche à 10 h ; gratuit.\nE Cuisine végétarienne : tester des recettes jeudi à 18 h 30 ; inscription nécessaire.\nF Répétition chorale : toutes les voix le mardi à 19 h ; première séance libre.\nG Troc pour enfants : vêtements et jouets le premier vendredi ; pas de meubles.\nH Randonnée familiale : parcours facile et pique-nique dimanche ; inscription avant vendredi.\nI Aide smartphone : photos et messages vendredi de 14 h à 16 h, sans rendez-vous.\nJ Film-débat : documentaire et discussion lundi à 19 h ; gratuit."
+            ]
+          },
+          "en": {
+            "instruction": "Read situations 13 to 19 and adverts A to J. Which advert matches? One advert does not match any situation.",
+            "titles": [
+              "Events in the District"
+            ],
+            "texts": [
+              "A Beekeeping Course: for beginners, Saturdays 9 am–noon; protective clothing included.\nB Writing Workshop: write short stories Monday at 6 pm; adults.\nC Swimming Training: advanced technique Wednesday at 7 am; pool entry extra.\nD Garden Walk: identify herbs in the city park Sunday at 10 am; free.\nE Vegetarian Cook Night: try new recipes Thursday at 6:30 pm; booking required.\nF Choir Rehearsal: all voice types Tuesday at 7 pm; first rehearsal is a trial.\nG Children’s Swap: clothes and toys on the first Friday; no furniture.\nH Family Hike: easy walk with picnic Sunday; register by Friday.\nI Smartphone Advice: help with photos and messages Friday 2–4 pm; no appointment.\nJ Film Discussion: documentary and talk Monday at 7 pm; free entry."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ المواقف من 13 إلى 19 والإعلانات من A إلى J. أي إعلان يناسب؟ سيبقى إعلان واحد بلا مطابقة.",
+            "titles": [
+              "فعاليات في المنطقة"
+            ],
+            "texts": [
+              "A دورة تربية النحل: للمبتدئين السبت من التاسعة حتى الثانية عشرة والملابس الواقية مشمولة.\nB ورشة كتابة: كتابة قصص قصيرة الاثنين السادسة للبالغين.\nC تدريب سباحة: تقنية متقدمة الأربعاء السابعة صباحًا ورسوم المسبح إضافية.\nD جولة الحديقة: التعرف إلى الأعشاب الأحد العاشرة مجانًا.\nE أمسية طبخ نباتي: تجربة وصفات الخميس السادسة والنصف مع تسجيل.\nF تدريب جوقة: لكل الأصوات الثلاثاء السابعة والتجربة الأولى مجانية.\nG تبادل أغراض الأطفال: ملابس وألعاب أول جمعة ولا يشمل الأثاث.\nH نزهة عائلية: مسار سهل مع طعام الأحد والتسجيل قبل الجمعة.\nI استشارات الهاتف: مساعدة بالصور والرسائل الجمعة من الثانية للرابعة دون موعد.\nJ نقاش فيلم: وثائقي وحوار الاثنين السابعة مجانًا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Veranstaltungen im Bezirk",
+            "body": "A Imkerkurs: Bienenhaltung für Einsteiger, Samstags 9–12 Uhr; Schutzkleidung inklusive.\nB Schreibwerkstatt: kurze Geschichten verfassen, Montag 18 Uhr; für Erwachsene.\nC Schwimmtraining: Technik für Fortgeschrittene, Mittwoch 7 Uhr; Hallenbad-Eintritt extra.\nD Gartenführung: Kräuter im Stadtpark erkennen, Sonntag 10 Uhr; kostenlos.\nE Kochabend vegetarisch: gemeinsam neue Rezepte testen, Donnerstag 18.30 Uhr; Anmeldung nötig.\nF Musikprobe: Chor für alle Stimmen, Dienstag 19 Uhr; erste Probe ohne Verpflichtung.\nG Tauschbörse für Kindersachen: Kleidung und Spielzeug, erster Freitag im Monat; keine Möbel.\nH Wanderung für Familien: leichte Runde mit Picknick, Sonntag; Anmeldung bis Freitag.\nI Smartphone-Beratung: Hilfe bei Fotos und Nachrichten, Freitag 14–16 Uhr; ohne Termin.\nJ Filmgespräch: Dokumentarfilm und Diskussion, Montag 19 Uhr; Eintritt frei."
+          }
+        ],
+        "questions": [
+          {
+            "id": "osd07-p3q1",
+            "kind": "match",
+            "prompt": "Sie möchte am Sonntagvormittag kostenlos Pflanzen im Park kennenlernen.",
+            "options": [
+              "Anzeige A",
+              "Anzeige B",
+              "Anzeige C",
+              "Anzeige D",
+              "Anzeige E",
+              "Anzeige F",
+              "Anzeige G",
+              "Anzeige H",
+              "Anzeige I",
+              "Anzeige J",
+              "Keine Anzeige"
+            ],
+            "answer": 3,
+            "why": "Die Gartenführung erklärt sonntags kostenlos Kräuter im Park.",
+            "evidence": "Kräuter im Stadtpark erkennen, Sonntag 10 Uhr",
+            "notes": "Vergleichen Sie Wochentag, Uhrzeit und Zielgruppe.",
+            "translations": {
+              "fr": {
+                "prompt": "Elle veut découvrir gratuitement les plantes du parc dimanche matin.",
+                "options": [
+                  "Annonce A",
+                  "Annonce B",
+                  "Annonce C",
+                  "Annonce D",
+                  "Annonce E",
+                  "Annonce F",
+                  "Annonce G",
+                  "Annonce H",
+                  "Annonce I",
+                  "Annonce J",
+                  "Aucune annonce"
+                ],
+                "why": "La visite gratuite présente les herbes du parc le dimanche.",
+                "notes": "Comparez le jour, l’horaire et le public visé."
+              },
+              "en": {
+                "prompt": "She wants to learn about park plants for free on Sunday morning.",
+                "options": [
+                  "Advert A",
+                  "Advert B",
+                  "Advert C",
+                  "Advert D",
+                  "Advert E",
+                  "Advert F",
+                  "Advert G",
+                  "Advert H",
+                  "Advert I",
+                  "Advert J",
+                  "No advert"
+                ],
+                "why": "The free garden walk covers park herbs on Sunday.",
+                "notes": "Compare the day, time and target group."
+              },
+              "ar": {
+                "prompt": "تريد التعرف مجانًا إلى نباتات الحديقة صباح الأحد.",
+                "options": [
+                  "الإعلان A",
+                  "الإعلان B",
+                  "الإعلان C",
+                  "الإعلان D",
+                  "الإعلان E",
+                  "الإعلان F",
+                  "الإعلان G",
+                  "الإعلان H",
+                  "الإعلان I",
+                  "الإعلان J",
+                  "لا يوجد إعلان مناسب"
+                ],
+                "why": "تشرح الجولة المجانية أعشاب الحديقة الأحد.",
+                "notes": "قارن اليوم والوقت والفئة المستهدفة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "Anzeige A bietet Imkerkurs: Bienenhaltung für Einsteiger, Samstags 9–12 Uhr; Schutzkleidung inklusive., passt aber nicht vollständig zur Situation „Sie möchte am Sonntagvormittag kostenlos Pflanzen im Park kennenlernen.“. Die passende Anzeige ist D: Die Gartenführung erklärt sonntags kostenlos Kräuter im Park.",
+                "Anzeige B bietet Schreibwerkstatt: kurze Geschichten verfassen, Montag 18 Uhr; für Erwachsene., passt aber nicht vollständig zur Situation „Sie möchte am Sonntagvormittag kostenlos Pflanzen im Park kennenlernen.“. Die passende Anzeige ist D: Die Gartenführung erklärt sonntags kostenlos Kräuter im Park.",
+                "Anzeige C bietet Schwimmtraining: Technik für Fortgeschrittene, Mittwoch 7 Uhr; Hallenbad-Eintritt extra., passt aber nicht vollständig zur Situation „Sie möchte am Sonntagvormittag kostenlos Pflanzen im Park kennenlernen.“. Die passende Anzeige ist D: Die Gartenführung erklärt sonntags kostenlos Kräuter im Park.",
+                "",
+                "Anzeige E bietet Kochabend vegetarisch: gemeinsam neue Rezepte testen, Donnerstag 18.30 Uhr; Anmeldung nötig., passt aber nicht vollständig zur Situation „Sie möchte am Sonntagvormittag kostenlos Pflanzen im Park kennenlernen.“. Die passende Anzeige ist D: Die Gartenführung erklärt sonntags kostenlos Kräuter im Park.",
+                "Anzeige F bietet Musikprobe: Chor für alle Stimmen, Dienstag 19 Uhr; erste Probe ohne Verpflichtung., passt aber nicht vollständig zur Situation „Sie möchte am Sonntagvormittag kostenlos Pflanzen im Park kennenlernen.“. Die passende Anzeige ist D: Die Gartenführung erklärt sonntags kostenlos Kräuter im Park.",
+                "Anzeige G bietet Tauschbörse für Kindersachen: Kleidung und Spielzeug, erster Freitag im Monat; keine Möbel., passt aber nicht vollständig zur Situation „Sie möchte am Sonntagvormittag kostenlos Pflanzen im Park kennenlernen.“. Die passende Anzeige ist D: Die Gartenführung erklärt sonntags kostenlos Kräuter im Park.",
+                "Anzeige H bietet Wanderung für Familien: leichte Runde mit Picknick, Sonntag; Anmeldung bis Freitag., passt aber nicht vollständig zur Situation „Sie möchte am Sonntagvormittag kostenlos Pflanzen im Park kennenlernen.“. Die passende Anzeige ist D: Die Gartenführung erklärt sonntags kostenlos Kräuter im Park.",
+                "Anzeige I bietet Smartphone-Beratung: Hilfe bei Fotos und Nachrichten, Freitag 14–16 Uhr; ohne Termin., passt aber nicht vollständig zur Situation „Sie möchte am Sonntagvormittag kostenlos Pflanzen im Park kennenlernen.“. Die passende Anzeige ist D: Die Gartenführung erklärt sonntags kostenlos Kräuter im Park.",
+                "Anzeige J bietet Filmgespräch: Dokumentarfilm und Diskussion, Montag 19 Uhr; Eintritt frei., passt aber nicht vollständig zur Situation „Sie möchte am Sonntagvormittag kostenlos Pflanzen im Park kennenlernen.“. Die passende Anzeige ist D: Die Gartenführung erklärt sonntags kostenlos Kräuter im Park.",
+                "„Keine Anzeige“ ist falsch: Anzeige D bietet Gartenführung: Kräuter im Stadtpark erkennen, Sonntag 10 Uhr; kostenlos.. Sie erfüllt die Situation. Die Gartenführung erklärt sonntags kostenlos Kräuter im Park."
+              ],
+              "fr": [
+                "L’annonce A propose Apiculture : débutants samedi de 9 h à 12 h ; vêtements de protection compris., mais ne répond pas entièrement à la situation « Elle veut découvrir gratuitement les plantes du parc dimanche matin. ». L’annonce adaptée est D : La visite gratuite présente les herbes du parc le dimanche.",
+                "L’annonce B propose Atelier d’écriture : rédiger de courtes histoires le lundi à 18 h ; adultes., mais ne répond pas entièrement à la situation « Elle veut découvrir gratuitement les plantes du parc dimanche matin. ». L’annonce adaptée est D : La visite gratuite présente les herbes du parc le dimanche.",
+                "L’annonce C propose Entraînement de natation : technique avancée le mercredi à 7 h ; entrée payante., mais ne répond pas entièrement à la situation « Elle veut découvrir gratuitement les plantes du parc dimanche matin. ». L’annonce adaptée est D : La visite gratuite présente les herbes du parc le dimanche.",
+                "",
+                "L’annonce E propose Cuisine végétarienne : tester des recettes jeudi à 18 h 30 ; inscription nécessaire., mais ne répond pas entièrement à la situation « Elle veut découvrir gratuitement les plantes du parc dimanche matin. ». L’annonce adaptée est D : La visite gratuite présente les herbes du parc le dimanche.",
+                "L’annonce F propose Répétition chorale : toutes les voix le mardi à 19 h ; première séance libre., mais ne répond pas entièrement à la situation « Elle veut découvrir gratuitement les plantes du parc dimanche matin. ». L’annonce adaptée est D : La visite gratuite présente les herbes du parc le dimanche.",
+                "L’annonce G propose Troc pour enfants : vêtements et jouets le premier vendredi ; pas de meubles., mais ne répond pas entièrement à la situation « Elle veut découvrir gratuitement les plantes du parc dimanche matin. ». L’annonce adaptée est D : La visite gratuite présente les herbes du parc le dimanche.",
+                "L’annonce H propose Randonnée familiale : parcours facile et pique-nique dimanche ; inscription avant vendredi., mais ne répond pas entièrement à la situation « Elle veut découvrir gratuitement les plantes du parc dimanche matin. ». L’annonce adaptée est D : La visite gratuite présente les herbes du parc le dimanche.",
+                "L’annonce I propose Aide smartphone : photos et messages vendredi de 14 h à 16 h, sans rendez-vous., mais ne répond pas entièrement à la situation « Elle veut découvrir gratuitement les plantes du parc dimanche matin. ». L’annonce adaptée est D : La visite gratuite présente les herbes du parc le dimanche.",
+                "L’annonce J propose Film-débat : documentaire et discussion lundi à 19 h ; gratuit., mais ne répond pas entièrement à la situation « Elle veut découvrir gratuitement les plantes du parc dimanche matin. ». L’annonce adaptée est D : La visite gratuite présente les herbes du parc le dimanche.",
+                "« Aucune annonce » est incorrect : l’annonce D propose Visite du jardin : reconnaître les herbes du parc dimanche à 10 h ; gratuit.. Elle répond à la demande. La visite gratuite présente les herbes du parc le dimanche."
+              ],
+              "en": [
+                "Advert A offers Beekeeping Course: for beginners, Saturdays 9 am–noon; protective clothing included., but does not fully match “She wants to learn about park plants for free on Sunday morning.”. The matching advert is D: The free garden walk covers park herbs on Sunday.",
+                "Advert B offers Writing Workshop: write short stories Monday at 6 pm; adults., but does not fully match “She wants to learn about park plants for free on Sunday morning.”. The matching advert is D: The free garden walk covers park herbs on Sunday.",
+                "Advert C offers Swimming Training: advanced technique Wednesday at 7 am; pool entry extra., but does not fully match “She wants to learn about park plants for free on Sunday morning.”. The matching advert is D: The free garden walk covers park herbs on Sunday.",
+                "",
+                "Advert E offers Vegetarian Cook Night: try new recipes Thursday at 6:30 pm; booking required., but does not fully match “She wants to learn about park plants for free on Sunday morning.”. The matching advert is D: The free garden walk covers park herbs on Sunday.",
+                "Advert F offers Choir Rehearsal: all voice types Tuesday at 7 pm; first rehearsal is a trial., but does not fully match “She wants to learn about park plants for free on Sunday morning.”. The matching advert is D: The free garden walk covers park herbs on Sunday.",
+                "Advert G offers Children’s Swap: clothes and toys on the first Friday; no furniture., but does not fully match “She wants to learn about park plants for free on Sunday morning.”. The matching advert is D: The free garden walk covers park herbs on Sunday.",
+                "Advert H offers Family Hike: easy walk with picnic Sunday; register by Friday., but does not fully match “She wants to learn about park plants for free on Sunday morning.”. The matching advert is D: The free garden walk covers park herbs on Sunday.",
+                "Advert I offers Smartphone Advice: help with photos and messages Friday 2–4 pm; no appointment., but does not fully match “She wants to learn about park plants for free on Sunday morning.”. The matching advert is D: The free garden walk covers park herbs on Sunday.",
+                "Advert J offers Film Discussion: documentary and talk Monday at 7 pm; free entry., but does not fully match “She wants to learn about park plants for free on Sunday morning.”. The matching advert is D: The free garden walk covers park herbs on Sunday.",
+                "“No advert” is incorrect: advert D offers Garden Walk: identify herbs in the city park Sunday at 10 am; free.. It matches the situation. The free garden walk covers park herbs on Sunday."
+              ],
+              "ar": [
+                "يقدم الإعلان A دورة تربية النحل: للمبتدئين السبت من التاسعة حتى الثانية عشرة والملابس الواقية مشمولة.، لكنه لا يطابق الموقف «تريد التعرف مجانًا إلى نباتات الحديقة صباح الأحد.» بالكامل. الإعلان المناسب هو D: تشرح الجولة المجانية أعشاب الحديقة الأحد.",
+                "يقدم الإعلان B ورشة كتابة: كتابة قصص قصيرة الاثنين السادسة للبالغين.، لكنه لا يطابق الموقف «تريد التعرف مجانًا إلى نباتات الحديقة صباح الأحد.» بالكامل. الإعلان المناسب هو D: تشرح الجولة المجانية أعشاب الحديقة الأحد.",
+                "يقدم الإعلان C تدريب سباحة: تقنية متقدمة الأربعاء السابعة صباحًا ورسوم المسبح إضافية.، لكنه لا يطابق الموقف «تريد التعرف مجانًا إلى نباتات الحديقة صباح الأحد.» بالكامل. الإعلان المناسب هو D: تشرح الجولة المجانية أعشاب الحديقة الأحد.",
+                "",
+                "يقدم الإعلان E أمسية طبخ نباتي: تجربة وصفات الخميس السادسة والنصف مع تسجيل.، لكنه لا يطابق الموقف «تريد التعرف مجانًا إلى نباتات الحديقة صباح الأحد.» بالكامل. الإعلان المناسب هو D: تشرح الجولة المجانية أعشاب الحديقة الأحد.",
+                "يقدم الإعلان F تدريب جوقة: لكل الأصوات الثلاثاء السابعة والتجربة الأولى مجانية.، لكنه لا يطابق الموقف «تريد التعرف مجانًا إلى نباتات الحديقة صباح الأحد.» بالكامل. الإعلان المناسب هو D: تشرح الجولة المجانية أعشاب الحديقة الأحد.",
+                "يقدم الإعلان G تبادل أغراض الأطفال: ملابس وألعاب أول جمعة ولا يشمل الأثاث.، لكنه لا يطابق الموقف «تريد التعرف مجانًا إلى نباتات الحديقة صباح الأحد.» بالكامل. الإعلان المناسب هو D: تشرح الجولة المجانية أعشاب الحديقة الأحد.",
+                "يقدم الإعلان H نزهة عائلية: مسار سهل مع طعام الأحد والتسجيل قبل الجمعة.، لكنه لا يطابق الموقف «تريد التعرف مجانًا إلى نباتات الحديقة صباح الأحد.» بالكامل. الإعلان المناسب هو D: تشرح الجولة المجانية أعشاب الحديقة الأحد.",
+                "يقدم الإعلان I استشارات الهاتف: مساعدة بالصور والرسائل الجمعة من الثانية للرابعة دون موعد.، لكنه لا يطابق الموقف «تريد التعرف مجانًا إلى نباتات الحديقة صباح الأحد.» بالكامل. الإعلان المناسب هو D: تشرح الجولة المجانية أعشاب الحديقة الأحد.",
+                "يقدم الإعلان J نقاش فيلم: وثائقي وحوار الاثنين السابعة مجانًا.، لكنه لا يطابق الموقف «تريد التعرف مجانًا إلى نباتات الحديقة صباح الأحد.» بالكامل. الإعلان المناسب هو D: تشرح الجولة المجانية أعشاب الحديقة الأحد.",
+                "اختيار «لا يوجد إعلان» غير صحيح؛ فالإعلان D يقدم جولة الحديقة: التعرف إلى الأعشاب الأحد العاشرة مجانًا. ويناسب الموقف. تشرح الجولة المجانية أعشاب الحديقة الأحد."
+              ]
+            },
+            "unique": true
+          },
+          {
+            "id": "osd07-p3q2",
+            "kind": "match",
+            "prompt": "Ein Erwachsener möchte am Montagabend kurze Geschichten schreiben.",
+            "options": [
+              "Anzeige A",
+              "Anzeige B",
+              "Anzeige C",
+              "Anzeige D",
+              "Anzeige E",
+              "Anzeige F",
+              "Anzeige G",
+              "Anzeige H",
+              "Anzeige I",
+              "Anzeige J",
+              "Keine Anzeige"
+            ],
+            "answer": 1,
+            "why": "Die Schreibwerkstatt für Erwachsene findet am Montagabend statt.",
+            "evidence": "kurze Geschichten verfassen, Montag 18 Uhr",
+            "notes": "Vergleichen Sie Wochentag, Uhrzeit und Zielgruppe.",
+            "translations": {
+              "fr": {
+                "prompt": "Un adulte veut écrire de courtes histoires lundi soir.",
+                "options": [
+                  "Annonce A",
+                  "Annonce B",
+                  "Annonce C",
+                  "Annonce D",
+                  "Annonce E",
+                  "Annonce F",
+                  "Annonce G",
+                  "Annonce H",
+                  "Annonce I",
+                  "Annonce J",
+                  "Aucune annonce"
+                ],
+                "why": "L’atelier d’écriture pour adultes a lieu lundi soir.",
+                "notes": "Comparez le jour, l’horaire et le public visé."
+              },
+              "en": {
+                "prompt": "An adult wants to write short stories on Monday evening.",
+                "options": [
+                  "Advert A",
+                  "Advert B",
+                  "Advert C",
+                  "Advert D",
+                  "Advert E",
+                  "Advert F",
+                  "Advert G",
+                  "Advert H",
+                  "Advert I",
+                  "Advert J",
+                  "No advert"
+                ],
+                "why": "The writing workshop for adults takes place Monday evening.",
+                "notes": "Compare the day, time and target group."
+              },
+              "ar": {
+                "prompt": "يريد بالغ كتابة قصص قصيرة مساء الاثنين.",
+                "options": [
+                  "الإعلان A",
+                  "الإعلان B",
+                  "الإعلان C",
+                  "الإعلان D",
+                  "الإعلان E",
+                  "الإعلان F",
+                  "الإعلان G",
+                  "الإعلان H",
+                  "الإعلان I",
+                  "الإعلان J",
+                  "لا يوجد إعلان مناسب"
+                ],
+                "why": "تقام ورشة الكتابة للبالغين مساء الاثنين.",
+                "notes": "قارن اليوم والوقت والفئة المستهدفة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "Anzeige A bietet Imkerkurs: Bienenhaltung für Einsteiger, Samstags 9–12 Uhr; Schutzkleidung inklusive., passt aber nicht vollständig zur Situation „Ein Erwachsener möchte am Montagabend kurze Geschichten schreiben.“. Die passende Anzeige ist B: Die Schreibwerkstatt für Erwachsene findet am Montagabend statt.",
+                "",
+                "Anzeige C bietet Schwimmtraining: Technik für Fortgeschrittene, Mittwoch 7 Uhr; Hallenbad-Eintritt extra., passt aber nicht vollständig zur Situation „Ein Erwachsener möchte am Montagabend kurze Geschichten schreiben.“. Die passende Anzeige ist B: Die Schreibwerkstatt für Erwachsene findet am Montagabend statt.",
+                "Anzeige D bietet Gartenführung: Kräuter im Stadtpark erkennen, Sonntag 10 Uhr; kostenlos., passt aber nicht vollständig zur Situation „Ein Erwachsener möchte am Montagabend kurze Geschichten schreiben.“. Die passende Anzeige ist B: Die Schreibwerkstatt für Erwachsene findet am Montagabend statt.",
+                "Anzeige E bietet Kochabend vegetarisch: gemeinsam neue Rezepte testen, Donnerstag 18.30 Uhr; Anmeldung nötig., passt aber nicht vollständig zur Situation „Ein Erwachsener möchte am Montagabend kurze Geschichten schreiben.“. Die passende Anzeige ist B: Die Schreibwerkstatt für Erwachsene findet am Montagabend statt.",
+                "Anzeige F bietet Musikprobe: Chor für alle Stimmen, Dienstag 19 Uhr; erste Probe ohne Verpflichtung., passt aber nicht vollständig zur Situation „Ein Erwachsener möchte am Montagabend kurze Geschichten schreiben.“. Die passende Anzeige ist B: Die Schreibwerkstatt für Erwachsene findet am Montagabend statt.",
+                "Anzeige G bietet Tauschbörse für Kindersachen: Kleidung und Spielzeug, erster Freitag im Monat; keine Möbel., passt aber nicht vollständig zur Situation „Ein Erwachsener möchte am Montagabend kurze Geschichten schreiben.“. Die passende Anzeige ist B: Die Schreibwerkstatt für Erwachsene findet am Montagabend statt.",
+                "Anzeige H bietet Wanderung für Familien: leichte Runde mit Picknick, Sonntag; Anmeldung bis Freitag., passt aber nicht vollständig zur Situation „Ein Erwachsener möchte am Montagabend kurze Geschichten schreiben.“. Die passende Anzeige ist B: Die Schreibwerkstatt für Erwachsene findet am Montagabend statt.",
+                "Anzeige I bietet Smartphone-Beratung: Hilfe bei Fotos und Nachrichten, Freitag 14–16 Uhr; ohne Termin., passt aber nicht vollständig zur Situation „Ein Erwachsener möchte am Montagabend kurze Geschichten schreiben.“. Die passende Anzeige ist B: Die Schreibwerkstatt für Erwachsene findet am Montagabend statt.",
+                "Anzeige J bietet Filmgespräch: Dokumentarfilm und Diskussion, Montag 19 Uhr; Eintritt frei., passt aber nicht vollständig zur Situation „Ein Erwachsener möchte am Montagabend kurze Geschichten schreiben.“. Die passende Anzeige ist B: Die Schreibwerkstatt für Erwachsene findet am Montagabend statt.",
+                "„Keine Anzeige“ ist falsch: Anzeige B bietet Schreibwerkstatt: kurze Geschichten verfassen, Montag 18 Uhr; für Erwachsene.. Sie erfüllt die Situation. Die Schreibwerkstatt für Erwachsene findet am Montagabend statt."
+              ],
+              "fr": [
+                "L’annonce A propose Apiculture : débutants samedi de 9 h à 12 h ; vêtements de protection compris., mais ne répond pas entièrement à la situation « Un adulte veut écrire de courtes histoires lundi soir. ». L’annonce adaptée est B : L’atelier d’écriture pour adultes a lieu lundi soir.",
+                "",
+                "L’annonce C propose Entraînement de natation : technique avancée le mercredi à 7 h ; entrée payante., mais ne répond pas entièrement à la situation « Un adulte veut écrire de courtes histoires lundi soir. ». L’annonce adaptée est B : L’atelier d’écriture pour adultes a lieu lundi soir.",
+                "L’annonce D propose Visite du jardin : reconnaître les herbes du parc dimanche à 10 h ; gratuit., mais ne répond pas entièrement à la situation « Un adulte veut écrire de courtes histoires lundi soir. ». L’annonce adaptée est B : L’atelier d’écriture pour adultes a lieu lundi soir.",
+                "L’annonce E propose Cuisine végétarienne : tester des recettes jeudi à 18 h 30 ; inscription nécessaire., mais ne répond pas entièrement à la situation « Un adulte veut écrire de courtes histoires lundi soir. ». L’annonce adaptée est B : L’atelier d’écriture pour adultes a lieu lundi soir.",
+                "L’annonce F propose Répétition chorale : toutes les voix le mardi à 19 h ; première séance libre., mais ne répond pas entièrement à la situation « Un adulte veut écrire de courtes histoires lundi soir. ». L’annonce adaptée est B : L’atelier d’écriture pour adultes a lieu lundi soir.",
+                "L’annonce G propose Troc pour enfants : vêtements et jouets le premier vendredi ; pas de meubles., mais ne répond pas entièrement à la situation « Un adulte veut écrire de courtes histoires lundi soir. ». L’annonce adaptée est B : L’atelier d’écriture pour adultes a lieu lundi soir.",
+                "L’annonce H propose Randonnée familiale : parcours facile et pique-nique dimanche ; inscription avant vendredi., mais ne répond pas entièrement à la situation « Un adulte veut écrire de courtes histoires lundi soir. ». L’annonce adaptée est B : L’atelier d’écriture pour adultes a lieu lundi soir.",
+                "L’annonce I propose Aide smartphone : photos et messages vendredi de 14 h à 16 h, sans rendez-vous., mais ne répond pas entièrement à la situation « Un adulte veut écrire de courtes histoires lundi soir. ». L’annonce adaptée est B : L’atelier d’écriture pour adultes a lieu lundi soir.",
+                "L’annonce J propose Film-débat : documentaire et discussion lundi à 19 h ; gratuit., mais ne répond pas entièrement à la situation « Un adulte veut écrire de courtes histoires lundi soir. ». L’annonce adaptée est B : L’atelier d’écriture pour adultes a lieu lundi soir.",
+                "« Aucune annonce » est incorrect : l’annonce B propose Atelier d’écriture : rédiger de courtes histoires le lundi à 18 h ; adultes.. Elle répond à la demande. L’atelier d’écriture pour adultes a lieu lundi soir."
+              ],
+              "en": [
+                "Advert A offers Beekeeping Course: for beginners, Saturdays 9 am–noon; protective clothing included., but does not fully match “An adult wants to write short stories on Monday evening.”. The matching advert is B: The writing workshop for adults takes place Monday evening.",
+                "",
+                "Advert C offers Swimming Training: advanced technique Wednesday at 7 am; pool entry extra., but does not fully match “An adult wants to write short stories on Monday evening.”. The matching advert is B: The writing workshop for adults takes place Monday evening.",
+                "Advert D offers Garden Walk: identify herbs in the city park Sunday at 10 am; free., but does not fully match “An adult wants to write short stories on Monday evening.”. The matching advert is B: The writing workshop for adults takes place Monday evening.",
+                "Advert E offers Vegetarian Cook Night: try new recipes Thursday at 6:30 pm; booking required., but does not fully match “An adult wants to write short stories on Monday evening.”. The matching advert is B: The writing workshop for adults takes place Monday evening.",
+                "Advert F offers Choir Rehearsal: all voice types Tuesday at 7 pm; first rehearsal is a trial., but does not fully match “An adult wants to write short stories on Monday evening.”. The matching advert is B: The writing workshop for adults takes place Monday evening.",
+                "Advert G offers Children’s Swap: clothes and toys on the first Friday; no furniture., but does not fully match “An adult wants to write short stories on Monday evening.”. The matching advert is B: The writing workshop for adults takes place Monday evening.",
+                "Advert H offers Family Hike: easy walk with picnic Sunday; register by Friday., but does not fully match “An adult wants to write short stories on Monday evening.”. The matching advert is B: The writing workshop for adults takes place Monday evening.",
+                "Advert I offers Smartphone Advice: help with photos and messages Friday 2–4 pm; no appointment., but does not fully match “An adult wants to write short stories on Monday evening.”. The matching advert is B: The writing workshop for adults takes place Monday evening.",
+                "Advert J offers Film Discussion: documentary and talk Monday at 7 pm; free entry., but does not fully match “An adult wants to write short stories on Monday evening.”. The matching advert is B: The writing workshop for adults takes place Monday evening.",
+                "“No advert” is incorrect: advert B offers Writing Workshop: write short stories Monday at 6 pm; adults.. It matches the situation. The writing workshop for adults takes place Monday evening."
+              ],
+              "ar": [
+                "يقدم الإعلان A دورة تربية النحل: للمبتدئين السبت من التاسعة حتى الثانية عشرة والملابس الواقية مشمولة.، لكنه لا يطابق الموقف «يريد بالغ كتابة قصص قصيرة مساء الاثنين.» بالكامل. الإعلان المناسب هو B: تقام ورشة الكتابة للبالغين مساء الاثنين.",
+                "",
+                "يقدم الإعلان C تدريب سباحة: تقنية متقدمة الأربعاء السابعة صباحًا ورسوم المسبح إضافية.، لكنه لا يطابق الموقف «يريد بالغ كتابة قصص قصيرة مساء الاثنين.» بالكامل. الإعلان المناسب هو B: تقام ورشة الكتابة للبالغين مساء الاثنين.",
+                "يقدم الإعلان D جولة الحديقة: التعرف إلى الأعشاب الأحد العاشرة مجانًا.، لكنه لا يطابق الموقف «يريد بالغ كتابة قصص قصيرة مساء الاثنين.» بالكامل. الإعلان المناسب هو B: تقام ورشة الكتابة للبالغين مساء الاثنين.",
+                "يقدم الإعلان E أمسية طبخ نباتي: تجربة وصفات الخميس السادسة والنصف مع تسجيل.، لكنه لا يطابق الموقف «يريد بالغ كتابة قصص قصيرة مساء الاثنين.» بالكامل. الإعلان المناسب هو B: تقام ورشة الكتابة للبالغين مساء الاثنين.",
+                "يقدم الإعلان F تدريب جوقة: لكل الأصوات الثلاثاء السابعة والتجربة الأولى مجانية.، لكنه لا يطابق الموقف «يريد بالغ كتابة قصص قصيرة مساء الاثنين.» بالكامل. الإعلان المناسب هو B: تقام ورشة الكتابة للبالغين مساء الاثنين.",
+                "يقدم الإعلان G تبادل أغراض الأطفال: ملابس وألعاب أول جمعة ولا يشمل الأثاث.، لكنه لا يطابق الموقف «يريد بالغ كتابة قصص قصيرة مساء الاثنين.» بالكامل. الإعلان المناسب هو B: تقام ورشة الكتابة للبالغين مساء الاثنين.",
+                "يقدم الإعلان H نزهة عائلية: مسار سهل مع طعام الأحد والتسجيل قبل الجمعة.، لكنه لا يطابق الموقف «يريد بالغ كتابة قصص قصيرة مساء الاثنين.» بالكامل. الإعلان المناسب هو B: تقام ورشة الكتابة للبالغين مساء الاثنين.",
+                "يقدم الإعلان I استشارات الهاتف: مساعدة بالصور والرسائل الجمعة من الثانية للرابعة دون موعد.، لكنه لا يطابق الموقف «يريد بالغ كتابة قصص قصيرة مساء الاثنين.» بالكامل. الإعلان المناسب هو B: تقام ورشة الكتابة للبالغين مساء الاثنين.",
+                "يقدم الإعلان J نقاش فيلم: وثائقي وحوار الاثنين السابعة مجانًا.، لكنه لا يطابق الموقف «يريد بالغ كتابة قصص قصيرة مساء الاثنين.» بالكامل. الإعلان المناسب هو B: تقام ورشة الكتابة للبالغين مساء الاثنين.",
+                "اختيار «لا يوجد إعلان» غير صحيح؛ فالإعلان B يقدم ورشة كتابة: كتابة قصص قصيرة الاثنين السادسة للبالغين. ويناسب الموقف. تقام ورشة الكتابة للبالغين مساء الاثنين."
+              ]
+            },
+            "unique": true
+          },
+          {
+            "id": "osd07-p3q3",
+            "kind": "match",
+            "prompt": "Sie sucht am Freitag eine spontane Hilfe für Fotos auf dem Smartphone.",
+            "options": [
+              "Anzeige A",
+              "Anzeige B",
+              "Anzeige C",
+              "Anzeige D",
+              "Anzeige E",
+              "Anzeige F",
+              "Anzeige G",
+              "Anzeige H",
+              "Anzeige I",
+              "Anzeige J",
+              "Keine Anzeige"
+            ],
+            "answer": 8,
+            "why": "Die Smartphone-Beratung bietet freitags Hilfe ohne Termin.",
+            "evidence": "Freitag 14–16 Uhr; ohne Termin",
+            "notes": "Vergleichen Sie Wochentag, Uhrzeit und Zielgruppe.",
+            "translations": {
+              "fr": {
+                "prompt": "Elle cherche vendredi une aide sans rendez-vous pour les photos sur son téléphone.",
+                "options": [
+                  "Annonce A",
+                  "Annonce B",
+                  "Annonce C",
+                  "Annonce D",
+                  "Annonce E",
+                  "Annonce F",
+                  "Annonce G",
+                  "Annonce H",
+                  "Annonce I",
+                  "Annonce J",
+                  "Aucune annonce"
+                ],
+                "why": "Le conseil smartphone aide le vendredi sans rendez-vous.",
+                "notes": "Comparez le jour, l’horaire et le public visé."
+              },
+              "en": {
+                "prompt": "She wants walk-in help with phone photos on Friday.",
+                "options": [
+                  "Advert A",
+                  "Advert B",
+                  "Advert C",
+                  "Advert D",
+                  "Advert E",
+                  "Advert F",
+                  "Advert G",
+                  "Advert H",
+                  "Advert I",
+                  "Advert J",
+                  "No advert"
+                ],
+                "why": "Smartphone advice is available on Friday without an appointment.",
+                "notes": "Compare the day, time and target group."
+              },
+              "ar": {
+                "prompt": "تريد مساعدة فورية بالصور على الهاتف الجمعة.",
+                "options": [
+                  "الإعلان A",
+                  "الإعلان B",
+                  "الإعلان C",
+                  "الإعلان D",
+                  "الإعلان E",
+                  "الإعلان F",
+                  "الإعلان G",
+                  "الإعلان H",
+                  "الإعلان I",
+                  "الإعلان J",
+                  "لا يوجد إعلان مناسب"
+                ],
+                "why": "تتوفر مساعدة الهاتف الجمعة دون موعد.",
+                "notes": "قارن اليوم والوقت والفئة المستهدفة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "Anzeige A bietet Imkerkurs: Bienenhaltung für Einsteiger, Samstags 9–12 Uhr; Schutzkleidung inklusive., passt aber nicht vollständig zur Situation „Sie sucht am Freitag eine spontane Hilfe für Fotos auf dem Smartphone.“. Die passende Anzeige ist I: Die Smartphone-Beratung bietet freitags Hilfe ohne Termin.",
+                "Anzeige B bietet Schreibwerkstatt: kurze Geschichten verfassen, Montag 18 Uhr; für Erwachsene., passt aber nicht vollständig zur Situation „Sie sucht am Freitag eine spontane Hilfe für Fotos auf dem Smartphone.“. Die passende Anzeige ist I: Die Smartphone-Beratung bietet freitags Hilfe ohne Termin.",
+                "Anzeige C bietet Schwimmtraining: Technik für Fortgeschrittene, Mittwoch 7 Uhr; Hallenbad-Eintritt extra., passt aber nicht vollständig zur Situation „Sie sucht am Freitag eine spontane Hilfe für Fotos auf dem Smartphone.“. Die passende Anzeige ist I: Die Smartphone-Beratung bietet freitags Hilfe ohne Termin.",
+                "Anzeige D bietet Gartenführung: Kräuter im Stadtpark erkennen, Sonntag 10 Uhr; kostenlos., passt aber nicht vollständig zur Situation „Sie sucht am Freitag eine spontane Hilfe für Fotos auf dem Smartphone.“. Die passende Anzeige ist I: Die Smartphone-Beratung bietet freitags Hilfe ohne Termin.",
+                "Anzeige E bietet Kochabend vegetarisch: gemeinsam neue Rezepte testen, Donnerstag 18.30 Uhr; Anmeldung nötig., passt aber nicht vollständig zur Situation „Sie sucht am Freitag eine spontane Hilfe für Fotos auf dem Smartphone.“. Die passende Anzeige ist I: Die Smartphone-Beratung bietet freitags Hilfe ohne Termin.",
+                "Anzeige F bietet Musikprobe: Chor für alle Stimmen, Dienstag 19 Uhr; erste Probe ohne Verpflichtung., passt aber nicht vollständig zur Situation „Sie sucht am Freitag eine spontane Hilfe für Fotos auf dem Smartphone.“. Die passende Anzeige ist I: Die Smartphone-Beratung bietet freitags Hilfe ohne Termin.",
+                "Anzeige G bietet Tauschbörse für Kindersachen: Kleidung und Spielzeug, erster Freitag im Monat; keine Möbel., passt aber nicht vollständig zur Situation „Sie sucht am Freitag eine spontane Hilfe für Fotos auf dem Smartphone.“. Die passende Anzeige ist I: Die Smartphone-Beratung bietet freitags Hilfe ohne Termin.",
+                "Anzeige H bietet Wanderung für Familien: leichte Runde mit Picknick, Sonntag; Anmeldung bis Freitag., passt aber nicht vollständig zur Situation „Sie sucht am Freitag eine spontane Hilfe für Fotos auf dem Smartphone.“. Die passende Anzeige ist I: Die Smartphone-Beratung bietet freitags Hilfe ohne Termin.",
+                "",
+                "Anzeige J bietet Filmgespräch: Dokumentarfilm und Diskussion, Montag 19 Uhr; Eintritt frei., passt aber nicht vollständig zur Situation „Sie sucht am Freitag eine spontane Hilfe für Fotos auf dem Smartphone.“. Die passende Anzeige ist I: Die Smartphone-Beratung bietet freitags Hilfe ohne Termin.",
+                "„Keine Anzeige“ ist falsch: Anzeige I bietet Smartphone-Beratung: Hilfe bei Fotos und Nachrichten, Freitag 14–16 Uhr; ohne Termin.. Sie erfüllt die Situation. Die Smartphone-Beratung bietet freitags Hilfe ohne Termin."
+              ],
+              "fr": [
+                "L’annonce A propose Apiculture : débutants samedi de 9 h à 12 h ; vêtements de protection compris., mais ne répond pas entièrement à la situation « Elle cherche vendredi une aide sans rendez-vous pour les photos sur son téléphone. ». L’annonce adaptée est I : Le conseil smartphone aide le vendredi sans rendez-vous.",
+                "L’annonce B propose Atelier d’écriture : rédiger de courtes histoires le lundi à 18 h ; adultes., mais ne répond pas entièrement à la situation « Elle cherche vendredi une aide sans rendez-vous pour les photos sur son téléphone. ». L’annonce adaptée est I : Le conseil smartphone aide le vendredi sans rendez-vous.",
+                "L’annonce C propose Entraînement de natation : technique avancée le mercredi à 7 h ; entrée payante., mais ne répond pas entièrement à la situation « Elle cherche vendredi une aide sans rendez-vous pour les photos sur son téléphone. ». L’annonce adaptée est I : Le conseil smartphone aide le vendredi sans rendez-vous.",
+                "L’annonce D propose Visite du jardin : reconnaître les herbes du parc dimanche à 10 h ; gratuit., mais ne répond pas entièrement à la situation « Elle cherche vendredi une aide sans rendez-vous pour les photos sur son téléphone. ». L’annonce adaptée est I : Le conseil smartphone aide le vendredi sans rendez-vous.",
+                "L’annonce E propose Cuisine végétarienne : tester des recettes jeudi à 18 h 30 ; inscription nécessaire., mais ne répond pas entièrement à la situation « Elle cherche vendredi une aide sans rendez-vous pour les photos sur son téléphone. ». L’annonce adaptée est I : Le conseil smartphone aide le vendredi sans rendez-vous.",
+                "L’annonce F propose Répétition chorale : toutes les voix le mardi à 19 h ; première séance libre., mais ne répond pas entièrement à la situation « Elle cherche vendredi une aide sans rendez-vous pour les photos sur son téléphone. ». L’annonce adaptée est I : Le conseil smartphone aide le vendredi sans rendez-vous.",
+                "L’annonce G propose Troc pour enfants : vêtements et jouets le premier vendredi ; pas de meubles., mais ne répond pas entièrement à la situation « Elle cherche vendredi une aide sans rendez-vous pour les photos sur son téléphone. ». L’annonce adaptée est I : Le conseil smartphone aide le vendredi sans rendez-vous.",
+                "L’annonce H propose Randonnée familiale : parcours facile et pique-nique dimanche ; inscription avant vendredi., mais ne répond pas entièrement à la situation « Elle cherche vendredi une aide sans rendez-vous pour les photos sur son téléphone. ». L’annonce adaptée est I : Le conseil smartphone aide le vendredi sans rendez-vous.",
+                "",
+                "L’annonce J propose Film-débat : documentaire et discussion lundi à 19 h ; gratuit., mais ne répond pas entièrement à la situation « Elle cherche vendredi une aide sans rendez-vous pour les photos sur son téléphone. ». L’annonce adaptée est I : Le conseil smartphone aide le vendredi sans rendez-vous.",
+                "« Aucune annonce » est incorrect : l’annonce I propose Aide smartphone : photos et messages vendredi de 14 h à 16 h, sans rendez-vous.. Elle répond à la demande. Le conseil smartphone aide le vendredi sans rendez-vous."
+              ],
+              "en": [
+                "Advert A offers Beekeeping Course: for beginners, Saturdays 9 am–noon; protective clothing included., but does not fully match “She wants walk-in help with phone photos on Friday.”. The matching advert is I: Smartphone advice is available on Friday without an appointment.",
+                "Advert B offers Writing Workshop: write short stories Monday at 6 pm; adults., but does not fully match “She wants walk-in help with phone photos on Friday.”. The matching advert is I: Smartphone advice is available on Friday without an appointment.",
+                "Advert C offers Swimming Training: advanced technique Wednesday at 7 am; pool entry extra., but does not fully match “She wants walk-in help with phone photos on Friday.”. The matching advert is I: Smartphone advice is available on Friday without an appointment.",
+                "Advert D offers Garden Walk: identify herbs in the city park Sunday at 10 am; free., but does not fully match “She wants walk-in help with phone photos on Friday.”. The matching advert is I: Smartphone advice is available on Friday without an appointment.",
+                "Advert E offers Vegetarian Cook Night: try new recipes Thursday at 6:30 pm; booking required., but does not fully match “She wants walk-in help with phone photos on Friday.”. The matching advert is I: Smartphone advice is available on Friday without an appointment.",
+                "Advert F offers Choir Rehearsal: all voice types Tuesday at 7 pm; first rehearsal is a trial., but does not fully match “She wants walk-in help with phone photos on Friday.”. The matching advert is I: Smartphone advice is available on Friday without an appointment.",
+                "Advert G offers Children’s Swap: clothes and toys on the first Friday; no furniture., but does not fully match “She wants walk-in help with phone photos on Friday.”. The matching advert is I: Smartphone advice is available on Friday without an appointment.",
+                "Advert H offers Family Hike: easy walk with picnic Sunday; register by Friday., but does not fully match “She wants walk-in help with phone photos on Friday.”. The matching advert is I: Smartphone advice is available on Friday without an appointment.",
+                "",
+                "Advert J offers Film Discussion: documentary and talk Monday at 7 pm; free entry., but does not fully match “She wants walk-in help with phone photos on Friday.”. The matching advert is I: Smartphone advice is available on Friday without an appointment.",
+                "“No advert” is incorrect: advert I offers Smartphone Advice: help with photos and messages Friday 2–4 pm; no appointment.. It matches the situation. Smartphone advice is available on Friday without an appointment."
+              ],
+              "ar": [
+                "يقدم الإعلان A دورة تربية النحل: للمبتدئين السبت من التاسعة حتى الثانية عشرة والملابس الواقية مشمولة.، لكنه لا يطابق الموقف «تريد مساعدة فورية بالصور على الهاتف الجمعة.» بالكامل. الإعلان المناسب هو I: تتوفر مساعدة الهاتف الجمعة دون موعد.",
+                "يقدم الإعلان B ورشة كتابة: كتابة قصص قصيرة الاثنين السادسة للبالغين.، لكنه لا يطابق الموقف «تريد مساعدة فورية بالصور على الهاتف الجمعة.» بالكامل. الإعلان المناسب هو I: تتوفر مساعدة الهاتف الجمعة دون موعد.",
+                "يقدم الإعلان C تدريب سباحة: تقنية متقدمة الأربعاء السابعة صباحًا ورسوم المسبح إضافية.، لكنه لا يطابق الموقف «تريد مساعدة فورية بالصور على الهاتف الجمعة.» بالكامل. الإعلان المناسب هو I: تتوفر مساعدة الهاتف الجمعة دون موعد.",
+                "يقدم الإعلان D جولة الحديقة: التعرف إلى الأعشاب الأحد العاشرة مجانًا.، لكنه لا يطابق الموقف «تريد مساعدة فورية بالصور على الهاتف الجمعة.» بالكامل. الإعلان المناسب هو I: تتوفر مساعدة الهاتف الجمعة دون موعد.",
+                "يقدم الإعلان E أمسية طبخ نباتي: تجربة وصفات الخميس السادسة والنصف مع تسجيل.، لكنه لا يطابق الموقف «تريد مساعدة فورية بالصور على الهاتف الجمعة.» بالكامل. الإعلان المناسب هو I: تتوفر مساعدة الهاتف الجمعة دون موعد.",
+                "يقدم الإعلان F تدريب جوقة: لكل الأصوات الثلاثاء السابعة والتجربة الأولى مجانية.، لكنه لا يطابق الموقف «تريد مساعدة فورية بالصور على الهاتف الجمعة.» بالكامل. الإعلان المناسب هو I: تتوفر مساعدة الهاتف الجمعة دون موعد.",
+                "يقدم الإعلان G تبادل أغراض الأطفال: ملابس وألعاب أول جمعة ولا يشمل الأثاث.، لكنه لا يطابق الموقف «تريد مساعدة فورية بالصور على الهاتف الجمعة.» بالكامل. الإعلان المناسب هو I: تتوفر مساعدة الهاتف الجمعة دون موعد.",
+                "يقدم الإعلان H نزهة عائلية: مسار سهل مع طعام الأحد والتسجيل قبل الجمعة.، لكنه لا يطابق الموقف «تريد مساعدة فورية بالصور على الهاتف الجمعة.» بالكامل. الإعلان المناسب هو I: تتوفر مساعدة الهاتف الجمعة دون موعد.",
+                "",
+                "يقدم الإعلان J نقاش فيلم: وثائقي وحوار الاثنين السابعة مجانًا.، لكنه لا يطابق الموقف «تريد مساعدة فورية بالصور على الهاتف الجمعة.» بالكامل. الإعلان المناسب هو I: تتوفر مساعدة الهاتف الجمعة دون موعد.",
+                "اختيار «لا يوجد إعلان» غير صحيح؛ فالإعلان I يقدم استشارات الهاتف: مساعدة بالصور والرسائل الجمعة من الثانية للرابعة دون موعد. ويناسب الموقف. تتوفر مساعدة الهاتف الجمعة دون موعد."
+              ]
+            },
+            "unique": true
+          },
+          {
+            "id": "osd07-p3q4",
+            "kind": "match",
+            "prompt": "Eine Familie möchte am Sonntag eine leichte Wanderung mit Picknick machen.",
+            "options": [
+              "Anzeige A",
+              "Anzeige B",
+              "Anzeige C",
+              "Anzeige D",
+              "Anzeige E",
+              "Anzeige F",
+              "Anzeige G",
+              "Anzeige H",
+              "Anzeige I",
+              "Anzeige J",
+              "Keine Anzeige"
+            ],
+            "answer": 7,
+            "why": "Die Familienwanderung ist leicht und beinhaltet ein Picknick.",
+            "evidence": "leichte Runde mit Picknick, Sonntag",
+            "notes": "Vergleichen Sie Wochentag, Uhrzeit und Zielgruppe.",
+            "translations": {
+              "fr": {
+                "prompt": "Une famille veut faire une randonnée facile avec pique-nique dimanche.",
+                "options": [
+                  "Annonce A",
+                  "Annonce B",
+                  "Annonce C",
+                  "Annonce D",
+                  "Annonce E",
+                  "Annonce F",
+                  "Annonce G",
+                  "Annonce H",
+                  "Annonce I",
+                  "Annonce J",
+                  "Aucune annonce"
+                ],
+                "why": "La randonnée familiale est facile et comprend un pique-nique.",
+                "notes": "Comparez le jour, l’horaire et le public visé."
+              },
+              "en": {
+                "prompt": "A family wants an easy Sunday hike with a picnic.",
+                "options": [
+                  "Advert A",
+                  "Advert B",
+                  "Advert C",
+                  "Advert D",
+                  "Advert E",
+                  "Advert F",
+                  "Advert G",
+                  "Advert H",
+                  "Advert I",
+                  "Advert J",
+                  "No advert"
+                ],
+                "why": "The family hike is easy and includes a picnic.",
+                "notes": "Compare the day, time and target group."
+              },
+              "ar": {
+                "prompt": "تريد أسرة نزهة سهلة مع طعام يوم الأحد.",
+                "options": [
+                  "الإعلان A",
+                  "الإعلان B",
+                  "الإعلان C",
+                  "الإعلان D",
+                  "الإعلان E",
+                  "الإعلان F",
+                  "الإعلان G",
+                  "الإعلان H",
+                  "الإعلان I",
+                  "الإعلان J",
+                  "لا يوجد إعلان مناسب"
+                ],
+                "why": "النزهة العائلية سهلة وتشمل طعامًا.",
+                "notes": "قارن اليوم والوقت والفئة المستهدفة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "Anzeige A bietet Imkerkurs: Bienenhaltung für Einsteiger, Samstags 9–12 Uhr; Schutzkleidung inklusive., passt aber nicht vollständig zur Situation „Eine Familie möchte am Sonntag eine leichte Wanderung mit Picknick machen.“. Die passende Anzeige ist H: Die Familienwanderung ist leicht und beinhaltet ein Picknick.",
+                "Anzeige B bietet Schreibwerkstatt: kurze Geschichten verfassen, Montag 18 Uhr; für Erwachsene., passt aber nicht vollständig zur Situation „Eine Familie möchte am Sonntag eine leichte Wanderung mit Picknick machen.“. Die passende Anzeige ist H: Die Familienwanderung ist leicht und beinhaltet ein Picknick.",
+                "Anzeige C bietet Schwimmtraining: Technik für Fortgeschrittene, Mittwoch 7 Uhr; Hallenbad-Eintritt extra., passt aber nicht vollständig zur Situation „Eine Familie möchte am Sonntag eine leichte Wanderung mit Picknick machen.“. Die passende Anzeige ist H: Die Familienwanderung ist leicht und beinhaltet ein Picknick.",
+                "Anzeige D bietet Gartenführung: Kräuter im Stadtpark erkennen, Sonntag 10 Uhr; kostenlos., passt aber nicht vollständig zur Situation „Eine Familie möchte am Sonntag eine leichte Wanderung mit Picknick machen.“. Die passende Anzeige ist H: Die Familienwanderung ist leicht und beinhaltet ein Picknick.",
+                "Anzeige E bietet Kochabend vegetarisch: gemeinsam neue Rezepte testen, Donnerstag 18.30 Uhr; Anmeldung nötig., passt aber nicht vollständig zur Situation „Eine Familie möchte am Sonntag eine leichte Wanderung mit Picknick machen.“. Die passende Anzeige ist H: Die Familienwanderung ist leicht und beinhaltet ein Picknick.",
+                "Anzeige F bietet Musikprobe: Chor für alle Stimmen, Dienstag 19 Uhr; erste Probe ohne Verpflichtung., passt aber nicht vollständig zur Situation „Eine Familie möchte am Sonntag eine leichte Wanderung mit Picknick machen.“. Die passende Anzeige ist H: Die Familienwanderung ist leicht und beinhaltet ein Picknick.",
+                "Anzeige G bietet Tauschbörse für Kindersachen: Kleidung und Spielzeug, erster Freitag im Monat; keine Möbel., passt aber nicht vollständig zur Situation „Eine Familie möchte am Sonntag eine leichte Wanderung mit Picknick machen.“. Die passende Anzeige ist H: Die Familienwanderung ist leicht und beinhaltet ein Picknick.",
+                "",
+                "Anzeige I bietet Smartphone-Beratung: Hilfe bei Fotos und Nachrichten, Freitag 14–16 Uhr; ohne Termin., passt aber nicht vollständig zur Situation „Eine Familie möchte am Sonntag eine leichte Wanderung mit Picknick machen.“. Die passende Anzeige ist H: Die Familienwanderung ist leicht und beinhaltet ein Picknick.",
+                "Anzeige J bietet Filmgespräch: Dokumentarfilm und Diskussion, Montag 19 Uhr; Eintritt frei., passt aber nicht vollständig zur Situation „Eine Familie möchte am Sonntag eine leichte Wanderung mit Picknick machen.“. Die passende Anzeige ist H: Die Familienwanderung ist leicht und beinhaltet ein Picknick.",
+                "„Keine Anzeige“ ist falsch: Anzeige H bietet Wanderung für Familien: leichte Runde mit Picknick, Sonntag; Anmeldung bis Freitag.. Sie erfüllt die Situation. Die Familienwanderung ist leicht und beinhaltet ein Picknick."
+              ],
+              "fr": [
+                "L’annonce A propose Apiculture : débutants samedi de 9 h à 12 h ; vêtements de protection compris., mais ne répond pas entièrement à la situation « Une famille veut faire une randonnée facile avec pique-nique dimanche. ». L’annonce adaptée est H : La randonnée familiale est facile et comprend un pique-nique.",
+                "L’annonce B propose Atelier d’écriture : rédiger de courtes histoires le lundi à 18 h ; adultes., mais ne répond pas entièrement à la situation « Une famille veut faire une randonnée facile avec pique-nique dimanche. ». L’annonce adaptée est H : La randonnée familiale est facile et comprend un pique-nique.",
+                "L’annonce C propose Entraînement de natation : technique avancée le mercredi à 7 h ; entrée payante., mais ne répond pas entièrement à la situation « Une famille veut faire une randonnée facile avec pique-nique dimanche. ». L’annonce adaptée est H : La randonnée familiale est facile et comprend un pique-nique.",
+                "L’annonce D propose Visite du jardin : reconnaître les herbes du parc dimanche à 10 h ; gratuit., mais ne répond pas entièrement à la situation « Une famille veut faire une randonnée facile avec pique-nique dimanche. ». L’annonce adaptée est H : La randonnée familiale est facile et comprend un pique-nique.",
+                "L’annonce E propose Cuisine végétarienne : tester des recettes jeudi à 18 h 30 ; inscription nécessaire., mais ne répond pas entièrement à la situation « Une famille veut faire une randonnée facile avec pique-nique dimanche. ». L’annonce adaptée est H : La randonnée familiale est facile et comprend un pique-nique.",
+                "L’annonce F propose Répétition chorale : toutes les voix le mardi à 19 h ; première séance libre., mais ne répond pas entièrement à la situation « Une famille veut faire une randonnée facile avec pique-nique dimanche. ». L’annonce adaptée est H : La randonnée familiale est facile et comprend un pique-nique.",
+                "L’annonce G propose Troc pour enfants : vêtements et jouets le premier vendredi ; pas de meubles., mais ne répond pas entièrement à la situation « Une famille veut faire une randonnée facile avec pique-nique dimanche. ». L’annonce adaptée est H : La randonnée familiale est facile et comprend un pique-nique.",
+                "",
+                "L’annonce I propose Aide smartphone : photos et messages vendredi de 14 h à 16 h, sans rendez-vous., mais ne répond pas entièrement à la situation « Une famille veut faire une randonnée facile avec pique-nique dimanche. ». L’annonce adaptée est H : La randonnée familiale est facile et comprend un pique-nique.",
+                "L’annonce J propose Film-débat : documentaire et discussion lundi à 19 h ; gratuit., mais ne répond pas entièrement à la situation « Une famille veut faire une randonnée facile avec pique-nique dimanche. ». L’annonce adaptée est H : La randonnée familiale est facile et comprend un pique-nique.",
+                "« Aucune annonce » est incorrect : l’annonce H propose Randonnée familiale : parcours facile et pique-nique dimanche ; inscription avant vendredi.. Elle répond à la demande. La randonnée familiale est facile et comprend un pique-nique."
+              ],
+              "en": [
+                "Advert A offers Beekeeping Course: for beginners, Saturdays 9 am–noon; protective clothing included., but does not fully match “A family wants an easy Sunday hike with a picnic.”. The matching advert is H: The family hike is easy and includes a picnic.",
+                "Advert B offers Writing Workshop: write short stories Monday at 6 pm; adults., but does not fully match “A family wants an easy Sunday hike with a picnic.”. The matching advert is H: The family hike is easy and includes a picnic.",
+                "Advert C offers Swimming Training: advanced technique Wednesday at 7 am; pool entry extra., but does not fully match “A family wants an easy Sunday hike with a picnic.”. The matching advert is H: The family hike is easy and includes a picnic.",
+                "Advert D offers Garden Walk: identify herbs in the city park Sunday at 10 am; free., but does not fully match “A family wants an easy Sunday hike with a picnic.”. The matching advert is H: The family hike is easy and includes a picnic.",
+                "Advert E offers Vegetarian Cook Night: try new recipes Thursday at 6:30 pm; booking required., but does not fully match “A family wants an easy Sunday hike with a picnic.”. The matching advert is H: The family hike is easy and includes a picnic.",
+                "Advert F offers Choir Rehearsal: all voice types Tuesday at 7 pm; first rehearsal is a trial., but does not fully match “A family wants an easy Sunday hike with a picnic.”. The matching advert is H: The family hike is easy and includes a picnic.",
+                "Advert G offers Children’s Swap: clothes and toys on the first Friday; no furniture., but does not fully match “A family wants an easy Sunday hike with a picnic.”. The matching advert is H: The family hike is easy and includes a picnic.",
+                "",
+                "Advert I offers Smartphone Advice: help with photos and messages Friday 2–4 pm; no appointment., but does not fully match “A family wants an easy Sunday hike with a picnic.”. The matching advert is H: The family hike is easy and includes a picnic.",
+                "Advert J offers Film Discussion: documentary and talk Monday at 7 pm; free entry., but does not fully match “A family wants an easy Sunday hike with a picnic.”. The matching advert is H: The family hike is easy and includes a picnic.",
+                "“No advert” is incorrect: advert H offers Family Hike: easy walk with picnic Sunday; register by Friday.. It matches the situation. The family hike is easy and includes a picnic."
+              ],
+              "ar": [
+                "يقدم الإعلان A دورة تربية النحل: للمبتدئين السبت من التاسعة حتى الثانية عشرة والملابس الواقية مشمولة.، لكنه لا يطابق الموقف «تريد أسرة نزهة سهلة مع طعام يوم الأحد.» بالكامل. الإعلان المناسب هو H: النزهة العائلية سهلة وتشمل طعامًا.",
+                "يقدم الإعلان B ورشة كتابة: كتابة قصص قصيرة الاثنين السادسة للبالغين.، لكنه لا يطابق الموقف «تريد أسرة نزهة سهلة مع طعام يوم الأحد.» بالكامل. الإعلان المناسب هو H: النزهة العائلية سهلة وتشمل طعامًا.",
+                "يقدم الإعلان C تدريب سباحة: تقنية متقدمة الأربعاء السابعة صباحًا ورسوم المسبح إضافية.، لكنه لا يطابق الموقف «تريد أسرة نزهة سهلة مع طعام يوم الأحد.» بالكامل. الإعلان المناسب هو H: النزهة العائلية سهلة وتشمل طعامًا.",
+                "يقدم الإعلان D جولة الحديقة: التعرف إلى الأعشاب الأحد العاشرة مجانًا.، لكنه لا يطابق الموقف «تريد أسرة نزهة سهلة مع طعام يوم الأحد.» بالكامل. الإعلان المناسب هو H: النزهة العائلية سهلة وتشمل طعامًا.",
+                "يقدم الإعلان E أمسية طبخ نباتي: تجربة وصفات الخميس السادسة والنصف مع تسجيل.، لكنه لا يطابق الموقف «تريد أسرة نزهة سهلة مع طعام يوم الأحد.» بالكامل. الإعلان المناسب هو H: النزهة العائلية سهلة وتشمل طعامًا.",
+                "يقدم الإعلان F تدريب جوقة: لكل الأصوات الثلاثاء السابعة والتجربة الأولى مجانية.، لكنه لا يطابق الموقف «تريد أسرة نزهة سهلة مع طعام يوم الأحد.» بالكامل. الإعلان المناسب هو H: النزهة العائلية سهلة وتشمل طعامًا.",
+                "يقدم الإعلان G تبادل أغراض الأطفال: ملابس وألعاب أول جمعة ولا يشمل الأثاث.، لكنه لا يطابق الموقف «تريد أسرة نزهة سهلة مع طعام يوم الأحد.» بالكامل. الإعلان المناسب هو H: النزهة العائلية سهلة وتشمل طعامًا.",
+                "",
+                "يقدم الإعلان I استشارات الهاتف: مساعدة بالصور والرسائل الجمعة من الثانية للرابعة دون موعد.، لكنه لا يطابق الموقف «تريد أسرة نزهة سهلة مع طعام يوم الأحد.» بالكامل. الإعلان المناسب هو H: النزهة العائلية سهلة وتشمل طعامًا.",
+                "يقدم الإعلان J نقاش فيلم: وثائقي وحوار الاثنين السابعة مجانًا.، لكنه لا يطابق الموقف «تريد أسرة نزهة سهلة مع طعام يوم الأحد.» بالكامل. الإعلان المناسب هو H: النزهة العائلية سهلة وتشمل طعامًا.",
+                "اختيار «لا يوجد إعلان» غير صحيح؛ فالإعلان H يقدم نزهة عائلية: مسار سهل مع طعام الأحد والتسجيل قبل الجمعة. ويناسب الموقف. النزهة العائلية سهلة وتشمل طعامًا."
+              ]
+            },
+            "unique": true
+          },
+          {
+            "id": "osd07-p3q5",
+            "kind": "match",
+            "prompt": "Er möchte am Samstagvormittag als Anfänger Bienenhaltung lernen.",
+            "options": [
+              "Anzeige A",
+              "Anzeige B",
+              "Anzeige C",
+              "Anzeige D",
+              "Anzeige E",
+              "Anzeige F",
+              "Anzeige G",
+              "Anzeige H",
+              "Anzeige I",
+              "Anzeige J",
+              "Keine Anzeige"
+            ],
+            "answer": 0,
+            "why": "Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt.",
+            "evidence": "Bienenhaltung für Einsteiger, Samstags 9–12 Uhr",
+            "notes": "Vergleichen Sie Wochentag, Uhrzeit und Zielgruppe.",
+            "translations": {
+              "fr": {
+                "prompt": "Il veut apprendre l’apiculture comme débutant samedi matin.",
+                "options": [
+                  "Annonce A",
+                  "Annonce B",
+                  "Annonce C",
+                  "Annonce D",
+                  "Annonce E",
+                  "Annonce F",
+                  "Annonce G",
+                  "Annonce H",
+                  "Annonce I",
+                  "Annonce J",
+                  "Aucune annonce"
+                ],
+                "why": "Le cours d’apiculture est destiné aux débutants le samedi matin.",
+                "notes": "Comparez le jour, l’horaire et le public visé."
+              },
+              "en": {
+                "prompt": "He wants to learn beekeeping as a beginner on Saturday morning.",
+                "options": [
+                  "Advert A",
+                  "Advert B",
+                  "Advert C",
+                  "Advert D",
+                  "Advert E",
+                  "Advert F",
+                  "Advert G",
+                  "Advert H",
+                  "Advert I",
+                  "Advert J",
+                  "No advert"
+                ],
+                "why": "The beekeeping course is for beginners on Saturday morning.",
+                "notes": "Compare the day, time and target group."
+              },
+              "ar": {
+                "prompt": "يريد تعلم تربية النحل كمبتدئ صباح السبت.",
+                "options": [
+                  "الإعلان A",
+                  "الإعلان B",
+                  "الإعلان C",
+                  "الإعلان D",
+                  "الإعلان E",
+                  "الإعلان F",
+                  "الإعلان G",
+                  "الإعلان H",
+                  "الإعلان I",
+                  "الإعلان J",
+                  "لا يوجد إعلان مناسب"
+                ],
+                "why": "دورة تربية النحل للمبتدئين صباح السبت.",
+                "notes": "قارن اليوم والوقت والفئة المستهدفة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "Anzeige B bietet Schreibwerkstatt: kurze Geschichten verfassen, Montag 18 Uhr; für Erwachsene., passt aber nicht vollständig zur Situation „Er möchte am Samstagvormittag als Anfänger Bienenhaltung lernen.“. Die passende Anzeige ist A: Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt.",
+                "Anzeige C bietet Schwimmtraining: Technik für Fortgeschrittene, Mittwoch 7 Uhr; Hallenbad-Eintritt extra., passt aber nicht vollständig zur Situation „Er möchte am Samstagvormittag als Anfänger Bienenhaltung lernen.“. Die passende Anzeige ist A: Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt.",
+                "Anzeige D bietet Gartenführung: Kräuter im Stadtpark erkennen, Sonntag 10 Uhr; kostenlos., passt aber nicht vollständig zur Situation „Er möchte am Samstagvormittag als Anfänger Bienenhaltung lernen.“. Die passende Anzeige ist A: Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt.",
+                "Anzeige E bietet Kochabend vegetarisch: gemeinsam neue Rezepte testen, Donnerstag 18.30 Uhr; Anmeldung nötig., passt aber nicht vollständig zur Situation „Er möchte am Samstagvormittag als Anfänger Bienenhaltung lernen.“. Die passende Anzeige ist A: Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt.",
+                "Anzeige F bietet Musikprobe: Chor für alle Stimmen, Dienstag 19 Uhr; erste Probe ohne Verpflichtung., passt aber nicht vollständig zur Situation „Er möchte am Samstagvormittag als Anfänger Bienenhaltung lernen.“. Die passende Anzeige ist A: Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt.",
+                "Anzeige G bietet Tauschbörse für Kindersachen: Kleidung und Spielzeug, erster Freitag im Monat; keine Möbel., passt aber nicht vollständig zur Situation „Er möchte am Samstagvormittag als Anfänger Bienenhaltung lernen.“. Die passende Anzeige ist A: Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt.",
+                "Anzeige H bietet Wanderung für Familien: leichte Runde mit Picknick, Sonntag; Anmeldung bis Freitag., passt aber nicht vollständig zur Situation „Er möchte am Samstagvormittag als Anfänger Bienenhaltung lernen.“. Die passende Anzeige ist A: Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt.",
+                "Anzeige I bietet Smartphone-Beratung: Hilfe bei Fotos und Nachrichten, Freitag 14–16 Uhr; ohne Termin., passt aber nicht vollständig zur Situation „Er möchte am Samstagvormittag als Anfänger Bienenhaltung lernen.“. Die passende Anzeige ist A: Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt.",
+                "Anzeige J bietet Filmgespräch: Dokumentarfilm und Diskussion, Montag 19 Uhr; Eintritt frei., passt aber nicht vollständig zur Situation „Er möchte am Samstagvormittag als Anfänger Bienenhaltung lernen.“. Die passende Anzeige ist A: Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt.",
+                "„Keine Anzeige“ ist falsch: Anzeige A bietet Imkerkurs: Bienenhaltung für Einsteiger, Samstags 9–12 Uhr; Schutzkleidung inklusive.. Sie erfüllt die Situation. Der Imkerkurs ist für Einsteiger und findet samstags am Vormittag statt."
+              ],
+              "fr": [
+                "",
+                "L’annonce B propose Atelier d’écriture : rédiger de courtes histoires le lundi à 18 h ; adultes., mais ne répond pas entièrement à la situation « Il veut apprendre l’apiculture comme débutant samedi matin. ». L’annonce adaptée est A : Le cours d’apiculture est destiné aux débutants le samedi matin.",
+                "L’annonce C propose Entraînement de natation : technique avancée le mercredi à 7 h ; entrée payante., mais ne répond pas entièrement à la situation « Il veut apprendre l’apiculture comme débutant samedi matin. ». L’annonce adaptée est A : Le cours d’apiculture est destiné aux débutants le samedi matin.",
+                "L’annonce D propose Visite du jardin : reconnaître les herbes du parc dimanche à 10 h ; gratuit., mais ne répond pas entièrement à la situation « Il veut apprendre l’apiculture comme débutant samedi matin. ». L’annonce adaptée est A : Le cours d’apiculture est destiné aux débutants le samedi matin.",
+                "L’annonce E propose Cuisine végétarienne : tester des recettes jeudi à 18 h 30 ; inscription nécessaire., mais ne répond pas entièrement à la situation « Il veut apprendre l’apiculture comme débutant samedi matin. ». L’annonce adaptée est A : Le cours d’apiculture est destiné aux débutants le samedi matin.",
+                "L’annonce F propose Répétition chorale : toutes les voix le mardi à 19 h ; première séance libre., mais ne répond pas entièrement à la situation « Il veut apprendre l’apiculture comme débutant samedi matin. ». L’annonce adaptée est A : Le cours d’apiculture est destiné aux débutants le samedi matin.",
+                "L’annonce G propose Troc pour enfants : vêtements et jouets le premier vendredi ; pas de meubles., mais ne répond pas entièrement à la situation « Il veut apprendre l’apiculture comme débutant samedi matin. ». L’annonce adaptée est A : Le cours d’apiculture est destiné aux débutants le samedi matin.",
+                "L’annonce H propose Randonnée familiale : parcours facile et pique-nique dimanche ; inscription avant vendredi., mais ne répond pas entièrement à la situation « Il veut apprendre l’apiculture comme débutant samedi matin. ». L’annonce adaptée est A : Le cours d’apiculture est destiné aux débutants le samedi matin.",
+                "L’annonce I propose Aide smartphone : photos et messages vendredi de 14 h à 16 h, sans rendez-vous., mais ne répond pas entièrement à la situation « Il veut apprendre l’apiculture comme débutant samedi matin. ». L’annonce adaptée est A : Le cours d’apiculture est destiné aux débutants le samedi matin.",
+                "L’annonce J propose Film-débat : documentaire et discussion lundi à 19 h ; gratuit., mais ne répond pas entièrement à la situation « Il veut apprendre l’apiculture comme débutant samedi matin. ». L’annonce adaptée est A : Le cours d’apiculture est destiné aux débutants le samedi matin.",
+                "« Aucune annonce » est incorrect : l’annonce A propose Apiculture : débutants samedi de 9 h à 12 h ; vêtements de protection compris.. Elle répond à la demande. Le cours d’apiculture est destiné aux débutants le samedi matin."
+              ],
+              "en": [
+                "",
+                "Advert B offers Writing Workshop: write short stories Monday at 6 pm; adults., but does not fully match “He wants to learn beekeeping as a beginner on Saturday morning.”. The matching advert is A: The beekeeping course is for beginners on Saturday morning.",
+                "Advert C offers Swimming Training: advanced technique Wednesday at 7 am; pool entry extra., but does not fully match “He wants to learn beekeeping as a beginner on Saturday morning.”. The matching advert is A: The beekeeping course is for beginners on Saturday morning.",
+                "Advert D offers Garden Walk: identify herbs in the city park Sunday at 10 am; free., but does not fully match “He wants to learn beekeeping as a beginner on Saturday morning.”. The matching advert is A: The beekeeping course is for beginners on Saturday morning.",
+                "Advert E offers Vegetarian Cook Night: try new recipes Thursday at 6:30 pm; booking required., but does not fully match “He wants to learn beekeeping as a beginner on Saturday morning.”. The matching advert is A: The beekeeping course is for beginners on Saturday morning.",
+                "Advert F offers Choir Rehearsal: all voice types Tuesday at 7 pm; first rehearsal is a trial., but does not fully match “He wants to learn beekeeping as a beginner on Saturday morning.”. The matching advert is A: The beekeeping course is for beginners on Saturday morning.",
+                "Advert G offers Children’s Swap: clothes and toys on the first Friday; no furniture., but does not fully match “He wants to learn beekeeping as a beginner on Saturday morning.”. The matching advert is A: The beekeeping course is for beginners on Saturday morning.",
+                "Advert H offers Family Hike: easy walk with picnic Sunday; register by Friday., but does not fully match “He wants to learn beekeeping as a beginner on Saturday morning.”. The matching advert is A: The beekeeping course is for beginners on Saturday morning.",
+                "Advert I offers Smartphone Advice: help with photos and messages Friday 2–4 pm; no appointment., but does not fully match “He wants to learn beekeeping as a beginner on Saturday morning.”. The matching advert is A: The beekeeping course is for beginners on Saturday morning.",
+                "Advert J offers Film Discussion: documentary and talk Monday at 7 pm; free entry., but does not fully match “He wants to learn beekeeping as a beginner on Saturday morning.”. The matching advert is A: The beekeeping course is for beginners on Saturday morning.",
+                "“No advert” is incorrect: advert A offers Beekeeping Course: for beginners, Saturdays 9 am–noon; protective clothing included.. It matches the situation. The beekeeping course is for beginners on Saturday morning."
+              ],
+              "ar": [
+                "",
+                "يقدم الإعلان B ورشة كتابة: كتابة قصص قصيرة الاثنين السادسة للبالغين.، لكنه لا يطابق الموقف «يريد تعلم تربية النحل كمبتدئ صباح السبت.» بالكامل. الإعلان المناسب هو A: دورة تربية النحل للمبتدئين صباح السبت.",
+                "يقدم الإعلان C تدريب سباحة: تقنية متقدمة الأربعاء السابعة صباحًا ورسوم المسبح إضافية.، لكنه لا يطابق الموقف «يريد تعلم تربية النحل كمبتدئ صباح السبت.» بالكامل. الإعلان المناسب هو A: دورة تربية النحل للمبتدئين صباح السبت.",
+                "يقدم الإعلان D جولة الحديقة: التعرف إلى الأعشاب الأحد العاشرة مجانًا.، لكنه لا يطابق الموقف «يريد تعلم تربية النحل كمبتدئ صباح السبت.» بالكامل. الإعلان المناسب هو A: دورة تربية النحل للمبتدئين صباح السبت.",
+                "يقدم الإعلان E أمسية طبخ نباتي: تجربة وصفات الخميس السادسة والنصف مع تسجيل.، لكنه لا يطابق الموقف «يريد تعلم تربية النحل كمبتدئ صباح السبت.» بالكامل. الإعلان المناسب هو A: دورة تربية النحل للمبتدئين صباح السبت.",
+                "يقدم الإعلان F تدريب جوقة: لكل الأصوات الثلاثاء السابعة والتجربة الأولى مجانية.، لكنه لا يطابق الموقف «يريد تعلم تربية النحل كمبتدئ صباح السبت.» بالكامل. الإعلان المناسب هو A: دورة تربية النحل للمبتدئين صباح السبت.",
+                "يقدم الإعلان G تبادل أغراض الأطفال: ملابس وألعاب أول جمعة ولا يشمل الأثاث.، لكنه لا يطابق الموقف «يريد تعلم تربية النحل كمبتدئ صباح السبت.» بالكامل. الإعلان المناسب هو A: دورة تربية النحل للمبتدئين صباح السبت.",
+                "يقدم الإعلان H نزهة عائلية: مسار سهل مع طعام الأحد والتسجيل قبل الجمعة.، لكنه لا يطابق الموقف «يريد تعلم تربية النحل كمبتدئ صباح السبت.» بالكامل. الإعلان المناسب هو A: دورة تربية النحل للمبتدئين صباح السبت.",
+                "يقدم الإعلان I استشارات الهاتف: مساعدة بالصور والرسائل الجمعة من الثانية للرابعة دون موعد.، لكنه لا يطابق الموقف «يريد تعلم تربية النحل كمبتدئ صباح السبت.» بالكامل. الإعلان المناسب هو A: دورة تربية النحل للمبتدئين صباح السبت.",
+                "يقدم الإعلان J نقاش فيلم: وثائقي وحوار الاثنين السابعة مجانًا.، لكنه لا يطابق الموقف «يريد تعلم تربية النحل كمبتدئ صباح السبت.» بالكامل. الإعلان المناسب هو A: دورة تربية النحل للمبتدئين صباح السبت.",
+                "اختيار «لا يوجد إعلان» غير صحيح؛ فالإعلان A يقدم دورة تربية النحل: للمبتدئين السبت من التاسعة حتى الثانية عشرة والملابس الواقية مشمولة. ويناسب الموقف. دورة تربية النحل للمبتدئين صباح السبت."
+              ]
+            },
+            "unique": true
+          },
+          {
+            "id": "osd07-p3q6",
+            "kind": "match",
+            "prompt": "Sie möchte donnerstags abends vegetarische Rezepte ausprobieren.",
+            "options": [
+              "Anzeige A",
+              "Anzeige B",
+              "Anzeige C",
+              "Anzeige D",
+              "Anzeige E",
+              "Anzeige F",
+              "Anzeige G",
+              "Anzeige H",
+              "Anzeige I",
+              "Anzeige J",
+              "Keine Anzeige"
+            ],
+            "answer": 4,
+            "why": "Der Kochabend ist vegetarisch und findet am Donnerstag statt.",
+            "evidence": "gemeinsam neue Rezepte testen, Donnerstag 18.30 Uhr",
+            "notes": "Vergleichen Sie Wochentag, Uhrzeit und Zielgruppe.",
+            "translations": {
+              "fr": {
+                "prompt": "Elle veut tester des recettes végétariennes jeudi soir.",
+                "options": [
+                  "Annonce A",
+                  "Annonce B",
+                  "Annonce C",
+                  "Annonce D",
+                  "Annonce E",
+                  "Annonce F",
+                  "Annonce G",
+                  "Annonce H",
+                  "Annonce I",
+                  "Annonce J",
+                  "Aucune annonce"
+                ],
+                "why": "La soirée cuisine est végétarienne et a lieu jeudi.",
+                "notes": "Comparez le jour, l’horaire et le public visé."
+              },
+              "en": {
+                "prompt": "She wants to try vegetarian recipes on Thursday evening.",
+                "options": [
+                  "Advert A",
+                  "Advert B",
+                  "Advert C",
+                  "Advert D",
+                  "Advert E",
+                  "Advert F",
+                  "Advert G",
+                  "Advert H",
+                  "Advert I",
+                  "Advert J",
+                  "No advert"
+                ],
+                "why": "The cook night is vegetarian and takes place Thursday.",
+                "notes": "Compare the day, time and target group."
+              },
+              "ar": {
+                "prompt": "تريد تجربة وصفات نباتية مساء الخميس.",
+                "options": [
+                  "الإعلان A",
+                  "الإعلان B",
+                  "الإعلان C",
+                  "الإعلان D",
+                  "الإعلان E",
+                  "الإعلان F",
+                  "الإعلان G",
+                  "الإعلان H",
+                  "الإعلان I",
+                  "الإعلان J",
+                  "لا يوجد إعلان مناسب"
+                ],
+                "why": "أمسية الطبخ نباتية وتقام الخميس.",
+                "notes": "قارن اليوم والوقت والفئة المستهدفة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "Anzeige A bietet Imkerkurs: Bienenhaltung für Einsteiger, Samstags 9–12 Uhr; Schutzkleidung inklusive., passt aber nicht vollständig zur Situation „Sie möchte donnerstags abends vegetarische Rezepte ausprobieren.“. Die passende Anzeige ist E: Der Kochabend ist vegetarisch und findet am Donnerstag statt.",
+                "Anzeige B bietet Schreibwerkstatt: kurze Geschichten verfassen, Montag 18 Uhr; für Erwachsene., passt aber nicht vollständig zur Situation „Sie möchte donnerstags abends vegetarische Rezepte ausprobieren.“. Die passende Anzeige ist E: Der Kochabend ist vegetarisch und findet am Donnerstag statt.",
+                "Anzeige C bietet Schwimmtraining: Technik für Fortgeschrittene, Mittwoch 7 Uhr; Hallenbad-Eintritt extra., passt aber nicht vollständig zur Situation „Sie möchte donnerstags abends vegetarische Rezepte ausprobieren.“. Die passende Anzeige ist E: Der Kochabend ist vegetarisch und findet am Donnerstag statt.",
+                "Anzeige D bietet Gartenführung: Kräuter im Stadtpark erkennen, Sonntag 10 Uhr; kostenlos., passt aber nicht vollständig zur Situation „Sie möchte donnerstags abends vegetarische Rezepte ausprobieren.“. Die passende Anzeige ist E: Der Kochabend ist vegetarisch und findet am Donnerstag statt.",
+                "",
+                "Anzeige F bietet Musikprobe: Chor für alle Stimmen, Dienstag 19 Uhr; erste Probe ohne Verpflichtung., passt aber nicht vollständig zur Situation „Sie möchte donnerstags abends vegetarische Rezepte ausprobieren.“. Die passende Anzeige ist E: Der Kochabend ist vegetarisch und findet am Donnerstag statt.",
+                "Anzeige G bietet Tauschbörse für Kindersachen: Kleidung und Spielzeug, erster Freitag im Monat; keine Möbel., passt aber nicht vollständig zur Situation „Sie möchte donnerstags abends vegetarische Rezepte ausprobieren.“. Die passende Anzeige ist E: Der Kochabend ist vegetarisch und findet am Donnerstag statt.",
+                "Anzeige H bietet Wanderung für Familien: leichte Runde mit Picknick, Sonntag; Anmeldung bis Freitag., passt aber nicht vollständig zur Situation „Sie möchte donnerstags abends vegetarische Rezepte ausprobieren.“. Die passende Anzeige ist E: Der Kochabend ist vegetarisch und findet am Donnerstag statt.",
+                "Anzeige I bietet Smartphone-Beratung: Hilfe bei Fotos und Nachrichten, Freitag 14–16 Uhr; ohne Termin., passt aber nicht vollständig zur Situation „Sie möchte donnerstags abends vegetarische Rezepte ausprobieren.“. Die passende Anzeige ist E: Der Kochabend ist vegetarisch und findet am Donnerstag statt.",
+                "Anzeige J bietet Filmgespräch: Dokumentarfilm und Diskussion, Montag 19 Uhr; Eintritt frei., passt aber nicht vollständig zur Situation „Sie möchte donnerstags abends vegetarische Rezepte ausprobieren.“. Die passende Anzeige ist E: Der Kochabend ist vegetarisch und findet am Donnerstag statt.",
+                "„Keine Anzeige“ ist falsch: Anzeige E bietet Kochabend vegetarisch: gemeinsam neue Rezepte testen, Donnerstag 18.30 Uhr; Anmeldung nötig.. Sie erfüllt die Situation. Der Kochabend ist vegetarisch und findet am Donnerstag statt."
+              ],
+              "fr": [
+                "L’annonce A propose Apiculture : débutants samedi de 9 h à 12 h ; vêtements de protection compris., mais ne répond pas entièrement à la situation « Elle veut tester des recettes végétariennes jeudi soir. ». L’annonce adaptée est E : La soirée cuisine est végétarienne et a lieu jeudi.",
+                "L’annonce B propose Atelier d’écriture : rédiger de courtes histoires le lundi à 18 h ; adultes., mais ne répond pas entièrement à la situation « Elle veut tester des recettes végétariennes jeudi soir. ». L’annonce adaptée est E : La soirée cuisine est végétarienne et a lieu jeudi.",
+                "L’annonce C propose Entraînement de natation : technique avancée le mercredi à 7 h ; entrée payante., mais ne répond pas entièrement à la situation « Elle veut tester des recettes végétariennes jeudi soir. ». L’annonce adaptée est E : La soirée cuisine est végétarienne et a lieu jeudi.",
+                "L’annonce D propose Visite du jardin : reconnaître les herbes du parc dimanche à 10 h ; gratuit., mais ne répond pas entièrement à la situation « Elle veut tester des recettes végétariennes jeudi soir. ». L’annonce adaptée est E : La soirée cuisine est végétarienne et a lieu jeudi.",
+                "",
+                "L’annonce F propose Répétition chorale : toutes les voix le mardi à 19 h ; première séance libre., mais ne répond pas entièrement à la situation « Elle veut tester des recettes végétariennes jeudi soir. ». L’annonce adaptée est E : La soirée cuisine est végétarienne et a lieu jeudi.",
+                "L’annonce G propose Troc pour enfants : vêtements et jouets le premier vendredi ; pas de meubles., mais ne répond pas entièrement à la situation « Elle veut tester des recettes végétariennes jeudi soir. ». L’annonce adaptée est E : La soirée cuisine est végétarienne et a lieu jeudi.",
+                "L’annonce H propose Randonnée familiale : parcours facile et pique-nique dimanche ; inscription avant vendredi., mais ne répond pas entièrement à la situation « Elle veut tester des recettes végétariennes jeudi soir. ». L’annonce adaptée est E : La soirée cuisine est végétarienne et a lieu jeudi.",
+                "L’annonce I propose Aide smartphone : photos et messages vendredi de 14 h à 16 h, sans rendez-vous., mais ne répond pas entièrement à la situation « Elle veut tester des recettes végétariennes jeudi soir. ». L’annonce adaptée est E : La soirée cuisine est végétarienne et a lieu jeudi.",
+                "L’annonce J propose Film-débat : documentaire et discussion lundi à 19 h ; gratuit., mais ne répond pas entièrement à la situation « Elle veut tester des recettes végétariennes jeudi soir. ». L’annonce adaptée est E : La soirée cuisine est végétarienne et a lieu jeudi.",
+                "« Aucune annonce » est incorrect : l’annonce E propose Cuisine végétarienne : tester des recettes jeudi à 18 h 30 ; inscription nécessaire.. Elle répond à la demande. La soirée cuisine est végétarienne et a lieu jeudi."
+              ],
+              "en": [
+                "Advert A offers Beekeeping Course: for beginners, Saturdays 9 am–noon; protective clothing included., but does not fully match “She wants to try vegetarian recipes on Thursday evening.”. The matching advert is E: The cook night is vegetarian and takes place Thursday.",
+                "Advert B offers Writing Workshop: write short stories Monday at 6 pm; adults., but does not fully match “She wants to try vegetarian recipes on Thursday evening.”. The matching advert is E: The cook night is vegetarian and takes place Thursday.",
+                "Advert C offers Swimming Training: advanced technique Wednesday at 7 am; pool entry extra., but does not fully match “She wants to try vegetarian recipes on Thursday evening.”. The matching advert is E: The cook night is vegetarian and takes place Thursday.",
+                "Advert D offers Garden Walk: identify herbs in the city park Sunday at 10 am; free., but does not fully match “She wants to try vegetarian recipes on Thursday evening.”. The matching advert is E: The cook night is vegetarian and takes place Thursday.",
+                "",
+                "Advert F offers Choir Rehearsal: all voice types Tuesday at 7 pm; first rehearsal is a trial., but does not fully match “She wants to try vegetarian recipes on Thursday evening.”. The matching advert is E: The cook night is vegetarian and takes place Thursday.",
+                "Advert G offers Children’s Swap: clothes and toys on the first Friday; no furniture., but does not fully match “She wants to try vegetarian recipes on Thursday evening.”. The matching advert is E: The cook night is vegetarian and takes place Thursday.",
+                "Advert H offers Family Hike: easy walk with picnic Sunday; register by Friday., but does not fully match “She wants to try vegetarian recipes on Thursday evening.”. The matching advert is E: The cook night is vegetarian and takes place Thursday.",
+                "Advert I offers Smartphone Advice: help with photos and messages Friday 2–4 pm; no appointment., but does not fully match “She wants to try vegetarian recipes on Thursday evening.”. The matching advert is E: The cook night is vegetarian and takes place Thursday.",
+                "Advert J offers Film Discussion: documentary and talk Monday at 7 pm; free entry., but does not fully match “She wants to try vegetarian recipes on Thursday evening.”. The matching advert is E: The cook night is vegetarian and takes place Thursday.",
+                "“No advert” is incorrect: advert E offers Vegetarian Cook Night: try new recipes Thursday at 6:30 pm; booking required.. It matches the situation. The cook night is vegetarian and takes place Thursday."
+              ],
+              "ar": [
+                "يقدم الإعلان A دورة تربية النحل: للمبتدئين السبت من التاسعة حتى الثانية عشرة والملابس الواقية مشمولة.، لكنه لا يطابق الموقف «تريد تجربة وصفات نباتية مساء الخميس.» بالكامل. الإعلان المناسب هو E: أمسية الطبخ نباتية وتقام الخميس.",
+                "يقدم الإعلان B ورشة كتابة: كتابة قصص قصيرة الاثنين السادسة للبالغين.، لكنه لا يطابق الموقف «تريد تجربة وصفات نباتية مساء الخميس.» بالكامل. الإعلان المناسب هو E: أمسية الطبخ نباتية وتقام الخميس.",
+                "يقدم الإعلان C تدريب سباحة: تقنية متقدمة الأربعاء السابعة صباحًا ورسوم المسبح إضافية.، لكنه لا يطابق الموقف «تريد تجربة وصفات نباتية مساء الخميس.» بالكامل. الإعلان المناسب هو E: أمسية الطبخ نباتية وتقام الخميس.",
+                "يقدم الإعلان D جولة الحديقة: التعرف إلى الأعشاب الأحد العاشرة مجانًا.، لكنه لا يطابق الموقف «تريد تجربة وصفات نباتية مساء الخميس.» بالكامل. الإعلان المناسب هو E: أمسية الطبخ نباتية وتقام الخميس.",
+                "",
+                "يقدم الإعلان F تدريب جوقة: لكل الأصوات الثلاثاء السابعة والتجربة الأولى مجانية.، لكنه لا يطابق الموقف «تريد تجربة وصفات نباتية مساء الخميس.» بالكامل. الإعلان المناسب هو E: أمسية الطبخ نباتية وتقام الخميس.",
+                "يقدم الإعلان G تبادل أغراض الأطفال: ملابس وألعاب أول جمعة ولا يشمل الأثاث.، لكنه لا يطابق الموقف «تريد تجربة وصفات نباتية مساء الخميس.» بالكامل. الإعلان المناسب هو E: أمسية الطبخ نباتية وتقام الخميس.",
+                "يقدم الإعلان H نزهة عائلية: مسار سهل مع طعام الأحد والتسجيل قبل الجمعة.، لكنه لا يطابق الموقف «تريد تجربة وصفات نباتية مساء الخميس.» بالكامل. الإعلان المناسب هو E: أمسية الطبخ نباتية وتقام الخميس.",
+                "يقدم الإعلان I استشارات الهاتف: مساعدة بالصور والرسائل الجمعة من الثانية للرابعة دون موعد.، لكنه لا يطابق الموقف «تريد تجربة وصفات نباتية مساء الخميس.» بالكامل. الإعلان المناسب هو E: أمسية الطبخ نباتية وتقام الخميس.",
+                "يقدم الإعلان J نقاش فيلم: وثائقي وحوار الاثنين السابعة مجانًا.، لكنه لا يطابق الموقف «تريد تجربة وصفات نباتية مساء الخميس.» بالكامل. الإعلان المناسب هو E: أمسية الطبخ نباتية وتقام الخميس.",
+                "اختيار «لا يوجد إعلان» غير صحيح؛ فالإعلان E يقدم أمسية طبخ نباتي: تجربة وصفات الخميس السادسة والنصف مع تسجيل. ويناسب الموقف. أمسية الطبخ نباتية وتقام الخميس."
+              ]
+            },
+            "unique": true
+          },
+          {
+            "id": "osd07-p3q7",
+            "kind": "match",
+            "prompt": "Ein Mann sucht am Freitagabend einen Kurs für Autoreparaturen.",
+            "options": [
+              "Anzeige A",
+              "Anzeige B",
+              "Anzeige C",
+              "Anzeige D",
+              "Anzeige E",
+              "Anzeige F",
+              "Anzeige G",
+              "Anzeige H",
+              "Anzeige I",
+              "Anzeige J",
+              "Keine Anzeige"
+            ],
+            "answer": 10,
+            "why": "Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+            "evidence": "Fotos und Nachrichten",
+            "notes": "Vergleichen Sie Wochentag, Uhrzeit und Zielgruppe.",
+            "translations": {
+              "fr": {
+                "prompt": "Un homme cherche un cours de réparation automobile vendredi soir.",
+                "options": [
+                  "Annonce A",
+                  "Annonce B",
+                  "Annonce C",
+                  "Annonce D",
+                  "Annonce E",
+                  "Annonce F",
+                  "Annonce G",
+                  "Annonce H",
+                  "Annonce I",
+                  "Annonce J",
+                  "Aucune annonce"
+                ],
+                "why": "Aucune annonce ne propose de réparation automobile vendredi soir.",
+                "notes": "Comparez le jour, l’horaire et le public visé."
+              },
+              "en": {
+                "prompt": "A man is looking for a car-repair course on Friday evening.",
+                "options": [
+                  "Advert A",
+                  "Advert B",
+                  "Advert C",
+                  "Advert D",
+                  "Advert E",
+                  "Advert F",
+                  "Advert G",
+                  "Advert H",
+                  "Advert I",
+                  "Advert J",
+                  "No advert"
+                ],
+                "why": "No advert offers car repairs on Friday evening.",
+                "notes": "Compare the day, time and target group."
+              },
+              "ar": {
+                "prompt": "يبحث رجل عن دورة لإصلاح السيارات مساء الجمعة.",
+                "options": [
+                  "الإعلان A",
+                  "الإعلان B",
+                  "الإعلان C",
+                  "الإعلان D",
+                  "الإعلان E",
+                  "الإعلان F",
+                  "الإعلان G",
+                  "الإعلان H",
+                  "الإعلان I",
+                  "الإعلان J",
+                  "لا يوجد إعلان مناسب"
+                ],
+                "why": "لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                "notes": "قارن اليوم والوقت والفئة المستهدفة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "Anzeige A bietet Imkerkurs: Bienenhaltung für Einsteiger, Samstags 9–12 Uhr; Schutzkleidung inklusive., erfüllt die gesuchten Bedingungen aber nicht vollständig. Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+                "Anzeige B bietet Schreibwerkstatt: kurze Geschichten verfassen, Montag 18 Uhr; für Erwachsene., erfüllt die gesuchten Bedingungen aber nicht vollständig. Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+                "Anzeige C bietet Schwimmtraining: Technik für Fortgeschrittene, Mittwoch 7 Uhr; Hallenbad-Eintritt extra., erfüllt die gesuchten Bedingungen aber nicht vollständig. Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+                "Anzeige D bietet Gartenführung: Kräuter im Stadtpark erkennen, Sonntag 10 Uhr; kostenlos., erfüllt die gesuchten Bedingungen aber nicht vollständig. Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+                "Anzeige E bietet Kochabend vegetarisch: gemeinsam neue Rezepte testen, Donnerstag 18.30 Uhr; Anmeldung nötig., erfüllt die gesuchten Bedingungen aber nicht vollständig. Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+                "Anzeige F bietet Musikprobe: Chor für alle Stimmen, Dienstag 19 Uhr; erste Probe ohne Verpflichtung., erfüllt die gesuchten Bedingungen aber nicht vollständig. Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+                "Anzeige G bietet Tauschbörse für Kindersachen: Kleidung und Spielzeug, erster Freitag im Monat; keine Möbel., erfüllt die gesuchten Bedingungen aber nicht vollständig. Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+                "Anzeige H bietet Wanderung für Familien: leichte Runde mit Picknick, Sonntag; Anmeldung bis Freitag., erfüllt die gesuchten Bedingungen aber nicht vollständig. Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+                "Anzeige I bietet Smartphone-Beratung: Hilfe bei Fotos und Nachrichten, Freitag 14–16 Uhr; ohne Termin., erfüllt die gesuchten Bedingungen aber nicht vollständig. Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+                "Anzeige J bietet Filmgespräch: Dokumentarfilm und Diskussion, Montag 19 Uhr; Eintritt frei., erfüllt die gesuchten Bedingungen aber nicht vollständig. Keine Anzeige bietet am Freitagabend Autoreparaturen an.",
+                ""
+              ],
+              "fr": [
+                "L’annonce A propose Apiculture : débutants samedi de 9 h à 12 h ; vêtements de protection compris., mais ne remplit pas toutes les conditions recherchées. Aucune annonce ne propose de réparation automobile vendredi soir.",
+                "L’annonce B propose Atelier d’écriture : rédiger de courtes histoires le lundi à 18 h ; adultes., mais ne remplit pas toutes les conditions recherchées. Aucune annonce ne propose de réparation automobile vendredi soir.",
+                "L’annonce C propose Entraînement de natation : technique avancée le mercredi à 7 h ; entrée payante., mais ne remplit pas toutes les conditions recherchées. Aucune annonce ne propose de réparation automobile vendredi soir.",
+                "L’annonce D propose Visite du jardin : reconnaître les herbes du parc dimanche à 10 h ; gratuit., mais ne remplit pas toutes les conditions recherchées. Aucune annonce ne propose de réparation automobile vendredi soir.",
+                "L’annonce E propose Cuisine végétarienne : tester des recettes jeudi à 18 h 30 ; inscription nécessaire., mais ne remplit pas toutes les conditions recherchées. Aucune annonce ne propose de réparation automobile vendredi soir.",
+                "L’annonce F propose Répétition chorale : toutes les voix le mardi à 19 h ; première séance libre., mais ne remplit pas toutes les conditions recherchées. Aucune annonce ne propose de réparation automobile vendredi soir.",
+                "L’annonce G propose Troc pour enfants : vêtements et jouets le premier vendredi ; pas de meubles., mais ne remplit pas toutes les conditions recherchées. Aucune annonce ne propose de réparation automobile vendredi soir.",
+                "L’annonce H propose Randonnée familiale : parcours facile et pique-nique dimanche ; inscription avant vendredi., mais ne remplit pas toutes les conditions recherchées. Aucune annonce ne propose de réparation automobile vendredi soir.",
+                "L’annonce I propose Aide smartphone : photos et messages vendredi de 14 h à 16 h, sans rendez-vous., mais ne remplit pas toutes les conditions recherchées. Aucune annonce ne propose de réparation automobile vendredi soir.",
+                "L’annonce J propose Film-débat : documentaire et discussion lundi à 19 h ; gratuit., mais ne remplit pas toutes les conditions recherchées. Aucune annonce ne propose de réparation automobile vendredi soir.",
+                ""
+              ],
+              "en": [
+                "Advert A offers Beekeeping Course: for beginners, Saturdays 9 am–noon; protective clothing included., but does not meet all the requested conditions. No advert offers car repairs on Friday evening.",
+                "Advert B offers Writing Workshop: write short stories Monday at 6 pm; adults., but does not meet all the requested conditions. No advert offers car repairs on Friday evening.",
+                "Advert C offers Swimming Training: advanced technique Wednesday at 7 am; pool entry extra., but does not meet all the requested conditions. No advert offers car repairs on Friday evening.",
+                "Advert D offers Garden Walk: identify herbs in the city park Sunday at 10 am; free., but does not meet all the requested conditions. No advert offers car repairs on Friday evening.",
+                "Advert E offers Vegetarian Cook Night: try new recipes Thursday at 6:30 pm; booking required., but does not meet all the requested conditions. No advert offers car repairs on Friday evening.",
+                "Advert F offers Choir Rehearsal: all voice types Tuesday at 7 pm; first rehearsal is a trial., but does not meet all the requested conditions. No advert offers car repairs on Friday evening.",
+                "Advert G offers Children’s Swap: clothes and toys on the first Friday; no furniture., but does not meet all the requested conditions. No advert offers car repairs on Friday evening.",
+                "Advert H offers Family Hike: easy walk with picnic Sunday; register by Friday., but does not meet all the requested conditions. No advert offers car repairs on Friday evening.",
+                "Advert I offers Smartphone Advice: help with photos and messages Friday 2–4 pm; no appointment., but does not meet all the requested conditions. No advert offers car repairs on Friday evening.",
+                "Advert J offers Film Discussion: documentary and talk Monday at 7 pm; free entry., but does not meet all the requested conditions. No advert offers car repairs on Friday evening.",
+                ""
+              ],
+              "ar": [
+                "يقدم الإعلان A دورة تربية النحل: للمبتدئين السبت من التاسعة حتى الثانية عشرة والملابس الواقية مشمولة.، لكنه لا يستوفي جميع الشروط المطلوبة. لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                "يقدم الإعلان B ورشة كتابة: كتابة قصص قصيرة الاثنين السادسة للبالغين.، لكنه لا يستوفي جميع الشروط المطلوبة. لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                "يقدم الإعلان C تدريب سباحة: تقنية متقدمة الأربعاء السابعة صباحًا ورسوم المسبح إضافية.، لكنه لا يستوفي جميع الشروط المطلوبة. لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                "يقدم الإعلان D جولة الحديقة: التعرف إلى الأعشاب الأحد العاشرة مجانًا.، لكنه لا يستوفي جميع الشروط المطلوبة. لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                "يقدم الإعلان E أمسية طبخ نباتي: تجربة وصفات الخميس السادسة والنصف مع تسجيل.، لكنه لا يستوفي جميع الشروط المطلوبة. لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                "يقدم الإعلان F تدريب جوقة: لكل الأصوات الثلاثاء السابعة والتجربة الأولى مجانية.، لكنه لا يستوفي جميع الشروط المطلوبة. لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                "يقدم الإعلان G تبادل أغراض الأطفال: ملابس وألعاب أول جمعة ولا يشمل الأثاث.، لكنه لا يستوفي جميع الشروط المطلوبة. لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                "يقدم الإعلان H نزهة عائلية: مسار سهل مع طعام الأحد والتسجيل قبل الجمعة.، لكنه لا يستوفي جميع الشروط المطلوبة. لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                "يقدم الإعلان I استشارات الهاتف: مساعدة بالصور والرسائل الجمعة من الثانية للرابعة دون موعد.، لكنه لا يستوفي جميع الشروط المطلوبة. لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                "يقدم الإعلان J نقاش فيلم: وثائقي وحوار الاثنين السابعة مجانًا.، لكنه لا يستوفي جميع الشروط المطلوبة. لا يقدم أي إعلان إصلاح السيارات مساء الجمعة.",
+                ""
+              ]
+            },
+            "unique": true
+          }
+        ]
+      },
+      {
+        "title": "Teil 4",
+        "minutes": 15,
+        "instruction": "Lesen Sie die Meinungen 20 bis 26. Sind die Aussagen richtig oder falsch?",
+        "translations": {
+          "fr": {
+            "instruction": "Lisez les opinions 20 à 26. Les affirmations sont-elles vraies ou fausses ?",
+            "titles": [
+              "Les enfants devraient-ils jouer davantage dehors ?"
+            ],
+            "texts": [
+              "Mona : Dehors, les enfants bougent davantage et rencontrent d’autres personnes. Les écoles devraient prévoir chaque jour une pause plus longue en plein air.\n\nStefan : En hiver, il fait souvent froid ou humide. Les enfants devraient alors pouvoir choisir de rester à l’intérieur.\n\nAisha : Beaucoup d’enfants passent du temps devant un écran après l’école. Une aire de jeux commune pourrait leur donner de nouvelles idées.\n\nGregor : Tous les quartiers n’ont pas d’espaces verts sûrs. Avant de demander aux enfants de sortir davantage, la ville doit améliorer les chemins et les places.\n\nLaura : J’aime jouer dehors, mais les activités organisées coûtent souvent de l’argent. Les parcs et terrains de jeux doivent rester gratuits.\n\nNils : Les enfants devraient aussi apprendre à s’occuper seuls. Les adultes n’ont pas à organiser chaque jeu.\n\nFarah : Jouer dehors est bien, mais le chemin de l’école doit être sûr. Les parents laissent plus volontiers les enfants marcher seuls s’il y a moins de circulation."
+            ]
+          },
+          "en": {
+            "instruction": "Read opinions 20 to 26. Are the statements true or false?",
+            "titles": [
+              "Should Children Play Outdoors More?"
+            ],
+            "texts": [
+              "Mona: Outdoors, children move more and meet others. Schools should allow a longer outdoor break every day.\n\nStefan: In winter it is often cold or wet. Children should then be allowed to choose whether to stay inside.\n\nAisha: Many children spend time on screens after school. A shared playground could give them new ideas.\n\nGregor: Not every neighbourhood has safe green spaces. Before asking children to spend more time outside, the city must improve paths and play areas.\n\nLaura: I enjoy playing outdoors, but organised activities often cost money. Parks and playgrounds must remain free to use.\n\nNils: Children should also learn to entertain themselves. Adults do not need to plan or lead every game.\n\nFarah: Outdoor play is good, but the school route must be safe. Parents are more willing to let children walk alone when there is less traffic."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ الآراء من 20 إلى 26. هل العبارات صحيحة أم خاطئة؟",
+            "titles": [
+              "هل ينبغي للأطفال اللعب في الخارج أكثر؟"
+            ],
+            "texts": [
+              "مونا: يتحرك الأطفال أكثر في الخارج ويلتقون بغيرهم. ينبغي للمدارس إتاحة استراحة خارجية أطول كل يوم.\n\nشتيفان: يكون الطقس باردًا أو ممطرًا كثيرًا في الشتاء. ينبغي أن يختار الأطفال البقاء في الداخل عندها.\n\nعائشة: يقضي كثير من الأطفال وقتًا أمام الشاشات بعد المدرسة. وقد يمنحهم ملعب مشترك أفكارًا جديدة.\n\nغريغور: لا توجد مساحات خضراء آمنة في كل حي. قبل مطالبة الأطفال بالخروج أكثر، يجب على المدينة تحسين الطرق والساحات.\n\nلورا: أحب اللعب في الخارج، لكن الأنشطة المنظمة تكلف المال غالبًا. يجب أن تظل الحدائق والملاعب مجانية.\n\nنيلس: ينبغي للأطفال تعلم تسلية أنفسهم أيضًا. ليس على البالغين تخطيط كل لعبة وقيادتها.\n\nفرح: اللعب بالخارج جيد، لكن يجب أن يكون طريق المدرسة آمنًا. يسمح الأهل للأطفال بالمشي وحدهم أكثر عندما تقل حركة المرور."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Sollten Kinder mehr draußen spielen?",
+            "body": "Mona: Draußen bewegen sich Kinder mehr und treffen andere. Ich finde, Schulen sollten jeden Tag eine längere Pause im Freien ermöglichen.\n\nStefan: Im Winter ist es oft zu kalt oder nass. Dann sollten Kinder selbst wählen dürfen, ob sie drinnen bleiben.\n\nAisha: Viele Kinder verbringen nach der Schule Zeit am Bildschirm. Ein gemeinsamer Spielplatz könnte ihnen neue Ideen geben.\n\nGregor: Nicht jedes Viertel hat sichere Grünflächen. Bevor man mehr draußen verlangt, muss die Stadt Wege und Plätze verbessern.\n\nLaura: Ich spiele gern draußen, aber organisierte Aktivitäten kosten oft Geld. Parks und Spielplätze müssen kostenlos zugänglich bleiben.\n\nNils: Kinder sollten auch lernen, sich selbst zu beschäftigen. Erwachsene müssen nicht jedes Spiel planen oder leiten.\n\nFarah: Draußen spielen ist gut, aber der Schulweg soll sicher sein. Eltern lassen Kinder eher allein gehen, wenn es weniger Verkehr gibt."
+          }
+        ],
+        "questions": [
+          {
+            "id": "osd07-p4q1",
+            "kind": "boolean",
+            "prompt": "Mona möchte eine längere Pause im Freien an Schulen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Sie fordert täglich mehr Zeit im Freien.",
+            "evidence": "jeden Tag eine längere Pause im Freien ermöglichen",
+            "notes": "Prüfen Sie, ob die Aussage die Meinung genau wiedergibt.",
+            "translations": {
+              "fr": {
+                "prompt": "Mona souhaite une pause extérieure plus longue à l’école.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Elle demande davantage de temps dehors chaque jour.",
+                "notes": "Vérifiez si l’affirmation restitue exactement l’avis."
+              },
+              "en": {
+                "prompt": "Mona wants a longer outdoor break at school.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "She calls for more outdoor time every day.",
+                "notes": "Check whether the statement reflects the view accurately."
+              },
+              "ar": {
+                "prompt": "تريد مونا استراحة خارجية أطول في المدارس.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "تطالب بمزيد من الوقت في الخارج يوميًا.",
+                "notes": "تحقق مما إذا كانت العبارة تنقل الرأي بدقة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Falsch“ ist falsch. Im Text steht „jeden Tag eine längere Pause im Freien ermöglichen“. Das bedeutet: Sie fordert täglich mehr Zeit im Freien."
+              ],
+              "fr": [
+                "",
+                "« Faux » est incorrect. Le texte indique « jeden Tag eine längere Pause im Freien ermöglichen » ; cela signifie : Elle demande davantage de temps dehors chaque jour."
+              ],
+              "en": [
+                "",
+                "“False” is incorrect. The passage says “jeden Tag eine längere Pause im Freien ermöglichen”; this means: She calls for more outdoor time every day."
+              ],
+              "ar": [
+                "",
+                "الخيار «خطأ» غير صحيح. يذكر النص «jeden Tag eine längere Pause im Freien ermöglichen»، وهذا يعني: تطالب بمزيد من الوقت في الخارج يوميًا."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p4q2",
+            "kind": "boolean",
+            "prompt": "Stefan will, dass Kinder bei jedem Wetter draußen bleiben müssen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Bei Kälte oder Regen sollen Kinder wählen können.",
+            "evidence": "wählen dürfen, ob sie drinnen bleiben",
+            "notes": "Prüfen Sie, ob die Aussage die Meinung genau wiedergibt.",
+            "translations": {
+              "fr": {
+                "prompt": "Stefan veut que les enfants restent dehors par tous les temps.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Par temps froid ou pluvieux, les enfants devraient pouvoir choisir.",
+                "notes": "Vérifiez si l’affirmation restitue exactement l’avis."
+              },
+              "en": {
+                "prompt": "Stefan wants children to stay outside in all weather.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "In cold or wet weather, children should be able to choose.",
+                "notes": "Check whether the statement reflects the view accurately."
+              },
+              "ar": {
+                "prompt": "يريد شتيفان بقاء الأطفال في الخارج مهما كان الطقس.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "في البرد أو المطر ينبغي أن يستطيع الأطفال الاختيار.",
+                "notes": "تحقق مما إذا كانت العبارة تنقل الرأي بدقة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Richtig“ ist falsch. Im Text steht „wählen dürfen, ob sie drinnen bleiben“. Das bedeutet: Bei Kälte oder Regen sollen Kinder wählen können.",
+                ""
+              ],
+              "fr": [
+                "« Vrai » est incorrect. Le texte indique « wählen dürfen, ob sie drinnen bleiben » ; cela signifie : Par temps froid ou pluvieux, les enfants devraient pouvoir choisir.",
+                ""
+              ],
+              "en": [
+                "“True” is incorrect. The passage says “wählen dürfen, ob sie drinnen bleiben”; this means: In cold or wet weather, children should be able to choose.",
+                ""
+              ],
+              "ar": [
+                "الخيار «صحيح» غير صحيح. يذكر النص «wählen dürfen, ob sie drinnen bleiben»، وهذا يعني: في البرد أو المطر ينبغي أن يستطيع الأطفال الاختيار.",
+                ""
+              ]
+            }
+          },
+          {
+            "id": "osd07-p4q3",
+            "kind": "boolean",
+            "prompt": "Aisha sieht einen Spielplatz als Quelle neuer Ideen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Ein gemeinsamer Spielplatz könnte neue Ideen geben.",
+            "evidence": "Ein gemeinsamer Spielplatz könnte ihnen neue Ideen geben",
+            "notes": "Prüfen Sie, ob die Aussage die Meinung genau wiedergibt.",
+            "translations": {
+              "fr": {
+                "prompt": "Aisha voit l’aire de jeux comme une source de nouvelles idées.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Une aire de jeux commune pourrait donner de nouvelles idées.",
+                "notes": "Vérifiez si l’affirmation restitue exactement l’avis."
+              },
+              "en": {
+                "prompt": "Aisha sees a playground as a source of new ideas.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "A shared playground could give new ideas.",
+                "notes": "Check whether the statement reflects the view accurately."
+              },
+              "ar": {
+                "prompt": "ترى عائشة أن الملعب مصدر لأفكار جديدة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "قد يمنح الملعب المشترك أفكارًا جديدة.",
+                "notes": "تحقق مما إذا كانت العبارة تنقل الرأي بدقة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Falsch“ ist falsch. Im Text steht „Ein gemeinsamer Spielplatz könnte ihnen neue Ideen geben“. Das bedeutet: Ein gemeinsamer Spielplatz könnte neue Ideen geben."
+              ],
+              "fr": [
+                "",
+                "« Faux » est incorrect. Le texte indique « Ein gemeinsamer Spielplatz könnte ihnen neue Ideen geben » ; cela signifie : Une aire de jeux commune pourrait donner de nouvelles idées."
+              ],
+              "en": [
+                "",
+                "“False” is incorrect. The passage says “Ein gemeinsamer Spielplatz könnte ihnen neue Ideen geben”; this means: A shared playground could give new ideas."
+              ],
+              "ar": [
+                "",
+                "الخيار «خطأ» غير صحيح. يذكر النص «Ein gemeinsamer Spielplatz könnte ihnen neue Ideen geben»، وهذا يعني: قد يمنح الملعب المشترك أفكارًا جديدة."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p4q4",
+            "kind": "boolean",
+            "prompt": "Gregor meint, dass alle Stadtviertel sichere Grünflächen haben.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Er sagt, nicht jedes Viertel hat solche Flächen.",
+            "evidence": "Nicht jedes Viertel hat sichere Grünflächen",
+            "notes": "Prüfen Sie, ob die Aussage die Meinung genau wiedergibt.",
+            "translations": {
+              "fr": {
+                "prompt": "Gregor pense que tous les quartiers ont des espaces verts sûrs.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Il dit que tous les quartiers n’en ont pas.",
+                "notes": "Vérifiez si l’affirmation restitue exactement l’avis."
+              },
+              "en": {
+                "prompt": "Gregor thinks every neighbourhood has safe green spaces.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "He says not every neighbourhood has such spaces.",
+                "notes": "Check whether the statement reflects the view accurately."
+              },
+              "ar": {
+                "prompt": "يرى غريغور أن كل الأحياء فيها مساحات آمنة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "يقول إن هذه المساحات غير موجودة في كل حي.",
+                "notes": "تحقق مما إذا كانت العبارة تنقل الرأي بدقة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Richtig“ ist falsch. Im Text steht „Nicht jedes Viertel hat sichere Grünflächen“. Das bedeutet: Er sagt, nicht jedes Viertel hat solche Flächen.",
+                ""
+              ],
+              "fr": [
+                "« Vrai » est incorrect. Le texte indique « Nicht jedes Viertel hat sichere Grünflächen » ; cela signifie : Il dit que tous les quartiers n’en ont pas.",
+                ""
+              ],
+              "en": [
+                "“True” is incorrect. The passage says “Nicht jedes Viertel hat sichere Grünflächen”; this means: He says not every neighbourhood has such spaces.",
+                ""
+              ],
+              "ar": [
+                "الخيار «صحيح» غير صحيح. يذكر النص «Nicht jedes Viertel hat sichere Grünflächen»، وهذا يعني: يقول إن هذه المساحات غير موجودة في كل حي.",
+                ""
+              ]
+            }
+          },
+          {
+            "id": "osd07-p4q5",
+            "kind": "boolean",
+            "prompt": "Laura fordert, dass Spielplätze kostenlos bleiben.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Sie sagt, Parks und Spielplätze müssten kostenlos zugänglich bleiben.",
+            "evidence": "Parks und Spielplätze müssen kostenlos zugänglich bleiben",
+            "notes": "Prüfen Sie, ob die Aussage die Meinung genau wiedergibt.",
+            "translations": {
+              "fr": {
+                "prompt": "Laura demande que les terrains de jeux restent gratuits.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Elle demande un accès gratuit aux parcs et terrains de jeux.",
+                "notes": "Vérifiez si l’affirmation restitue exactement l’avis."
+              },
+              "en": {
+                "prompt": "Laura wants playgrounds to remain free.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "She says parks and playgrounds should stay free.",
+                "notes": "Check whether the statement reflects the view accurately."
+              },
+              "ar": {
+                "prompt": "تطالب لورا ببقاء الملاعب مجانية.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "تقول إن الحدائق والملاعب يجب أن تبقى مجانية.",
+                "notes": "تحقق مما إذا كانت العبارة تنقل الرأي بدقة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Falsch“ ist falsch. Im Text steht „Parks und Spielplätze müssen kostenlos zugänglich bleiben“. Das bedeutet: Sie sagt, Parks und Spielplätze müssten kostenlos zugänglich bleiben."
+              ],
+              "fr": [
+                "",
+                "« Faux » est incorrect. Le texte indique « Parks und Spielplätze müssen kostenlos zugänglich bleiben » ; cela signifie : Elle demande un accès gratuit aux parcs et terrains de jeux."
+              ],
+              "en": [
+                "",
+                "“False” is incorrect. The passage says “Parks und Spielplätze müssen kostenlos zugänglich bleiben”; this means: She says parks and playgrounds should stay free."
+              ],
+              "ar": [
+                "",
+                "الخيار «خطأ» غير صحيح. يذكر النص «Parks und Spielplätze müssen kostenlos zugänglich bleiben»، وهذا يعني: تقول إن الحدائق والملاعب يجب أن تبقى مجانية."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p4q6",
+            "kind": "boolean",
+            "prompt": "Nils findet, Erwachsene sollten jedes Spiel planen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Er möchte, dass Kinder lernen, sich selbst zu beschäftigen.",
+            "evidence": "Erwachsene müssen nicht jedes Spiel planen",
+            "notes": "Prüfen Sie, ob die Aussage die Meinung genau wiedergibt.",
+            "translations": {
+              "fr": {
+                "prompt": "Nils pense que les adultes devraient organiser chaque jeu.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Il veut que les enfants apprennent à s’occuper seuls.",
+                "notes": "Vérifiez si l’affirmation restitue exactement l’avis."
+              },
+              "en": {
+                "prompt": "Nils thinks adults should plan every game.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "He wants children to learn to entertain themselves.",
+                "notes": "Check whether the statement reflects the view accurately."
+              },
+              "ar": {
+                "prompt": "يرى نيلس أن على البالغين تخطيط كل لعبة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "يريد أن يتعلم الأطفال تسلية أنفسهم.",
+                "notes": "تحقق مما إذا كانت العبارة تنقل الرأي بدقة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Richtig“ ist falsch. Im Text steht „Erwachsene müssen nicht jedes Spiel planen“. Das bedeutet: Er möchte, dass Kinder lernen, sich selbst zu beschäftigen.",
+                ""
+              ],
+              "fr": [
+                "« Vrai » est incorrect. Le texte indique « Erwachsene müssen nicht jedes Spiel planen » ; cela signifie : Il veut que les enfants apprennent à s’occuper seuls.",
+                ""
+              ],
+              "en": [
+                "“True” is incorrect. The passage says “Erwachsene müssen nicht jedes Spiel planen”; this means: He wants children to learn to entertain themselves.",
+                ""
+              ],
+              "ar": [
+                "الخيار «صحيح» غير صحيح. يذكر النص «Erwachsene müssen nicht jedes Spiel planen»، وهذا يعني: يريد أن يتعلم الأطفال تسلية أنفسهم.",
+                ""
+              ]
+            }
+          },
+          {
+            "id": "osd07-p4q7",
+            "kind": "boolean",
+            "prompt": "Farah findet einen sicheren Schulweg wichtig.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Sie betont die Sicherheit des Schulwegs.",
+            "evidence": "der Schulweg soll sicher sein",
+            "notes": "Prüfen Sie, ob die Aussage die Meinung genau wiedergibt.",
+            "translations": {
+              "fr": {
+                "prompt": "Farah juge important que le chemin de l’école soit sûr.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Elle insiste sur la sécurité du trajet scolaire.",
+                "notes": "Vérifiez si l’affirmation restitue exactement l’avis."
+              },
+              "en": {
+                "prompt": "Farah considers a safe school route important.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "She emphasizes school-route safety.",
+                "notes": "Check whether the statement reflects the view accurately."
+              },
+              "ar": {
+                "prompt": "ترى فرح أن طريق المدرسة الآمن مهم.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "تؤكد سلامة طريق المدرسة.",
+                "notes": "تحقق مما إذا كانت العبارة تنقل الرأي بدقة."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Falsch“ ist falsch. Im Text steht „der Schulweg soll sicher sein“. Das bedeutet: Sie betont die Sicherheit des Schulwegs."
+              ],
+              "fr": [
+                "",
+                "« Faux » est incorrect. Le texte indique « der Schulweg soll sicher sein » ; cela signifie : Elle insiste sur la sécurité du trajet scolaire."
+              ],
+              "en": [
+                "",
+                "“False” is incorrect. The passage says “der Schulweg soll sicher sein”; this means: She emphasizes school-route safety."
+              ],
+              "ar": [
+                "",
+                "الخيار «خطأ» غير صحيح. يذكر النص «der Schulweg soll sicher sein»، وهذا يعني: تؤكد سلامة طريق المدرسة."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "title": "Teil 5",
+        "minutes": 10,
+        "instruction": "Lesen Sie die Informationen und wählen Sie bei den Aufgaben 27 bis 30 die richtige Lösung.",
+        "translations": {
+          "fr": {
+            "instruction": "Lisez les informations et choisissez la bonne réponse aux questions 27 à 30.",
+            "titles": [
+              "Horaires de la bibliothèque municipale"
+            ],
+            "texts": [
+              "La bibliothèque municipale est fermée le lundi. Elle ouvre de 10 h à 19 h les mardis et jeudis, et de 10 h à 17 h les mercredis et vendredis. Le samedi, elle est ouverte de 9 h à 13 h. Les livres peuvent être empruntés pendant quatre semaines. Les livres audio et les DVD doivent être rendus après deux semaines. La prolongation est possible en ligne ou par téléphone si personne d’autre n’a réservé le document. Une carte de bibliothèque est nécessaire pour utiliser les ordinateurs. Les visiteurs peuvent apporter de l’eau dans une bouteille fermée, mais pas de plats chauds. La salle de lecture du premier étage doit rester silencieuse pendant les heures d’ouverture. Les enfants de moins de huit ans doivent y être accompagnés d’un adulte. L’ascenseur se trouve près de l’entrée principale."
+            ]
+          },
+          "en": {
+            "instruction": "Read the information and choose the correct answer for questions 27 to 30.",
+            "titles": [
+              "City Library Opening Hours"
+            ],
+            "texts": [
+              "The city library is closed on Mondays. It opens from 10 am to 7 pm on Tuesdays and Thursdays, and from 10 am to 5 pm on Wednesdays and Fridays. On Saturdays it is open from 9 am to 1 pm. Books may be borrowed for four weeks. Audiobooks and DVDs must be returned after two weeks. Renewals are possible online or by phone if nobody else has reserved the item. A library card is required to use the computers. Visitors may bring water in a sealed bottle but no hot food. The reading room on the first floor must remain quiet during opening hours. Children under eight must be accompanied by an adult there. The lift is beside the main entrance."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ المعلومات واختر الإجابة الصحيحة عن الأسئلة من 27 إلى 30.",
+            "titles": [
+              "مواعيد المكتبة العامة"
+            ],
+            "texts": [
+              "تغلق المكتبة العامة الاثنين. وتفتح الثلاثاء والخميس من العاشرة حتى السابعة، والأربعاء والجمعة من العاشرة حتى الخامسة. وتفتح السبت من التاسعة حتى الواحدة. يمكن استعارة الكتب أربعة أسابيع، أما الكتب الصوتية وأقراص DVD فيجب إعادتها بعد أسبوعين. يمكن التمديد عبر الإنترنت أو الهاتف إذا لم يحجز أحد الوسيط. يلزم وجود بطاقة مكتبة لاستخدام الحواسيب. يُسمح بإحضار الماء في زجاجة مغلقة ولا يُسمح بالطعام الساخن. يجب الحفاظ على الهدوء في قاعة القراءة بالطابق الأول خلال ساعات العمل. وعلى الأطفال دون الثامنة أن يكونوا برفقة بالغ هناك. يوجد المصعد بجانب المدخل الرئيسي."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Öffnungszeiten der Stadtbibliothek",
+            "body": "Die Stadtbibliothek ist montags geschlossen. Dienstag und Donnerstag öffnet sie von 10 bis 19 Uhr, Mittwoch und Freitag von 10 bis 17 Uhr. Am Samstag ist sie von 9 bis 13 Uhr geöffnet. Bücher können für vier Wochen ausgeliehen werden. Hörbücher und DVDs müssen nach zwei Wochen zurückgebracht werden. Eine Verlängerung ist online oder telefonisch möglich, sofern keine andere Person das Medium reserviert hat. Für die Nutzung der Computer ist eine Bibliothekskarte erforderlich. Besucher dürfen Wasser in geschlossenen Flaschen mitbringen, aber keine warmen Speisen. Der Lesesaal im ersten Stock ist während der Öffnungszeiten ruhig zu nutzen. Kinder unter acht Jahren müssen dort von einer erwachsenen Person begleitet werden. Der Aufzug befindet sich neben dem Haupteingang."
+          }
+        ],
+        "questions": [
+          {
+            "id": "osd07-p5q1",
+            "kind": "mc",
+            "prompt": "Wie lange kann man ein Buch ausleihen?",
+            "options": [
+              "Sechs Wochen.",
+              "Vier Wochen.",
+              "Zwei Wochen."
+            ],
+            "answer": 1,
+            "why": "Die Leihfrist für Bücher beträgt vier Wochen.",
+            "evidence": "für vier Wochen ausgeliehen werden",
+            "notes": "Achten Sie auf die Unterschiede zwischen den Medien.",
+            "translations": {
+              "fr": {
+                "prompt": "Combien de temps peut-on emprunter un livre ?",
+                "options": [
+                  "Six semaines.",
+                  "Quatre semaines.",
+                  "Deux semaines."
+                ],
+                "why": "Les livres sont empruntés pendant quatre semaines.",
+                "notes": "Repérez les différences entre les documents."
+              },
+              "en": {
+                "prompt": "How long can a book be borrowed?",
+                "options": [
+                  "Six weeks.",
+                  "Four weeks.",
+                  "Two weeks."
+                ],
+                "why": "Books can be borrowed for four weeks.",
+                "notes": "Check the differences between media types."
+              },
+              "ar": {
+                "prompt": "ما مدة استعارة الكتاب؟",
+                "options": [
+                  "ستة أسابيع.",
+                  "أربعة أسابيع.",
+                  "أسبوعان."
+                ],
+                "why": "مدة استعارة الكتب أربعة أسابيع.",
+                "notes": "انتبه إلى الفروق بين أنواع الوسائط."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Sechs Wochen.“ ist falsch. Im Text steht „für vier Wochen ausgeliehen werden“. Das bedeutet: Die Leihfrist für Bücher beträgt vier Wochen.",
+                "",
+                "„Zwei Wochen.“ ist falsch. Im Text steht „für vier Wochen ausgeliehen werden“. Das bedeutet: Die Leihfrist für Bücher beträgt vier Wochen."
+              ],
+              "fr": [
+                "« Six semaines. » est incorrect. Le texte indique « für vier Wochen ausgeliehen werden » ; cela signifie : Les livres sont empruntés pendant quatre semaines.",
+                "",
+                "« Deux semaines. » est incorrect. Le texte indique « für vier Wochen ausgeliehen werden » ; cela signifie : Les livres sont empruntés pendant quatre semaines."
+              ],
+              "en": [
+                "“Six weeks.” is incorrect. The passage says “für vier Wochen ausgeliehen werden”; this means: Books can be borrowed for four weeks.",
+                "",
+                "“Two weeks.” is incorrect. The passage says “für vier Wochen ausgeliehen werden”; this means: Books can be borrowed for four weeks."
+              ],
+              "ar": [
+                "الخيار «ستة أسابيع.» غير صحيح. يذكر النص «für vier Wochen ausgeliehen werden»، وهذا يعني: مدة استعارة الكتب أربعة أسابيع.",
+                "",
+                "الخيار «أسبوعان.» غير صحيح. يذكر النص «für vier Wochen ausgeliehen werden»، وهذا يعني: مدة استعارة الكتب أربعة أسابيع."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p5q2",
+            "kind": "mc",
+            "prompt": "Wann muss man Hörbücher und DVDs zurückgeben?",
+            "options": [
+              "Nach zwei Wochen.",
+              "Nach vier Wochen.",
+              "Nach einem Monat."
+            ],
+            "answer": 0,
+            "why": "Für diese Medien gilt eine Frist von zwei Wochen.",
+            "evidence": "nach zwei Wochen zurückgebracht werden",
+            "notes": "Achten Sie auf die Unterschiede zwischen den Medien.",
+            "translations": {
+              "fr": {
+                "prompt": "Quand faut-il rendre les livres audio et les DVD ?",
+                "options": [
+                  "Après deux semaines.",
+                  "Après quatre semaines.",
+                  "Après un mois."
+                ],
+                "why": "Ces médias ont une durée de deux semaines.",
+                "notes": "Repérez les différences entre les documents."
+              },
+              "en": {
+                "prompt": "When must audiobooks and DVDs be returned?",
+                "options": [
+                  "After two weeks.",
+                  "After four weeks.",
+                  "After one month."
+                ],
+                "why": "These items have a two-week loan period.",
+                "notes": "Check the differences between media types."
+              },
+              "ar": {
+                "prompt": "متى يجب إعادة الكتب الصوتية وأقراص DVD؟",
+                "options": [
+                  "بعد أسبوعين.",
+                  "بعد أربعة أسابيع.",
+                  "بعد شهر."
+                ],
+                "why": "مدة هذه الوسائط أسبوعان.",
+                "notes": "انتبه إلى الفروق بين أنواع الوسائط."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Nach vier Wochen.“ ist falsch. Im Text steht „nach zwei Wochen zurückgebracht werden“. Das bedeutet: Für diese Medien gilt eine Frist von zwei Wochen.",
+                "„Nach einem Monat.“ ist falsch. Im Text steht „nach zwei Wochen zurückgebracht werden“. Das bedeutet: Für diese Medien gilt eine Frist von zwei Wochen."
+              ],
+              "fr": [
+                "",
+                "« Après quatre semaines. » est incorrect. Le texte indique « nach zwei Wochen zurückgebracht werden » ; cela signifie : Ces médias ont une durée de deux semaines.",
+                "« Après un mois. » est incorrect. Le texte indique « nach zwei Wochen zurückgebracht werden » ; cela signifie : Ces médias ont une durée de deux semaines."
+              ],
+              "en": [
+                "",
+                "“After four weeks.” is incorrect. The passage says “nach zwei Wochen zurückgebracht werden”; this means: These items have a two-week loan period.",
+                "“After one month.” is incorrect. The passage says “nach zwei Wochen zurückgebracht werden”; this means: These items have a two-week loan period."
+              ],
+              "ar": [
+                "",
+                "الخيار «بعد أربعة أسابيع.» غير صحيح. يذكر النص «nach zwei Wochen zurückgebracht werden»، وهذا يعني: مدة هذه الوسائط أسبوعان.",
+                "الخيار «بعد شهر.» غير صحيح. يذكر النص «nach zwei Wochen zurückgebracht werden»، وهذا يعني: مدة هذه الوسائط أسبوعان."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p5q3",
+            "kind": "mc",
+            "prompt": "Was braucht man, um die Computer zu benutzen?",
+            "options": [
+              "Eine Bibliothekskarte.",
+              "Eine Reservierung für vier Wochen.",
+              "Einen Ausweis vom Rathaus."
+            ],
+            "answer": 0,
+            "why": "Für Computer ist eine Bibliothekskarte erforderlich.",
+            "evidence": "ist eine Bibliothekskarte erforderlich",
+            "notes": "Achten Sie auf die Unterschiede zwischen den Medien.",
+            "translations": {
+              "fr": {
+                "prompt": "Que faut-il pour utiliser les ordinateurs ?",
+                "options": [
+                  "Une carte de bibliothèque.",
+                  "Une réservation de quatre semaines.",
+                  "Une pièce d’identité de la mairie."
+                ],
+                "why": "Une carte de bibliothèque est nécessaire pour les ordinateurs.",
+                "notes": "Repérez les différences entre les documents."
+              },
+              "en": {
+                "prompt": "What is needed to use the computers?",
+                "options": [
+                  "A library card.",
+                  "A four-week reservation.",
+                  "An ID from the town hall."
+                ],
+                "why": "A library card is required for computer use.",
+                "notes": "Check the differences between media types."
+              },
+              "ar": {
+                "prompt": "ما المطلوب لاستخدام الحواسيب؟",
+                "options": [
+                  "بطاقة مكتبة.",
+                  "حجز لأربعة أسابيع.",
+                  "هوية من البلدية."
+                ],
+                "why": "تلزم بطاقة مكتبة لاستخدام الحواسيب.",
+                "notes": "انتبه إلى الفروق بين أنواع الوسائط."
+              }
+            },
+            "rationales": {
+              "de": [
+                "",
+                "„Eine Reservierung für vier Wochen.“ ist falsch. Im Text steht „ist eine Bibliothekskarte erforderlich“. Das bedeutet: Für Computer ist eine Bibliothekskarte erforderlich.",
+                "„Einen Ausweis vom Rathaus.“ ist falsch. Im Text steht „ist eine Bibliothekskarte erforderlich“. Das bedeutet: Für Computer ist eine Bibliothekskarte erforderlich."
+              ],
+              "fr": [
+                "",
+                "« Une réservation de quatre semaines. » est incorrect. Le texte indique « ist eine Bibliothekskarte erforderlich » ; cela signifie : Une carte de bibliothèque est nécessaire pour les ordinateurs.",
+                "« Une pièce d’identité de la mairie. » est incorrect. Le texte indique « ist eine Bibliothekskarte erforderlich » ; cela signifie : Une carte de bibliothèque est nécessaire pour les ordinateurs."
+              ],
+              "en": [
+                "",
+                "“A four-week reservation.” is incorrect. The passage says “ist eine Bibliothekskarte erforderlich”; this means: A library card is required for computer use.",
+                "“An ID from the town hall.” is incorrect. The passage says “ist eine Bibliothekskarte erforderlich”; this means: A library card is required for computer use."
+              ],
+              "ar": [
+                "",
+                "الخيار «حجز لأربعة أسابيع.» غير صحيح. يذكر النص «ist eine Bibliothekskarte erforderlich»، وهذا يعني: تلزم بطاقة مكتبة لاستخدام الحواسيب.",
+                "الخيار «هوية من البلدية.» غير صحيح. يذكر النص «ist eine Bibliothekskarte erforderlich»، وهذا يعني: تلزم بطاقة مكتبة لاستخدام الحواسيب."
+              ]
+            }
+          },
+          {
+            "id": "osd07-p5q4",
+            "kind": "mc",
+            "prompt": "Was gilt für Kinder unter acht Jahren im Lesesaal?",
+            "options": [
+              "Sie dürfen nur am Samstag hinein.",
+              "Sie brauchen keine Bibliothekskarte.",
+              "Sie müssen begleitet werden."
+            ],
+            "answer": 2,
+            "why": "Unter Achtjährige benötigen im Lesesaal eine erwachsene Begleitung.",
+            "evidence": "müssen dort von einer erwachsenen Person begleitet werden",
+            "notes": "Achten Sie auf die Unterschiede zwischen den Medien.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle règle s’applique aux enfants de moins de huit ans ?",
+                "options": [
+                  "Ils ne peuvent entrer que le samedi.",
+                  "Ils n’ont pas besoin de carte de bibliothèque.",
+                  "Ils doivent être accompagnés."
+                ],
+                "why": "Les moins de huit ans doivent être accompagnés dans la salle de lecture.",
+                "notes": "Repérez les différences entre les documents."
+              },
+              "en": {
+                "prompt": "What rule applies to children under eight in the reading room?",
+                "options": [
+                  "They may enter only on Saturdays.",
+                  "They do not need a library card.",
+                  "They must be accompanied."
+                ],
+                "why": "Children under eight need an adult in the reading room.",
+                "notes": "Check the differences between media types."
+              },
+              "ar": {
+                "prompt": "ما القاعدة للأطفال دون الثامنة في قاعة القراءة؟",
+                "options": [
+                  "يمكنهم الدخول السبت فقط.",
+                  "لا يحتاجون إلى بطاقة مكتبة.",
+                  "يجب أن يرافقهم بالغ."
+                ],
+                "why": "يحتاج الأطفال دون الثامنة إلى مرافقة بالغ.",
+                "notes": "انتبه إلى الفروق بين أنواع الوسائط."
+              }
+            },
+            "rationales": {
+              "de": [
+                "„Sie dürfen nur am Samstag hinein.“ ist falsch. Im Text steht „müssen dort von einer erwachsenen Person begleitet werden“. Das bedeutet: Unter Achtjährige benötigen im Lesesaal eine erwachsene Begleitung.",
+                "„Sie brauchen keine Bibliothekskarte.“ ist falsch. Im Text steht „müssen dort von einer erwachsenen Person begleitet werden“. Das bedeutet: Unter Achtjährige benötigen im Lesesaal eine erwachsene Begleitung.",
+                ""
+              ],
+              "fr": [
+                "« Ils ne peuvent entrer que le samedi. » est incorrect. Le texte indique « müssen dort von einer erwachsenen Person begleitet werden » ; cela signifie : Les moins de huit ans doivent être accompagnés dans la salle de lecture.",
+                "« Ils n’ont pas besoin de carte de bibliothèque. » est incorrect. Le texte indique « müssen dort von einer erwachsenen Person begleitet werden » ; cela signifie : Les moins de huit ans doivent être accompagnés dans la salle de lecture.",
+                ""
+              ],
+              "en": [
+                "“They may enter only on Saturdays.” is incorrect. The passage says “müssen dort von einer erwachsenen Person begleitet werden”; this means: Children under eight need an adult in the reading room.",
+                "“They do not need a library card.” is incorrect. The passage says “müssen dort von einer erwachsenen Person begleitet werden”; this means: Children under eight need an adult in the reading room.",
+                ""
+              ],
+              "ar": [
+                "الخيار «يمكنهم الدخول السبت فقط.» غير صحيح. يذكر النص «müssen dort von einer erwachsenen Person begleitet werden»، وهذا يعني: يحتاج الأطفال دون الثامنة إلى مرافقة بالغ.",
+                "الخيار «لا يحتاجون إلى بطاقة مكتبة.» غير صحيح. يذكر النص «müssen dort von einer erwachsenen Person begleitet werden»، وهذا يعني: يحتاج الأطفال دون الثامنة إلى مرافقة بالغ.",
+                ""
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

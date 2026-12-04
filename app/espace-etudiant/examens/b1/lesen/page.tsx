@@ -209,8 +209,8 @@ export default function LesenB1Page() {
         {!hasFullAccess && profileLoaded && (
           <div className="lesen-free-info">
             <Lock size={16} />
-            Les 5 premiers exercices de chaque partie sont gratuits.
-            Les suivants sont réservés aux membres PRO. Cliquez sur un
+            Les exercices indiqués Public sont accessibles gratuitement.
+            Ceux marqués PRO sont réservés aux membres PRO. Cliquez sur un
             cadenas pour découvrir les abonnements.
           </div>
         )}

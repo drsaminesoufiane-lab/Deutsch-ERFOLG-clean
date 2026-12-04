@@ -7,7 +7,8 @@ import type {Sprach2Content} from '@/app/espace-etudiant/examens/_shared/SprachT
 export const groups=['lesen-1','lesen-2','lesen-3','sprachbausteine-1','sprachbausteine-2'] as const
 export type Group=typeof groups[number]
 export type Content=Lesen1Content|Lesen2Content|Lesen3Content|Sprach1Content|Sprach2Content
-export type Entry={group:Group;number:number;title:string;unlocked:boolean}
+export type AccessTier='public'|'pro'
+export type Entry={group:Group;number:number;title:string;unlocked:boolean;access_tier?:AccessTier}
 export type AdminEntry=Entry&{published:boolean;revision:number;content?:unknown}
 export const groupLabels:Record<Group,string>={'lesen-1':'Lesen · Teil 1','lesen-2':'Lesen · Teil 2','lesen-3':'Lesen · Teil 3','sprachbausteine-1':'Sprachbausteine · Teil 1','sprachbausteine-2':'Sprachbausteine · Teil 2'}
 export function examHref(group:Group,number:number){const [module,part]=group.split('-');return `/espace-etudiant/examens/b1/${module}/teil-${part}/exercice-${number}`}

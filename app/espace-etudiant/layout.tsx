@@ -473,7 +473,7 @@ export default function StudentLayout({
           <BirthdayCelebration showWelcome={false} />
           <ExerciseCelebration />
           <TrialWelcome />
-          <GlobalDictionary />
+          {!pathname?.includes('/examens/session/simulation/') && <GlobalDictionary />}
           {children}</div>
           <FloatingPageTools showOffer={/* DE_ADMIN_LEARNING_V1 */ !isProPage && !isAdmin} />
         </SubscriptionContext.Provider>

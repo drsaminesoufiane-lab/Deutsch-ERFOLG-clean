@@ -1,3 +1,2 @@
-import type { ReactNode } from 'react'
-import ExamConstructionBanner from '@/components/student/ExamConstructionBanner'
-export default function ExamsLayout({children}:{children:ReactNode}){return <><ExamConstructionBanner />{children}</>}
+import type {ReactNode} from 'react'
+export default function ExamsLayout({children}:{children:ReactNode}) { return children }

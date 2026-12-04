@@ -1,5 +1,6 @@
 'use client'
 
+import ExamHistory from '@/components/exams/History'
 import { useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
@@ -112,7 +113,7 @@ export default function ResultsClient({catalog}:{catalog:Chapter[]}) {
         {filtered.length>limit&&<button className="de-r-more" onClick={()=>setLimit(n=>n+10)}>{t.more}</button>}
       </section>
       </>}
-      <section className="de-r-exam"><Construction size={28}/><div><h2>{t.exam}</h2><strong>{t.building}</strong><p>{t.examHint}</p></div><Link href={root+'/examens'}>{t.exams}{arrow}</Link></section>
+      <ExamHistory />
       <footer>© 2026 Deutsch Erfolg</footer>
     </div>
   </main>

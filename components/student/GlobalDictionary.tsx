@@ -65,7 +65,7 @@ function say(s:string){speakFadwa(s,{rate:.85})}
 export default function GlobalDictionary(){
  const {language}=useLanguage() as {language?:DictLanguage}; const lang:DictLanguage=language&&language in labels?language:'de';const t=labels[lang];const d=detailLabels[lang]
  const path=usePathname()||''
- const paused=/\/espace-etudiant\/(examens(?:\/|$)|speaking-training\/session(?:\/|$)|apprentissage\/grundlagen\/coach(?:\/|$))/.test(path)
+ const paused=!path.startsWith('/espace-etudiant/examens/session/training/') && /\/espace-etudiant\/(examens(?:\/|$)|speaking-training\/session(?:\/|$)|apprentissage\/grundlagen\/coach(?:\/|$))/.test(path)
  const [toolsOpen,setToolsOpen]=useState(false)
  useEffect(()=>{setToolsOpen(false)},[path])
  useEffect(()=>{if(!toolsOpen)return;const outside=(e:PointerEvent)=>{if(e.target instanceof Element&&!e.target.closest('.de48-tools'))setToolsOpen(false)};const key=(e:KeyboardEvent)=>{if(e.key==='Escape')setToolsOpen(false)};document.addEventListener('pointerdown',outside);document.addEventListener('keydown',key);return()=>{document.removeEventListener('pointerdown',outside);document.removeEventListener('keydown',key)}},[toolsOpen])
