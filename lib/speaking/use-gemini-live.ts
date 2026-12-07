@@ -21,6 +21,7 @@ type StartOptions = {
   voiceGender: 'male' | 'female'
   mode: SpeakingMode
   expectedCost: number
+  examContext?:{attempt:string;question:string}
 }
 
 // Runs in an AudioWorklet: converts mic samples to 16-bit PCM chunks (2048 samples).
@@ -196,7 +197,7 @@ export function useGeminiLive() {
   )
 
   const start = useCallback(
-    async ({ level, topic, voiceGender,mode,expectedCost }: StartOptions): Promise<boolean> => {
+    async ({ level, topic, voiceGender,mode,expectedCost,examContext }: StartOptions): Promise<boolean> => {
       // DE_SPEAKING_START_V54 — keep the user gesture for Safari, request token after mic readiness.
       if(startingRef.current||sessionRef.current)return false
       cleanup()
@@ -233,7 +234,7 @@ export function useGeminiLive() {
         const {data}=await supabase.auth.getSession();check()
         if(!data.session?.access_token)throw new Error(stage)
         stage='TOKEN_REQUEST'
-        const response=await fetch('/api/speaking/token',{method:'POST',headers:{'Content-Type':'application/json',Authorization:`Bearer ${data.session.access_token}`},body:JSON.stringify({level,topic,voiceGender,mode,expectedCost}),signal:AbortSignal.timeout(25000),cache:'no-store'})
+        const response=await fetch('/api/speaking/token',{method:'POST',headers:{'Content-Type':'application/json',Authorization:`Bearer ${data.session.access_token}`},body:JSON.stringify({level,topic,voiceGender,mode,expectedCost,...examContext}),signal:AbortSignal.timeout(25000),cache:'no-store'})
         check()
         const payload=await response.json().catch(()=>null);check()
         if(!response.ok){

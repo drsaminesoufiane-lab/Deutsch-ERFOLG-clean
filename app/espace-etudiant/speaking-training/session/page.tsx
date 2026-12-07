@@ -178,12 +178,13 @@ export default function SpeakingSessionPage() {
   const [level, setLevel] = useState('')
   const [topic, setTopic] = useState('')
   const [mode,setMode]=useState<SpeakingMode>('discussion')
+  const [examContext,setExamContext]=useState<{attempt:string;question:string}|undefined>()
   const [finalTranscript,setFinalTranscript]=useState<TranscriptLine[]|null>(null)
   const [loaded, setLoaded] = useState(false)
   const [isRunning, setIsRunning] = useState(false)
   const [secondsLeft, setSecondsLeft] = useState(600)
   const [voiceGender, setVoiceGender] = useState<'male' | 'female'>('male')
-  const partnerName = voiceGender === 'female' ? 'Frau Fadwa' : 'Herr Müller'
+  const partnerName = voiceGender === 'female' ? 'Frau Zvenia' : 'Herr Müller'
   const finalReminder = useRef(false)
   const live = useGeminiLive()
   const transcriptRef = useRef<HTMLDivElement>(null)
@@ -211,6 +212,7 @@ export default function SpeakingSessionPage() {
     const selectedLevel = params.get('level') || ''
     const selectedTopic = params.get('topic') || ''
     const selectedMode=params.get('mode')||'discussion'
+    const attempt=params.get('attempt'),question=params.get('question')
 
     if (
       (isValidLevel(selectedLevel)) &&
@@ -220,6 +222,7 @@ export default function SpeakingSessionPage() {
       setTopic(selectedTopic)
       setMode(selectedMode)
     }
+    if(attempt&&question&&/^[0-9a-f-]{36}$/i.test(attempt)&&/^[a-z0-9][a-z0-9_-]{0,100}$/i.test(question))setExamContext({attempt,question})
 
     setLoaded(true)
   }, [])
@@ -256,6 +259,7 @@ export default function SpeakingSessionPage() {
       voiceGender,
       mode,
       expectedCost:wallet.tier==='admin'?0:wallet.cost,
+      examContext,
     })
     if (ok) setIsRunning(true)
     void refresh()
@@ -344,7 +348,7 @@ export default function SpeakingSessionPage() {
                 <summary className="cursor-pointer text-sm font-semibold text-[#172B4D]"><ListChecks size={17} className="me-2 inline text-[#927744]"/>{studio.steps}</summary>
                 <ol lang="de" dir="ltr" className="mt-3 space-y-2.5">{speakingSteps(level as Level,mode).map((step,index)=><li key={step} className="flex items-start gap-2 text-xs leading-relaxed text-[#35445B]"><span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#F1EADB] text-[11px] font-bold text-[#806337]">{index+1}</span><span className="pt-1">{step}</span></li>)}</ol>
               </details>
-              {!isRunning&&!isFinished&&!connecting&&<div className="mt-4"><p className="mb-2 text-xs font-semibold text-[#806337]">{studio.voice}</p><div className="grid grid-cols-2 gap-2 lg:grid-cols-1 xl:grid-cols-2">{(['male','female'] as const).map(gender=><button key={gender} type="button" aria-pressed={voiceGender===gender} onClick={()=>setVoiceGender(gender)} className={`rounded-lg border px-2.5 py-2.5 text-xs font-semibold ${voiceGender===gender?'border-[#172B4D] bg-[#172B4D] text-white':'border-[#E1DCD0] bg-white text-[#35445B]'}`}>{gender==='male'?'Herr Müller':'Frau Fadwa'}</button>)}</div></div>}
+              {!isRunning&&!isFinished&&!connecting&&<div className="mt-4"><p className="mb-2 text-xs font-semibold text-[#806337]">{studio.voice}</p><div className="grid grid-cols-2 gap-2 lg:grid-cols-1 xl:grid-cols-2">{(['male','female'] as const).map(gender=><button key={gender} type="button" aria-pressed={voiceGender===gender} onClick={()=>setVoiceGender(gender)} className={`rounded-lg border px-2.5 py-2.5 text-xs font-semibold ${voiceGender===gender?'border-[#172B4D] bg-[#172B4D] text-white':'border-[#E1DCD0] bg-white text-[#35445B]'}`}>{gender==='male'?'Herr Müller':'Frau Zvenia'}</button>)}</div></div>}
               <p className="mt-4 text-xs leading-relaxed text-[#596577]">{t.germanOnly}</p>
             </aside>
             <div className="flex min-w-0 flex-col p-3 sm:p-5">
@@ -382,7 +386,7 @@ export default function SpeakingSessionPage() {
             </div>
           </footer>
         </section>
-        {isFinished&&finalTranscript!==null&&<SpeakingEvaluation level={level as Level} mode={mode} topic={topic} language={language} transcript={finalTranscript} rewardEvidence={live.getRewardEvidence()}/>}
+        {isFinished&&finalTranscript!==null&&<SpeakingEvaluation level={level as Level} mode={mode} topic={topic} language={language} transcript={finalTranscript} rewardEvidence={live.getRewardEvidence()} examContext={examContext}/>}
         <p className="mt-3 text-center text-[11px] text-[#596577]">{t.notice}</p>
       </div>
     </main>
