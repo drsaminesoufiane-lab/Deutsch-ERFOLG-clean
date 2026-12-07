@@ -13,7 +13,7 @@ import './campus-theme-v60.css'
 import CampusStudentInvitations from '@/components/student/CampusStudentInvitations'
 import TrialWelcome from '@/components/student/TrialWelcome'
 
-import ExerciseCelebration from '@/components/student/ExerciseCelebration'
+import AdlerReactionEngine from '@/components/student/adler/AdlerReactionEngine'
 
 import StudentGlobalHeader from '@/components/student/StudentGlobalHeader'
 
@@ -471,11 +471,11 @@ export default function StudentLayout({
           {pathname === '/espace-etudiant' && <><CampusStudentInvitations /></>}
           {/* DE_BIRTHDAY_V12 */}
           <BirthdayCelebration showWelcome={false} />
-          <ExerciseCelebration />
+          <AdlerReactionEngine />
           <TrialWelcome />
           {!pathname?.includes('/examens/session/simulation/') && <GlobalDictionary />}
           {children}</div>
-          <FloatingPageTools showOffer={/* DE_ADMIN_LEARNING_V1 */ !isProPage && !isAdmin} />
+          <FloatingPageTools showOffer={/* DE_ADMIN_LEARNING_V1 */ !isProPage && !isAdmin} showLanguage={false} />
         </SubscriptionContext.Provider>
       
 </ArenaProvider></RewardsProvider>

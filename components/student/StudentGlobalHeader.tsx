@@ -2,6 +2,7 @@
 
 import {ProfileAvatarV73} from '@/components/student/rewards-v73/RewardsProvider'
 import StudentNotificationsV16 from '@/components/student/StudentNotificationsV16'
+import LanguageSwitcher from '@/components/student/LanguageSwitcher'
 import SectionBrand from '@/components/SectionBrand'
 
 
@@ -91,16 +92,18 @@ export default function StudentGlobalHeader() {
         .de-shared-student-header .de-shared-brand { display:block; color:var(--de-school-c-806337,#806337); font-size:9px; font-weight:700; letter-spacing:1.6px; line-height:1.4; }
         .de-shared-student-header .de-shared-title h2 { margin:3px 0 0; color:var(--de-school-c-192b43,#192b43); font-size:17px; font-weight:650; line-height:1.3; overflow-wrap:anywhere; }
         .de-shared-student-header .de-shared-profile { display:flex; align-items:center; gap:12px; min-width:0; padding:8px 14px; border:1px solid var(--de-school-c-e3ded3,#e3ded3); background:#fff; border-radius:9px; }
+        .de-shared-student-header .de18-header-actions { display:flex; align-items:center; justify-content:flex-end; gap:10px; min-width:0; }
+        .de-shared-student-header .language-switcher-menu { top:calc(100% + 8px); bottom:auto; right:0; }
         .de-shared-student-header .de-shared-info { display:flex; align-items:center; flex-wrap:wrap; gap:12px; min-width:0; }
         .de-shared-student-header .de-shared-info > strong { color:var(--de-school-c-192b43,#192b43); font-size:13px; font-weight:700; line-height:1.4; overflow-wrap:anywhere; }
         .de-shared-student-header .de-shared-meta { display:flex; align-items:center; gap:9px; padding-inline-start:12px; border-inline-start:1px solid var(--de-school-c-e3ded3,#e3ded3); font-size:12px; color:#626a75; }
         .de-shared-student-header .de-shared-meta b { padding:4px 8px; min-width:30px; text-align:center; border:1px solid var(--de-school-c-e3ded3,#e3ded3); border-radius:6px; background:var(--de-school-c-f7f5f0,#f7f5f0); color:var(--de-school-c-192b43,#192b43); font-size:12px; }
         .de-shared-student-header .de-shared-pro { display:flex; align-items:center; gap:6px; padding-inline-start:12px; border-inline-start:1px solid var(--de-school-c-e3ded3,#e3ded3); color:#936a23; font-size:12px; white-space:nowrap; }
         @media(max-width:1000px) { .de-shared-student-header .de-shared-info { gap:6px; } .de-shared-student-header .de-shared-meta,.de-shared-student-header .de-shared-pro { padding-inline-start:0; border:0; } }
-        @media(max-width:700px) { .student-global-layout .de-shared-student-header { position:relative; padding:14px 16px; gap:10px; flex-wrap:wrap; } .de-shared-student-header .de-shared-title { padding-inline-start:44px; } .de-shared-student-header .de-shared-profile { max-width:100%; padding:7px 10px; } .de-shared-student-header .de-shared-title h2 { font-size:16px; } }
+        @media(max-width:700px) { .student-global-layout .de-shared-student-header { position:relative; padding:14px 16px; gap:10px; flex-wrap:wrap; } .de-shared-student-header .de-shared-title { padding-inline-start:44px; } .de-shared-student-header .de18-header-actions { margin-inline-start:auto; gap:6px; } .de-shared-student-header .de-shared-profile { max-width:100%; padding:7px 10px; } .de-shared-student-header .de-shared-title h2 { font-size:16px; } }
       `}</style>
     
-<div className="de18-header-actions">{profile && <div className="de-shared-profile"><ProfileAvatarV73 name={String(profile.name ?? "")} level={String(profile.level ?? "")} pro={Boolean((profile.paid || campusSubscription==='paid'))}/></div>}<StudentNotificationsV16 /></div>
+<div className="de18-header-actions"><LanguageSwitcher /><div className="de-shared-profile"><ProfileAvatarV73 name={String(profile?.name ?? "")} level={String(profile?.level ?? "")} pro={Boolean((profile?.paid || campusSubscription==='paid'))}/></div><StudentNotificationsV16 /></div>
 </header>
   )
 }

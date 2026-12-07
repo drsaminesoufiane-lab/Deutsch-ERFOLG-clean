@@ -8,6 +8,7 @@ import Link from 'next/link'
 import { GraduationCap, ArrowLeft, User, Mail, Globe, BookOpen, Save, CheckCircle } from 'lucide-react'
 import { supabase } from '@/lib/supabase'
 import { BirthdaySettings } from '@/components/student/birthday/Birthday' // DE_BIRTHDAY_V1
+import FestivePreferences from '@/components/festive/FestivePreferences'
 import { useLanguage, isLanguage, type Language } from '@/contexts/LanguageContext'
 
 export default function ParametresPage() {
@@ -120,10 +121,12 @@ export default function ParametresPage() {
             <h2>Préférences pédagogiques</h2>
           </div>
 
-          <label>Mon niveau TELC</label>
+          <label>Mon niveau d’allemand</label>
           <select value={niveau} onChange={e => setNiveau(e.target.value)}>
-            <option value="B1">TELC B1</option>
-            <option value="B2">TELC B2</option>
+            <option value="A1">A1</option>
+            <option value="A2">A2</option>
+            <option value="B1">B1</option>
+            <option value="B2">B2</option>
           </select>
 
           <label>Langue de l'interface</label>
@@ -148,6 +151,7 @@ export default function ParametresPage() {
             {enregistrement ? 'Enregistrement...' : 'Enregistrer les modifications'}
           </button>
         </form>
+        <FestivePreferences />
         <BirthdaySettings />
       </section>
 

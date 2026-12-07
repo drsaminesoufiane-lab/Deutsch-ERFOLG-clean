@@ -3,6 +3,7 @@ import {useEffect,useRef,useState,type CSSProperties} from 'react'
 import Link from 'next/link'
 import {useRouter} from 'next/navigation'
 import {useLanguage} from '@/contexts/LanguageContext'
+import {triggerAdlerReaction} from '@/lib/adler/reactions'
 import {base,exam,sessionPath,useWords,type Attempt} from './data'
 import FadwaReview from './FadwaReview'
 import {BookOpen,Check,ChevronLeft,ChevronRight,Languages,Maximize2,Minimize2,Timer, X} from 'lucide-react'
@@ -22,7 +23,8 @@ export default function Reader({id,routeMode}:{id:string;routeMode:string}){
  async function tick(){const n=Math.max(0,Math.ceil((until-performance.now())/1000));time(n);if(n===0&&!gate.current){gate.current=true;try{const data=await exam<Attempt>('read',{attempt:id});if(live)set(data)}catch{if(live)fail('load')}finally{gate.current=false}}}
  void tick();const timer=setInterval(tick,1000);return()=>{live=false;clearInterval(timer)}},[a,id])
  useEffect(()=>{const update=()=>setFullscreen(!!document.fullscreenElement);document.addEventListener('fullscreenchange',update);return()=>document.removeEventListener('fullscreenchange',update)},[])
- async function submit(action:string,args:Record<string,unknown>={}){if(gate.current)return;gate.current=true;wait(true);fail('');try{set(await exam<Attempt>(action,{attempt:id,...args}))}catch(e){fail(e instanceof Error&&e.message.includes('option_used')?'used':'load')}finally{gate.current=false;wait(false)}}
+ const adlerStreak=useRef(0),adlerMisses=useRef(0)
+ async function submit(action:string,args:Record<string,unknown>={}){if(gate.current)return;gate.current=true;wait(true);fail('');try{const result=await exam<Attempt>(action,{attempt:id,...args});set(result);if(action==='answer'&&a?.mode==='practice'&&q.answer!==undefined){const ok=args.choice===q.answer;if(ok){adlerMisses.current=0;adlerStreak.current++;triggerAdlerReaction(adlerStreak.current>=3?'streak':'correct')}else{adlerStreak.current=0;adlerMisses.current++;triggerAdlerReaction(adlerMisses.current>=3?'help':'incorrect')}}}catch(e){fail(e instanceof Error&&e.message.includes('option_used')?'used':'load')}finally{gate.current=false;wait(false)}}
  const message=error==='used'?t('Cette annonce est déjà utilisée.','Diese Anzeige ist bereits vergeben.','This option is already used.','استُخدم هذا الخيار.'):t('Connexion indisponible. Réessayez.','Verbindung fehlgeschlagen. Erneut versuchen.','Connection unavailable. Please retry.','تعذر الاتصال. حاول مجددًا.')
  if(!a)return <main className={s.shell}>{error?<button onClick={()=>reload(retry+1)}>{message}</button>:'…'}</main>
  const p=a.parts[pi],q=p.questions[qi],picked=a.answers[q.id],translated=q.translations?.[language],pt=p.translations?.[language]

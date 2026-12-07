@@ -14,5 +14,5 @@ export default function FadwaReview({attempt}:{attempt:Attempt}){
  if(!response.ok)throw Error()
  const data=await response.json();set(data.text)
  }catch{set(t('Le bilan par partie est disponible ci-dessus.','Die Auswertung steht oben.','See the section breakdown above.','راجع تحليل الأجزاء أعلاه.'))}finally{wait(false)}}
- return <div><button disabled={busy} onClick={analyse}>{busy?'…':t('Analyser avec Pr. Fadwa','Mit Pr. Fadwa auswerten','Analyse with Pr. Fadwa','حلّل مع الأستاذة فدوى')}</button>{text&&<p>{text}</p>}</div>
+ return <div><button disabled={busy} onClick={analyse}>{busy?'…':t('Analyser avec ADLER AI','Mit ADLER AI auswerten','Analyse with ADLER AI','حلّل مع الأستاذة فدوى')}</button>{text&&<p>{text}</p>}</div>
 }

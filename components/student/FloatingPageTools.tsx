@@ -2,7 +2,7 @@
 
 import { usePathname } from 'next/navigation'
 
-import { createContext, useContext } from 'react'
+import { createContext, useContext, useEffect } from 'react'
 import Link from 'next/link'
 import { ArrowUp, Crown, ArrowUpRight } from 'lucide-react'
 import { useLanguage } from '@/contexts/LanguageContext'
@@ -25,9 +25,75 @@ export function ProNameBadge() {
   return <span className="de-pro-name-badge"><Crown size={15} aria-hidden="true" />{labels[language].pro}</span>
 }
 
-export default function FloatingPageTools({ showOffer = false, routeLanguage }: { showOffer?: boolean; routeLanguage?: 'de' | 'fr' | 'en' | 'ar' }) {
+export default function FloatingPageTools({ showOffer = false, routeLanguage, showLanguage = true }: { showOffer?: boolean; routeLanguage?: 'de' | 'fr' | 'en' | 'ar'; showLanguage?: boolean }) {
   const { language: preferredLanguage } = useLanguage()
   const language = routeLanguage ?? preferredLanguage
+
+  // Keep the chapter shortcut attached to the moving edge of the mobile
+  // navigation drawer. When the drawer is closed its exposed edge is at 0;
+  // when it opens, the shortcut follows its measured edge.
+  useEffect(() => {
+    const sidebar = document.querySelector<HTMLElement>('.student-sidebar')
+    if (!sidebar) return
+    const root = document.documentElement
+    const syncEdge = () => {
+      const rect = sidebar.getBoundingClientRect()
+      const rtl = getComputedStyle(sidebar).direction === 'rtl'
+      const edge = rtl ? window.innerWidth - rect.left : rect.right
+      root.style.setProperty('--de-floating-sidebar-edge', `${Math.max(0, Math.round(edge))}px`)
+      const mobile = window.matchMedia('(max-width: 700px)').matches
+      const back = document.querySelector<HTMLElement>('.de-floating-back')
+      const label = back?.querySelector<HTMLElement>('.de-floating-back-label')
+      const top = document.querySelector<HTMLElement>('.de-scroll-top')
+      const help = document.querySelector<HTMLElement>('.de51-help-launch')
+      if (mobile && back) {
+        back.style.setProperty('width', '44px', 'important')
+        back.style.setProperty('height', '154px', 'important')
+        back.style.setProperty('min-height', '154px', 'important')
+        back.style.setProperty('max-height', 'none', 'important')
+        back.style.setProperty('display', 'flex', 'important')
+        back.style.setProperty('flex-direction', 'column', 'important')
+        back.style.setProperty('gap', '9px', 'important')
+        back.style.setProperty('padding', '12px 5px', 'important')
+        back.style.setProperty('background', 'rgba(255,253,248,.94)', 'important')
+        back.style.setProperty('border-radius', rtl ? '12px 0 0 12px' : '0 12px 12px 0', 'important')
+        back.style.setProperty('border-inline-start', '0', 'important')
+        back.style.setProperty('border-inline-end', '1px solid #b49760', 'important')
+        back.style.setProperty('left', rtl ? 'auto' : `${Math.max(0, Math.round(edge))}px`, 'important')
+        back.style.setProperty('right', rtl ? `${Math.max(0, Math.round(edge))}px` : 'auto', 'important')
+        if (label) {
+          label.style.setProperty('display', 'block', 'important')
+          label.style.setProperty('position', 'static', 'important')
+          label.style.setProperty('writing-mode', 'vertical-rl', 'important')
+          label.style.setProperty('text-orientation', 'sideways', 'important')
+          label.style.setProperty('transform', 'none', 'important')
+          label.style.setProperty('font-size', '11px', 'important')
+          label.style.setProperty('white-space', 'nowrap', 'important')
+        }
+      }
+      if (mobile) top?.style.setProperty('transform', 'translateY(-64px)', 'important')
+      else top?.style.removeProperty('transform')
+      if (mobile) help?.style.setProperty('display', 'none', 'important')
+      if (!mobile && back) {
+        ;['width','height','min-height','max-height','display','flex-direction','gap','padding','background','border-radius','border-inline-start','border-inline-end','left','right'].forEach(name => back.style.removeProperty(name))
+        if (label) ['display','position','writing-mode','text-orientation','transform','font-size','white-space'].forEach(name => label.style.removeProperty(name))
+      }
+    }
+    syncEdge()
+    const resize = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(syncEdge)
+    resize?.observe(sidebar)
+    const mutation = new MutationObserver(syncEdge)
+    mutation.observe(sidebar, { attributes: true, attributeFilter: ['class', 'style'] })
+    sidebar.addEventListener('transitionend', syncEdge)
+    window.addEventListener('resize', syncEdge)
+    return () => {
+      resize?.disconnect()
+      mutation.disconnect()
+      sidebar.removeEventListener('transitionend', syncEdge)
+      window.removeEventListener('resize', syncEdge)
+      root.style.removeProperty('--de-floating-sidebar-edge')
+    }
+  }, [])
 
   // DE_FLOATING_CHAPTER_BACK_RTL_V1
   const deFloatingPath = usePathname()
@@ -61,7 +127,7 @@ export default function FloatingPageTools({ showOffer = false, routeLanguage }: 
           onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' })}>
           <ArrowUp size={20} aria-hidden="true" />
         </button>
-        <LanguageSwitcher routeLanguage={routeLanguage} />
+        {showLanguage && <LanguageSwitcher routeLanguage={routeLanguage} />}
       </div>
     </div>
   )

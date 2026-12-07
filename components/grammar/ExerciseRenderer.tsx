@@ -2,6 +2,7 @@
 
 import {speakFadwa} from '@/lib/fadwa/voice'
 import { celebratePerfectScore } from '@/components/student/ExerciseCelebration'
+import { triggerAdlerReaction } from '@/lib/adler/reactions'
 
 import { useMemo, useState } from 'react'
 import { ArrowDown, ArrowUp, CheckCircle2, CircleAlert, Loader2, RotateCcw } from 'lucide-react'
@@ -417,7 +418,7 @@ export default function ExerciseRenderer({
       const data = await response.json()
       if (!response.ok) throw new Error(data.error || labels.error)
       setResult(data as SubmitResult)
-      if(typeof data?.attempt?.score==='number'&&Number.isFinite(data.attempt.score)){const fadwaScore=Math.max(0,Math.min(100,data.attempt.score));speakFadwa(`${fadwaScore===100?'Ausgezeichnet!':'Gut, du hast die Übung beendet.'} Dein Ergebnis: ${fadwaScore} von 100 Punkten.`,{kind:fadwaScore===100?'correct':'result',rate:.8})}
+      if(typeof data?.attempt?.score==='number'&&Number.isFinite(data.attempt.score)){const adlerScore=Math.max(0,Math.min(100,data.attempt.score));speakFadwa(`${adlerScore===100?'Ausgezeichnet!':'Gut, du hast die Übung beendet.'} Dein Ergebnis: ${adlerScore} von 100 Punkten.`,{kind:adlerScore===100?'correct':'result',rate:.8});if(adlerScore===100)triggerAdlerReaction('perfect');else triggerAdlerReaction(adlerScore>=70?'streak':'help')}
       // DE_PERFECT_GRAMMAR_V1
       const perfectAttempt = (data as SubmitResult).attempt
       if (Number(perfectAttempt.score) === 100 && perfectAttempt.manual_questions === 0) {
