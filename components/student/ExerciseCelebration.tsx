@@ -1,9 +1,8 @@
-import { triggerAdlerReaction } from '@/lib/adler/reactions'
+import { triggerAdlerScore } from '@/lib/adler/reactions'
 
-// Compatibility adapter: existing score call sites now feed the lightweight ADLER Reaction Engine.
+// Legacy call sites report completed scores to the central ADLER result window.
 export function celebratePerfectScore(correct: number, total: number) {
-  if (typeof window === 'undefined' || !Number.isFinite(total) || total <= 0 || correct !== total) return
-  triggerAdlerReaction('perfect')
+  triggerAdlerScore(correct, total)
 }
 
 export default function ExerciseCelebration() { return null }

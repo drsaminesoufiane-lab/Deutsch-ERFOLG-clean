@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js'
 import { NextResponse } from 'next/server'
 
-// V41: private development voice pilot. No production inference.
+// ADLER result voice: authenticated student playback, bounded by the existing free Gemini quota.
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
 const model = 'gemini-3.8-flash-lite-tts'
@@ -21,11 +21,10 @@ function safeFailure(stage:string,error:unknown){
  return timeout?'timeout':'network'
 }
 export async function POST(req:Request){
- if(process.env.NODE_ENV !== 'development') return reply('pilot_disabled',403)
  const url=process.env.NEXT_PUBLIC_SUPABASE_URL
  const anon=process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
  const service=process.env.SUPABASE_SERVICE_ROLE_KEY
- const key=process.env.FADWA_API_KEY?.trim()
+ const key=(process.env.FADWA_API_KEY||process.env.GEMINI_API_KEY||process.env.GOOGLE_API_KEY||process.env.GOOGLE_GENERATIVE_AI_API_KEY)?.trim()
  if(!key?.trim()) return reply('missing_key',503)
  if(!url||!anon||!service) return reply('missing_supabase',503)
  const bearer=req.headers.get('authorization')?.match(/^Bearer (\S+)$/i)?.[1]
@@ -44,7 +43,7 @@ export async function POST(req:Request){
   const server=createClient(url,service,{auth:{persistSession:false,autoRefreshToken:false}})
   const {data:profile,error:profileError}=await server.from('profiles').select('role').eq('id',user.id).maybeSingle()
   if(profileError){console.warn('[Fadwa V41] supabase_profile',/^[A-Z0-9]{5}$/.test(profileError.code||'')?profileError.code:'error');return reply('supabase_profile_error',503)}
-  if(profile?.role!=='admin') return reply('admin_only',403)
+  if(profile?.role!=='admin'&&profile?.role!=='student') return reply('student_only',403)
   const raw=await req.text()
   if(raw.length>6000)return reply('too_long',413)
   let body:unknown;try{body=JSON.parse(raw)}catch{return reply('invalid',400)}
@@ -54,7 +53,8 @@ export async function POST(req:Request){
   if(/[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\+?\d[\d ().-]{7,}\d)|(?:AIza[\w-]{30,})/i.test(text))return reply('personal_data',400)
   const now=Date.now(),day=new Date(now).toISOString().slice(0,10)
   if(day!==windowDay){windowDay=day;dailyCalls=0}
-  if(inFlight||now-lastCall<3000||dailyCalls>=20)return reply('voice_limit',429)
+  // Keep local traffic below the owner's free quota (3 RPM / 10 RPD). Google enforces the project-wide quota.
+  if(inFlight||now-lastCall<20000||dailyCalls>=10)return reply('voice_limit',429)
   inFlight=true;lastCall=now;dailyCalls++
   try{
    stage='voice_fetch'

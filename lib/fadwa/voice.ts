@@ -25,7 +25,7 @@ export function playFadwaRecording(audio:HTMLAudioElement,text:string,fail?:()=>
  if(muted){finish();return}recording=audio;audio.onplaying=()=>{if(token===generation)show(true)};audio.onended=()=>finish();audio.onerror=()=>finish(true);timer=setTimeout(()=>{if(token===generation){try{audio.pause()}catch{}finish(true)}},60000);try{void audio.play().catch(()=>finish(true))}catch{finish(true)}
 }
 
-// DE_FADWA_V41 — voice of the local Gemini pilot; no silent browser TTS fallback.
+// Shared Gemini TTS playback helper for connected learning and ADLER result audio.
 let aiRequest:AbortController|null=null;let aiUrl:string|null=null;
 const aiCache=new Map<string,Blob>();
 export function clearFadwaAICache(){aiCache.clear()}
