@@ -17,7 +17,7 @@ export function useArenaEventsV848(account:string|null,lang:string){
    const {data:{session:current}}=await supabase.auth.getSession();
    if(live&&!error&&current?.user.id===id&&Array.isArray(data))setSnapshot({account:id,rows:data as EventRow[]});
   }catch{/* keep existing notifications if network unavailable */}finally{busy=false}}
-  void load();const timer=window.setInterval(load,30000);window.addEventListener('focus',load);document.addEventListener('visibilitychange',load);
+  void load();const timer=window.setInterval(load,60000);window.addEventListener('focus',load);document.addEventListener('visibilitychange',load);
   return()=>{live=false;window.clearInterval(timer);window.removeEventListener('focus',load);document.removeEventListener('visibilitychange',load)}
  },[account]);
  const labels=words[lang as keyof typeof words]||words.de;

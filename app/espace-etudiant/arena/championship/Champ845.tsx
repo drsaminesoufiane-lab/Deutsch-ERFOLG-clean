@@ -2,6 +2,7 @@
 import {useCallback,useEffect,useState} from 'react'
 import Link from 'next/link'
 import {supabase} from '@/lib/supabase'
+import {startVisiblePolling} from '@/lib/arena/visible-polling'
 import {useLanguage} from '@/contexts/LanguageContext'
 import {Trophy,CalendarDays,BookOpen,Users,ArrowLeft} from 'lucide-react'
 import './champ845.css'
@@ -18,8 +19,8 @@ export default function Champ845({adminMode=false}:{adminMode?:boolean}){
  const tw=tournamentWords[lang as keyof typeof tournamentWords]||tournamentWords.en;
  const [rows,setRows]=useState<EventRow[]>([]),[admin,setAdmin]=useState(false),[error,setError]=useState(''),[busy,setBusy]=useState(false),[loading,setLoading]=useState(true),[now,setNow]=useState(Date.now()),[offset,setOffset]=useState(0),[accepted,setAccepted]=useState<Record<string,boolean>>({});
  const [title,setTitle]=useState(''),[level,setLevel]=useState('B1'),[starts,setStarts]=useState(''),[capacity,setCapacity]=useState('16'),[rules,setRules]=useState('');
- const refresh=useCallback(async()=>{const {data,error}=await supabase.rpc('de_champ_v845',{p_action:adminMode?'admin_list':'list'});if(error){setError(error.message);setLoading(false);return;}setRows(data.events||[]);setAdmin(Boolean(data.admin));setOffset(new Date(data.server_time).getTime()-Date.now());setLoading(false)},[adminMode]);
- useEffect(()=>{void refresh();const a=setInterval(()=>void refresh(),15000);const b=setInterval(()=>setNow(Date.now()),1000);return()=>{clearInterval(a);clearInterval(b)}},[refresh]);
+ const refresh=useCallback(async():Promise<boolean>=>{const {data,error}=await supabase.rpc('de_champ_v845',{p_action:adminMode?'admin_list':'list'});if(error){setError(error.message);setLoading(false);return false;}setRows(data.events||[]);setAdmin(Boolean(data.admin));setOffset(new Date(data.server_time).getTime()-Date.now());setLoading(false);return true},[adminMode]);
+ useEffect(()=>{const stop=startVisiblePolling(refresh,{intervalMs:30000,maxBackoffMs:120000}),b=setInterval(()=>setNow(Date.now()),1000);return()=>{stop();clearInterval(b)}},[refresh]);
  async function action(a:string,id:string|null=null,d:Record<string,unknown>={}){setBusy(true);setError('');try{const {error}=await supabase.rpc('de_champ_v845',{p_action:a,p_id:id,p_data:d});if(error)throw error;if(a==='create'){setTitle('');setStarts('');setRules('')}await refresh()}catch(e){setError(e instanceof Error?e.message:(e as {message?:string})?.message||String(e))}finally{setBusy(false)}}
  function date(s:string){return new Intl.DateTimeFormat(lang==='ar'?'ar-MA':lang==='de'?'de-DE':lang==='fr'?'fr-FR':'en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'Africa/Casablanca'}).format(new Date(s))}
  const t=now+offset;

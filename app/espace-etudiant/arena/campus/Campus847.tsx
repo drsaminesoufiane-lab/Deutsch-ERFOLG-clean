@@ -3,6 +3,7 @@ import {useCallback,useEffect,useRef,useState} from 'react'
 import Link from 'next/link'
 import {useLanguage} from '@/contexts/LanguageContext'
 import {supabase} from '@/lib/supabase'
+import {startVisiblePolling} from '@/lib/arena/visible-polling'
 import {BookOpen,School,Trophy,Timer,ArrowLeft} from 'lucide-react'
 import './campus847.css'
 import Finale849,{FinaleRules849} from '../Finale849'
@@ -18,8 +19,8 @@ export default function Campus847({adminMode=false}:{adminMode?:boolean}){
  const offset=useRef(0), lock=useRef(false);
  const rpc=useCallback(async(action:string,id:string|null=null,data:Record<string,unknown>={})=>{const res=await supabase.rpc('de_campus_battle_v847',{p_action:action,p_id:id,p_data:data});if(res.error)throw Error(res.error.message);return res.data},[]);
  const refresh=useCallback(async()=>{try{const d=await rpc('list');setEvents(d.events||[]);setSchools(d.schools||[]);setAdmin(!!d.admin);offset.current=Date.parse(d.server_time)-Date.now();setLoaded(true)}catch(e){setErr(String(e));setLoaded(true)}},[rpc]);
- useEffect(()=>{void refresh();const t=window.setInterval(()=>setNow(Date.now()+offset.current),250);return()=>clearInterval(t)},[refresh]);
- useEffect(()=>{if(!current)return;let active=true;let pending=false;const load=async()=>{if(pending||lock.current)return;pending=true;try{const d=await rpc('state',current);if(active&&!lock.current){offset.current=Date.parse(d.server_time)-Date.now();setGame(d)}}catch(e){if(active)setErr(String(e))}finally{pending=false}};void load();const timer=window.setInterval(load,1000);return()=>{active=false;clearInterval(timer)}},[current,rpc]);
+ useEffect(()=>{void refresh();const t=window.setInterval(()=>setNow(Date.now()+offset.current),1000);return()=>clearInterval(t)},[refresh]);
+ useEffect(()=>{if(!current||game?.status==='finished'||game?.status==='cancelled')return;let active=true,pending=false;const load=async()=>{if(pending||lock.current)return true;pending=true;try{const d=await rpc('state',current);if(active&&!lock.current){offset.current=Date.parse(d.server_time)-Date.now();setGame(d)}return true}catch(e){if(active)setErr(String(e));return false}finally{pending=false}};const stop=startVisiblePolling(load,{intervalMs:game?.status==='running'?1000:15000,maxBackoffMs:30000});return()=>{active=false;stop()}},[current,rpc,game?.status]);
  const action=async(act:string,id:string|null=null,data:Record<string,unknown>={})=>{if(lock.current)return;lock.current=true;setBusy(true);setErr('');try{const d=await rpc(act,id,data);if(act==='answer')setGame(d);else await refresh()}catch(e){setErr(String(e))}finally{lock.current=false;setBusy(false)}};
  const format=(s:string)=>new Date(s).toLocaleString(lang==='ar'?'ar-MA':lang==='de'?'de-DE':lang==='en'?'en-GB':'fr-FR',{timeZone:'Africa/Casablanca'});
  const rules=<details className="c847-rules"><summary><BookOpen size={17}/> {w[2]}</summary><p>{w[3]}</p><p>{w[4]}</p><FinaleRules849 language={lang}/></details>;
