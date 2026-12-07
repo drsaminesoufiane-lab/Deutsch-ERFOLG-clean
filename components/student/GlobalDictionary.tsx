@@ -1,15 +1,16 @@
 'use client'
-import {FadwaFloating} from '@/components/student/fadwa/Fadwa'
+import {AdlerChatPanel} from '@/components/student/fadwa/Fadwa'
 import {speakFadwa} from '@/lib/fadwa/voice'
 import {useEffect,useMemo,useRef,useState} from 'react'
 import {createPortal} from 'react-dom'
 import {usePathname} from 'next/navigation'
 import Link from 'next/link'
 import {useLanguage} from '@/contexts/LanguageContext'
-import {Search, X, Volume2} from 'lucide-react'
+import {BookOpen, Maximize2, Minimize2, Search, X, Volume2} from 'lucide-react'
 import type {Word} from '@/app/espace-etudiant/apprentissage/woerterbuch-b1/vocabulary'
 import {loadDictionary,translation,type DictLanguage,type buildIndex} from '@/lib/quickDictionary'
 import styles from './GlobalDictionary.module.css'
+import {triggerAdlerReaction} from '@/lib/adler/reactions'
 const labels={
  fr:{title:'Dictionnaire',search:'Mot en allemand, français, anglais ou arabe',empty:'Saisis un mot ou une expression.',none:'Aucun résultat dans le dictionnaire.',missing:'Traduction non disponible dans cette langue.',wait:'Chargement du dictionnaire…',error:'Dictionnaire indisponible. Réessaie.',full:'Ouvrir le dictionnaire complet',hover:'Traduction au survol / au toucher',paused:'Survol suspendu pendant les examens et conversations IA.',close:'Fermer',listen:'Écouter',retry:'Réessayer'},
  de:{title:'Wörterbuch',search:'Wort auf Deutsch, Französisch, Englisch oder Arabisch',empty:'Gib ein Wort oder einen Ausdruck ein.',none:'Kein Eintrag gefunden.',missing:'Keine deutsche Definition verfügbar.',wait:'Wörterbuch wird geladen…',error:'Wörterbuch nicht verfügbar. Versuche es erneut.',full:'Ganzes Wörterbuch öffnen',hover:'Übersetzung bei Mauszeiger / Berührung',paused:'Während Prüfungen und KI-Gesprächen pausiert.',close:'Schließen',listen:'Anhören',retry:'Erneut versuchen'},
@@ -66,16 +67,18 @@ export default function GlobalDictionary(){
  const {language}=useLanguage() as {language?:DictLanguage}; const lang:DictLanguage=language&&language in labels?language:'de';const t=labels[lang];const d=detailLabels[lang]
  const path=usePathname()||''
  const paused=!path.startsWith('/espace-etudiant/examens/session/training/') && /\/espace-etudiant\/(examens(?:\/|$)|speaking-training\/session(?:\/|$)|apprentissage\/grundlagen\/coach(?:\/|$))/.test(path)
- const [toolsOpen,setToolsOpen]=useState(false)
- useEffect(()=>{setToolsOpen(false)},[path])
- useEffect(()=>{if(!toolsOpen)return;const outside=(e:PointerEvent)=>{if(e.target instanceof Element&&!e.target.closest('.de48-tools'))setToolsOpen(false)};const key=(e:KeyboardEvent)=>{if(e.key==='Escape')setToolsOpen(false)};document.addEventListener('pointerdown',outside);document.addEventListener('keydown',key);return()=>{document.removeEventListener('pointerdown',outside);document.removeEventListener('keydown',key)}},[toolsOpen])
+ const [toolsOpen,setToolsOpen]=useState(false),[hubOpen,setHubOpen]=useState(false),[activeTab,setActiveTab]=useState<'ai'|'dictionary'>('ai'),[expanded,setExpanded]=useState(false)
+ useEffect(()=>{setToolsOpen(false);setHubOpen(false);setOpened(false)},[path])
+ useEffect(()=>{try{setExpanded(localStorage.getItem('de-adler-hub-size')==='expanded')}catch{}},[])
+ useEffect(()=>{const openChat=()=>{setActiveTab('ai');setOpened(false);setHubOpen(true);setToolsOpen(false)};window.addEventListener('de-adler-open-chat',openChat);return()=>window.removeEventListener('de-adler-open-chat',openChat)},[])
+ useEffect(()=>{if(!toolsOpen)return;const outside=(e:PointerEvent)=>{if(e.target instanceof Element&&!e.target.closest('.adler-hub-dock'))setToolsOpen(false)};const key=(e:KeyboardEvent)=>{if(e.key==='Escape'){if(hubOpen){setHubOpen(false);setOpened(false)}else setToolsOpen(false)}};document.addEventListener('pointerdown',outside);document.addEventListener('keydown',key);return()=>{document.removeEventListener('pointerdown',outside);document.removeEventListener('keydown',key)}},[toolsOpen,hubOpen])
  const [mounted,setMounted]=useState(false),[opened,setOpened]=useState(false),[hover,setHover]=useState(true),[query,setQuery]=useState(''),[index,setIndex]=useState<ReturnType<typeof buildIndex>|null>(null),[failed,setFailed]=useState(false),[tip,setTip]=useState<Tip|null>(null)
  const [selected,setSelected]=useState<Word|null>(null)
  const resultsRef=useRef<HTMLDivElement>(null)
- useEffect(()=>{setSelected(null)},[query,path,opened])
+ useEffect(()=>{setSelected(null)},[query,path])
  useEffect(()=>{if(resultsRef.current)resultsRef.current.scrollTop=0},[selected,query])
  const input=useRef<HTMLInputElement>(null),button=useRef<HTMLButtonElement>(null)
- const dock=useRef<HTMLDivElement>(null)
+ const dock=useRef<HTMLDivElement>(null),hoverClose=useRef<number|undefined>(undefined)
  const [guide,setGuide]=useState(false)
  const guideSeen=useRef(false)
  useEffect(()=>{
@@ -93,40 +96,7 @@ export default function GlobalDictionary(){
  useEffect(()=>{setGuide(false)},[path,opened,paused])
 
  useEffect(()=>{setMounted(true);try{setHover(localStorage.getItem('de-quick-dictionary-hover')!=='off')}catch{}},[])
- // Align the dictionary to the existing student language trigger, including RTL.
- useEffect(()=>{
-  if(!mounted||!dock.current)return
-  const root=dock.current
-  const tools=document.querySelector('.de-floating-tools')
-  const trigger=tools?.querySelector('.language-switcher-trigger')
-  if(!tools||!trigger)return
-  let frame=0
-  const update=()=>{
-   const a=trigger.getBoundingClientRect(), b=button.current?.getBoundingClientRect()
-   if(!a.width||!a.height||!b?.width)return
-   const vw=document.documentElement.clientWidth, vh=window.innerHeight
-   const left=Math.max(8,Math.min(vw-b.width-8,a.left+(a.width-b.width)/2))
-   let top=a.top-10-b.height
-   // Clear the existing subscription card and the expanded language menu.
-   for(const el of tools.querySelectorAll('.de-subscription-offer, .language-switcher-menu')){
-    const r=el.getBoundingClientRect()
-    if(r.width&&r.height&&r.left<left+b.width&&r.right>left&&r.top<top+b.height&&r.bottom>top)top=Math.min(top,r.top-10-b.height)
-   }
-   top=Math.max(8,top)
-   const panelBottom=top>=250?vh-top+10:12
-   root.style.setProperty('--gd-launch-edge',`${lang==='ar'?left:vw-left-b.width}px`)
-   root.style.setProperty('--gd-launch-bottom',`${Math.max(8,vh-top-b.height)}px`)
-   root.style.setProperty('--gd-panel-edge',`${Math.max(8,lang==='ar'?a.left:vw-a.right)}px`)
-   root.style.setProperty('--gd-panel-bottom',`${panelBottom}px`)
-  }
-  const schedule=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(update)}
-  update()
-  const ro=typeof ResizeObserver==='undefined'?null:new ResizeObserver(schedule)
-  ro?.observe(tools);ro?.observe(trigger);if(button.current)ro?.observe(button.current)
-  const mo=new MutationObserver(schedule);mo.observe(tools,{childList:true,subtree:true,attributes:true,attributeFilter:['class','aria-expanded','dir']})
-  window.addEventListener('resize',schedule);window.visualViewport?.addEventListener('resize',schedule)
-  return()=>{cancelAnimationFrame(frame);ro?.disconnect();mo.disconnect();window.removeEventListener('resize',schedule);window.visualViewport?.removeEventListener('resize',schedule)}
- },[mounted,path,lang])
+ useEffect(()=>{const viewport=window.visualViewport;const update=()=>{const h=viewport?.height||window.innerHeight,top=viewport?.offsetTop||0;document.documentElement.style.setProperty('--adler-viewport-height',`${h}px`);document.documentElement.style.setProperty('--adler-viewport-top',`${top}px`);document.documentElement.style.setProperty('--adler-viewport-gutter',`${Math.max(8,Math.round(h*.06))}px`)};update();viewport?.addEventListener('resize',update);viewport?.addEventListener('scroll',update);window.addEventListener('resize',update);return()=>{viewport?.removeEventListener('resize',update);viewport?.removeEventListener('scroll',update);window.removeEventListener('resize',update);document.documentElement.style.removeProperty('--adler-viewport-height');document.documentElement.style.removeProperty('--adler-viewport-top');document.documentElement.style.removeProperty('--adler-viewport-gutter')}},[])
  useEffect(()=>{setTip(null);setOpened(false)},[path])
  useEffect(()=>{setTip(null)},[lang])
  useEffect(()=>{if(opened)input.current?.focus()},[opened])
@@ -153,8 +123,7 @@ export default function GlobalDictionary(){
   document.addEventListener('pointermove',move,{passive:true});document.addEventListener('pointerdown',down,{passive:true});document.addEventListener('pointerup',up,{passive:true});document.addEventListener('pointercancel',cancel);document.addEventListener('scroll',clear,true);window.addEventListener('resize',clear);window.addEventListener('blur',clear)
   return()=>{version++;clearTimeout(timer);clearTimeout(expiry);document.removeEventListener('pointermove',move);document.removeEventListener('pointerdown',down);document.removeEventListener('pointerup',up);document.removeEventListener('pointercancel',cancel);document.removeEventListener('scroll',clear,true);window.removeEventListener('resize',clear);window.removeEventListener('blur',clear)}
  },[mounted,hover,opened,paused,lang,path])
- useEffect(()=>{const key=(e:KeyboardEvent)=>{if(e.key==='Escape'){setTip(null);if(opened){if(selected){setSelected(null);input.current?.focus()}else{setOpened(false);button.current?.focus()}}}};document.addEventListener('keydown',key);return()=>document.removeEventListener('keydown',key)},[opened,selected])
- function open(){const selected=window.getSelection()?.toString().trim();if(selected&&selected.length<=90)setQuery(selected);setTip(null);setOpened(v=>!v)}
+ useEffect(()=>{const key=(e:KeyboardEvent)=>{if(e.key==='Escape'){setTip(null);if(hubOpen){if(activeTab==='dictionary'&&selected){setSelected(null);input.current?.focus()}else{setHubOpen(false);setOpened(false);button.current?.focus()}}else if(toolsOpen)setToolsOpen(false)}};document.addEventListener('keydown',key);return()=>document.removeEventListener('keydown',key)},[hubOpen,toolsOpen,activeTab,selected])
  function toggle(v:boolean){setHover(v);try{localStorage.setItem('de-quick-dictionary-hover',v?'on':'off')}catch{}}
  if(!mounted)return null
  const tipWidth=Math.min(320,window.innerWidth-24)
@@ -167,9 +136,14 @@ export default function GlobalDictionary(){
     <button type="button" className={styles.guideClose} title={t.close} aria-label={t.close} onClick={()=>setGuide(false)}><X size={14}/></button>
   </aside>}
   {tip&&tip.lang===lang&&!opened&&<span aria-hidden="true" className={styles.wordMarker} style={{left:tip.rect.left,top:tip.rect.bottom-1,width:tip.rect.width}}/>}
-  <div className="de48-tools" onPointerEnter={e=>{if(e.pointerType==='mouse')setToolsOpen(true)}} onPointerLeave={e=>{if(e.pointerType==='mouse')setToolsOpen(false)}} onBlur={e=>{if(e.relatedTarget instanceof Node&&!e.currentTarget.contains(e.relatedTarget))setToolsOpen(false)}}><button type="button" ref={button} className={styles.launch+" de51-help-launch"} aria-label={({fr:"Aide",de:"Hilfe",en:"Help",ar:"مساعدة"})[lang]} title={({fr:"Aide",de:"Hilfe",en:"Help",ar:"مساعدة"})[lang]} aria-expanded={toolsOpen} onClick={e=>{if(e.detail!==0&&window.matchMedia('(hover: hover) and (pointer: fine)').matches)setToolsOpen(true);else setToolsOpen(v=>!v)}}><svg className="de51-help-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.5"/><path d="M9.6 9.1a2.5 2.5 0 0 1 5 .1c0 1.7-2.6 2.1-2.6 3.7" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"/><circle cx="12" cy="16" r=".95" fill="currentColor"/></svg><span>{({fr:"Aide",de:"Hilfe",en:"Help",ar:"مساعدة"})[lang]}</span></button><div className="de48-tool-list" hidden={!toolsOpen}><FadwaFloating preview={toolsOpen} onSelect={()=>{setOpened(false);setTip(null);setToolsOpen(false)}}/><button type="button" className="de48-tool-option" onClick={()=>{window.dispatchEvent(new Event('de48-open-dictionary'));setToolsOpen(false);open()}}><span className="de50-dictionary-mark" aria-hidden="true"><DictionaryMark/></span><span>Wörterbuch</span></button></div></div>
-  {opened&&<section role="dialog" aria-label={t.title} className={styles.panel}>
-    <header className={styles.header}><DictionaryMark/><strong>{t.title}</strong><span className={styles.badge}>{lang.toUpperCase()}</span><button type="button" className={styles.icon} title={t.close} aria-label={t.close} onClick={()=>{setOpened(false);button.current?.focus()}}><X size={20}/></button></header>
+  <div className="adler-hub-dock" ref={dock} onPointerEnter={e=>{if(e.pointerType==='mouse'){window.clearTimeout(hoverClose.current);setToolsOpen(true)}}} onPointerLeave={e=>{if(e.pointerType==='mouse'&&!hubOpen){window.clearTimeout(hoverClose.current);hoverClose.current=window.setTimeout(()=>setToolsOpen(false),280)}}}>
+   {!hubOpen&&toolsOpen&&<div className="adler-hub-menu" role="menu"><button type="button" role="menuitem" onClick={()=>{setActiveTab('ai');setOpened(false);setHubOpen(true);setToolsOpen(false);setTip(null)}}><span className="adler-hub-menu-icon"><img src="/adler/adler-ai.webp" alt=""/></span><span><strong>ADLER AI</strong><small>Assistant pédagogique</small></span></button><button type="button" role="menuitem" onClick={()=>{setActiveTab('dictionary');setOpened(true);setHubOpen(true);setToolsOpen(false);setTip(null)}}><span className="adler-hub-book"><BookOpen size={19}/></span><span><strong>Wörterbuch</strong><small>Dictionnaire</small></span></button></div>}
+   {!hubOpen&&<button type="button" ref={button} className="adler-hub-avatar" aria-label="Ouvrir ADLER Hub" aria-expanded={toolsOpen} onClick={()=>{if(window.matchMedia('(hover: hover) and (pointer: fine)').matches)setToolsOpen(true);else setToolsOpen(v=>!v)}}><img src="/adler/adler-ai.webp" alt=""/></button>}
+  </div>
+  {hubOpen&&<section role="dialog" aria-modal="false" aria-label="ADLER Hub" className={'adler-hub-window'+(expanded?' expanded':'')} dir={lang==='ar'?'rtl':'ltr'}>
+    <header className="adler-hub-header"><div className="adler-hub-title"><img src="/adler/adler-ai.webp" alt=""/><div><strong>ADLER Hub</strong><small>Deutsch Erfolg</small></div></div><button type="button" className="adler-hub-size" aria-label={expanded?'Fenster verkleinern':'Vollbild'} title={expanded?'Fenster verkleinern':'Vollbild'} onClick={()=>setExpanded(v=>{const next=!v;try{localStorage.setItem('de-adler-hub-size',next?'expanded':'normal')}catch{}return next})}>{expanded?<Minimize2 size={18}/>:<Maximize2 size={18}/>}</button><button type="button" className="adler-hub-close" aria-label={t.close} title={t.close} onClick={()=>{setHubOpen(false);setOpened(false);button.current?.focus()}}><X size={19}/></button></header>
+    <nav className="adler-hub-tabs" role="tablist"><button type="button" role="tab" aria-selected={activeTab==='ai'} className={activeTab==='ai'?'active':''} onClick={()=>{setActiveTab('ai');setOpened(false)}}><img src="/adler/adler-ai.webp" alt=""/>ADLER AI</button><button type="button" role="tab" aria-selected={activeTab==='dictionary'} className={activeTab==='dictionary'?'active':''} onClick={()=>{setActiveTab('dictionary');setOpened(true)}}><BookOpen size={17}/>Wörterbuch</button></nav>
+    <div className="adler-hub-body"><div className="adler-hub-pane" hidden={activeTab!=='ai'}><AdlerChatPanel embedded floating visible={activeTab==='ai'}/></div><div className="adler-hub-pane" hidden={activeTab!=='dictionary'}><div className="adler-hub-dictionary">
     <div className={styles.search}><Search size={19}/><input ref={input} aria-label={t.search} placeholder={t.search} value={query} maxLength={90} onChange={e=>{setSelected(null);setQuery(e.target.value)}}/>{query.length>0&&<button type="button" className={styles.clear} aria-label={d.clear} title={d.clear} onClick={()=>{setQuery('');setSelected(null);input.current?.focus()}}><X size={17}/></button>}</div>
     <label className={styles.setting}><input type="checkbox" checked={hover} onChange={e=>toggle(e.target.checked)}/>{t.hover}</label>
     {paused&&<p className={styles.notice}>{t.paused}</p>}
@@ -188,7 +162,7 @@ export default function GlobalDictionary(){
           {selected.example&&<div className={styles.exampleBox}><h3>{d.example}</h3><p lang="de" dir="ltr">{selected.example}</p>{lang!=='de'&&(lang==='fr'?selected.exampleFr:lang==='ar'?selected.exampleAr:selected.exampleEn)&&<p className={styles.exampleTranslation}>{lang==='fr'?selected.exampleFr:lang==='ar'?selected.exampleAr:selected.exampleEn}</p>}</div>}
         </div>
       </article>:failed?<div className={styles.notice}>{t.error} <button type="button" onClick={()=>{setFailed(false);loadDictionary().then(setIndex).catch(()=>setFailed(true))}}>{t.retry}</button></div>:!index?<p className={styles.notice}>{t.wait}</p>:!query.trim()?<p className={styles.notice}>{t.empty}</p>:!matches.length?<p className={styles.notice}>{t.none}</p>:matches.map((w,i)=><article key={w.id+'-'+i} className={styles.entry}>
-        <button type="button" className={styles.resultButton} aria-label={`${d.open}: ${w.de}`} onClick={()=>setSelected(w)}>
+        <button type="button" className={styles.resultButton} aria-label={`${d.open}: ${w.de}`} onClick={()=>{setSelected(w);triggerAdlerReaction('dictionary')}}>
           <span className={styles.resultMain}><strong lang="de" dir="ltr">{w.de}</strong><span>{translation(w,lang)||t.missing}</span></span>
           {w.level&&<span className={styles.level}>{w.level}</span>}<span className={styles.chevron} aria-hidden="true">{lang==='ar'?'‹':'›'}</span>
         </button>
@@ -196,7 +170,7 @@ export default function GlobalDictionary(){
       </article>)}
     </div>
     <Link className={styles.full} href="/espace-etudiant/apprentissage/woerterbuch-b1" onClick={()=>setOpened(false)}>{t.full}</Link>
-  </section>}
+    </div></div></div></section>}
  </div>,document.body)
 }
 
