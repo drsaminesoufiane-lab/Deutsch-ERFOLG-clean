@@ -4,18 +4,19 @@ import { usePathname } from 'next/navigation'
 import { useLanguage } from '@/contexts/LanguageContext'
 import { Check, Sparkles, Volume2, X } from 'lucide-react'
 import { ADLER_REACTION_EVENT, ADLER_REACTION_PREF_EVENT, isAdlerReactionsEnabled, setAdlerReactionsEnabled, setAdlerLearnerLevel, type AdlerLevel, type AdlerReactionKind, type AdlerReactionPayload } from '@/lib/adler/reactions'
-import { speakAdlerScoreWithAI } from '@/lib/adler/voice'
+import { playAdlerScoreVoice, prepareAdlerScoreVoice } from '@/lib/adler/voice'
 import '@/components/student/adler/adler-reactions.css'
 import { supabase } from '@/lib/supabase'
 
 type Notice = AdlerReactionPayload & { id: number; kind: AdlerReactionKind; text: string }
+type VoiceState = { id: number; blob: Blob | null; phase: 'loading' | 'ready' | 'playing' | 'played' | 'error' }
 export default function AdlerReactionEngine() {
   const path = usePathname()
   const { language } = useLanguage()
   const [notice, setNotice] = useState<Notice | null>(null)
   const [enabled, setEnabled] = useState(true)
+  const [voiceState, setVoiceState] = useState<VoiceState | null>(null)
   const scoreDialog = useRef<HTMLDialogElement>(null)
-  const lastSpokenScore = useRef<number | null>(null)
   const suppressReactions = useRef(false)
   suppressReactions.current = !!path?.includes('/examens/session/') || !!path?.includes('/speaking-training/session/')
   useEffect(() => {
@@ -37,21 +38,40 @@ export default function AdlerReactionEngine() {
   useEffect(() => {
     if (suppressReactions.current || notice?.scorePercent === undefined || notice.correct === undefined || notice.total === undefined) {
       if (scoreDialog.current?.open) scoreDialog.current.close()
+      setVoiceState(null)
       return
     }
     if (!scoreDialog.current?.open) scoreDialog.current?.showModal()
-    if (lastSpokenScore.current !== notice.id) {
-      lastSpokenScore.current = notice.id
-      speakAdlerScoreWithAI(notice.correct, notice.total, notice.scorePercent)
-    }
+    const id = notice.id
+    let cancelled = false
+    setVoiceState({ id, blob: null, phase: 'loading' })
+    void prepareAdlerScoreVoice(notice.correct, notice.total, notice.scorePercent).then(blob => {
+      if (cancelled) return
+      setVoiceState({ id, blob, phase: 'playing' })
+      return playAdlerScoreVoice(blob).then(played => {
+        if (!cancelled) setVoiceState({ id, blob, phase: played ? 'played' : 'ready' })
+      })
+    }).catch(() => { if (!cancelled) setVoiceState({ id, blob: null, phase: 'error' }) })
+    return () => { cancelled = true }
   }, [notice])
   useEffect(() => {
-    if (!notice) return
+    if (!notice || notice.scorePercent !== undefined) return
     const timer = window.setTimeout(() => setNotice(null), 4200)
     return () => window.clearTimeout(timer)
   }, [notice])
+  async function playScoreAgain() {
+    if (!notice || notice.scorePercent === undefined || notice.correct === undefined || notice.total === undefined) return
+    const current = voiceState?.id === notice.id ? voiceState : null
+    if (current?.phase === 'loading' || current?.phase === 'playing') return
+    try {
+      const blob = current?.blob || await prepareAdlerScoreVoice(notice.correct, notice.total, notice.scorePercent)
+      setVoiceState({ id: notice.id, blob, phase: 'playing' })
+      const played = await playAdlerScoreVoice(blob)
+      setVoiceState({ id: notice.id, blob, phase: played ? 'played' : 'ready' })
+    } catch { setVoiceState({ id: notice.id, blob: null, phase: 'error' }) }
+  }
   if (path?.includes('/examens/session/') || path?.includes('/speaking-training/session/')) return null
-  const labels = { fr: ['Désactiver les réactions ADLER', 'Activer les réactions ADLER', 'Fermer', 'Écouter de nouveau', 'Résultat de l’exercice'], de: ['ADLER-Reaktionen ausschalten', 'ADLER-Reaktionen einschalten', 'Schließen', 'Noch einmal anhören', 'Übungsergebnis'], en: ['Turn off ADLER reactions', 'Turn on ADLER reactions', 'Close', 'Listen again', 'Exercise result'], ar: ['إيقاف تفاعلات أدلر', 'تشغيل تفاعلات أدلر', 'إغلاق', 'استمع مرة أخرى', 'نتيجة التمرين'] }[language as 'fr'|'de'|'en'|'ar'] || ['ADLER-Reaktionen ausschalten', 'ADLER-Reaktionen einschalten', 'Schließen', 'Noch einmal anhören', 'Übungsergebnis']
+  const labels = { fr: ['Désactiver les réactions ADLER', 'Activer les réactions ADLER', 'Fermer', 'Écouter de nouveau', 'Résultat de l’exercice', 'Préparation de la voix…', 'Lecture…', 'La voix est indisponible. Réessayer'], de: ['ADLER-Reaktionen ausschalten', 'ADLER-Reaktionen einschalten', 'Schließen', 'Noch einmal anhören', 'Übungsergebnis', 'Stimme wird vorbereitet…', 'Wiedergabe…', 'Stimme nicht verfügbar. Erneut versuchen'], en: ['Turn off ADLER reactions', 'Turn on ADLER reactions', 'Close', 'Listen again', 'Exercise result', 'Preparing voice…', 'Playing…', 'Voice unavailable. Retry'], ar: ['إيقاف تفاعلات أدلر', 'تشغيل تفاعلات أدلر', 'إغلاق', 'استمع مرة أخرى', 'نتيجة التمرين', 'جارٍ إعداد الصوت…', 'جارٍ التشغيل…', 'الصوت غير متاح. أعد المحاولة'] }[language as 'fr'|'de'|'en'|'ar'] || ['ADLER-Reaktionen ausschalten', 'ADLER-Reaktionen einschalten', 'Schließen', 'Noch einmal anhören', 'Übungsergebnis', 'Stimme wird vorbereitet…', 'Wiedergabe…', 'Stimme nicht verfügbar. Erneut versuchen']
   const celebratory = notice && ['perfect', 'unlock', 'reward'].includes(notice.kind)
   const hasScore = notice?.scorePercent !== undefined && notice.correct !== undefined && notice.total !== undefined
   return <div className="adler-reaction-dock" aria-live="polite" aria-atomic="true">
@@ -61,7 +81,7 @@ export default function AdlerReactionEngine() {
         <div className="adler-score-top"><span className="adler-score-eagle"><img src="/adler/adler-ai.webp" width="54" height="54" alt=""/><i><Check size={14}/></i></span><div><small>ADLER AI · {labels[4]}</small><h2 id="adler-score-title">{notice.scorePercent === 100 ? 'Herzlichen Glückwunsch!' : notice.text}</h2></div></div>
         <div className={`adler-score-value${notice.scorePercent === 100 ? ' is-perfect' : ''}`} aria-label={`${notice.scorePercent} von 100 Punkten`} dir="ltr"><strong>{notice.scorePercent}</strong><span>/100</span></div>
         <p className="adler-score-count" dir="ltr">{notice.correct} / {notice.total} <span>·</span> {language === 'fr' ? 'bonnes réponses' : language === 'en' ? 'correct answers' : language === 'ar' ? 'إجابات صحيحة' : 'richtige Antworten'}</p>
-        <div className="adler-score-actions"><button type="button" className="adler-score-listen" onClick={() => speakAdlerScoreWithAI(notice.correct!, notice.total!, notice.scorePercent!)}><Volume2 size={16}/>{labels[3]}</button><button type="button" className="adler-score-dismiss" onClick={() => scoreDialog.current?.close()}>{labels[2]}</button></div>
+        <div className="adler-score-actions"><button type="button" className="adler-score-listen" disabled={voiceState?.id === notice.id && (voiceState.phase === 'loading' || voiceState.phase === 'playing')} onClick={() => void playScoreAgain()}><Volume2 size={16}/>{voiceState?.id === notice.id ? voiceState.phase === 'loading' ? labels[5] : voiceState.phase === 'playing' ? labels[6] : voiceState.phase === 'error' ? labels[7] : labels[3] : labels[5]}</button><button type="button" className="adler-score-dismiss" onClick={() => scoreDialog.current?.close()}>{labels[2]}</button></div>
       </div>
     </dialog>}
     {notice && !hasScore && <aside key={notice.id} className={`adler-reaction-toast${celebratory ? ' celebratory' : ''}`} role="status">

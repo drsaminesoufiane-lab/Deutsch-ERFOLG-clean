@@ -58,15 +58,18 @@ export async function POST(req:Request){
   inFlight=true;lastCall=now;dailyCalls++
   try{
    stage='voice_fetch'
-   const response=await fetch('https://generativelanguage.googleapis.com/v1beta/interactions',{
+   const response=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,{
     method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},
-    body:JSON.stringify({model,input:text.trim(),response_format:{type:'audio'},generation_config:{speech_config:[{voice:'Kore'}]}}),
+    body:JSON.stringify({
+     contents:[{role:'user',parts:[{text:text.trim(),speechMetadata:{style:'Speak as a friendly eagle mascot: give the voice a playful, lightly avian character with a few subtle chirpy inflections, while keeping every German word and the score crisp and easy to understand. Do not add words or sound effects.'}}]}],
+     generationConfig:{responseModalities:['AUDIO'],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:'Puck'}}}},
+    }),
     cache:'no-store',signal:AbortSignal.timeout(90000)
    })
    console.info('[Fadwa V41 voice] Google HTTP',response.status)
    if(!response.ok)return reply(response.status===429?'voice_quota':response.status===503?'voice_overloaded':'voice_provider_error',response.status===429?429:502)
    const result=await response.json()
-   const audio=result.steps?.flatMap((s:{content?:unknown[]})=>s.content||[]).find((c:{type?:string;data?:string}|null)=>c?.type==='audio'&&typeof c.data==='string'&&c.data.length>0)
+   const audio=result.candidates?.flatMap((c:{content?:{parts?:unknown[]}})=>c.content?.parts||[]).map((p:{inlineData?:{data?:string;mimeType?:string}})=>p.inlineData).find((item:{data?:string;mimeType?:string}|undefined)=>typeof item?.data==='string'&&item.data.length>0)
    if(!audio?.data)return reply('voice_empty',502)
    const bytes=Buffer.from(audio.data,'base64')
    if(bytes.length<=44||bytes.length>12000000||bytes.toString('ascii',0,4)!=='RIFF'||bytes.toString('ascii',8,12)!=='WAVE')return reply('voice_invalid_audio',502)

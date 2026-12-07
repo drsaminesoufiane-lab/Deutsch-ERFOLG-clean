@@ -21,6 +21,7 @@
 .adler-score-actions{display:flex;justify-content:center;gap:9px}
 .adler-score-actions button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:0 15px;border-radius:11px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
 .adler-score-listen{border:1px solid #d2b46f;background:#172b4d;color:#f4dda3;box-shadow:0 4px 12px #172b4d1b}
+.adler-score-listen:disabled{opacity:.68;cursor:wait}
 .adler-score-dismiss{border:1px solid #d6dce4;background:#fff;color:#31435c}
 .adler-score-actions button:focus-visible,.adler-score-close:focus-visible{outline:2px solid #9b7835;outline-offset:2px}
 @keyframes adler-score-in{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
