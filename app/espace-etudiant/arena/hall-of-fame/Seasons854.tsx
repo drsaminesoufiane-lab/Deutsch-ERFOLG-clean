@@ -1,4 +1,5 @@
 'use client'
+import {arenaRpc} from '@/lib/arena/client'
 import {useEffect,useState} from 'react'
 import {Trophy,Crown,Medal,CalendarDays} from 'lucide-react'
 import {supabase} from '@/lib/supabase'
@@ -18,7 +19,7 @@ const words:Record<string,string[]>={
 export default function Seasons854({lang}:{lang:string}){
  const w=words[lang]||words.en
  const [month,setMonth]=useState(''),[source,setSource]=useState<Source>('duel'),[level,setLevel]=useState<Level>('B1'),[data,setData]=useState<Data|null>(null),[months,setMonths]=useState<string[]>([]),[error,setError]=useState(false),[retry,setRetry]=useState(0)
- useEffect(()=>{let active=true;setData(null);setError(false);async function load(){try{const {data:d,error:e}=await supabase.rpc('de_seasons_v854',{p_month:month||null,p_source:source,p_level:level});if(!active)return;if(e||!d){setError(true);return}const result=d as Data;setMonths(result.months);setData(result)}catch{if(active)setError(true)}}void load();return()=>{active=false}},[month,source,level,retry])
+ useEffect(()=>{let active=true;setData(null);setError(false);async function load(){try{const {data:d,error:e}=await arenaRpc('de_seasons_v854',{p_month:month||null,p_source:source,p_level:level});if(!active)return;if(e||!d){setError(true);return}const result=d as Data;setMonths(result.months);setData(result)}catch{if(active)setError(true)}}void load();return()=>{active=false}},[month,source,level,retry])
  const format=(m:string)=>new Intl.DateTimeFormat(lang==='ar'?'ar-MA':lang,{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(m+'-01T12:00:00Z'))
  const names=['Deutsch Duel','DE Battle','DE Championship','Campus Battle',w[5]]
  return <section className="de854-seasons" dir={lang==='ar'?'rtl':'ltr'} aria-label={w[0]}>

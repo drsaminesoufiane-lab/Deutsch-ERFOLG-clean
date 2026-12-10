@@ -1,4 +1,5 @@
 'use client'
+import {arenaRpc} from '@/lib/arena/client'
 import {useEffect,useState} from 'react'
 import {Shield,Lock,Check,Crown,ChevronUp} from 'lucide-react'
 import {supabase} from '@/lib/supabase'
@@ -16,7 +17,7 @@ type RankData={level:string;points:number;games:number;wins:number;counted:numbe
 export default function Rank852({level,lang}:{level:string;lang:string}){
  const w=translations[lang]||translations.en
  const [data,setData]=useState<RankData|null>(null),[error,setError]=useState(false),[retry,setRetry]=useState(0)
- useEffect(()=>{let live=true;setData(null);setError(false);void (async()=>{try{const r=await supabase.rpc('de_rank_v852',{p_level:level});if(!live)return;const d=r.data as RankData|null;if(r.error||!d||!Number.isInteger(d.tier)||d.tier<1||d.tier>6||d.level!==level){setError(true);return}setData(d)}catch{if(live)setError(true)}})();return()=>{live=false}},[level,retry])
+ useEffect(()=>{let live=true;setData(null);setError(false);void (async()=>{try{const r=await arenaRpc('de_rank_v852',{p_level:level});if(!live)return;const d=r.data as RankData|null;if(r.error||!d||!Number.isInteger(d.tier)||d.tier<1||d.tier>6||d.level!==level){setError(true);return}setData(d)}catch{if(live)setError(true)}})();return()=>{live=false}},[level,retry])
  const d=data?.level===level?data:null
  if(error)return <section role="alert"><h2>{w[0]} · {level}</h2><p>{w[9]}</p><button type="button" onClick={()=>setRetry(x=>x+1)}>{w[10]}</button></section>
  if(!d)return <section aria-live="polite"><h2>{w[0]} · {level}</h2><p>{w[8]}</p></section>

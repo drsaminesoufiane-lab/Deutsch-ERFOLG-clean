@@ -1,4 +1,5 @@
 'use client'
+import {arenaRpc} from '@/lib/arena/client'
 import {useEffect,useState} from 'react'
 import {School,Trophy,Shield,Medal} from 'lucide-react'
 import {supabase} from '@/lib/supabase'
@@ -15,7 +16,7 @@ const words:Record<string,string[]>={
 export default function Campus853({lang}:{lang:string}){
  const w=words[lang]||words.en
  const [level,setLevel]=useState<Level>('all');const [period,setPeriod]=useState<'month'|'all'>('month');const [data,setData]=useState<Data|null>(null);const [error,setError]=useState(false);const [retry,setRetry]=useState(0)
- useEffect(()=>{let live=true;setData(null);setError(false);void(async()=>{try{const r=await supabase.rpc('de_campus_league_v853',{p_level:level,p_period:period});if(!live)return;if(r.error||!r.data){setError(true);return}setData(r.data as Data)}catch{if(live)setError(true)}})();return()=>{live=false}},[level,period,retry])
+ useEffect(()=>{let live=true;setData(null);setError(false);void(async()=>{try{const r=await arenaRpc('de_campus_league_v853',{p_level:level,p_period:period});if(!live)return;if(r.error||!r.data){setError(true);return}setData(r.data as Data)}catch{if(live)setError(true)}})();return()=>{live=false}},[level,period,retry])
  const fmt=(n:number)=>new Intl.NumberFormat(lang).format(n)
  return <section className="campus853" dir={lang==='ar'?'rtl':'ltr'}><div className="c853-head"><School size={40}/><div><small>{w[0]}</small><h2>{w[1]}</h2></div></div>
  <div className="c853-filters"><div>{levels.map(l=><button type="button" key={l} aria-pressed={l===level} onClick={()=>setLevel(l)}>{l==='all'?w[2]:l}</button>)}</div><div>{(['month','all'] as const).map((p,i)=><button type="button" key={p} aria-pressed={period===p} onClick={()=>setPeriod(p)}>{w[3+i]}</button>)}</div></div>

@@ -1,4 +1,5 @@
 'use client'
+import {arenaRpc} from '@/lib/arena/client'
 import {useCallback,useEffect,useRef,useState} from 'react'
 import Link from 'next/link'
 import {useLanguage} from '@/contexts/LanguageContext'
@@ -17,7 +18,7 @@ export default function Campus847({adminMode=false}:{adminMode?:boolean}){
  const {language}=useLanguage();const lang=String(language);const w=words[lang as keyof typeof words]||words.en;
  const [events,setEvents]=useState<EventRow[]>([]),[schools,setSchools]=useState<SchoolRow[]>([]),[admin,setAdmin]=useState(false),[loaded,setLoaded]=useState(false),[err,setErr]=useState(''),[busy,setBusy]=useState(false),[now,setNow]=useState(Date.now()),[current,setCurrent]=useState(''),[game,setGame]=useState<Game|null>(null),[accepted,setAccepted]=useState<Record<string,boolean>>({}),[selected,setSelected]=useState<Record<string,string>>({}),[title,setTitle]=useState(''),[level,setLevel]=useState('B1'),[a,setA]=useState(''),[b,setB]=useState(''),[date,setDate]=useState('');
  const offset=useRef(0), lock=useRef(false);
- const rpc=useCallback(async(action:string,id:string|null=null,data:Record<string,unknown>={})=>{const res=await supabase.rpc('de_campus_battle_v847',{p_action:action,p_id:id,p_data:data});if(res.error)throw Error(res.error.message);return res.data},[]);
+ const rpc=useCallback(async(action:string,id:string|null=null,data:Record<string,unknown>={})=>{const res=await arenaRpc('de_campus_battle_v847',{p_action:action,p_id:id,p_data:data});if(res.error)throw Error(res.error.message);return res.data},[]);
  const refresh=useCallback(async()=>{try{const d=await rpc('list');setEvents(d.events||[]);setSchools(d.schools||[]);setAdmin(!!d.admin);offset.current=Date.parse(d.server_time)-Date.now();setLoaded(true)}catch(e){setErr(String(e));setLoaded(true)}},[rpc]);
  useEffect(()=>{void refresh();const t=window.setInterval(()=>setNow(Date.now()+offset.current),1000);return()=>clearInterval(t)},[refresh]);
  useEffect(()=>{if(!current||game?.status==='finished'||game?.status==='cancelled')return;let active=true,pending=false;const load=async()=>{if(pending||lock.current)return true;pending=true;try{const d=await rpc('state',current);if(active&&!lock.current){offset.current=Date.parse(d.server_time)-Date.now();setGame(d)}return true}catch(e){if(active)setErr(String(e));return false}finally{pending=false}};const stop=startVisiblePolling(load,{intervalMs:game?.status==='running'?1000:15000,maxBackoffMs:30000});return()=>{active=false;stop()}},[current,rpc,game?.status]);

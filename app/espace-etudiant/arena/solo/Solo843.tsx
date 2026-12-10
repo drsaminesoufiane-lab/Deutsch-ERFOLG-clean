@@ -1,4 +1,5 @@
 'use client'
+import {arenaRpc} from '@/lib/arena/client'
 import {useEffect,useRef,useState} from 'react'
 import Link from 'next/link'
 import {Target,Zap,Heart,Trophy,CalendarDays,BookOpen,ArrowLeft,Volume2} from 'lucide-react'
@@ -23,7 +24,7 @@ export default function Solo843(){
  const locked=useRef(false),audio=useRef<AudioContext|null>(null),last=useRef(''),dialog=useRef<HTMLDialogElement>(null);
  function ctx(){try{if(!audio.current)audio.current=new AudioContext();void audio.current.resume().catch(()=>{});return audio.current}catch{return null}}
  function tone(notes:number[],gain=.045,vol=volume){const a=audio.current;if(!a||a.state!=='running')return;notes.forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+i*.15;o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0001,gain*vol/100),t+.035);g.gain.exponentialRampToValueAtTime(.0001,t+.24);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+.25)})}
- async function rpc<T,>(action:string,extra:Record<string,unknown>={}){const {data,error:e}=await supabase.rpc('de_solo_v843',{p_action:action,p_level:level,...extra});if(e)throw Error(e.message);return data as T}
+ async function rpc<T,>(action:string,extra:Record<string,unknown>={}){const {data,error:e}=await arenaRpc('de_solo_v843',{p_action:action,p_level:level,...extra});if(e)throw Error(e.message);return data as T}
  function store(r:Run){setOffset(new Date(r.server_time).getTime()-Date.now());setRun(r);const key=r.id+':'+r.idx+':'+r.state+':'+r.correct+':'+r.mistakes;if(last.current&&last.current!==key&&sound){if(r.state==='finished')tone(r.mode==='perfect'&&r.correct<20?[330,262]:r.mode==='survival'&&r.mistakes>=3?[330,262]:[523,659,784,1047]);else if(r.last_ok!==null)tone(r.last_ok?[660,880]:[220,165])}last.current=key}
  async function load(){if(locked.current)return;locked.current=true;setBusy(true);setError('');try{const h=await rpc<Home>('home');setHome(h);if(h.active)store(await rpc<Run>('state',{p_id:h.active}))}catch(e){setError(String((e as Error).message))}finally{locked.current=false;setBusy(false)}}
  async function act(action:string,extra:Record<string,unknown>){if(locked.current)return;locked.current=true;setBusy(true);setError('');try{store(await rpc<Run>(action,extra))}catch(e){setError(String((e as Error).message))}finally{locked.current=false;setBusy(false)}}

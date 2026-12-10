@@ -1,4 +1,5 @@
 'use client'
+import {arenaRpc} from '@/lib/arena/client'
 import {useEffect,useState} from 'react'
 import Link from 'next/link'
 import {ArrowLeft,Trophy,Flame,Medal,Target,History} from 'lucide-react'
@@ -23,7 +24,7 @@ type Data={stats:Stats;streak:number;month:string;leaders:{name:string;wins:numb
 export default function Hall851(){
  const {language}=useLanguage();const lang=String(language);const w=words[lang]||words.en;
  const [source,setSource]=useState<typeof sources[number]>('duel');const [level,setLevel]=useState<typeof levels[number]>('B1');const [retry,setRetry]=useState(0);const [data,setData]=useState<Data|null>(null);const [error,setError]=useState(false);
- useEffect(()=>{let alive=true;setData(null);setError(false);void (async()=>{try{const r=await supabase.rpc('de_hall_v851',{p_source:source,p_level:level});if(!alive)return;if(r.error||!r.data){setError(true);return}setData(r.data as Data)}catch{if(alive)setError(true)}})();return()=>{alive=false}},[source,level,retry]);
+ useEffect(()=>{let alive=true;setData(null);setError(false);void (async()=>{try{const r=await arenaRpc('de_hall_v851',{p_source:source,p_level:level});if(!alive)return;if(r.error||!r.data){setError(true);return}setData(r.data as Data)}catch{if(alive)setError(true)}})();return()=>{alive=false}},[source,level,retry]);
  const fmt=(d:string)=>new Intl.DateTimeFormat(lang==='ar'?'ar-MA':lang,{dateStyle:'medium',timeZone:'Africa/Casablanca'}).format(new Date(d));
  const trophies=data?[data.stats.duel_wins,data.stats.battle_wins,data.stats.championships,data.stats.campus_wins,data.stats.perfect_runs,data.stats.perfect_daily]:[];
  return <main className="hall851" dir={lang==='ar'?'rtl':'ltr'}><Link className="h851-back" href="/espace-etudiant/arena"><ArrowLeft size={17}/>{w[0]}</Link><header><Trophy size={52}/><div><small>DEUTSCH ARENA · V85.1</small><h1>{w[1]}</h1><p>{w[2]}</p></div></header>

@@ -1,4 +1,5 @@
 'use client'
+import {arenaRpc} from '@/lib/arena/client'
 import {useEffect,useState} from 'react'
 import {supabase} from '@/lib/supabase'
 const words={
@@ -13,7 +14,7 @@ export function useArenaEventsV848(account:string|null,lang:string){
  useEffect(()=>{if(!account)return;let live=true,busy=false;const id=account;
   async function load(){if(!live||busy||document.hidden)return;busy=true;try{
    const {data:{session}}=await supabase.auth.getSession();if(!live||session?.user.id!==id)return;
-   const {data,error}=await supabase.rpc('de_arena_event_notices_v848');
+   const {data,error}=await arenaRpc('de_arena_event_notices_v848');
    const {data:{session:current}}=await supabase.auth.getSession();
    if(live&&!error&&current?.user.id===id&&Array.isArray(data))setSnapshot({account:id,rows:data as EventRow[]});
   }catch{/* keep existing notifications if network unavailable */}finally{busy=false}}
