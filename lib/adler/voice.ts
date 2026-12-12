@@ -1,74 +1,136 @@
-const clips = {
-  perfect: '/adler/score-perfect.wav',
-  high: '/adler/score-high.wav',
-  good: '/adler/score-good.wav',
-  encouragement: '/adler/score-encouragement.wav',
-} as const
+import { supabase } from '@/lib/supabase'
 
-const players = new Map<keyof typeof clips, HTMLAudioElement>()
-const START_DEADLINE_MS = 250
+const prepared = new Map<string, Promise<Blob>>()
+const decoded = new WeakMap<Blob, Promise<AudioBuffer>>()
+const controllers = new Set<AbortController>()
+let audioContext: AudioContext | null = null
+let activeSource: AudioBufferSourceNode | null = null
+let playbackSequence = 0
 
-/** Preload the short, local German clips before a result can arrive. */
+export function adlerScoreSpeech(correct: number, total: number, scorePercent: number) {
+  const correctSafe = Math.max(0, Math.round(correct))
+  const totalSafe = Math.max(1, Math.round(total))
+  const percentSafe = Math.max(0, Math.min(100, Math.round(scorePercent)))
+  const praise = percentSafe === 100 ? 'Ausgezeichnet, eine perfekte Leistung!' : percentSafe >= 70 ? 'Gut gemacht, du hast die Übung abgeschlossen.' : 'Danke für deine Arbeit. Übung macht dich sicherer.'
+  return `Du hast ${correctSafe} von ${totalSafe} Aufgaben richtig. Dein Ergebnis: ${percentSafe} von 100 Punkten. ${praise}`
+}
+
+function getAudioContext(): AudioContext | null {
+  if (typeof window === 'undefined') return null
+  try {
+    const AudioContextCtor = window.AudioContext || (window as typeof window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
+    if (!AudioContextCtor) return null
+    audioContext ||= new AudioContextCtor()
+    return audioContext
+  } catch {
+    return null
+  }
+}
+
+/** Create and warm the Web Audio context before a result; resume is called in the answer gesture. */
 export function preloadAdlerVoice(): void {
-  if (typeof window === 'undefined' || typeof Audio === 'undefined') return
-  for (const [key, src] of Object.entries(clips) as [keyof typeof clips, string][]) {
-    if (players.has(key)) continue
-    const audio = new Audio(src)
-    audio.preload = 'auto'
-    audio.load()
-    players.set(key, audio)
-  }
-}
-
-function clipForScore(scorePercent: number): keyof typeof clips {
-  if (scorePercent >= 100) return 'perfect'
-  if (scorePercent >= 80) return 'high'
-  if (scorePercent >= 60) return 'good'
-  return 'encouragement'
-}
-
-/** Start an already-preloaded local clip; abandon it if it does not start promptly. */
-export function playAdlerScoreVoice(_correct: number, _total: number, scorePercent: number, sequence?: number): void {
   if (typeof window === 'undefined') return
-  preloadAdlerVoice()
-  const audio = players.get(clipForScore(Math.max(0, Math.min(100, scorePercent))))
-  if (!audio) return
+  // Supabase keeps the current session locally; reading it here avoids adding auth work
+  // to the result path. No TTS request is made until a score actually exists.
+  void supabase.auth.getSession()
+  getAudioContext()
+}
 
-  stopAdlerScoreVoice()
-  audio.currentTime = 0
-  const markPrefix = sequence === undefined ? null : `adler-score-${sequence}`
-  let settled = false
-  const deadline = window.setTimeout(() => {
-    if (settled) return
-    settled = true
-    audio.pause()
-    audio.currentTime = 0
-  }, START_DEADLINE_MS)
-  const started = () => {
-    if (settled) return
-    settled = true
-    window.clearTimeout(deadline)
-    audio.removeEventListener('playing', started)
-    if (markPrefix) {
-      const audioMark = `${markPrefix}-audio`
-      performance.mark(audioMark)
-      try { performance.measure(`${markPrefix}-voice-start-ms`, `${markPrefix}-trigger`, audioMark) } catch { /* Measurement is optional. */ }
-    }
+/** Must be called synchronously from the student's final answer interaction for Safari autoplay. */
+export function unlockAdlerVoice(): void {
+  const context = getAudioContext()
+  if (!context) return
+  try {
+    if (context.state !== 'running') void context.resume().catch(() => undefined)
+    const silent = context.createBuffer(1, 1, context.sampleRate)
+    const source = context.createBufferSource()
+    source.buffer = silent
+    source.connect(context.destination)
+    source.start(0)
+  } catch {
+    // The result card remains usable when the browser or device blocks audio.
   }
-  audio.addEventListener('playing', started, { once: true })
-  void audio.play().then(started).catch(() => {
-    if (settled) return
-    settled = true
-    window.clearTimeout(deadline)
-    audio.removeEventListener('playing', started)
-    audio.pause()
-    audio.currentTime = 0
-  })
+}
+
+export async function prepareAdlerScoreVoice(correct: number, total: number, scorePercent: number): Promise<Blob> {
+  const text = adlerScoreSpeech(correct, total, scorePercent)
+  const cached = prepared.get(text)
+  if (cached) return cached
+
+  const controller = new AbortController()
+  controllers.add(controller)
+  const request = (async () => {
+    const { data, error } = await supabase.auth.getSession()
+    const token = data.session?.access_token
+    if (error || !token) throw new Error('unauthorized')
+    const response = await fetch('/api/fadwa/voice', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ text, consent: true }),
+      signal: controller.signal,
+    })
+    if (!response.ok) throw new Error(`voice_${response.status}`)
+    const blob = await response.blob()
+    if (blob.size <= 44) throw new Error('voice_empty')
+    return blob
+  })()
+  prepared.set(text, request)
+  try {
+    return await request
+  } catch (error) {
+    if (prepared.get(text) === request) prepared.delete(text)
+    throw error
+  } finally {
+    controllers.delete(controller)
+  }
+}
+
+function decode(blob: Blob): Promise<AudioBuffer> {
+  const existing = decoded.get(blob)
+  if (existing) return existing
+  const context = getAudioContext()
+  if (!context) return Promise.reject(new Error('audio_unavailable'))
+  const request = blob.arrayBuffer().then(data => context.decodeAudioData(data))
+  decoded.set(blob, request)
+  return request
+}
+
+/** Plays only the original Gemini recording; never falls back to browser speech synthesis. */
+export async function playAdlerScoreVoice(blob: Blob): Promise<boolean> {
+  const token = ++playbackSequence
+  stopSource()
+  const context = getAudioContext()
+  if (!context) return false
+  try {
+    if (context.state !== 'running') await context.resume()
+    const buffer = await decode(blob)
+    if (token !== playbackSequence || context.state !== 'running') return false
+    const source = context.createBufferSource()
+    activeSource = source
+    source.buffer = buffer
+    source.connect(context.destination)
+    source.onended = () => {
+      if (activeSource === source) activeSource = null
+    }
+    source.start(0)
+    return true
+  } catch {
+    return false
+  }
+}
+
+function stopSource(): void {
+  const source = activeSource
+  activeSource = null
+  if (!source) return
+  source.onended = null
+  try { source.stop() } catch { /* It may already have ended. */ }
+  try { source.disconnect() } catch { /* Best effort cleanup. */ }
 }
 
 export function stopAdlerScoreVoice(): void {
-  for (const audio of players.values()) {
-    audio.pause()
-    audio.currentTime = 0
-  }
+  playbackSequence += 1
+  stopSource()
+  for (const controller of controllers) controller.abort()
+  controllers.clear()
 }
