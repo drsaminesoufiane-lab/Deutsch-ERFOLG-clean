@@ -9,8 +9,8 @@ export function adlerScoreSpeech(correct: number, total: number, scorePercent: n
   const correctSafe = Math.max(0, Math.round(correct))
   const totalSafe = Math.max(1, Math.round(total))
   const percentSafe = Math.max(0, Math.min(100, Math.round(scorePercent)))
-  const praise = percentSafe === 100 ? 'Ausgezeichnet, eine perfekte Leistung!' : percentSafe >= 70 ? 'Gut gemacht, du hast die Übung abgeschlossen.' : 'Danke für deine Arbeit. Übung macht dich sicherer.'
-  return `Du hast ${correctSafe} von ${totalSafe} Aufgaben richtig. Dein Ergebnis: ${percentSafe} von 100 Punkten. ${praise}`
+  const praise = percentSafe === 100 ? 'Alles richtig. Ausgezeichnet!' : percentSafe >= 70 ? 'Gut gemacht!' : 'Weiter üben. Du schaffst das!'
+  return `${correctSafe} von ${totalSafe} richtig. ${percentSafe} Punkte. ${praise}`
 }
 
 export async function prepareAdlerScoreVoice(correct: number, total: number, scorePercent: number): Promise<Blob> {
@@ -52,4 +52,11 @@ export function playAdlerScoreVoice(blob: Blob): Promise<boolean> {
     player.currentTime = 0
     return player.play().then(() => true).catch(() => false)
   } catch { return Promise.resolve(false) }
+}
+
+export function stopAdlerScoreVoice(): void {
+  if (!activePlayer) return
+  activePlayer.pause()
+  activePlayer.currentTime = 0
+  activePlayer = null
 }

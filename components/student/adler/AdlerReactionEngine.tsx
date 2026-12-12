@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 import { useLanguage } from '@/contexts/LanguageContext'
 import { Check, Sparkles, Volume2, X } from 'lucide-react'
 import { ADLER_REACTION_EVENT, ADLER_REACTION_PREF_EVENT, isAdlerReactionsEnabled, setAdlerReactionsEnabled, setAdlerLearnerLevel, type AdlerLevel, type AdlerReactionKind, type AdlerReactionPayload } from '@/lib/adler/reactions'
-import { playAdlerScoreVoice, prepareAdlerScoreVoice } from '@/lib/adler/voice'
+import { playAdlerScoreVoice, prepareAdlerScoreVoice, stopAdlerScoreVoice } from '@/lib/adler/voice'
 import '@/components/student/adler/adler-reactions.css'
 import { supabase } from '@/lib/supabase'
 
@@ -17,31 +17,49 @@ export default function AdlerReactionEngine() {
   const [enabled, setEnabled] = useState(true)
   const [voiceState, setVoiceState] = useState<VoiceState | null>(null)
   const scoreDialog = useRef<HTMLDialogElement>(null)
+  const reactionSequence = useRef(0)
+  const activePriority = useRef(0)
   const suppressReactions = useRef(false)
   suppressReactions.current = !!path?.includes('/examens/session/') || !!path?.includes('/speaking-training/session/')
   useEffect(() => {
     setEnabled(isAdlerReactionsEnabled())
+    const mascot = new Image()
+    mascot.src = '/adler/adler-ai.webp'
     const syncLevel = (user: { user_metadata?: Record<string, unknown> } | null) => { setAdlerLearnerLevel(user?.user_metadata?.niveau ?? user?.user_metadata?.level) }
     void supabase.auth.getSession().then(({ data }) => syncLevel(data.session?.user ?? null))
     const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => syncLevel(session?.user ?? null))
     const reaction = (event: Event) => {
       const payload = (event as CustomEvent<AdlerReactionPayload>).detail
       if (!payload?.text || suppressReactions.current || !isAdlerReactionsEnabled()) return
-      setNotice({ ...payload, id: Date.now(), kind: payload.kind, text: payload.text })
+      const priority = ({ correct: 1, incorrect: 1, dictionary: 1, help: 2, streak: 3, reward: 4, unlock: 4, result: 5, perfect: 6 } as const)[payload.kind]
+      if (priority < activePriority.current) return
+      activePriority.current = priority
+      reactionSequence.current += 1
+      stopAdlerScoreVoice()
+      setNotice({ ...payload, id: reactionSequence.current, kind: payload.kind, text: payload.text })
     }
-    const preference = (event: Event) => setEnabled((event as CustomEvent<boolean>).detail)
+    const preference = (event: Event) => {
+      const next = (event as CustomEvent<boolean>).detail
+      setEnabled(next)
+      if (!next) {
+        setNotice(null)
+        stopAdlerScoreVoice()
+        if (scoreDialog.current?.open) scoreDialog.current.close()
+      }
+    }
     window.addEventListener(ADLER_REACTION_EVENT, reaction)
     window.addEventListener(ADLER_REACTION_PREF_EVENT, preference)
     return () => { subscription.unsubscribe(); window.removeEventListener(ADLER_REACTION_EVENT, reaction); window.removeEventListener(ADLER_REACTION_PREF_EVENT, preference) }
   }, [])
-  useEffect(() => { setNotice(null); scoreDialog.current?.close() }, [path])
+  useEffect(() => { setNotice(null); stopAdlerScoreVoice(); scoreDialog.current?.close() }, [path])
+  useEffect(() => { if (!notice) activePriority.current = 0 }, [notice])
   useEffect(() => {
     if (suppressReactions.current || notice?.scorePercent === undefined || notice.correct === undefined || notice.total === undefined) {
       if (scoreDialog.current?.open) scoreDialog.current.close()
       setVoiceState(null)
       return
     }
-    if (!scoreDialog.current?.open) scoreDialog.current?.showModal()
+    if (!scoreDialog.current?.open) scoreDialog.current?.show()
     const id = notice.id
     let cancelled = false
     setVoiceState({ id, blob: null, phase: 'loading' })
@@ -56,7 +74,8 @@ export default function AdlerReactionEngine() {
   }, [notice])
   useEffect(() => {
     if (!notice || notice.scorePercent !== undefined) return
-    const timer = window.setTimeout(() => setNotice(null), 4200)
+    const duration = ['perfect', 'unlock', 'reward'].includes(notice.kind) ? 2800 : 1500
+    const timer = window.setTimeout(() => setNotice(current => current?.id === notice.id ? null : current), duration)
     return () => window.clearTimeout(timer)
   }, [notice])
   async function playScoreAgain() {
@@ -75,7 +94,7 @@ export default function AdlerReactionEngine() {
   const celebratory = notice && ['perfect', 'unlock', 'reward'].includes(notice.kind)
   const hasScore = notice?.scorePercent !== undefined && notice.correct !== undefined && notice.total !== undefined
   return <div className="adler-reaction-dock" aria-live="polite" aria-atomic="true">
-    {notice && hasScore && <dialog ref={scoreDialog} className="adler-score-dialog" aria-labelledby="adler-score-title" dir={language === 'ar' ? 'rtl' : 'ltr'} lang={language} onClose={() => setNotice(current => current?.scorePercent === undefined ? current : null)}>
+    {notice && hasScore && <dialog ref={scoreDialog} className="adler-score-dialog" aria-labelledby="adler-score-title" aria-live="polite" dir={language === 'ar' ? 'rtl' : 'ltr'} lang={language} onClose={() => setNotice(current => current?.scorePercent === undefined ? current : null)}>
       <div className="adler-score-card" key={notice.id}>
         <button type="button" className="adler-score-close" aria-label={labels[2]} onClick={() => scoreDialog.current?.close()}><X size={17}/></button>
         <div className="adler-score-top"><span className="adler-score-eagle"><img src="/adler/adler-ai.webp" width="54" height="54" alt=""/><i><Check size={14}/></i></span><div><small>ADLER AI · {labels[4]}</small><h2 id="adler-score-title">{notice.scorePercent === 100 ? 'Herzlichen Glückwunsch!' : notice.text}</h2></div></div>
