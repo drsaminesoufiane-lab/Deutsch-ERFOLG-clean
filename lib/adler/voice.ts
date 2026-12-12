@@ -1,62 +1,74 @@
-import { supabase } from '@/lib/supabase'
+const clips = {
+  perfect: '/adler/score-perfect.wav',
+  high: '/adler/score-high.wav',
+  good: '/adler/score-good.wav',
+  encouragement: '/adler/score-encouragement.wav',
+} as const
 
-const prepared = new Map<string, Promise<Blob>>()
-const objectUrls = new WeakMap<Blob, string>()
-const players = new WeakMap<Blob, HTMLAudioElement>()
-let activePlayer: HTMLAudioElement | null = null
+const players = new Map<keyof typeof clips, HTMLAudioElement>()
+const START_DEADLINE_MS = 250
 
-export function adlerScoreSpeech(correct: number, total: number, scorePercent: number) {
-  const correctSafe = Math.max(0, Math.round(correct))
-  const totalSafe = Math.max(1, Math.round(total))
-  const percentSafe = Math.max(0, Math.min(100, Math.round(scorePercent)))
-  const praise = percentSafe === 100 ? 'Alles richtig. Ausgezeichnet!' : percentSafe >= 70 ? 'Gut gemacht!' : 'Weiter üben. Du schaffst das!'
-  return `${correctSafe} von ${totalSafe} richtig. ${percentSafe} Punkte. ${praise}`
+/** Preload the short, local German clips before a result can arrive. */
+export function preloadAdlerVoice(): void {
+  if (typeof window === 'undefined' || typeof Audio === 'undefined') return
+  for (const [key, src] of Object.entries(clips) as [keyof typeof clips, string][]) {
+    if (players.has(key)) continue
+    const audio = new Audio(src)
+    audio.preload = 'auto'
+    audio.load()
+    players.set(key, audio)
+  }
 }
 
-export async function prepareAdlerScoreVoice(correct: number, total: number, scorePercent: number): Promise<Blob> {
-  const text = adlerScoreSpeech(correct, total, scorePercent)
-  const cached = prepared.get(text)
-  if (cached) return cached
-
-  const request = (async () => {
-    const { data, error } = await supabase.auth.getSession()
-    const token = data.session?.access_token
-    if (error || !token) throw new Error('unauthorized')
-    const response = await fetch('/api/fadwa/voice', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
-      body: JSON.stringify({ text, consent: true }),
-    })
-    if (!response.ok) throw new Error(`voice_${response.status}`)
-    const blob = await response.blob()
-    if (blob.size <= 44) throw new Error('voice_empty')
-    return blob
-  })()
-  prepared.set(text, request)
-  try { return await request } catch (error) { prepared.delete(text); throw error }
+function clipForScore(scorePercent: number): keyof typeof clips {
+  if (scorePercent >= 100) return 'perfect'
+  if (scorePercent >= 80) return 'high'
+  if (scorePercent >= 60) return 'good'
+  return 'encouragement'
 }
 
-// Call directly from the replay button: audio.play() runs inside that user gesture,
-// which is required by mobile browser autoplay policies.
-export function playAdlerScoreVoice(blob: Blob): Promise<boolean> {
-  try {
-    let player = players.get(blob)
-    if (!player) {
-      let url = objectUrls.get(blob)
-      if (!url) { url = URL.createObjectURL(blob); objectUrls.set(blob, url) }
-      player = new Audio(url)
-      players.set(blob, player)
+/** Start an already-preloaded local clip; abandon it if it does not start promptly. */
+export function playAdlerScoreVoice(_correct: number, _total: number, scorePercent: number, sequence?: number): void {
+  if (typeof window === 'undefined') return
+  preloadAdlerVoice()
+  const audio = players.get(clipForScore(Math.max(0, Math.min(100, scorePercent))))
+  if (!audio) return
+
+  stopAdlerScoreVoice()
+  audio.currentTime = 0
+  const markPrefix = sequence === undefined ? null : `adler-score-${sequence}`
+  let settled = false
+  const deadline = window.setTimeout(() => {
+    if (settled) return
+    settled = true
+    audio.pause()
+    audio.currentTime = 0
+  }, START_DEADLINE_MS)
+  const started = () => {
+    if (settled) return
+    settled = true
+    window.clearTimeout(deadline)
+    audio.removeEventListener('playing', started)
+    if (markPrefix) {
+      const audioMark = `${markPrefix}-audio`
+      performance.mark(audioMark)
+      try { performance.measure(`${markPrefix}-voice-start-ms`, `${markPrefix}-trigger`, audioMark) } catch { /* Measurement is optional. */ }
     }
-    if (activePlayer && activePlayer !== player) { activePlayer.pause(); activePlayer.currentTime = 0 }
-    activePlayer = player
-    player.currentTime = 0
-    return player.play().then(() => true).catch(() => false)
-  } catch { return Promise.resolve(false) }
+  }
+  audio.addEventListener('playing', started, { once: true })
+  void audio.play().then(started).catch(() => {
+    if (settled) return
+    settled = true
+    window.clearTimeout(deadline)
+    audio.removeEventListener('playing', started)
+    audio.pause()
+    audio.currentTime = 0
+  })
 }
 
 export function stopAdlerScoreVoice(): void {
-  if (!activePlayer) return
-  activePlayer.pause()
-  activePlayer.currentTime = 0
-  activePlayer = null
+  for (const audio of players.values()) {
+    audio.pause()
+    audio.currentTime = 0
+  }
 }

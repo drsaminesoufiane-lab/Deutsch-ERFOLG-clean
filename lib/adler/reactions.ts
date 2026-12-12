@@ -25,6 +25,8 @@ const messages: Record<AdlerLevel, Record<AdlerReactionKind, readonly string[]>>
 const lastIndex = new Map<string, number>()
 let reactionSequence = 0
 let activeLevel: AdlerLevel = 'B1'
+let lastScoreSignature = ''
+let lastScoreAt = 0
 
 export function setAdlerLearnerLevel(value: unknown): void {
   const normalized = typeof value === 'string' ? value.toUpperCase() : ''
@@ -59,6 +61,11 @@ export function triggerAdlerScore(correct: number, total: number, level: AdlerLe
   const safeTotal = Math.max(1, Math.round(total))
   const safeCorrect = Math.max(0, Math.min(safeTotal, Math.round(correct)))
   const scorePercent = Math.round(safeCorrect / safeTotal * 100)
+  const signature = `${safeCorrect}:${safeTotal}:${scorePercent}`
+  const now = performance.now()
+  if (signature === lastScoreSignature && now - lastScoreAt < 500) return
+  lastScoreSignature = signature
+  lastScoreAt = now
   const kind: AdlerReactionKind = scorePercent === 100 ? 'perfect' : 'result'
   const choices = messages[level][kind]
   const key = `${level}:${kind}`
@@ -67,6 +74,7 @@ export function triggerAdlerScore(correct: number, total: number, level: AdlerLe
   if (choices.length > 1 && index === previous) index = (index + 1) % choices.length
   lastIndex.set(key, index)
   reactionSequence++
+  performance.mark(`adler-score-${reactionSequence}-trigger`)
   window.dispatchEvent(new CustomEvent<AdlerReactionPayload>(ADLER_REACTION_EVENT, {
     detail: { kind, level, text: choices[index], correct: safeCorrect, total: safeTotal, scorePercent, sequence: reactionSequence },
   }))
