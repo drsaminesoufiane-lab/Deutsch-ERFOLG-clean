@@ -1,0 +1,1900 @@
+{
+  "package_id": "goethe-b1-modelltest-04",
+  "provider": "goethe",
+  "level": "b1",
+  "catalog_number": 4,
+  "status": "partial-content-audio-pending",
+  "original": true,
+  "lesen_reference": "goethe-b1-lesen-04",
+  "editorial_note": "Modelltest Goethe B1 original : Hören complet avec scripts/traductions et audio en attente ; Schreiben et Sprechen complets en brouillon. Le Lesen existant est référencé et reste inchangé. Évaluation IA pédagogique, non officielle. Aucun audio généré ni publié.",
+  "revisions": [
+    {
+      "model": "goethe-b1-m04-hoeren",
+      "providers": [
+        "goethe"
+      ],
+      "level": "b1",
+      "free_access": false,
+      "content": {
+        "title": "Goethe B1 · Hören · Modelltest 04 · Stadt und Alltag",
+        "minutes": 40,
+        "pass": 60,
+        "skill": "hoeren",
+        "catalog_number": 4,
+        "status": "draft-content-audio-pending",
+        "original": true,
+        "audio_status": "script-ready-audio-pending",
+        "parts": [
+          {
+            "title": "Teil 1 · Kurze Informationen",
+            "instruction": "Sie hören fünf kurze Texte. Zu jedem Text lösen Sie zuerst eine Richtig/Falsch-Aufgabe und danach eine Aufgabe mit drei Antwortmöglichkeiten. Sie hören jeden Text zweimal.",
+            "translations": {
+              "fr": {
+                "instruction": "Vous allez entendre cinq annonces courtes, deux fois chacune. Pour chaque annonce, répondez d’abord par vrai ou faux, puis choisissez une réponse parmi trois propositions.",
+                "title": "Informations pratiques en ville"
+              },
+              "en": {
+                "instruction": "You will hear five short announcements, each twice. For each one, first decide whether a statement is true or false, then choose one answer from three options.",
+                "title": "Practical information around town"
+              },
+              "ar": {
+                "instruction": "ستسمع خمس إعلانات قصيرة، مرتين لكل إعلان. لكل إعلان، حدد أولًا إن كانت العبارة صحيحة أم خاطئة، ثم اختر إجابة واحدة من ثلاثة خيارات.",
+                "title": "معلومات عملية في المدينة"
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Ansagen, etwa 130 Wörter pro Minute. Die fünf Meldungen werden jeweils zweimal abgespielt, mit einer kurzen natürlichen Pause zwischen den Meldungen. Keine Musik oder Geräusche.",
+              "speakers": [
+                {
+                  "speaker": "Ansage",
+                  "voice": "de-female-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Ansage",
+                  "text": "Achtung auf Gleis 3. Der Regionalzug nach Bonn fährt heute nicht von Gleis 3, sondern von Gleis 5 ab. Die Abfahrt bleibt um 8 Uhr 17."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Die Stadtbibliothek schließt am Samstag schon um 13 Uhr. Wer Bücher zurückgeben möchte, kann sie bis 12.45 Uhr am Automaten neben dem Haupteingang abgeben."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "An der Fahrradstation am Markt funktioniert die App heute nicht. Scannen Sie bitte den QR-Code am Fahrrad oder fragen Sie den Mitarbeiter im roten Informationswagen."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Ihre Sprechstunde bei Dr. Keller findet nicht am Mittwoch, sondern am Donnerstag statt. Bitte kommen Sie zehn Minuten früher, damit wir Ihre Daten aufnehmen können."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Am Sonntag beginnt die Führung durch das Stadtmuseum um 11 Uhr. Treffpunkt ist nicht an der Kasse, sondern im Innenhof vor dem großen Brunnen."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: render only the exact German turns in their given order; preserve every word, name, number and negation; add no content. German standard pronunciation, clear natural B1 pace (about 130 words/minute), short natural pauses. Use one consistent natural German voice for Ansage. The exam plays this recording twice. No music or sound effects. Human audition and approval required before publication."
+            },
+            "audio_transcript": "1. Achtung auf Gleis 3. Der Regionalzug nach Bonn fährt heute nicht von Gleis 3, sondern von Gleis 5 ab. Die Abfahrt bleibt um 8 Uhr 17.\n2. Die Stadtbibliothek schließt am Samstag schon um 13 Uhr. Wer Bücher zurückgeben möchte, kann sie bis 12.45 Uhr am Automaten neben dem Haupteingang abgeben.\n3. An der Fahrradstation am Markt funktioniert die App heute nicht. Scannen Sie bitte den QR-Code am Fahrrad oder fragen Sie den Mitarbeiter im roten Informationswagen.\n4. Ihre Sprechstunde bei Dr. Keller findet nicht am Mittwoch, sondern am Donnerstag statt. Bitte kommen Sie zehn Minuten früher, damit wir Ihre Daten aufnehmen können.\n5. Am Sonntag beginnt die Führung durch das Stadtmuseum um 11 Uhr. Treffpunkt ist nicht an der Kasse, sondern im Innenhof vor dem großen Brunnen.",
+            "audio_translations": {
+              "fr": "1. Attention, voie 3. Le train régional pour Bonn part aujourd’hui de la voie 5 et non de la voie 3. Le départ reste fixé à 8 h 17.\n2. La bibliothèque municipale ferme dès 13 heures samedi. Les livres peuvent être rendus jusqu’à 12 h 45 à l’automate près de l’entrée principale.\n3. L’application de la station de vélos sur la place du marché ne fonctionne pas aujourd’hui. Scannez le code QR sur le vélo ou demandez au membre du personnel dans la remorque d’information rouge.\n4. Votre consultation chez le Dr Keller n’aura pas lieu mercredi, mais jeudi. Veuillez arriver dix minutes plus tôt afin que nous puissions enregistrer vos informations.\n5. Dimanche, la visite guidée du musée municipal commence à 11 heures. Le rendez-vous n’est pas à la caisse, mais dans la cour intérieure devant la grande fontaine.",
+              "en": "1. Attention on platform 3. The regional train to Bonn will depart from platform 5 today, not platform 3. It still leaves at 8:17.\n2. The city library closes at 1 p.m. on Saturday. Books can be returned until 12:45 p.m. at the machine beside the main entrance.\n3. The app at the bicycle station in the market square is not working today. Please scan the QR code on the bicycle or ask the staff member in the red information trailer.\n4. Your appointment with Dr Keller is not on Wednesday but on Thursday. Please arrive ten minutes early so we can record your details.\n5. The guided tour of the city museum starts at 11 a.m. on Sunday. Meet in the courtyard in front of the large fountain, not at the ticket desk.",
+              "ar": "1. تنبيه في الرصيف 3. سيغادر القطار الإقليمي المتجه إلى بون اليوم من الرصيف 5 بدلًا من الرصيف 3. ويبقى موعد المغادرة في الساعة 8:17.\n2. ستغلق المكتبة العامة يوم السبت عند الساعة الواحدة ظهرًا. ويمكن إعادة الكتب حتى الساعة 12:45 عند الجهاز بجوار المدخل الرئيسي.\n3. لا يعمل التطبيق اليوم في محطة الدراجات بساحة السوق. امسح رمز الاستجابة السريعة الموجود على الدراجة أو اسأل الموظف في مقطورة المعلومات الحمراء.\n4. موعدك عند الدكتورة كيلر ليس يوم الأربعاء بل يوم الخميس. يرجى الحضور قبل الموعد بعشر دقائق لتسجيل بياناتك.\n5. تبدأ الجولة الإرشادية في متحف المدينة يوم الأحد الساعة 11 صباحًا. نقطة اللقاء في الفناء الداخلي أمام النافورة الكبيرة، وليس عند شباك التذاكر."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "texts": [],
+            "questions": [
+              {
+                "id": "gob1m04h1-01",
+                "prompt": "Die Regionalbahn nach Bonn fährt heute von Gleis 3 ab.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Der Zug fährt heute von Gleis 5 ab.",
+                "evidence": "Der Regionalzug nach Bonn fährt heute nicht von Gleis 3, sondern von Gleis 5 ab.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le train régional pour Bonn part aujourd’hui de la voie 3.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Le train part aujourd’hui de la voie 5."
+                  },
+                  "en": {
+                    "prompt": "The regional train to Bonn leaves from platform 3 today.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The train leaves from platform 5 today."
+                  },
+                  "ar": {
+                    "prompt": "سيغادر القطار الإقليمي المتجه إلى بون اليوم من الرصيف 3.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يغادر القطار اليوم من الرصيف 5."
+                  }
+                }
+              },
+              {
+                "id": "gob1m04h1-02",
+                "prompt": "Wann fährt der Zug nach Bonn ab?",
+                "options": [
+                  "Um 8 Uhr 07.",
+                  "Um 8 Uhr 17.",
+                  "Um 8 Uhr 27."
+                ],
+                "answer": 1,
+                "why": "Die Abfahrt bleibt um 8 Uhr 17.",
+                "evidence": "Die Abfahrt bleibt um 8 Uhr 17.",
+                "translations": {
+                  "fr": {
+                    "prompt": "À quelle heure part le train pour Bonn ?",
+                    "options": [
+                      "À 8 h 07.",
+                      "À 8 h 17.",
+                      "À 8 h 27."
+                    ],
+                    "why": "Le train part à 8 h 17."
+                  },
+                  "en": {
+                    "prompt": "When does the train to Bonn leave?",
+                    "options": [
+                      "At 8:07.",
+                      "At 8:17.",
+                      "At 8:27."
+                    ],
+                    "why": "The train leaves at 8:17."
+                  },
+                  "ar": {
+                    "prompt": "متى يغادر القطار المتجه إلى بون؟",
+                    "options": [
+                      "الساعة 8:07.",
+                      "الساعة 8:17.",
+                      "الساعة 8:27."
+                    ],
+                    "why": "يغادر القطار في الساعة 8:17."
+                  }
+                }
+              },
+              {
+                "id": "gob1m04h1-03",
+                "prompt": "Die Stadtbibliothek schließt am Samstag um 14 Uhr.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Die Bibliothek schließt schon um 13 Uhr.",
+                "evidence": "Die Stadtbibliothek schließt am Samstag schon um 13 Uhr.",
+                "translations": {
+                  "fr": {
+                    "prompt": "La bibliothèque municipale ferme samedi à 14 heures.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La bibliothèque ferme dès 13 heures."
+                  },
+                  "en": {
+                    "prompt": "The city library closes at 2 p.m. on Saturday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The library closes at 1 p.m."
+                  },
+                  "ar": {
+                    "prompt": "ستغلق المكتبة العامة يوم السبت الساعة الثانية ظهرًا.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "تغلق المكتبة عند الساعة الواحدة ظهرًا."
+                  }
+                }
+              },
+              {
+                "id": "gob1m04h1-04",
+                "prompt": "Bis wann kann man Bücher am Automaten zurückgeben?",
+                "options": [
+                  "Bis 12.30 Uhr.",
+                  "Bis 12.45 Uhr.",
+                  "Bis 13 Uhr."
+                ],
+                "answer": 1,
+                "why": "Bücher können bis 12.45 Uhr am Automaten abgegeben werden.",
+                "evidence": "kann sie bis 12.45 Uhr am Automaten neben dem Haupteingang abgeben",
+                "translations": {
+                  "fr": {
+                    "prompt": "Jusqu’à quelle heure peut-on rendre les livres à l’automate ?",
+                    "options": [
+                      "Jusqu’à 12 h 30.",
+                      "Jusqu’à 12 h 45.",
+                      "Jusqu’à 13 h."
+                    ],
+                    "why": "On peut rendre les livres jusqu’à 12 h 45."
+                  },
+                  "en": {
+                    "prompt": "Until what time can books be returned at the machine?",
+                    "options": [
+                      "Until 12:30 p.m.",
+                      "Until 12:45 p.m.",
+                      "Until 1 p.m."
+                    ],
+                    "why": "Books can be returned until 12:45 p.m."
+                  },
+                  "ar": {
+                    "prompt": "حتى أي ساعة يمكن إعادة الكتب عند الجهاز؟",
+                    "options": [
+                      "حتى 12:30.",
+                      "حتى 12:45.",
+                      "حتى الواحدة ظهرًا."
+                    ],
+                    "why": "يمكن إعادة الكتب حتى الساعة 12:45."
+                  }
+                }
+              },
+              {
+                "id": "gob1m04h1-05",
+                "prompt": "Die App an der Fahrradstation am Markt funktioniert heute.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Die Ansage sagt, dass die App heute nicht funktioniert.",
+                "evidence": "An der Fahrradstation am Markt funktioniert die App heute nicht.",
+                "translations": {
+                  "fr": {
+                    "prompt": "L’application de la station de vélos sur la place du marché fonctionne aujourd’hui.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "L’annonce précise que l’application ne fonctionne pas aujourd’hui."
+                  },
+                  "en": {
+                    "prompt": "The app at the bicycle station in the market square is working today.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The announcement says that the app is not working today."
+                  },
+                  "ar": {
+                    "prompt": "يعمل تطبيق محطة الدراجات في ساحة السوق اليوم.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يذكر الإعلان أن التطبيق لا يعمل اليوم."
+                  }
+                }
+              },
+              {
+                "id": "gob1m04h1-06",
+                "prompt": "Was können Kundinnen und Kunden an der Station tun?",
+                "options": [
+                  "Den QR-Code am Fahrrad scannen.",
+                  "Das Fahrrad zur Bibliothek bringen.",
+                  "Die App neu installieren lassen."
+                ],
+                "answer": 0,
+                "why": "Die Ansage empfiehlt, den QR-Code am Fahrrad zu scannen.",
+                "evidence": "Scannen Sie bitte den QR-Code am Fahrrad oder fragen Sie den Mitarbeiter im roten Informationswagen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que peuvent faire les clients à la station ?",
+                    "options": [
+                      "Scanner le code QR sur le vélo.",
+                      "Apporter le vélo à la bibliothèque.",
+                      "Faire réinstaller l’application."
+                    ],
+                    "why": "Il faut scanner le code QR sur le vélo."
+                  },
+                  "en": {
+                    "prompt": "What can customers do at the station?",
+                    "options": [
+                      "Scan the QR code on the bicycle.",
+                      "Take the bicycle to the library.",
+                      "Have the app reinstalled."
+                    ],
+                    "why": "They should scan the QR code on the bicycle."
+                  },
+                  "ar": {
+                    "prompt": "ماذا يمكن للزبائن أن يفعلوا في المحطة؟",
+                    "options": [
+                      "مسح رمز الاستجابة السريعة على الدراجة.",
+                      "إحضار الدراجة إلى المكتبة.",
+                      "إعادة تثبيت التطبيق."
+                    ],
+                    "why": "ينبغي مسح رمز الاستجابة السريعة على الدراجة."
+                  }
+                }
+              },
+              {
+                "id": "gob1m04h1-07",
+                "prompt": "Der Termin bei Dr. Keller findet am Mittwoch statt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Der Termin wurde auf Donnerstag gelegt.",
+                "evidence": "Ihre Sprechstunde bei Dr. Keller findet nicht am Mittwoch, sondern am Donnerstag statt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le rendez-vous chez le Dr Keller a lieu mercredi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Le rendez-vous a été déplacé à jeudi."
+                  },
+                  "en": {
+                    "prompt": "The appointment with Dr Keller is on Wednesday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The appointment has been moved to Thursday."
+                  },
+                  "ar": {
+                    "prompt": "موعد الدكتورة كيلر يوم الأربعاء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "نُقل الموعد إلى يوم الخميس."
+                  }
+                }
+              },
+              {
+                "id": "gob1m04h1-08",
+                "prompt": "Wie früh soll man zur Sprechstunde kommen?",
+                "options": [
+                  "Fünf Minuten früher.",
+                  "Zehn Minuten früher.",
+                  "Fünfzehn Minuten früher."
+                ],
+                "answer": 1,
+                "why": "Die Patientinnen und Patienten sollen zehn Minuten früher kommen.",
+                "evidence": "Bitte kommen Sie zehn Minuten früher",
+                "translations": {
+                  "fr": {
+                    "prompt": "Combien de temps avant la consultation faut-il arriver ?",
+                    "options": [
+                      "Cinq minutes avant.",
+                      "Dix minutes avant.",
+                      "Quinze minutes avant."
+                    ],
+                    "why": "Il faut arriver dix minutes plus tôt."
+                  },
+                  "en": {
+                    "prompt": "How early should patients arrive?",
+                    "options": [
+                      "Five minutes early.",
+                      "Ten minutes early.",
+                      "Fifteen minutes early."
+                    ],
+                    "why": "Patients should arrive ten minutes early."
+                  },
+                  "ar": {
+                    "prompt": "كم دقيقة قبل الموعد ينبغي الحضور؟",
+                    "options": [
+                      "قبل الموعد بخمس دقائق.",
+                      "قبل الموعد بعشر دقائق.",
+                      "قبل الموعد بخمس عشرة دقيقة."
+                    ],
+                    "why": "ينبغي الحضور قبل الموعد بعشر دقائق."
+                  }
+                }
+              },
+              {
+                "id": "gob1m04h1-09",
+                "prompt": "Die Museumsführung beginnt am Sonntag um 11 Uhr.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Die Ansage nennt 11 Uhr als Beginn der Führung.",
+                "evidence": "Am Sonntag beginnt die Führung durch das Stadtmuseum um 11 Uhr.",
+                "translations": {
+                  "fr": {
+                    "prompt": "La visite guidée du musée commence dimanche à 11 heures.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La visite guidée commence à 11 heures."
+                  },
+                  "en": {
+                    "prompt": "The museum tour starts at 11 a.m. on Sunday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The guided tour starts at 11 a.m."
+                  },
+                  "ar": {
+                    "prompt": "تبدأ جولة المتحف يوم الأحد الساعة 11 صباحًا.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "تبدأ الجولة الإرشادية الساعة 11 صباحًا."
+                  }
+                }
+              },
+              {
+                "id": "gob1m04h1-10",
+                "prompt": "Wo ist der Treffpunkt für die Führung?",
+                "options": [
+                  "An der Kasse.",
+                  "Vor dem Haupteingang.",
+                  "Im Innenhof vor dem Brunnen."
+                ],
+                "answer": 2,
+                "why": "Der Treffpunkt ist im Innenhof vor dem großen Brunnen.",
+                "evidence": "im Innenhof vor dem großen Brunnen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Où se trouve le point de rendez-vous pour la visite ?",
+                    "options": [
+                      "À la caisse.",
+                      "Devant l’entrée principale.",
+                      "Dans la cour devant la fontaine."
+                    ],
+                    "why": "Le rendez-vous est dans la cour, devant la fontaine."
+                  },
+                  "en": {
+                    "prompt": "Where is the meeting point for the tour?",
+                    "options": [
+                      "At the ticket desk.",
+                      "In front of the main entrance.",
+                      "In the courtyard by the fountain."
+                    ],
+                    "why": "The meeting point is in the courtyard in front of the fountain."
+                  },
+                  "ar": {
+                    "prompt": "أين تقع نقطة اللقاء للجولة؟",
+                    "options": [
+                      "عند شباك التذاكر.",
+                      "أمام المدخل الرئيسي.",
+                      "في الفناء أمام النافورة."
+                    ],
+                    "why": "نقطة اللقاء في الفناء أمام النافورة."
+                  }
+                }
+              }
+            ],
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "resource_type": "video",
+              "format": "mp3",
+              "access": "authenticated",
+              "persist_audio_in_supabase": false,
+              "status": "pending-audio-generation-and-human-validation"
+            }
+          },
+          {
+            "title": "Teil 2 · Ein Interview verstehen",
+            "instruction": "Sie hören ein Interview einmal. Lesen Sie die Aufgaben 11–15 und wählen Sie A, B oder C.",
+            "translations": {
+              "fr": {
+                "title": "Teil 2 · Ein Interview verstehen",
+                "instruction": "Vous écoutez une interview une fois. Lisez les questions 11 à 15 et choisissez A, B ou C."
+              },
+              "en": {
+                "title": "Teil 2 · Ein Interview verstehen",
+                "instruction": "You will hear an interview once. Read questions 11–15 and choose A, B, or C."
+              },
+              "ar": {
+                "title": "Teil 2 · Ein Interview verstehen",
+                "instruction": "ستسمع مقابلة مرة واحدة. اقرأ الأسئلة 11 إلى 15 واختر أ أو ب أو ج."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, natürlich und klar, etwa 130 Wörter pro Minute; keine Musik oder Geräusche.",
+              "speakers": [
+                {
+                  "speaker": "Interviewerin",
+                  "voice": "de-natural-clear"
+                },
+                {
+                  "speaker": "Frau Yilmaz",
+                  "voice": "de-natural-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Interviewerin",
+                  "text": "Frau Yilmaz, wie ist das Reparaturcafé entstanden?"
+                },
+                {
+                  "speaker": "Frau Yilmaz",
+                  "text": "Mein Vater hatte ein altes Radio, das plötzlich nicht mehr funktionierte. Er wollte es nicht wegwerfen. Ein Nachbar half uns bei der Reparatur. Dabei kam mir die Idee, solche Hilfe auch anderen anzubieten."
+                },
+                {
+                  "speaker": "Interviewerin",
+                  "text": "Wie viele Menschen arbeiten heute mit?"
+                },
+                {
+                  "speaker": "Frau Yilmaz",
+                  "text": "Im Moment sind wir sieben Ehrenamtliche. Wir reparieren kleine Haushaltsgeräte und Fahrräder. Für große Maschinen und Kleidung haben wir weder Platz noch passende Fachleute."
+                },
+                {
+                  "speaker": "Interviewerin",
+                  "text": "Muss man sich vorher anmelden?"
+                },
+                {
+                  "speaker": "Frau Yilmaz",
+                  "text": "Nein. Man kann einfach vorbeikommen. Das Café öffnet jeden zweiten Samstag von zehn bis dreizehn Uhr im Raum neben der Stadtbibliothek."
+                },
+                {
+                  "speaker": "Interviewerin",
+                  "text": "Was kostet die Hilfe?"
+                },
+                {
+                  "speaker": "Frau Yilmaz",
+                  "text": "Die Reparatur selbst ist kostenlos. Wenn ein Ersatzteil nötig ist, bezahlt man nur dieses Teil. Wir freuen uns über freiwillige Spenden, aber niemand muss etwas geben."
+                },
+                {
+                  "speaker": "Interviewerin",
+                  "text": "Was ist Ihnen am Projekt besonders wichtig?"
+                },
+                {
+                  "speaker": "Frau Yilmaz",
+                  "text": "Es geht nicht nur darum, Geld zu sparen. Wir möchten zeigen, dass viele Dinge noch brauchbar sind. Wenn wir sie reparieren, entsteht weniger Müll und man lernt vielleicht selbst etwas dazu."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: render only the exact German turns in their given order; preserve every word, name, number and negation; add no content. German standard pronunciation, clear natural B1 pace (about 130 words/minute), short natural pauses. Distinguish the speakers naturally: Interviewerin, Frau Yilmaz. The exam plays this recording once. No music or sound effects. Human audition and approval required before publication."
+            },
+            "audio_transcript": "Frau Yilmaz, wie ist das Reparaturcafé entstanden?\nMein Vater hatte ein altes Radio, das plötzlich nicht mehr funktionierte. Er wollte es nicht wegwerfen. Ein Nachbar half uns bei der Reparatur. Dabei kam mir die Idee, solche Hilfe auch anderen anzubieten.\nWie viele Menschen arbeiten heute mit?\nIm Moment sind wir sieben Ehrenamtliche. Wir reparieren kleine Haushaltsgeräte und Fahrräder. Für große Maschinen und Kleidung haben wir weder Platz noch passende Fachleute.\nMuss man sich vorher anmelden?\nNein. Man kann einfach vorbeikommen. Das Café öffnet jeden zweiten Samstag von zehn bis dreizehn Uhr im Raum neben der Stadtbibliothek.\nWas kostet die Hilfe?\nDie Reparatur selbst ist kostenlos. Wenn ein Ersatzteil nötig ist, bezahlt man nur dieses Teil. Wir freuen uns über freiwillige Spenden, aber niemand muss etwas geben.\nWas ist Ihnen am Projekt besonders wichtig?\nEs geht nicht nur darum, Geld zu sparen. Wir möchten zeigen, dass viele Dinge noch brauchbar sind. Wenn wir sie reparieren, entsteht weniger Müll und man lernt vielleicht selbst etwas dazu.",
+            "audio_translations": {
+              "fr": "Journaliste : Madame Yilmaz, comment est né le café réparation ? Mme Yilmaz : Mon père avait une vieille radio qui est tombée en panne. Il ne voulait pas la jeter. Un voisin nous a aidés à la réparer. L’idée m’est alors venue de proposer cette aide à d’autres personnes. Journaliste : Combien de personnes participent aujourd’hui ? Mme Yilmaz : Nous sommes actuellement sept bénévoles. Nous réparons de petits appareils ménagers et des vélos. Nous n’avons ni la place ni les spécialistes pour les grosses machines et les vêtements. Journaliste : Faut-il s’inscrire ? Mme Yilmaz : Non, on peut venir directement. Le café est ouvert un samedi sur deux, de 10 h à 13 h, dans la salle près de la bibliothèque municipale. Journaliste : Combien coûte l’aide ? Mme Yilmaz : Le travail est gratuit. Si une pièce de rechange est nécessaire, on paie seulement cette pièce. Les dons sont bienvenus, mais personne n’est obligé de donner. Journaliste : Qu’est-ce qui compte le plus pour vous ? Mme Yilmaz : Il ne s’agit pas seulement d’économiser de l’argent. Nous voulons montrer que beaucoup d’objets peuvent encore servir. Les réparer produit moins de déchets et permet aussi d’apprendre.",
+              "en": "Interviewer: Ms Yilmaz, how did the repair café begin? Ms Yilmaz: My father had an old radio that suddenly stopped working. He did not want to throw it away. A neighbour helped us repair it. That gave me the idea of offering the same help to others. Interviewer: How many people volunteer now? Ms Yilmaz: There are seven of us at the moment. We repair small household appliances and bicycles. We do not have the space or specialists for large machines or clothes. Interviewer: Do people need to register? Ms Yilmaz: No, they can simply come in. We open every other Saturday from ten to one in the room beside the city library. Interviewer: What does the help cost? Ms Yilmaz: The repair work itself is free. If a replacement part is needed, people only pay for that part. Donations are welcome, but nobody has to give anything. Interviewer: What matters most to you about the project? Ms Yilmaz: It is not only about saving money. We want to show that many things are still usable. Repairing them creates less waste, and people may learn something themselves.",
+              "ar": "المحاورة: السيدة يلماز، كيف نشأت فكرة مقهى الإصلاح؟ السيدة يلماز: كان لدى والدي راديو قديم توقف عن العمل فجأة، ولم يرد أن يرميه. ساعدنا جار في إصلاحه، ومن هنا جاءتني فكرة تقديم هذه المساعدة للآخرين. المحاورة: كم شخصًا يشارك الآن؟ السيدة يلماز: نحن سبعة متطوعين حاليًا. نصلح الأجهزة المنزلية الصغيرة والدراجات. لا تتوفر لدينا مساحة أو مختصون للآلات الكبيرة والملابس. المحاورة: هل يجب التسجيل مسبقًا؟ السيدة يلماز: لا، يمكن للناس الحضور مباشرة. نفتح كل سبتين من العاشرة حتى الواحدة في القاعة المجاورة لمكتبة المدينة. المحاورة: كم تبلغ تكلفة المساعدة؟ السيدة يلماز: الإصلاح نفسه مجاني. وإذا احتجنا إلى قطعة بديلة، يدفع الشخص ثمنها فقط. نرحب بالتبرعات، لكن لا أحد ملزم بالدفع. المحاورة: ما الأهم بالنسبة إليك في هذا المشروع؟ السيدة يلماز: الأمر لا يتعلق بتوفير المال فحسب. نريد أن نبيّن أن أشياء كثيرة ما زالت صالحة للاستعمال. إصلاحها يقلل النفايات، وقد يتعلم الناس شيئًا بأنفسهم."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 60,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "texts": [],
+            "questions": [
+              {
+                "id": "go04-h11",
+                "prompt": "Wie entstand die Idee für das Reparaturcafé?",
+                "options": [
+                  "Frau Yilmaz wollte ihr Radio verkaufen.",
+                  "Ein Nachbar half bei der Reparatur eines Radios.",
+                  "Die Stadtbibliothek suchte Ehrenamtliche."
+                ],
+                "answer": 1,
+                "why": "Ein Nachbar half der Familie, das alte Radio zu reparieren.",
+                "evidence": "Ein Nachbar half uns bei der Reparatur.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Comment est née l’idée du café réparation ?",
+                    "options": [
+                      "Mme Yilmaz voulait vendre sa radio.",
+                      "Un voisin a aidé à réparer une radio.",
+                      "La bibliothèque cherchait des bénévoles."
+                    ],
+                    "why": "Un voisin a aidé à réparer l’ancienne radio."
+                  },
+                  "en": {
+                    "prompt": "How did the idea for the repair café begin?",
+                    "options": [
+                      "Ms Yilmaz wanted to sell her radio.",
+                      "A neighbour helped repair a radio.",
+                      "The library was looking for volunteers."
+                    ],
+                    "why": "A neighbour helped repair the old radio."
+                  },
+                  "ar": {
+                    "prompt": "كيف نشأت فكرة مقهى الإصلاح؟",
+                    "options": [
+                      "أرادت السيدة يلماز بيع الراديو.",
+                      "ساعد جار في إصلاح راديو.",
+                      "كانت المكتبة تبحث عن متطوعين."
+                    ],
+                    "why": "ساعد جار في إصلاح الراديو القديم."
+                  }
+                }
+              },
+              {
+                "id": "go04-h12",
+                "prompt": "Wie viele Ehrenamtliche machen zurzeit mit?",
+                "options": [
+                  "Fünf.",
+                  "Sieben.",
+                  "Neun."
+                ],
+                "answer": 1,
+                "why": "Frau Yilmaz sagt, dass derzeit sieben Ehrenamtliche mitarbeiten.",
+                "evidence": "Im Moment sind wir sieben Ehrenamtliche.",
+                "translations": {
+                  "fr": {
+                    "prompt": "كم عدد المتطوعين المشاركين حاليًا؟",
+                    "options": [
+                      "خمسة.",
+                      "سبعة.",
+                      "تسعة."
+                    ],
+                    "why": "تقول السيدة يلماز إن سبعة متطوعين يشاركون حاليًا."
+                  },
+                  "en": {
+                    "prompt": "How many volunteers are currently involved?",
+                    "options": [
+                      "Five.",
+                      "Seven.",
+                      "Nine."
+                    ],
+                    "why": "Ms Yilmaz says there are currently seven volunteers."
+                  },
+                  "ar": {
+                    "prompt": "كم عدد المتطوعين المشاركين حاليًا؟",
+                    "options": [
+                      "خمسة.",
+                      "سبعة.",
+                      "تسعة."
+                    ],
+                    "why": "تقول السيدة يلماز إن سبعة متطوعين يشاركون حاليًا."
+                  }
+                }
+              },
+              {
+                "id": "go04-h13",
+                "prompt": "Was repariert das Team?",
+                "options": [
+                  "Kleine Geräte und Fahrräder.",
+                  "Kleidung und Möbel.",
+                  "Große Maschinen und Computer."
+                ],
+                "answer": 0,
+                "why": "Das Team nimmt kleine Haushaltsgeräte und Fahrräder an.",
+                "evidence": "Wir reparieren kleine Haushaltsgeräte und Fahrräder.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que répare l’équipe ?",
+                    "options": [
+                      "De petits appareils et des vélos.",
+                      "Des vêtements et des meubles.",
+                      "De grosses machines et des ordinateurs."
+                    ],
+                    "why": "L’équipe répare de petits appareils et des vélos."
+                  },
+                  "en": {
+                    "prompt": "What does the team repair?",
+                    "options": [
+                      "Small appliances and bicycles.",
+                      "Clothes and furniture.",
+                      "Large machines and computers."
+                    ],
+                    "why": "The team repairs small appliances and bicycles."
+                  },
+                  "ar": {
+                    "prompt": "ما الذي يصلحه الفريق؟",
+                    "options": [
+                      "أجهزة صغيرة ودراجات.",
+                      "ملابس وأثاث.",
+                      "آلات كبيرة وحواسيب."
+                    ],
+                    "why": "يصلح الفريق أجهزة صغيرة ودراجات."
+                  }
+                }
+              },
+              {
+                "id": "go04-h14",
+                "prompt": "Wann ist das Reparaturcafé geöffnet?",
+                "options": [
+                  "Jeden Samstagvormittag.",
+                  "Jeden zweiten Samstag von 10 bis 13 Uhr.",
+                  "Am ersten Sonntag im Monat."
+                ],
+                "answer": 1,
+                "why": "Das Café öffnet jeden zweiten Samstag von zehn bis dreizehn Uhr.",
+                "evidence": "jeden zweiten Samstag von zehn bis dreizehn Uhr",
+                "translations": {
+                  "fr": {
+                    "prompt": "Quand le café réparation est-il ouvert ?",
+                    "options": [
+                      "Chaque samedi matin.",
+                      "Un samedi sur deux, de 10 h à 13 h.",
+                      "Le premier dimanche du mois."
+                    ],
+                    "why": "Il ouvre un samedi sur deux, de 10 h à 13 h."
+                  },
+                  "en": {
+                    "prompt": "When is the repair café open?",
+                    "options": [
+                      "Every Saturday morning.",
+                      "Every other Saturday, 10 a.m. to 1 p.m.",
+                      "On the first Sunday of each month."
+                    ],
+                    "why": "It opens every other Saturday from 10 a.m. to 1 p.m."
+                  },
+                  "ar": {
+                    "prompt": "متى يفتح مقهى الإصلاح؟",
+                    "options": [
+                      "كل صباح سبت.",
+                      "كل سبتين من العاشرة حتى الواحدة.",
+                      "أول أحد من كل شهر."
+                    ],
+                    "why": "يفتح كل سبتين من العاشرة حتى الواحدة."
+                  }
+                }
+              },
+              {
+                "id": "go04-h15",
+                "prompt": "Was bezahlt man für die Reparatur?",
+                "options": [
+                  "Eine feste Gebühr für jede Stunde.",
+                  "Nur notwendige Ersatzteile.",
+                  "Nichts, auch keine Ersatzteile."
+                ],
+                "answer": 1,
+                "why": "Die Arbeit ist kostenlos; bezahlt werden muss nur ein nötiges Ersatzteil.",
+                "evidence": "Die Reparatur selbst ist kostenlos. Wenn ein Ersatzteil nötig ist, bezahlt man nur dieses Teil.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que paie-t-on pour la réparation ?",
+                    "options": [
+                      "Un tarif fixe par heure.",
+                      "Seulement les pièces de rechange nécessaires.",
+                      "Rien, même pas les pièces."
+                    ],
+                    "why": "La réparation est gratuite ; seules les pièces nécessaires sont payantes."
+                  },
+                  "en": {
+                    "prompt": "What does one pay for the repair?",
+                    "options": [
+                      "A fixed hourly fee.",
+                      "Only necessary replacement parts.",
+                      "Nothing, including replacement parts."
+                    ],
+                    "why": "The repair work is free; only necessary parts must be paid for."
+                  },
+                  "ar": {
+                    "prompt": "ما الذي يدفعه الشخص مقابل الإصلاح؟",
+                    "options": [
+                      "رسوم ثابتة لكل ساعة.",
+                      "قطع الغيار الضرورية فقط.",
+                      "لا شيء، حتى قطع الغيار."
+                    ],
+                    "why": "العمل مجاني، وتُدفع فقط تكلفة القطع الضرورية."
+                  }
+                }
+              }
+            ],
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "resource_type": "video",
+              "format": "mp3",
+              "access": "authenticated",
+              "persist_audio_in_supabase": false,
+              "status": "pending-audio-generation-and-human-validation"
+            }
+          },
+          {
+            "title": "Teil 3 · Ein Gespräch verstehen",
+            "instruction": "Sie hören ein Gespräch einmal. Entscheiden Sie bei den Aufgaben 16–22: richtig oder falsch.",
+            "translations": {
+              "fr": {
+                "title": "Teil 3 · Ein Gespräch verstehen",
+                "instruction": "Vous écoutez une conversation une fois. Pour les questions 16 à 22, indiquez vrai ou faux."
+              },
+              "en": {
+                "title": "Teil 3 · Ein Gespräch verstehen",
+                "instruction": "You will hear a conversation once. For questions 16–22, choose true or false."
+              },
+              "ar": {
+                "title": "Teil 3 · Ein Gespräch verstehen",
+                "instruction": "ستسمع محادثة مرة واحدة. حدد إن كانت العبارات 16–22 صحيحة أم خاطئة."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, natürlich und klar, etwa 130 Wörter pro Minute; keine Musik oder Geräusche.",
+              "speakers": [
+                {
+                  "speaker": "Nora",
+                  "voice": "de-natural-clear"
+                },
+                {
+                  "speaker": "Tim",
+                  "voice": "de-natural-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Nora",
+                  "text": "Wie war es gestern beim Nachbarschaftsfest?"
+                },
+                {
+                  "speaker": "Tim",
+                  "text": "Sehr schön. Es war im Park, nicht auf dem Schulhof. Viele Familien waren da."
+                },
+                {
+                  "speaker": "Nora",
+                  "text": "Ich dachte, die Band hätte draußen gespielt."
+                },
+                {
+                  "speaker": "Tim",
+                  "text": "Wegen des Regens war sie im Gemeindesaal. Das Essen draußen wurde später in die Halle gebracht."
+                },
+                {
+                  "speaker": "Nora",
+                  "text": "Hast du beim Stand mitgeholfen?"
+                },
+                {
+                  "speaker": "Tim",
+                  "text": "Ja, ich habe Getränke verkauft. Meine Schwester hat die Kinder geschminkt."
+                },
+                {
+                  "speaker": "Nora",
+                  "text": "Und wann war Schluss?"
+                },
+                {
+                  "speaker": "Tim",
+                  "text": "Um halb zehn. Die Musik musste früh enden, weil heute Morgen ein Lauftraining im Park stattfindet."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: render only the exact German turns in their given order; preserve every word, name, number and negation; add no content. German standard pronunciation, clear natural B1 pace (about 130 words/minute), short natural pauses. Distinguish the speakers naturally: Nora, Tim. The exam plays this recording once. No music or sound effects. Human audition and approval required before publication."
+            },
+            "audio_transcript": "Wie war es gestern beim Nachbarschaftsfest?\nSehr schön. Es war im Park, nicht auf dem Schulhof. Viele Familien waren da.\nIch dachte, die Band hätte draußen gespielt.\nWegen des Regens war sie im Gemeindesaal. Das Essen draußen wurde später in die Halle gebracht.\nHast du beim Stand mitgeholfen?\nJa, ich habe Getränke verkauft. Meine Schwester hat die Kinder geschminkt.\nUnd wann war Schluss?\nUm halb zehn. Die Musik musste früh enden, weil heute Morgen ein Lauftraining im Park stattfindet.",
+            "audio_translations": {
+              "fr": "Nora : Comment était la fête de quartier hier ? Tim : Très sympa. Elle était dans le parc, pas dans la cour de l’école. Beaucoup de familles sont venues. Nora : Je pensais que le groupe avait joué dehors. Tim : À cause de la pluie, il était dans la salle communale. La nourriture, qui était dehors, a ensuite été transportée dans la salle. Nora : Tu as aidé au stand ? Tim : Oui, j’ai vendu des boissons. Ma sœur a maquillé les enfants. Nora : Et à quelle heure c’était fini ? Tim : À 21 h 30. La musique devait s’arrêter tôt parce qu’un entraînement de course avait lieu dans le parc le lendemain matin.",
+              "en": "Nora: How was the neighbourhood party yesterday? Tim: Really nice. It was in the park, not in the schoolyard. Lots of families came. Nora: I thought the band played outside. Tim: Because of the rain, it was in the community hall. The food that was outside was later brought into the hall. Nora: Did you help at a stall? Tim: Yes, I sold drinks. My sister painted the children’s faces. Nora: When did it finish? Tim: At 9:30. The music had to stop early because there was running practice in the park the next morning.",
+              "ar": "نورا: كيف كان احتفال الحي أمس؟ تيم: كان جميلًا جدًا. أقيم في الحديقة، لا في ساحة المدرسة. حضرت عائلات كثيرة. نورا: ظننت أن الفرقة عزفت في الخارج. تيم: بسبب المطر، عزفت في قاعة الحي. ونُقل الطعام الذي كان في الخارج إلى القاعة لاحقًا. نورا: هل ساعدت في أحد الأكشاك؟ تيم: نعم، بعت المشروبات. ورسمت أختي على وجوه الأطفال. نورا: ومتى انتهى الاحتفال؟ تيم: في التاسعة والنصف. كان يجب أن تنتهي الموسيقى مبكرًا لأن تدريبًا على الجري كان مقررًا في الحديقة صباح اليوم التالي."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 60,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "texts": [],
+            "questions": [
+              {
+                "id": "go04-h16",
+                "prompt": "Das Nachbarschaftsfest fand im Park statt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Das Fest war im Park, nicht auf dem Schulhof.",
+                "evidence": "Es war im Park, nicht auf dem Schulhof.",
+                "translations": {
+                  "fr": {
+                    "prompt": "La fête a eu lieu dans le parc.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La fête était dans le parc, pas dans la cour de l’école."
+                  },
+                  "en": {
+                    "prompt": "The neighbourhood party took place in the park.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "It was in the park, not in the schoolyard."
+                  },
+                  "ar": {
+                    "prompt": "أقيم احتفال الحي في الحديقة.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "كان في الحديقة وليس في ساحة المدرسة."
+                  }
+                }
+              },
+              {
+                "id": "go04-h17",
+                "prompt": "Die Band spielte wegen des Regens im Gemeindesaal.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Die Band wurde wegen des Regens in den Gemeindesaal verlegt.",
+                "evidence": "Wegen des Regens war sie im Gemeindesaal.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le groupe a joué dans la salle communale à cause de la pluie.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Le groupe a été déplacé à l’intérieur à cause de la pluie."
+                  },
+                  "en": {
+                    "prompt": "The band played in the community hall because of the rain.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The band was moved indoors because of the rain."
+                  },
+                  "ar": {
+                    "prompt": "عزفت الفرقة في قاعة الحي بسبب المطر.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "نُقلت الفرقة إلى الداخل بسبب المطر."
+                  }
+                }
+              },
+              {
+                "id": "go04-h18",
+                "prompt": "Das Essen blieb während des Regens draußen.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Das Essen wurde später in die Halle gebracht.",
+                "evidence": "Das Essen draußen wurde später in die Halle gebracht.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le repas est resté dehors pendant la pluie.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Le repas a ensuite été transporté dans la salle."
+                  },
+                  "en": {
+                    "prompt": "The food stayed outside during the rain.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The food was later moved into the hall."
+                  },
+                  "ar": {
+                    "prompt": "بقي الطعام في الخارج أثناء المطر.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "نُقل الطعام لاحقًا إلى القاعة."
+                  }
+                }
+              },
+              {
+                "id": "go04-h19",
+                "prompt": "Tim verkaufte beim Fest Getränke.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Tim sagt, dass er Getränke verkauft hat.",
+                "evidence": "ich habe Getränke verkauft",
+                "translations": {
+                  "fr": {
+                    "prompt": "Tim a vendu des boissons à la fête.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Il dit qu’il a vendu des boissons."
+                  },
+                  "en": {
+                    "prompt": "Tim sold drinks at the party.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "He says he sold drinks."
+                  },
+                  "ar": {
+                    "prompt": "باع تيم المشروبات في الاحتفال.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يقول إنه باع المشروبات."
+                  }
+                }
+              },
+              {
+                "id": "go04-h20",
+                "prompt": "Tims Schwester schminkte die Kinder.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Seine Schwester hat die Kinder geschminkt.",
+                "evidence": "Meine Schwester hat die Kinder geschminkt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "La sœur de Tim maquillait les enfants.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Sa sœur s’est occupée du maquillage des enfants."
+                  },
+                  "en": {
+                    "prompt": "Tim’s sister painted the children’s faces.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "His sister did face painting for the children."
+                  },
+                  "ar": {
+                    "prompt": "وضعت أخت تيم رسومات على وجوه الأطفال.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "اهتمت أخته بتلوين وجوه الأطفال."
+                  }
+                }
+              },
+              {
+                "id": "go04-h21",
+                "prompt": "Das Fest endete um 22.30 Uhr.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Es endete um halb zehn, also um 21.30 Uhr.",
+                "evidence": "Um halb zehn.",
+                "translations": {
+                  "fr": {
+                    "prompt": "La fête s’est terminée à 22 h 30.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Elle s’est terminée à 21 h 30."
+                  },
+                  "en": {
+                    "prompt": "The party ended at 10:30 p.m.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "It ended at 9:30 p.m."
+                  },
+                  "ar": {
+                    "prompt": "انتهى الاحتفال الساعة 10:30 مساءً.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "انتهى الساعة 9:30 مساءً."
+                  }
+                }
+              },
+              {
+                "id": "go04-h22",
+                "prompt": "Am nächsten Morgen gab es ein Lauftraining im Park.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Tim erklärt, dass am Morgen ein Lauftraining im Park stattfand.",
+                "evidence": "heute Morgen ein Lauftraining im Park",
+                "translations": {
+                  "fr": {
+                    "prompt": "Il y avait un entraînement de course dans le parc le lendemain matin.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La musique a dû s’arrêter tôt à cause de cet entraînement."
+                  },
+                  "en": {
+                    "prompt": "There was a running practice in the park the next morning.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The music had to end early because of that practice."
+                  },
+                  "ar": {
+                    "prompt": "كان هناك تدريب على الجري في الحديقة صباح اليوم التالي.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "انتهت الموسيقى مبكرًا بسبب ذلك التدريب."
+                  }
+                }
+              }
+            ],
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "resource_type": "video",
+              "format": "mp3",
+              "access": "authenticated",
+              "persist_audio_in_supabase": false,
+              "status": "pending-audio-generation-and-human-validation"
+            }
+          },
+          {
+            "title": "Teil 4 · Einer Diskussion folgen",
+            "instruction": "Sie hören eine Diskussion zweimal. Ordnen Sie die Aussagen 23–30 der sprechenden Person zu: A Moderator, B Frau Roth oder C Herr Seidel.",
+            "translations": {
+              "fr": {
+                "title": "Teil 4 · Einer Diskussion folgen",
+                "instruction": "Vous écoutez une discussion deux fois. Associez les affirmations 23 à 30 à la personne : A présentateur, B Mme Roth ou C M. Seidel."
+              },
+              "en": {
+                "title": "Teil 4 · Einer Diskussion folgen",
+                "instruction": "You will hear a discussion twice. Match statements 23–30 to the speaker: A host, B Ms Roth, or C Mr Seidel."
+              },
+              "ar": {
+                "title": "Teil 4 · Einer Diskussion folgen",
+                "instruction": "ستسمع نقاشًا مرتين. اربط العبارات 23–30 بالمتحدث: أ المذيع، ب السيدة روث، أو ج السيد زايدل."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, natürlich und klar, etwa 130 Wörter pro Minute; keine Musik oder Geräusche.",
+              "speakers": [
+                {
+                  "speaker": "Moderator",
+                  "voice": "de-natural-clear"
+                },
+                {
+                  "speaker": "Frau Roth",
+                  "voice": "de-natural-clear"
+                },
+                {
+                  "speaker": "Herr Seidel",
+                  "voice": "de-natural-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Moderator",
+                  "text": "Willkommen zu unserer Sendung. Heute sprechen wir über Homeoffice. Frau Roth, was ist für Sie der größte Vorteil?"
+                },
+                {
+                  "speaker": "Frau Roth",
+                  "text": "Ich kann meinen Arbeitstag besser einteilen. Wenn ich morgens konzentriert arbeiten muss, beginne ich früh und mache später eine längere Pause."
+                },
+                {
+                  "speaker": "Herr Seidel",
+                  "text": "Das klingt gut, aber für mich ist die Grenze zwischen Arbeit und Freizeit wichtig. Zu Hause schaue ich oft noch am Abend in meine E-Mails."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Frau Roth, wie halten Sie Kontakt zum Team?"
+                },
+                {
+                  "speaker": "Frau Roth",
+                  "text": "Wir haben jeden Dienstag eine kurze Videokonferenz. Für schwierige Fragen rufe ich lieber direkt an, statt lange Nachrichten zu schreiben."
+                },
+                {
+                  "speaker": "Herr Seidel",
+                  "text": "Mir fehlt der spontane Austausch in der Küche. Viele kleine Fragen werden im Büro schnell geklärt."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Kann Homeoffice auch Kosten sparen?"
+                },
+                {
+                  "speaker": "Frau Roth",
+                  "text": "Ja, ich fahre weniger mit dem Auto. Das spart Geld und Zeit. Mein Arbeitgeber hat mir außerdem einen Bildschirm für zu Hause gegeben."
+                },
+                {
+                  "speaker": "Herr Seidel",
+                  "text": "Für mich passt eine Mischung am besten. Zwei Tage zu Hause und drei Tage im Büro wären ideal."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Vielen Dank für das Gespräch."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: render only the exact German turns in their given order; preserve every word, name, number and negation; add no content. German standard pronunciation, clear natural B1 pace (about 130 words/minute), short natural pauses. Distinguish the speakers naturally: Moderator, Frau Roth, Herr Seidel. The exam plays this recording twice. No music or sound effects. Human audition and approval required before publication."
+            },
+            "audio_transcript": "Willkommen zu unserer Sendung. Heute sprechen wir über Homeoffice. Frau Roth, was ist für Sie der größte Vorteil?\nIch kann meinen Arbeitstag besser einteilen. Wenn ich morgens konzentriert arbeiten muss, beginne ich früh und mache später eine längere Pause.\nDas klingt gut, aber für mich ist die Grenze zwischen Arbeit und Freizeit wichtig. Zu Hause schaue ich oft noch am Abend in meine E-Mails.\nFrau Roth, wie halten Sie Kontakt zum Team?\nWir haben jeden Dienstag eine kurze Videokonferenz. Für schwierige Fragen rufe ich lieber direkt an, statt lange Nachrichten zu schreiben.\nMir fehlt der spontane Austausch in der Küche. Viele kleine Fragen werden im Büro schnell geklärt.\nKann Homeoffice auch Kosten sparen?\nJa, ich fahre weniger mit dem Auto. Das spart Geld und Zeit. Mein Arbeitgeber hat mir außerdem einen Bildschirm für zu Hause gegeben.\nFür mich passt eine Mischung am besten. Zwei Tage zu Hause und drei Tage im Büro wären ideal.\nVielen Dank für das Gespräch.",
+            "audio_translations": {
+              "fr": "Présentateur : Bienvenue. Aujourd’hui, nous parlons du télétravail. Madame Roth, quel est son principal avantage ? Mme Roth : Je peux mieux organiser ma journée. Si je dois travailler avec concentration le matin, je commence tôt et fais une pause plus longue ensuite. M. Seidel : Cela semble bien, mais la séparation entre travail et temps libre est importante pour moi. À la maison, je consulte souvent encore mes e-mails le soir. Présentateur : Madame Roth, comment gardez-vous le contact avec l’équipe ? Mme Roth : Nous avons une courte visioconférence chaque mardi. Pour les questions difficiles, je préfère appeler directement plutôt que d’écrire de longs messages. M. Seidel : Les échanges spontanés dans la cuisine me manquent. Au bureau, on règle rapidement beaucoup de petites questions. Présentateur : Le télétravail peut-il aussi faire économiser de l’argent ? Mme Roth : Oui, je prends moins la voiture. Cela économise du temps et de l’argent. Mon employeur m’a également donné un écran pour la maison. M. Seidel : Pour moi, un mélange convient le mieux : deux jours à la maison et trois au bureau seraient idéaux.",
+              "en": "Host: Welcome to our programme. Today we are talking about working from home. Ms Roth, what is its biggest advantage for you? Ms Roth: I can organize my workday better. If I need to concentrate in the morning, I start early and take a longer break later. Mr Seidel: That sounds good, but a clear boundary between work and free time matters to me. At home I often check my emails again in the evening. Host: Ms Roth, how do you keep in touch with your team? Ms Roth: We have a short video meeting every Tuesday. For difficult questions, I prefer to call directly instead of writing long messages. Mr Seidel: I miss spontaneous chats in the kitchen. Many small questions are quickly solved at the office. Host: Can working from home also save money? Ms Roth: Yes, I drive less. That saves time and money. My employer also gave me a monitor for home. Mr Seidel: A mixture suits me best. Two days at home and three at the office would be ideal.",
+              "ar": "المذيع: مرحبًا بكم. نتحدث اليوم عن العمل من المنزل. السيدة روث، ما أكبر ميزة بالنسبة إليك؟ السيدة روث: أستطيع تنظيم يوم عملي بصورة أفضل. إذا احتجت إلى التركيز صباحًا، أبدأ مبكرًا وأخذ استراحة أطول لاحقًا. السيد زايدل: يبدو ذلك جيدًا، لكن الفصل الواضح بين العمل ووقت الفراغ مهم بالنسبة إلي. في المنزل أراجع بريدي الإلكتروني غالبًا مساءً أيضًا. المذيع: السيدة روث، كيف تحافظين على التواصل مع الفريق؟ السيدة روث: نعقد اجتماعًا قصيرًا عبر الفيديو كل يوم ثلاثاء. وفي المسائل الصعبة أفضل الاتصال مباشرة بدل كتابة رسائل طويلة. السيد زايدل: أفتقد الأحاديث العفوية في المطبخ. تُحلّ أسئلة صغيرة كثيرة بسرعة في المكتب. المذيع: هل يمكن للعمل من المنزل أن يوفر المال أيضًا؟ السيدة روث: نعم، أقود السيارة أقل. وهذا يوفر الوقت والمال. كما أعطاني صاحب العمل شاشة للمنزل. السيد زايدل: يناسبني الجمع بين الطريقتين أكثر. سيكون يومان في المنزل وثلاثة في المكتب مثاليًا."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 60,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "texts": [],
+            "questions": [
+              {
+                "id": "go04-h23",
+                "prompt": "Frau Roth kann ihren Arbeitstag flexibel einteilen.",
+                "options": [
+                  "Moderator",
+                  "Frau Roth",
+                  "Herr Seidel"
+                ],
+                "answer": 1,
+                "why": "Diese Information nennt Frau Roth.",
+                "evidence": "Ich kann meinen Arbeitstag besser einteilen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Mme Roth peut organiser sa journée de travail de façon flexible.",
+                    "options": [
+                      "Le présentateur",
+                      "Mme Roth",
+                      "M. Seidel"
+                    ],
+                    "why": "Cette information est donnée par Frau Roth."
+                  },
+                  "en": {
+                    "prompt": "Ms Roth can organize her workday flexibly.",
+                    "options": [
+                      "Host",
+                      "Ms Roth",
+                      "Mr Seidel"
+                    ],
+                    "why": "This information is stated by Frau Roth."
+                  },
+                  "ar": {
+                    "prompt": "Frau Roth kann ihren Arbeitstag flexibel einteilen.",
+                    "options": [
+                      "المذيع",
+                      "السيدة روث",
+                      "السيد زايدل"
+                    ],
+                    "why": "تذكر السيدة روث هذه المعلومة."
+                  }
+                }
+              },
+              {
+                "id": "go04-h24",
+                "prompt": "Herr Seidel findet eine klare Grenze zwischen Arbeit und Freizeit wichtig.",
+                "options": [
+                  "Moderator",
+                  "Frau Roth",
+                  "Herr Seidel"
+                ],
+                "answer": 2,
+                "why": "Diese Information nennt Herr Seidel.",
+                "evidence": "die Grenze zwischen Arbeit und Freizeit wichtig",
+                "translations": {
+                  "fr": {
+                    "prompt": "M. Seidel trouve importante une séparation claire entre travail et temps libre.",
+                    "options": [
+                      "Le présentateur",
+                      "Mme Roth",
+                      "M. Seidel"
+                    ],
+                    "why": "Cette information est donnée par Herr Seidel."
+                  },
+                  "en": {
+                    "prompt": "Mr Seidel considers a clear boundary between work and free time important.",
+                    "options": [
+                      "Host",
+                      "Ms Roth",
+                      "Mr Seidel"
+                    ],
+                    "why": "This information is stated by Herr Seidel."
+                  },
+                  "ar": {
+                    "prompt": "Herr Seidel findet eine klare Grenze zwischen Arbeit und Freizeit wichtig.",
+                    "options": [
+                      "المذيع",
+                      "السيدة روث",
+                      "السيد زايدل"
+                    ],
+                    "why": "يذكر السيد زايدل هذه المعلومة."
+                  }
+                }
+              },
+              {
+                "id": "go04-h25",
+                "prompt": "Frau Roth bespricht schwierige Fragen lieber direkt am Telefon.",
+                "options": [
+                  "Moderator",
+                  "Frau Roth",
+                  "Herr Seidel"
+                ],
+                "answer": 1,
+                "why": "Diese Information nennt Frau Roth.",
+                "evidence": "Für schwierige Fragen rufe ich lieber direkt an",
+                "translations": {
+                  "fr": {
+                    "prompt": "Mme Roth préfère discuter des questions difficiles directement par téléphone.",
+                    "options": [
+                      "Le présentateur",
+                      "Mme Roth",
+                      "M. Seidel"
+                    ],
+                    "why": "Cette information est donnée par Frau Roth."
+                  },
+                  "en": {
+                    "prompt": "Ms Roth prefers to discuss difficult questions directly by phone.",
+                    "options": [
+                      "Host",
+                      "Ms Roth",
+                      "Mr Seidel"
+                    ],
+                    "why": "This information is stated by Frau Roth."
+                  },
+                  "ar": {
+                    "prompt": "Frau Roth bespricht schwierige Fragen lieber direkt am Telefon.",
+                    "options": [
+                      "المذيع",
+                      "السيدة روث",
+                      "السيد زايدل"
+                    ],
+                    "why": "تذكر السيدة روث هذه المعلومة."
+                  }
+                }
+              },
+              {
+                "id": "go04-h26",
+                "prompt": "Herr Seidel vermisst kurze spontane Gespräche im Büro.",
+                "options": [
+                  "Moderator",
+                  "Frau Roth",
+                  "Herr Seidel"
+                ],
+                "answer": 2,
+                "why": "Diese Information nennt Herr Seidel.",
+                "evidence": "Mir fehlt der spontane Austausch in der Küche.",
+                "translations": {
+                  "fr": {
+                    "prompt": "M. Seidel regrette les échanges spontanés au bureau.",
+                    "options": [
+                      "Le présentateur",
+                      "Mme Roth",
+                      "M. Seidel"
+                    ],
+                    "why": "Cette information est donnée par Herr Seidel."
+                  },
+                  "en": {
+                    "prompt": "Mr Seidel misses brief, spontaneous conversations at the office.",
+                    "options": [
+                      "Host",
+                      "Ms Roth",
+                      "Mr Seidel"
+                    ],
+                    "why": "This information is stated by Herr Seidel."
+                  },
+                  "ar": {
+                    "prompt": "Herr Seidel vermisst kurze spontane Gespräche im Büro.",
+                    "options": [
+                      "المذيع",
+                      "السيدة روث",
+                      "السيد زايدل"
+                    ],
+                    "why": "يذكر السيد زايدل هذه المعلومة."
+                  }
+                }
+              },
+              {
+                "id": "go04-h27",
+                "prompt": "Frau Roth spart durch weniger Autofahrten Zeit und Geld.",
+                "options": [
+                  "Moderator",
+                  "Frau Roth",
+                  "Herr Seidel"
+                ],
+                "answer": 1,
+                "why": "Diese Information nennt Frau Roth.",
+                "evidence": "Das spart Geld und Zeit.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Mme Roth économise du temps et de l’argent en utilisant moins la voiture.",
+                    "options": [
+                      "Le présentateur",
+                      "Mme Roth",
+                      "M. Seidel"
+                    ],
+                    "why": "Cette information est donnée par Frau Roth."
+                  },
+                  "en": {
+                    "prompt": "Ms Roth saves time and money by driving less.",
+                    "options": [
+                      "Host",
+                      "Ms Roth",
+                      "Mr Seidel"
+                    ],
+                    "why": "This information is stated by Frau Roth."
+                  },
+                  "ar": {
+                    "prompt": "Frau Roth spart durch weniger Autofahrten Zeit und Geld.",
+                    "options": [
+                      "المذيع",
+                      "السيدة روث",
+                      "السيد زايدل"
+                    ],
+                    "why": "تذكر السيدة روث هذه المعلومة."
+                  }
+                }
+              },
+              {
+                "id": "go04-h28",
+                "prompt": "Herr Seidel findet zwei Tage Homeoffice und drei Tage im Büro ideal.",
+                "options": [
+                  "Moderator",
+                  "Frau Roth",
+                  "Herr Seidel"
+                ],
+                "answer": 2,
+                "why": "Diese Information nennt Herr Seidel.",
+                "evidence": "Zwei Tage zu Hause und drei Tage im Büro wären ideal.",
+                "translations": {
+                  "fr": {
+                    "prompt": "M. Seidel trouve idéal de télétravailler deux jours et d’aller au bureau trois jours.",
+                    "options": [
+                      "Le présentateur",
+                      "Mme Roth",
+                      "M. Seidel"
+                    ],
+                    "why": "Cette information est donnée par Herr Seidel."
+                  },
+                  "en": {
+                    "prompt": "Mr Seidel considers two days at home and three in the office ideal.",
+                    "options": [
+                      "Host",
+                      "Ms Roth",
+                      "Mr Seidel"
+                    ],
+                    "why": "This information is stated by Herr Seidel."
+                  },
+                  "ar": {
+                    "prompt": "Herr Seidel findet zwei Tage Homeoffice und drei Tage im Büro ideal.",
+                    "options": [
+                      "المذيع",
+                      "السيدة روث",
+                      "السيد زايدل"
+                    ],
+                    "why": "يذكر السيد زايدل هذه المعلومة."
+                  }
+                }
+              },
+              {
+                "id": "go04-h29",
+                "prompt": "Frau Roth hat vom Arbeitgeber einen Bildschirm bekommen.",
+                "options": [
+                  "Moderator",
+                  "Frau Roth",
+                  "Herr Seidel"
+                ],
+                "answer": 1,
+                "why": "Diese Information nennt Frau Roth.",
+                "evidence": "Mein Arbeitgeber hat mir außerdem einen Bildschirm für zu Hause gegeben.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Mme Roth a reçu un écran de son employeur.",
+                    "options": [
+                      "Le présentateur",
+                      "Mme Roth",
+                      "M. Seidel"
+                    ],
+                    "why": "Cette information est donnée par Frau Roth."
+                  },
+                  "en": {
+                    "prompt": "Ms Roth received a monitor from her employer.",
+                    "options": [
+                      "Host",
+                      "Ms Roth",
+                      "Mr Seidel"
+                    ],
+                    "why": "This information is stated by Frau Roth."
+                  },
+                  "ar": {
+                    "prompt": "Frau Roth hat vom Arbeitgeber einen Bildschirm bekommen.",
+                    "options": [
+                      "المذيع",
+                      "السيدة روث",
+                      "السيد زايدل"
+                    ],
+                    "why": "تذكر السيدة روث هذه المعلومة."
+                  }
+                }
+              },
+              {
+                "id": "go04-h30",
+                "prompt": "Der Moderator fragt nach dem Kontakt im Team.",
+                "options": [
+                  "Moderator",
+                  "Frau Roth",
+                  "Herr Seidel"
+                ],
+                "answer": 0,
+                "why": "Diese Information nennt Moderator.",
+                "evidence": "Frau Roth, wie halten Sie Kontakt zum Team?",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le présentateur demande comment garder le contact avec l’équipe.",
+                    "options": [
+                      "Le présentateur",
+                      "Mme Roth",
+                      "M. Seidel"
+                    ],
+                    "why": "Cette information est donnée par Moderator."
+                  },
+                  "en": {
+                    "prompt": "The host asks how the team keeps in touch.",
+                    "options": [
+                      "Host",
+                      "Ms Roth",
+                      "Mr Seidel"
+                    ],
+                    "why": "This information is stated by Moderator."
+                  },
+                  "ar": {
+                    "prompt": "Der Moderator fragt nach dem Kontakt im Team.",
+                    "options": [
+                      "المذيع",
+                      "السيدة روث",
+                      "السيد زايدل"
+                    ],
+                    "why": "يذكر المذيع هذه المعلومة."
+                  }
+                }
+              }
+            ],
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "resource_type": "video",
+              "format": "mp3",
+              "access": "authenticated",
+              "persist_audio_in_supabase": false,
+              "status": "pending-audio-generation-and-human-validation"
+            }
+          }
+        ],
+        "exam_group_id": "goethe-b1-modelltest-04"
+      }
+    },
+    {
+      "model": "goethe-b1-m04-schreiben",
+      "providers": [
+        "goethe"
+      ],
+      "level": "b1",
+      "free_access": false,
+      "content": {
+        "title": "Goethe B1 · Schreiben · Modelltest 04",
+        "minutes": 60,
+        "pass": 60,
+        "skill": "schreiben",
+        "catalog_number": 4,
+        "editorial_status": "draft-content",
+        "rubric_notice": "Pädagogische Schätzung, keine offizielle Prüfungsnote.",
+        "parts": [
+          {
+            "title": "Aufgabe 1 · E-Mail an eine Freundin",
+            "instruction": "Ihre Freundin konnte wegen eines wichtigen Termins nicht zu Ihrem gemeinsamen Ausflug kommen. Schreiben Sie ihr eine E-Mail (circa 80 Wörter). Beschreiben Sie den Ausflug, erklären Sie, was Ihnen besonders gefallen hat, und schlagen Sie ein neues Treffen vor. Schreiben Sie zu allen drei Punkten und achten Sie auf Anrede und Gruß.",
+            "translations": {
+              "fr": {
+                "instruction": "Votre amie n’a pas pu participer à votre excursion à cause d’un rendez-vous important. Écrivez-lui un e-mail d’environ 80 mots : décrivez l’excursion, dites ce qui vous a particulièrement plu et proposez une nouvelle rencontre. Traitez les trois points et soignez la formule d’appel et la salutation.",
+                "title": "Aufgabe 1 · E-Mail an eine Freundin"
+              },
+              "en": {
+                "instruction": "Your friend could not join your trip because of an important appointment. Write an email of about 80 words: describe the trip, say what you especially liked, and suggest meeting again. Cover all three points and include a greeting and sign-off.",
+                "title": "Aufgabe 1 · E-Mail an eine Freundin"
+              },
+              "ar": {
+                "instruction": "لم تتمكن صديقتك من المشاركة في رحلتكما بسبب موعد مهم. اكتب لها رسالة بريد إلكتروني بنحو 80 كلمة: صف الرحلة، واذكر ما أعجبك خصوصًا، واقترح لقاءً جديدًا. تناول النقاط الثلاث واستخدم التحية والختام المناسبين.",
+                "title": "Aufgabe 1 · E-Mail an eine Freundin"
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m04-schreiben-01",
+                "prompt": "Ihre Freundin konnte wegen eines wichtigen Termins nicht zu Ihrem gemeinsamen Ausflug kommen. Schreiben Sie ihr eine E-Mail (circa 80 Wörter). Beschreiben Sie den Ausflug, erklären Sie, was Ihnen besonders gefallen hat, und schlagen Sie ein neues Treffen vor. Schreiben Sie zu allen drei Punkten und achten Sie auf Anrede und Gruß.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: 0–10 Punkte",
+                  "Kohärenz und Textaufbau: 0–10 Punkte",
+                  "Wortschatz und Register: 0–10 Punkte",
+                  "Strukturen und sprachliche Richtigkeit: 0–10 Punkte"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Votre amie n’a pas pu participer à votre excursion à cause d’un rendez-vous important. Écrivez-lui un e-mail d’environ 80 mots : décrivez l’excursion, dites ce qui vous a particulièrement plu et proposez une nouvelle rencontre. Traitez les trois points et soignez la formule d’appel et la salutation."
+                  },
+                  "en": {
+                    "prompt": "Your friend could not join your trip because of an important appointment. Write an email of about 80 words: describe the trip, say what you especially liked, and suggest meeting again. Cover all three points and include a greeting and sign-off."
+                  },
+                  "ar": {
+                    "prompt": "لم تتمكن صديقتك من المشاركة في رحلتكما بسبب موعد مهم. اكتب لها رسالة بريد إلكتروني بنحو 80 كلمة: صف الرحلة، واذكر ما أعجبك خصوصًا، واقترح لقاءً جديدًا. تناول النقاط الثلاث واستخدم التحية والختام المناسبين."
+                  }
+                },
+                "max_words": 80
+              }
+            ],
+            "recommended_minutes": 20
+          },
+          {
+            "title": "Aufgabe 2 · Diskussionsbeitrag",
+            "instruction": "In einem Online-Forum diskutieren Sie über die Frage: „Sollten Innenstädte am Wochenende autofrei sein?“ Schreiben Sie einen Beitrag (circa 80 Wörter). Äußern Sie Ihre Meinung, nennen Sie Gründe und geben Sie ein Beispiel aus Ihrem Alltag.",
+            "translations": {
+              "fr": {
+                "instruction": "Sur un forum en ligne, vous discutez de la question : « Les centres-villes devraient-ils être sans voitures le week-end ? » Rédigez une contribution d’environ 80 mots. Donnez votre avis, exposez vos raisons et ajoutez un exemple de votre quotidien.",
+                "title": "Aufgabe 2 · Diskussionsbeitrag"
+              },
+              "en": {
+                "instruction": "In an online forum, people are discussing: “Should city centres be car-free at weekends?” Write a post of about 80 words. State your opinion, give reasons, and include an example from everyday life.",
+                "title": "Aufgabe 2 · Diskussionsbeitrag"
+              },
+              "ar": {
+                "instruction": "تناقش في منتدى إلكتروني السؤال: «هل ينبغي أن تكون مراكز المدن خالية من السيارات في عطلة نهاية الأسبوع؟» اكتب مشاركة بنحو 80 كلمة. عبّر عن رأيك، واذكر الأسباب ومثالًا من حياتك اليومية.",
+                "title": "Aufgabe 2 · Diskussionsbeitrag"
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m04-schreiben-02",
+                "prompt": "In einem Online-Forum diskutieren Sie über die Frage: „Sollten Innenstädte am Wochenende autofrei sein?“ Schreiben Sie einen Beitrag (circa 80 Wörter). Äußern Sie Ihre Meinung, nennen Sie Gründe und geben Sie ein Beispiel aus Ihrem Alltag.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: 0–10 Punkte",
+                  "Kohärenz und Textaufbau: 0–10 Punkte",
+                  "Wortschatz und Register: 0–10 Punkte",
+                  "Strukturen und sprachliche Richtigkeit: 0–10 Punkte"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Sur un forum en ligne, vous discutez de la question : « Les centres-villes devraient-ils être sans voitures le week-end ? » Rédigez une contribution d’environ 80 mots. Donnez votre avis, exposez vos raisons et ajoutez un exemple de votre quotidien."
+                  },
+                  "en": {
+                    "prompt": "In an online forum, people are discussing: “Should city centres be car-free at weekends?” Write a post of about 80 words. State your opinion, give reasons, and include an example from everyday life."
+                  },
+                  "ar": {
+                    "prompt": "تناقش في منتدى إلكتروني السؤال: «هل ينبغي أن تكون مراكز المدن خالية من السيارات في عطلة نهاية الأسبوع؟» اكتب مشاركة بنحو 80 كلمة. عبّر عن رأيك، واذكر الأسباب ومثالًا من حياتك اليومية."
+                  }
+                },
+                "max_words": 80
+              }
+            ],
+            "recommended_minutes": 25
+          },
+          {
+            "title": "Aufgabe 3 · Kurze E-Mail",
+            "instruction": "Sie können morgen nicht zum vereinbarten Gespräch mit Ihrem Kursleiter kommen. Schreiben Sie ihm eine kurze E-Mail (circa 40 Wörter). Entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen neuen Termin.",
+            "translations": {
+              "fr": {
+                "instruction": "Vous ne pouvez pas vous rendre demain à l’entretien prévu avec votre professeur. Écrivez-lui un court e-mail d’environ 40 mots : excusez-vous, donnez la raison et demandez un nouveau rendez-vous.",
+                "title": "Aufgabe 3 · Kurze E-Mail"
+              },
+              "en": {
+                "instruction": "You cannot attend tomorrow’s scheduled meeting with your course instructor. Write a short email of about 40 words: apologize, give the reason, and ask for a new appointment.",
+                "title": "Aufgabe 3 · Kurze E-Mail"
+              },
+              "ar": {
+                "instruction": "لا تستطيع حضور اللقاء المقرر غدًا مع مدرس الدورة. اكتب رسالة قصيرة بنحو 40 كلمة: اعتذر، واذكر السبب، واطلب موعدًا جديدًا.",
+                "title": "Aufgabe 3 · Kurze E-Mail"
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m04-schreiben-03",
+                "prompt": "Sie können morgen nicht zum vereinbarten Gespräch mit Ihrem Kursleiter kommen. Schreiben Sie ihm eine kurze E-Mail (circa 40 Wörter). Entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen neuen Termin.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: 0–4 Punkte",
+                  "Kohärenz und Textaufbau: 0–4 Punkte",
+                  "Wortschatz und Register: 0–6 Punkte",
+                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous ne pouvez pas vous rendre demain à l’entretien prévu avec votre professeur. Écrivez-lui un court e-mail d’environ 40 mots : excusez-vous, donnez la raison et demandez un nouveau rendez-vous."
+                  },
+                  "en": {
+                    "prompt": "You cannot attend tomorrow’s scheduled meeting with your course instructor. Write a short email of about 40 words: apologize, give the reason, and ask for a new appointment."
+                  },
+                  "ar": {
+                    "prompt": "لا تستطيع حضور اللقاء المقرر غدًا مع مدرس الدورة. اكتب رسالة قصيرة بنحو 40 كلمة: اعتذر، واذكر السبب، واطلب موعدًا جديدًا."
+                  }
+                },
+                "max_words": 40
+              }
+            ],
+            "recommended_minutes": 15
+          }
+        ],
+        "exam_group_id": "goethe-b1-modelltest-04"
+      }
+    },
+    {
+      "model": "goethe-b1-m04-sprechen",
+      "providers": [
+        "goethe"
+      ],
+      "level": "b1",
+      "free_access": false,
+      "content": {
+        "title": "Goethe B1 · Sprechen · Modelltest 04",
+        "minutes": 15,
+        "pass": 60,
+        "skill": "sprechen",
+        "catalog_number": 4,
+        "editorial_status": "draft-content",
+        "rubric_notice": "Pädagogische Schätzung, keine offizielle Prüfungsnote.",
+        "parts": [
+          {
+            "title": "Aufgabe 1 · Gemeinsam planen",
+            "instruction": "Sie und Ihr Gesprächspartner möchten für Ihren Deutschkurs einen kleinen Büchertausch organisieren. Planen Sie gemeinsam. Sprechen Sie über Ort und Zeit, Werbung, Regeln für die Bücher und eine kleine Verpflegung. Machen Sie Vorschläge und reagieren Sie aufeinander. Gesprächsdauer: circa 3 Minuten.",
+            "translations": {
+              "fr": {
+                "instruction": "Vous et votre partenaire souhaitez organiser un petit échange de livres pour votre cours d’allemand. Décidez ensemble du lieu et de l’heure, de la publicité, des règles d’échange et d’un petit goûter. Faites des propositions et réagissez aux idées de l’autre. Durée : environ 3 minutes.",
+                "title": "Aufgabe 1 · Gemeinsam planen"
+              },
+              "en": {
+                "instruction": "You and your partner want to organize a small book swap for your German class. Decide together on the place and time, publicity, rules for the books, and light refreshments. Make suggestions and respond to each other. About 3 minutes.",
+                "title": "Aufgabe 1 · Gemeinsam planen"
+              },
+              "ar": {
+                "instruction": "تريد أنت وشريكك تنظيم تبادل صغير للكتب لدورة الألمانية. اتفقا على المكان والوقت، والإعلان، وقواعد الكتب، وبعض الضيافة. قدّم اقتراحات وتفاعل مع اقتراحات شريكك. المدة نحو 3 دقائق.",
+                "title": "Aufgabe 1 · Gemeinsam planen"
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m04-sprechen-01",
+                "prompt": "Sie und Ihr Gesprächspartner möchten für Ihren Deutschkurs einen kleinen Büchertausch organisieren. Planen Sie gemeinsam. Sprechen Sie über Ort und Zeit, Werbung, Regeln für die Bücher und eine kleine Verpflegung. Machen Sie Vorschläge und reagieren Sie aufeinander. Gesprächsdauer: circa 3 Minuten.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: 8 Punkte",
+                  "Interaktion: 4 Punkte",
+                  "Wortschatz und Register: 8 Punkte",
+                  "Strukturen: 8 Punkte",
+                  "Aussprache: Teil der Gesamtbewertung"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous et votre partenaire souhaitez organiser un petit échange de livres pour votre cours d’allemand. Décidez ensemble du lieu et de l’heure, de la publicité, des règles d’échange et d’un petit goûter. Faites des propositions et réagissez aux idées de l’autre. Durée : environ 3 minutes."
+                  },
+                  "en": {
+                    "prompt": "You and your partner want to organize a small book swap for your German class. Decide together on the place and time, publicity, rules for the books, and light refreshments. Make suggestions and respond to each other. About 3 minutes."
+                  },
+                  "ar": {
+                    "prompt": "تريد أنت وشريكك تنظيم تبادل صغير للكتب لدورة الألمانية. اتفقا على المكان والوقت، والإعلان، وقواعد الكتب، وبعض الضيافة. قدّم اقتراحات وتفاعل مع اقتراحات شريكك. المدة نحو 3 دقائق."
+                  }
+                },
+                "response_seconds": 180
+              }
+            ],
+            "recommended_minutes": 3
+          },
+          {
+            "title": "Aufgabe 2 · Präsentation",
+            "instruction": "Präsentieren Sie das Thema „Lernen in einer Gruppe oder allein?“. Sprechen Sie circa drei Minuten. Berichten Sie von einer eigenen Erfahrung, beschreiben Sie eine Situation in Ihrem Heimatland, nennen Sie Vor- und Nachteile und sagen Sie Ihre Meinung. Beenden Sie Ihre Präsentation mit einem kurzen Schluss. Vorbereitungszeit: Teil der regulären 15 Minuten.",
+            "translations": {
+              "fr": {
+                "instruction": "Présentez le thème « Apprendre en groupe ou seul ? » pendant environ trois minutes. Parlez d’une expérience personnelle, décrivez la situation dans votre pays, donnez des avantages et des inconvénients, puis votre avis. Terminez par une courte conclusion.",
+                "title": "Aufgabe 2 · Präsentation"
+              },
+              "en": {
+                "instruction": "Give a presentation on “Learning in a group or alone?” for about three minutes. Describe a personal experience and the situation in your country, give advantages and disadvantages, and state your opinion. End with a brief conclusion.",
+                "title": "Aufgabe 2 · Präsentation"
+              },
+              "ar": {
+                "instruction": "قدّم عرضًا بعنوان «التعلم في مجموعة أم بمفردك؟» لمدة نحو ثلاث دقائق. تحدث عن تجربة شخصية، وصف الوضع في بلدك، واذكر الإيجابيات والسلبيات ورأيك. اختم بخلاصة قصيرة.",
+                "title": "Aufgabe 2 · Präsentation"
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m04-sprechen-02",
+                "prompt": "Präsentieren Sie das Thema „Lernen in einer Gruppe oder allein?“. Sprechen Sie circa drei Minuten. Berichten Sie von einer eigenen Erfahrung, beschreiben Sie eine Situation in Ihrem Heimatland, nennen Sie Vor- und Nachteile und sagen Sie Ihre Meinung. Beenden Sie Ihre Präsentation mit einem kurzen Schluss. Vorbereitungszeit: Teil der regulären 15 Minuten.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: 12 Punkte",
+                  "Interaktion: 4 Punkte",
+                  "Wortschatz und Register: 12 Punkte",
+                  "Strukturen: 12 Punkte",
+                  "Aussprache: Teil der Gesamtbewertung"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Présentez le thème « Apprendre en groupe ou seul ? » pendant environ trois minutes. Parlez d’une expérience personnelle, décrivez la situation dans votre pays, donnez des avantages et des inconvénients, puis votre avis. Terminez par une courte conclusion."
+                  },
+                  "en": {
+                    "prompt": "Give a presentation on “Learning in a group or alone?” for about three minutes. Describe a personal experience and the situation in your country, give advantages and disadvantages, and state your opinion. End with a brief conclusion."
+                  },
+                  "ar": {
+                    "prompt": "قدّم عرضًا بعنوان «التعلم في مجموعة أم بمفردك؟» لمدة نحو ثلاث دقائق. تحدث عن تجربة شخصية، وصف الوضع في بلدك، واذكر الإيجابيات والسلبيات ورأيك. اختم بخلاصة قصيرة."
+                  }
+                },
+                "response_seconds": 180
+              }
+            ],
+            "recommended_minutes": 3
+          },
+          {
+            "title": "Aufgabe 3 · Rückmeldung und Frage",
+            "instruction": "Hören Sie der Präsentation Ihres Partners oder Ihrer Partnerin zu. Geben Sie eine kurze Rückmeldung: Was fanden Sie interessant oder neu? Stellen Sie anschließend eine passende Frage. Reagieren Sie danach auf die Rückmeldung und eine Frage zu Ihrer eigenen Präsentation.",
+            "translations": {
+              "fr": {
+                "instruction": "Écoutez la présentation de votre partenaire. Donnez un bref retour : qu’avez-vous trouvé intéressant ou nouveau ? Posez ensuite une question appropriée. Puis répondez au commentaire et à une question sur votre propre présentation.",
+                "title": "Aufgabe 3 · Rückmeldung und Frage"
+              },
+              "en": {
+                "instruction": "Listen to your partner’s presentation. Give brief feedback: what did you find interesting or new? Then ask a relevant question. Afterwards, respond to feedback and a question about your own presentation.",
+                "title": "Aufgabe 3 · Rückmeldung und Frage"
+              },
+              "ar": {
+                "instruction": "استمع إلى عرض شريكك. قدّم ملاحظة قصيرة: ما الذي وجدته ممتعًا أو جديدًا؟ ثم اطرح سؤالًا مناسبًا. بعد ذلك أجب عن الملاحظة وسؤال حول عرضك.",
+                "title": "Aufgabe 3 · Rückmeldung und Frage"
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m04-sprechen-03",
+                "prompt": "Hören Sie der Präsentation Ihres Partners oder Ihrer Partnerin zu. Geben Sie eine kurze Rückmeldung: Was fanden Sie interessant oder neu? Stellen Sie anschließend eine passende Frage. Reagieren Sie danach auf die Rückmeldung und eine Frage zu Ihrer eigenen Präsentation.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: 16 Punkte",
+                  "Rückmeldung und Frage müssen beide erkennbar sein",
+                  "Aussprache: Teil der Gesamtbewertung"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Écoutez la présentation de votre partenaire. Donnez un bref retour : qu’avez-vous trouvé intéressant ou nouveau ? Posez ensuite une question appropriée. Puis répondez au commentaire et à une question sur votre propre présentation."
+                  },
+                  "en": {
+                    "prompt": "Listen to your partner’s presentation. Give brief feedback: what did you find interesting or new? Then ask a relevant question. Afterwards, respond to feedback and a question about your own presentation."
+                  },
+                  "ar": {
+                    "prompt": "استمع إلى عرض شريكك. قدّم ملاحظة قصيرة: ما الذي وجدته ممتعًا أو جديدًا؟ ثم اطرح سؤالًا مناسبًا. بعد ذلك أجب عن الملاحظة وسؤال حول عرضك."
+                  }
+                },
+                "response_seconds": 120
+              }
+            ],
+            "recommended_minutes": 2
+          }
+        ],
+        "exam_group_id": "goethe-b1-modelltest-04"
+      }
+    }
+  ]
+}

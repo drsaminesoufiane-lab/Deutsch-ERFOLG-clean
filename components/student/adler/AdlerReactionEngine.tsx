@@ -5,6 +5,7 @@ import { useLanguage } from '@/contexts/LanguageContext'
 import { Check, Sparkles, Volume2, X } from 'lucide-react'
 import { ADLER_REACTION_EVENT, ADLER_REACTION_PREF_EVENT, isAdlerReactionsEnabled, setAdlerReactionsEnabled, setAdlerLearnerLevel, type AdlerLevel, type AdlerReactionKind, type AdlerReactionPayload } from '@/lib/adler/reactions'
 import { playAdlerScoreVoice, prepareAdlerScoreVoice, preloadAdlerVoice, stopAdlerScoreVoice, unlockAdlerVoice } from '@/lib/adler/voice'
+import { isExamSimulationPath } from '@/lib/adler/exam-modes'
 import '@/components/student/adler/adler-reactions.css'
 import { supabase } from '@/lib/supabase'
 
@@ -21,7 +22,7 @@ export default function AdlerReactionEngine() {
   const activePriority = useRef(0)
   const activeScore = useRef<number | null>(null)
   const suppressReactions = useRef(false)
-  suppressReactions.current = !!path?.includes('/examens/session/') || !!path?.includes('/speaking-training/session/')
+  suppressReactions.current = isExamSimulationPath(path)
 
   useEffect(() => {
     setEnabled(isAdlerReactionsEnabled())
@@ -80,7 +81,7 @@ export default function AdlerReactionEngine() {
   }, [])
 
   useEffect(() => {
-    const inRestrictedExam = !!path?.includes('/examens/session/') || !!path?.includes('/speaking-training/session/')
+    const inRestrictedExam = isExamSimulationPath(path)
     if (inRestrictedExam) {
       activeScore.current = null
       setNotice(null)

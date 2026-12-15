@@ -1,0 +1,293 @@
+{
+  "package_id": "oesd-b2-modelltest-01",
+  "provider": "oesd",
+  "level": "b2",
+  "catalog_number": 1,
+  "status": "partial-content",
+  "original": true,
+  "editorial_note": "Originale Schreib- und Sprechaufgaben für das zertifizierungsspezifische Format. Lesen bleibt unverändert und ist separat zu verknüpfen; Hören-Skripte werden noch ergänzt. Keine Audios generiert.",
+  "revisions": [
+    {
+      "model": "oesd-b2-m01-schreiben",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b2",
+      "free_access": false,
+      "content": {
+        "title": "OESD B2 · Schreiben · Modelltest 01",
+        "minutes": 90,
+        "pass": 60,
+        "skill": "schreiben",
+        "catalog_number": 1,
+        "exam_group_id": "oesd-b2-modelltest-01",
+        "rubric_notice": "Bewertung nur als pädagogische Schätzung.",
+        "preparation_minutes": null,
+        "parts": [
+          {
+            "title": "Schreiben · Aufgabe 1 · Formelles E-Mail",
+            "instruction": "Sie haben an einem beruflichen Seminar teilgenommen, aber die angekündigten Unterlagen nicht erhalten. Schreiben Sie eine formelle E-Mail an das Organisationsteam. Beschreiben Sie, welche Unterlagen fehlen, erklären Sie, wofür Sie sie benötigen, bitten Sie um Zusendung und fragen Sie nach dem Zeitpunkt. Umfang: etwa 120 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 1 · Formelles E-Mail",
+                "instruction": "Vous avez participé à un séminaire professionnel, mais n’avez pas reçu les documents annoncés. Écrivez au service d’organisation : décrivez les documents manquants, expliquez pourquoi vous en avez besoin, demandez leur envoi et renseignez-vous sur le délai. Environ 120 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 1 · Formelles E-Mail",
+                "instruction": "You attended a professional seminar but did not receive the promised materials. Write a formal email to the organizers: identify the missing materials, explain why you need them, request that they be sent and ask when they will arrive. About 120 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 1 · Formelles E-Mail",
+                "instruction": "شاركت في ندوة مهنية لكنك لم تتلق المواد المعلن عنها. اكتب رسالة رسمية إلى المنظمين: حدّد المواد الناقصة، واشرح حاجتك إليها، واطلب إرسالها، واستفسر عن موعد وصولها. نحو 120 كلمة."
+              }
+            },
+            "recommended_minutes": 40,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b2-m01-schreiben-01",
+                "prompt": "Sie haben an einem beruflichen Seminar teilgenommen, aber die angekündigten Unterlagen nicht erhalten. Schreiben Sie eine formelle E-Mail an das Organisationsteam. Beschreiben Sie, welche Unterlagen fehlen, erklären Sie, wofür Sie sie benötigen, bitten Sie um Zusendung und fragen Sie nach dem Zeitpunkt. Umfang: etwa 120 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all four functions fully addressed",
+                  "Textaufbau/Kohärenz: logical, cohesive message",
+                  "Wortschatz/Register: precise formal B2 language",
+                  "Strukturen: varied and accurate complex forms"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 140,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous avez participé à un séminaire professionnel, mais n’avez pas reçu les documents annoncés. Écrivez au service d’organisation : décrivez les documents manquants, expliquez pourquoi vous en avez besoin, demandez leur envoi et renseignez-vous sur le délai. Environ 120 mots."
+                  },
+                  "en": {
+                    "prompt": "You attended a professional seminar but did not receive the promised materials. Write a formal email to the organizers: identify the missing materials, explain why you need them, request that they be sent and ask when they will arrive. About 120 words."
+                  },
+                  "ar": {
+                    "prompt": "شاركت في ندوة مهنية لكنك لم تتلق المواد المعلن عنها. اكتب رسالة رسمية إلى المنظمين: حدّد المواد الناقصة، واشرح حاجتك إليها، واطلب إرسالها، واستفسر عن موعد وصولها. نحو 120 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 2 · Argumentation",
+            "instruction": "In einem Magazin wird diskutiert: „Sollten Städte mehr öffentliche Räume für Fußgänger und Radfahrer schaffen, auch wenn dadurch Parkplätze wegfallen?“ Verfassen Sie eine strukturierte Meinungsäußerung. Stellen Sie die Situation dar, nennen Sie Argumente beider Seiten, begründen Sie Ihre eigene Position und ziehen Sie ein Fazit. Umfang: etwa 200 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 2 · Argumentation",
+                "instruction": "Un magazine discute : « Les villes devraient-elles créer davantage d’espaces publics pour les piétons et cyclistes, même si des places de stationnement disparaissent ? » Rédigez une argumentation structurée : présentez la situation, les arguments des deux côtés, justifiez votre position et concluez. Environ 200 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 2 · Argumentation",
+                "instruction": "A magazine is discussing: “Should cities create more public space for pedestrians and cyclists, even if parking spaces are removed?” Write a structured opinion piece: describe the situation, present both sides, justify your position and conclude. About 200 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 2 · Argumentation",
+                "instruction": "تناقش مجلة السؤال: «هل ينبغي للمدن إنشاء مساحات عامة أكثر للمشاة وراكبي الدراجات حتى لو أزيلت مواقف السيارات؟» اكتب رأيًا منظمًا: اعرض الوضع وحجج الطرفين، وبرر موقفك، واختتم بخلاصة. نحو 200 كلمة."
+              }
+            },
+            "recommended_minutes": 50,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b2-m01-schreiben-02",
+                "prompt": "In einem Magazin wird diskutiert: „Sollten Städte mehr öffentliche Räume für Fußgänger und Radfahrer schaffen, auch wenn dadurch Parkplätze wegfallen?“ Verfassen Sie eine strukturierte Meinungsäußerung. Stellen Sie die Situation dar, nennen Sie Argumente beider Seiten, begründen Sie Ihre eigene Position und ziehen Sie ein Fazit. Umfang: etwa 200 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: balanced arguments and supported position",
+                  "Textaufbau/Kohärenz: clear progression and conclusion",
+                  "Wortschatz/Register: differentiated B2 range",
+                  "Strukturen: varied, controlled syntax"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 230,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Un magazine discute : « Les villes devraient-elles créer davantage d’espaces publics pour les piétons et cyclistes, même si des places de stationnement disparaissent ? » Rédigez une argumentation structurée : présentez la situation, les arguments des deux côtés, justifiez votre position et concluez. Environ 200 mots."
+                  },
+                  "en": {
+                    "prompt": "A magazine is discussing: “Should cities create more public space for pedestrians and cyclists, even if parking spaces are removed?” Write a structured opinion piece: describe the situation, present both sides, justify your position and conclude. About 200 words."
+                  },
+                  "ar": {
+                    "prompt": "تناقش مجلة السؤال: «هل ينبغي للمدن إنشاء مساحات عامة أكثر للمشاة وراكبي الدراجات حتى لو أزيلت مواقف السيارات؟» اكتب رأيًا منظمًا: اعرض الوضع وحجج الطرفين، وبرر موقفك، واختتم بخلاصة. نحو 200 كلمة."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "draft-content"
+      }
+    },
+    {
+      "model": "oesd-b2-m01-sprechen",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b2",
+      "free_access": false,
+      "content": {
+        "title": "OESD B2 · Sprechen · Modelltest 01",
+        "minutes": 20,
+        "pass": 60,
+        "skill": "sprechen",
+        "catalog_number": 1,
+        "exam_group_id": "oesd-b2-modelltest-01",
+        "rubric_notice": "Bewertung nur als pädagogische Schätzung.",
+        "preparation_minutes": 15,
+        "parts": [
+          {
+            "title": "Sprechen · Aufgabe 1 · Informationsgespräch",
+            "instruction": "Führen Sie ein kurzes Informationsgespräch über einen Kurs, den Sie besuchen möchten. Fragen Sie nach Inhalten, Voraussetzungen, Terminen und Kosten. Antworten Sie auf Rückfragen und erklären Sie, warum der Kurs für Sie wichtig ist.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 1 · Informationsgespräch",
+                "instruction": "Menez un entretien d’information sur un cours que vous souhaitez suivre. Demandez son contenu, les prérequis, les dates et le coût. Répondez aux questions et expliquez pourquoi ce cours est important pour vous."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 1 · Informationsgespräch",
+                "instruction": "Take part in an information conversation about a course you would like to attend. Ask about content, requirements, dates and cost. Answer follow-up questions and explain why the course matters to you."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 1 · Informationsgespräch",
+                "instruction": "أجرِ حوارًا للاستفسار عن دورة ترغب في الالتحاق بها. اسأل عن المحتوى والشروط والمواعيد والتكلفة. أجب عن الأسئلة واشرح أهمية الدورة لك."
+              }
+            },
+            "recommended_minutes": 4,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b2-m01-sprechen-01",
+                "prompt": "Führen Sie ein kurzes Informationsgespräch über einen Kurs, den Sie besuchen möchten. Fragen Sie nach Inhalten, Voraussetzungen, Terminen und Kosten. Antworten Sie auf Rückfragen und erklären Sie, warum der Kurs für Sie wichtig ist.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: relevant information exchanged",
+                  "Interaktion: clear questions and responsive answers",
+                  "Wortschatz/Register: appropriate formal/polite speech",
+                  "Strukturen/Aussprache: clear and fluent B2 communication"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Menez un entretien d’information sur un cours que vous souhaitez suivre. Demandez son contenu, les prérequis, les dates et le coût. Répondez aux questions et expliquez pourquoi ce cours est important pour vous."
+                  },
+                  "en": {
+                    "prompt": "Take part in an information conversation about a course you would like to attend. Ask about content, requirements, dates and cost. Answer follow-up questions and explain why the course matters to you."
+                  },
+                  "ar": {
+                    "prompt": "أجرِ حوارًا للاستفسار عن دورة ترغب في الالتحاق بها. اسأل عن المحتوى والشروط والمواعيد والتكلفة. أجب عن الأسئلة واشرح أهمية الدورة لك."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 2 · Bildbesprechung",
+            "instruction": "Beschreiben Sie ein Bild zum Thema „Lernen in der Gruppe“. Beschreiben Sie die Situation und sichtbare Einzelheiten, vermuten Sie, was die Personen denken oder planen, und beziehen Sie das Thema auf eigene Erfahrungen.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 2 · Bildbesprechung",
+                "instruction": "Décrivez une image sur le thème « Apprendre en groupe ». Présentez la situation et les détails visibles, imaginez ce que les personnes pensent ou préparent et faites le lien avec votre expérience."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 2 · Bildbesprechung",
+                "instruction": "Describe a picture on “Learning in a group”. Explain the situation and visible details, speculate about what the people may be thinking or planning, and relate it to your own experience."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 2 · Bildbesprechung",
+                "instruction": "صف صورة عن «التعلم في مجموعة». اشرح الموقف والتفاصيل الظاهرة، وتوقع ما يفكر فيه الأشخاص أو يخططون له، واربط ذلك بتجربتك."
+              }
+            },
+            "recommended_minutes": 5,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b2-m01-sprechen-02",
+                "prompt": "Beschreiben Sie ein Bild zum Thema „Lernen in der Gruppe“. Beschreiben Sie die Situation und sichtbare Einzelheiten, vermuten Sie, was die Personen denken oder planen, und beziehen Sie das Thema auf eigene Erfahrungen.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: description, interpretation and personal link",
+                  "Kohärenz/Fluency: structured extended turn",
+                  "Wortschatz: precise descriptive language",
+                  "Strukturen/Aussprache: varied and intelligible"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Décrivez une image sur le thème « Apprendre en groupe ». Présentez la situation et les détails visibles, imaginez ce que les personnes pensent ou préparent et faites le lien avec votre expérience."
+                  },
+                  "en": {
+                    "prompt": "Describe a picture on “Learning in a group”. Explain the situation and visible details, speculate about what the people may be thinking or planning, and relate it to your own experience."
+                  },
+                  "ar": {
+                    "prompt": "صف صورة عن «التعلم في مجموعة». اشرح الموقف والتفاصيل الظاهرة، وتوقع ما يفكر فيه الأشخاص أو يخططون له، واربط ذلك بتجربتك."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 3 · Diskussion",
+            "instruction": "Diskutieren Sie mit Ihrer Partnerin oder Ihrem Partner: „Sollten Erwachsene regelmäßig an Weiterbildungen teilnehmen müssen?“ Nennen Sie Argumente dafür und dagegen, reagieren Sie aufeinander und formulieren Sie am Ende eine gemeinsame oder unterschiedliche Schlussposition.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 3 · Diskussion",
+                "instruction": "Discutez avec votre partenaire : « Les adultes devraient-ils être obligés de suivre régulièrement des formations continues ? » Présentez les arguments pour et contre, réagissez et terminez par une conclusion commune ou différente."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 3 · Diskussion",
+                "instruction": "Discuss with your partner: “Should adults be required to take regular continuing-education courses?” Give arguments for and against, respond to one another and end with a shared or differing conclusion."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 3 · Diskussion",
+                "instruction": "ناقش مع شريكك: «هل ينبغي إلزام البالغين بمتابعة دورات تطوير مهني بانتظام؟» اذكر الحجج المؤيدة والمعارضة، وتفاعل مع الشريك، واختتما بموقف مشترك أو مختلف."
+              }
+            },
+            "recommended_minutes": 6,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b2-m01-sprechen-03",
+                "prompt": "Diskutieren Sie mit Ihrer Partnerin oder Ihrem Partner: „Sollten Erwachsene regelmäßig an Weiterbildungen teilnehmen müssen?“ Nennen Sie Argumente dafür und dagegen, reagieren Sie aufeinander und formulieren Sie am Ende eine gemeinsame oder unterschiedliche Schlussposition.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: relevant arguments and conclusion",
+                  "Interaktion: response, turn-taking and negotiation",
+                  "Wortschatz/Register: nuanced B2 expression",
+                  "Strukturen/Aussprache: fluent and intelligible"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Discutez avec votre partenaire : « Les adultes devraient-ils être obligés de suivre régulièrement des formations continues ? » Présentez les arguments pour et contre, réagissez et terminez par une conclusion commune ou différente."
+                  },
+                  "en": {
+                    "prompt": "Discuss with your partner: “Should adults be required to take regular continuing-education courses?” Give arguments for and against, respond to one another and end with a shared or differing conclusion."
+                  },
+                  "ar": {
+                    "prompt": "ناقش مع شريكك: «هل ينبغي إلزام البالغين بمتابعة دورات تطوير مهني بانتظام؟» اذكر الحجج المؤيدة والمعارضة، وتفاعل مع الشريك، واختتما بموقف مشترك أو مختلف."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "draft-content"
+      }
+    }
+  ]
+}

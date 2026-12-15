@@ -1,2 +1,5 @@
-import Modes from '@/components/exams/Modes'
-export default async function Page({searchParams}:{searchParams:Promise<{model?:string}>}){return <Modes provider="telc" level="b1" model={(await searchParams).model}/> }
+import { redirect } from 'next/navigation'
+
+export default function TelcLesenPage() {
+  redirect('/espace-etudiant/examens/b1/lesen')
+}

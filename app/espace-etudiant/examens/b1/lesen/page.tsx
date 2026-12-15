@@ -94,7 +94,7 @@ export default function LesenB1Page() {
           Deutsch <strong>Erfolg</strong>
         </Link>
 
-        <Link href="/espace-etudiant/examens/b1" className="lesen-back">
+        <Link href="/espace-etudiant/examens/telc/b1/competences" className="lesen-back">
           <ArrowLeft size={17} />
           B1
         </Link>
@@ -104,7 +104,7 @@ export default function LesenB1Page() {
         <div className="lesen-breadcrumb">
           <Link href="/espace-etudiant/examens">Examens</Link>
           <span>/</span>
-          <Link href="/espace-etudiant/examens/b1">B1</Link>
+          <Link href="/espace-etudiant/examens/telc/b1/competences">B1</Link>
           <span>/</span>
           <strong>Lesen</strong>
         </div>

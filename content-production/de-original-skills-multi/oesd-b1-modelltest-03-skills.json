@@ -1,0 +1,1938 @@
+{
+  "package_id": "oesd-b1-modelltest-03",
+  "provider": "oesd",
+  "level": "b1",
+  "catalog_number": 3,
+  "status": "complete-content-audio-pending",
+  "original": false,
+  "lesen_reference": "oesd-b1-lesen-03",
+  "editorial_note": "ÖSD ZB1 adulte. Les scripts Hören compatibles sont partagés par référence avec Goethe B1 sans duplication de fichier audio. Les tâches Schreiben/Sprechen sont originales; évaluations uniquement pédagogiques.",
+  "revisions": [
+    {
+      "model": "oesd-b1-m03-hoeren-shared",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD Zertifikat B1 · Hören · Modelltest 03 (Goethe-Audiopool geteilt)",
+        "catalog_number": 3,
+        "skill": "hoeren",
+        "minutes": 40,
+        "pass": 60,
+        "exam_group_id": "oesd-b1-modelltest-03",
+        "parts": [
+          {
+            "title": "Teil 1 · Kurze Informationen",
+            "instruction": "Sie hören fünf kurze Texte. Zu jedem Text lösen Sie zwei Aufgaben: zuerst Richtig oder Falsch, dann eine Frage mit drei Antwortmöglichkeiten. Sie hören jeden Text zweimal.",
+            "audio_script": {
+              "style": "Deutsch B1, natürlich und deutlich, Zieltempo 130 Wörter pro Minute. Zwischen den fünf Meldungen je 2 Sekunden Pause; keine zusätzliche Musik oder Geräusche.",
+              "speakers": [
+                {
+                  "speaker": "Ansage",
+                  "voice": "de-female-natural"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Ansage",
+                  "text": "Am Samstag bleibt der Parkeingang an der Mühlenstraße geschlossen. Besucherinnen und Besucher erreichen den Garten über den Eingang am Fluss."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Der Vortrag über nachhaltiges Wohnen beginnt heute nicht um 18 Uhr, sondern eine halbe Stunde später. Der Raum im Bürgerhaus bleibt derselbe."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Die Stadt verteilt am Donnerstag kostenlos junge Bäume. Bitte bringen Sie einen Behälter mit und melden Sie sich bis Mittwoch im Umweltbüro an."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Wegen Bauarbeiten fährt die Straßenbahnlinie 4 am Sonntag nur bis zum Rathaus. Von dort bringt ein Ersatzbus die Fahrgäste zum Bahnhof."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Der gemeinsame Fahrradcheck findet bei Regen nicht auf dem Marktplatz, sondern in der überdachten Halle neben dem Sportzentrum statt."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: render only the exact German turns in their given order; preserve every word, name, number and negation; add no content. German standard pronunciation, clear natural B1 pace (about 130 words/minute), short natural pauses. Use one consistent natural German voice for Ansage. The exam plays this recording twice. No music or sound effects. Human audition and approval required before publication."
+            },
+            "audio_transcript": "1. Am Samstag bleibt der Parkeingang an der Mühlenstraße geschlossen. Besucherinnen und Besucher erreichen den Garten über den Eingang am Fluss.\n2. Der Vortrag über nachhaltiges Wohnen beginnt heute nicht um 18 Uhr, sondern eine halbe Stunde später. Der Raum im Bürgerhaus bleibt derselbe.\n3. Die Stadt verteilt am Donnerstag kostenlos junge Bäume. Bitte bringen Sie einen Behälter mit und melden Sie sich bis Mittwoch im Umweltbüro an.\n4. Wegen Bauarbeiten fährt die Straßenbahnlinie 4 am Sonntag nur bis zum Rathaus. Von dort bringt ein Ersatzbus die Fahrgäste zum Bahnhof.\n5. Der gemeinsame Fahrradcheck findet bei Regen nicht auf dem Marktplatz, sondern in der überdachten Halle neben dem Sportzentrum statt.",
+            "audio_translations": {
+              "fr": "1. Samedi, l’entrée du parc rue du Moulin sera fermée. On pourra accéder au jardin par l’entrée située près de la rivière.\n2. La conférence sur l’habitat durable ne commence pas à 18 h, mais une demi-heure plus tard. Elle reste dans la même salle de la maison municipale.\n3. La ville distribuera gratuitement de jeunes arbres jeudi. Apportez un contenant et inscrivez-vous au bureau de l’environnement avant mercredi.\n4. En raison de travaux, le tram 4 ne circulera dimanche que jusqu’à la mairie. Un bus de remplacement conduira les voyageurs jusqu’à la gare.\n5. En cas de pluie, le contrôle collectif des vélos aura lieu dans le hall couvert près du centre sportif, et non sur la place du marché.",
+              "en": "1. On Saturday, the park entrance on Mill Street will be closed. Visitors can enter the garden by the river entrance.\n2. Today's talk on sustainable housing will not start at 6 p.m. but half an hour later. It will remain in the same room at the town hall.\n3. The city is giving away young trees on Thursday. Bring a container and register at the environmental office by Wednesday.\n4. Due to construction, tram line 4 will run only as far as the town hall on Sunday. A replacement bus will take passengers from there to the station.\n5. If it rains, the community bicycle check will take place in the covered hall next to the sports centre, not in the market square.",
+              "ar": "1. سيُغلق مدخل الحديقة في شارع الطاحونة يوم السبت. ويمكن للزوار دخول الحديقة من المدخل القريب من النهر.\n2. لن تبدأ محاضرة السكن المستدام اليوم في السادسة، بل بعد ذلك بنصف ساعة. وستبقى في القاعة نفسها في مبنى البلدية.\n3. ستوزع المدينة شتلات أشجار مجانًا يوم الخميس. أحضروا وعاءً وسجلوا في مكتب البيئة قبل الأربعاء.\n4. بسبب أعمال البناء، سيسير الترام رقم 4 يوم الأحد حتى مبنى البلدية فقط. وستنقل حافلة بديلة الركاب من هناك إلى المحطة.\n5. إذا هطلت الأمطار، فسيقام فحص الدراجات الجماعي في القاعة المغطاة قرب المركز الرياضي بدل ساحة السوق."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m03h0101",
+                "prompt": "Der Eingang an der Mühlenstraße bleibt am Samstag geöffnet.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Die Ansage sagt, dass dieser Eingang geschlossen bleibt. Deshalb ist die Aussage falsch.",
+                "translations": {
+                  "fr": {
+                    "prompt": "L’entrée rue du Moulin restera ouverte samedi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "L’annonce dit que cette entrée sera fermée. L’affirmation est donc fausse."
+                  },
+                  "en": {
+                    "prompt": "The entrance on Mill Street will remain open on Saturday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The announcement says this entrance will be closed, so the statement is false."
+                  },
+                  "ar": {
+                    "prompt": "سيظل المدخل في شارع الطاحونة مفتوحًا يوم السبت.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يذكر الإعلان أن هذا المدخل سيكون مغلقًا، لذا فالعبارة خاطئة."
+                  }
+                },
+                "evidence": "Parkeingang an der Mühlenstraße geschlossen"
+              },
+              {
+                "id": "oesdb1m03h0102",
+                "prompt": "Wann beginnt der Vortrag?",
+                "options": [
+                  "Um 18 Uhr.",
+                  "Um 18.30 Uhr.",
+                  "Um 19 Uhr."
+                ],
+                "answer": 1,
+                "why": "Der Beginn wird um eine halbe Stunde auf 18.30 Uhr verschoben.",
+                "translations": {
+                  "fr": {
+                    "prompt": "À quelle heure commence la conférence ?",
+                    "options": [
+                      "18 h.",
+                      "18 h 30.",
+                      "19 h."
+                    ],
+                    "why": "Le début est retardé d’une demi-heure, à 18 h 30."
+                  },
+                  "en": {
+                    "prompt": "When does the talk start?",
+                    "options": [
+                      "6 p.m.",
+                      "6:30 p.m.",
+                      "7 p.m."
+                    ],
+                    "why": "It is delayed by half an hour, to 6:30 p.m."
+                  },
+                  "ar": {
+                    "prompt": "متى تبدأ المحاضرة؟",
+                    "options": [
+                      "السادسة.",
+                      "السادسة والنصف.",
+                      "السابعة."
+                    ],
+                    "why": "تأجلت نصف ساعة لتبدأ في السادسة والنصف."
+                  }
+                },
+                "evidence": "nicht um 18 Uhr, sondern eine halbe Stunde später"
+              },
+              {
+                "id": "oesdb1m03h0103",
+                "prompt": "Die jungen Bäume werden am Mittwoch verteilt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Die Bäume werden am Donnerstag verteilt. Bis Mittwoch muss man sich anmelden.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Les jeunes arbres seront distribués mercredi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Les arbres seront distribués jeudi. L’inscription doit être faite avant mercredi."
+                  },
+                  "en": {
+                    "prompt": "The young trees will be distributed on Wednesday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The trees will be distributed on Thursday. Registration is due by Wednesday."
+                  },
+                  "ar": {
+                    "prompt": "ستوزع الشتلات يوم الأربعاء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "ستوزع الشتلات يوم الخميس، ويجب التسجيل قبل يوم الأربعاء."
+                  }
+                },
+                "evidence": "Die Stadt verteilt am Donnerstag kostenlos junge Bäume"
+              },
+              {
+                "id": "oesdb1m03h0104",
+                "prompt": "Wie kommen Fahrgäste am Sonntag vom Rathaus zum Bahnhof?",
+                "options": [
+                  "Mit der Straßenbahnlinie 4.",
+                  "Zu Fuß.",
+                  "Mit einem Ersatzbus."
+                ],
+                "answer": 2,
+                "why": "Zwischen Rathaus und Bahnhof fährt ein Ersatzbus.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Comment les voyageurs iront-ils dimanche de la mairie à la gare ?",
+                    "options": [
+                      "En tram 4.",
+                      "À pied.",
+                      "En bus de remplacement."
+                    ],
+                    "why": "Un bus de remplacement circule entre la mairie et la gare."
+                  },
+                  "en": {
+                    "prompt": "How will passengers get from the town hall to the station on Sunday?",
+                    "options": [
+                      "By tram line 4.",
+                      "On foot.",
+                      "By replacement bus."
+                    ],
+                    "why": "A replacement bus will serve the route between the town hall and station."
+                  },
+                  "ar": {
+                    "prompt": "كيف يصل الركاب يوم الأحد من البلدية إلى المحطة؟",
+                    "options": [
+                      "بالترام رقم 4.",
+                      "سيرًا على الأقدام.",
+                      "بحافلة بديلة."
+                    ],
+                    "why": "تعمل حافلة بديلة بين البلدية والمحطة."
+                  }
+                },
+                "evidence": "Von dort bringt ein Ersatzbus die Fahrgäste zum Bahnhof"
+              },
+              {
+                "id": "oesdb1m03h0105",
+                "prompt": "Bei Regen findet der Fahrradcheck auf dem Marktplatz statt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Bei Regen wird der Fahrradcheck in die überdachte Halle neben dem Sportzentrum verlegt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "En cas de pluie, le contrôle des vélos aura lieu sur la place du marché.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "En cas de pluie, il est déplacé dans le hall couvert près du centre sportif."
+                  },
+                  "en": {
+                    "prompt": "If it rains, the bicycle check will take place in the market square.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "If it rains, it moves to the covered hall beside the sports centre."
+                  },
+                  "ar": {
+                    "prompt": "سيُجرى فحص الدراجات في ساحة السوق إذا أمطرت.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "عند هطول المطر، ينتقل الفحص إلى القاعة المغطاة بجوار المركز الرياضي."
+                  }
+                },
+                "evidence": "findet bei Regen nicht auf dem Marktplatz, sondern in der überdachten Halle neben dem Sportzentrum statt"
+              },
+              {
+                "id": "oesdb1m03h0106",
+                "prompt": "Welcher Eingang bleibt offen?",
+                "options": [
+                  "Der an der Mühlenstraße.",
+                  "Der Eingang am Fluss.",
+                  "Der Eingang am Rathaus."
+                ],
+                "answer": 1,
+                "why": "Der Eingang am Fluss bleibt geöffnet.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Quelle entrée reste ouverte ?",
+                    "options": [
+                      "Rue du Moulin.",
+                      "Près de la rivière.",
+                      "À la mairie."
+                    ],
+                    "why": "L’entrée près de la rivière reste accessible."
+                  },
+                  "en": {
+                    "prompt": "Which entrance remains open?",
+                    "options": [
+                      "On Mill Street.",
+                      "By the river.",
+                      "At the town hall."
+                    ],
+                    "why": "The entrance by the river remains open."
+                  },
+                  "ar": {
+                    "prompt": "أي مدخل سيبقى مفتوحًا؟",
+                    "options": [
+                      "شارع الطاحونة.",
+                      "قرب النهر.",
+                      "عند البلدية."
+                    ],
+                    "why": "يبقى المدخل القريب من النهر مفتوحًا."
+                  }
+                },
+                "evidence": "über den Eingang am Fluss"
+              },
+              {
+                "id": "oesdb1m03h0107",
+                "prompt": "Der Vortrag findet im Umweltbüro statt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Der Vortrag findet im Bürgerhaus statt. Das Umweltbüro ist der Ort für die Anmeldung.",
+                "translations": {
+                  "fr": {
+                    "prompt": "La conférence aura lieu au bureau de l’environnement.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La conférence a lieu à la maison municipale ; le bureau de l’environnement reçoit les inscriptions."
+                  },
+                  "en": {
+                    "prompt": "The talk will take place at the environmental office.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The talk is at the town hall; the environmental office handles registration."
+                  },
+                  "ar": {
+                    "prompt": "ستقام المحاضرة في مكتب البيئة.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "ستقام المحاضرة في مبنى البلدية، أما التسجيل ففي مكتب البيئة."
+                  }
+                },
+                "evidence": "Der Raum im Bürgerhaus bleibt derselbe"
+              },
+              {
+                "id": "oesdb1m03h0108",
+                "prompt": "Was ist am Donnerstag kostenlos?",
+                "options": [
+                  "Eine Stadtführung.",
+                  "Junge Bäume.",
+                  "Ein Vortrag."
+                ],
+                "answer": 1,
+                "why": "Die Stadt verteilt junge Bäume kostenlos.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Qu’est-ce qui est gratuit jeudi ?",
+                    "options": [
+                      "Une visite de la ville.",
+                      "De jeunes arbres.",
+                      "Une conférence."
+                    ],
+                    "why": "La ville distribue gratuitement de jeunes arbres."
+                  },
+                  "en": {
+                    "prompt": "What is free on Thursday?",
+                    "options": [
+                      "A city tour.",
+                      "Young trees.",
+                      "A talk."
+                    ],
+                    "why": "The city is giving away young trees."
+                  },
+                  "ar": {
+                    "prompt": "ما الشيء المجاني يوم الخميس؟",
+                    "options": [
+                      "جولة في المدينة.",
+                      "شتلات أشجار.",
+                      "محاضرة."
+                    ],
+                    "why": "ستوزع المدينة شتلات الأشجار مجانًا."
+                  }
+                },
+                "evidence": "Die Stadt verteilt am Donnerstag kostenlos junge Bäume"
+              },
+              {
+                "id": "oesdb1m03h0109",
+                "prompt": "Man muss sich bis Mittwoch für die Baumverteilung anmelden.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Die Anmeldung im Umweltbüro muss bis Mittwoch erfolgen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Il faut s’inscrire à la distribution des arbres avant mercredi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "L’inscription au bureau de l’environnement doit être faite avant mercredi."
+                  },
+                  "en": {
+                    "prompt": "You must register for the tree distribution by Wednesday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Registration at the environmental office is due by Wednesday."
+                  },
+                  "ar": {
+                    "prompt": "يجب التسجيل لتوزيع الأشجار قبل يوم الأربعاء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يجب التسجيل في مكتب البيئة قبل يوم الأربعاء."
+                  }
+                },
+                "evidence": "melden Sie sich bis Mittwoch im Umweltbüro an"
+              },
+              {
+                "id": "oesdb1m03h0110",
+                "prompt": "Unter welcher Bedingung wird der Fahrradcheck verlegt?",
+                "options": [
+                  "Wenn es regnet.",
+                  "Wenn es kalt ist.",
+                  "Wenn der Markt geöffnet ist."
+                ],
+                "answer": 0,
+                "why": "Nur bei Regen findet der Fahrradcheck in der Halle statt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "À quelle condition le contrôle des vélos est-il déplacé ?",
+                    "options": [
+                      "S’il pleut.",
+                      "S’il fait froid.",
+                      "Si le marché est ouvert."
+                    ],
+                    "why": "Le contrôle est déplacé dans le hall en cas de pluie."
+                  },
+                  "en": {
+                    "prompt": "Under what condition is the bicycle check moved?",
+                    "options": [
+                      "If it rains.",
+                      "If it is cold.",
+                      "If the market is open."
+                    ],
+                    "why": "It moves to the hall if it rains."
+                  },
+                  "ar": {
+                    "prompt": "في أي حالة يُنقل فحص الدراجات؟",
+                    "options": [
+                      "إذا أمطرت.",
+                      "إذا كان الجو باردًا.",
+                      "إذا كان السوق مفتوحًا."
+                    ],
+                    "why": "ينتقل الفحص إلى القاعة إذا هطلت الأمطار."
+                  }
+                },
+                "evidence": "Der gemeinsame Fahrradcheck findet bei Regen"
+              }
+            ],
+            "translations": {
+              "fr": {
+                "instruction": "Vous allez entendre cinq informations courtes. Lisez d’abord les questions. Chaque texte est diffusé une fois. Choisissez la bonne réponse."
+              },
+              "en": {
+                "instruction": "You will hear five short announcements. Read the questions first. Each text is played once. Choose the correct answer."
+              },
+              "ar": {
+                "instruction": "ستستمعون إلى خمس معلومات قصيرة. اقرأوا الأسئلة أولًا. يُسمع كل نص مرة واحدة. اختاروا الإجابة الصحيحة."
+              }
+            },
+            "recommended_minutes": 13,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-03",
+              "source_skill": "hoeren",
+              "part": 1,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            },
+            "audio_url": null
+          },
+          {
+            "title": "Teil 2 · Ein Interview verstehen",
+            "instruction": "Sie hören ein Interview einmal. Lesen Sie die Aufgaben 11–15. Wählen Sie die passende Antwort A, B oder C.",
+            "audio_script": {
+              "style": "Goethe B1 Interview, zwei klar unterscheidbare natürliche Stimmen, etwa 130 Wörter pro Minute, kurze Antwortpausen. Einmal abspielen.",
+              "speakers": [
+                {
+                  "speaker": "HOST",
+                  "voice": "de-female-natural"
+                },
+                {
+                  "speaker": "GUEST",
+                  "voice": "de-female-warm"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "HOST",
+                  "text": "Frau Reuter, Ihr Nachbarschaftscafé ist gleichzeitig eine kleine Reparaturstelle. Wie ist die Idee entstanden?"
+                },
+                {
+                  "speaker": "GUEST",
+                  "text": "Ich war früher Krankenschwester in einem Krankenhaus. Als die Bäckerei hier geschlossen hat, haben viele Nachbarn einen Ort zum Treffen vermisst. Wir hatten einen leeren Raum im Haus und haben ihn gemeinsam vorbereitet."
+                },
+                {
+                  "speaker": "HOST",
+                  "text": "Was können die Besucher dort machen?"
+                },
+                {
+                  "speaker": "GUEST",
+                  "text": "Man kann Kaffee trinken, Zeitung lesen oder mit einem kleinen Gerät zu unserer Reparatursprechstunde kommen. Wir möchten verhindern, dass Dinge sofort weggeworfen werden."
+                },
+                {
+                  "speaker": "HOST",
+                  "text": "Wann sind Sie geöffnet?"
+                },
+                {
+                  "speaker": "GUEST",
+                  "text": "Dienstag, Donnerstag und Freitag am Nachmittag sowie Samstag von zehn bis dreizehn Uhr. Am Montag bleibt das Café geschlossen, weil wir dann einkaufen und die Räume vorbereiten."
+                },
+                {
+                  "speaker": "HOST",
+                  "text": "Was sollten die Besucher zu einer Reparatur mitbringen?"
+                },
+                {
+                  "speaker": "GUEST",
+                  "text": "Das Gerät selbst und, wenn möglich, die Bedienungsanleitung. Ersatzteile haben wir nicht immer. Wenn wir nicht weiterkommen, empfehlen wir eine Werkstatt in der Nähe."
+                },
+                {
+                  "speaker": "HOST",
+                  "text": "Muss man für die Hilfe bezahlen?"
+                },
+                {
+                  "speaker": "GUEST",
+                  "text": "Für den Kaffee gibt es normale Preise. Die Reparaturhilfe ist kostenlos, aber eine kleine Spende für Werkzeug ist willkommen."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: render only the exact German turns in their given order; preserve every word, name, number and negation; add no content. German standard pronunciation, clear natural B1 pace (about 130 words/minute), short natural pauses. Distinguish the speakers naturally: HOST, GUEST. The exam plays this recording once. No music or sound effects. Human audition and approval required before publication."
+            },
+            "audio_transcript": "HOST: Frau Reuter, Ihr Nachbarschaftscafé ist gleichzeitig eine kleine Reparaturstelle. Wie ist die Idee entstanden?\nGUEST: Ich war früher Krankenschwester in einem Krankenhaus. Als die Bäckerei hier geschlossen hat, haben viele Nachbarn einen Ort zum Treffen vermisst. Wir hatten einen leeren Raum im Haus und haben ihn gemeinsam vorbereitet.\nHOST: Was können die Besucher dort machen?\nGUEST: Man kann Kaffee trinken, Zeitung lesen oder mit einem kleinen Gerät zu unserer Reparatursprechstunde kommen. Wir möchten verhindern, dass Dinge sofort weggeworfen werden.\nHOST: Wann sind Sie geöffnet?\nGUEST: Dienstag, Donnerstag und Freitag am Nachmittag sowie Samstag von zehn bis dreizehn Uhr. Am Montag bleibt das Café geschlossen, weil wir dann einkaufen und die Räume vorbereiten.\nHOST: Was sollten die Besucher zu einer Reparatur mitbringen?\nGUEST: Das Gerät selbst und, wenn möglich, die Bedienungsanleitung. Ersatzteile haben wir nicht immer. Wenn wir nicht weiterkommen, empfehlen wir eine Werkstatt in der Nähe.\nHOST: Muss man für die Hilfe bezahlen?\nGUEST: Für den Kaffee gibt es normale Preise. Die Reparaturhilfe ist kostenlos, aber eine kleine Spende für Werkzeug ist willkommen.",
+            "audio_translations": {
+              "fr": "ANIMATRICE : Madame Reuter, votre café de quartier sert aussi de petit atelier de réparation. Comment l’idée est-elle née ?\nINVITÉE : Je travaillais auparavant comme infirmière dans un hôpital. Après la fermeture de la boulangerie, beaucoup de voisins ont regretté de ne plus avoir de lieu de rencontre. Nous avions une salle vide dans l’immeuble et nous l’avons aménagée ensemble.\nANIMATRICE : Que peut-on y faire ?\nINVITÉE : On peut boire un café, lire le journal ou apporter un petit appareil à notre permanence de réparation. Nous voulons éviter que les objets soient jetés immédiatement.\nANIMATRICE : Quand êtes-vous ouverts ?\nINVITÉE : Mardi, jeudi et vendredi après-midi, ainsi que le samedi de 10 h à 13 h. Le café est fermé le lundi, car nous faisons les achats et préparons la salle.\nANIMATRICE : Que faut-il apporter pour une réparation ?\nINVITÉE : L’appareil et, si possible, sa notice. Nous n’avons pas toujours les pièces de rechange. Si nous ne pouvons pas le réparer, nous recommandons un atelier voisin.\nANIMATRICE : L’aide est-elle payante ?\nINVITÉE : Le café a des prix habituels. L’aide à la réparation est gratuite, mais les dons pour les outils sont bienvenus.",
+              "en": "HOST: Mrs Reuter, your neighbourhood café is also a small repair place. How did the idea start?\nGUEST: I used to be a nurse in a hospital. When the bakery here closed, many neighbours missed having a place to meet. We had an empty room in the building and prepared it together.\nHOST: What can visitors do there?\nGUEST: They can have coffee, read the paper or bring a small device to our repair session. We want to prevent things from being thrown away immediately.\nHOST: When are you open?\nGUEST: Tuesday, Thursday and Friday afternoons, and Saturday from ten until one. We are closed on Monday because we shop and prepare the rooms.\nHOST: What should visitors bring for a repair?\nGUEST: The device and, if possible, its manual. We do not always have spare parts. If we cannot repair it, we recommend a nearby workshop.\nHOST: Do people have to pay for the help?\nGUEST: Coffee has normal prices. Repair help is free, but donations for tools are welcome.",
+              "ar": "المذيعة: السيدة رويتر، مقهى الحي لديكم هو أيضًا مكان صغير للإصلاح. كيف بدأت الفكرة؟\nالضيفة: كنت أعمل ممرضة في مستشفى. وبعد إغلاق المخبز هنا، افتقد كثير من الجيران مكانًا للقاء. كانت لدينا غرفة فارغة في المبنى فأعددناها معًا.\nالمذيعة: ماذا يستطيع الزوار أن يفعلوا هناك؟\nالضيفة: يمكنهم شرب القهوة أو قراءة الصحيفة أو إحضار جهاز صغير إلى موعد الإصلاح. نريد منع رمي الأشياء مباشرة.\nالمذيعة: متى تفتحون؟\nالضيفة: بعد ظهر الثلاثاء والخميس والجمعة، ويوم السبت من العاشرة حتى الواحدة. نغلق يوم الاثنين لأننا نتسوق ونجهز الغرف.\nالمذيعة: ماذا ينبغي إحضاره للإصلاح؟\nالضيفة: الجهاز ودليل الاستخدام إن أمكن. لا تتوفر لدينا قطع غيار دائمًا. وإذا لم نستطع إصلاحه، نوصي بورشة قريبة.\nالمذيعة: هل يجب الدفع مقابل المساعدة؟\nالضيفة: للقهوة أسعار عادية. المساعدة في الإصلاح مجانية، لكن التبرع للأدوات مرحب به."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 60,
+              "auto_play": true
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m03h0201",
+                "prompt": "Was machte Frau Reuter früher beruflich?",
+                "options": [
+                  "Sie war Krankenschwester.",
+                  "Sie arbeitete in einer Buchhandlung.",
+                  "Sie war Köchin."
+                ],
+                "answer": 0,
+                "why": "Sie sagt, dass sie früher in einem Krankenhaus gearbeitet hat.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Quel métier Mme Reuter exerçait-elle auparavant ?",
+                    "options": [
+                      "Infirmière.",
+                      "Employée de librairie.",
+                      "Cuisinière."
+                    ],
+                    "why": "Elle explique qu’elle travaillait auparavant dans un hôpital."
+                  },
+                  "en": {
+                    "prompt": "What was Mrs Reuter’s former job?",
+                    "options": [
+                      "She was a nurse.",
+                      "She worked in a bookshop.",
+                      "She was a cook."
+                    ],
+                    "why": "She says she used to work in a hospital."
+                  },
+                  "ar": {
+                    "prompt": "ما المهنة التي كانت تعمل بها السيدة رويتر سابقًا؟",
+                    "options": [
+                      "ممرضة.",
+                      "موظفة في مكتبة.",
+                      "طاهية."
+                    ],
+                    "why": "تقول إنها كانت تعمل سابقًا في مستشفى."
+                  }
+                },
+                "evidence": "früher Krankenschwester in einem Krankenhaus"
+              },
+              {
+                "id": "oesdb1m03h0202",
+                "prompt": "Warum hat sie das Nachbarschaftscafé eröffnet?",
+                "options": [
+                  "Die Bäckerei im Viertel hatte geschlossen.",
+                  "Sie wollte einen größeren Laden verkaufen.",
+                  "Die Stadt suchte ein neues Restaurant."
+                ],
+                "answer": 0,
+                "why": "Nach der Schließung der Bäckerei fehlte ein Ort zum Treffen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Pourquoi a-t-elle ouvert le café de quartier ?",
+                    "options": [
+                      "La boulangerie du quartier avait fermé.",
+                      "Elle voulait vendre une boutique plus grande.",
+                      "La ville cherchait un nouveau restaurant."
+                    ],
+                    "why": "Après la fermeture de la boulangerie, il manquait un lieu de rencontre."
+                  },
+                  "en": {
+                    "prompt": "Why did she open the neighbourhood café?",
+                    "options": [
+                      "The local bakery had closed.",
+                      "She wanted to sell a bigger shop.",
+                      "The city was looking for a new restaurant."
+                    ],
+                    "why": "After the bakery closed, the neighbourhood lacked a meeting place."
+                  },
+                  "ar": {
+                    "prompt": "لماذا افتتحت مقهى الحي؟",
+                    "options": [
+                      "لأن مخبز الحي أُغلق.",
+                      "أرادت بيع متجر أكبر.",
+                      "كانت المدينة تبحث عن مطعم جديد."
+                    ],
+                    "why": "بعد إغلاق المخبز، افتقد الحي مكانًا للقاء."
+                  }
+                },
+                "evidence": "Als die Bäckerei hier geschlossen hat"
+              },
+              {
+                "id": "oesdb1m03h0203",
+                "prompt": "Wann ist das Café geöffnet?",
+                "options": [
+                  "An jedem Vormittag.",
+                  "Drei Nachmittage und samstags.",
+                  "Nur am Wochenende."
+                ],
+                "answer": 1,
+                "why": "Sie nennt drei Nachmittage pro Woche und Samstagvormittag.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Quand le café est-il ouvert ?",
+                    "options": [
+                      "Tous les matins.",
+                      "Trois après-midi et le samedi.",
+                      "Seulement le week-end."
+                    ],
+                    "why": "Elle cite trois après-midi par semaine et le samedi matin."
+                  },
+                  "en": {
+                    "prompt": "When is the café open?",
+                    "options": [
+                      "Every morning.",
+                      "Three afternoons and on Saturdays.",
+                      "Only at weekends."
+                    ],
+                    "why": "She says three afternoons per week and Saturday morning."
+                  },
+                  "ar": {
+                    "prompt": "متى يكون المقهى مفتوحًا؟",
+                    "options": [
+                      "كل صباح.",
+                      "ثلاثة أيام بعد الظهر ويوم السبت.",
+                      "في عطلة نهاية الأسبوع فقط."
+                    ],
+                    "why": "تذكر ثلاثة أيام بعد الظهر وصباح السبت."
+                  }
+                },
+                "evidence": "Dienstag, Donnerstag und Freitag am Nachmittag sowie Samstag von zehn bis dreizehn Uhr"
+              },
+              {
+                "id": "oesdb1m03h0204",
+                "prompt": "Was sollen Gäste mitbringen, wenn sie ein Gerät reparieren lassen möchten?",
+                "options": [
+                  "Den Kaufbeleg.",
+                  "Das Gerät und, wenn vorhanden, die Anleitung.",
+                  "Ersatzteile für alle Reparaturen."
+                ],
+                "answer": 1,
+                "why": "Sie bittet darum, das Gerät und möglichst die Bedienungsanleitung mitzubringen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que doivent apporter les visiteurs pour faire réparer un appareil ?",
+                    "options": [
+                      "Le ticket de caisse.",
+                      "L’appareil et, si possible, sa notice.",
+                      "Toutes les pièces de rechange."
+                    ],
+                    "why": "Elle demande d’apporter l’appareil et, si possible, sa notice."
+                  },
+                  "en": {
+                    "prompt": "What should visitors bring if they want an item repaired?",
+                    "options": [
+                      "The receipt.",
+                      "The item and, if available, its manual.",
+                      "All replacement parts."
+                    ],
+                    "why": "She asks them to bring the item and, if possible, its manual."
+                  },
+                  "ar": {
+                    "prompt": "ماذا ينبغي للزوار إحضاره لإصلاح جهاز؟",
+                    "options": [
+                      "إيصال الشراء.",
+                      "الجهاز ودليل الاستخدام إن وُجد.",
+                      "كل قطع الغيار."
+                    ],
+                    "why": "تطلب إحضار الجهاز ودليل الاستخدام إن أمكن."
+                  }
+                },
+                "evidence": "Das Gerät selbst und, wenn möglich, die Bedienungsanleitung"
+              },
+              {
+                "id": "oesdb1m03h0205",
+                "prompt": "Was passiert, wenn das Team ein Gerät nicht reparieren kann?",
+                "options": [
+                  "Es empfiehlt eine Werkstatt in der Nähe.",
+                  "Der Gast muss das Café sofort verlassen.",
+                  "Das Gerät wird kostenlos ersetzt."
+                ],
+                "answer": 0,
+                "why": "Für schwierige Reparaturen arbeitet das Café mit einer Werkstatt in der Nähe zusammen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que se passe-t-il si l’équipe ne peut pas réparer un appareil ?",
+                    "options": [
+                      "Elle recommande un atelier proche.",
+                      "Le visiteur doit quitter immédiatement le café.",
+                      "L’appareil est remplacé gratuitement."
+                    ],
+                    "why": "Pour les réparations complexes, le café travaille avec un atelier voisin."
+                  },
+                  "en": {
+                    "prompt": "What happens if the team cannot repair an item?",
+                    "options": [
+                      "They recommend a nearby repair shop.",
+                      "The visitor must leave the café immediately.",
+                      "The item is replaced for free."
+                    ],
+                    "why": "For difficult repairs, the café works with a nearby workshop."
+                  },
+                  "ar": {
+                    "prompt": "ماذا يحدث إذا لم يستطع الفريق إصلاح الجهاز؟",
+                    "options": [
+                      "يوصي بورشة قريبة.",
+                      "يجب على الزائر مغادرة المقهى فورًا.",
+                      "يُستبدل الجهاز مجانًا."
+                    ],
+                    "why": "يتعاون المقهى مع ورشة قريبة للإصلاحات الصعبة."
+                  }
+                },
+                "evidence": "empfehlen wir eine Werkstatt in der Nähe"
+              }
+            ],
+            "translations": {
+              "fr": {
+                "instruction": "Vous allez entendre une interview une fois. Lisez les questions 11 à 15 et choisissez la réponse A, B ou C."
+              },
+              "en": {
+                "instruction": "You will hear an interview once. Read questions 11–15 and choose A, B or C."
+              },
+              "ar": {
+                "instruction": "ستستمعون إلى مقابلة مرة واحدة. اقرأوا الأسئلة 11 إلى 15 واختاروا A أو B أو C."
+              }
+            },
+            "recommended_minutes": 6,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-03",
+              "source_skill": "hoeren",
+              "part": 2,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            },
+            "audio_url": null
+          },
+          {
+            "title": "Teil 3 · Ein Gespräch verstehen",
+            "instruction": "Sie hören ein Gespräch einmal. Lesen Sie die Aussagen 16–22. Sind sie richtig oder falsch?",
+            "audio_script": {
+              "style": "Alltagsdialog B1, zwei natürlich unterscheidbare Stimmen, etwa 130 Wörter pro Minute, einmal abspielen.",
+              "speakers": [
+                {
+                  "speaker": "JULIA",
+                  "voice": "de-female-natural"
+                },
+                {
+                  "speaker": "MARKUS",
+                  "voice": "de-male-natural"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "JULIA",
+                  "text": "Hast du Lust, am Samstag zum Gartenfestival am Fluss zu fahren?"
+                },
+                {
+                  "speaker": "MARKUS",
+                  "text": "Ja, gern. Treffen wir uns um neun am Bahnhof?"
+                },
+                {
+                  "speaker": "JULIA",
+                  "text": "Lieber um zehn. Der erste Zug ist am Samstag früh ziemlich voll, und ich habe schon zwei Plätze reserviert."
+                },
+                {
+                  "speaker": "MARKUS",
+                  "text": "Gut. Hast du auch die Eintrittskarten gekauft?"
+                },
+                {
+                  "speaker": "JULIA",
+                  "text": "Ja, beide online. So müssen wir nicht an der Kasse warten."
+                },
+                {
+                  "speaker": "MARKUS",
+                  "text": "Sollen wir etwas zu essen mitnehmen?"
+                },
+                {
+                  "speaker": "JULIA",
+                  "text": "Nein, dort gibt es mehrere Stände. Ich möchte aber eine Flasche Wasser dabeihaben."
+                },
+                {
+                  "speaker": "MARKUS",
+                  "text": "Was machen wir, wenn es regnet?"
+                },
+                {
+                  "speaker": "JULIA",
+                  "text": "Ein Teil der Workshops ist dann in der großen Halle. Die Pflanzenstände bleiben draußen, aber die Vorträge finden drinnen statt."
+                },
+                {
+                  "speaker": "MARKUS",
+                  "text": "Dann nehme ich eine leichte Regenjacke mit. Warm soll es zwar bleiben, aber am Fluss kann es windig werden."
+                },
+                {
+                  "speaker": "JULIA",
+                  "text": "Gute Idee. Wollen wir bis zum Abend bleiben?"
+                },
+                {
+                  "speaker": "MARKUS",
+                  "text": "Nicht zu lange. Wenn wir gegen fünf zurückfahren, sind wir vor dem Abendessen zu Hause."
+                },
+                {
+                  "speaker": "JULIA",
+                  "text": "Einverstanden. Ich schicke dir später noch den Zugfahrplan."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: render only the exact German turns in their given order; preserve every word, name, number and negation; add no content. German standard pronunciation, clear natural B1 pace (about 130 words/minute), short natural pauses. Distinguish the speakers naturally: JULIA, MARKUS. The exam plays this recording once. No music or sound effects. Human audition and approval required before publication."
+            },
+            "audio_transcript": "JULIA: Hast du Lust, am Samstag zum Gartenfestival am Fluss zu fahren?\nMARKUS: Ja, gern. Treffen wir uns um neun am Bahnhof?\nJULIA: Lieber um zehn. Der erste Zug ist am Samstag früh ziemlich voll, und ich habe schon zwei Plätze reserviert.\nMARKUS: Gut. Hast du auch die Eintrittskarten gekauft?\nJULIA: Ja, beide online. So müssen wir nicht an der Kasse warten.\nMARKUS: Sollen wir etwas zu essen mitnehmen?\nJULIA: Nein, dort gibt es mehrere Stände. Ich möchte aber eine Flasche Wasser dabeihaben.\nMARKUS: Was machen wir, wenn es regnet?\nJULIA: Ein Teil der Workshops ist dann in der großen Halle. Die Pflanzenstände bleiben draußen, aber die Vorträge finden drinnen statt.\nMARKUS: Dann nehme ich eine leichte Regenjacke mit. Warm soll es zwar bleiben, aber am Fluss kann es windig werden.\nJULIA: Gute Idee. Wollen wir bis zum Abend bleiben?\nMARKUS: Nicht zu lange. Wenn wir gegen fünf zurückfahren, sind wir vor dem Abendessen zu Hause.\nJULIA: Einverstanden. Ich schicke dir später noch den Zugfahrplan.",
+            "audio_translations": {
+              "fr": "JULIA : Ça te dirait d’aller samedi au festival des jardins au bord de la rivière ?\nMARKUS : Oui, volontiers. On se retrouve à neuf heures à la gare ?\nJULIA : Plutôt à dix heures. Le premier train est très fréquenté le samedi matin et j’ai déjà réservé deux places.\nMARKUS : D’accord. As-tu acheté les billets d’entrée ?\nJULIA : Oui, les deux en ligne. Comme ça, nous n’aurons pas à attendre à la caisse.\nMARKUS : Faut-il apporter quelque chose à manger ?\nJULIA : Non, il y a plusieurs stands. Je veux seulement prendre une bouteille d’eau.\nMARKUS : Que fait-on s’il pleut ?\nJULIA : Une partie des ateliers aura lieu dans la grande salle. Les stands de plantes restent dehors, mais les conférences se dérouleront à l’intérieur.\nMARKUS : Alors je prends une veste légère contre la pluie. Il devrait faire doux, mais il peut y avoir du vent près de la rivière.\nJULIA : On reste jusqu’au soir ?\nMARKUS : Pas trop tard. Si nous repartons vers 17 h, nous serons à la maison avant le dîner.\nJULIA : D’accord. Je t’enverrai les horaires des trains.",
+              "en": "JULIA: Would you like to go to the riverside garden festival on Saturday?\nMARKUS: Yes, gladly. Shall we meet at the station at nine?\nJULIA: Better at ten. The first train is very crowded on Saturday mornings, and I have already reserved two seats.\nMARKUS: Fine. Have you bought the entrance tickets too?\nJULIA: Yes, both online. Then we will not have to queue at the ticket office.\nMARKUS: Should we bring food?\nJULIA: No, there are several stalls. I only want to bring a bottle of water.\nMARKUS: What will we do if it rains?\nJULIA: Some workshops will move to the large hall. Plant stalls stay outside, but talks will be indoors.\nMARKUS: Then I will bring a light rain jacket. It should stay mild, but it can be windy by the river.\nJULIA: Shall we stay until the evening?\nMARKUS: Not too late. If we take the return train around five, we will be home before dinner.\nJULIA: Agreed. I will send you the train times later.",
+              "ar": "جوليا: هل ترغب في الذهاب يوم السبت إلى مهرجان الحدائق قرب النهر؟\nماركوس: نعم، بكل سرور. هل نلتقي في المحطة عند التاسعة؟\nجوليا: الأفضل عند العاشرة. يكون أول قطار مزدحمًا جدًا صباح السبت، وقد حجزت مقعدين بالفعل.\nماركوس: حسنًا. هل اشتريت تذاكر الدخول أيضًا؟\nجوليا: نعم، التذكرتان عبر الإنترنت. وهكذا لن ننتظر عند شباك التذاكر.\nماركوس: هل نحضر الطعام؟\nجوليا: لا، توجد أكشاك كثيرة. أريد فقط إحضار زجاجة ماء.\nماركوس: ماذا نفعل إذا أمطرت؟\nجوليا: ستقام بعض الورش في القاعة الكبيرة. تبقى أكشاك النباتات في الخارج، أما المحاضرات فتكون في الداخل.\nماركوس: إذن سأحضر سترة خفيفة للمطر. يفترض أن يبقى الجو معتدلًا، لكن قد تهب الرياح قرب النهر.\nجوليا: هل نبقى حتى المساء؟\nماركوس: ليس لوقت متأخر. إذا عدنا نحو الخامسة فسنصل إلى البيت قبل العشاء.\nجوليا: اتفقنا. سأرسل لك جدول القطارات لاحقًا."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 60,
+              "auto_play": true
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m03h0301",
+                "prompt": "Das Gartenfestival findet am Sonntag statt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Julia schlägt den Samstag vor und Markus stimmt dem Termin zu.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le festival des jardins a lieu dimanche.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Julia propose samedi et Markus accepte cette date."
+                  },
+                  "en": {
+                    "prompt": "The garden festival takes place on Sunday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Julia suggests Saturday and Markus agrees to that date."
+                  },
+                  "ar": {
+                    "prompt": "يقام مهرجان الحدائق يوم الأحد.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "تقترح جوليا يوم السبت ويوافق ماركوس على الموعد."
+                  }
+                },
+                "evidence": "am Samstag zum Gartenfestival"
+              },
+              {
+                "id": "oesdb1m03h0302",
+                "prompt": "Die beiden wollen am Samstag um zehn Uhr am Bahnhof sein.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Sie vereinbaren den Treffpunkt am Bahnhof für zehn Uhr.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Ils veulent être à la gare à dix heures samedi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Ils conviennent de se retrouver à la gare à dix heures."
+                  },
+                  "en": {
+                    "prompt": "They plan to be at the station at ten on Saturday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "They agree to meet at the station at ten."
+                  },
+                  "ar": {
+                    "prompt": "يريدان أن يكونا في المحطة يوم السبت الساعة العاشرة.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "اتفقا على اللقاء في المحطة عند العاشرة."
+                  }
+                },
+                "evidence": "Lieber um zehn."
+              },
+              {
+                "id": "oesdb1m03h0303",
+                "prompt": "Julia hat die Eintrittskarten bereits online gekauft.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Julia sagt, dass sie beide Karten online gekauft hat.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Julia a déjà acheté les billets en ligne.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Julia dit avoir acheté les deux billets en ligne."
+                  },
+                  "en": {
+                    "prompt": "Julia has already bought the tickets online.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "She says she bought both tickets online."
+                  },
+                  "ar": {
+                    "prompt": "اشترت جوليا التذاكر عبر الإنترنت بالفعل.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "تقول إنها اشترت التذكرتين عبر الإنترنت."
+                  }
+                },
+                "evidence": "beide online"
+              },
+              {
+                "id": "oesdb1m03h0304",
+                "prompt": "Die Besucher müssen ihr Mittagessen selbst mitbringen.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Sie wollen vor Ort etwas essen; eigenes Essen wird nicht verlangt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Les visiteurs doivent apporter leur déjeuner.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Ils prévoient de manger sur place ; il n’est pas demandé d’apporter son repas."
+                  },
+                  "en": {
+                    "prompt": "Visitors must bring their own lunch.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "They plan to eat there; bringing food is not required."
+                  },
+                  "ar": {
+                    "prompt": "يجب على الزوار إحضار وجبة الغداء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يخططان لتناول الطعام هناك؛ ولا يلزم إحضار الطعام."
+                  }
+                },
+                "evidence": "dort gibt es mehrere Stände"
+              },
+              {
+                "id": "oesdb1m03h0305",
+                "prompt": "Bei Regen findet ein Teil des Programms in einer Halle statt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Julia erklärt, dass es bei Regen ein Programm in der Halle gibt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "En cas de pluie, une partie du programme aura lieu dans une salle.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Julia précise qu’une partie du programme se déroulera à l’intérieur s’il pleut."
+                  },
+                  "en": {
+                    "prompt": "If it rains, part of the programme will take place in a hall.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Julia says some activities will move indoors."
+                  },
+                  "ar": {
+                    "prompt": "إذا أمطرت، فسيقام جزء من البرنامج في قاعة.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "توضح جوليا أن بعض الأنشطة ستنتقل إلى الداخل."
+                  }
+                },
+                "evidence": "Ein Teil der Workshops ist dann in der großen Halle"
+              },
+              {
+                "id": "oesdb1m03h0306",
+                "prompt": "Markus nimmt keine Jacke mit, weil es warm sein soll.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Er nimmt eine leichte Regenjacke mit, obwohl es wahrscheinlich mild bleibt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Markus ne prend pas de veste car il doit faire chaud.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Il emporte une veste légère contre la pluie, même si le temps devrait être doux."
+                  },
+                  "en": {
+                    "prompt": "Markus will not bring a jacket because it will be warm.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "He will bring a light rain jacket although mild weather is expected."
+                  },
+                  "ar": {
+                    "prompt": "لن يأخذ ماركوس سترة لأن الجو سيكون دافئًا.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "سيأخذ سترة خفيفة للمطر رغم توقع طقس معتدل."
+                  }
+                },
+                "evidence": "Dann nehme ich eine leichte Regenjacke mit"
+              },
+              {
+                "id": "oesdb1m03h0307",
+                "prompt": "Die beiden wollen am späten Nachmittag zurückfahren.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Sie sprechen davon, gegen siebzehn Uhr zurückzufahren.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Ils veulent rentrer en fin d’après-midi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Ils parlent de rentrer vers 17 heures."
+                  },
+                  "en": {
+                    "prompt": "They plan to return in the late afternoon.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "They discuss returning at around five."
+                  },
+                  "ar": {
+                    "prompt": "يريدان العودة في وقت متأخر من بعد الظهر.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يتحدثان عن العودة نحو الخامسة."
+                  }
+                },
+                "evidence": "gegen fünf zurückfahren"
+              }
+            ],
+            "translations": {
+              "fr": {
+                "instruction": "Vous allez entendre une conversation une fois. Lisez les affirmations 16 à 22. Sont-elles vraies ou fausses ?"
+              },
+              "en": {
+                "instruction": "You will hear a conversation once. Read statements 16–22. Are they true or false?"
+              },
+              "ar": {
+                "instruction": "ستستمعون إلى محادثة مرة واحدة. اقرأوا العبارات 16 إلى 22. هل هي صحيحة أم خاطئة؟"
+              }
+            },
+            "recommended_minutes": 7,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-03",
+              "source_skill": "hoeren",
+              "part": 3,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            },
+            "audio_url": null
+          },
+          {
+            "title": "Teil 4 · Einer Diskussion folgen",
+            "instruction": "Sie hören eine Diskussion zweimal. Ordnen Sie die Aussagen 23–30 der Person zu: A Moderator, B Fahrradhändler oder C Lehrerin.",
+            "audio_script": {
+              "style": "Goethe B1-Radiodiskussion, drei klar unterscheidbare Sprecherrollen, etwa 135 Wörter pro Minute, kurze natürliche Wechselpausen, zweimal abspielen.",
+              "speakers": [
+                {
+                  "speaker": "MOD",
+                  "voice": "de-male-calm"
+                },
+                {
+                  "speaker": "HÄNDLER",
+                  "voice": "de-male-warm"
+                },
+                {
+                  "speaker": "LEHRERIN",
+                  "voice": "de-female-natural"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "MOD",
+                  "text": "Guten Abend und willkommen zu unserer Gesprächsrunde. Heute sprechen wir darüber, wie unsere Stadt den Verkehr sicherer und umweltfreundlicher machen kann. Herr Lang, Sie führen einen Fahrradladen. Was ist aus Ihrer Sicht besonders dringend?"
+                },
+                {
+                  "speaker": "HÄNDLER",
+                  "text": "Es fehlen sichere Radwege, vor allem an den großen Kreuzungen. Viele Menschen fahren nur deshalb mit dem Auto, weil sie sich auf dem Fahrrad unsicher fühlen. Wenn wir Unfälle vermeiden, sparen wir außerdem Geld für Reparaturen und medizinische Versorgung."
+                },
+                {
+                  "speaker": "LEHRERIN",
+                  "text": "Ich sehe das jeden Morgen vor der Schule. Viele Eltern haben Angst, wenn Kinder zwischen parkenden Autos die Straße überqueren. Ein sicherer Weg bis zum Schultor würde wirklich helfen."
+                },
+                {
+                  "speaker": "MOD",
+                  "text": "Sollte man die Autos dann ganz aus der Innenstadt verbannen?"
+                },
+                {
+                  "speaker": "HÄNDLER",
+                  "text": "Das wäre zu einfach. Geschäfte brauchen Lieferungen, und Lieferfahrzeuge müssen zeitweise in die Innenstadt fahren können. Man könnte aber Lieferzeiten festlegen und den übrigen Verkehr reduzieren."
+                },
+                {
+                  "speaker": "LEHRERIN",
+                  "text": "Auch die Busse müssen besser fahren. Am frühen Abend wartet man manchmal sehr lange. Familien, die außerhalb wohnen, können nicht immer auf das Auto verzichten, wenn der Bus nur selten kommt."
+                },
+                {
+                  "speaker": "MOD",
+                  "text": "Was halten Sie von Parkplätzen am Stadtrand?"
+                },
+                {
+                  "speaker": "LEHRERIN",
+                  "text": "Das kann die Luft im Zentrum verbessern, wenn von dort gute Busse und sichere Radwege weiterführen. Wichtig ist, dass Anwohner frühzeitig mitplanen können. Sie kennen gefährliche Stellen im Alltag besser als ein Büro am anderen Ende der Stadt."
+                },
+                {
+                  "speaker": "MOD",
+                  "text": "Vielen Dank. Wir halten fest: sichere Wege, gute Verbindungen und eine Planung gemeinsam mit den Menschen vor Ort gehören zusammen."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: render only the exact German turns in their given order; preserve every word, name, number and negation; add no content. German standard pronunciation, clear natural B1 pace (about 130 words/minute), short natural pauses. Distinguish the speakers naturally: MOD, HÄNDLER, LEHRERIN. The exam plays this recording twice. No music or sound effects. Human audition and approval required before publication."
+            },
+            "audio_transcript": "MOD: Guten Abend und willkommen zu unserer Gesprächsrunde. Heute sprechen wir darüber, wie unsere Stadt den Verkehr sicherer und umweltfreundlicher machen kann. Herr Lang, Sie führen einen Fahrradladen. Was ist aus Ihrer Sicht besonders dringend?\nHÄNDLER: Es fehlen sichere Radwege, vor allem an den großen Kreuzungen. Viele Menschen fahren nur deshalb mit dem Auto, weil sie sich auf dem Fahrrad unsicher fühlen. Wenn wir Unfälle vermeiden, sparen wir außerdem Geld für Reparaturen und medizinische Versorgung.\nLEHRERIN: Ich sehe das jeden Morgen vor der Schule. Viele Eltern haben Angst, wenn Kinder zwischen parkenden Autos die Straße überqueren. Ein sicherer Weg bis zum Schultor würde wirklich helfen.\nMOD: Sollte man die Autos dann ganz aus der Innenstadt verbannen?\nHÄNDLER: Das wäre zu einfach. Geschäfte brauchen Lieferungen, und Lieferfahrzeuge müssen zeitweise in die Innenstadt fahren können. Man könnte aber Lieferzeiten festlegen und den übrigen Verkehr reduzieren.\nLEHRERIN: Auch die Busse müssen besser fahren. Am frühen Abend wartet man manchmal sehr lange. Familien, die außerhalb wohnen, können nicht immer auf das Auto verzichten, wenn der Bus nur selten kommt.\nMOD: Was halten Sie von Parkplätzen am Stadtrand?\nLEHRERIN: Das kann die Luft im Zentrum verbessern, wenn von dort gute Busse und sichere Radwege weiterführen. Wichtig ist, dass Anwohner frühzeitig mitplanen können. Sie kennen gefährliche Stellen im Alltag besser als ein Büro am anderen Ende der Stadt.\nMOD: Vielen Dank. Wir halten fest: sichere Wege, gute Verbindungen und eine Planung gemeinsam mit den Menschen vor Ort gehören zusammen.",
+            "audio_translations": {
+              "fr": "ANIMATEUR : Bonsoir et bienvenue à notre table ronde. Nous parlons aujourd’hui de la manière de rendre la circulation plus sûre et plus écologique. Monsieur Lang, vous tenez un magasin de vélos. Quelle est l’urgence selon vous ?\nVENDEUR : Les pistes cyclables sûres manquent, surtout aux grands carrefours. Beaucoup de personnes prennent la voiture parce qu’elles ne se sentent pas en sécurité à vélo. Éviter les accidents permet aussi d’économiser les frais de réparation et de santé.\nENSEIGNANTE : Je le vois chaque matin devant l’école. Beaucoup de parents ont peur quand les enfants traversent entre les voitures garées. Un itinéraire sûr jusqu’à l’école aiderait vraiment.\nANIMATEUR : Faut-il alors interdire complètement les voitures au centre-ville ?\nVENDEUR : Ce serait trop simple. Les commerces ont besoin de livraisons et les véhicules doivent pouvoir entrer à certains moments. On pourrait toutefois fixer des horaires et réduire le reste du trafic.\nENSEIGNANTE : Les bus doivent aussi être améliorés. En début de soirée, on attend parfois très longtemps. Les familles qui vivent à l’extérieur ne peuvent pas toujours renoncer à la voiture si le bus passe rarement.\nANIMATEUR : Que pensez-vous des parkings en périphérie ?\nENSEIGNANTE : Cela peut améliorer l’air du centre si des bus et pistes sûres continuent le trajet. Les habitants doivent participer tôt à la planification : ils connaissent les endroits dangereux du quotidien.",
+              "en": "HOST: Good evening and welcome to our discussion. Today we are talking about making city traffic safer and greener. Mr Lang, you run a bicycle shop. What is most urgent in your view?\nSHOP OWNER: We lack safe cycle paths, especially at large junctions. Many people use cars because they do not feel safe on a bicycle. Preventing accidents also saves repair and medical costs.\nTEACHER: I see this every morning outside school. Many parents worry when children cross between parked cars. A safe route to the school gate would help a lot.\nHOST: Should cars then be banned from the whole city centre?\nSHOP OWNER: That would be too simple. Shops need deliveries, and delivery vehicles must be able to enter at certain times. We could set delivery hours and reduce other traffic.\nTEACHER: Bus services also need improvement. In the early evening, people sometimes wait a long time. Families living outside the centre cannot always give up the car if the bus comes infrequently.\nHOST: What do you think of parking lots on the edge of town?\nTEACHER: They could improve air quality downtown if good buses and safe cycle paths continue from there. Residents should be involved early in planning. They know dangerous places in everyday life better than an office far away.",
+              "ar": "المذيع: مساء الخير وأهلًا بكم في نقاشنا. نتحدث اليوم عن جعل حركة المرور في المدينة أكثر أمانًا وصداقة للبيئة. سيد لانغ، لديك متجر دراجات. ما الأمر الأكثر إلحاحًا برأيك؟\nبائع الدراجات: تنقصنا مسارات آمنة للدراجات، خصوصًا عند التقاطعات الكبيرة. يستخدم كثير من الناس السيارة لأنهم لا يشعرون بالأمان على الدراجة. كما أن تجنب الحوادث يوفر تكاليف الإصلاح والعلاج.\nالمعلمة: أرى ذلك كل صباح أمام المدرسة. يقلق كثير من الآباء عندما يعبر الأطفال بين السيارات المتوقفة. وجود طريق آمن حتى باب المدرسة سيساعد كثيرًا.\nالمذيع: هل ينبغي إذن منع السيارات تمامًا من وسط المدينة؟\nبائع الدراجات: هذا تبسيط للأمر. تحتاج المتاجر إلى التوصيل، ويجب أن تتمكن سيارات التوصيل من الدخول في أوقات معينة. لكن يمكن تحديد أوقات التوصيل وتقليل حركة المرور الأخرى.\nالمعلمة: يجب تحسين الحافلات أيضًا. ينتظر الناس أحيانًا طويلًا في بداية المساء. ولا تستطيع العائلات التي تسكن خارج المركز الاستغناء عن السيارة دائمًا إذا كانت الحافلات قليلة.\nالمذيع: ما رأيكما في مواقف السيارات على أطراف المدينة؟\nالمعلمة: يمكنها تحسين الهواء في المركز إذا واصلت الحافلات ومسارات الدراجات الآمنة الطريق. وينبغي إشراك السكان مبكرًا في التخطيط لأنهم يعرفون الأماكن الخطرة في حياتهم اليومية."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 60,
+              "auto_play": true
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m03h0401",
+                "prompt": "In der Stadt fehlen sichere Radwege.",
+                "options": [
+                  "Moderator",
+                  "Fahrradhändler",
+                  "Lehrerin"
+                ],
+                "answer": 1,
+                "why": "Der Fahrradhändler fordert mehr sichere Radwege.",
+                "translations": {
+                  "fr": {
+                    "prompt": "In der Stadt fehlen sichere Radwege.",
+                    "options": [
+                      "Animateur",
+                      "Vendeur de vélos",
+                      "Enseignante"
+                    ],
+                    "why": "Der Fahrradhändler fordert mehr sichere Radwege."
+                  },
+                  "en": {
+                    "prompt": "In der Stadt fehlen sichere Radwege.",
+                    "options": [
+                      "Host",
+                      "Bicycle shop owner",
+                      "Teacher"
+                    ],
+                    "why": "Der Fahrradhändler fordert mehr sichere Radwege."
+                  },
+                  "ar": {
+                    "prompt": "In der Stadt fehlen sichere Radwege.",
+                    "options": [
+                      "المذيع",
+                      "بائع الدراجات",
+                      "المعلمة"
+                    ],
+                    "why": "Der Fahrradhändler fordert mehr sichere Radwege."
+                  }
+                },
+                "evidence": "Es fehlen sichere Radwege"
+              },
+              {
+                "id": "oesdb1m03h0402",
+                "prompt": "Viele Eltern haben wegen des Verkehrs vor der Schule Sorgen.",
+                "options": [
+                  "Moderator",
+                  "Fahrradhändler",
+                  "Lehrerin"
+                ],
+                "answer": 2,
+                "why": "Die Lehrerin beschreibt die Sorge der Eltern über den Verkehr an der Schule.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Viele Eltern haben wegen des Verkehrs vor der Schule Sorgen.",
+                    "options": [
+                      "Animateur",
+                      "Vendeur de vélos",
+                      "Enseignante"
+                    ],
+                    "why": "Die Lehrerin beschreibt die Sorge der Eltern über den Verkehr an der Schule."
+                  },
+                  "en": {
+                    "prompt": "Viele Eltern haben wegen des Verkehrs vor der Schule Sorgen.",
+                    "options": [
+                      "Host",
+                      "Bicycle shop owner",
+                      "Teacher"
+                    ],
+                    "why": "Die Lehrerin beschreibt die Sorge der Eltern über den Verkehr an der Schule."
+                  },
+                  "ar": {
+                    "prompt": "Viele Eltern haben wegen des Verkehrs vor der Schule Sorgen.",
+                    "options": [
+                      "المذيع",
+                      "بائع الدراجات",
+                      "المعلمة"
+                    ],
+                    "why": "Die Lehrerin beschreibt die Sorge der Eltern über den Verkehr an der Schule."
+                  }
+                },
+                "evidence": "Viele Eltern haben Angst"
+              },
+              {
+                "id": "oesdb1m03h0403",
+                "prompt": "Autos sollen in der gesamten Innenstadt verboten werden.",
+                "options": [
+                  "Moderator",
+                  "Fahrradhändler",
+                  "Lehrerin"
+                ],
+                "answer": 0,
+                "why": "Der Moderator stellt diese Frage, vertritt aber keine eigene Position.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Autos sollen in der gesamten Innenstadt verboten werden.",
+                    "options": [
+                      "Animateur",
+                      "Vendeur de vélos",
+                      "Enseignante"
+                    ],
+                    "why": "Der Moderator stellt diese Frage, vertritt aber keine eigene Position."
+                  },
+                  "en": {
+                    "prompt": "Autos sollen in der gesamten Innenstadt verboten werden.",
+                    "options": [
+                      "Host",
+                      "Bicycle shop owner",
+                      "Teacher"
+                    ],
+                    "why": "Der Moderator stellt diese Frage, vertritt aber keine eigene Position."
+                  },
+                  "ar": {
+                    "prompt": "Autos sollen in der gesamten Innenstadt verboten werden.",
+                    "options": [
+                      "المذيع",
+                      "بائع الدراجات",
+                      "المعلمة"
+                    ],
+                    "why": "Der Moderator stellt diese Frage, vertritt aber keine eigene Position."
+                  }
+                },
+                "evidence": "Sollte man die Autos dann ganz aus der Innenstadt verbannen?"
+              },
+              {
+                "id": "oesdb1m03h0404",
+                "prompt": "Am späten Abend fährt der Bus zu selten.",
+                "options": [
+                  "Moderator",
+                  "Fahrradhändler",
+                  "Lehrerin"
+                ],
+                "answer": 2,
+                "why": "Die Lehrerin kritisiert die langen Abstände der Busse am Abend.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Am späten Abend fährt der Bus zu selten.",
+                    "options": [
+                      "Animateur",
+                      "Vendeur de vélos",
+                      "Enseignante"
+                    ],
+                    "why": "Die Lehrerin kritisiert die langen Abstände der Busse am Abend."
+                  },
+                  "en": {
+                    "prompt": "Am späten Abend fährt der Bus zu selten.",
+                    "options": [
+                      "Host",
+                      "Bicycle shop owner",
+                      "Teacher"
+                    ],
+                    "why": "Die Lehrerin kritisiert die langen Abstände der Busse am Abend."
+                  },
+                  "ar": {
+                    "prompt": "Am späten Abend fährt der Bus zu selten.",
+                    "options": [
+                      "المذيع",
+                      "بائع الدراجات",
+                      "المعلمة"
+                    ],
+                    "why": "Die Lehrerin kritisiert die langen Abstände der Busse am Abend."
+                  }
+                },
+                "evidence": "Am frühen Abend wartet man manchmal sehr lange"
+              },
+              {
+                "id": "oesdb1m03h0405",
+                "prompt": "Lieferfahrzeuge brauchen weiterhin Zufahrtsmöglichkeiten.",
+                "options": [
+                  "Moderator",
+                  "Fahrradhändler",
+                  "Lehrerin"
+                ],
+                "answer": 1,
+                "why": "Der Händler betont, dass Geschäfte erreichbar bleiben müssen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Lieferfahrzeuge brauchen weiterhin Zufahrtsmöglichkeiten.",
+                    "options": [
+                      "Animateur",
+                      "Vendeur de vélos",
+                      "Enseignante"
+                    ],
+                    "why": "Der Händler betont, dass Geschäfte erreichbar bleiben müssen."
+                  },
+                  "en": {
+                    "prompt": "Lieferfahrzeuge brauchen weiterhin Zufahrtsmöglichkeiten.",
+                    "options": [
+                      "Host",
+                      "Bicycle shop owner",
+                      "Teacher"
+                    ],
+                    "why": "Der Händler betont, dass Geschäfte erreichbar bleiben müssen."
+                  },
+                  "ar": {
+                    "prompt": "Lieferfahrzeuge brauchen weiterhin Zufahrtsmöglichkeiten.",
+                    "options": [
+                      "المذيع",
+                      "بائع الدراجات",
+                      "المعلمة"
+                    ],
+                    "why": "Der Händler betont, dass Geschäfte erreichbar bleiben müssen."
+                  }
+                },
+                "evidence": "Lieferfahrzeuge müssen zeitweise in die Innenstadt fahren können"
+              },
+              {
+                "id": "oesdb1m03h0406",
+                "prompt": "Eine sichere Straße kann Unfälle und Folgekosten vermeiden.",
+                "options": [
+                  "Moderator",
+                  "Fahrradhändler",
+                  "Lehrerin"
+                ],
+                "answer": 1,
+                "why": "Der Händler verbindet sichere Wege mit weniger Unfällen und Kosten.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Eine sichere Straße kann Unfälle und Folgekosten vermeiden.",
+                    "options": [
+                      "Animateur",
+                      "Vendeur de vélos",
+                      "Enseignante"
+                    ],
+                    "why": "Der Händler verbindet sichere Wege mit weniger Unfällen und Kosten."
+                  },
+                  "en": {
+                    "prompt": "Eine sichere Straße kann Unfälle und Folgekosten vermeiden.",
+                    "options": [
+                      "Host",
+                      "Bicycle shop owner",
+                      "Teacher"
+                    ],
+                    "why": "Der Händler verbindet sichere Wege mit weniger Unfällen und Kosten."
+                  },
+                  "ar": {
+                    "prompt": "Eine sichere Straße kann Unfälle und Folgekosten vermeiden.",
+                    "options": [
+                      "المذيع",
+                      "بائع الدراجات",
+                      "المعلمة"
+                    ],
+                    "why": "Der Händler verbindet sichere Wege mit weniger Unfällen und Kosten."
+                  }
+                },
+                "evidence": "Wenn wir Unfälle vermeiden, sparen wir außerdem Geld für Reparaturen und medizinische Versorgung"
+              },
+              {
+                "id": "oesdb1m03h0407",
+                "prompt": "Die Stadt sollte Anwohner frühzeitig an der Planung beteiligen.",
+                "options": [
+                  "Moderator",
+                  "Fahrradhändler",
+                  "Lehrerin"
+                ],
+                "answer": 0,
+                "why": "Der Moderator hält Beteiligung im Planungsverfahren für wichtig.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Die Stadt sollte Anwohner frühzeitig an der Planung beteiligen.",
+                    "options": [
+                      "Animateur",
+                      "Vendeur de vélos",
+                      "Enseignante"
+                    ],
+                    "why": "Der Moderator hält Beteiligung im Planungsverfahren für wichtig."
+                  },
+                  "en": {
+                    "prompt": "Die Stadt sollte Anwohner frühzeitig an der Planung beteiligen.",
+                    "options": [
+                      "Host",
+                      "Bicycle shop owner",
+                      "Teacher"
+                    ],
+                    "why": "Der Moderator hält Beteiligung im Planungsverfahren für wichtig."
+                  },
+                  "ar": {
+                    "prompt": "Die Stadt sollte Anwohner frühzeitig an der Planung beteiligen.",
+                    "options": [
+                      "المذيع",
+                      "بائع الدراجات",
+                      "المعلمة"
+                    ],
+                    "why": "Der Moderator hält Beteiligung im Planungsverfahren für wichtig."
+                  }
+                },
+                "evidence": "Anwohner frühzeitig mitplanen können"
+              },
+              {
+                "id": "oesdb1m03h0408",
+                "prompt": "Parkplätze am Stadtrand könnten die Luft im Zentrum verbessern.",
+                "options": [
+                  "Moderator",
+                  "Fahrradhändler",
+                  "Lehrerin"
+                ],
+                "answer": 2,
+                "why": "Die Lehrerin schlägt Parkplätze außerhalb des Zentrums vor.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Parkplätze am Stadtrand könnten die Luft im Zentrum verbessern.",
+                    "options": [
+                      "Animateur",
+                      "Vendeur de vélos",
+                      "Enseignante"
+                    ],
+                    "why": "Die Lehrerin schlägt Parkplätze außerhalb des Zentrums vor."
+                  },
+                  "en": {
+                    "prompt": "Parkplätze am Stadtrand könnten die Luft im Zentrum verbessern.",
+                    "options": [
+                      "Host",
+                      "Bicycle shop owner",
+                      "Teacher"
+                    ],
+                    "why": "Die Lehrerin schlägt Parkplätze außerhalb des Zentrums vor."
+                  },
+                  "ar": {
+                    "prompt": "Parkplätze am Stadtrand könnten die Luft im Zentrum verbessern.",
+                    "options": [
+                      "المذيع",
+                      "بائع الدراجات",
+                      "المعلمة"
+                    ],
+                    "why": "Die Lehrerin schlägt Parkplätze außerhalb des Zentrums vor."
+                  }
+                },
+                "evidence": "Das kann die Luft im Zentrum verbessern"
+              }
+            ],
+            "translations": {
+              "fr": {
+                "instruction": "Vous allez entendre une discussion deux fois. Attribuez les affirmations 23 à 30 à la personne : A animateur, B vendeur de vélos ou C enseignante."
+              },
+              "en": {
+                "instruction": "You will hear a discussion twice. Match statements 23–30 to the speaker: A host, B bicycle shop owner or C teacher."
+              },
+              "ar": {
+                "instruction": "ستستمعون إلى نقاش مرتين. انسبوا العبارات 23 إلى 30 إلى المتحدث: A المذيع، B بائع الدراجات، C المعلمة."
+              }
+            },
+            "recommended_minutes": 14,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-03",
+              "source_skill": "hoeren",
+              "part": 4,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            },
+            "audio_url": null
+          }
+        ],
+        "assessment_label": "Pädagogische Schätzung – keine offizielle Bewertung des Goethe-Instituts oder des ÖSD.",
+        "scoring_reference": {
+          "items": 30,
+          "scale": "30 raw items converted to a 0–100 practice score; do not present as an official result"
+        },
+        "status": "complete-content-audio-pending",
+        "original": false,
+        "audio_status": "scripts-ready-audio-pending-shared-source"
+      }
+    },
+    {
+      "model": "oesd-b1-m03-schreiben",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD B1 · Schreiben · Modelltest 03",
+        "minutes": 60,
+        "pass": 60,
+        "skill": "schreiben",
+        "catalog_number": 3,
+        "exam_group_id": "oesd-b1-modelltest-03",
+        "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+        "preparation_minutes": 0,
+        "parts": [
+          {
+            "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+            "instruction": "Ihr Freund Paul hat Sie zu einem Spieleabend eingeladen. Sie können erst später kommen. Schreiben Sie ihm: bedanken Sie sich, erklären Sie die Verspätung, fragen Sie nach der Anfangszeit und bieten Sie an, etwas mitzubringen. Schreiben Sie etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "Votre ami Paul vous invite à une soirée jeux. Vous ne pourrez arriver que plus tard. Remerciez-le, expliquez votre retard, demandez l’heure de début et proposez d’apporter quelque chose. Environ 80 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "Your friend Paul invited you to a games evening. You can only arrive later. Thank him, explain the delay, ask when it starts and offer to bring something. About 80 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "يدعوك صديقك بول إلى أمسية ألعاب، لكنك لن تصل إلا متأخرًا. اشكره، واشرح التأخير، واسأل عن وقت البداية، واعرض إحضار شيء. نحو 80 كلمة."
+              }
+            },
+            "recommended_minutes": 20,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-03-schreiben-01",
+                "prompt": "Ihr Freund Paul hat Sie zu einem Spieleabend eingeladen. Sie können erst später kommen. Schreiben Sie ihm: bedanken Sie sich, erklären Sie die Verspätung, fragen Sie nach der Anfangszeit und bieten Sie an, etwas mitzubringen. Schreiben Sie etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all task points, format and purpose",
+                  "Kohärenz: clear organization and linking",
+                  "Wortschatz/Register: appropriate B1 language and register",
+                  "Grammatik/Rechtschreibung: understandable and reasonably accurate"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 90,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Votre ami Paul vous invite à une soirée jeux. Vous ne pourrez arriver que plus tard. Remerciez-le, expliquez votre retard, demandez l’heure de début et proposez d’apporter quelque chose. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your friend Paul invited you to a games evening. You can only arrive later. Thank him, explain the delay, ask when it starts and offer to bring something. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "يدعوك صديقك بول إلى أمسية ألعاب، لكنك لن تصل إلا متأخرًا. اشكره، واشرح التأخير، واسأل عن وقت البداية، واعرض إحضار شيء. نحو 80 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+            "instruction": "Im Kurs wird diskutiert: „Sollten Erwachsene regelmäßig Sport treiben?“ Schreiben Sie Ihre Meinung, nennen Sie Gründe und ein Beispiel aus Ihrem Alltag. Erwähnen Sie auch, was manchen Menschen Schwierigkeiten macht. Schreiben Sie etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "En cours, on discute : « Les adultes devraient-ils faire régulièrement du sport ? » Donnez votre avis, des raisons, un exemple de votre quotidien et une difficulté possible. Environ 80 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "In class you discuss: “Should adults exercise regularly?” Give your opinion, reasons, a daily-life example and one difficulty some people may face. About 80 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "يناقش الصف: «هل ينبغي للبالغين ممارسة الرياضة بانتظام؟» اكتب رأيك وأسبابه ومثالًا من حياتك اليومية وصعوبة قد تواجه البعض. نحو 80 كلمة."
+              }
+            },
+            "recommended_minutes": 25,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-03-schreiben-02",
+                "prompt": "Im Kurs wird diskutiert: „Sollten Erwachsene regelmäßig Sport treiben?“ Schreiben Sie Ihre Meinung, nennen Sie Gründe und ein Beispiel aus Ihrem Alltag. Erwähnen Sie auch, was manchen Menschen Schwierigkeiten macht. Schreiben Sie etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all task points, format and purpose",
+                  "Kohärenz: clear organization and linking",
+                  "Wortschatz/Register: appropriate B1 language and register",
+                  "Grammatik/Rechtschreibung: understandable and reasonably accurate"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 90,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "En cours, on discute : « Les adultes devraient-ils faire régulièrement du sport ? » Donnez votre avis, des raisons, un exemple de votre quotidien et une difficulté possible. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "In class you discuss: “Should adults exercise regularly?” Give your opinion, reasons, a daily-life example and one difficulty some people may face. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "يناقش الصف: «هل ينبغي للبالغين ممارسة الرياضة بانتظام؟» اكتب رأيك وأسبابه ومثالًا من حياتك اليومية وصعوبة قد تواجه البعض. نحو 80 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+            "instruction": "Sie können einen vereinbarten Termin in der Musikschule nicht wahrnehmen. Schreiben Sie eine kurze Nachricht an das Büro: entschuldigen Sie sich, nennen Sie kurz den Grund und bitten Sie um einen neuen Termin. Etwa 40 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "Vous ne pouvez pas vous rendre à un rendez-vous prévu à l’école de musique. Écrivez au bureau : excusez-vous, indiquez brièvement la raison et demandez une autre date. Environ 40 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "You cannot attend an appointment at the music school. Write to the office: apologize, briefly explain why and ask for a new appointment. About 40 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "لا تستطيع حضور موعد مقرر في مدرسة الموسيقى. اكتب إلى المكتب: اعتذر، واذكر السبب بإيجاز، واطلب موعدًا جديدًا. نحو 40 كلمة."
+              }
+            },
+            "recommended_minutes": 15,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-03-schreiben-03",
+                "prompt": "Sie können einen vereinbarten Termin in der Musikschule nicht wahrnehmen. Schreiben Sie eine kurze Nachricht an das Büro: entschuldigen Sie sich, nennen Sie kurz den Grund und bitten Sie um einen neuen Termin. Etwa 40 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all task points, format and purpose",
+                  "Kohärenz: clear organization and linking",
+                  "Wortschatz/Register: appropriate B1 language and register",
+                  "Grammatik/Rechtschreibung: understandable and reasonably accurate"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 50,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous ne pouvez pas vous rendre à un rendez-vous prévu à l’école de musique. Écrivez au bureau : excusez-vous, indiquez brièvement la raison et demandez une autre date. Environ 40 mots."
+                  },
+                  "en": {
+                    "prompt": "You cannot attend an appointment at the music school. Write to the office: apologize, briefly explain why and ask for a new appointment. About 40 words."
+                  },
+                  "ar": {
+                    "prompt": "لا تستطيع حضور موعد مقرر في مدرسة الموسيقى. اكتب إلى المكتب: اعتذر، واذكر السبب بإيجاز، واطلب موعدًا جديدًا. نحو 40 كلمة."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "original-content-ready"
+      }
+    },
+    {
+      "model": "oesd-b1-m03-sprechen",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD B1 · Sprechen · Modelltest 03",
+        "minutes": 15,
+        "pass": 60,
+        "skill": "sprechen",
+        "catalog_number": 3,
+        "exam_group_id": "oesd-b1-modelltest-03",
+        "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+        "preparation_minutes": 15,
+        "parts": [
+          {
+            "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+            "instruction": "Organisieren Sie mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner einen Flohmarkt in Ihrer Wohngegend. Besprechen Sie Ort, Datum, Werbung, Aufgaben und was mit nicht verkauften Sachen geschieht. Treffen Sie gemeinsame Entscheidungen.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "نظّما معًا سوقًا للأشياء المستعملة في الحي. ناقشا المكان والتاريخ والإعلان والمهام وما سيحدث للأغراض غير المباعة، واتخذا قرارات مشتركة."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "Plan a neighbourhood flea market with your partner. Discuss the place, date, publicity, tasks and what to do with unsold items. Make decisions together."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "نظّما سوقًا للأغراض المستعملة في الحي. ناقشا المكان والتاريخ والإعلان والمهام ومصير الأغراض التي لم تُبع. اتخذا قرارات معًا."
+              }
+            },
+            "recommended_minutes": 4,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-03-sprechen-01",
+                "prompt": "Organisieren Sie mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner einen Flohmarkt in Ihrer Wohngegend. Besprechen Sie Ort, Datum, Werbung, Aufgaben und was mit nicht verkauften Sachen geschieht. Treffen Sie gemeinsame Entscheidungen.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: relevant content and examples",
+                  "Kohärenz: clear and connected presentation",
+                  "Wortschatz/Grammatik: understandable B1 range and control",
+                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "نظّما معًا سوقًا للأشياء المستعملة في الحي. ناقشا المكان والتاريخ والإعلان والمهام وما سيحدث للأغراض غير المباعة، واتخذا قرارات مشتركة."
+                  },
+                  "en": {
+                    "prompt": "Plan a neighbourhood flea market with your partner. Discuss the place, date, publicity, tasks and what to do with unsold items. Make decisions together."
+                  },
+                  "ar": {
+                    "prompt": "نظّما سوقًا للأغراض المستعملة في الحي. ناقشا المكان والتاريخ والإعلان والمهام ومصير الأغراض التي لم تُبع. اتخذا قرارات معًا."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+            "instruction": "Sprechen Sie etwa drei Minuten über „Sport im Alltag“. Erzählen Sie, welche Bewegung Ihnen gefällt, wann Sie Sport treiben können, welche Vorteile Sie sehen und berichten Sie von einer eigenen Erfahrung.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "Parlez environ trois minutes du sport au quotidien : activité préférée, moments possibles, avantages et expérience personnelle."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "Speak for about three minutes on “Exercise in everyday life”: your preferred activity, when you can exercise, benefits and a personal experience."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "تحدث نحو ثلاث دقائق عن «الرياضة في الحياة اليومية»: النشاط الذي تفضله، والأوقات المناسبة، والفوائد، وتجربة شخصية."
+              }
+            },
+            "recommended_minutes": 3,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-03-sprechen-02",
+                "prompt": "Sprechen Sie etwa drei Minuten über „Sport im Alltag“. Erzählen Sie, welche Bewegung Ihnen gefällt, wann Sie Sport treiben können, welche Vorteile Sie sehen und berichten Sie von einer eigenen Erfahrung.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: relevant content and examples",
+                  "Kohärenz: clear and connected presentation",
+                  "Wortschatz/Grammatik: understandable B1 range and control",
+                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Parlez environ trois minutes du sport au quotidien : activité préférée, moments possibles, avantages et expérience personnelle."
+                  },
+                  "en": {
+                    "prompt": "Speak for about three minutes on “Exercise in everyday life”: your preferred activity, when you can exercise, benefits and a personal experience."
+                  },
+                  "ar": {
+                    "prompt": "تحدث نحو ثلاث دقائق عن «الرياضة في الحياة اليومية»: النشاط الذي تفضله، والأوقات المناسبة، والفوائد، وتجربة شخصية."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+            "instruction": "Hören Sie den Kurzvortrag Ihrer Partnerin oder Ihres Partners über Sport im Alltag. Geben Sie eine passende Rückmeldung und stellen Sie eine Frage dazu.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "Écoutez l’exposé de votre partenaire sur le sport au quotidien. Réagissez de façon appropriée et posez une question."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "Listen to your partner’s talk about exercise in everyday life. Respond appropriately and ask one related question."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "استمع إلى عرض شريكك عن الرياضة اليومية. علّق بما يناسب واطرح سؤالًا مرتبطًا بالموضوع."
+              }
+            },
+            "recommended_minutes": 2,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-03-sprechen-03",
+                "prompt": "Hören Sie den Kurzvortrag Ihrer Partnerin oder Ihres Partners über Sport im Alltag. Geben Sie eine passende Rückmeldung und stellen Sie eine Frage dazu.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: relevant content and examples",
+                  "Kohärenz: clear and connected presentation",
+                  "Wortschatz/Grammatik: understandable B1 range and control",
+                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Écoutez l’exposé de votre partenaire sur le sport au quotidien. Réagissez de façon appropriée et posez une question."
+                  },
+                  "en": {
+                    "prompt": "Listen to your partner’s talk about exercise in everyday life. Respond appropriately and ask one related question."
+                  },
+                  "ar": {
+                    "prompt": "استمع إلى عرض شريكك عن الرياضة اليومية. علّق بما يناسب واطرح سؤالًا مرتبطًا بالموضوع."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "original-content-ready"
+      }
+    }
+  ]
+}

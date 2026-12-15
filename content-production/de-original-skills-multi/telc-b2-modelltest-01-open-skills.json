@@ -1,0 +1,245 @@
+{
+  "package_id": "telc-b2-modelltest-01",
+  "provider": "telc",
+  "level": "b2",
+  "catalog_number": 1,
+  "status": "partial-content",
+  "original": true,
+  "editorial_note": "Originale Schreib- und Sprechaufgaben für das zertifizierungsspezifische Format. Lesen bleibt unverändert und ist separat zu verknüpfen; Hören-Skripte werden noch ergänzt. Keine Audios generiert.",
+  "revisions": [
+    {
+      "model": "telc-b2-m01-schreiben",
+      "providers": [
+        "telc"
+      ],
+      "level": "b2",
+      "free_access": false,
+      "content": {
+        "title": "TELC B2 · Schreiben · Modelltest 01",
+        "minutes": 30,
+        "pass": 60,
+        "skill": "schreiben",
+        "catalog_number": 1,
+        "exam_group_id": "telc-b2-modelltest-01",
+        "rubric_notice": "Bewertung nur als pädagogische Schätzung.",
+        "preparation_minutes": null,
+        "parts": [
+          {
+            "title": "Schreiben · Halbformelle E-Mail",
+            "instruction": "Sie haben an einem Fortbildungskurs teilgenommen. Die Kursunterlagen sind unvollständig, und eine angekündigte Online-Sitzung fand nicht statt. Schreiben Sie eine halbformelle E-Mail an das Kursbüro. Beschreiben Sie die Probleme, erklären Sie deren Folgen für Ihre Arbeit, bitten Sie um eine Lösung und schlagen Sie einen Ersatztermin vor. Dauer: 30 Minuten.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Halbformelle E-Mail",
+                "instruction": "Vous avez suivi une formation. Le dossier est incomplet et une séance en ligne annoncée n’a pas eu lieu. Écrivez au bureau de formation : décrivez les problèmes, expliquez leurs conséquences, demandez une solution et proposez une nouvelle date. 30 minutes."
+              },
+              "en": {
+                "title": "Schreiben · Halbformelle E-Mail",
+                "instruction": "You attended a professional development course. The materials are incomplete and a scheduled online session did not take place. Write a semi-formal email to the course office: describe the problems, explain their effect on your work, request a solution and suggest a replacement date. 30 minutes."
+              },
+              "ar": {
+                "title": "Schreiben · Halbformelle E-Mail",
+                "instruction": "شاركت في دورة تدريبية. ملف الدورة غير مكتمل، ولم تُعقد جلسة إلكترونية معلنة. اكتب رسالة شبه رسمية إلى مكتب الدورة: صف المشكلات، واشرح أثرها على عملك، واطلب حلًا واقترح موعدًا بديلًا. 30 دقيقة."
+              }
+            },
+            "recommended_minutes": 30,
+            "texts": [],
+            "questions": [
+              {
+                "id": "telc-b2-m01-schreiben-01",
+                "prompt": "Sie haben an einem Fortbildungskurs teilgenommen. Die Kursunterlagen sind unvollständig, und eine angekündigte Online-Sitzung fand nicht statt. Schreiben Sie eine halbformelle E-Mail an das Kursbüro. Beschreiben Sie die Probleme, erklären Sie deren Folgen für Ihre Arbeit, bitten Sie um eine Lösung und schlagen Sie einen Ersatztermin vor. Dauer: 30 Minuten.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all functions and requested action",
+                  "Register: consistently semi-formal",
+                  "Kohärenz: clear, logical email structure",
+                  "Wortschatz/Strukturen: precise and controlled B2 language"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous avez suivi une formation. Le dossier est incomplet et une séance en ligne annoncée n’a pas eu lieu. Écrivez au bureau de formation : décrivez les problèmes, expliquez leurs conséquences, demandez une solution et proposez une nouvelle date. 30 minutes."
+                  },
+                  "en": {
+                    "prompt": "You attended a professional development course. The materials are incomplete and a scheduled online session did not take place. Write a semi-formal email to the course office: describe the problems, explain their effect on your work, request a solution and suggest a replacement date. 30 minutes."
+                  },
+                  "ar": {
+                    "prompt": "شاركت في دورة تدريبية. ملف الدورة غير مكتمل، ولم تُعقد جلسة إلكترونية معلنة. اكتب رسالة شبه رسمية إلى مكتب الدورة: صف المشكلات، واشرح أثرها على عملك، واطلب حلًا واقترح موعدًا بديلًا. 30 دقيقة."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "draft-content"
+      }
+    },
+    {
+      "model": "telc-b2-m01-sprechen",
+      "providers": [
+        "telc"
+      ],
+      "level": "b2",
+      "free_access": false,
+      "content": {
+        "title": "TELC B2 · Sprechen · Modelltest 01",
+        "minutes": 20,
+        "pass": 60,
+        "skill": "sprechen",
+        "catalog_number": 1,
+        "exam_group_id": "telc-b2-modelltest-01",
+        "rubric_notice": "Bewertung nur als pädagogische Schätzung.",
+        "preparation_minutes": 20,
+        "parts": [
+          {
+            "title": "Sprechen · Teil 1 · Über Erfahrungen sprechen",
+            "instruction": "Sprechen Sie über Ihre Erfahrungen mit Weiterbildung im Erwachsenenalter. Berichten Sie, welche Form Sie kennen, welche Vorteile und Schwierigkeiten es gibt und welche Weiterbildung Sie selbst wählen würden. Stellen Sie Ihrer Partnerin oder Ihrem Partner eine Frage.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Teil 1 · Über Erfahrungen sprechen",
+                "instruction": "Parlez de votre expérience de la formation continue à l’âge adulte. Présentez une forme que vous connaissez, ses avantages et difficultés, puis dites quelle formation vous choisiriez. Posez une question à votre partenaire."
+              },
+              "en": {
+                "title": "Sprechen · Teil 1 · Über Erfahrungen sprechen",
+                "instruction": "Talk about your experience with adult continuing education. Describe a form you know, its advantages and challenges, say which course you would choose, and ask your partner a question."
+              },
+              "ar": {
+                "title": "Sprechen · Teil 1 · Über Erfahrungen sprechen",
+                "instruction": "تحدث عن خبرتك في التعليم المستمر للبالغين. اذكر شكلًا تعرفه ومزاياه وصعوباته، وقل أي دورة ستختار، ثم اطرح سؤالًا على شريكك."
+              }
+            },
+            "recommended_minutes": 4,
+            "texts": [],
+            "questions": [
+              {
+                "id": "telc-b2-m01-sprechen-01",
+                "prompt": "Sprechen Sie über Ihre Erfahrungen mit Weiterbildung im Erwachsenenalter. Berichten Sie, welche Form Sie kennen, welche Vorteile und Schwierigkeiten es gibt und welche Weiterbildung Sie selbst wählen würden. Stellen Sie Ihrer Partnerin oder Ihrem Partner eine Frage.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: experience, evaluation and question",
+                  "Kohärenz/Fluency: structured account",
+                  "Wortschatz/Strukturen: differentiated B2 range",
+                  "Aussprache: intelligibility"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 20,
+                "translations": {
+                  "fr": {
+                    "prompt": "Parlez de votre expérience de la formation continue à l’âge adulte. Présentez une forme que vous connaissez, ses avantages et difficultés, puis dites quelle formation vous choisiriez. Posez une question à votre partenaire."
+                  },
+                  "en": {
+                    "prompt": "Talk about your experience with adult continuing education. Describe a form you know, its advantages and challenges, say which course you would choose, and ask your partner a question."
+                  },
+                  "ar": {
+                    "prompt": "تحدث عن خبرتك في التعليم المستمر للبالغين. اذكر شكلًا تعرفه ومزاياه وصعوباته، وقل أي دورة ستختار، ثم اطرح سؤالًا على شريكك."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Teil 2 · Diskussion",
+            "instruction": "Diskutieren Sie: „Sollten Unternehmen eine Vier-Tage-Woche einführen?“ Tauschen Sie Argumente aus, reagieren Sie auf unterschiedliche Positionen und einigen Sie sich auf eine Schlussfolgerung oder erklären Sie Ihre abweichenden Standpunkte.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Teil 2 · Diskussion",
+                "instruction": "Discutez : « Les entreprises devraient-elles adopter la semaine de quatre jours ? » Échangez vos arguments, réagissez aux positions divergentes et concluez par une synthèse ou expliquez vos désaccords."
+              },
+              "en": {
+                "title": "Sprechen · Teil 2 · Diskussion",
+                "instruction": "Discuss: “Should companies introduce a four-day workweek?” Exchange arguments, respond to different views and reach a conclusion or explain your differing positions."
+              },
+              "ar": {
+                "title": "Sprechen · Teil 2 · Diskussion",
+                "instruction": "ناقش: «هل ينبغي للشركات اعتماد أسبوع عمل من أربعة أيام؟» تبادل الحجج، وتفاعل مع الآراء المختلفة، وتوصل إلى خلاصة أو اشرح اختلاف المواقف."
+              }
+            },
+            "recommended_minutes": 5,
+            "texts": [],
+            "questions": [
+              {
+                "id": "telc-b2-m01-sprechen-02",
+                "prompt": "Diskutieren Sie: „Sollten Unternehmen eine Vier-Tage-Woche einführen?“ Tauschen Sie Argumente aus, reagieren Sie auf unterschiedliche Positionen und einigen Sie sich auf eine Schlussfolgerung oder erklären Sie Ihre abweichenden Standpunkte.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: balanced arguments and conclusion",
+                  "Interaktion: respond and negotiate",
+                  "Wortschatz/Strukturen: nuanced B2 expression",
+                  "Fluency/Aussprache: clear delivery"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 20,
+                "translations": {
+                  "fr": {
+                    "prompt": "Discutez : « Les entreprises devraient-elles adopter la semaine de quatre jours ? » Échangez vos arguments, réagissez aux positions divergentes et concluez par une synthèse ou expliquez vos désaccords."
+                  },
+                  "en": {
+                    "prompt": "Discuss: “Should companies introduce a four-day workweek?” Exchange arguments, respond to different views and reach a conclusion or explain your differing positions."
+                  },
+                  "ar": {
+                    "prompt": "ناقش: «هل ينبغي للشركات اعتماد أسبوع عمل من أربعة أيام؟» تبادل الحجج، وتفاعل مع الآراء المختلفة، وتوصل إلى خلاصة أو اشرح اختلاف المواقف."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Teil 3 · Gemeinsam etwas planen",
+            "instruction": "Planen Sie gemeinsam eine interne Fortbildung für Ihr Team. Entscheiden Sie über Thema, Format, Termin, Kosten und Aufgabenverteilung. Berücksichtigen Sie unterschiedliche Arbeitszeiten und einigen Sie sich auf einen konkreten Vorschlag.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Teil 3 · Gemeinsam etwas planen",
+                "instruction": "Organisez ensemble une formation interne pour votre équipe. Décidez du sujet, du format, de la date, du budget et de la répartition des tâches. Tenez compte des horaires différents et convenez d’une proposition concrète."
+              },
+              "en": {
+                "title": "Sprechen · Teil 3 · Gemeinsam etwas planen",
+                "instruction": "Plan internal training for your team together. Decide on the topic, format, date, budget and division of tasks. Account for different work schedules and agree on a concrete proposal."
+              },
+              "ar": {
+                "title": "Sprechen · Teil 3 · Gemeinsam etwas planen",
+                "instruction": "خطط مع شريكك لدورة تدريبية داخلية للفريق. حددا الموضوع والصيغة والموعد والتكلفة وتقسيم المهام. راعيا اختلاف جداول العمل واتفقا على اقتراح محدد."
+              }
+            },
+            "recommended_minutes": 6,
+            "texts": [],
+            "questions": [
+              {
+                "id": "telc-b2-m01-sprechen-03",
+                "prompt": "Planen Sie gemeinsam eine interne Fortbildung für Ihr Team. Entscheiden Sie über Thema, Format, Termin, Kosten und Aufgabenverteilung. Berücksichtigen Sie unterschiedliche Arbeitszeiten und einigen Sie sich auf einen konkreten Vorschlag.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: feasible plan and decisions",
+                  "Interaktion: negotiate, clarify and agree",
+                  "Wortschatz: workplace planning language",
+                  "Strukturen/Fluency: connected B2 interaction"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 20,
+                "translations": {
+                  "fr": {
+                    "prompt": "Organisez ensemble une formation interne pour votre équipe. Décidez du sujet, du format, de la date, du budget et de la répartition des tâches. Tenez compte des horaires différents et convenez d’une proposition concrète."
+                  },
+                  "en": {
+                    "prompt": "Plan internal training for your team together. Decide on the topic, format, date, budget and division of tasks. Account for different work schedules and agree on a concrete proposal."
+                  },
+                  "ar": {
+                    "prompt": "خطط مع شريكك لدورة تدريبية داخلية للفريق. حددا الموضوع والصيغة والموعد والتكلفة وتقسيم المهام. راعيا اختلاف جداول العمل واتفقا على اقتراح محدد."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "draft-content"
+      }
+    }
+  ]
+}

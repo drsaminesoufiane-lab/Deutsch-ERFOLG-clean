@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { GoogleGenAI, Modality } from '@google/genai'
+import {createClient} from '@supabase/supabase-js'
 import { coinAccount, CoinError } from '@/lib/de-coin/server'
 import {isValidTopic,isValidMode, isValidLevel} from '@/lib/speaking/topics'
 import { buildExaminerPrompt } from '@/lib/speaking/prompt'
@@ -23,7 +24,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'missing_gemini_key' }, { status: 503 })
   }
 
-  let body: { level?: unknown; topic?: unknown; voiceGender?: unknown; mode?:unknown; expectedCost?:unknown }
+  let body: { level?: unknown; topic?: unknown; voiceGender?: unknown; mode?:unknown; expectedCost?:unknown;attempt?:unknown;question?:unknown }
   try {
     body = await req.json()
   } catch {
@@ -38,6 +39,17 @@ export async function POST(req: Request) {
   }
   if (typeof topic !== 'string' || !isValidTopic(level, topic, mode)) {
     return NextResponse.json({ error: 'Invalid topic' }, { status: 400 })
+  }
+  let examTask:string|undefined
+  if(body.attempt!==undefined||body.question!==undefined){
+    if(typeof body.attempt!=='string'||typeof body.question!=='string')return NextResponse.json({error:'invalid_exam_task'},{status:400})
+    const bearer=req.headers.get('authorization')?.match(/^Bearer (\S+)$/i)?.[1]
+    const url=process.env.NEXT_PUBLIC_SUPABASE_URL,pub=process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY||process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+    if(!bearer||!url||!pub)return NextResponse.json({error:'auth'},{status:401})
+    const userDb=createClient(url,pub,{global:{headers:{Authorization:`Bearer ${bearer}`}},auth:{persistSession:false,autoRefreshToken:false}})
+    const {data:context,error}=await userDb.rpc('de_exam_v8_open_context',{p_attempt:body.attempt,p_question:body.question})
+    if(error||context?.skill!=='sprechen'||context?.response_type!=='audio'||context?.finished||String(context.level).toLowerCase()!==String(level).toLowerCase())return NextResponse.json({error:'exam_task_unavailable'},{status:error?.code==='42501'?403:409})
+    examTask=String(context.prompt||'').slice(0,4000)
   }
   const voice = voiceGender === 'female' ? VOICES.female : VOICES.male
   const expectedCost=body.expectedCost
@@ -69,7 +81,7 @@ export async function POST(req: Request) {
           model: MODEL,
           config: {
             responseModalities: [Modality.AUDIO],
-            systemInstruction: buildExaminerPrompt({ level, topic, mode, voiceGender: voiceGender === 'female' ? 'female' : 'male' }),
+            systemInstruction: buildExaminerPrompt({ level, topic, mode, voiceGender: voiceGender === 'female' ? 'female' : 'male', taskPrompt:examTask }),
             speechConfig: {
               voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } },
             },

@@ -1,0 +1,1893 @@
+{
+  "package_id": "oesd-b1-modelltest-01",
+  "provider": "oesd",
+  "level": "b1",
+  "catalog_number": 1,
+  "status": "complete-content-audio-pending",
+  "original": false,
+  "lesen_reference": "oesd-b1-lesen-01",
+  "editorial_note": "ÖSD ZB1-Inhalte; Hören teilt die kompatiblen Goethe-Audiopisten per Referenz, ohne Audiodateien zu duplizieren. Schreiben/Sprechen sind eigens formuliert. KI-Rückmeldungen sind pädagogische Schätzungen, keine offiziellen Prüfungsnoten.",
+  "revisions": [
+    {
+      "model": null,
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD Zertifikat B1 · Hören · Modelltest 01 (Goethe-Audiopool geteilt)",
+        "minutes": 40,
+        "pass": 60,
+        "skill": "hoeren",
+        "catalog_number": 1,
+        "status": "complete-content-audio-pending",
+        "original": false,
+        "audio_status": "scripts-ready-audio-pending-shared-source",
+        "exam_group_id": "oesd-b1-modelltest-01",
+        "parts": [
+          {
+            "title": "Teil 1 · Kurze Informationen",
+            "instruction": "Sie hören fünf kurze Texte. Zu jedem Text lösen Sie zuerst eine Richtig/Falsch-Aufgabe und danach eine Aufgabe mit drei Antwortmöglichkeiten. Sie hören jeden Text zweimal.",
+            "translations": {
+              "fr": {
+                "title": "Teil 1 · Informations brèves",
+                "instruction": "Vous écoutez cinq messages courts, chacun deux fois. Pour chaque message, décidez d’abord si l’affirmation est vraie ou fausse, puis choisissez une réponse parmi trois propositions."
+              },
+              "en": {
+                "title": "Part 1 · Short announcements",
+                "instruction": "You will hear five short announcements, each twice. For each, first decide whether the statement is true or false, then choose one of three answers."
+              },
+              "ar": {
+                "title": "الجزء الأول · معلومات قصيرة",
+                "instruction": "ستسمع خمس رسائل قصيرة مرتين لكل واحدة. حدّد أولًا إن كانت العبارة صحيحة أم خاطئة، ثم اختر إجابة من ثلاثة خيارات."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Ansage",
+                  "voice": "de-natural-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Ansage",
+                  "text": "Die Stadtteilbibliothek informiert: Die Anmeldung für den Deutschkurs am Abend ist noch bis Donnerstag möglich. Der Kurs beginnt am 15. Mai um 18 Uhr im Raum 204."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Achtung am Hauptbahnhof: Der Zug nach Köln hat heute zwanzig Minuten Verspätung. Er fährt von Gleis 6 ab. Ihre Fahrkarte bleibt gültig."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Wegen einer Inventur bleibt die Stadtbibliothek am Sonntag geschlossen. Bücher können Sie trotzdem in den Rückgabekasten links neben dem Haupteingang legen."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Ihre Untersuchung bei Dr. Meyer findet nicht am Montag, sondern am Dienstag um halb zehn statt. Bitte bringen Sie Ihre Versicherungskarte mit."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Am Samstag um 10 Uhr gibt es im Gemeinschaftsgarten einen kostenlosen Workshop. Bringen Sie bitte Arbeitshandschuhe mit. Eine Anmeldung ist erforderlich."
+                }
+              ],
+              "gemini_generation_instruction": "Generate the exact German announcements in order, one consistent clear natural German voice. B1 articulation, about 130 words/minute, brief pauses between announcements; preserve dates, times, platform numbers, room number and negations exactly. No music, sound effects or added wording. The exam plays this track twice. Human audition required before authenticated Cloudinary FREE upload."
+            },
+            "audio_transcript": "Die Stadtteilbibliothek informiert: Die Anmeldung für den Deutschkurs am Abend ist noch bis Donnerstag möglich. Der Kurs beginnt am 15. Mai um 18 Uhr im Raum 204.\nAchtung am Hauptbahnhof: Der Zug nach Köln hat heute zwanzig Minuten Verspätung. Er fährt von Gleis 6 ab. Ihre Fahrkarte bleibt gültig.\nWegen einer Inventur bleibt die Stadtbibliothek am Sonntag geschlossen. Bücher können Sie trotzdem in den Rückgabekasten links neben dem Haupteingang legen.\nIhre Untersuchung bei Dr. Meyer findet nicht am Montag, sondern am Dienstag um halb zehn statt. Bitte bringen Sie Ihre Versicherungskarte mit.\nAm Samstag um 10 Uhr gibt es im Gemeinschaftsgarten einen kostenlosen Workshop. Bringen Sie bitte Arbeitshandschuhe mit. Eine Anmeldung ist erforderlich.",
+            "audio_translations": {
+              "fr": "La bibliothèque de quartier annonce que l’inscription au cours d’allemand du soir est possible jusqu’à jeudi. Le cours commence le 15 mai à 18 heures, salle 204.\nAttention à la gare centrale : le train pour Cologne a aujourd’hui vingt minutes de retard. Il part du quai 6. Votre billet reste valable.\nLa bibliothèque municipale sera fermée dimanche pour inventaire. Vous pouvez toutefois déposer les livres dans la boîte de retour à gauche de l’entrée principale.\nVotre consultation chez le Dr Meyer n’aura pas lieu lundi, mais mardi à 9 h 30. Veuillez apporter votre carte d’assurance maladie.\nUn atelier gratuit aura lieu samedi à 10 heures dans le jardin partagé. Veuillez apporter des gants de travail. Il faut s’inscrire.",
+              "en": "The neighbourhood library announces that registration for the evening German course is open until Thursday. The course starts on 15 May at 6 p.m. in room 204.\nAttention at Central Station: the train to Cologne is delayed by twenty minutes today. It leaves from platform 6. Your ticket remains valid.\nThe city library will be closed on Sunday for stocktaking. You can still return books in the box to the left of the main entrance.\nYour appointment with Dr Meyer is not on Monday but on Tuesday at 9:30 a.m. Please bring your health insurance card.\nA free workshop will take place in the community garden on Saturday at 10 a.m. Please bring work gloves. Registration is required.",
+              "ar": "تعلن مكتبة الحي أن التسجيل في دورة الألمانية المسائية مستمر حتى الخميس. تبدأ الدورة في 15 مايو الساعة السادسة مساءً في القاعة 204.\nتنبيه في المحطة الرئيسية: يتأخر القطار إلى كولونيا اليوم عشرين دقيقة. يغادر من الرصيف 6، وتظل تذكرتكم صالحة.\nستُغلق المكتبة العامة يوم الأحد لإجراء الجرد. يمكنكم مع ذلك إعادة الكتب في صندوق الإعادة يسار المدخل الرئيسي.\nلن يكون موعدكم لدى الطبيبة ماير يوم الاثنين بل يوم الثلاثاء الساعة 9:30 صباحًا. يرجى إحضار بطاقة التأمين الصحي.\nتقام ورشة مجانية في الحديقة المشتركة يوم السبت الساعة العاشرة صباحًا. يرجى إحضار قفازات العمل. التسجيل مطلوب."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m01h0101",
+                "prompt": "Die Anmeldung für den Deutschkurs endet heute.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Die Anmeldung ist noch bis Donnerstag möglich.",
+                "evidence": "noch bis Donnerstag möglich",
+                "translations": {
+                  "fr": {
+                    "prompt": "L’inscription au cours d’allemand se termine aujourd’hui.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "L’inscription est encore possible jusqu’à jeudi."
+                  },
+                  "en": {
+                    "prompt": "Registration for the German course ends today.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Registration is still open until Thursday."
+                  },
+                  "ar": {
+                    "prompt": "ينتهي التسجيل في دورة الألمانية اليوم.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "لا يزال التسجيل ممكنًا حتى يوم الخميس."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0102",
+                "prompt": "Wann beginnt der Deutschkurs?",
+                "options": [
+                  "Am 5. Mai um 18 Uhr.",
+                  "Am 15. Mai um 18 Uhr.",
+                  "Am 15. Mai um 20 Uhr."
+                ],
+                "answer": 1,
+                "why": "Der Kurs beginnt am 15. Mai um 18 Uhr.",
+                "evidence": "Der Kurs beginnt am 15. Mai um 18 Uhr",
+                "translations": {
+                  "fr": {
+                    "prompt": "Quand commence le cours d’allemand ?",
+                    "options": [
+                      "Le 5 mai à 18 h.",
+                      "Le 15 mai à 18 h.",
+                      "Le 15 mai à 20 h."
+                    ],
+                    "why": "Le cours commence le 15 mai à 18 h."
+                  },
+                  "en": {
+                    "prompt": "When does the German course start?",
+                    "options": [
+                      "On 5 May at 6 p.m.",
+                      "On 15 May at 6 p.m.",
+                      "On 15 May at 8 p.m."
+                    ],
+                    "why": "The course begins on 15 May at 6 p.m."
+                  },
+                  "ar": {
+                    "prompt": "متى تبدأ دورة الألمانية؟",
+                    "options": [
+                      "5 مايو الساعة السادسة مساءً.",
+                      "15 مايو الساعة السادسة مساءً.",
+                      "15 مايو الساعة الثامنة مساءً."
+                    ],
+                    "why": "تبدأ الدورة في 15 مايو الساعة السادسة مساءً."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0103",
+                "prompt": "Der Zug nach Köln fährt heute pünktlich.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Der Zug hat zwanzig Minuten Verspätung.",
+                "evidence": "Der Zug nach Köln hat heute zwanzig Minuten Verspätung.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le train pour Cologne part à l’heure aujourd’hui.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Le train a vingt minutes de retard."
+                  },
+                  "en": {
+                    "prompt": "The train to Cologne is on time today.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The train is delayed by twenty minutes."
+                  },
+                  "ar": {
+                    "prompt": "يغادر القطار إلى كولونيا في موعده اليوم.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "تتأخر القطارات عشرين دقيقة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0104",
+                "prompt": "Von welchem Gleis fährt der Zug ab?",
+                "options": [
+                  "Von Gleis 4.",
+                  "Von Gleis 5.",
+                  "Von Gleis 6."
+                ],
+                "answer": 2,
+                "why": "Der Zug fährt von Gleis 6 ab.",
+                "evidence": "Er fährt von Gleis 6 ab.",
+                "translations": {
+                  "fr": {
+                    "prompt": "De quel quai part le train ?",
+                    "options": [
+                      "Du quai 4.",
+                      "Du quai 5.",
+                      "Du quai 6."
+                    ],
+                    "why": "Le train part du quai 6."
+                  },
+                  "en": {
+                    "prompt": "Which platform does the train leave from?",
+                    "options": [
+                      "Platform 4.",
+                      "Platform 5.",
+                      "Platform 6."
+                    ],
+                    "why": "The train departs from platform 6."
+                  },
+                  "ar": {
+                    "prompt": "من أي رصيف يغادر القطار؟",
+                    "options": [
+                      "الرصيف 4.",
+                      "الرصيف 5.",
+                      "الرصيف 6."
+                    ],
+                    "why": "يغادر من الرصيف 6."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0105",
+                "prompt": "Die Stadtbibliothek ist am Sonntag geöffnet.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Wegen einer Inventur bleibt sie am Sonntag geschlossen.",
+                "evidence": "bleibt die Stadtbibliothek am Sonntag geschlossen",
+                "translations": {
+                  "fr": {
+                    "prompt": "La bibliothèque municipale est ouverte dimanche.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La bibliothèque est fermée dimanche pour l’inventaire."
+                  },
+                  "en": {
+                    "prompt": "The city library is open on Sunday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The library is closed on Sunday because of stocktaking."
+                  },
+                  "ar": {
+                    "prompt": "المكتبة العامة مفتوحة يوم الأحد.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "ستظل المكتبة مغلقة يوم الأحد بسبب الجرد."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0106",
+                "prompt": "Wo können Bücher am Sonntag zurückgegeben werden?",
+                "options": [
+                  "Am Hintereingang.",
+                  "Im Kasten neben dem Haupteingang.",
+                  "An der Information."
+                ],
+                "answer": 1,
+                "why": "Der Rückgabekasten steht links neben dem Haupteingang.",
+                "evidence": "in den Rückgabekasten links neben dem Haupteingang",
+                "translations": {
+                  "fr": {
+                    "prompt": "Où peut-on rendre les livres dimanche ?",
+                    "options": [
+                      "À l’entrée arrière.",
+                      "Dans la boîte près de l’entrée principale.",
+                      "À l’accueil."
+                    ],
+                    "why": "La boîte se trouve à gauche de l’entrée principale."
+                  },
+                  "en": {
+                    "prompt": "Where can books be returned on Sunday?",
+                    "options": [
+                      "At the back entrance.",
+                      "In the box beside the main entrance.",
+                      "At the information desk."
+                    ],
+                    "why": "The return box is to the left of the main entrance."
+                  },
+                  "ar": {
+                    "prompt": "أين يمكن إعادة الكتب يوم الأحد؟",
+                    "options": [
+                      "عند المدخل الخلفي.",
+                      "في الصندوق بجوار المدخل الرئيسي.",
+                      "عند مكتب الاستعلامات."
+                    ],
+                    "why": "يوجد صندوق الإعادة يسار المدخل الرئيسي."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0107",
+                "prompt": "Der Termin bei Dr. Meyer ist am Montag.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Der Termin wurde auf Dienstag verlegt.",
+                "evidence": "nicht am Montag, sondern am Dienstag",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le rendez-vous chez le Dr Meyer est lundi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Le rendez-vous a été déplacé à mardi."
+                  },
+                  "en": {
+                    "prompt": "The appointment with Dr Meyer is on Monday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The appointment has been moved to Tuesday."
+                  },
+                  "ar": {
+                    "prompt": "موعد الطبيبة ماير يوم الاثنين.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "نُقل الموعد إلى يوم الثلاثاء."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0108",
+                "prompt": "Was sollen Sie zum Termin mitbringen?",
+                "options": [
+                  "Ihre Versicherungskarte.",
+                  "Ein aktuelles Foto.",
+                  "Eine Überweisung."
+                ],
+                "answer": 0,
+                "why": "Die Versicherungskarte wird benötigt.",
+                "evidence": "Bitte bringen Sie Ihre Versicherungskarte mit.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que devez-vous apporter au rendez-vous ?",
+                    "options": [
+                      "Votre carte d’assurance maladie.",
+                      "Une photo récente.",
+                      "Une ordonnance."
+                    ],
+                    "why": "La carte d’assurance maladie est nécessaire."
+                  },
+                  "en": {
+                    "prompt": "What should you bring to the appointment?",
+                    "options": [
+                      "Your insurance card.",
+                      "A recent photo.",
+                      "A referral."
+                    ],
+                    "why": "Visitors need to bring their health insurance card."
+                  },
+                  "ar": {
+                    "prompt": "ماذا ينبغي أن تحضر إلى الموعد؟",
+                    "options": [
+                      "بطاقة التأمين الصحي.",
+                      "صورة حديثة.",
+                      "إحالة طبية."
+                    ],
+                    "why": "بطاقة التأمين الصحي مطلوبة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0109",
+                "prompt": "Der Workshop im Gemeinschaftsgarten kostet etwas.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Der Workshop ist kostenlos.",
+                "evidence": "einen kostenlosen Workshop",
+                "translations": {
+                  "fr": {
+                    "prompt": "L’atelier du jardin partagé est payant.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "L’atelier est gratuit."
+                  },
+                  "en": {
+                    "prompt": "The community garden workshop costs money.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The workshop is free of charge."
+                  },
+                  "ar": {
+                    "prompt": "ورشة الحديقة المشتركة مدفوعة.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "الورشة مجانية."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0110",
+                "prompt": "Was sollen die Teilnehmenden mitbringen?",
+                "options": [
+                  "Gartenerde.",
+                  "Arbeitshandschuhe.",
+                  "Getränke für alle."
+                ],
+                "answer": 1,
+                "why": "Die Ansage bittet um Arbeitshandschuhe.",
+                "evidence": "Bringen Sie bitte Arbeitshandschuhe mit.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que doivent apporter les participants ?",
+                    "options": [
+                      "Du terreau.",
+                      "Des gants de travail.",
+                      "Des boissons pour tout le monde."
+                    ],
+                    "why": "L’annonce demande d’apporter des gants de travail."
+                  },
+                  "en": {
+                    "prompt": "What should participants bring?",
+                    "options": [
+                      "Potting soil.",
+                      "Work gloves.",
+                      "Drinks for everyone."
+                    ],
+                    "why": "The announcement asks participants to bring work gloves."
+                  },
+                  "ar": {
+                    "prompt": "ماذا ينبغي للمشاركين إحضاره؟",
+                    "options": [
+                      "تربة للزراعة.",
+                      "قفازات عمل.",
+                      "مشروبات للجميع."
+                    ],
+                    "why": "يطلب الإعلان إحضار قفازات العمل."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-01",
+              "source_skill": "hoeren",
+              "part": 1,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 2 · Ein Interview verstehen",
+            "instruction": "Sie hören ein Interview einmal. Wählen Sie bei jeder Aufgabe die richtige Antwort.",
+            "translations": {
+              "fr": {
+                "title": "Teil 2 · Comprendre une interview",
+                "instruction": "Vous écoutez une interview une fois. Choisissez la bonne réponse pour chaque question."
+              },
+              "en": {
+                "title": "Part 2 · Understanding an interview",
+                "instruction": "You will hear an interview once. Choose the correct answer for each question."
+              },
+              "ar": {
+                "title": "الجزء الثاني · فهم مقابلة",
+                "instruction": "ستستمع إلى مقابلة مرة واحدة. اختر الإجابة الصحيحة لكل سؤال."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Moderatorin",
+                  "voice": "de-female-clear"
+                },
+                {
+                  "speaker": "Frau Neumann",
+                  "voice": "de-female-warm"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Moderatorin",
+                  "text": "Willkommen bei Menschen in unserer Stadt. Frau Neumann, Sie organisieren eine Fahrradwerkstatt im Jugendzentrum. Wie hat das angefangen?"
+                },
+                {
+                  "speaker": "Frau Neumann",
+                  "text": "Vor drei Jahren wollte mein Sohn sein Fahrrad reparieren, aber wir hatten kein Werkzeug. Ein Nachbar half uns. Danach dachte ich: Das könnten wir auch für andere anbieten."
+                },
+                {
+                  "speaker": "Moderatorin",
+                  "text": "Wer kann zu Ihrer Werkstatt kommen?"
+                },
+                {
+                  "speaker": "Frau Neumann",
+                  "text": "Alle sind willkommen, besonders Jugendliche und Familien. Wir zeigen, wie man kleine Reparaturen selbst macht. Wir nehmen keine Fahrräder zur Reparatur mit nach Hause."
+                },
+                {
+                  "speaker": "Moderatorin",
+                  "text": "Wann ist die Werkstatt geöffnet?"
+                },
+                {
+                  "speaker": "Frau Neumann",
+                  "text": "Jeden ersten und dritten Samstag im Monat von zehn bis dreizehn Uhr. Im August machen wir eine Pause, weil viele Helfer im Urlaub sind."
+                },
+                {
+                  "speaker": "Moderatorin",
+                  "text": "Muss man etwas bezahlen?"
+                },
+                {
+                  "speaker": "Frau Neumann",
+                  "text": "Die Hilfe ist kostenlos. Für neue Ersatzteile bitten wir um einen kleinen Beitrag. Gebrauchte Teile bekommen wir oft gespendet."
+                },
+                {
+                  "speaker": "Moderatorin",
+                  "text": "Was ist Ihnen bei dem Projekt besonders wichtig?"
+                },
+                {
+                  "speaker": "Frau Neumann",
+                  "text": "Dass die Besucher selbst aktiv werden. Wir erklären alles Schritt für Schritt. Außerdem lernt man hier Menschen aus der Nachbarschaft kennen."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: render exactly the German turns in order with two clearly distinguishable natural German female voices, a neutral host and a warm guest. B1 diction, about 130 words/minute, brief pauses, no additions/music/effects. One exam play; human audition before authenticated Cloudinary FREE upload."
+            },
+            "audio_transcript": "Willkommen bei Menschen in unserer Stadt. Frau Neumann, Sie organisieren eine Fahrradwerkstatt im Jugendzentrum. Wie hat das angefangen?\nVor drei Jahren wollte mein Sohn sein Fahrrad reparieren, aber wir hatten kein Werkzeug. Ein Nachbar half uns. Danach dachte ich: Das könnten wir auch für andere anbieten.\nWer kann zu Ihrer Werkstatt kommen?\nAlle sind willkommen, besonders Jugendliche und Familien. Wir zeigen, wie man kleine Reparaturen selbst macht. Wir nehmen keine Fahrräder zur Reparatur mit nach Hause.\nWann ist die Werkstatt geöffnet?\nJeden ersten und dritten Samstag im Monat von zehn bis dreizehn Uhr. Im August machen wir eine Pause, weil viele Helfer im Urlaub sind.\nMuss man etwas bezahlen?\nDie Hilfe ist kostenlos. Für neue Ersatzteile bitten wir um einen kleinen Beitrag. Gebrauchte Teile bekommen wir oft gespendet.\nWas ist Ihnen bei dem Projekt besonders wichtig?\nDass die Besucher selbst aktiv werden. Wir erklären alles Schritt für Schritt. Außerdem lernt man hier Menschen aus der Nachbarschaft kennen.",
+            "audio_translations": {
+              "fr": "Bienvenue dans « Les gens de notre ville ». Madame Neumann, vous organisez un atelier vélo au centre de jeunesse. Comment cela a-t-il commencé ?\nIl y a trois ans, mon fils voulait réparer son vélo, mais nous n’avions pas d’outils. Un voisin nous a aidés. J’ai alors pensé que nous pourrions proposer cela à d’autres personnes.\nQui peut venir ?\nTout le monde est bienvenu, surtout les jeunes et les familles. Nous montrons comment effectuer soi-même de petites réparations. Nous ne prenons pas les vélos chez nous pour les réparer.\nQuand l’atelier est-il ouvert ?\nLe premier et le troisième samedi de chaque mois, de 10 h à 13 h. Nous faisons une pause en août, car beaucoup de bénévoles sont en vacances.\nFaut-il payer ?\nL’aide est gratuite. Pour les pièces neuves, nous demandons une petite participation. Nous recevons souvent des pièces d’occasion en don.\nQu’est-ce qui est important pour vous ?\nQue les visiteurs participent eux-mêmes. Nous expliquons chaque étape. On rencontre aussi des gens du quartier.",
+              "en": "Welcome to People in Our City. Ms Neumann, you organise a bicycle workshop at the youth centre. How did it begin?\nThree years ago my son wanted to repair his bicycle, but we had no tools. A neighbour helped us. Afterwards I thought we could offer the same help to others.\nWho can come to the workshop?\nEveryone is welcome, especially young people and families. We show people how to do small repairs themselves. We do not take bicycles home to repair them.\nWhen is the workshop open?\nOn the first and third Saturday of each month, from ten until one. We take a break in August because many helpers are on holiday.\nDo visitors have to pay?\nThe help is free. We ask for a small contribution for new spare parts. We often receive used parts as donations.\nWhat matters most to you?\nThat visitors take part themselves. We explain everything step by step. People also meet neighbours here.",
+              "ar": "مرحبًا بكم في برنامج «أهل من مدينتنا». السيدة نويمان، تنظمين ورشة للدراجات في مركز الشباب. كيف بدأت؟\nقبل ثلاث سنوات أراد ابني إصلاح دراجته، لكننا لم نملك أدوات. ساعدنا جار. بعد ذلك فكرت في تقديم المساعدة نفسها للآخرين.\nمن يمكنه الحضور؟\nالجميع مرحب بهم، وخصوصًا الشباب والعائلات. نعلّم كيفية إجراء إصلاحات بسيطة بأنفسهم. ولا نأخذ الدراجات إلى منازلنا لإصلاحها.\nمتى تفتح الورشة؟\nفي السبت الأول والثالث من كل شهر، من العاشرة حتى الواحدة. نتوقف في أغسطس لأن كثيرًا من المتطوعين في عطلة.\nهل يتعين على الزوار الدفع؟\nالمساعدة مجانية. ونطلب مساهمة بسيطة لقطع الغيار الجديدة. وغالبًا ما نتلقى قطعًا مستعملة تبرعًا.\nما الأمر الأهم بالنسبة إليك؟\nأن يشارك الزوار بأنفسهم. نشرح كل شيء خطوة بخطوة، ويلتقي الناس هنا أيضًا بجيرانهم."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m01h0201",
+                "prompt": "Warum entstand die Fahrradwerkstatt?",
+                "options": [
+                  "Die Familie brauchte Werkzeug und bekam Hilfe.",
+                  "Die Stadt suchte einen neuen Sportverein.",
+                  "Ein Geschäft wollte Fahrräder verkaufen."
+                ],
+                "answer": 0,
+                "why": "Ein Nachbar half bei einer Reparatur; daraus entstand die Idee.",
+                "evidence": "Ein Nachbar half uns. Danach dachte ich: Das könnten wir auch für andere anbieten.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Pourquoi l’atelier vélo a-t-il été créé ?",
+                    "options": [
+                      "La famille avait besoin d’outils et a reçu de l’aide.",
+                      "La ville cherchait un nouveau club sportif.",
+                      "Un magasin voulait vendre des vélos."
+                    ],
+                    "why": "Un voisin a aidé pour une réparation et l’idée est née."
+                  },
+                  "en": {
+                    "prompt": "Why was the bicycle workshop started?",
+                    "options": [
+                      "The family needed tools and received help.",
+                      "The city wanted a new sports club.",
+                      "A shop wanted to sell bicycles."
+                    ],
+                    "why": "A neighbour helped with a repair, which gave her the idea."
+                  },
+                  "ar": {
+                    "prompt": "لماذا أُنشئت ورشة الدراجات؟",
+                    "options": [
+                      "احتاجت الأسرة إلى أدوات وتلقت مساعدة.",
+                      "بحثت المدينة عن نادٍ رياضي جديد.",
+                      "أراد متجر بيع الدراجات."
+                    ],
+                    "why": "ساعد جار في إصلاح دراجة، ومن هنا جاءت الفكرة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0202",
+                "prompt": "Was lernen die Besucher in der Werkstatt?",
+                "options": [
+                  "Kleine Reparaturen selbst zu machen.",
+                  "Neue Fahrräder zu bauen.",
+                  "Mit dem Fahrrad sicher im Gebirge zu fahren."
+                ],
+                "answer": 0,
+                "why": "Die Werkstatt zeigt einfache Reparaturen.",
+                "evidence": "Wir zeigen, wie man kleine Reparaturen selbst macht.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Qu’apprennent les visiteurs à l’atelier ?",
+                    "options": [
+                      "À effectuer eux-mêmes de petites réparations.",
+                      "À fabriquer de nouveaux vélos.",
+                      "À rouler à vélo en montagne en sécurité."
+                    ],
+                    "why": "L’atelier montre comment faire de petites réparations."
+                  },
+                  "en": {
+                    "prompt": "What do visitors learn at the workshop?",
+                    "options": [
+                      "How to do small repairs themselves.",
+                      "How to build new bicycles.",
+                      "How to cycle safely in the mountains."
+                    ],
+                    "why": "Visitors learn how to carry out small repairs themselves."
+                  },
+                  "ar": {
+                    "prompt": "ماذا يتعلم الزوار في الورشة؟",
+                    "options": [
+                      "إجراء إصلاحات صغيرة بأنفسهم.",
+                      "صنع دراجات جديدة.",
+                      "ركوب الدراجة بأمان في الجبال."
+                    ],
+                    "why": "تعلم الورشة كيفية إجراء إصلاحات بسيطة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0203",
+                "prompt": "Wie oft ist die Werkstatt normalerweise geöffnet?",
+                "options": [
+                  "Jeden Samstag.",
+                  "Am ersten und dritten Samstag im Monat.",
+                  "Jeden dritten Sonntag."
+                ],
+                "answer": 1,
+                "why": "Die Öffnung ist zweimal monatlich, am ersten und dritten Samstag.",
+                "evidence": "Jeden ersten und dritten Samstag im Monat von zehn bis dreizehn Uhr.",
+                "translations": {
+                  "fr": {
+                    "prompt": "À quelle fréquence l’atelier est-il normalement ouvert ?",
+                    "options": [
+                      "Chaque samedi.",
+                      "Le premier et le troisième samedi du mois.",
+                      "Chaque troisième dimanche."
+                    ],
+                    "why": "Il ouvre deux fois par mois, les premier et troisième samedis."
+                  },
+                  "en": {
+                    "prompt": "How often is the workshop usually open?",
+                    "options": [
+                      "Every Saturday.",
+                      "On the first and third Saturday of each month.",
+                      "Every third Sunday."
+                    ],
+                    "why": "The workshop opens twice a month, on the first and third Saturday."
+                  },
+                  "ar": {
+                    "prompt": "كم مرة تفتح الورشة عادة؟",
+                    "options": [
+                      "كل يوم سبت.",
+                      "أول وثالث سبت من كل شهر.",
+                      "كل ثالث أحد."
+                    ],
+                    "why": "تفتح مرتين شهريًا، في السبت الأول والثالث."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0204",
+                "prompt": "Warum bleibt die Werkstatt im August geschlossen?",
+                "options": [
+                  "Die Helfer machen Urlaub.",
+                  "Das Jugendzentrum wird renoviert.",
+                  "Es gibt keine Fahrräder."
+                ],
+                "answer": 0,
+                "why": "Viele Helfer sind im Urlaub.",
+                "evidence": "Im August machen wir eine Pause, weil viele Helfer im Urlaub sind.",
+                "translations": {
+                  "fr": {
+                    "prompt": "لماذا تُغلق الورشة في أغسطس؟",
+                    "options": [
+                      "لأن المتطوعين في عطلة.",
+                      "لأن مركز الشباب يُجدَّد.",
+                      "لعدم وجود دراجات."
+                    ],
+                    "why": "يكون كثير من المتطوعين في عطلة."
+                  },
+                  "en": {
+                    "prompt": "Why is the workshop closed in August?",
+                    "options": [
+                      "The volunteers are on holiday.",
+                      "The youth centre is being renovated.",
+                      "There are no bicycles."
+                    ],
+                    "why": "Many of the volunteers are away on holiday."
+                  },
+                  "ar": {
+                    "prompt": "لماذا تُغلق الورشة في أغسطس؟",
+                    "options": [
+                      "لأن المتطوعين في عطلة.",
+                      "لأن مركز الشباب يخضع للتجديد.",
+                      "لعدم وجود دراجات."
+                    ],
+                    "why": "يكون كثير من المتطوعين في عطلة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0205",
+                "prompt": "Wofür wird ein kleiner Beitrag erbeten?",
+                "options": [
+                  "Für neue Ersatzteile.",
+                  "Für die Werkstattmiete.",
+                  "Für Getränke."
+                ],
+                "answer": 0,
+                "why": "Nur für neue Ersatzteile wird um einen Beitrag gebeten.",
+                "evidence": "Für neue Ersatzteile bitten wir um einen kleinen Beitrag.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Pour quoi demande-t-on une petite participation ?",
+                    "options": [
+                      "Pour les pièces de rechange neuves.",
+                      "Pour le loyer de l’atelier.",
+                      "Pour les boissons."
+                    ],
+                    "why": "La participation concerne uniquement les pièces neuves."
+                  },
+                  "en": {
+                    "prompt": "What is a small contribution requested for?",
+                    "options": [
+                      "New spare parts.",
+                      "The workshop rent.",
+                      "Drinks."
+                    ],
+                    "why": "A contribution is requested only for new replacement parts."
+                  },
+                  "ar": {
+                    "prompt": "مقابل ماذا يُطلب مبلغ بسيط؟",
+                    "options": [
+                      "قطع الغيار الجديدة.",
+                      "إيجار الورشة.",
+                      "المشروبات."
+                    ],
+                    "why": "تُطلب المساهمة فقط لقطع الغيار الجديدة."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-01",
+              "source_skill": "hoeren",
+              "part": 2,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 3 · Informationen richtig oder falsch?",
+            "instruction": "Sie hören einen Radiobeitrag einmal. Lesen Sie die Aussagen 16–22 und entscheiden Sie: richtig oder falsch.",
+            "translations": {
+              "fr": {
+                "title": "Teil 3 · Informations : vrai ou faux ?",
+                "instruction": "Vous écoutez un reportage une fois. Lisez les affirmations 16–22 et décidez si elles sont vraies ou fausses."
+              },
+              "en": {
+                "title": "Part 3 · Information: true or false?",
+                "instruction": "You will hear a report once. Read statements 16–22 and decide whether each is true or false."
+              },
+              "ar": {
+                "title": "الجزء الثالث · معلومات: صحيح أم خطأ؟",
+                "instruction": "ستستمع إلى تقرير مرة واحدة. اقرأ العبارات 16–22 وحدد إن كانت صحيحة أم خاطئة."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Reporter",
+                  "voice": "de-female-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Reporter",
+                  "text": "Die Stadt Lindenau pflanzt seit zwei Jahren neue Bäume in Straßen und auf Schulhöfen. Bürgerinnen und Bürger konnten im Frühjahr Vorschläge einreichen. Besonders viele Stimmen erhielt die Straße am Bahnhof, wo es im Sommer kaum Schatten gibt. Dort wurden im Oktober zwölf junge Linden gepflanzt. Die Stadt wählte diese Bäume, weil sie mit wenig Wasser auskommen. Anwohner dürfen die Bäume im ersten Jahr gießen; die Gießkannen stellt der Bauhof bereit. Die Pflege übernimmt danach ein städtisches Team. Für die Pflanzung auf privaten Grundstücken gibt es keine Zuschüsse. Schulen können sich dagegen für ein kostenloses Pflanzenpaket anmelden. Im nächsten Jahr sollen auch Sitzbänke unter den neuen Bäumen aufgestellt werden. Ein Teil der Kosten wird durch eine Spende des örtlichen Energieversorgers bezahlt."
+                }
+              ],
+              "gemini_generation_instruction": "Read the exact German radio report in one clear natural German voice, around 130 words/minute. Preserve dates, quantities and negatives; no extra wording, music or effects. B1 articulation. Human review before authenticated Cloudinary FREE upload."
+            },
+            "audio_transcript": "Die Stadt Lindenau pflanzt seit zwei Jahren neue Bäume in Straßen und auf Schulhöfen. Bürgerinnen und Bürger konnten im Frühjahr Vorschläge einreichen. Besonders viele Stimmen erhielt die Straße am Bahnhof, wo es im Sommer kaum Schatten gibt. Dort wurden im Oktober zwölf junge Linden gepflanzt. Die Stadt wählte diese Bäume, weil sie mit wenig Wasser auskommen. Anwohner dürfen die Bäume im ersten Jahr gießen; die Gießkannen stellt der Bauhof bereit. Die Pflege übernimmt danach ein städtisches Team. Für die Pflanzung auf privaten Grundstücken gibt es keine Zuschüsse. Schulen können sich dagegen für ein kostenloses Pflanzenpaket anmelden. Im nächsten Jahr sollen auch Sitzbänke unter den neuen Bäumen aufgestellt werden. Ein Teil der Kosten wird durch eine Spende des örtlichen Energieversorgers bezahlt.",
+            "audio_translations": {
+              "fr": "Depuis deux ans, la ville de Lindenau plante de nouveaux arbres dans les rues et les cours d’école. Au printemps, les habitants ont pu proposer des endroits. La rue de la gare a reçu le plus de voix, car il y a très peu d’ombre en été. En octobre, douze jeunes tilleuls y ont été plantés. La ville les a choisis parce qu’ils demandent peu d’eau. Les riverains peuvent les arroser pendant la première année ; le service municipal fournit les arrosoirs. Ensuite, une équipe de la ville s’en occupe. Il n’y a pas de subvention pour planter des arbres sur des terrains privés. En revanche, les écoles peuvent demander gratuitement un lot de plants. L’année prochaine, des bancs doivent être installés sous les arbres. Un don du fournisseur local d’énergie paie une partie des frais.",
+              "en": "For two years, the city of Lindenau has been planting new trees along streets and in schoolyards. Residents could submit suggestions in spring. The street by the station received the most votes because there is little shade there in summer. Twelve young lime trees were planted there in October. The city chose them because they need little water. Residents may water them during the first year; the municipal depot provides watering cans. Afterwards a city team takes care of them. There are no grants for planting on private property. Schools, however, can apply for a free package of plants. Benches are also to be installed under the new trees next year. A donation from the local energy provider pays part of the costs.",
+              "ar": "تزرع مدينة ليندناو أشجارًا جديدة في الشوارع وساحات المدارس منذ عامين. وتمكن السكان من تقديم اقتراحات في الربيع. وحصل الشارع القريب من المحطة على أكبر عدد من الأصوات لقلة الظل فيه صيفًا. زُرعت هناك اثنتا عشرة شجرة زيزفون صغيرة في أكتوبر. اختارتها المدينة لأنها تستهلك القليل من الماء. ويستطيع السكان ري الأشجار في العام الأول، وتوفر مستودعات البلدية أوعية الري. وبعد ذلك يتولى فريق من المدينة العناية بها. لا توجد إعانات للزراعة في الأراضي الخاصة. أما المدارس فيمكنها طلب مجموعة شتلات مجانية. ومن المقرر وضع مقاعد تحت الأشجار الجديدة في العام المقبل. ويغطي تبرع من شركة الطاقة المحلية جزءًا من التكاليف."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m01h0301",
+                "prompt": "Die Stadt pflanzt seit zwei Jahren neue Bäume.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Das Programm läuft seit zwei Jahren.",
+                "evidence": "pflanzt seit zwei Jahren neue Bäume",
+                "translations": {
+                  "fr": {
+                    "prompt": "La ville plante de nouveaux arbres depuis deux ans.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Le programme existe depuis deux ans."
+                  },
+                  "en": {
+                    "prompt": "The city has been planting new trees for two years.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The city has been planting new trees for two years."
+                  },
+                  "ar": {
+                    "prompt": "تزرع المدينة أشجارًا جديدة منذ عامين.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يستمر البرنامج منذ عامين."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0302",
+                "prompt": "Die Bürger konnten im Herbst Vorschläge machen.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Vorschläge wurden im Frühjahr eingereicht.",
+                "evidence": "im Frühjahr Vorschläge einreichen",
+                "translations": {
+                  "fr": {
+                    "prompt": "Les habitants pouvaient faire des propositions en automne.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Les propositions ont été déposées au printemps."
+                  },
+                  "en": {
+                    "prompt": "Residents could make suggestions in autumn.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Residents submitted their suggestions in spring, not autumn."
+                  },
+                  "ar": {
+                    "prompt": "تمكن السكان من تقديم اقتراحات في الخريف.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "قُدمت الاقتراحات في الربيع."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0303",
+                "prompt": "An der Bahnhofstraße wurden zwölf Linden gepflanzt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Dort stehen zwölf junge tilleuls.",
+                "evidence": "Dort wurden im Oktober zwölf junge Linden gepflanzt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Douze tilleuls ont été plantés près de la gare.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Douze jeunes tilleuls y ont été plantés en octobre."
+                  },
+                  "en": {
+                    "prompt": "Twelve lime trees were planted on Bahnhof Street.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The trees were selected for streets with little shade."
+                  },
+                  "ar": {
+                    "prompt": "زُرعت اثنتا عشرة شجرة زيزفون في شارع المحطة.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "زُرعت هناك اثنتا عشرة شجرة زيزفون صغيرة في أكتوبر."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0304",
+                "prompt": "Die neuen Bäume brauchen besonders viel Wasser.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Die Stadt wählte Arten mit geringem Wasserbedarf.",
+                "evidence": "weil sie mit wenig Wasser auskommen",
+                "translations": {
+                  "fr": {
+                    "prompt": "Les nouveaux arbres ont particulièrement besoin d’eau.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La ville a choisi des arbres qui demandent peu d’eau."
+                  },
+                  "en": {
+                    "prompt": "The new trees need a lot of water.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Residents can water the young trees during dry periods."
+                  },
+                  "ar": {
+                    "prompt": "تحتاج الأشجار الجديدة إلى الكثير من الماء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "اختارت المدينة أشجارًا تكتفي بكمية قليلة من الماء."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0305",
+                "prompt": "Die Gießkannen werden von der Stadt bereitgestellt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Der Bauhof stellt sie zur Verfügung.",
+                "evidence": "die Gießkannen stellt der Bauhof bereit",
+                "translations": {
+                  "fr": {
+                    "prompt": "La ville fournit les arrosoirs.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Le service municipal les met à disposition."
+                  },
+                  "en": {
+                    "prompt": "The city provides the watering cans.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The city provides water containers and instructions."
+                  },
+                  "ar": {
+                    "prompt": "توفر المدينة أوعية الري.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يوفرها مستودع البلدية."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0306",
+                "prompt": "Für Bäume auf privaten Grundstücken gibt es finanzielle Unterstützung.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Private Grundstücke sind von Zuschüssen ausgeschlossen.",
+                "evidence": "Für die Pflanzung auf privaten Grundstücken gibt es keine Zuschüsse.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Il existe une aide financière pour les arbres sur les terrains privés.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Aucune subvention n’est prévue pour les terrains privés."
+                  },
+                  "en": {
+                    "prompt": "There is financial support for trees on private property.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The next information meeting is in the community centre."
+                  },
+                  "ar": {
+                    "prompt": "تتوفر مساعدة مالية للأشجار في الأراضي الخاصة.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "لا توجد إعانات للأراضي الخاصة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0307",
+                "prompt": "Ein Energieversorger beteiligt sich an den Kosten.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Eine Spende des Energieversorgers finanziert einen Teil.",
+                "evidence": "Ein Teil der Kosten wird durch eine Spende des örtlichen Energieversorgers bezahlt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Un fournisseur d’énergie participe aux coûts.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Un don du fournisseur finance une partie des frais."
+                  },
+                  "en": {
+                    "prompt": "An energy provider is contributing to the costs.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The city will review the project again next year."
+                  },
+                  "ar": {
+                    "prompt": "تساهم شركة للطاقة في التكاليف.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يغطي تبرع من الشركة المحلية جزءًا من التكاليف."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-01",
+              "source_skill": "hoeren",
+              "part": 3,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 4 · Einer Diskussion folgen",
+            "instruction": "Sie hören eine Diskussion zweimal. Ordnen Sie die Aussagen 23–30 der sprechenden Person zu: A Moderator, B Frau Bach oder C Herr König.",
+            "translations": {
+              "fr": {
+                "title": "Teil 4 · Suivre une discussion",
+                "instruction": "Vous écoutez une discussion deux fois. Associez les affirmations 23–30 à la personne : A présentateur, B Mme Bach ou C M. König."
+              },
+              "en": {
+                "title": "Part 4 · Following a discussion",
+                "instruction": "You will hear a discussion twice. Match statements 23–30 to the speaker: A host, B Ms Bach or C Mr König."
+              },
+              "ar": {
+                "title": "الجزء الرابع · متابعة نقاش",
+                "instruction": "ستستمع إلى نقاش مرتين. اربط العبارات 23–30 بالمتحدث: أ المذيع، ب السيدة باخ، أو ج السيد كونيغ."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Moderator",
+                  "voice": "de-male-clear"
+                },
+                {
+                  "speaker": "Frau Bach",
+                  "voice": "de-female-warm"
+                },
+                {
+                  "speaker": "Herr König",
+                  "voice": "de-male-warm"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Moderator",
+                  "text": "Heute sprechen wir über das Mittagessen in Schulen. Soll es für alle Schülerinnen und Schüler kostenlos sein? Frau Bach, was meinen Sie?"
+                },
+                {
+                  "speaker": "Frau Bach",
+                  "text": "Ich finde, jedes Kind sollte eine warme Mahlzeit bekommen können. Manche Eltern müssen sehr genau rechnen. Ein kostenloses Essen könnte den Schulalltag für alle einfacher machen."
+                },
+                {
+                  "speaker": "Herr König",
+                  "text": "Das wäre schön, aber die Kosten sind hoch. Vielleicht sollten Familien mit wenig Einkommen weniger bezahlen, statt alle Mahlzeiten kostenlos anzubieten."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Frau Bach, wie ist das an der Schule Ihrer Tochter?"
+                },
+                {
+                  "speaker": "Frau Bach",
+                  "text": "Das Essen kostet dort fünf Euro. Meine Tochter isst meistens in der Schule, weil ich lange arbeite. Sie wünscht sich mehr vegetarische Gerichte."
+                },
+                {
+                  "speaker": "Herr König",
+                  "text": "Bei uns kostet das Essen vier Euro. Es gibt jeden Tag ein vegetarisches Gericht. Ich glaube aber, dass die Qualität wichtiger ist als der Preis allein."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Wie könnte die Schule die Qualität verbessern?"
+                },
+                {
+                  "speaker": "Frau Bach",
+                  "text": "Die Schülerinnen und Schüler sollten regelmäßig sagen dürfen, was ihnen schmeckt. An der Schule meiner Tochter gibt es einmal im Monat eine kleine Umfrage."
+                },
+                {
+                  "speaker": "Herr König",
+                  "text": "Gute Idee. Außerdem könnte man saisonale Produkte aus der Region kaufen. Das muss nicht unbedingt teurer sein."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Vielen Dank für Ihre Vorschläge."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: render exact turns with three clearly distinct natural German voices: neutral male host, warm female speaker, calm male speaker. Preserve wording, names and order; B1 pace near 130 words/minute, natural pauses. No music or additional content. Play twice in exam; audition before authenticated Cloudinary FREE upload."
+            },
+            "audio_transcript": "Heute sprechen wir über das Mittagessen in Schulen. Soll es für alle Schülerinnen und Schüler kostenlos sein? Frau Bach, was meinen Sie?\nIch finde, jedes Kind sollte eine warme Mahlzeit bekommen können. Manche Eltern müssen sehr genau rechnen. Ein kostenloses Essen könnte den Schulalltag für alle einfacher machen.\nDas wäre schön, aber die Kosten sind hoch. Vielleicht sollten Familien mit wenig Einkommen weniger bezahlen, statt alle Mahlzeiten kostenlos anzubieten.\nFrau Bach, wie ist das an der Schule Ihrer Tochter?\nDas Essen kostet dort fünf Euro. Meine Tochter isst meistens in der Schule, weil ich lange arbeite. Sie wünscht sich mehr vegetarische Gerichte.\nBei uns kostet das Essen vier Euro. Es gibt jeden Tag ein vegetarisches Gericht. Ich glaube aber, dass die Qualität wichtiger ist als der Preis allein.\nWie könnte die Schule die Qualität verbessern?\nDie Schülerinnen und Schüler sollten regelmäßig sagen dürfen, was ihnen schmeckt. An der Schule meiner Tochter gibt es einmal im Monat eine kleine Umfrage.\nGute Idee. Außerdem könnte man saisonale Produkte aus der Region kaufen. Das muss nicht unbedingt teurer sein.\nVielen Dank für Ihre Vorschläge.",
+            "audio_translations": {
+              "fr": "Aujourd’hui, nous parlons des repas de midi à l’école. Devraient-ils être gratuits pour tous les élèves ? Madame Bach, qu’en pensez-vous ?\nJe pense que chaque enfant devrait pouvoir manger un repas chaud. Certaines familles doivent compter chaque euro. Un repas gratuit pourrait simplifier la journée scolaire pour tout le monde.\nCe serait bien, mais cela coûte cher. Les familles aux revenus modestes pourraient peut-être payer moins au lieu de rendre tous les repas gratuits.\nMadame Bach, comment cela se passe-t-il à l’école de votre fille ?\nLe repas y coûte cinq euros. Ma fille mange généralement à l’école parce que je travaille tard. Elle aimerait davantage de plats végétariens.\nChez nous, le repas coûte quatre euros. Il y a un plat végétarien chaque jour. Mais je pense que la qualité est plus importante que le prix seul.\nComment l’école pourrait-elle améliorer la qualité ?\nLes élèves devraient pouvoir dire régulièrement ce qu’ils aiment. À l’école de ma fille, il y a un petit sondage une fois par mois.\nBonne idée. On pourrait aussi acheter des produits de saison de la région. Ce n’est pas forcément plus cher.",
+              "en": "Today we are discussing school lunches. Should they be free for all pupils? Ms Bach, what do you think?\nI think every child should be able to have a warm meal. Some parents have to count every euro. A free meal could make the school day easier for everyone.\nThat would be nice, but the costs are high. Perhaps families with lower incomes should pay less instead of making every meal free.\nMs Bach, what is it like at your daughter’s school?\nLunch costs five euros there. My daughter usually eats at school because I work late. She would like more vegetarian dishes.\nAt our school lunch costs four euros. There is a vegetarian dish every day. But I think quality is more important than price alone.\nHow could the school improve quality?\nPupils should be able to say regularly what they like. My daughter’s school has a small survey once a month.\nThat is a good idea. They could also buy seasonal products from the region. That does not necessarily have to cost more.",
+              "ar": "نتحدث اليوم عن وجبات الغداء في المدارس. هل ينبغي أن تكون مجانية لجميع الطلاب؟ السيدة باخ، ما رأيك؟\nأرى أن كل طفل ينبغي أن يتمكن من تناول وجبة ساخنة. تضطر بعض الأسر إلى حساب كل يورو. وقد تسهّل الوجبة المجانية اليوم الدراسي للجميع.\nسيكون ذلك جيدًا، لكن التكاليف مرتفعة. ربما ينبغي أن تدفع الأسر ذات الدخل المحدود أقل بدل جعل جميع الوجبات مجانية.\nالسيدة باخ، كيف هو الوضع في مدرسة ابنتك؟\nتكلف الوجبة هناك خمسة يورو. تتناول ابنتي الطعام في المدرسة غالبًا لأنني أعمل حتى وقت متأخر. وهي ترغب في مزيد من الأطباق النباتية.\nفي مدرستنا تكلف الوجبة أربعة يورو. يوجد طبق نباتي كل يوم. لكنني أعتقد أن الجودة أهم من السعر وحده.\nكيف يمكن للمدرسة تحسين الجودة؟\nينبغي أن يستطيع الطلاب إبداء رأيهم بانتظام. ففي مدرسة ابنتي استبيان صغير مرة كل شهر.\nفكرة جيدة. ويمكنهم أيضًا شراء منتجات موسمية من المنطقة، وهذا لا يعني بالضرورة تكلفة أعلى."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m01h0401",
+                "prompt": "Diese Person meint, jedes Kind sollte eine warme Mahlzeit bekommen.",
+                "options": [
+                  "Moderator",
+                  "Frau Bach",
+                  "Herr König"
+                ],
+                "answer": 1,
+                "why": "Frau Bach findet, jedes Kind sollte essen können.",
+                "evidence": "jedes Kind sollte eine warme Mahlzeit bekommen können",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne pense que chaque enfant devrait recevoir un repas chaud.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Bach",
+                      "M. König"
+                    ],
+                    "why": "C’est l’avis de Mme Bach."
+                  },
+                  "en": {
+                    "prompt": "This person thinks every child should receive a warm meal.",
+                    "options": [
+                      "Host",
+                      "Ms Bach",
+                      "Mr König"
+                    ],
+                    "why": "Ms Bach believes every child should be able to get a hot meal."
+                  },
+                  "ar": {
+                    "prompt": "يرى هذا الشخص أن كل طفل ينبغي أن يحصل على وجبة ساخنة.",
+                    "options": [
+                      "المذيع",
+                      "السيدة باخ",
+                      "السيد كونيغ"
+                    ],
+                    "why": "هذا رأي السيدة باخ."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0402",
+                "prompt": "Diese Person hält die Kosten für ein wichtiges Problem.",
+                "options": [
+                  "Moderator",
+                  "Frau Bach",
+                  "Herr König"
+                ],
+                "answer": 2,
+                "why": "Herr König weist auf die hohen Kosten hin.",
+                "evidence": "aber die Kosten sind hoch",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne considère le coût comme un problème important.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Bach",
+                      "M. König"
+                    ],
+                    "why": "M. König souligne le coût élevé."
+                  },
+                  "en": {
+                    "prompt": "This person sees cost as an important problem.",
+                    "options": [
+                      "Host",
+                      "Ms Bach",
+                      "Mr König"
+                    ],
+                    "why": "Mr König points out that the meals are expensive."
+                  },
+                  "ar": {
+                    "prompt": "يعد هذا الشخص التكلفة مشكلة مهمة.",
+                    "options": [
+                      "المذيع",
+                      "السيدة باخ",
+                      "السيد كونيغ"
+                    ],
+                    "why": "يشير السيد كونيغ إلى ارتفاع التكاليف."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0403",
+                "prompt": "Diese Person schlägt vor, dass einkommensarme Familien weniger zahlen.",
+                "options": [
+                  "Moderator",
+                  "Frau Bach",
+                  "Herr König"
+                ],
+                "answer": 2,
+                "why": "Er schlägt einen günstigeren Preis für bestimmte Familien vor.",
+                "evidence": "Familien mit wenig Einkommen weniger bezahlen",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne propose que les familles modestes paient moins.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Bach",
+                      "M. König"
+                    ],
+                    "why": "Il propose un tarif réduit pour ces familles."
+                  },
+                  "en": {
+                    "prompt": "This person suggests lower prices for low-income families.",
+                    "options": [
+                      "Host",
+                      "Ms Bach",
+                      "Mr König"
+                    ],
+                    "why": "He suggests a lower price for certain families."
+                  },
+                  "ar": {
+                    "prompt": "يقترح هذا الشخص أن تدفع الأسر ذات الدخل المحدود أقل.",
+                    "options": [
+                      "المذيع",
+                      "السيدة باخ",
+                      "السيد كونيغ"
+                    ],
+                    "why": "يقترح سعرًا مخفضًا لبعض الأسر."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0404",
+                "prompt": "Diese Person berichtet, dass das Schulessen fünf Euro kostet.",
+                "options": [
+                  "Moderator",
+                  "Frau Bach",
+                  "Herr König"
+                ],
+                "answer": 1,
+                "why": "Frau Bach nennt den Preis an der Schule ihrer Tochter.",
+                "evidence": "Das Essen kostet dort fünf Euro.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne indique que le repas scolaire coûte cinq euros.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Bach",
+                      "M. König"
+                    ],
+                    "why": "Mme Bach cite le prix pratiqué dans l’école de sa fille."
+                  },
+                  "en": {
+                    "prompt": "This person says the school meal costs five euros.",
+                    "options": [
+                      "Host",
+                      "Ms Bach",
+                      "Mr König"
+                    ],
+                    "why": "Ms Bach mentions the price at her daughter’s school."
+                  },
+                  "ar": {
+                    "prompt": "يذكر هذا الشخص أن وجبة المدرسة تكلف خمسة يورو.",
+                    "options": [
+                      "المذيع",
+                      "السيدة باخ",
+                      "السيد كونيغ"
+                    ],
+                    "why": "تذكر السيدة باخ السعر في مدرسة ابنتها."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0405",
+                "prompt": "Diese Person sagt, die Qualität sei wichtiger als nur der Preis.",
+                "options": [
+                  "Moderator",
+                  "Frau Bach",
+                  "Herr König"
+                ],
+                "answer": 2,
+                "why": "Herr König betont die Bedeutung der Qualität.",
+                "evidence": "dass die Qualität wichtiger ist als der Preis allein",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne affirme que la qualité compte davantage que le prix seul.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Bach",
+                      "M. König"
+                    ],
+                    "why": "M. König insiste sur la qualité."
+                  },
+                  "en": {
+                    "prompt": "This person says quality matters more than price alone.",
+                    "options": [
+                      "Host",
+                      "Ms Bach",
+                      "Mr König"
+                    ],
+                    "why": "Mr König stresses the importance of meal quality."
+                  },
+                  "ar": {
+                    "prompt": "يقول هذا الشخص إن الجودة أهم من السعر وحده.",
+                    "options": [
+                      "المذيع",
+                      "السيدة باخ",
+                      "السيد كونيغ"
+                    ],
+                    "why": "يشدد السيد كونيغ على أهمية الجودة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0406",
+                "prompt": "Diese Person möchte, dass die Kinder ihr Essen regelmäßig bewerten.",
+                "options": [
+                  "Moderator",
+                  "Frau Bach",
+                  "Herr König"
+                ],
+                "answer": 1,
+                "why": "Frau Bach schlägt eine regelmäßige Rückmeldung der Schüler vor.",
+                "evidence": "Die Schülerinnen und Schüler sollten regelmäßig sagen dürfen, was ihnen schmeckt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne souhaite que les élèves évaluent régulièrement les repas.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Bach",
+                      "M. König"
+                    ],
+                    "why": "Mme Bach propose de recueillir régulièrement leur avis."
+                  },
+                  "en": {
+                    "prompt": "This person wants pupils to regularly give feedback on meals.",
+                    "options": [
+                      "Host",
+                      "Ms Bach",
+                      "Mr König"
+                    ],
+                    "why": "Ms Bach suggests regularly asking the pupils for feedback."
+                  },
+                  "ar": {
+                    "prompt": "يريد هذا الشخص أن يقيّم الطلاب الطعام بانتظام.",
+                    "options": [
+                      "المذيع",
+                      "السيدة باخ",
+                      "السيد كونيغ"
+                    ],
+                    "why": "تقترح السيدة باخ جمع آراء الطلاب باستمرار."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0407",
+                "prompt": "Diese Person wünscht sich mehr vegetarische Gerichte.",
+                "options": [
+                  "Moderator",
+                  "Frau Bach",
+                  "Herr König"
+                ],
+                "answer": 1,
+                "why": "Frau Bach erzählt, dass ihre Tochter mehr vegetarische Gerichte möchte.",
+                "evidence": "Sie wünscht sich mehr vegetarische Gerichte.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne aimerait davantage de plats végétariens.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Bach",
+                      "M. König"
+                    ],
+                    "why": "La fille de Mme Bach en souhaite davantage."
+                  },
+                  "en": {
+                    "prompt": "This person would like more vegetarian dishes.",
+                    "options": [
+                      "Host",
+                      "Ms Bach",
+                      "Mr König"
+                    ],
+                    "why": "Ms Bach says her daughter would like more vegetarian dishes."
+                  },
+                  "ar": {
+                    "prompt": "يرغب هذا الشخص في مزيد من الأطباق النباتية.",
+                    "options": [
+                      "المذيع",
+                      "السيدة باخ",
+                      "السيد كونيغ"
+                    ],
+                    "why": "تقول السيدة باخ إن ابنتها تريد خيارات نباتية أكثر."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m01h0408",
+                "prompt": "Diese Person schlägt regionale Produkte vor.",
+                "options": [
+                  "Moderator",
+                  "Frau Bach",
+                  "Herr König"
+                ],
+                "answer": 2,
+                "why": "Herr König empfiehlt saisonale Produkte aus der Region.",
+                "evidence": "saisonale Produkte aus der Region kaufen",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne propose des produits régionaux.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Bach",
+                      "M. König"
+                    ],
+                    "why": "M. König recommande des produits saisonniers locaux."
+                  },
+                  "en": {
+                    "prompt": "This person suggests using regional products.",
+                    "options": [
+                      "Host",
+                      "Ms Bach",
+                      "Mr König"
+                    ],
+                    "why": "Mr König recommends seasonal food from the local area."
+                  },
+                  "ar": {
+                    "prompt": "يقترح هذا الشخص استخدام منتجات محلية.",
+                    "options": [
+                      "المذيع",
+                      "السيدة باخ",
+                      "السيد كونيغ"
+                    ],
+                    "why": "يوصي السيد كونيغ بمنتجات موسمية من المنطقة."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-01",
+              "source_skill": "hoeren",
+              "part": 4,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "oesd-b1-m01-schreiben",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD B1 · Schreiben · Modelltest 01",
+        "minutes": 60,
+        "pass": 60,
+        "skill": "schreiben",
+        "catalog_number": 1,
+        "exam_group_id": "oesd-b1-modelltest-01",
+        "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+        "preparation_minutes": 0,
+        "parts": [
+          {
+            "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+            "instruction": "Ihre Freundin Nora lädt Sie zu einem Wochenendausflug an einen See ein. Sie können nicht mitfahren. Schreiben Sie ihr eine E-Mail: bedanken Sie sich, erklären Sie Ihre Absage, schlagen Sie ein anderes Treffen vor und fragen Sie, was sie für den Ausflug geplant hat. Schreiben Sie etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "Votre amie Nora vous invite à une excursion au bord d’un lac le week-end. Vous ne pouvez pas venir. Écrivez-lui : remerciez-la, expliquez votre refus, proposez une autre rencontre et demandez ce qu’elle a prévu. Environ 80 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "Your friend Nora invites you on a weekend trip to a lake. You cannot go. Write an email: thank her, explain why you cannot come, suggest another meeting and ask what she has planned. About 80 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "تدعوك صديقتك نورا إلى نزهة نهاية الأسبوع قرب بحيرة، لكنك لا تستطيع الذهاب. اكتب رسالة: اشكرها، واشرح اعتذارك، واقترح لقاءً آخر، واسأل عما خططت له. نحو 80 كلمة."
+              }
+            },
+            "recommended_minutes": 20,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-01-schreiben-01",
+                "prompt": "Ihre Freundin Nora lädt Sie zu einem Wochenendausflug an einen See ein. Sie können nicht mitfahren. Schreiben Sie ihr eine E-Mail: bedanken Sie sich, erklären Sie Ihre Absage, schlagen Sie ein anderes Treffen vor und fragen Sie, was sie für den Ausflug geplant hat. Schreiben Sie etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: alle Leitpunkte und passendes Format",
+                  "Kohärenz: klare Struktur und passende Verknüpfungen",
+                  "Wortschatz/Register: themengerecht und adressatenorientiert",
+                  "Grammatik/Rechtschreibung: verständlich und dem Niveau B1 angemessen"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 90,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Votre amie Nora vous invite à une excursion au bord d’un lac le week-end. Vous ne pouvez pas venir. Écrivez-lui : remerciez-la, expliquez votre refus, proposez une autre rencontre et demandez ce qu’elle a prévu. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your friend Nora invites you on a weekend trip to a lake. You cannot go. Write an email: thank her, explain why you cannot come, suggest another meeting and ask what she has planned. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "تدعوك صديقتك نورا إلى نزهة نهاية الأسبوع قرب بحيرة، لكنك لا تستطيع الذهاب. اكتب رسالة: اشكرها، واشرح اعتذارك، واقترح لقاءً آخر، واسأل عما خططت له. نحو 80 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+            "instruction": "In einem Internetforum wird gefragt: „Soll man im Urlaub lieber aktiv sein oder sich ausruhen?“ Schreiben Sie Ihre Meinung. Nennen Sie einen Grund, berichten Sie von einer eigenen Erfahrung und erwähnen Sie auch die andere Möglichkeit. Schreiben Sie etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "Dans un forum, on demande : « En vacances, vaut-il mieux être actif ou se reposer ? » Donnez votre avis, une raison, une expérience personnelle et mentionnez aussi l’autre possibilité. Environ 80 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "An online forum asks: “On holiday, is it better to be active or to relax?” Give your opinion, one reason, a personal experience and mention the other option. About 80 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "يسأل منتدى على الإنترنت: «هل الأفضل أن يكون المرء نشيطًا في العطلة أم أن يستريح؟» اكتب رأيك وسببًا وتجربة شخصية، واذكر الخيار الآخر أيضًا. نحو 80 كلمة."
+              }
+            },
+            "recommended_minutes": 25,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-01-schreiben-02",
+                "prompt": "In einem Internetforum wird gefragt: „Soll man im Urlaub lieber aktiv sein oder sich ausruhen?“ Schreiben Sie Ihre Meinung. Nennen Sie einen Grund, berichten Sie von einer eigenen Erfahrung und erwähnen Sie auch die andere Möglichkeit. Schreiben Sie etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: alle Leitpunkte und passendes Format",
+                  "Kohärenz: klare Struktur und passende Verknüpfungen",
+                  "Wortschatz/Register: themengerecht und adressatenorientiert",
+                  "Grammatik/Rechtschreibung: verständlich und dem Niveau B1 angemessen"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 90,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Dans un forum, on demande : « En vacances, vaut-il mieux être actif ou se reposer ? » Donnez votre avis, une raison, une expérience personnelle et mentionnez aussi l’autre possibilité. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "An online forum asks: “On holiday, is it better to be active or to relax?” Give your opinion, one reason, a personal experience and mention the other option. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "يسأل منتدى على الإنترنت: «هل الأفضل أن يكون المرء نشيطًا في العطلة أم أن يستريح؟» اكتب رأيك وسببًا وتجربة شخصية، واذكر الخيار الآخر أيضًا. نحو 80 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+            "instruction": "Sie können morgen nicht zum vereinbarten Beratungsgespräch bei Ihrer Sprachschule kommen. Schreiben Sie eine kurze Nachricht an das Sekretariat: entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen neuen Termin. Schreiben Sie etwa 40 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "Vous ne pouvez pas vous rendre demain à votre rendez-vous de conseil à l’école de langues. Écrivez au secrétariat : excusez-vous, indiquez la raison et demandez un nouveau rendez-vous. Environ 40 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "You cannot attend your scheduled advice appointment at your language school tomorrow. Write a short message to the office: apologize, give the reason and ask for a new appointment. About 40 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "لا تستطيع حضور موعد الاستشارة المتفق عليه غدًا في مدرسة اللغات. اكتب رسالة قصيرة إلى السكرتارية: اعتذر، واذكر السبب، واطلب موعدًا جديدًا. نحو 40 كلمة."
+              }
+            },
+            "recommended_minutes": 15,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-01-schreiben-03",
+                "prompt": "Sie können morgen nicht zum vereinbarten Beratungsgespräch bei Ihrer Sprachschule kommen. Schreiben Sie eine kurze Nachricht an das Sekretariat: entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen neuen Termin. Schreiben Sie etwa 40 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: alle Leitpunkte und passendes Format",
+                  "Kohärenz: klare Struktur und passende Verknüpfungen",
+                  "Wortschatz/Register: themengerecht und adressatenorientiert",
+                  "Grammatik/Rechtschreibung: verständlich und dem Niveau B1 angemessen"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 50,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous ne pouvez pas vous rendre demain à votre rendez-vous de conseil à l’école de langues. Écrivez au secrétariat : excusez-vous, indiquez la raison et demandez un nouveau rendez-vous. Environ 40 mots."
+                  },
+                  "en": {
+                    "prompt": "You cannot attend your scheduled advice appointment at your language school tomorrow. Write a short message to the office: apologize, give the reason and ask for a new appointment. About 40 words."
+                  },
+                  "ar": {
+                    "prompt": "لا تستطيع حضور موعد الاستشارة المتفق عليه غدًا في مدرسة اللغات. اكتب رسالة قصيرة إلى السكرتارية: اعتذر، واذكر السبب، واطلب موعدًا جديدًا. نحو 40 كلمة."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "original-content-ready"
+      }
+    },
+    {
+      "model": "oesd-b1-m01-sprechen",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD B1 · Sprechen · Modelltest 01",
+        "minutes": 15,
+        "pass": 60,
+        "skill": "sprechen",
+        "catalog_number": 1,
+        "exam_group_id": "oesd-b1-modelltest-01",
+        "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+        "preparation_minutes": 15,
+        "parts": [
+          {
+            "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+            "instruction": "Sie und Ihre Gesprächspartnerin oder Ihr Gesprächspartner möchten für Ihre Sprachgruppe einen gemeinsamen Kochabend organisieren. Besprechen Sie Speisen, Einkauf, Aufgaben, Ort und Kosten. Entscheiden Sie gemeinsam, was Sie vorbereiten.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "Vous souhaitez organiser avec votre partenaire une soirée cuisine pour votre groupe de langue. Discutez des plats, des achats, des tâches, du lieu et des coûts. Décidez ensemble de l’organisation."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "You and your partner want to organize a cooking evening for your language group. Discuss food, shopping, tasks, venue and costs. Decide together what to prepare."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "تريد مع شريكك تنظيم أمسية طبخ لمجموعة اللغة. ناقشا الأطباق والتسوق والمهام والمكان والتكاليف، واتخذا قرارًا بشأن التحضير."
+              }
+            },
+            "recommended_minutes": 4,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-01-sprechen-01",
+                "prompt": "Sie und Ihre Gesprächspartnerin oder Ihr Gesprächspartner möchten für Ihre Sprachgruppe einen gemeinsamen Kochabend organisieren. Besprechen Sie Speisen, Einkauf, Aufgaben, Ort und Kosten. Entscheiden Sie gemeinsam, was Sie vorbereiten.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: alle Leitpunkte und passende Beispiele",
+                  "Interaktion/Struktur: klar, zusammenhängend und adressatengerecht",
+                  "Wortschatz/Grammatik: verständlich und dem Niveau B1 angemessen",
+                  "Aussprache/Flüssigkeit: gut verständlich"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous souhaitez organiser avec votre partenaire une soirée cuisine pour votre groupe de langue. Discutez des plats, des achats, des tâches, du lieu et des coûts. Décidez ensemble de l’organisation."
+                  },
+                  "en": {
+                    "prompt": "You and your partner want to organize a cooking evening for your language group. Discuss food, shopping, tasks, venue and costs. Decide together what to prepare."
+                  },
+                  "ar": {
+                    "prompt": "تريد مع شريكك تنظيم أمسية طبخ لمجموعة اللغة. ناقشا الأطباق والتسوق والمهام والمكان والتكاليف، واتخذا قرارًا بشأن التحضير."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+            "instruction": "Sprechen Sie etwa drei Minuten über das Thema „Mit dem Fahrrad unterwegs“. Berichten Sie von einer Erfahrung, nennen Sie Vorteile und Schwierigkeiten und sagen Sie, wann Sie selbst gern Fahrrad fahren.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "Parlez environ trois minutes du thème « Se déplacer à vélo ». Racontez une expérience, donnez des avantages et des difficultés, puis dites quand vous aimez faire du vélo."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "Speak for about three minutes on “Getting around by bicycle”. Describe an experience, mention benefits and difficulties, and say when you enjoy cycling."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "تحدث نحو ثلاث دقائق عن «التنقل بالدراجة». اذكر تجربة ومزايا وصعوبات، وقل متى تحب ركوب الدراجة."
+              }
+            },
+            "recommended_minutes": 3,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-01-sprechen-02",
+                "prompt": "Sprechen Sie etwa drei Minuten über das Thema „Mit dem Fahrrad unterwegs“. Berichten Sie von einer Erfahrung, nennen Sie Vorteile und Schwierigkeiten und sagen Sie, wann Sie selbst gern Fahrrad fahren.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: alle Leitpunkte und passende Beispiele",
+                  "Interaktion/Struktur: klar, zusammenhängend und adressatengerecht",
+                  "Wortschatz/Grammatik: verständlich und dem Niveau B1 angemessen",
+                  "Aussprache/Flüssigkeit: gut verständlich"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Parlez environ trois minutes du thème « Se déplacer à vélo ». Racontez une expérience, donnez des avantages et des difficultés, puis dites quand vous aimez faire du vélo."
+                  },
+                  "en": {
+                    "prompt": "Speak for about three minutes on “Getting around by bicycle”. Describe an experience, mention benefits and difficulties, and say when you enjoy cycling."
+                  },
+                  "ar": {
+                    "prompt": "تحدث نحو ثلاث دقائق عن «التنقل بالدراجة». اذكر تجربة ومزايا وصعوبات، وقل متى تحب ركوب الدراجة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+            "instruction": "Hören Sie den Kurzvortrag Ihrer Partnerin oder Ihres Partners. Reagieren Sie passend und stellen Sie eine Frage zum Thema Fahrradfahren.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "Écoutez l’exposé de votre partenaire. Réagissez de façon appropriée et posez une question sur le vélo."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "Listen to your partner’s short presentation. Respond appropriately and ask one question about cycling."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "استمع إلى عرض شريكك القصير. علّق بما يناسب واطرح سؤالًا عن ركوب الدراجة."
+              }
+            },
+            "recommended_minutes": 2,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-01-sprechen-03",
+                "prompt": "Hören Sie den Kurzvortrag Ihrer Partnerin oder Ihres Partners. Reagieren Sie passend und stellen Sie eine Frage zum Thema Fahrradfahren.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: alle Leitpunkte und passende Beispiele",
+                  "Interaktion/Struktur: klar, zusammenhängend und adressatengerecht",
+                  "Wortschatz/Grammatik: verständlich und dem Niveau B1 angemessen",
+                  "Aussprache/Flüssigkeit: gut verständlich"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Écoutez l’exposé de votre partenaire. Réagissez de façon appropriée et posez une question sur le vélo."
+                  },
+                  "en": {
+                    "prompt": "Listen to your partner’s short presentation. Respond appropriately and ask one question about cycling."
+                  },
+                  "ar": {
+                    "prompt": "استمع إلى عرض شريكك القصير. علّق بما يناسب واطرح سؤالًا عن ركوب الدراجة."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "original-content-ready"
+      }
+    }
+  ]
+}

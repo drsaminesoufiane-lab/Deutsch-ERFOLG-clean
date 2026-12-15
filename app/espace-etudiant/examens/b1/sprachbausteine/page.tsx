@@ -45,7 +45,7 @@ export default function SprachbausteineB1Page() {
         </Link>
 
         <Link
-          href="/espace-etudiant/examens/b1"
+          href="/espace-etudiant/examens/telc/b1/competences"
           className="sprach-back"
         >
           <ArrowLeft size={17} />
@@ -62,7 +62,7 @@ export default function SprachbausteineB1Page() {
             Examens
           </Link>
           <span>/</span>
-          <Link href="/espace-etudiant/examens/b1">
+          <Link href="/espace-etudiant/examens/telc/b1/competences">
             B1
           </Link>
           <span>/</span>

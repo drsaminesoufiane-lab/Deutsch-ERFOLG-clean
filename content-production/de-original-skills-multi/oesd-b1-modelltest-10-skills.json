@@ -1,0 +1,1989 @@
+{
+  "package_id": "oesd-b1-modelltest-10",
+  "provider": "oesd",
+  "level": "b1",
+  "catalog_number": 10,
+  "status": "complete-content-audio-pending",
+  "original": false,
+  "lesen_reference": "oesd-b1-lesen-10",
+  "editorial_note": "ÖSD ZB1 adulte. Les scripts Hören compatibles sont partagés par référence avec Goethe B1 sans duplication de fichier audio. Les tâches Schreiben/Sprechen sont originales; évaluations uniquement pédagogiques.",
+  "revisions": [
+    {
+      "model": "oesd-b1-m10-hoeren-shared",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD Zertifikat B1 · Hören · Modelltest 10 (Goethe-Audiopool geteilt)",
+        "minutes": 40,
+        "pass": 60,
+        "skill": "hoeren",
+        "catalog_number": 10,
+        "exam_group_id": "oesd-b1-modelltest-10",
+        "status": "complete-content-audio-pending",
+        "original": false,
+        "audio_status": "scripts-ready-audio-pending-shared-source",
+        "parts": [
+          {
+            "title": "Teil 1 · Kurze Informationen",
+            "instruction": "Sie hören fünf kurze Texte. Zu jedem Text lösen Sie zuerst eine Richtig/Falsch-Aufgabe und danach eine Aufgabe mit drei Antwortmöglichkeiten. Sie hören jeden Text zweimal.",
+            "translations": {
+              "fr": {
+                "title": "Teil 1 · Informations brèves",
+                "instruction": "Vous écoutez cinq messages brefs, chacun deux fois. Pour chacun, répondez vrai/faux puis choisissez une réponse parmi trois."
+              },
+              "en": {
+                "title": "Part 1 · Short announcements",
+                "instruction": "You hear five short messages, each twice. For each one, answer true/false, then choose one of three options."
+              },
+              "ar": {
+                "title": "الجزء الأول · معلومات قصيرة",
+                "instruction": "ستسمع خمس رسائل قصيرة، مرتين لكل واحدة. أجب أولًا صحيح أو خطأ، ثم اختر من ثلاثة خيارات."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, natürlich und klar, ca. 130 Wörter pro Minute.",
+              "speakers": [
+                {
+                  "speaker": "Ansage",
+                  "voice": "de-natural-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Ansage",
+                  "text": "Das Kindertheater spielt am Sonntag das Stück „Der kleine Drache“. Beginn ist um 15 Uhr. Kindertickets kosten vier Euro, Erwachsene zahlen acht Euro."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Die Stadtbibliothek bleibt am Donnerstagvormittag geschlossen. Bücher können Sie am Seiteneingang in den Rückgabekasten legen."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Der Schwimmkurs für Anfänger beginnt am Montag um 16 Uhr 30. Bitte melden Sie Ihr Kind spätestens bis Mittwoch online an."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "An der Fahrradstation wurde ein roter Rucksack gefunden. Sie können ihn bis 18 Uhr im Büro neben dem Eingang abholen."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Das Sprachcafé findet am Freitag um 19 Uhr statt. Die Teilnahme ist kostenlos, aber Sie müssen sich vorher anmelden."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: read exactly the German announcement turns, one consistent clear natural German voice, B1 pace about 130 wpm, preserve names/times/negations, short pauses, no additions/music/effects. Two exam plays; human audition before release."
+            },
+            "audio_transcript": "Das Kindertheater spielt am Sonntag das Stück „Der kleine Drache“. Beginn ist um 15 Uhr. Kindertickets kosten vier Euro, Erwachsene zahlen acht Euro.\nDie Stadtbibliothek bleibt am Donnerstagvormittag geschlossen. Bücher können Sie am Seiteneingang in den Rückgabekasten legen.\nDer Schwimmkurs für Anfänger beginnt am Montag um 16 Uhr 30. Bitte melden Sie Ihr Kind spätestens bis Mittwoch online an.\nAn der Fahrradstation wurde ein roter Rucksack gefunden. Sie können ihn bis 18 Uhr im Büro neben dem Eingang abholen.\nDas Sprachcafé findet am Freitag um 19 Uhr statt. Die Teilnahme ist kostenlos, aber Sie müssen sich vorher anmelden.",
+            "audio_translations": {
+              "fr": "Le théâtre pour enfants joue dimanche la pièce Le petit dragon. Le spectacle commence à 15 heures. Les billets enfant coûtent quatre euros et les adultes paient huit euros.\\nLa bibliothèque municipale sera fermée jeudi matin. Vous pouvez déposer les livres dans la boîte de retour près de l’entrée latérale.\\nLe cours de natation pour débutants commence lundi à 16 h 30. Veuillez inscrire votre enfant en ligne au plus tard mercredi.\\nUn sac à dos rouge a été trouvé à la station de vélos. Vous pouvez le récupérer jusqu’à 18 heures au bureau près de l’entrée.\\nLe café linguistique a lieu vendredi à 19 heures. La participation est gratuite, mais il faut s’inscrire à l’avance.",
+              "en": "The children’s theatre performs The Little Dragon on Sunday. It starts at 3 p.m. Children’s tickets cost four euros and adults pay eight euros.\\nThe city library is closed on Thursday morning. You can return books in the box by the side entrance.\\nThe beginner swimming course starts Monday at 4:30 p.m. Please register your child online by Wednesday at the latest.\\nA red backpack was found at the bicycle station. You can collect it from the office by the entrance until 6 p.m.\\nThe language café takes place Friday at 7 p.m. Participation is free, but you must register in advance.",
+              "ar": "يعرض مسرح الأطفال يوم الأحد مسرحية «التنين الصغير». يبدأ العرض الساعة 15:00. تبلغ تذكرة الطفل أربعة يورو، ويدفع البالغون ثمانية يورو.\\nستغلق مكتبة المدينة صباح الخميس. يمكنكم إرجاع الكتب في الصندوق عند المدخل الجانبي.\\nتبدأ دورة السباحة للمبتدئين يوم الاثنين الساعة 16:30. يرجى تسجيل الطفل عبر الإنترنت في موعد أقصاه الأربعاء.\\nعُثر على حقيبة ظهر حمراء في محطة الدراجات. يمكن استلامها من المكتب قرب المدخل حتى الساعة 18:00.\\nيقام مقهى اللغة يوم الجمعة الساعة 19:00. المشاركة مجانية، لكن يجب التسجيل مسبقًا."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m10h0101",
+                "prompt": "Das Kindertheater spielt am Sonntag um 15 Uhr.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Die Vorstellung beginnt am Sonntag um 15 Uhr.",
+                "evidence": "am Sonntag das Stück „Der kleine Drache“. Beginn ist um 15 Uhr",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le théâtre pour enfants joue dimanche à 15 heures.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La représentation commence dimanche à 15 heures."
+                  },
+                  "en": {
+                    "prompt": "The children’s theatre performs on Sunday at 3 p.m.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The performance starts Sunday at 3 p.m."
+                  },
+                  "ar": {
+                    "prompt": "يعرض مسرح الأطفال يوم الأحد الساعة 15:00.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يبدأ العرض يوم الأحد الساعة 15:00."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0102",
+                "prompt": "Wie viel kostet eine Kinderkarte?",
+                "options": [
+                  "Vier Euro.",
+                  "Acht Euro.",
+                  "Zehn Euro."
+                ],
+                "answer": 0,
+                "why": "Kindertickets kosten vier Euro.",
+                "evidence": "Kindertickets kosten vier Euro",
+                "translations": {
+                  "fr": {
+                    "prompt": "Combien coûte un billet enfant ?",
+                    "options": [
+                      "Quatre euros.",
+                      "Huit euros.",
+                      "Dix euros."
+                    ],
+                    "why": "Le billet enfant coûte quatre euros."
+                  },
+                  "en": {
+                    "prompt": "How much is a child’s ticket?",
+                    "options": [
+                      "Four euros.",
+                      "Eight euros.",
+                      "Ten euros."
+                    ],
+                    "why": "A child ticket costs four euros."
+                  },
+                  "ar": {
+                    "prompt": "كم يبلغ سعر تذكرة الطفل؟",
+                    "options": [
+                      "أربعة يورو.",
+                      "ثمانية يورو.",
+                      "عشرة يورو."
+                    ],
+                    "why": "تبلغ تذكرة الطفل أربعة يورو."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0103",
+                "prompt": "Die Bibliothek ist am Donnerstagvormittag geöffnet.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Am Vormittag bleibt sie geschlossen.",
+                "evidence": "bleibt am Donnerstagvormittag geschlossen",
+                "translations": {
+                  "fr": {
+                    "prompt": "المكتبة مفتوحة صباح الخميس.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "ستبقى مغلقة صباح الخميس."
+                  },
+                  "en": {
+                    "prompt": "The library is open on Thursday morning.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "It will be closed on Thursday morning."
+                  },
+                  "ar": {
+                    "prompt": "المكتبة مفتوحة صباح الخميس.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "ستكون مغلقة صباح الخميس."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0104",
+                "prompt": "Wo können Bücher zurückgegeben werden?",
+                "options": [
+                  "Am Seiteneingang.",
+                  "Im Lesesaal.",
+                  "Am Haupteingang im Büro."
+                ],
+                "answer": 0,
+                "why": "Der Rückgabekasten steht am Seiteneingang.",
+                "evidence": "am Seiteneingang in den Rückgabekasten",
+                "translations": {
+                  "fr": {
+                    "prompt": "أين يمكن إرجاع الكتب؟",
+                    "options": [
+                      "عند المدخل الجانبي.",
+                      "في قاعة القراءة.",
+                      "في مكتب المدخل الرئيسي."
+                    ],
+                    "why": "يوجد صندوق الإرجاع عند المدخل الجانبي."
+                  },
+                  "en": {
+                    "prompt": "Where can books be returned?",
+                    "options": [
+                      "At the side entrance.",
+                      "In the reading room.",
+                      "At the main entrance office."
+                    ],
+                    "why": "Books can be returned in the box by the side entrance."
+                  },
+                  "ar": {
+                    "prompt": "أين يمكن إرجاع الكتب؟",
+                    "options": [
+                      "عند المدخل الجانبي.",
+                      "في قاعة القراءة.",
+                      "في مكتب المدخل الرئيسي."
+                    ],
+                    "why": "يوجد صندوق الإرجاع عند المدخل الجانبي."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0105",
+                "prompt": "Der Anfängerschwimmkurs beginnt am Dienstag.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Er beginnt am Montag.",
+                "evidence": "beginnt am Montag um 16 Uhr 30",
+                "translations": {
+                  "fr": {
+                    "prompt": "تبدأ دورة السباحة للمبتدئين يوم الثلاثاء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "تبدأ يوم الاثنين."
+                  },
+                  "en": {
+                    "prompt": "The beginner swimming course starts on Tuesday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "It starts on Monday."
+                  },
+                  "ar": {
+                    "prompt": "تبدأ دورة السباحة للمبتدئين يوم الثلاثاء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "تبدأ يوم الاثنين."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0106",
+                "prompt": "Bis wann muss man das Kind anmelden?",
+                "options": [
+                  "Bis Mittwoch.",
+                  "Bis Freitag.",
+                  "Bis Sonntag."
+                ],
+                "answer": 0,
+                "why": "Die Anmeldung muss spätestens bis Mittwoch erfolgen.",
+                "evidence": "spätestens bis Mittwoch online an",
+                "translations": {
+                  "fr": {
+                    "prompt": "إلى متى يجب تسجيل الطفل؟",
+                    "options": [
+                      "حتى الأربعاء.",
+                      "حتى الجمعة.",
+                      "حتى الأحد."
+                    ],
+                    "why": "يجب التسجيل في موعد أقصاه الأربعاء."
+                  },
+                  "en": {
+                    "prompt": "By when must a child be registered?",
+                    "options": [
+                      "By Wednesday.",
+                      "By Friday.",
+                      "By Sunday."
+                    ],
+                    "why": "The child must be registered online by Wednesday at the latest."
+                  },
+                  "ar": {
+                    "prompt": "حتى متى يجب تسجيل الطفل؟",
+                    "options": [
+                      "حتى الأربعاء.",
+                      "حتى الجمعة.",
+                      "حتى الأحد."
+                    ],
+                    "why": "يجب إتمام التسجيل بحلول الأربعاء."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0107",
+                "prompt": "Der gefundene Rucksack ist blau.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Der Rucksack ist rot.",
+                "evidence": "ein roter Rucksack gefunden",
+                "translations": {
+                  "fr": {
+                    "prompt": "حقيبة الظهر المفقودة زرقاء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "الحقيبة حمراء."
+                  },
+                  "en": {
+                    "prompt": "The lost backpack is blue.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The backpack is red."
+                  },
+                  "ar": {
+                    "prompt": "حقيبة الظهر التي عُثر عليها زرقاء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "الحقيبة حمراء."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0108",
+                "prompt": "Bis wann kann man den Rucksack abholen?",
+                "options": [
+                  "Bis 16 Uhr.",
+                  "Bis 18 Uhr.",
+                  "Bis 20 Uhr."
+                ],
+                "answer": 1,
+                "why": "Er kann bis 18 Uhr abgeholt werden.",
+                "evidence": "bis 18 Uhr im Büro neben dem Eingang abholen",
+                "translations": {
+                  "fr": {
+                    "prompt": "حتى متى يمكن استلام الحقيبة؟",
+                    "options": [
+                      "حتى 16:00.",
+                      "حتى 18:00.",
+                      "حتى 20:00."
+                    ],
+                    "why": "يمكن استلامها حتى الساعة 18:00."
+                  },
+                  "en": {
+                    "prompt": "Until what time can the backpack be collected?",
+                    "options": [
+                      "Until 4 p.m.",
+                      "Until 6 p.m.",
+                      "Until 8 p.m."
+                    ],
+                    "why": 1
+                  },
+                  "ar": {
+                    "prompt": "حتى متى يمكن استلام الحقيبة؟",
+                    "options": [
+                      "حتى 16:00.",
+                      "حتى 18:00.",
+                      "حتى 20:00."
+                    ],
+                    "why": "يمكن استلامها حتى الساعة 18:00."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0109",
+                "prompt": "Das Sprachcafé kostet Eintritt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Die Teilnahme ist kostenlos.",
+                "evidence": "Die Teilnahme ist kostenlos",
+                "translations": {
+                  "fr": {
+                    "prompt": "الدخول إلى مقهى اللغة مدفوع.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "المشاركة مجانية."
+                  },
+                  "en": {
+                    "prompt": "There is an admission fee for the language café.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Participation is free."
+                  },
+                  "ar": {
+                    "prompt": "المشاركة في مقهى اللغة مدفوعة.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "المشاركة مجانية."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0110",
+                "prompt": "Was muss man vor dem Sprachcafé tun?",
+                "options": [
+                  "Sich anmelden.",
+                  "Ein Getränk bestellen.",
+                  "Einen Text vorbereiten."
+                ],
+                "answer": 0,
+                "why": "Eine Anmeldung ist erforderlich.",
+                "evidence": "Sie müssen sich vorher anmelden",
+                "translations": {
+                  "fr": {
+                    "prompt": "ماذا ينبغي فعله قبل مقهى اللغة؟",
+                    "options": [
+                      "التسجيل.",
+                      "طلب مشروب.",
+                      "تحضير نص."
+                    ],
+                    "why": "يجب التسجيل مسبقًا."
+                  },
+                  "en": {
+                    "prompt": "What must you do before the language café?",
+                    "options": [
+                      "Register.",
+                      "Order a drink.",
+                      "Prepare a text."
+                    ],
+                    "why": "Advance registration is required before the language café."
+                  },
+                  "ar": {
+                    "prompt": "ماذا ينبغي فعله قبل مقهى اللغة؟",
+                    "options": [
+                      "التسجيل.",
+                      "طلب مشروب.",
+                      "تحضير نص."
+                    ],
+                    "why": "يجب التسجيل مسبقًا."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-10",
+              "source_skill": "hoeren",
+              "part": 1,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 2 · Ein Interview verstehen",
+            "instruction": "Sie hören ein Interview einmal. Wählen Sie bei jeder Aufgabe die richtige Antwort.",
+            "translations": {
+              "fr": {
+                "title": "Teil 2 · Comprendre une interview",
+                "instruction": "Vous écoutez une interview une fois. Choisissez la bonne réponse à chaque question."
+              },
+              "en": {
+                "title": "Part 2 · Understanding an interview",
+                "instruction": "You hear an interview once. Choose the correct answer for each question."
+              },
+              "ar": {
+                "title": "الجزء الثاني · فهم مقابلة",
+                "instruction": "ستستمع إلى مقابلة مرة واحدة. اختر الإجابة الصحيحة لكل سؤال."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, natürlich und klar, ca. 130 Wörter pro Minute.",
+              "speakers": [
+                {
+                  "speaker": "Moderator",
+                  "voice": "de-male-clear"
+                },
+                {
+                  "speaker": "Frau Keller",
+                  "voice": "de-female-warm"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Moderator",
+                  "text": "Willkommen bei Berufswahl heute. Frau Keller, Sie machen eine Ausbildung zur Elektronikerin für Solartechnik. Wie kamen Sie auf diesen Beruf?"
+                },
+                {
+                  "speaker": "Frau Keller",
+                  "text": "In der Schule mochte ich Physik, aber ich wusste lange nicht, was ich später arbeiten wollte. Bei einem Tag der offenen Tür durfte ich ein kleines Solarmodul selbst anschließen. Das hat mir gefallen."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Wie ist die Ausbildung organisiert?"
+                },
+                {
+                  "speaker": "Frau Keller",
+                  "text": "Ich bin drei Tage pro Woche im Betrieb und zwei Tage in der Berufsschule. Im Betrieb fahre ich manchmal mit einem Team zu Kundinnen und Kunden. Das ist interessant, aber man muss früh aufstehen."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Was war bisher schwierig?"
+                },
+                {
+                  "speaker": "Frau Keller",
+                  "text": "Am Anfang hatte ich Schwierigkeiten mit technischen Fachwörtern. Eine Kollegin hat mir geraten, ein kleines Heft zu führen. Ich schreibe dort neue Begriffe und Beispiele auf."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Was gefällt Ihnen besonders?"
+                },
+                {
+                  "speaker": "Frau Keller",
+                  "text": "Ich sehe, dass unsere Arbeit Energie spart. Bei einem Haus kann man später an der Anzeige erkennen, wie viel Strom die Anlage produziert."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Was möchten Sie nach dem Abschluss machen?"
+                },
+                {
+                  "speaker": "Frau Keller",
+                  "text": "Zuerst möchte ich ein Jahr Berufserfahrung sammeln. Danach überlege ich, eine Weiterbildung zur Technikerin zu machen."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: exact German script; two distinct natural German voices (neutral host and clear warm guest), B1 pacing approx. 130 wpm, preserve every word and number, natural pauses, no music/effects/additions. One exam play; human audition before upload."
+            },
+            "audio_transcript": "Willkommen bei Berufswahl heute. Frau Keller, Sie machen eine Ausbildung zur Elektronikerin für Solartechnik. Wie kamen Sie auf diesen Beruf?\nIn der Schule mochte ich Physik, aber ich wusste lange nicht, was ich später arbeiten wollte. Bei einem Tag der offenen Tür durfte ich ein kleines Solarmodul selbst anschließen. Das hat mir gefallen.\nWie ist die Ausbildung organisiert?\nIch bin drei Tage pro Woche im Betrieb und zwei Tage in der Berufsschule. Im Betrieb fahre ich manchmal mit einem Team zu Kundinnen und Kunden. Das ist interessant, aber man muss früh aufstehen.\nWas war bisher schwierig?\nAm Anfang hatte ich Schwierigkeiten mit technischen Fachwörtern. Eine Kollegin hat mir geraten, ein kleines Heft zu führen. Ich schreibe dort neue Begriffe und Beispiele auf.\nWas gefällt Ihnen besonders?\nIch sehe, dass unsere Arbeit Energie spart. Bei einem Haus kann man später an der Anzeige erkennen, wie viel Strom die Anlage produziert.\nWas möchten Sie nach dem Abschluss machen?\nZuerst möchte ich ein Jahr Berufserfahrung sammeln. Danach überlege ich, eine Weiterbildung zur Technikerin zu machen.",
+            "audio_translations": {
+              "fr": "Bienvenue dans Berufswahl heute. Madame Keller, vous suivez une formation d’électricienne en technologie solaire. Comment avez-vous choisi ce métier ?\\nÀ l’école, j’aimais la physique, mais je ne savais pas ce que je voulais faire plus tard. Lors d’une journée portes ouvertes, j’ai pu brancher moi-même un petit panneau solaire. Cela m’a plu.\\nComment la formation est-elle organisée ?\\nJe suis trois jours par semaine dans l’entreprise et deux jours à l’école professionnelle. Parfois, je me déplace avec une équipe chez les clients. C’est intéressant, mais il faut se lever tôt.\\nQu’est-ce qui a été difficile jusqu’à présent ?\\nAu début, j’avais du mal avec les termes techniques. Une collègue m’a conseillé de tenir un petit carnet. J’y note les nouveaux mots et des exemples.\\nQu’est-ce qui vous plaît particulièrement ?\\nJe vois que notre travail permet d’économiser de l’énergie. Dans une maison, on peut voir sur l’écran combien d’électricité l’installation produit.\\nQue voulez-vous faire après la formation ?\\nJe veux d’abord acquérir un an d’expérience professionnelle. Ensuite, j’envisage une formation complémentaire de technicienne.",
+              "en": "Welcome to Berufswahl heute. Ms Keller, you are training as an electrician for solar technology. How did you choose this job?\\nI liked physics at school, but for a long time I did not know what I wanted to do. At an open day I was allowed to connect a small solar panel myself. I enjoyed it.\\nHow is the training organised?\\nI am at the company three days a week and at vocational school two days. Sometimes I travel with a team to customers. It is interesting, but you have to get up early.\\nWhat has been difficult so far?\\nAt first I had trouble with technical terms. A colleague advised me to keep a small notebook. I write new words and examples in it.\\nWhat do you especially like?\\nI can see that our work saves energy. At a house, the display shows how much electricity the system produces.\\nWhat would you like to do after finishing?\\nFirst I want to gain a year of work experience. After that I may take further training to become a technician.",
+              "ar": "أهلًا بكم في برنامج اختيار المهنة. السيدة كيلر، تتدربين لتصبحي فنية كهرباء في مجال الطاقة الشمسية. كيف اخترت هذه المهنة؟\\nكنت أحب الفيزياء في المدرسة، لكنني لم أكن أعرف ما العمل الذي أريده مستقبلًا. وفي يوم الأبواب المفتوحة سمحوا لي بتوصيل لوحة شمسية صغيرة بنفسي، فأعجبني ذلك.\\nكيف يُنظم التدريب؟\\nأكون في الشركة ثلاثة أيام أسبوعيًا وفي المدرسة المهنية يومين. وأذهب أحيانًا مع فريق إلى الزبائن. هذا ممتع، لكن يجب الاستيقاظ مبكرًا.\\nما الذي كان صعبًا حتى الآن؟\\nواجهت صعوبة في البداية مع المصطلحات الفنية. نصحتني زميلة بتدوينها في دفتر صغير. أكتب فيه الكلمات الجديدة والأمثلة.\\nما أكثر ما يعجبك؟\\nأرى أن عملنا يوفر الطاقة. وفي المنزل يمكن معرفة كمية الكهرباء التي تنتجها المنظومة عبر الشاشة.\\nماذا تريدين بعد إتمام التدريب؟\\nأريد أولًا اكتساب خبرة مهنية لمدة عام. ثم أفكر في متابعة تدريب لأصبح فنية متخصصة."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m10h0201",
+                "prompt": "Was interessierte Frau Keller in der Schule?",
+                "options": [
+                  "Physik.",
+                  "Geschichte.",
+                  "Musik."
+                ],
+                "answer": 0,
+                "why": "Sie mochte Physik.",
+                "evidence": "In der Schule mochte ich Physik",
+                "translations": {
+                  "fr": {
+                    "prompt": "Qu’est-ce qui intéressait Mme Keller à l’école ?",
+                    "options": [
+                      "La physique.",
+                      "L’histoire.",
+                      "La musique."
+                    ],
+                    "why": "Elle aimait la physique."
+                  },
+                  "en": {
+                    "prompt": "What interested Ms Keller at school?",
+                    "options": [
+                      "Physics.",
+                      "History.",
+                      "Music."
+                    ],
+                    "why": "She liked physics."
+                  },
+                  "ar": {
+                    "prompt": "ما المادة التي اهتمت بها السيدة كيلر في المدرسة؟",
+                    "options": [
+                      "الفيزياء.",
+                      "التاريخ.",
+                      "الموسيقى."
+                    ],
+                    "why": "كانت تحب الفيزياء."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0202",
+                "prompt": "Wie viele Tage pro Woche ist sie im Betrieb?",
+                "options": [
+                  "Drei Tage.",
+                  "Zwei Tage.",
+                  "Vier Tage."
+                ],
+                "answer": 0,
+                "why": "Sie arbeitet drei Tage im Betrieb.",
+                "evidence": "drei Tage pro Woche im Betrieb",
+                "translations": {
+                  "fr": {
+                    "prompt": "كم يومًا تعمل في الشركة أسبوعيًا؟",
+                    "options": [
+                      "ثلاثة أيام.",
+                      "يومان.",
+                      "أربعة أيام."
+                    ],
+                    "why": "تعمل ثلاثة أيام في الشركة."
+                  },
+                  "en": {
+                    "prompt": "How many days a week is she at the company?",
+                    "options": [
+                      "Three days.",
+                      "Two days.",
+                      "Four days."
+                    ],
+                    "why": "She spends three days a week at the company."
+                  },
+                  "ar": {
+                    "prompt": "كم يومًا تعمل في الشركة أسبوعيًا؟",
+                    "options": [
+                      "ثلاثة أيام.",
+                      "يومان.",
+                      "أربعة أيام."
+                    ],
+                    "why": "تعمل ثلاثة أيام في الشركة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0203",
+                "prompt": "Was machte ihr am Tag der offenen Tür Spaß?",
+                "options": [
+                  "Ein Solarmodul anschließen.",
+                  "Eine Batterie verkaufen.",
+                  "Ein Haus besichtigen."
+                ],
+                "answer": 0,
+                "why": "Sie durfte ein Modul selbst anschließen.",
+                "evidence": "ein kleines Solarmodul selbst anschließen",
+                "translations": {
+                  "fr": {
+                    "prompt": "ما الذي استمتعت به في يوم الأبواب المفتوحة؟",
+                    "options": [
+                      "توصيل لوحة شمسية.",
+                      "بيع بطارية.",
+                      "زيارة منزل."
+                    ],
+                    "why": "سمحوا لها بتوصيل لوحة بنفسها."
+                  },
+                  "en": {
+                    "prompt": "What did she enjoy at the open day?",
+                    "options": [
+                      "Connecting a solar panel.",
+                      "Selling a battery.",
+                      "Visiting a house."
+                    ],
+                    "why": "She was allowed to connect a small solar panel herself."
+                  },
+                  "ar": {
+                    "prompt": "ما الذي أعجبها في اليوم المفتوح؟",
+                    "options": [
+                      "توصيل لوحة شمسية.",
+                      "بيع بطارية.",
+                      "زيارة منزل."
+                    ],
+                    "why": "سمحوا لها بتوصيل لوحة بنفسها."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0204",
+                "prompt": "Wie lernt Frau Keller neue Fachwörter?",
+                "options": [
+                  "Sie schreibt sie in ein Heft.",
+                  "Sie hört jeden Tag Radio.",
+                  "Sie fragt ihre Kundschaft."
+                ],
+                "answer": 0,
+                "why": "Sie notiert Begriffe und Beispiele in einem Heft.",
+                "evidence": "Ich schreibe dort neue Begriffe und Beispiele auf.",
+                "translations": {
+                  "fr": {
+                    "prompt": "كيف تتعلم السيدة كيلر المصطلحات الجديدة؟",
+                    "options": [
+                      "تكتبها في دفتر.",
+                      "تستمع إلى الراديو يوميًا.",
+                      "تسأل الزبائن."
+                    ],
+                    "why": "تدوّن المصطلحات والأمثلة في دفتر."
+                  },
+                  "en": {
+                    "prompt": "How does Ms Keller learn new technical words?",
+                    "options": [
+                      "She writes them in a notebook.",
+                      "She listens to the radio every day.",
+                      "She asks customers."
+                    ],
+                    "why": "She writes new terms and examples in her notebook."
+                  },
+                  "ar": {
+                    "prompt": "كيف تتعلم السيدة كيلر المصطلحات الجديدة؟",
+                    "options": [
+                      "تكتبها في دفتر.",
+                      "تستمع إلى الراديو يوميًا.",
+                      "تسأل الزبائن."
+                    ],
+                    "why": "تدوّن المصطلحات والأمثلة في دفتر."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0205",
+                "prompt": "Was möchte Frau Keller nach dem Abschluss zuerst tun?",
+                "options": [
+                  "Ein Jahr Berufserfahrung sammeln.",
+                  "Sofort studieren.",
+                  "Ins Ausland ziehen."
+                ],
+                "answer": 0,
+                "why": "Zuerst möchte sie Berufserfahrung sammeln.",
+                "evidence": "Zuerst möchte ich ein Jahr Berufserfahrung sammeln.",
+                "translations": {
+                  "fr": {
+                    "prompt": "ماذا تريد السيدة كيلر أن تفعل أولًا بعد التخرج؟",
+                    "options": [
+                      "اكتساب خبرة سنة.",
+                      "الدراسة فورًا.",
+                      "الانتقال إلى الخارج."
+                    ],
+                    "why": "تريد أولًا اكتساب خبرة مهنية لمدة عام."
+                  },
+                  "en": {
+                    "prompt": "What does Ms Keller want to do first after graduating?",
+                    "options": [
+                      "Gain a year of work experience.",
+                      "Start university immediately.",
+                      "Move abroad."
+                    ],
+                    "why": "First she wants to gain one year of work experience."
+                  },
+                  "ar": {
+                    "prompt": "ماذا تريد السيدة كيلر أن تفعل أولًا بعد التخرج؟",
+                    "options": [
+                      "اكتساب خبرة سنة.",
+                      "الدراسة فورًا.",
+                      "الانتقال إلى الخارج."
+                    ],
+                    "why": "تريد أولًا اكتساب خبرة مهنية لمدة عام."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-10",
+              "source_skill": "hoeren",
+              "part": 2,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 3 · Einen Sachbericht verstehen",
+            "instruction": "Sie hören einen Bericht einmal. Wählen Sie für jede Aufgabe die richtige Antwort.",
+            "translations": {
+              "fr": {
+                "title": "Teil 3 · Comprendre un reportage",
+                "instruction": "Vous écoutez un reportage une fois. Choisissez la bonne réponse à chaque question."
+              },
+              "en": {
+                "title": "Part 3 · Understanding a report",
+                "instruction": "You will hear a report once. Choose the correct answer for each question."
+              },
+              "ar": {
+                "title": "الجزء الثالث · فهم تقرير",
+                "instruction": "ستستمع إلى تقرير مرة واحدة. اختر الإجابة الصحيحة لكل سؤال."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Standardaussprache, ca. 135 Wörter pro Minute, kurze natürliche Pausen; keine Musik und keine Geräusche.",
+              "speakers": [
+                {
+                  "speaker": "Moderator",
+                  "voice": "de-natural-clear"
+                },
+                {
+                  "speaker": "Reporter",
+                  "voice": "de-natural-warm"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Moderator",
+                  "text": "Guten Morgen. In unserer Reihe Stadt im Wandel geht es heute um Bäume in der Stadt. Sie spenden Schatten, doch viele junge Bäume brauchen in den ersten Jahren besondere Pflege. Unser Reporter Tim Seidel berichtet aus Neustadt."
+                },
+                {
+                  "speaker": "Reporter",
+                  "text": "Die Stadt hat im letzten Herbst 180 neue Bäume gepflanzt. Dabei wurden zuerst Straßen ausgewählt, an denen es wenig Schatten gibt. Anwohnerinnen und Anwohner konnten online Vorschläge machen. Die Fachleute prüften danach, ob unter dem Gehweg genug Platz für die Wurzeln ist."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Wie werden die jungen Bäume gepflegt?"
+                },
+                {
+                  "speaker": "Reporter",
+                  "text": "In den ersten zwei Jahren gießt ein städtisches Team sie regelmäßig. Im Sommer bekommen die Stämme zusätzlich große Wassersäcke. Diese geben das Wasser langsam an den Boden ab. An besonders heißen Tagen helfen auch freiwillige Nachbarn beim Gießen. Sie können sich dafür beim Grünflächenamt anmelden."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Kann man überall neue Bäume setzen?"
+                },
+                {
+                  "speaker": "Reporter",
+                  "text": "Leider nicht. Unter manchen Straßen liegen Leitungen für Strom und Wasser. Dort ist der Boden zu voll. Außerdem braucht jeder Baum genug Abstand zu Häusern und Straßenlaternen. Deshalb wird nicht jeder Vorschlag umgesetzt. Die Stadt informiert die Anwohner vorher mit einem Brief."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Was passiert, wenn ein Baum beschädigt ist?"
+                },
+                {
+                  "speaker": "Reporter",
+                  "text": "Wer einen kaputten Ast oder einen trockenen Baum sieht, kann das Grünflächenamt anrufen oder das Online-Formular nutzen. Die Telefonnummer steht auf der Internetseite der Stadt. Die Mitarbeitenden kontrollieren die Meldung und schicken, wenn nötig, ein Team."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Und wie geht das Projekt weiter?"
+                },
+                {
+                  "speaker": "Reporter",
+                  "text": "Im kommenden Frühjahr sollen weitere 120 Bäume dazukommen. Diesmal liegt der Schwerpunkt auf Schulwegen und Plätzen ohne Sitzgelegenheiten. Eine neue Baumschule ist noch nicht geplant. Die Pflanzen kommen weiterhin von einem regionalen Betrieb."
+                }
+              ],
+              "gemini_generation_instruction": "Generate Goethe B1 Modelltest 10, Teil 3. Read only the German turns exactly as written and in order. Do not add, omit, translate, paraphrase or repeat anything. Preserve every word, number, negation and speaker turn. Use distinct, consistent German voices. Clear B1 pace, natural pauses; no music or effects."
+            },
+            "audio_transcript": "Guten Morgen. In unserer Reihe Stadt im Wandel geht es heute um Bäume in der Stadt. Sie spenden Schatten, doch viele junge Bäume brauchen in den ersten Jahren besondere Pflege. Unser Reporter Tim Seidel berichtet aus Neustadt.\nDie Stadt hat im letzten Herbst 180 neue Bäume gepflanzt. Dabei wurden zuerst Straßen ausgewählt, an denen es wenig Schatten gibt. Anwohnerinnen und Anwohner konnten online Vorschläge machen. Die Fachleute prüften danach, ob unter dem Gehweg genug Platz für die Wurzeln ist.\nWie werden die jungen Bäume gepflegt?\nIn den ersten zwei Jahren gießt ein städtisches Team sie regelmäßig. Im Sommer bekommen die Stämme zusätzlich große Wassersäcke. Diese geben das Wasser langsam an den Boden ab. An besonders heißen Tagen helfen auch freiwillige Nachbarn beim Gießen. Sie können sich dafür beim Grünflächenamt anmelden.\nKann man überall neue Bäume setzen?\nLeider nicht. Unter manchen Straßen liegen Leitungen für Strom und Wasser. Dort ist der Boden zu voll. Außerdem braucht jeder Baum genug Abstand zu Häusern und Straßenlaternen. Deshalb wird nicht jeder Vorschlag umgesetzt. Die Stadt informiert die Anwohner vorher mit einem Brief.\nWas passiert, wenn ein Baum beschädigt ist?\nWer einen kaputten Ast oder einen trockenen Baum sieht, kann das Grünflächenamt anrufen oder das Online-Formular nutzen. Die Telefonnummer steht auf der Internetseite der Stadt. Die Mitarbeitenden kontrollieren die Meldung und schicken, wenn nötig, ein Team.\nUnd wie geht das Projekt weiter?\nIm kommenden Frühjahr sollen weitere 120 Bäume dazukommen. Diesmal liegt der Schwerpunkt auf Schulwegen und Plätzen ohne Sitzgelegenheiten. Eine neue Baumschule ist noch nicht geplant. Die Pflanzen kommen weiterhin von einem regionalen Betrieb.",
+            "audio_translations": {
+              "fr": "Bonjour. Aujourd’hui, notre série « La ville en évolution » parle des arbres en ville. Ils donnent de l’ombre, mais les jeunes arbres ont besoin de soins particuliers pendant leurs premières années. Notre reporter Tim Seidel nous parle depuis Neustadt.\nLa ville a planté 180 nouveaux arbres l’automne dernier. Les rues où il y a peu d’ombre ont été choisies en premier. Les habitants ont pu faire des propositions en ligne. Les spécialistes ont ensuite vérifié s’il y avait assez de place pour les racines sous le trottoir.\nComment les jeunes arbres sont-ils entretenus ?\nPendant les deux premières années, une équipe municipale les arrose régulièrement. En été, de grands sacs d’eau sont aussi placés sur les troncs. Ils libèrent lentement l’eau dans le sol. Lors des journées particulièrement chaudes, des voisins bénévoles aident aussi à arroser. Ils peuvent s’inscrire auprès du service des espaces verts.\nPeut-on planter de nouveaux arbres partout ?\nMalheureusement non. Certaines rues contiennent des conduites d’électricité et d’eau. Le sol y est trop encombré. Chaque arbre doit aussi être assez éloigné des maisons et des lampadaires. Toutes les propositions ne sont donc pas retenues. La ville informe les habitants à l’avance par courrier.\nQue faire si un arbre est endommagé ?\nOn peut appeler le service des espaces verts ou utiliser le formulaire en ligne pour signaler une branche cassée ou un arbre sec. Les employés vérifient le signalement et envoient une équipe si nécessaire.\nEt comment le projet va-t-il continuer ?\nAu printemps prochain, 120 arbres supplémentaires devraient être plantés. La priorité sera donnée aux trajets scolaires et aux places sans bancs. Une nouvelle pépinière n’est pas prévue. Les plantes continueront à venir d’une entreprise régionale.",
+              "en": "Good morning. Today our series City in Transition is about trees in the city. They provide shade, but young trees need special care during their first years. Our reporter Tim Seidel is reporting from Neustadt.\nLast autumn the city planted 180 new trees. Streets with little shade were selected first. Residents could make suggestions online. Experts then checked whether there was enough room for the roots under the pavement.\nHow are the young trees cared for?\nA city team waters them regularly during the first two years. In summer, large water bags are placed around the trunks. They release water slowly into the soil. On especially hot days, volunteer neighbours help with watering. They can register with the parks department.\nCan new trees be planted everywhere?\nUnfortunately not. Some streets have electricity and water pipes underneath. There is too much equipment in the soil. Each tree also needs enough distance from houses and streetlights. That is why not every suggestion is carried out. The city informs residents in advance by letter.\nWhat should you do if a tree is damaged?\nAnyone who sees a broken branch or a dry tree can call the parks department or use the online form. Staff check the report and send a team if necessary.\nAnd what happens next?\nAnother 120 trees are planned for next spring. The focus will be on routes to school and squares without benches. A new tree nursery is not planned. The plants will continue to come from a regional supplier.",
+              "ar": "صباح الخير. نتحدث اليوم في سلسلتنا «المدينة المتغيرة» عن الأشجار في المدينة. فهي توفر الظل، لكن الأشجار الصغيرة تحتاج إلى عناية خاصة في سنواتها الأولى. مراسلنا تيم زايدل ينقل التقرير من نويشتات.\nزرعت المدينة 180 شجرة جديدة في الخريف الماضي. واختيرت أولًا الشوارع التي يقل فيها الظل. وتمكن السكان من تقديم اقتراحات عبر الإنترنت. ثم تحقّق المختصون من وجود مساحة كافية للجذور تحت الرصيف.\nكيف تُعتنى الأشجار الصغيرة؟\nيسقيها فريق البلدية بانتظام خلال أول سنتين. وفي الصيف توضع أكياس ماء كبيرة حول الجذوع فتطلق الماء ببطء في التربة. وفي الأيام شديدة الحرارة يساعد الجيران المتطوعون في السقي، ويمكنهم التسجيل لدى قسم المساحات الخضراء.\nهل يمكن زراعة أشجار جديدة في كل مكان؟\nللأسف لا. تمر تحت بعض الشوارع أنابيب الكهرباء والماء، فتكون التربة مزدحمة. كما يجب أن تبعد كل شجرة عن البيوت وأعمدة الإنارة. لذلك لا تُنفّذ جميع الاقتراحات، وتبلغ المدينة السكان مسبقًا برسالة.\nماذا نفعل إذا تضررت شجرة؟\nيمكن لمن يرى غصنًا مكسورًا أو شجرة جافة الاتصال بقسم المساحات الخضراء أو استخدام الاستمارة الإلكترونية. يفحص الموظفون البلاغ ويرسلون فريقًا عند الحاجة.\nوكيف سيستمر المشروع؟\nمن المقرر إضافة 120 شجرة في الربيع المقبل، مع التركيز على طرق المدارس والساحات التي لا توجد فيها مقاعد. ولا توجد خطة لإنشاء مشتل جديد. وستواصل المدينة شراء النباتات من مورد إقليمي."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 45,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m10h0301",
+                "prompt": "Wie viele Bäume pflanzte die Stadt im letzten Herbst?",
+                "options": [
+                  "120",
+                  "180",
+                  "200"
+                ],
+                "answer": 1,
+                "why": "Im letzten Herbst wurden 180 Bäume gepflanzt.",
+                "evidence": "Die Stadt hat im letzten Herbst 180 neue Bäume gepflanzt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Combien d’arbres la ville a-t-elle plantés l’automne dernier ?",
+                    "options": [
+                      "120",
+                      "180",
+                      "200"
+                    ],
+                    "why": "Elle a planté 180 arbres."
+                  },
+                  "en": {
+                    "prompt": "How many trees did the city plant last autumn?",
+                    "options": [
+                      "120",
+                      "180",
+                      "200"
+                    ],
+                    "why": "It planted 180 trees."
+                  },
+                  "ar": {
+                    "prompt": "كم شجرة زرعت المدينة في الخريف الماضي؟",
+                    "options": [
+                      "120",
+                      "180",
+                      "200"
+                    ],
+                    "why": "زرعت 180 شجرة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0302",
+                "prompt": "Welche Straßen wurden zuerst ausgewählt?",
+                "options": [
+                  "Straßen mit wenig Schatten.",
+                  "Straßen ohne Häuser.",
+                  "Straßen mit vielen Geschäften."
+                ],
+                "answer": 0,
+                "why": "Zuerst wählte man Straßen mit wenig Schatten.",
+                "evidence": "zuerst Straßen ausgewählt, an denen es wenig Schatten gibt.",
+                "translations": {
+                  "fr": {
+                    "prompt": "ما الشوارع التي اختيرت أولًا؟",
+                    "options": [
+                      "الشوارع قليلة الظل.",
+                      "الشوارع التي بلا بيوت.",
+                      "الشوارع كثيرة المتاجر."
+                    ],
+                    "why": "اختيرت الشوارع قليلة الظل أولًا."
+                  },
+                  "en": {
+                    "prompt": "Which streets were selected first?",
+                    "options": [
+                      "Streets with little shade.",
+                      "Streets without houses.",
+                      "Streets with many shops."
+                    ],
+                    "why": "Streets with little shade were chosen first."
+                  },
+                  "ar": {
+                    "prompt": "أي شوارع اختيرت أولًا؟",
+                    "options": [
+                      "الشوارع قليلة الظل.",
+                      "الشوارع التي بلا بيوت.",
+                      "الشوارع كثيرة المتاجر."
+                    ],
+                    "why": "اختيرت الشوارع قليلة الظل أولًا."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0303",
+                "prompt": "Wie lange gießt das Team die jungen Bäume regelmäßig?",
+                "options": [
+                  "Ein Jahr.",
+                  "Zwei Jahre.",
+                  "Drei Jahre."
+                ],
+                "answer": 1,
+                "why": "Das Team gießt sie in den ersten zwei Jahren.",
+                "evidence": "In den ersten zwei Jahren gießt ein städtisches Team sie regelmäßig.",
+                "translations": {
+                  "fr": {
+                    "prompt": "كم من الوقت يسقي الفريق الأشجار بانتظام؟",
+                    "options": [
+                      "سنة واحدة.",
+                      "سنتان.",
+                      "ثلاث سنوات."
+                    ],
+                    "why": "يسقيها خلال أول سنتين."
+                  },
+                  "en": {
+                    "prompt": "How long does the team water the young trees regularly?",
+                    "options": [
+                      "One year.",
+                      "Two years.",
+                      "Three years."
+                    ],
+                    "why": "It waters them during the first two years."
+                  },
+                  "ar": {
+                    "prompt": "كم من الوقت يسقي الفريق الأشجار بانتظام؟",
+                    "options": [
+                      "سنة واحدة.",
+                      "سنتان.",
+                      "ثلاث سنوات."
+                    ],
+                    "why": "يسقيها خلال أول سنتين."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0304",
+                "prompt": "Was machen die Wassersäcke im Sommer?",
+                "options": [
+                  "Sie geben Wasser langsam ab.",
+                  "Sie schützen vor Insekten.",
+                  "Sie sammeln Regenwasser."
+                ],
+                "answer": 0,
+                "why": "Die Säcke geben das Wasser langsam an den Boden ab.",
+                "evidence": "Diese geben das Wasser langsam an den Boden ab.",
+                "translations": {
+                  "fr": {
+                    "prompt": "ماذا تفعل أكياس الماء في الصيف؟",
+                    "options": [
+                      "تطلق الماء ببطء.",
+                      "تحمي من الحشرات.",
+                      "تجمع ماء المطر."
+                    ],
+                    "why": "تطلق الماء ببطء إلى التربة."
+                  },
+                  "en": {
+                    "prompt": "What do the water bags do in summer?",
+                    "options": [
+                      "They release water slowly.",
+                      "They protect against insects.",
+                      "They collect rainwater."
+                    ],
+                    "why": "They release water slowly into the soil."
+                  },
+                  "ar": {
+                    "prompt": "ماذا تفعل أكياس الماء في الصيف؟",
+                    "options": [
+                      "تطلق الماء ببطء.",
+                      "تحمي من الحشرات.",
+                      "تجمع ماء المطر."
+                    ],
+                    "why": "تطلق الماء ببطء إلى التربة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0305",
+                "prompt": "Warum werden nicht alle Vorschläge umgesetzt?",
+                "options": [
+                  "Es gibt nicht genug Gärtner.",
+                  "Unterirdische Leitungen nehmen Platz weg.",
+                  "Die Bäume sind zu teuer."
+                ],
+                "answer": 1,
+                "why": "Strom- und Wasserleitungen machen manche Orte ungeeignet.",
+                "evidence": "Unter manchen Straßen liegen Leitungen für Strom und Wasser.",
+                "translations": {
+                  "fr": {
+                    "prompt": "لماذا لا تُنفّذ جميع الاقتراحات؟",
+                    "options": [
+                      "لا يوجد عدد كافٍ من البستانيين.",
+                      "تشغل الأنابيب تحت الأرض المكان.",
+                      "الأشجار باهظة الثمن."
+                    ],
+                    "why": "تجعل الأنابيب بعض الأماكن غير مناسبة."
+                  },
+                  "en": {
+                    "prompt": "Why are not all suggestions carried out?",
+                    "options": [
+                      "There are not enough gardeners.",
+                      "Underground pipes take up space.",
+                      "The trees are too expensive."
+                    ],
+                    "why": "Pipes make some places unsuitable."
+                  },
+                  "ar": {
+                    "prompt": "لماذا لا تُنفّذ جميع الاقتراحات؟",
+                    "options": [
+                      "لا يوجد عدد كافٍ من البستانيين.",
+                      "تشغل الأنابيب تحت الأرض المكان.",
+                      "الأشجار باهظة الثمن."
+                    ],
+                    "why": "تجعل الأنابيب بعض الأماكن غير مناسبة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0306",
+                "prompt": "Wie kann man einen beschädigten Baum melden?",
+                "options": [
+                  "Nur persönlich im Rathaus.",
+                  "Per Telefon oder Online-Formular.",
+                  "Mit einer Nachricht an die Zeitung."
+                ],
+                "answer": 1,
+                "why": "Man kann anrufen oder das Online-Formular benutzen.",
+                "evidence": "kann das Grünflächenamt anrufen oder das Online-Formular nutzen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "كيف يمكن الإبلاغ عن شجرة متضررة؟",
+                    "options": [
+                      "شخصيًا في البلدية فقط.",
+                      "بالهاتف أو الاستمارة الإلكترونية.",
+                      "برسالة إلى الصحيفة."
+                    ],
+                    "why": "يمكن الإبلاغ بالهاتف أو عبر الاستمارة."
+                  },
+                  "en": {
+                    "prompt": "How can a damaged tree be reported?",
+                    "options": [
+                      "Only in person at city hall.",
+                      "By phone or online form.",
+                      "By writing to the newspaper."
+                    ],
+                    "why": "You can report it by phone or online form."
+                  },
+                  "ar": {
+                    "prompt": "كيف يمكن الإبلاغ عن شجرة متضررة؟",
+                    "options": [
+                      "شخصيًا في البلدية فقط.",
+                      "بالهاتف أو الاستمارة الإلكترونية.",
+                      "برسالة إلى الصحيفة."
+                    ],
+                    "why": "يمكن الإبلاغ بالهاتف أو عبر الاستمارة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0307",
+                "prompt": "Wo sollen im Frühjahr die nächsten Bäume gepflanzt werden?",
+                "options": [
+                  "An Schulwegen und auf Plätzen ohne Sitzgelegenheiten.",
+                  "Neben neuen Parkhäusern.",
+                  "Auf dem Gelände einer neuen Baumschule."
+                ],
+                "answer": 0,
+                "why": "Der Schwerpunkt liegt auf Schulwegen und Plätzen ohne Sitzgelegenheiten.",
+                "evidence": "Schwerpunkt auf Schulwegen und Plätzen ohne Sitzgelegenheiten.",
+                "translations": {
+                  "fr": {
+                    "prompt": "أين ستُزرع الأشجار المقبلة في الربيع؟",
+                    "options": [
+                      "على طرق المدارس وفي ساحات بلا مقاعد.",
+                      "بجوار مواقف جديدة.",
+                      "في أرض مشتل جديد."
+                    ],
+                    "why": "سيكون التركيز على طرق المدارس والساحات بلا مقاعد."
+                  },
+                  "en": {
+                    "prompt": "Where will the next trees be planted in spring?",
+                    "options": [
+                      "On school routes and in squares without seating.",
+                      "Beside new car parks.",
+                      "On a new tree nursery site."
+                    ],
+                    "why": "The focus is on school routes and squares without benches."
+                  },
+                  "ar": {
+                    "prompt": "أين ستُزرع الأشجار المقبلة في الربيع؟",
+                    "options": [
+                      "على طرق المدارس وفي ساحات بلا مقاعد.",
+                      "بجوار مواقف جديدة.",
+                      "في أرض مشتل جديد."
+                    ],
+                    "why": "سيكون التركيز على طرق المدارس والساحات بلا مقاعد."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-10",
+              "source_skill": "hoeren",
+              "part": 3,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 4 · Eine Diskussion verstehen",
+            "instruction": "Sie hören eine Diskussion mit drei Personen einmal. Wählen Sie bei jeder Aufgabe die richtige Antwort.",
+            "translations": {
+              "fr": {
+                "title": "Teil 4 · Diskussion verstehen",
+                "instruction": "Vous entendez une discussion à trois personnes une fois. Choisissez la bonne réponse pour chaque question."
+              },
+              "en": {
+                "title": "Part 4 · Understanding a discussion",
+                "instruction": "You will hear a three-person discussion once. Choose the correct answer for each question."
+              },
+              "ar": {
+                "title": "الجزء الرابع · فهم نقاش",
+                "instruction": "ستستمع إلى نقاش بين ثلاثة أشخاص مرة واحدة. اختر الإجابة الصحيحة لكل سؤال."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Standardaussprache, ca. 140 Wörter pro Minute, kurze natürliche Pausen; keine Musik und keine Geräusche.",
+              "speakers": [
+                {
+                  "speaker": "Lea",
+                  "voice": "de-natural-warm"
+                },
+                {
+                  "speaker": "Jonas",
+                  "voice": "de-natural-low"
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "voice": "de-natural-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Herr Becker",
+                  "text": "Willkommen zur Schulrunde. Heute sprechen wir über den Vorschlag, mittwochs ein vegetarisches Mittagessen in der Mensa anzubieten. Herr Becker leitet die Küche. Lea und Jonas gehen auf unsere Schule."
+                },
+                {
+                  "speaker": "Lea",
+                  "text": "Ich finde die Idee gut, aber ich möchte wissen, ob das Essen wirklich satt macht. Bei manchen fleischlosen Gerichten in der Schule war die Portion ziemlich klein."
+                },
+                {
+                  "speaker": "Jonas",
+                  "text": "Ich freue mich darauf. Ich esse zu Hause oft vegetarisch und probiere gern neue Sachen. Wichtig ist nur, dass man weiterhin auswählen kann."
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "Das bleibt so. Am Mittwoch gibt es ein vegetarisches Gericht, aber niemand wird gezwungen, es zu nehmen. Wir möchten zunächst sehen, ob sich genug Schülerinnen und Schüler dafür interessieren."
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "Warum soll der neue Tag gerade am Mittwoch stattfinden?"
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "In einer Schülerumfrage haben viele einen Tag in der Mitte der Woche vorgeschlagen. Außerdem können wir mittwochs besonders gut frisches Gemüse von unserem regionalen Lieferanten bekommen."
+                },
+                {
+                  "speaker": "Lea",
+                  "text": "Und wird das Essen dann teurer?"
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "Nein. Wir planen mit saisonalem Gemüse und haben mit dem Lieferanten einen festen Preis vereinbart. Das vegetarische Gericht soll genauso viel kosten wie die anderen Mittagsgerichte."
+                },
+                {
+                  "speaker": "Jonas",
+                  "text": "Was passiert mit dem Gericht mit Fleisch, das es bisher mittwochs gab?"
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "Es verschwindet nicht von der Speisekarte. Wir bieten es an einem anderen Wochentag an. So bleibt die Auswahl in der Woche erhalten."
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "Wie erfahren die Schülerinnen und Schüler, welche Zutaten im Essen sind?"
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "An der Ausgabe hängen wir eine Karte mit den Zutaten auf. Allergene werden deutlich markiert. Bei Fragen können die Jugendlichen direkt mit dem Küchenteam sprechen."
+                },
+                {
+                  "speaker": "Lea",
+                  "text": "Das finde ich wichtig. Bei meinem Bruder muss man wegen einer Nussallergie sehr genau aufpassen."
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "Natürlich. Die Zutatenlisten liegen auch im Sekretariat aus. Wir nehmen die Allergien ernst und prüfen die Verpackungen sorgfältig."
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "Wie will die Schule herausfinden, ob der Versuch funktioniert?"
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "Nach sechs Wochen machen wir eine kurze anonyme Umfrage. Die Schülerinnen und Schüler können sagen, ob ihnen das Essen schmeckt und was wir ändern sollten. Danach entscheiden wir gemeinsam, ob wir das Angebot fortsetzen."
+                },
+                {
+                  "speaker": "Herr Becker",
+                  "text": "Vielen Dank für das Gespräch."
+                }
+              ],
+              "gemini_generation_instruction": "Generate Goethe B1 Modelltest 10, Teil 4. Read only the German turns exactly as written and in order. Preserve all words, facts, numbers, negations and speaker turns. Use distinct, consistent German voices; never merge or reorder speakers. Clear B1 pace with natural pauses; no music or effects."
+            },
+            "audio_transcript": "Willkommen zur Schulrunde. Heute sprechen wir über den Vorschlag, mittwochs ein vegetarisches Mittagessen in der Mensa anzubieten. Herr Becker leitet die Küche. Lea und Jonas gehen auf unsere Schule.\nIch finde die Idee gut, aber ich möchte wissen, ob das Essen wirklich satt macht. Bei manchen fleischlosen Gerichten in der Schule war die Portion ziemlich klein.\nIch freue mich darauf. Ich esse zu Hause oft vegetarisch und probiere gern neue Sachen. Wichtig ist nur, dass man weiterhin auswählen kann.\nDas bleibt so. Am Mittwoch gibt es ein vegetarisches Gericht, aber niemand wird gezwungen, es zu nehmen. Wir möchten zunächst sehen, ob sich genug Schülerinnen und Schüler dafür interessieren.\nWarum soll der neue Tag gerade am Mittwoch stattfinden?\nIn einer Schülerumfrage haben viele einen Tag in der Mitte der Woche vorgeschlagen. Außerdem können wir mittwochs besonders gut frisches Gemüse von unserem regionalen Lieferanten bekommen.\nUnd wird das Essen dann teurer?\nNein. Wir planen mit saisonalem Gemüse und haben mit dem Lieferanten einen festen Preis vereinbart. Das vegetarische Gericht soll genauso viel kosten wie die anderen Mittagsgerichte.\nWas passiert mit dem Gericht mit Fleisch, das es bisher mittwochs gab?\nEs verschwindet nicht von der Speisekarte. Wir bieten es an einem anderen Wochentag an. So bleibt die Auswahl in der Woche erhalten.\nWie erfahren die Schülerinnen und Schüler, welche Zutaten im Essen sind?\nAn der Ausgabe hängen wir eine Karte mit den Zutaten auf. Allergene werden deutlich markiert. Bei Fragen können die Jugendlichen direkt mit dem Küchenteam sprechen.\nDas finde ich wichtig. Bei meinem Bruder muss man wegen einer Nussallergie sehr genau aufpassen.\nNatürlich. Die Zutatenlisten liegen auch im Sekretariat aus. Wir nehmen die Allergien ernst und prüfen die Verpackungen sorgfältig.\nWie will die Schule herausfinden, ob der Versuch funktioniert?\nNach sechs Wochen machen wir eine kurze anonyme Umfrage. Die Schülerinnen und Schüler können sagen, ob ihnen das Essen schmeckt und was wir ändern sollten. Danach entscheiden wir gemeinsam, ob wir das Angebot fortsetzen.\nVielen Dank für das Gespräch.",
+            "audio_translations": {
+              "fr": "Bienvenue dans notre émission scolaire. Nous parlons aujourd’hui de la proposition de servir un déjeuner végétarien à la cantine le mercredi. Monsieur Becker dirige la cuisine. Lea et Jonas sont élèves dans notre établissement.\nJe trouve l’idée bonne, mais je veux savoir si le repas est vraiment nourrissant. Certaines portions sans viande à l’école étaient assez petites.\nJe suis impatient. Je mange souvent végétarien à la maison et j’aime goûter de nouvelles choses. Il est seulement important que l’on puisse toujours choisir.\nCela restera possible. Le mercredi, il y aura un plat végétarien, mais personne ne sera obligé de le prendre. Nous voulons d’abord voir si assez d’élèves sont intéressés.\nPourquoi choisir précisément le mercredi ?\nDans un sondage auprès des élèves, beaucoup ont proposé un jour au milieu de la semaine. En plus, notre fournisseur régional peut particulièrement bien nous livrer des légumes frais le mercredi.\nLe repas coûtera-t-il plus cher ?\nNon. Nous prévoyons des légumes de saison et nous avons convenu d’un prix fixe avec le fournisseur. Le plat végétarien coûtera autant que les autres déjeuners.\nQu’arrivera-t-il au plat avec viande qui était proposé le mercredi ?\nIl ne disparaîtra pas du menu. Nous le proposerons un autre jour de la semaine. Le choix restera ainsi disponible pendant la semaine.\nComment les élèves sauront-ils quels ingrédients contient le repas ?\nUne fiche avec les ingrédients sera affichée au comptoir. Les allergènes seront indiqués clairement. En cas de question, les jeunes pourront parler directement avec l’équipe de cuisine.\nJe trouve cela important. Mon frère a une allergie aux noix et il faut faire très attention.\nBien sûr. Les listes d’ingrédients seront aussi disponibles au secrétariat. Nous prenons les allergies au sérieux et vérifions soigneusement les emballages.\nComment l’école saura-t-elle si l’essai fonctionne ?\nAprès six semaines, nous ferons un petit sondage anonyme. Les élèves pourront dire si le repas leur plaît et ce qu’il faudrait changer. Ensuite, nous déciderons ensemble de la suite.\nMerci pour cet échange.",
+              "en": "Welcome to our school discussion. Today we are talking about the suggestion to offer a vegetarian lunch in the cafeteria on Wednesdays. Mr Becker runs the kitchen. Lea and Jonas attend our school.\nI like the idea, but I want to know whether the meal will really be filling. Some meat-free portions at school were quite small.\nI am looking forward to it. I often eat vegetarian food at home and enjoy trying new things. The important thing is that we can still choose.\nThat will remain the case. There will be a vegetarian meal on Wednesday, but nobody has to take it. First, we want to see whether enough students are interested.\nWhy choose Wednesday in particular?\nIn a student survey, many people suggested a day in the middle of the week. Also, our regional supplier can deliver fresh vegetables especially well on Wednesdays.\nWill the meal cost more?\nNo. We are planning with seasonal vegetables and have agreed on a fixed price with the supplier. The vegetarian meal should cost the same as the other lunches.\nWhat will happen to the meat dish that used to be served on Wednesdays?\nIt will not disappear from the menu. We will offer it on another day of the week. The choices will therefore remain available during the week.\nHow will students know what ingredients are in the food?\nA card with the ingredients will be displayed at the serving counter. Allergens will be clearly marked. Students can speak directly to the kitchen team if they have questions.\nI think that is important. My brother has a nut allergy, so we have to be very careful.\nOf course. Ingredient lists will also be available in the school office. We take allergies seriously and check the packaging carefully.\nHow will the school find out whether the trial works?\nAfter six weeks, we will run a short anonymous survey. Students can say whether they like the food and what should change. Then we will decide together whether to continue the offer.\nThank you for the discussion.",
+              "ar": "مرحبًا بكم في نقاش المدرسة. نتحدث اليوم عن اقتراح تقديم وجبة غداء نباتية في المقصف أيام الأربعاء. يدير السيد بيكر المطبخ، وليا ويوناس طالبان في مدرستنا.\nتعجبني الفكرة، لكن أريد أن أعرف إن كانت الوجبة مشبعة فعلًا. كانت بعض الحصص الخالية من اللحم في المدرسة صغيرة جدًا.\nأنا متحمس لذلك. أتناول الطعام النباتي كثيرًا في المنزل وأحب تجربة أطباق جديدة. المهم أن يبقى الاختيار متاحًا.\nسيبقى الأمر كذلك. سيُقدَّم طبق نباتي يوم الأربعاء، لكن لن يُجبر أحد على تناوله. نريد أولًا أن نعرف إن كان عدد كافٍ من الطلاب مهتمًا.\nلماذا اختير يوم الأربعاء تحديدًا؟\nاقترح كثير من الطلاب في استطلاع أن يكون اليوم في منتصف الأسبوع. كما يستطيع موردنا المحلي توصيل الخضروات الطازجة إلينا يوم الأربعاء بسهولة أكبر.\nهل ستصبح الوجبة أغلى؟\nلا. سنستخدم خضروات الموسم واتفقنا مع المورد على سعر ثابت. وستكون الوجبة النباتية بالسعر نفسه مثل بقية وجبات الغداء.\nماذا سيحدث للطبق الذي يحتوي على اللحم وكان يُقدم يوم الأربعاء؟\nلن يُحذف من القائمة. سنقدمه في يوم آخر من الأسبوع، وبذلك يبقى الاختيار متاحًا خلال الأسبوع.\nكيف سيعرف الطلاب مكونات الطعام؟\nسنعلق بطاقة بالمكونات عند مكان التقديم، وسنوضح مسببات الحساسية بوضوح. ويمكن للطلاب التحدث مباشرة مع فريق المطبخ عند وجود أسئلة.\nأرى أن هذا مهم. لدى أخي حساسية من المكسرات، لذلك ينبغي الانتباه جيدًا.\nبالطبع. ستتوفر قوائم المكونات أيضًا في مكتب المدرسة. نأخذ الحساسية على محمل الجد ونفحص العبوات بعناية.\nكيف ستعرف المدرسة إن كانت التجربة ناجحة؟\nبعد ستة أسابيع سنجري استبيانًا قصيرًا ومجهولًا. سيتمكن الطلاب من إبداء رأيهم في الطعام واقتراح ما ينبغي تغييره. وبعدها سنقرر معًا ما إذا كنا سنواصل العرض.\nشكرًا لكم على هذا النقاش."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 60,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m10h0401",
+                "prompt": "Warum wurde der Mittwoch vorgeschlagen?",
+                "options": [
+                  "Viele Schüler wünschten sich einen Tag in der Wochenmitte.",
+                  "Die Küche ist an diesem Tag geschlossen.",
+                  "Es gibt dann weniger Unterricht."
+                ],
+                "answer": 0,
+                "why": "Viele Schüler schlugen in einer Umfrage einen Tag in der Mitte der Woche vor.",
+                "evidence": "In einer Schülerumfrage haben viele einen Tag in der Mitte der Woche vorgeschlagen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Pourquoi le mercredi a-t-il été proposé ?",
+                    "options": [
+                      "Beaucoup d’élèves voulaient un jour au milieu de la semaine.",
+                      "La cuisine est fermée ce jour-là.",
+                      "Il y a moins de cours."
+                    ],
+                    "why": "Beaucoup d’élèves ont proposé un jour au milieu de la semaine."
+                  },
+                  "en": {
+                    "prompt": "Why was Wednesday suggested?",
+                    "options": [
+                      "Many students wanted a day in the middle of the week.",
+                      "The kitchen is closed that day.",
+                      "There are fewer lessons."
+                    ],
+                    "why": "Many students suggested a midweek day in the survey."
+                  },
+                  "ar": {
+                    "prompt": "لماذا اقتُرح يوم الأربعاء؟",
+                    "options": [
+                      "أراد كثير من الطلاب يومًا في منتصف الأسبوع.",
+                      "المطبخ مغلق في ذلك اليوم.",
+                      "توجد دروس أقل."
+                    ],
+                    "why": "اقترح كثير من الطلاب في الاستطلاع يومًا في منتصف الأسبوع."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0402",
+                "prompt": "Was ist Leas Sorge?",
+                "options": [
+                  "Das vegetarische Essen macht nicht satt.",
+                  "Die Mensa ist zu weit weg.",
+                  "Die Umfrage dauert zu lange."
+                ],
+                "answer": 0,
+                "why": "Lea möchte sicher sein, dass die Portionen ausreichend groß sind.",
+                "evidence": "ob das Essen wirklich satt macht",
+                "translations": {
+                  "fr": {
+                    "prompt": "Quelle est l’inquiétude de Lea ?",
+                    "options": [
+                      "Le repas végétarien ne rassasie pas.",
+                      "La cantine est trop loin.",
+                      "Le sondage dure trop longtemps."
+                    ],
+                    "why": "Elle craint que le repas végétarien ne soit pas assez nourrissant."
+                  },
+                  "en": {
+                    "prompt": "What is Lea concerned about?",
+                    "options": [
+                      "The vegetarian meal may not be filling.",
+                      "The cafeteria is too far away.",
+                      "The survey takes too long."
+                    ],
+                    "why": "She is concerned that the portions may not be filling enough."
+                  },
+                  "ar": {
+                    "prompt": "ما الذي يقلق ليا؟",
+                    "options": [
+                      "أن الطعام النباتي غير مشبع.",
+                      "أن المقصف بعيد جدًا.",
+                      "أن الاستبيان يستغرق وقتًا طويلًا."
+                    ],
+                    "why": "تخشى ألا تكون الوجبة النباتية مشبعة بما يكفي."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0403",
+                "prompt": "Wie viel soll das vegetarische Essen kosten?",
+                "options": [
+                  "Weniger als die anderen Gerichte.",
+                  "Genauso viel wie die anderen Mittagsgerichte.",
+                  "Doppelt so viel."
+                ],
+                "answer": 1,
+                "why": "Der Preis bleibt gleich wie bei den anderen Mittagsgerichten.",
+                "evidence": "soll genauso viel kosten wie die anderen Mittagsgerichte",
+                "translations": {
+                  "fr": {
+                    "prompt": "كم سيبلغ سعر الوجبة النباتية؟",
+                    "options": [
+                      "أقل من الأطباق الأخرى.",
+                      "السعر نفسه مثل بقية وجبات الغداء.",
+                      "ضعف السعر."
+                    ],
+                    "why": "سيكون سعرها مساويًا لسعر بقية وجبات الغداء."
+                  },
+                  "en": {
+                    "prompt": "How much will the vegetarian meal cost?",
+                    "options": [
+                      "Less than the other meals.",
+                      "The same as other lunches.",
+                      "Twice as much."
+                    ],
+                    "why": "It will cost the same as the other lunches."
+                  },
+                  "ar": {
+                    "prompt": "كم سيبلغ سعر الوجبة النباتية؟",
+                    "options": [
+                      "أقل من الأطباق الأخرى.",
+                      "السعر نفسه مثل بقية وجبات الغداء.",
+                      "ضعف السعر."
+                    ],
+                    "why": "سيكون سعرها مساويًا لبقية وجبات الغداء."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0404",
+                "prompt": "Was passiert mit dem bisherigen Fleischgericht am Mittwoch?",
+                "options": [
+                  "Es kommt an einem anderen Wochentag auf die Speisekarte.",
+                  "Es wird ganz gestrichen.",
+                  "Es wird nur noch am Wochenende angeboten."
+                ],
+                "answer": 0,
+                "why": "Das Gericht bleibt im Angebot und wird an einem anderen Tag serviert.",
+                "evidence": "Wir bieten es an einem anderen Wochentag an.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que devient le plat avec viande du mercredi ?",
+                    "options": [
+                      "Il sera proposé un autre jour de la semaine.",
+                      "Il sera totalement supprimé.",
+                      "Il sera proposé seulement le week-end."
+                    ],
+                    "why": "Le plat restera proposé un autre jour de la semaine."
+                  },
+                  "en": {
+                    "prompt": "What happens to the Wednesday meat dish?",
+                    "options": [
+                      "It will be offered on another weekday.",
+                      "It will be removed completely.",
+                      "It will only be served at weekends."
+                    ],
+                    "why": "It will remain on the menu on another day."
+                  },
+                  "ar": {
+                    "prompt": "ماذا سيحدث لطبق اللحم الذي كان يُقدم يوم الأربعاء؟",
+                    "options": [
+                      "سيُقدم في يوم آخر من الأسبوع.",
+                      "سيُحذف تمامًا.",
+                      "سيُقدم في عطلة نهاية الأسبوع فقط."
+                    ],
+                    "why": "سيبقى ضمن القائمة في يوم آخر."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0405",
+                "prompt": "Wie informiert die Mensa über Allergene?",
+                "options": [
+                  "Sie markiert sie deutlich auf der Zutatenkarte.",
+                  "Sie informiert nur mündlich.",
+                  "Sie schreibt sie erst nach dem Essen auf."
+                ],
+                "answer": 0,
+                "why": "Die Karte zeigt die Zutaten, und Allergene werden deutlich markiert.",
+                "evidence": "Allergene werden deutlich markiert.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Comment la cantine indique-t-elle les allergènes ?",
+                    "options": [
+                      "Elle les signale clairement sur la fiche des ingrédients.",
+                      "Elle les indique uniquement oralement.",
+                      "Elle les écrit après le repas."
+                    ],
+                    "why": "Les allergènes seront clairement indiqués sur la fiche."
+                  },
+                  "en": {
+                    "prompt": "How will the cafeteria identify allergens?",
+                    "options": [
+                      "They will be clearly marked on the ingredient card.",
+                      "They will only be mentioned orally.",
+                      "They will be written down after the meal."
+                    ],
+                    "why": "Allergens will be clearly marked on the card."
+                  },
+                  "ar": {
+                    "prompt": "كيف سيُعلن المقصف عن مسببات الحساسية؟",
+                    "options": [
+                      "سيضعها بوضوح على بطاقة المكونات.",
+                      "سيخبر عنها شفهيًا فقط.",
+                      "سيكتبها بعد الوجبة."
+                    ],
+                    "why": "ستُذكر مسببات الحساسية بوضوح على البطاقة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0406",
+                "prompt": "Wo kann man die Zutatenlisten zusätzlich ansehen?",
+                "options": [
+                  "Im Sekretariat.",
+                  "Im Lehrerzimmer.",
+                  "Im Supermarkt."
+                ],
+                "answer": 0,
+                "why": "Die Listen liegen zusätzlich im Sekretariat aus.",
+                "evidence": "Die Zutatenlisten liegen auch im Sekretariat aus.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Où peut-on consulter les listes d’ingrédients ?",
+                    "options": [
+                      "Au secrétariat.",
+                      "En salle des professeurs.",
+                      "Au supermarché."
+                    ],
+                    "why": "Elles seront aussi disponibles au secrétariat."
+                  },
+                  "en": {
+                    "prompt": "Where else can the ingredient lists be seen?",
+                    "options": [
+                      "In the school office.",
+                      "In the staff room.",
+                      "At the supermarket."
+                    ],
+                    "why": "They will also be available in the school office."
+                  },
+                  "ar": {
+                    "prompt": "أين يمكن الاطلاع على قوائم المكونات أيضًا؟",
+                    "options": [
+                      "في مكتب المدرسة.",
+                      "في غرفة المعلمين.",
+                      "في المتجر."
+                    ],
+                    "why": "ستتوفر القوائم أيضًا في مكتب المدرسة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0407",
+                "prompt": "Wann findet die anonyme Umfrage statt?",
+                "options": [
+                  "Nach sechs Wochen.",
+                  "Nach sechs Monaten.",
+                  "Am ersten Tag."
+                ],
+                "answer": 0,
+                "why": "Die Schule sammelt nach sechs Wochen Rückmeldungen.",
+                "evidence": "Nach sechs Wochen machen wir eine kurze anonyme Umfrage.",
+                "translations": {
+                  "fr": {
+                    "prompt": "متى سيُجرى الاستبيان المجهول؟",
+                    "options": [
+                      "بعد ستة أسابيع.",
+                      "بعد ستة أشهر.",
+                      "في اليوم الأول."
+                    ],
+                    "why": "سيُجرى الاستبيان بعد ستة أسابيع."
+                  },
+                  "en": {
+                    "prompt": "When will the anonymous survey take place?",
+                    "options": [
+                      "After six weeks.",
+                      "After six months.",
+                      "On the first day."
+                    ],
+                    "why": "The survey will take place after six weeks."
+                  },
+                  "ar": {
+                    "prompt": "متى سيُجرى الاستبيان المجهول؟",
+                    "options": [
+                      "بعد ستة أسابيع.",
+                      "بعد ستة أشهر.",
+                      "في اليوم الأول."
+                    ],
+                    "why": "سيُجرى بعد ستة أسابيع."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m10h0408",
+                "prompt": "Was findet Jonas besonders wichtig?",
+                "options": [
+                  "Dass die Schülerinnen und Schüler weiterhin wählen können.",
+                  "Dass es jeden Tag ein vegetarisches Gericht gibt.",
+                  "Dass die Portionen kostenlos sind."
+                ],
+                "answer": 0,
+                "why": "Jonas betont, dass die Wahl bestehen bleiben soll.",
+                "evidence": "Wichtig ist nur, dass man weiterhin auswählen kann.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Qu’est-ce qui est particulièrement important pour Jonas ?",
+                    "options": [
+                      "Que les élèves puissent toujours choisir.",
+                      "Qu’un plat végétarien soit proposé chaque jour.",
+                      "Que les portions soient gratuites."
+                    ],
+                    "why": "Il insiste sur le maintien du choix."
+                  },
+                  "en": {
+                    "prompt": "What does Jonas consider especially important?",
+                    "options": [
+                      "That students can still choose.",
+                      "That there is a vegetarian dish every day.",
+                      "That portions are free."
+                    ],
+                    "why": "He stresses that students should keep a choice."
+                  },
+                  "ar": {
+                    "prompt": "ما الأمر المهم جدًا بالنسبة إلى يوناس؟",
+                    "options": [
+                      "أن يبقى الاختيار متاحًا للطلاب.",
+                      "أن يُقدم طبق نباتي كل يوم.",
+                      "أن تكون الوجبات مجانية."
+                    ],
+                    "why": "يؤكد ضرورة بقاء الاختيار متاحًا للطلاب."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-10",
+              "source_skill": "hoeren",
+              "part": 4,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "oesd-b1-m10-schreiben",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD B1 · Schreiben · Modelltest 10",
+        "minutes": 60,
+        "pass": 60,
+        "skill": "schreiben",
+        "catalog_number": 10,
+        "exam_group_id": "oesd-b1-modelltest-10",
+        "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+        "preparation_minutes": 0,
+        "parts": [
+          {
+            "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+            "instruction": "Ihr Freund hat an einem Kochkurs teilgenommen und möchte ein Rezept mit Ihnen ausprobieren. Schreiben Sie ihm: sagen Sie, ob Sie Zeit haben, fragen Sie nach dem Gericht, bieten Sie Hilfe beim Einkauf an und schlagen Sie einen Termin vor. Etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "Votre ami a suivi un cours de cuisine et veut essayer une recette avec vous. Dites si vous êtes disponible, demandez quel plat, proposez de faire les courses et suggérez une date. Environ 80 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "Your friend attended a cooking class and wants to try a recipe with you. Say if you are free, ask about the dish, offer to shop and suggest a date. About 80 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "شارك صديقك في دورة طبخ ويريد تجربة وصفة معك. اكتب إن كنت متاحًا، واسأل عن الطبق، واعرض المساعدة في التسوق، واقترح موعدًا. نحو 80 كلمة."
+              }
+            },
+            "recommended_minutes": 20,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-10-schreiben-01",
+                "prompt": "Ihr Freund hat an einem Kochkurs teilgenommen und möchte ein Rezept mit Ihnen ausprobieren. Schreiben Sie ihm: sagen Sie, ob Sie Zeit haben, fragen Sie nach dem Gericht, bieten Sie Hilfe beim Einkauf an und schlagen Sie einen Termin vor. Etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all task points, format and purpose",
+                  "Kohärenz: clear organization and linking",
+                  "Wortschatz/Register: appropriate B1 language and register",
+                  "Grammatik/Rechtschreibung: understandable and reasonably accurate"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 90,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Votre ami a suivi un cours de cuisine et veut essayer une recette avec vous. Dites si vous êtes disponible, demandez quel plat, proposez de faire les courses et suggérez une date. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your friend attended a cooking class and wants to try a recipe with you. Say if you are free, ask about the dish, offer to shop and suggest a date. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "شارك صديقك في دورة طبخ ويريد تجربة وصفة معك. اكتب إن كنت متاحًا، واسأل عن الطبق، واعرض المساعدة في التسوق، واقترح موعدًا. نحو 80 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+            "instruction": "In einem Forum wird gefragt: „Sollten Menschen häufiger selbst kochen?“ Schreiben Sie Ihre Meinung, nennen Sie Gründe und ein Beispiel aus Ihrem Alltag und erwähnen Sie einen möglichen Nachteil. Etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "Un forum demande : « Les gens devraient-ils cuisiner eux-mêmes plus souvent ? » Donnez votre avis, des raisons, un exemple quotidien et un inconvénient possible. Environ 80 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "A forum asks: “Should people cook for themselves more often?” Give your opinion, reasons, a daily-life example and one possible disadvantage. About 80 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "يسأل منتدى: «هل ينبغي للناس الطهي بأنفسهم أكثر؟» اكتب رأيك وأسبابه ومثالًا يوميًا وعيبًا محتملًا. نحو 80 كلمة."
+              }
+            },
+            "recommended_minutes": 25,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-10-schreiben-02",
+                "prompt": "In einem Forum wird gefragt: „Sollten Menschen häufiger selbst kochen?“ Schreiben Sie Ihre Meinung, nennen Sie Gründe und ein Beispiel aus Ihrem Alltag und erwähnen Sie einen möglichen Nachteil. Etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all task points, format and purpose",
+                  "Kohärenz: clear organization and linking",
+                  "Wortschatz/Register: appropriate B1 language and register",
+                  "Grammatik/Rechtschreibung: understandable and reasonably accurate"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 90,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Un forum demande : « Les gens devraient-ils cuisiner eux-mêmes plus souvent ? » Donnez votre avis, des raisons, un exemple quotidien et un inconvénient possible. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "A forum asks: “Should people cook for themselves more often?” Give your opinion, reasons, a daily-life example and one possible disadvantage. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "يسأل منتدى: «هل ينبغي للناس الطهي بأنفسهم أكثر؟» اكتب رأيك وأسبابه ومثالًا يوميًا وعيبًا محتملًا. نحو 80 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+            "instruction": "Sie können an einem vereinbarten Termin in der Ernährungsberatung nicht teilnehmen. Schreiben Sie eine kurze Nachricht: entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen Ersatztermin. Etwa 40 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "Vous ne pouvez pas participer à un rendez-vous prévu avec le service de conseil nutritionnel. Excusez-vous, indiquez la raison et demandez une autre date. Environ 40 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "You cannot attend a scheduled appointment with the nutrition advice service. Apologize, give the reason and ask for another date. About 40 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "لا تستطيع حضور موعد مقرر للاستشارة الغذائية. اعتذر، واذكر السبب، واطلب موعدًا بديلًا. نحو 40 كلمة."
+              }
+            },
+            "recommended_minutes": 15,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-10-schreiben-03",
+                "prompt": "Sie können an einem vereinbarten Termin in der Ernährungsberatung nicht teilnehmen. Schreiben Sie eine kurze Nachricht: entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen Ersatztermin. Etwa 40 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all task points, format and purpose",
+                  "Kohärenz: clear organization and linking",
+                  "Wortschatz/Register: appropriate B1 language and register",
+                  "Grammatik/Rechtschreibung: understandable and reasonably accurate"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 50,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous ne pouvez pas participer à un rendez-vous prévu avec le service de conseil nutritionnel. Excusez-vous, indiquez la raison et demandez une autre date. Environ 40 mots."
+                  },
+                  "en": {
+                    "prompt": "You cannot attend a scheduled appointment with the nutrition advice service. Apologize, give the reason and ask for another date. About 40 words."
+                  },
+                  "ar": {
+                    "prompt": "لا تستطيع حضور موعد مقرر للاستشارة الغذائية. اعتذر، واذكر السبب، واطلب موعدًا بديلًا. نحو 40 كلمة."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "original-content-ready"
+      }
+    },
+    {
+      "model": "oesd-b1-m10-sprechen",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD B1 · Sprechen · Modelltest 10",
+        "minutes": 15,
+        "pass": 60,
+        "skill": "sprechen",
+        "catalog_number": 10,
+        "exam_group_id": "oesd-b1-modelltest-10",
+        "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+        "preparation_minutes": 15,
+        "parts": [
+          {
+            "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+            "instruction": "Planen Sie einen internationalen Essensabend für Ihre Sprachgruppe. Besprechen Sie Gerichte, Beiträge der Teilnehmenden, Einkauf, Raum und Organisation.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "خططا أمسية طعام دولية لمجموعة اللغة. ناقشا الأطباق ومساهمات المشاركين والتسوق والمكان والتنظيم."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "Plan an international food evening for your language group. Discuss dishes, participants’ contributions, shopping, venue and organization."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "خططا أمسية طعام عالمية لمجموعة اللغة. ناقشا الأطباق ومساهمات المشاركين والتسوق والمكان والتنظيم."
+              }
+            },
+            "recommended_minutes": 4,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-10-sprechen-01",
+                "prompt": "Planen Sie einen internationalen Essensabend für Ihre Sprachgruppe. Besprechen Sie Gerichte, Beiträge der Teilnehmenden, Einkauf, Raum und Organisation.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: relevant content and examples",
+                  "Kohärenz: clear and connected presentation",
+                  "Wortschatz/Grammatik: understandable B1 range and control",
+                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "خططا أمسية طعام دولية لمجموعة اللغة. ناقشا الأطباق ومساهمات المشاركين والتسوق والمكان والتنظيم."
+                  },
+                  "en": {
+                    "prompt": "Plan an international food evening for your language group. Discuss dishes, participants’ contributions, shopping, venue and organization."
+                  },
+                  "ar": {
+                    "prompt": "خططا أمسية طعام عالمية لمجموعة اللغة. ناقشا الأطباق ومساهمات المشاركين والتسوق والمكان والتنظيم."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+            "instruction": "Sprechen Sie etwa drei Minuten über „Essen und Gesundheit“. Erzählen Sie, welche Essgewohnheiten Sie wichtig finden, was Sie gern essen und wie man im Alltag auf eine ausgewogene Ernährung achten kann.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "Parlez environ trois minutes de l’alimentation et de la santé : habitudes importantes, plats appréciés et façons de manger équilibré au quotidien."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "Speak for about three minutes on “Food and health”: important eating habits, foods you enjoy and ways to eat a balanced diet in daily life."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "تحدث نحو ثلاث دقائق عن «الطعام والصحة»: العادات الغذائية المهمة، وما تحب تناوله، وكيفية الحفاظ على توازن الغذاء يوميًا."
+              }
+            },
+            "recommended_minutes": 3,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-10-sprechen-02",
+                "prompt": "Sprechen Sie etwa drei Minuten über „Essen und Gesundheit“. Erzählen Sie, welche Essgewohnheiten Sie wichtig finden, was Sie gern essen und wie man im Alltag auf eine ausgewogene Ernährung achten kann.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: relevant content and examples",
+                  "Kohärenz: clear and connected presentation",
+                  "Wortschatz/Grammatik: understandable B1 range and control",
+                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Parlez environ trois minutes de l’alimentation et de la santé : habitudes importantes, plats appréciés et façons de manger équilibré au quotidien."
+                  },
+                  "en": {
+                    "prompt": "Speak for about three minutes on “Food and health”: important eating habits, foods you enjoy and ways to eat a balanced diet in daily life."
+                  },
+                  "ar": {
+                    "prompt": "تحدث نحو ثلاث دقائق عن «الطعام والصحة»: العادات الغذائية المهمة، وما تحب تناوله، وكيفية الحفاظ على توازن الغذاء يوميًا."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+            "instruction": "Hören Sie den Kurzvortrag Ihrer Partnerin oder Ihres Partners über Essen und Gesundheit. Reagieren Sie passend und stellen Sie eine Frage dazu.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "Écoutez l’exposé de votre partenaire sur l’alimentation et la santé. Réagissez et posez une question."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "Listen to your partner’s talk about food and health. Respond appropriately and ask one question."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "استمع إلى عرض شريكك عن الطعام والصحة. علّق بما يناسب واطرح سؤالًا."
+              }
+            },
+            "recommended_minutes": 2,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-10-sprechen-03",
+                "prompt": "Hören Sie den Kurzvortrag Ihrer Partnerin oder Ihres Partners über Essen und Gesundheit. Reagieren Sie passend und stellen Sie eine Frage dazu.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: relevant content and examples",
+                  "Kohärenz: clear and connected presentation",
+                  "Wortschatz/Grammatik: understandable B1 range and control",
+                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Écoutez l’exposé de votre partenaire sur l’alimentation et la santé. Réagissez et posez une question."
+                  },
+                  "en": {
+                    "prompt": "Listen to your partner’s talk about food and health. Respond appropriately and ask one question."
+                  },
+                  "ar": {
+                    "prompt": "استمع إلى عرض شريكك عن الطعام والصحة. علّق بما يناسب واطرح سؤالًا."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "original-content-ready"
+      }
+    }
+  ]
+}
