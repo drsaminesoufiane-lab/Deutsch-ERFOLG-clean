@@ -4,6 +4,6 @@ Les fichiers sources des dix modèles restent inchangés. Le script prépare des
 
 - `python3 content-production/open-production-preparation/prepare_goethe_b1.py --check` contrôle les dix modèles et leurs 60 tâches.
 - `python3 content-production/open-production-preparation/prepare_goethe_b1.py --output /chemin/vers/un-dossier-vide` produit dix fichiers de travail. Les fichiers existants ne sont jamais écrasés.
-- `goethe-b1-examples.json` contient vingt-quatre exemples originaux pour M01 à M04, destinés à la correction après remise. Ils restent séparés des contenus visibles avant remise.
+- `goethe-b1-examples.json` contient soixante exemples originaux pour M01 à M10, destinés à la correction après remise. Ils restent séparés des contenus visibles avant remise.
 
 Les durées courtes des activités orales sont des indications d'entraînement. La préparation et l'épreuve à deux sont distinctes. Les barèmes et exemples restent pédagogiques. Une relecture humaine des consignes, traductions et critères est nécessaire avant publication. Aucun import distant n'est effectué.
