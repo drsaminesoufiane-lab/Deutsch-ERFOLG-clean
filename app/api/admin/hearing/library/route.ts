@@ -11,9 +11,9 @@ export const dynamic='force-dynamic'
 export const maxDuration=60
 const reply=(body:unknown,status=200)=>NextResponse.json(body,{status,headers:{'Cache-Control':'private, no-store'}})
 function db(){const url=process.env.NEXT_PUBLIC_SUPABASE_URL,key=process.env.SUPABASE_SERVICE_ROLE_KEY;if(!url||!key)throw new Error('metadata_store_unavailable');return createClient(url,key,{auth:{persistSession:false,autoRefreshToken:false}})}
-async function guard(req:Request){try{return await examAdmin(req)}catch(e){throw e}}
+async function guard(req:Request){try{return await examAdmin(req,'exam_editor')}catch(e){throw e}}
 function normalizeScript(value:HearingScript):HearingScript{return {turns:value.turns.map(t=>({speaker:t.speaker,text:t.text,...(t.style?{style:t.style}:{})})),speakers:value.speakers.map(s=>({speaker:s.speaker,voice:s.voice})),...(value.style?{style:value.style}:{})}}
-export async function GET(req:Request){try{await guard(req);const client=db();const {data,error}=await client.rpc('de_exam_v8_hearing_library');if(error)throw new Error('library_metadata_unavailable');return reply({assets:data||[],storageConfigured:hearingCloudinaryConfigured(),format:{mimeType:'audio/mpeg',sampleRate:24000,channels:1,bitrateKbps:64}})}catch(e){return reply({error:e instanceof ExamAdminError?e.code:'library_unavailable'},e instanceof ExamAdminError?e.status:503)}}
+export async function GET(req:Request){try{const admin=await guard(req);const {data,error}=await admin.db.rpc('de_exam_v8_pedagogy_hearing_library');if(error)throw new Error('library_metadata_unavailable');return reply({assets:data||[],storageConfigured:hearingCloudinaryConfigured(),format:{mimeType:'audio/mpeg',sampleRate:24000,channels:1,bitrateKbps:64}})}catch(e){return reply({error:e instanceof ExamAdminError?e.code:'library_unavailable'},e instanceof ExamAdminError?e.status:503)}}
 export async function POST(req:Request){
  let administrator:Awaited<ReturnType<typeof guard>>
  try{administrator=await guard(req)}catch(e){return reply({error:e instanceof ExamAdminError?e.code:'admin_only'},e instanceof ExamAdminError?e.status:403)}
@@ -22,7 +22,22 @@ export async function POST(req:Request){
  try{body=await req.json()}catch{return reply({error:'invalid_json'},400)}
  if(body.action==='review'){
   if(!body.asset||typeof body.approve!=='boolean')return reply({error:'invalid_review'},400)
-  const reviewer=(await examAdmin(req)).user
+  const {error:scopeError}=await administrator.db.rpc('de_exam_v8_pedagogy_hearing_scope',{p_links:body.links||[],p_asset:body.asset})
+  if(scopeError)return reply({error:'editable_asset_required'},403)
+  const reviewer=administrator.user
+  if(body.approve){
+   if(!Array.isArray(body.links)||!body.links.length||body.links.some(l=>!l||typeof l.revision!=='string'||!Number.isInteger(l.part)||l.part<0))return reply({error:'invalid_audio_links'},400)
+   const {data:library,error:libraryError}=await client.rpc('de_exam_v8_hearing_library')
+   const asset=(library as {id:string;content_hash:string;state:string}[]|null)?.find(a=>a.id===body.asset)
+   if(libraryError||!asset||asset.state!=='review')return reply({error:'asset_not_reviewable'},409)
+   for(const link of body.links){
+    const {data:source,error:sourceError}=await administrator.db.rpc('de_exam_v8_pedagogy_hearing_script',{p_revision:link.revision,p_part:link.part})
+    if(sourceError||!source?.script)return reply({error:'source_script_unavailable'},409)
+    const rawHash=createHash('sha256').update(JSON.stringify(source.script)).digest('hex')
+    const normalizedHash=createHash('sha256').update(JSON.stringify(normalizeScript(source.script as HearingScript))).digest('hex')
+    if(asset.content_hash!==rawHash&&asset.content_hash!==normalizedHash)return reply({error:'source_script_changed'},409)
+   }
+  }
   const {data,error}=await client.rpc('de_exam_v8_hearing_asset_review',{p_asset:body.asset,p_approve:body.approve,p_note:body.note||null,p_links:body.links||[],p_reviewer:reviewer})
   if(error)return reply({error:'review_failed'},409);return reply(data)
  }
@@ -35,8 +50,10 @@ export async function POST(req:Request){
  const targetWpm=Number(body.targetWpm??(level==='b1'?132.5:147.5)),minWpm=level==='b1'?125:140,maxWpm=level==='b1'?140:155
  if(!Number.isFinite(targetWpm)||targetWpm<minWpm||targetWpm>maxWpm)return reply({error:'target_wpm_out_of_level_range'},400)
  if(body.links.some(link=>!link||typeof link.revision!=='string'||!Number.isInteger(link.part)||link.part<0))return reply({error:'invalid_audio_links'},400)
+ const {error:scopeError}=await administrator.db.rpc('de_exam_v8_pedagogy_hearing_scope',{p_links:body.links})
+ if(scopeError)return reply({error:'editable_draft_required'},403)
  const sources=[] as {script:HearingScript;level:'b1'|'b2'}[]
- for(const link of body.links){const {data,error}=await administrator.db.rpc('de_exam_v8_hearing_admin_script',{p_revision:link.revision,p_part:link.part});if(error||!data?.script)return reply({error:'source_script_unavailable'},400);sources.push({script:normalizeScript(data.script as HearingScript),level:data.level})}
+ for(const link of body.links){const {data,error}=await administrator.db.rpc('de_exam_v8_pedagogy_hearing_script',{p_revision:link.revision,p_part:link.part});if(error||!data?.script)return reply({error:'source_script_unavailable'},400);sources.push({script:normalizeScript(data.script as HearingScript),level:data.level})}
  if(sources.some(source=>source.level!==level))return reply({error:'source_level_mismatch'},400)
  const script=sources[0].script
  const selectedFingerprint=(value:HearingScript)=>audioFingerprint({text:value.turns,speakers:value.speakers,model,generation:{level,targetWpm,style:value.style||'',format:'mp3-mono-64-24k'}})

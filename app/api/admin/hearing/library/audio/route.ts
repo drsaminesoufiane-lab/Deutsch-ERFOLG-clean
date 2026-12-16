@@ -7,9 +7,11 @@ export const runtime='nodejs'
 export const dynamic='force-dynamic'
 const reply=(body:unknown,status=200)=>NextResponse.json(body,{status,headers:{'Cache-Control':'private, no-store'}})
 export async function POST(req:Request){try{
- await examAdmin(req)
+ const admin=await examAdmin(req,'exam_editor')
  if(!hearingCloudinaryConfigured())return reply({error:'cloudinary_not_configured'},503)
  const {asset}=await req.json() as {asset?:string};if(!asset)return reply({error:'invalid_asset'},400)
+ const {error:scopeError}=await admin.db.rpc('de_exam_v8_pedagogy_hearing_scope',{p_links:[],p_asset:asset})
+ if(scopeError)return reply({error:'editable_asset_required'},403)
  const url=process.env.NEXT_PUBLIC_SUPABASE_URL,key=process.env.SUPABASE_SERVICE_ROLE_KEY;if(!url||!key)return reply({error:'metadata_store_unavailable'},503)
  const db=createClient(url,key,{auth:{persistSession:false,autoRefreshToken:false}}),{data,error}=await db.rpc('de_exam_v8_hearing_library')
  if(error)return reply({error:'library_metadata_unavailable'},503)

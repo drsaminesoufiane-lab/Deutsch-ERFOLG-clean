@@ -11,12 +11,14 @@ export const maxDuration=60
 const reply=(body:unknown,status=200)=>NextResponse.json(body,{status,headers:{'Cache-Control':'private, no-store'}})
 export async function POST(req:Request){
  try{
-  const admin=await examAdmin(req)
+  const admin=await examAdmin(req,'exam_editor')
   if(!hearingCloudinaryConfigured())return reply({error:'cloudinary_not_configured'},503)
   const form=await req.formData(),file=form.get('audio'),revision=String(form.get('revision')||''),part=Number(form.get('part')),level=String(form.get('level')||'')
   if(!(file instanceof File)||!revision||!Number.isInteger(part)||part<0||!['b1','b2'].includes(level))return reply({error:'invalid_import'},400)
   if(file.size<1024||file.size>20*1024*1024)return reply({error:'audio_file_size_limit'},413)
-  const {data:source,error:sourceError}=await admin.db.rpc('de_exam_v8_hearing_admin_script',{p_revision:revision,p_part:part})
+  const {error:scopeError}=await admin.db.rpc('de_exam_v8_pedagogy_hearing_scope',{p_links:[{revision,part}]})
+  if(scopeError)return reply({error:'editable_draft_required'},403)
+  const {data:source,error:sourceError}=await admin.db.rpc('de_exam_v8_pedagogy_hearing_script',{p_revision:revision,p_part:part})
   if(sourceError||!source?.script)return reply({error:'source_script_unavailable'},400)
   if(source.level!==level)return reply({error:'source_level_mismatch'},409)
   const bytes=Buffer.from(await file.arrayBuffer())
