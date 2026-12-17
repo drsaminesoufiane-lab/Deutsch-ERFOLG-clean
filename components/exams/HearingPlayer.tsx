@@ -6,11 +6,12 @@ import {getHearingAudio,HEARING_PRACTICE_RATES} from './hearing-ui'
 import s from './hearing-studio.module.css'
 import SegmentedHearingPlayer from './SegmentedHearingPlayer'
 import type {HearingCue} from '@/lib/exams/hearing-cues'
+import {hearingPreparation} from '@/lib/exams/hearing-preparation'
 
 const wave=Array.from({length:42},(_,i)=>8+Math.round(27*Math.abs(Math.sin(i*1.77)*Math.cos(i*.39))))
 const clock=(seconds:number)=>Number.isFinite(seconds)?Math.floor(seconds/60)+':'+String(Math.floor(seconds%60)).padStart(2,'0'):'0:00'
 
-export default function HearingPlayer({revision,provider,level,part,partIndex,mode,attempt,onTechnicalError,onReady}:{revision:string;provider:Provider;level:Level;part:string;partIndex:number;mode:string;attempt:string;onTechnicalError?:()=>void;onReady?:()=>void}){
+export default function HearingPlayer({revision,provider,level,part,partIndex,modelNumber,mode,attempt,onTechnicalError,onReady}:{revision:string;provider:Provider;level:Level;part:string;partIndex:number;modelNumber:number|null;mode:string;attempt:string;onTechnicalError?:()=>void;onReady?:()=>void}){
  const audio=useRef<HTMLAudioElement>(null),url=useRef('')
  const [cues,setCues]=useState<readonly HearingCue[]>()
  const [src,setSrc]=useState(''),[error,setError]=useState(''),[plays,setPlays]=useState(0),[rate,setRate]=useState(1),[retry,setRetry]=useState(0),[prep,setPrep]=useState(10)
@@ -18,7 +19,7 @@ export default function HearingPlayer({revision,provider,level,part,partIndex,mo
  const modularB1=(provider==='goethe'||provider==='oesd')&&level==='b1'
  const limit=mode==='exam'?(modularB1?([2,1,1,2][partIndex]??1):1):Infinity
  const playKey='de-hearing-plays:'+attempt+':'+partIndex
- const preparation=mode==='exam'&&modularB1?30:10
+ const preparation=mode==='exam'?hearingPreparation(provider,level,modelNumber,partIndex):10
  const callbacks=useRef({onTechnicalError,onReady})
  useEffect(()=>{callbacks.current={onTechnicalError,onReady}},[onTechnicalError,onReady])
  const play=useCallback(()=>{

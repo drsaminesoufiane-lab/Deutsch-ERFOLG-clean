@@ -5,7 +5,7 @@ import {readFileSync} from 'node:fs'
 const require=createRequire(import.meta.url),ts=require('typescript')
 const old=Module._extensions['.ts']
 Module._extensions['.ts']=(module,file)=>module._compile(ts.transpileModule(readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,file)
-const b=require('../../lib/exams/global-b1.ts'),storage=require('../../lib/exams/global-b1-storage.ts')
+const b=require('../../lib/exams/global-b1.ts'),storage=require('../../lib/exams/global-b1-storage.ts'),hearing=require('../../lib/exams/hearing-preparation.ts')
 if(old)Module._extensions['.ts']=old;else delete Module._extensions['.ts']
 const model=(id,n,minutes=65)=>({id,title:'Modelltest '+String(n).padStart(2,'0'),minutes,parts:({lesen:5,hoeren:4,schreiben:3,sprechen:3})[id.replace(/2$/,'')]})
 const catalogs=()=>Object.fromEntries(b.globalB1Skills.map((s,i)=>[s,[model(s,1,[65,40,60,30][i]),model(s+'2',2,[65,40,60,30][i])]]))
@@ -36,4 +36,11 @@ test('local session references are scoped to user and certification, and cannot 
  assert.deepEqual(storage.listGlobalB1('alice','goethe'),[])
  assert.equal(storage.listGlobalB1('alice','oesd')[0].attempts.lesen,'attempt')
  delete globalThis.localStorage
+})
+
+test('B1 preparation windows follow the editorial audio plans',()=>{
+ assert.equal(hearing.hearingPreparation('goethe','b1',3,1),60)
+ assert.equal(hearing.hearingPreparation('oesd','b1',10,2),45)
+ assert.equal(hearing.hearingPreparation('goethe','b1',1,3),30)
+ assert.equal(hearing.hearingPreparation('telc','b2',3,1),10)
 })
