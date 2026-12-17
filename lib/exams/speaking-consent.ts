@@ -1,6 +1,6 @@
 import {createHmac,randomUUID,timingSafeEqual} from 'node:crypto'
 const SPEAKING_AUDIO_POLICY_VERSION = '2026-12-v1'
-export type SpeakingConsentScope={user:string;attempt:string;question:string}
+export type SpeakingConsentScope={user:string;attempt:string;question:string;purpose?:'live'|'transcript'}
 type Claims=SpeakingConsentScope&{version:string;issued:number;nonce:string}
 function signature(payload:string,key:string){
   if(!key?.trim())throw Error('configuration')
@@ -20,7 +20,7 @@ export function checkSpeakingConsent(token:unknown,scope:SpeakingConsentScope,ke
     if(received.length!==expected.length||!timingSafeEqual(received,expected))return false
     const c=JSON.parse(Buffer.from(payload,'base64url').toString()) as Claims
     return c.user===scope.user&&c.attempt===scope.attempt&&c.question===scope.question&&
-      c.version===SPEAKING_AUDIO_POLICY_VERSION&&Number.isFinite(c.issued)&&
+      (c.purpose??'live')===(scope.purpose??'live')&&c.version===SPEAKING_AUDIO_POLICY_VERSION&&Number.isFinite(c.issued)&&
       now>=c.issued&&now-c.issued<2*60*60*1000
   }catch{return false}
 }

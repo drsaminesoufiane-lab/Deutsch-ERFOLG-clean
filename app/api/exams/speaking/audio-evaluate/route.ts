@@ -2,12 +2,14 @@ import {NextResponse} from 'next/server'
 import {coinAccount} from '@/lib/de-coin/server'
 import {readCompletedB1Task,assessmentError,type AssessmentLanguage} from '@/lib/exams/b1-assessment-server'
 import {assessSpeakingAudio,verifySpeakingConsent,speakingAudioPolicyReady,withSpeakingAudioLimit} from '@/lib/exams/speaking-audio-server'
+import {studentAcousticEnabled} from '@/lib/exams/student-speaking-policy'
 import {MAX_WAV_BYTES,validExamWav} from '@/lib/exams/speaking-audio'
 
 export const runtime='nodejs'
 export const dynamic='force-dynamic'
 const reply=(body:unknown,status=200)=>NextResponse.json(body,{status,headers:{'Cache-Control':'no-store'}})
 export async function POST(req:Request){
+  if(!studentAcousticEnabled())return reply({error:'student_audio_disabled'},403)
   let account:Awaited<ReturnType<typeof coinAccount>>
   try{account=await coinAccount(req)}catch{return reply({error:'auth'},401)}
   if(!speakingAudioPolicyReady())return reply({error:'audio_policy_unavailable'},503)

@@ -67,8 +67,11 @@ export function aggregateB1(
     // Pronunciation is assessed across the speech actually produced.
     // An unanswered part earns no task points but supplies no acoustic evidence.
     const pronunciation=reports.filter(r=>!r?.unanswered).map(r=>r?.acoustic?.pronunciation)
+    if(pronunciation.length===0)return {points,maximum:84,complete}
     if(pronunciation.every(p=>p&&p.maxScore===16&&Number.isFinite(p.score)&&p.score>=0&&p.score<=16)){
       if(pronunciation.length)points+=Math.round(pronunciation.reduce((sum,p)=>sum+(p?.score??0),0)/pronunciation.length)
+    }else if(complete&&pronunciation.length>0&&pronunciation.every(p=>!p)){
+      return {points,maximum:84,complete}
     }else complete=false
     return {points,maximum:100,complete}
   }

@@ -1,5 +1,6 @@
 'use client'
 
+import {isExamOverride,examRefocusMessage} from './exam-guard'
 import { supabase } from '@/lib/supabase'
 import {notifyCoinPayment,COIN_CHANGE} from '@/lib/de-coin/client'
 import type { SpeakingMode } from './topics'
@@ -104,6 +105,7 @@ export function useGeminiLive() {
   const coachRef=useRef({started:0,lastActivity:0,pending:false,stage:0,final:0})
   const coachTimer=useRef<ReturnType<typeof setInterval>|null>(null)
   const [examSettings,setExamSettings]=useState<{part:number;seconds:number;mode:string}|null>(null)
+  const examGuard=useRef({enabled:false,buffer:'',pending:false,lastSent:0})
   const audioCapture=useRef<{chunks:Int16Array[];samples:number;enabled:boolean}>({chunks:[],samples:0,enabled:false})
   const rewardRef=useRef({ticket:"",started:0,duration:0,voice:0})
 
@@ -122,6 +124,7 @@ export function useGeminiLive() {
     if(coachTimer.current!==null){clearInterval(coachTimer.current);coachTimer.current=null}
     coachRef.current={started:0,lastActivity:0,pending:false,stage:0,final:0}
     attemptRef.current++
+    examGuard.current={enabled:false,buffer:'',pending:false,lastSent:0}
     audioCapture.current={chunks:[],samples:0,enabled:false}
     startingRef.current=false
     try {
@@ -186,17 +189,32 @@ export function useGeminiLive() {
       if(content.modelTurn?.parts?.length){coach.pending=true;coach.lastActivity=Date.now()}
 
       for (const part of content.modelTurn?.parts ?? []) {
-        if (part.inlineData?.data) playChunk(part.inlineData.data)
+        if (part.inlineData?.data && !examGuard.current.pending) playChunk(part.inlineData.data)
       }
 
       if (content.inputTranscription?.text) {
         coach.lastActivity=Date.now();coach.stage=0
+        const guard=examGuard.current
+        if(guard.enabled){
+          guard.buffer=(guard.buffer+' '+content.inputTranscription.text).slice(-500)
+          if(isExamOverride(guard.buffer)&&Date.now()-guard.lastSent>5000){
+            guard.pending=true
+            stopPlayback()
+          }
+        }
         appendTranscript('student', content.inputTranscription.text)
       }
       if (content.outputTranscription?.text) {
         appendTranscript('examiner', content.outputTranscription.text)
       }
-      if (content.turnComplete) {lastRoleRef.current = null;coach.pending=false;coach.lastActivity=Date.now()}
+      if (content.turnComplete) {
+        lastRoleRef.current = null;coach.pending=false;coach.lastActivity=Date.now()
+        const guard=examGuard.current
+        if(guard.enabled&&guard.pending){
+          guard.pending=false;guard.buffer='';guard.lastSent=Date.now()
+          try{sessionRef.current?.sendRealtimeInput({text:examRefocusMessage})}catch{}
+        }else guard.buffer=''
+      }
     },
     [appendTranscript, playChunk, stopPlayback],
   )
@@ -249,6 +267,7 @@ export function useGeminiLive() {
         }
         const {token,model}=payload||{}
         if(payload?.examSettings)setExamSettings(payload.examSettings)
+        examGuard.current.enabled=Boolean(payload?.examSettings)
         rewardRef.current.ticket=typeof payload?.rewardTicket==='string'?payload.rewardTicket:''
         if(typeof token!=='string'||!token||typeof model!=='string'||!model){stage='INVALID_TOKEN';throw new Error(stage)}
         if(payload.payment&&typeof payload.payment.charged==='number'&&payload.payment.charged>0)notifyCoinPayment(payload.payment)

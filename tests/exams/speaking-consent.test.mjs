@@ -12,3 +12,12 @@ test('consent is signed and bound to the user, attempt, task and time',()=>{
  assert.equal(checkSpeakingConsent(token,scope,'test-key',1000+7200000),false)
  assert.equal(checkSpeakingConsent(token+'.extra',scope,'test-key',1001),false)
 })
+
+test('live consent cannot authorize transcript evaluation',()=>{
+ const scope={user:'synthetic-user',attempt:'synthetic-attempt',question:'task-1'}
+ const live=signSpeakingConsent({...scope,purpose:'live'},'test-key',1000)
+ const transcript=signSpeakingConsent({...scope,purpose:'transcript'},'test-key',1000)
+ assert.equal(checkSpeakingConsent(live,{...scope,purpose:'transcript'},'test-key',1001),false)
+ assert.equal(checkSpeakingConsent(transcript,{...scope,purpose:'transcript'},'test-key',1001),true)
+ assert.equal(checkSpeakingConsent(transcript,scope,'test-key',1001),false)
+})

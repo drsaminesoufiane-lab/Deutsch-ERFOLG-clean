@@ -1,4 +1,5 @@
 'use client'
+import {studentAcousticEnabled} from '@/lib/exams/student-speaking-policy'
 import {saveOpenAnswer,sessionPath,exam,type Attempt} from '@/components/exams/data'
 import {supabase} from '@/lib/supabase'
 import {serializeSpokenAnswer,composeB1Task,isModularB1} from '@/lib/exams/productive-b1'
@@ -273,7 +274,7 @@ export default function SpeakingSessionPage() {
       if (left === 0) {
         window.clearInterval(timer)
         setIsRunning(false)
-        if(audioRequired)setRecordedAudio(live.takeExamAudio())
+        if(audioRequired&&studentAcousticEnabled())setRecordedAudio(live.takeExamAudio())
         live.stop()
       }
     }, 500)
@@ -323,7 +324,7 @@ export default function SpeakingSessionPage() {
       mode,
       expectedCost:wallet.tier==='admin'?0:wallet.cost,
       examContext:examContext?{...examContext,consentToken:signedConsent||undefined}:undefined,
-      captureExamAudio:audioRequired&&Boolean(signedConsent),
+      captureExamAudio:studentAcousticEnabled()&&audioRequired&&Boolean(signedConsent),
     })
     if (ok) setIsRunning(true)
     void refresh()
@@ -351,7 +352,7 @@ export default function SpeakingSessionPage() {
       const state=await exam<Attempt>('read',{attempt:examContext.attempt})
       if(state.finished)throw Error('expired')
       await saveOpenAnswer(examContext.attempt,examContext.question,answer)
-      if(audioRequired&&recordedAudio&&consentToken.current)
+      if(studentAcousticEnabled()&&audioRequired&&recordedAudio&&consentToken.current)
         putSpeakingEvidence(examContext.attempt,examContext.question,recordedAudio,consentToken.current)
 
       setSaveState('saved')
@@ -365,16 +366,16 @@ export default function SpeakingSessionPage() {
   }[language]
 
   const audioNotice={
-    fr:'Votre voix est transmise à Google Gemini pour la simulation et, après remise, pour évaluer la prononciation, l’intonation et la fluidité. Aucun enregistrement audio n’est conservé dans Supabase. La correction est indicative. Google peut conserver temporairement des données pour la sécurité. Évitez de prononcer des données personnelles. Je confirme avoir 18 ans ou plus et j’accepte cet envoi.',
-    de:'Ihre Stimme wird für die Simulation und nach Abgabe zur Bewertung von Aussprache, Intonation und Flüssigkeit an Google Gemini übermittelt. In Supabase wird kein Audio gespeichert. Die Bewertung ist eine Schätzung. Google kann Daten vorübergehend zur Sicherheit speichern. Nennen Sie keine persönlichen Daten. Ich bestätige, mindestens 18 Jahre alt zu sein und stimme der Übermittlung zu.',
-    en:'Your voice is sent to Google Gemini for the simulation and, after submission, for pronunciation, intonation and fluency assessment. No audio is stored in Supabase. The assessment is indicative. Google may temporarily retain data for security. Avoid speaking personal information. I confirm I am 18 or older and consent to this transfer.',
-    ar:'يُرسل صوتك إلى Google Gemini للمحاكاة وبعد التسليم لتقييم النطق والتنغيم والطلاقة. لا تُحفظ التسجيلات الصوتية في Supabase. التقييم تقديري. قد تحتفظ Google بالبيانات مؤقتًا لأغراض الأمان. أؤكد أن عمري 18 عامًا أو أكثر وأوافق على الإرسال.'
+    fr:'Votre voix est transmise à Google Gemini pour la simulation et, après remise, pour évaluer la transcription. Aucun enregistrement audio n’est conservé dans Supabase. La correction est indicative. Google peut conserver temporairement des données pour la sécurité. Évitez de prononcer des données personnelles. Je confirme avoir 18 ans ou plus et j’accepte cet envoi.',
+    de:'Ihre Stimme wird für die Simulation und nach Abgabe zur Bewertung des Transkripts an Google Gemini übermittelt. In Supabase wird kein Audio gespeichert. Die Bewertung ist eine Schätzung. Google kann Daten vorübergehend zur Sicherheit speichern. Nennen Sie keine persönlichen Daten. Ich bestätige, mindestens 18 Jahre alt zu sein und stimme der Übermittlung zu.',
+    en:'Your voice is sent to Google Gemini for the simulation and, after submission, for transcript assessment. No audio is stored in Supabase. The assessment is indicative. Google may temporarily retain data for security. Avoid speaking personal information. I confirm I am 18 or older and consent to this transfer.',
+    ar:'يُرسل صوتك إلى Google Gemini للمحاكاة وبعد التسليم لتقييم النص المفرغ. لا تُحفظ التسجيلات الصوتية في Supabase. التقييم تقديري. قد تحتفظ Google بالبيانات مؤقتًا لأغراض الأمان. أؤكد أن عمري 18 عامًا أو أكثر وأوافق على الإرسال.'
   }[language]
-  const consentUnavailable={fr:'Analyse vocale indisponible. Les conditions de traitement Google doivent être vérifiées par l’administrateur.',de:'Audioanalyse nicht verfügbar. Die Google-Datenbedingungen müssen administrativ geprüft werden.',en:'Audio analysis unavailable. An administrator must verify Google’s data-processing terms.',ar:'التحليل الصوتي غير متاح. يجب على المسؤول التحقق من شروط معالجة البيانات لدى Google.'}[language]
+  const consentUnavailable={fr:'Simulation vocale indisponible. Les conditions de traitement Google doivent être vérifiées par l’administrateur.',de:'Sprachsimulation nicht verfügbar. Die Google-Datenbedingungen müssen administrativ geprüft werden.',en:'Voice simulation unavailable. An administrator must verify Google’s data-processing terms.',ar:'المحاكاة الصوتية غير متاحة. يجب على المسؤول التحقق من شروط معالجة البيانات لدى Google.'}[language]
   const connected = isRunning && live.status === 'live'
   const connecting = live.status === 'connecting'
   const cancelLabel = {fr:'Annuler',de:'Abbrechen',en:'Cancel',ar:'إلغاء'}[language]
-  const endSession = () => { if(audioRequired)setRecordedAudio(live.takeExamAudio()); live.stop(); setIsRunning(false); setSecondsLeft(0) }
+  const endSession = () => { if(audioRequired&&studentAcousticEnabled())setRecordedAudio(live.takeExamAudio()); live.stop(); setIsRunning(false); setSecondsLeft(0) }
   const diagnosticLabel = live.diagnostic === 'COIN_LOW' ? {fr:'Solde DE Coin insuffisant.',de:'Nicht genügend DE Coin.',en:'Insufficient DE Coin.',ar:'رصيد DE Coin غير كافٍ.'}[language] : live.diagnostic === 'COIN_PRICE' ? {fr:'Tarif modifié. Vérifiez le nouveau prix.',de:'Preis geändert. Bitte prüfe den neuen Preis.',en:'Price changed. Check the new price.',ar:'تغير السعر. تحقق من السعر الجديد.'}[language] : live.diagnostic === 'MISSING_GEMINI_KEY' ? {fr:'Clé GEMINI_API_KEY absente sur le serveur.',de:'GEMINI_API_KEY fehlt auf dem Server.',en:'GEMINI_API_KEY is missing on the server.',ar:'مفتاح Gemini غير موجود على الخادم.'}[language] : live.diagnostic === 'AUTH_SESSION' ? {fr:'Reconnectez-vous à votre compte.',de:'Bitte erneut anmelden.',en:'Please sign in again.',ar:'يرجى تسجيل الدخول من جديد.'}[language] : live.diagnostic === 'GEMINI_QUOTA' ? {fr:'Quota Gemini atteint.',de:'Gemini-Kontingent erreicht.',en:'Gemini quota reached.',ar:'تم بلوغ حصة Gemini.'}[language] : t.connectionError
   const isValid = loaded && level && topic
 
@@ -481,7 +482,7 @@ export default function SpeakingSessionPage() {
               {isRunning?<>
                 {!examContext&&<button type="button" onClick={()=>live.sendText(`Ich brauche Hilfe. Verbleibende Zeit: ${secondsLeft} Sekunden. Erinnere mich an den aktuellen Schritt und gib mir einen passenden Satzanfang zum Thema.`)} disabled={!connected} className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#D6B56D] bg-[#FCFAF5] px-4 py-2 text-sm font-semibold text-[#755A2D] disabled:opacity-50"><Sparkles size={18}/>{helpLabels[0]}</button>}
                 <button type="button" onClick={endSession} className="flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#B91C1C] px-4 py-2 text-sm font-bold text-white hover:bg-red-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-700"><PhoneOff size={18}/>{t.end}</button>
-              </>:isFinished?(examContext?<div className="col-span-full flex flex-wrap gap-3"><button type="button" disabled={saveState==='saving'||saveState==='saved'||!finalTranscript} onClick={()=>void saveExamTask()} className="rounded-xl bg-[#172B4D] px-5 py-3 text-sm font-semibold text-white disabled:opacity-60">{saveState==='saved'?examCopy[2]:examCopy[1]}</button>{saveState==='saved'&&examReturn&&<Link href={examReturn} className="rounded-xl border border-[#B49760] px-5 py-3 text-sm">{examCopy[0]}</Link>}{saveState==='error'&&<p role="alert">{examCopy[3]}</p>}{audioRequired&&!recordedAudio&&<p role="alert" className="text-sm text-red-700">{consentUnavailable}</p>}</div>:<Link href="/espace-etudiant/speaking-training" className="col-span-full rounded-xl bg-[#172B4D] px-5 py-3 text-center text-sm font-semibold text-white">{t.back}</Link>):<>
+              </>:isFinished?(examContext?<div className="col-span-full flex flex-wrap gap-3"><button type="button" disabled={saveState==='saving'||saveState==='saved'||!finalTranscript} onClick={()=>void saveExamTask()} className="rounded-xl bg-[#172B4D] px-5 py-3 text-sm font-semibold text-white disabled:opacity-60">{saveState==='saved'?examCopy[2]:examCopy[1]}</button>{saveState==='saved'&&examReturn&&<Link href={examReturn} className="rounded-xl border border-[#B49760] px-5 py-3 text-sm">{examCopy[0]}</Link>}{saveState==='error'&&<p role="alert">{examCopy[3]}</p>}{studentAcousticEnabled()&&audioRequired&&!recordedAudio&&<p role="alert" className="text-sm text-red-700">{consentUnavailable}</p>}</div>:<Link href="/espace-etudiant/speaking-training" className="col-span-full rounded-xl bg-[#172B4D] px-5 py-3 text-center text-sm font-semibold text-white">{t.back}</Link>):<>
                 <button type="button" onClick={startSession} disabled={connecting||consentBusy||!wallet?.allowed||Boolean(examContext&&!examTask)||(audioRequired&&!consentReady)} className={`${connecting?'':'col-span-full'} flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#172B4D] px-5 py-2 text-sm font-semibold text-white disabled:opacity-50`}><Mic size={18}/>{connecting?t.connecting:t.start}</button>
                 {connecting&&<button type="button" onClick={()=>live.stop()} className="min-h-12 rounded-xl border border-red-200 px-4 py-2 text-sm font-semibold text-red-700">{cancelLabel}</button>}
               </>}

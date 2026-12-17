@@ -35,7 +35,8 @@ test('oral pronunciation is assessed once across all parts',()=>{
  const reports=[28,40,16].map((points,part)=>({points,maximum:points,part,
    acoustic:{pronunciation:{score:12,maxScore:16}}}))
  assert.deepEqual(aggregateB1('sprechen',reports),{points:96,maximum:100,complete:true})
- assert.equal(aggregateB1('sprechen',reports.map(({acoustic,...r})=>r)).complete,false)
+ assert.deepEqual(aggregateB1('sprechen',reports.map(({acoustic,...r})=>r)),{points:84,maximum:84,complete:true})
+ assert.equal(aggregateB1('sprechen',[reports[0],{part:1,points:40,maximum:40},reports[2]]).complete,false)
  assert.equal(aggregateB1('sprechen',[reports[1],reports[0],reports[2]]),null)
 })
 

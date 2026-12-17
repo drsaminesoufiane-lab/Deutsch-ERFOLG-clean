@@ -23,24 +23,26 @@ export async function POST(req:Request){
  let body:{attempt?:unknown;question?:unknown;language?:unknown}
  try{body=JSON.parse(raw)}catch{return reply({error:'invalid_json'},400)}
  if(typeof body.attempt!=='string'||typeof body.question!=='string'||!['de','fr','en','ar'].includes(String(body.language)))return reply({error:'invalid_request'},400)
- const userDb=createClient(url,pub,{global:{headers:{Authorization:`Bearer ${token}`}},auth:{persistSession:false,autoRefreshToken:false}})
- const {data:context,error}=await userDb.rpc('de_exam_v8_open_context',{p_attempt:body.attempt,p_question:body.question})
- if(error||!context)return reply({error:error?.code==='42501'?'not_allowed':'writing_context_unavailable'},error?.code==='42501'?403:503)
- if(context.skill!=='schreiben'||!context.finished)return reply({error:'submit_exam_first'},409)
- if(isModularB1(context.provider,context.level)){
-  const task=await readCompletedB1Task(token,body.attempt,body.question,'schreiben')
-  if(!task)return reply({error:'writing_context_unavailable'},503)
-  if(task.task.evaluation)return reply(task.task.evaluation)
+ // The completed-task reader also handles very short submissions. The legacy
+ // context RPC requires 20 characters and cannot return those B1 responses.
+ const modularTask=await readCompletedB1Task(token,body.attempt,body.question,'schreiben')
+ if(modularTask){
+  if(modularTask.task.evaluation)return reply(modularTask.task.evaluation)
   try{
    const report=await oneB1Assessment(account.user,body.attempt+':'+body.question,async()=>{
-    const report=await assessModularB1({skill:'schreiben',part:task.task.part,provider:task.provider,
-     prompt:task.task.prompt,answer:String(context.response||''),language:body.language as AssessmentLanguage})
-   await account.rpc('de_exam_v8_open_save_evaluation',{p_user:account.user,p_attempt:body.attempt,p_question:body.question,p_report:report})
+    const report=await assessModularB1({skill:'schreiben',part:modularTask.task.part,provider:modularTask.provider,
+     prompt:modularTask.task.prompt,answer:String(modularTask.task.answer||''),language:body.language as AssessmentLanguage})
+    await account.rpc('de_exam_v8_open_save_evaluation',{p_user:account.user,p_attempt:body.attempt,p_question:body.question,p_report:report})
     return report
    })
    return reply(report)
   }catch(e){const err=assessmentError(e);return reply({error:err.code},err.status)}
  }
+ const userDb=createClient(url,pub,{global:{headers:{Authorization:`Bearer ${token}`}},auth:{persistSession:false,autoRefreshToken:false}})
+ const {data:context,error}=await userDb.rpc('de_exam_v8_open_context',{p_attempt:body.attempt,p_question:body.question})
+ if(error||!context)return reply({error:error?.code==='42501'?'not_allowed':'writing_context_unavailable'},error?.code==='42501'?403:503)
+ if(context.skill!=='schreiben'||!context.finished)return reply({error:'submit_exam_first'},409)
+ if(isModularB1(context.provider,context.level))return reply({error:'writing_context_unavailable'},503)
  const response=String(context.response||'').trim(),words=response.split(/\s+/).filter(Boolean).length
  const max=Math.max(1,Math.min(5000,Number(context.max_words)||5000))
  if(words<15)return reply({error:'response_too_short'},422)

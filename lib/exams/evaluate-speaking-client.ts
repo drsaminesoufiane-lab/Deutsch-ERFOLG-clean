@@ -1,5 +1,7 @@
+import {studentAcousticEnabled} from './student-speaking-policy'
 import {getSpeakingEvidence,clearSpeakingEvidence} from './speaking-audio'
 export async function evaluateB1Speaking(token:string,attempt:string,question:string,language:string){
+  if(!studentAcousticEnabled())throw Error('student_audio_disabled')
   const evidence=getSpeakingEvidence(attempt,question)
   if(!evidence)throw Error('audio_missing')
   const form=new FormData()

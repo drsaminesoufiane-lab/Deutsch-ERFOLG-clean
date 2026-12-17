@@ -77,33 +77,42 @@ export default function Reader({id,routeMode,routeSkill}:{id:string;routeMode:st
  if(!a)return <main className={s.shell}>{error?<button onClick={()=>reload(retry+1)}>{message}</button>:'…'}</main>
  const p=a.parts[pi],q=p.questions[qi],picked=a.answers[q.id],translated=q.translations?.[language],pt=p.translations?.[language]
  const evaluatedCriteria: {name:string;score:number;maxScore?:number;feedback:string}[]=Array.isArray(q.evaluation?.criteria)?(q.evaluation?.criteria as {name:string;score:number;maxScore?:number;feedback:string}[]):[]
+ async function evaluateTranscript(token:string,question:string){
+  const consent=await fetch('/api/exams/speaking/consent',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({attempt:id,question,consent:true,purpose:'transcript'}),cache:'no-store'})
+  const signed=await consent.json()
+  if(!consent.ok||typeof signed.consentToken!=='string')throw Error('consent')
+  const response=await fetch('/api/exams/speaking/evaluate',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({attempt:id,question,language,consentToken:signed.consentToken}),cache:'no-store'})
+  const result=await response.json()
+  if(!response.ok)throw Error(response.status===429?'quota':'evaluation')
+  return result
+ }
+ function confirmTranscriptEvaluation(){
+  return window.confirm(t('Envoyer la transcription de cette tâche à Google Gemini pour une estimation pédagogique ? Aucun audio supplémentaire ne sera envoyé.','Das Transkript dieser Aufgabe zur pädagogischen Schätzung an Google Gemini senden? Es wird kein weiteres Audio gesendet.','Send this task’s transcript to Google Gemini for an educational estimate? No additional audio will be sent.','هل تريد إرسال نص هذه المهمة إلى Google Gemini لتقدير تعليمي؟ لن يُرسل صوت إضافي.'))
+ }
  async function evaluateSpeaking(){
-  if(!a||!q)return
+  if(!a||!q||!confirmTranscriptEvaluation())return
   setWritingBusy(true)
   try{
    const {data}=await import('@/lib/supabase').then(m=>m.supabase.auth.getSession())
    if(!data.session?.access_token)throw Error('auth')
-   const {evaluateB1Speaking}=await import('@/lib/exams/evaluate-speaking-client')
-   const result=await evaluateB1Speaking(data.session.access_token,id,q.id,language)
+   const result=await evaluateTranscript(data.session.access_token,q.id)
    set(a0=>a0?{...a0,parts:a0.parts.map(part=>({...part,questions:part.questions.map(question=>question.id===q.id?{...question,evaluation:result}:question)}))}:a0)
   }catch(e){fail(e instanceof Error&&e.message==='audio_missing'?'audio_missing':'load')}finally{setWritingBusy(false)}
  }
  async function evaluateAll(){
-  if(!a?.finished||!['schreiben','sprechen'].includes(activeSkill))return
+  if(!a?.finished||!['schreiben','sprechen'].includes(activeSkill)||(activeSkill==='sprechen'&&!confirmTranscriptEvaluation()))return
   setWritingBusy(true);fail('')
   try{
    const {data}=await import('@/lib/supabase').then(m=>m.supabase.auth.getSession())
    if(!data.session?.access_token)throw Error('auth')
    for(const task of a.parts.flatMap(part=>part.questions)){
     if(typeof a.answers[task.id]!=='string'||!String(a.answers[task.id]).trim())continue
+    if(task.evaluation)continue
     if(activeSkill==='sprechen'){
-     if(task.evaluation?.acoustic)continue
-     const {evaluateB1Speaking}=await import('@/lib/exams/evaluate-speaking-client')
-     const result=await evaluateB1Speaking(data.session.access_token,id,task.id,language)
+     const result=await evaluateTranscript(data.session.access_token,task.id)
      set(previous=>previous?{...previous,parts:previous.parts.map(part=>({...part,questions:part.questions.map(q=>q.id===task.id?{...q,evaluation:result}:q)}))}:previous)
      continue
     }
-    if(task.evaluation)continue
     const response=await fetch('/api/exams/'+(activeSkill==='schreiben'?'writing':'speaking')+'/evaluate',{
      method:'POST',headers:{Authorization:'Bearer '+data.session.access_token,'Content-Type':'application/json'},
      body:JSON.stringify({attempt:id,question:task.id,language}),cache:'no-store'})
@@ -119,7 +128,7 @@ export default function Reader({id,routeMode,routeSkill}:{id:string;routeMode:st
    ?aggregateB1(activeSkill,a.parts.map((part,index)=>{
     const task=part.questions[0],answer=task?a.answers[task.id]:undefined
     if(a.finished&&(answer===undefined||typeof answer==='string'&&!answer.trim()))
-     return {part:index,points:0,unanswered:true,maximum:(activeSkill==='schreiben'?[40,40,20]:[28,40,16])[index],...(activeSkill==='sprechen'?{acoustic:{pronunciation:{score:0,maxScore:16,feedback:''},intonation:'',fluency:''}}:{})}
+     return {part:index,points:0,unanswered:true,maximum:(activeSkill==='schreiben'?[40,40,20]:[28,40,16])[index]}
     return task?.evaluation
    })):null
 
@@ -185,7 +194,7 @@ export default function Reader({id,routeMode,routeSkill}:{id:string;routeMode:st
  {!a.finished&&prepRemaining>0&&<p role="status">{t('Préparation individuelle · prenez des notes','Einzelvorbereitung · Notizen machen','Individual preparation · take notes','تحضير فردي · دوّن ملاحظات')} · {Math.floor(prepRemaining/60)}:{String(prepRemaining%60).padStart(2,'0')}</p>}
  {!a.finished&&!prepRemaining&&<Link href={speakingSession}>{picked===undefined?t('Commencer la tâche orale','Sprechaufgabe starten','Start speaking task','ابدأ المهمة الشفوية'):t('Reprendre la tâche orale','Sprechaufgabe wiederholen','Repeat speaking task','أعد المهمة الشفوية')}</Link>}
  {picked!==undefined&&<p role="status">{t('Réponse enregistrée','Antwort gespeichert','Response saved','تم حفظ الإجابة')}</p>}
- {a.finished&&picked!==undefined&&!q.evaluation?.acoustic&&['goethe','oesd'].includes(a.provider)&&a.level==='b1'&&<button type="button" disabled={writingBusy} onClick={()=>void evaluateSpeaking()}>{writingBusy?t('Analyse…','Analyse…','Analyzing…','جار التحليل…'):t('Évaluer la voix','Stimme bewerten','Assess voice','قيّم الصوت')}</button>}
+ {a.finished&&picked!==undefined&&!q.evaluation?.acoustic&&['goethe','oesd'].includes(a.provider)&&a.level==='b1'&&<button type="button" disabled={writingBusy} onClick={()=>void evaluateSpeaking()}>{writingBusy?t('Analyse…','Analyse…','Analyzing…','جار التحليل…'):t('Évaluer la transcription','Transkript bewerten','Assess transcript','قيّم النص المفرغ')}</button>}
  {q.evaluation&&<article className={s.openEvaluation}><strong>{q.evaluation.points??q.evaluation.score}/{q.evaluation.maximum??100} · {q.evaluation.label}</strong><p>{q.evaluation.summary}</p>{Array.isArray(q.evaluation.criteria)&&q.evaluation.criteria.map((item,i)=><p key={i}><b>{item.name} · {item.score}/{item.maxScore??25}</b><br/>{item.feedback}</p>)}{q.evaluation.dimensions&&Object.entries(q.evaluation.dimensions).map(([key,value])=>{
    const labels:Record<string,string>={grammar:t('Grammaire','Grammatik','Grammar','القواعد'),vocabulary:t('Vocabulaire','Wortschatz','Vocabulary','المفردات'),comprehension:t('Compréhension','Verstehen','Comprehension','الفهم'),relevance:t('Pertinence','Relevanz','Relevance','الصلة'),task:t('Respect de la consigne','Aufgabenerfüllung','Task fulfilment','تنفيذ المهمة'),interaction:t('Interaction','Interaktion','Interaction','التفاعل')};
    return <p key={key}><b>{labels[key]??key}</b><br/>{value}</p>
