@@ -5,12 +5,13 @@ import {useRouter} from 'next/navigation'
 import {useLanguage} from '@/contexts/LanguageContext'
 import {triggerAdlerReaction} from '@/lib/adler/reactions'
 import {canShowExamReaction} from '@/lib/adler/exam-modes'
-import {base,exam,sessionPath,useWords,openTasks,saveOpenAnswer,type Attempt,type Question} from './data'
+import {base,exam,sessionPath,useWords,resolveAttemptSkill,skillCatalog,openTasks,saveOpenAnswer,type Attempt,type Question} from './data'
 import FadwaReview from './FadwaReview'
 import HearingPlayer from './HearingPlayer'
 import {hearingControl,hearingTranscript,type Skill} from './data'
 import {topics,type Level as SpeakingLevel} from '@/lib/speaking/topics'
 import {aggregateB1,isModularB1} from '@/lib/exams/productive-b1'
+import {compareModelltests} from './display'
 import {BookOpen,Headphones,Check,ChevronLeft,ChevronRight,Languages,Maximize2,Minimize2,Timer, X} from 'lucide-react'
 import s from './exams.module.css'
 
@@ -31,7 +32,13 @@ export default function Reader({id,routeMode,routeSkill}:{id:string;routeMode:st
   try{
    let data=await exam<Attempt>('read',{attempt:id})
    if(!live)return
-   if(!sessionPath(id,data.mode).includes('/'+routeMode+'/')){router.replace(sessionPath(id,data.mode,routeSkill as Skill|undefined));return}
+   if(!routeSkill){
+    const resolved=await resolveAttemptSkill(data)
+    if(!live)return
+    if(!resolved)throw Error('skill_unavailable')
+    router.replace(sessionPath(id,data.mode,resolved));return
+   }
+   if(!sessionPath(id,data.mode).includes('/'+routeMode+'/')){router.replace(sessionPath(id,data.mode,routeSkill as Skill));return}
    let saved:string|null=null
    try{saved=localStorage.getItem('de-exams-position:'+id)}catch{}
    const indices=saved?.split('.').map(Number)
@@ -46,6 +53,19 @@ export default function Reader({id,routeMode,routeSkill}:{id:string;routeMode:st
  async function tick(){const n=Math.max(0,Math.ceil((until-performance.now())/1000));time(n);if(n===0&&!gate.current){gate.current=true;try{const data=await hydrateOpenTasks(await exam<Attempt>('read',{attempt:id}));if(live)set(data)}catch{if(live)fail('load')}finally{gate.current=false}}}
  void tick();const timer=setInterval(tick,1000);return()=>{live=false;clearInterval(timer)}},[a,id,technicalPaused])
  const activeSkill=(routeSkill as Skill|undefined)||a?.skill||'lesen'
+ const [nextRevision,setNextRevision]=useState<string>()
+ const completed=!!a?.finished,revision=a?.revision,provider=a?.provider,level=a?.level
+ useEffect(()=>{
+  let live=true
+  setNextRevision(undefined)
+  if(completed&&revision&&provider&&level){
+   void skillCatalog({provider,level,skill:activeSkill}).then(rows=>{
+    const ordered=[...rows].sort(compareModelltests),index=ordered.findIndex(row=>row.id===revision)
+    if(live&&index>=0)setNextRevision(ordered[index+1]?.id)
+   }).catch(()=>{})
+  }
+  return()=>{live=false}
+ },[completed,revision,provider,level,activeSkill])
  const pauseTechnical=useCallback(async()=>{if(routeMode!=='simulation'||technicalPaused)return;setTechnicalPaused(true);try{await hearingControl(id,'pause')}catch{fail('load')}},[routeMode,technicalPaused,id])
  const resumeTechnical=useCallback(async()=>{if(!technicalPaused)return;try{const result=await hearingControl(id,'resume');set(a0=>a0?{...a0,deadline:result.deadline||a0.deadline,now:new Date().toISOString()}:a0);setTechnicalPaused(false)}catch{fail('load')}},[technicalPaused,id])
  async function showTranscript(){if(!a||routeMode==='simulation'&&!a.finished)return;setTranscriptBusy(true);try{const result=await hearingTranscript(id,pi,language);setTranscript(result?.text||'');setTranscriptTranslation(result?.translation||'');setTranscriptVisible(true)}catch{setTranscript('Transkription derzeit nicht verfügbar.')}finally{setTranscriptBusy(false)}}
@@ -178,7 +198,7 @@ export default function Reader({id,routeMode,routeSkill}:{id:string;routeMode:st
     const n=rows.filter(r=>r.i===i&&r.status==='right').length
     return <p key={i}>{part.title} · {n}/{part.questions.length} · {n===part.questions.length?t('Point fort','Stärke','Strength','نقطة قوة'):t('Revoir les justifications','Belege wiederholen','Review the evidence','راجع الأدلة')}</p>
    })}
-   {productiveSummary&&!productiveSummary.complete&&<button type="button" disabled={writingBusy} onClick={()=>void evaluateAll()}>{writingBusy?t('Analyse…','Analyse…','Analyzing…','جار التحليل…'):t('Évaluer les productions remises','Abgegebene Aufgaben bewerten','Assess submitted tasks','قيّم المهام المرسلة')}</button>}{!['hoeren','schreiben','sprechen'].includes(activeSkill)&&<FadwaReview attempt={a}/>}<p>XP +{a.rewards.xp} · DE coin +{a.rewards.coins}</p></div><div className={s.actions}><button onClick={()=>{inspect(true);filter('wrong');const r=rows.find(r=>r.status==='wrong');if(r)go(r.i,r.j)}}>{t('Consulter mes erreurs','Fehler ansehen','Review mistakes','مراجعة الأخطاء')}</button><Link href={path+'/'+activeSkill+'?model='+a.revision}>{t('Recommencer','Neu starten','Restart','إعادة المحاولة')}</Link>{a.next&&<Link href={path+'/'+activeSkill+'?model='+a.next}>{t('Modelltest suivant','Nächster Modelltest','Next model test','الاختبار التالي')} →</Link>}<Link href={path}>Modelltests</Link></div></section>}
+   {productiveSummary&&!productiveSummary.complete&&<button type="button" disabled={writingBusy} onClick={()=>void evaluateAll()}>{writingBusy?t('Analyse…','Analyse…','Analyzing…','جار التحليل…'):t('Évaluer les productions remises','Abgegebene Aufgaben bewerten','Assess submitted tasks','قيّم المهام المرسلة')}</button>}{!['hoeren','schreiben','sprechen'].includes(activeSkill)&&<FadwaReview attempt={a}/>}<p>XP +{a.rewards.xp} · DE coin +{a.rewards.coins}</p></div><div className={s.actions}><button onClick={()=>{inspect(true);filter('wrong');const r=rows.find(r=>r.status==='wrong');if(r)go(r.i,r.j)}}>{t('Consulter mes erreurs','Fehler ansehen','Review mistakes','مراجعة الأخطاء')}</button><Link href={path+'/'+activeSkill+'?model='+a.revision}>{t('Recommencer','Neu starten','Restart','إعادة المحاولة')}</Link>{nextRevision&&<Link href={path+'/'+activeSkill+'?model='+nextRevision}>{t('Modelltest suivant','Nächster Modelltest','Next model test','الاختبار التالي')} →</Link>}<Link href={path}>Modelltests</Link></div></section>}
   {(!a.finished||showReview)&&<>
    <nav className={s.partRail} aria-label={t('Parties de l’examen','Prüfungsteile','Exam parts','أجزاء الاختبار')}>{a.parts.map((part,i)=><button className={s.partTab} key={i} aria-current={pi===i?'step':undefined} onClick={()=>go(i,0)}><span className={s.partDot}>{String(i+1).padStart(2,'0')}</span><span>{part.title}</span></button>)}{a.finished&&filters.map(([key,label])=><button key={key} className={s.filterTab} aria-pressed={review===key} onClick={()=>{filter(key);const r=rows.find(r=>key==='all'||r.status===key);if(r)go(r.i,r.j)}}>{label}</button>)}</nav>
    {p.instruction&&<section className={s.instructionBanner}><span className={s.instructionMark}><BookOpen size={17}/></span><div className={s.instructionCopy}><small>{t('CONSIGNE','ARBEITSAUFTRAG','INSTRUCTION','التعليمات')}</small><p lang="de" dir="ltr">{p.instruction}</p>{instructionTranslation&&pt?.instruction&&<p className={s.translatedCopy} lang={language} dir="auto">{pt.instruction}</p>}</div>{pt?.instruction&&<button className={s.translationButton} onClick={()=>toggleInstructionTranslation(!instructionTranslation)} aria-label={instructionTranslation?t('Masquer la traduction','Übersetzung ausblenden','Hide translation','إخفاء الترجمة'):t('Traduire la consigne','Aufgabe übersetzen','Translate instruction','ترجمة التعليمات')} aria-pressed={instructionTranslation}><Languages size={16}/></button>}</section>}

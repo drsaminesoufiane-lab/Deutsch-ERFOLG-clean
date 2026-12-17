@@ -1,5 +1,7 @@
 import {supabase} from '@/lib/supabase'
 import {previewExam} from './preview'
+import {revisionSkill} from '@/lib/exams/model-navigation'
+import {skillsForCertification} from '@/lib/exams/certification'
 import {useLanguage} from '@/contexts/LanguageContext'
 export const base=process.env.NEXT_PUBLIC_DE_EXAM_V8_PREVIEW==='1'?'/demo/examens-v8':'/espace-etudiant/examens'
 export const providers={goethe:'Goethe-Zertifikat',telc:'telc Deutsch',oesd:'ÖSD'}
@@ -28,3 +30,16 @@ export async function openTasks(attempt:string):Promise<{part:number;id:string;r
 export async function saveOpenAnswer(attempt:string,question:string,response:string):Promise<void>{const {error}=await supabase.rpc('de_exam_v8_open_answer',{p_attempt:attempt,p_question:question,p_response:response});if(error)throw new Error(error.message)}
 export function useWords(){const {language}=useLanguage();return (fr:string,de:string,en:string,ar:string)=>({fr,de,en,ar})[language]}
 export const sessionPath=(id:string,mode:string,skill?:Skill)=>base+'/session/'+(mode==='exam'?'simulation':'training')+'/'+id+(skill?'?skill='+encodeURIComponent(skill):'')
+
+// Older attempt responses do not include the skill. Resolve it only for legacy
+// links without a skill, using the existing authorized catalogue.
+export async function resolveAttemptSkill(attempt:Pick<Attempt,'revision'|'provider'|'level'|'id'>):Promise<Skill|undefined>{
+ const catalogs=await Promise.all(skillsForCertification(attempt.provider).map(async skill=>({
+  skill,rows:await skillCatalog({provider:attempt.provider,level:attempt.level,skill}).catch(()=>[] as Model[])
+ })))
+ const found=revisionSkill(attempt.revision,catalogs)
+ if(found)return found
+ // Open productions can still be resumed after their revision is archived.
+ const {data,error}=await supabase.rpc('de_exam_v8_open_tasks',{p_attempt:attempt.id})
+ return !error&&(data?.skill==='schreiben'||data?.skill==='sprechen')?data.skill:undefined
+}
