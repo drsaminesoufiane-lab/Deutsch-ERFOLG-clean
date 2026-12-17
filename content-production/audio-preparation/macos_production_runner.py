@@ -74,19 +74,14 @@ def main():
         dirty = set(git("diff", "--name-only").splitlines())
         if dirty - allowed:
             raise SystemExit("Unrelated tracked changes present; stopped")
-        if info["complete"]:
-            subprocess.run(["/bin/launchctl", "disable", "gui/" + str(os.getuid()) + "/" + LABEL],
-                           capture_output=True, check=False)
-            print("All tracks complete.", flush=True)
-            return
         if not ENV.is_file() or not LAME.is_file():
             raise SystemExit("Required local configuration unavailable")
         # run_production handles partial turns, quota reservations and audio QA.
-        if info["daily_calls"] < 8:
+        # Recover completed local recordings even when the TTS budget is exhausted.
+        # The queue reserves requests against the durable daily ledger before calling TTS.
+        if not info["complete"]:
             command([sys.executable, str(ROOT / "run_production.py"), "--run", "--daily", "8",
                      "--env-file", str(ENV), "--lame", str(LAME)])
-        else:
-            print("Daily budget already used; waiting for reset.", flush=True)
         changed = set(git("diff", "--name-only").splitlines())
         if changed - allowed:
             raise SystemExit("Unexpected changes after production; stopped")
@@ -97,7 +92,12 @@ def main():
         # A failed push can be safely retried at the next run, without force.
         elif git("rev-parse", "HEAD") != git("rev-parse", "refs/remotes/origin/" + BRANCH):
             command(["git", "push", "origin", "HEAD:refs/heads/" + BRANCH])
-        print(json.dumps(state()), flush=True)
+        final = state()
+        print(json.dumps(final), flush=True)
+        if final["complete"]:
+            subprocess.run(["/bin/launchctl", "disable", "gui/" + str(os.getuid()) + "/" + LABEL],
+                           capture_output=True, check=False)
+            print("All tracks complete.", flush=True)
 
 if __name__ == "__main__":
     try:
