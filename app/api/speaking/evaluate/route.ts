@@ -19,7 +19,7 @@ export async function POST(req:Request){
  const {level,mode,topic,language,transcript,rewardEvidence,examContext}=body
  if((!isValidLevel(level))||!isValidMode(mode)||typeof topic!=='string'||!isValidTopic(level,topic,mode)||!Object.prototype.hasOwnProperty.call(languages,language)||!Array.isArray(transcript)||transcript.length>500)return json({error:'invalid'},400)
  if(transcript.some((l:unknown)=>!l||typeof l!=='object'||!('role' in l)||!('text' in l)||(l.role!=='student'&&l.role!=='examiner')||typeof l.text!=='string'||l.text.length>20000))return json({error:'invalid'},400)
- let catalogTask:string|undefined
+ let catalogTask:string|undefined, examSimulation=false
  if(examContext!==undefined){
   if(!examContext||typeof examContext!=='object'||typeof examContext.attempt!=='string'||typeof examContext.question!=='string')return json({error:'invalid_exam_task'},400)
   const bearer=req.headers.get('authorization')?.match(/^Bearer (\S+)/i)?.[1],url=process.env.NEXT_PUBLIC_SUPABASE_URL,pub=process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY||process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
@@ -27,9 +27,17 @@ export async function POST(req:Request){
   const userDb=createClient(url,pub,{global:{headers:{Authorization:`Bearer ${bearer}`}},auth:{persistSession:false,autoRefreshToken:false}})
   const {data:context,error}=await userDb.rpc('de_exam_v8_open_context',{p_attempt:examContext.attempt,p_question:examContext.question})
   if(error||context?.skill!=='sprechen'||context?.response_type!=='audio'||context?.finished||String(context.level).toLowerCase()!==String(level).toLowerCase())return json({error:'exam_task_unavailable'},error?.code==='42501'?403:409)
+  // B1 modular exams are assessed only after final submission by the
+  // dedicated server endpoint, using the saved response and its rubric.
+  if(['goethe','oesd'].includes(context.provider)&&String(context.level).toLowerCase()==='b1')
+    return json({error:'use_submitted_exam_assessment'},409)
+  const {data:attemptState,error:attemptError}=await userDb.rpc('de_exam_v8',{action:'read',arg:{attempt:examContext.attempt}})
+  if(attemptError||!attemptState||attemptState.finished||!['exam','practice'].includes(attemptState.mode))
+    return json({error:'exam_task_unavailable'},409)
+  examSimulation=attemptState.mode==='exam'
   catalogTask=String(context.prompt||'').slice(0,4000)
  }
- const rewardContext=verifySpeakingRewardTicket(rewardEvidence?.ticket,{user:account.user,level,mode,topic})
+ const rewardContext=examContext?null:verifySpeakingRewardTicket(rewardEvidence?.ticket,{user:account.user,level,mode,topic})
  const learner=transcript.filter((l:{role:string})=>l.role==='student').map((l:{text:string})=>l.text).join(' ')
  const norm=(v:string)=>v.normalize('NFC').replace(/\s+/g,' ').trim().toLowerCase()
  if(learner.trim().split(/\s+/).filter(Boolean).length<(level==='A1'?6:level==='A2'?8:12))return json({error:'insufficient'},422)
@@ -47,9 +55,9 @@ ${JSON.stringify(transcript)}`
  const scores=Object.fromEntries(criteria.map(c=>[c,Math.round(report.criteria[c]*2)/2]))
  const score=criteria.reduce((sum,c)=>sum+scores[c],0)
  let reward=null;let rewardError=false
- if(rewardContext){try{reward=await awardSpeakingXp(account,rewardContext,score,rewardEvidence?.duration,rewardEvidence?.voice,learner.trim().split(/\s+/).filter(Boolean).length)}catch{rewardError=true}}else rewardError=true
+ if(rewardContext){try{reward=await awardSpeakingXp(account,rewardContext,score,rewardEvidence?.duration,rewardEvidence?.voice,learner.trim().split(/\s+/).filter(Boolean).length)}catch{rewardError=true}}else if(!examContext)rewardError=true
  const responseReport={score,criteria:scores,summary:safe(report.summary),strengths:list(report.strengths),errors,nextSteps:list(report.nextSteps),reward,rewardError}
- if(examContext&&typeof examContext==='object'&&typeof examContext.attempt==='string'&&typeof examContext.question==='string'){try{await account.rpc('de_exam_v8_open_save_evaluation',{p_user:account.user,p_attempt:examContext.attempt,p_question:examContext.question,p_report:{...responseReport,label:'Indicative practice assessment · not an official certification score'}})}catch{return json({error:'evaluation_not_saved'},503)}}
+ if(examContext&&typeof examContext==='object'&&typeof examContext.attempt==='string'&&typeof examContext.question==='string'){try{await account.rpc('de_exam_v8_open_save_evaluation',{p_user:account.user,p_attempt:examContext.attempt,p_question:examContext.question,p_report:{...responseReport,label:'Indicative practice assessment · not an official certification score'}})}catch{return json({error:'evaluation_not_saved'},503)};if(examSimulation)return json({pending:true})}
  return json(responseReport)
  }catch{console.warn('[speaking/evaluate] assessment unavailable');return json({error:'evaluation_failed'},502)}
 }

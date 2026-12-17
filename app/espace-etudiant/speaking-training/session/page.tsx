@@ -1,4 +1,8 @@
 'use client'
+import {saveOpenAnswer,sessionPath,exam,type Attempt} from '@/components/exams/data'
+import {supabase} from '@/lib/supabase'
+import {serializeSpokenAnswer,composeB1Task} from '@/lib/exams/productive-b1'
+
 
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
@@ -178,7 +182,11 @@ export default function SpeakingSessionPage() {
   const [level, setLevel] = useState('')
   const [topic, setTopic] = useState('')
   const [mode,setMode]=useState<SpeakingMode>('discussion')
+  const [returnMode,setReturnMode]=useState<'exam'|'practice'>('practice')
+  const [saveState,setSaveState]=useState<'idle'|'saving'|'saved'|'error'>('idle')
   const [examContext,setExamContext]=useState<{attempt:string;question:string}|undefined>()
+  const [examTask,setExamTask]=useState('')
+  const [examTaskError,setExamTaskError]=useState(false)
   const [finalTranscript,setFinalTranscript]=useState<TranscriptLine[]|null>(null)
   const [loaded, setLoaded] = useState(false)
   const [isRunning, setIsRunning] = useState(false)
@@ -213,6 +221,7 @@ export default function SpeakingSessionPage() {
     const selectedTopic = params.get('topic') || ''
     const selectedMode=params.get('mode')||'discussion'
     const attempt=params.get('attempt'),question=params.get('question')
+    setReturnMode(params.get('returnMode')==='simulation'?'exam':'practice')
 
     if (
       (isValidLevel(selectedLevel)) &&
@@ -227,10 +236,28 @@ export default function SpeakingSessionPage() {
     setLoaded(true)
   }, [])
 
+  useEffect(()=>{
+    if(!examContext)return
+    let live=true
+    setExamTask('');setExamTaskError(false)
+    void (async()=>{
+      try{
+        const {data,error}=await supabase.rpc('de_exam_v8_open_context',{p_attempt:examContext.attempt,p_question:examContext.question})
+        if(error||data?.finished||data?.skill!=='sprechen'||typeof data?.prompt!=='string')throw Error('task')
+        const state=await exam<Attempt>('read',{attempt:examContext.attempt})
+        const part=state.parts.find(p=>p.questions.some(q=>q.id===examContext.question))
+        if(state.finished||!part)throw Error('task')
+        if(live)setExamTask(composeB1Task(part,data.prompt))
+      }catch{if(live)setExamTaskError(true)}
+    })()
+    return()=>{live=false}
+  },[examContext])
   useEffect(() => {
     if (!isRunning) return
 
-    const endAt = Date.now() + 600_000
+    const duration=live.examSettings?.seconds??600
+    setSecondsLeft(duration)
+    const endAt = Date.now() + duration*1000
     const timer = window.setInterval(() => {
       const left = Math.max(0, Math.ceil((endAt - Date.now()) / 1000))
       setSecondsLeft(left)
@@ -244,14 +271,16 @@ export default function SpeakingSessionPage() {
 
     return () => window.clearInterval(timer)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isRunning])
+  }, [isRunning,live.examSettings])
 
   // DE_V70_IMMERSION: final reminders are managed by the live hook.
 
   const startSession = async () => {
     if(!wallet?.allowed)return
     finalReminder.current = false
-    setSecondsLeft(600)
+    setSecondsLeft(live.examSettings?.seconds??600)
+    setSaveState('idle')
+    setFinalTranscript(null)
     setFollowLive(true)
     const ok = await live.start({
       level: level as Level,
@@ -276,6 +305,27 @@ export default function SpeakingSessionPage() {
   useEffect(()=>{if(isRunning&&(live.status==='ended'||live.status==='error')){live.stop();setIsRunning(false);setSecondsLeft(0)}},[isRunning,live.status,live.stop])
   useEffect(()=>{if(secondsLeft===0&&finalTranscript===null){const timeout=window.setTimeout(()=>setFinalTranscript(live.transcript.map(line=>({...line}))),350);return()=>window.clearTimeout(timeout)}},[secondsLeft,live.transcript,finalTranscript])
   const isFinished = secondsLeft === 0
+  const examReturn=examContext?sessionPath(examContext.attempt,returnMode,'sprechen'):null
+  const saveExamTask=async()=>{
+    if(!examContext||!finalTranscript||saveState==='saving'||saveState==='saved')return
+    setSaveState('saving')
+    try{
+      const answer=serializeSpokenAnswer(finalTranscript)
+      if(!finalTranscript.some(line=>line.role==='student'&&line.text.trim()))throw Error('empty')
+      // Reading first finalizes an expired attempt on the server.
+      const state=await exam<Attempt>('read',{attempt:examContext.attempt})
+      if(state.finished)throw Error('expired')
+      await saveOpenAnswer(examContext.attempt,examContext.question,answer)
+      setSaveState('saved')
+    }catch{setSaveState('error')}
+  }
+  const examCopy={
+   fr:['Retour à l’examen','Enregistrer la tâche','Tâche enregistrée','Enregistrement impossible. Réessayez.','Durée du temps de parole','Simulation B1 · temps adapté à chaque partie'],
+   de:['Zurück zur Prüfung','Aufgabe speichern','Aufgabe gespeichert','Speichern fehlgeschlagen. Erneut versuchen.','Sprechzeit','B1-Simulation · Zeit je Prüfungsteil'],
+   en:['Return to exam','Save task','Task saved','Could not save. Please retry.','Speaking time','B1 simulation · time per task'],
+   ar:['العودة إلى الامتحان','احفظ المهمة','تم حفظ المهمة','تعذر الحفظ. حاول مجددًا.','وقت التحدث','محاكاة B1 · وقت لكل جزء']
+  }[language]
+
   const connected = isRunning && live.status === 'live'
   const connecting = live.status === 'connecting'
   const cancelLabel = {fr:'Annuler',de:'Abbrechen',en:'Cancel',ar:'إلغاء'}[language]
@@ -312,8 +362,8 @@ export default function SpeakingSessionPage() {
   return (
     <main dir={isRTL ? 'rtl' : 'ltr'} className="w-full min-w-0 bg-[#F7F5F0] px-2 py-3 text-[#172B4D] sm:px-4 sm:py-4 lg:px-5">
       <div className="mx-auto w-full min-w-0">
-        <Link href="/espace-etudiant/speaking-training" className="mb-3 inline-flex items-center gap-2 text-xs font-semibold text-[#806337] hover:underline">
-          {isRTL ? <ArrowRight size={16}/> : <ArrowLeft size={16}/>}{t.back}
+        <Link href={examReturn||"/espace-etudiant/speaking-training"} className="mb-3 inline-flex items-center gap-2 text-xs font-semibold text-[#806337] hover:underline">
+          {isRTL ? <ArrowRight size={16}/> : <ArrowLeft size={16}/>}{examContext?examCopy[0]:t.back}
         </Link>
         <section className="overflow-hidden rounded-[24px] border border-[#E1DCD0] bg-white shadow-[0_12px_36px_rgba(23,43,77,0.08)]" aria-label={t.title}>
           <header className="bg-[#172B4D] px-4 py-4 text-white sm:px-6 sm:py-5">
@@ -337,17 +387,17 @@ export default function SpeakingSessionPage() {
                 </div>
               </div>
             </div>
-            <div className="mt-4 h-1 overflow-hidden rounded-full bg-white/15" aria-hidden="true"><div className="h-full rounded-full bg-[#D6B56D] transition-[width] duration-500" style={{width:`${secondsLeft/600*100}%`}}/></div>
+            <div className="mt-4 h-1 overflow-hidden rounded-full bg-white/15" aria-hidden="true"><div className="h-full rounded-full bg-[#D6B56D] transition-[width] duration-500" style={{width:`${secondsLeft/(live.examSettings?.seconds??600)*100}%`}}/></div>
           </header>
           <div className="grid min-w-0 grid-cols-1 lg:grid-cols-[minmax(210px,0.8fr)_minmax(0,2.2fr)] xl:grid-cols-[minmax(245px,0.8fr)_minmax(0,2.6fr)]">
             <aside className="min-w-0 border-b border-[#E1DCD0] bg-[#FCFAF5] p-4 sm:p-5 lg:border-b-0 lg:border-e lg:border-[#E1DCD0]">
               <p className="text-[10px] font-bold uppercase tracking-[.16em] text-[#806337]">{studio.topic}</p>
-              <h2 lang="de" dir="ltr" className="mt-2 break-words text-lg font-semibold leading-snug sm:text-xl">{topic}</h2>
+              <h2 lang="de" dir="ltr" className="mt-2 break-words text-lg font-semibold leading-snug sm:text-xl">{examContext?(examTask||"…"):topic}</h2>{examTaskError&&<p role="alert" className="mt-2 text-sm text-red-700">{examCopy[3]}</p>}
               <div className="mt-3 flex flex-wrap gap-2"><span className="rounded-md border border-[#D6B56D]/60 bg-white px-2 py-1 text-xs font-bold">{level}</span><span lang="de" className="rounded-md bg-[#EEE8DA] px-2 py-1 text-xs font-semibold text-[#6E552E]">{modes[mode].de}</span></div>
-              <details className="mt-4 rounded-xl border border-[#E1DCD0] bg-white px-3 py-3">
+              {!examContext&&<details className="mt-4 rounded-xl border border-[#E1DCD0] bg-white px-3 py-3">
                 <summary className="cursor-pointer text-sm font-semibold text-[#172B4D]"><ListChecks size={17} className="me-2 inline text-[#927744]"/>{studio.steps}</summary>
                 <ol lang="de" dir="ltr" className="mt-3 space-y-2.5">{speakingSteps(level as Level,mode).map((step,index)=><li key={step} className="flex items-start gap-2 text-xs leading-relaxed text-[#35445B]"><span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#F1EADB] text-[11px] font-bold text-[#806337]">{index+1}</span><span className="pt-1">{step}</span></li>)}</ol>
-              </details>
+              </details>}
               {!isRunning&&!isFinished&&!connecting&&<div className="mt-4"><p className="mb-2 text-xs font-semibold text-[#806337]">{studio.voice}</p><div className="grid grid-cols-2 gap-2 lg:grid-cols-1 xl:grid-cols-2">{(['male','female'] as const).map(gender=><button key={gender} type="button" aria-pressed={voiceGender===gender} onClick={()=>setVoiceGender(gender)} className={`rounded-lg border px-2.5 py-2.5 text-xs font-semibold ${voiceGender===gender?'border-[#172B4D] bg-[#172B4D] text-white':'border-[#E1DCD0] bg-white text-[#35445B]'}`}>{gender==='male'?'Herr Müller':'Frau Zvenia'}</button>)}</div></div>}
               <p className="mt-4 text-xs leading-relaxed text-[#596577]">{t.germanOnly}</p>
             </aside>
@@ -357,7 +407,7 @@ export default function SpeakingSessionPage() {
                 <button type="button" onClick={()=>setFollowLive(v=>!v)} aria-pressed={followLive} title={followLive?studio.pause:studio.resume} className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold ${followLive?'border-[#D6B56D]/70 bg-[#FBF7EC] text-[#755A2D]':'border-[#E1DCD0] bg-white text-[#596577]'}`}>{followLive?<Pause size={13}/>:<ArrowDown size={13}/>} {followLive?studio.follow:studio.resume}</button>
               </div>
               <div ref={transcriptRef} tabIndex={0} role="region" aria-label={studio.transcript} className="mt-3 h-[clamp(240px,45dvh,620px)] min-h-0 w-full space-y-4 overflow-y-auto overscroll-contain rounded-2xl border border-[#E9E5DB] bg-[#F8F7F3] p-3 outline-none focus-visible:ring-2 focus-visible:ring-[#D6B56D] sm:p-5 lg:h-[clamp(320px,50dvh,680px)]" style={{scrollbarGutter:'stable'}}>
-                {live.transcript.length===0?<div className="flex h-full min-h-[160px] flex-col items-center justify-center gap-3 text-center"><span className="grid h-16 w-16 place-items-center rounded-full border border-[#E6D9BA] bg-white text-[#927744]"><Mic size={28}/></span><p className="text-base font-semibold">{connected?studio.listening:studio.ready}</p><p className="max-w-xs text-sm leading-relaxed text-[#596577]">{studio.empty}</p></div>:live.transcript.map((line,index)=>{
+                {examContext&&(live.examSettings?.mode==='exam'||(!live.examSettings&&returnMode==='exam'))?<p className="p-4 text-sm text-[#596577]">{examCopy[5]}</p>:live.transcript.length===0?<div className="flex h-full min-h-[160px] flex-col items-center justify-center gap-3 text-center"><span className="grid h-16 w-16 place-items-center rounded-full border border-[#E6D9BA] bg-white text-[#927744]"><Mic size={28}/></span><p className="text-base font-semibold">{connected?studio.listening:studio.ready}</p><p className="max-w-xs text-sm leading-relaxed text-[#596577]">{studio.empty}</p></div>:live.transcript.map((line,index)=>{
                   const ai=line.role==='examiner', latest=index===live.transcript.length-1
                   return <article key={index} className={`flex w-full items-start gap-2.5 sm:gap-3 ${ai?'':'flex-row-reverse'}`}>
                     <span className={`mt-1 grid h-9 w-9 shrink-0 place-items-center rounded-xl sm:h-10 sm:w-10 ${ai?'bg-[#172B4D] text-[#D6B56D]':'border border-[#E2D7BE] bg-[#F0E7D4] text-[#806337]'}`} aria-hidden="true">{ai?<Sparkles size={19}/>:<UserRound size={19}/>}</span>
@@ -377,16 +427,16 @@ export default function SpeakingSessionPage() {
             <div className="flex min-w-0 flex-1 items-center gap-2 text-xs leading-relaxed text-[#596577]"><Radio size={18} className="shrink-0 text-[#927744]"/>{helpLabels[2]}</div>
             <div className="grid w-full grid-cols-2 gap-2 sm:flex sm:w-auto sm:flex-wrap sm:items-center">
               {isRunning?<>
-                <button type="button" onClick={()=>live.sendText(`Ich brauche Hilfe. Verbleibende Zeit: ${secondsLeft} Sekunden. Erinnere mich an den aktuellen Schritt und gib mir einen passenden Satzanfang zum Thema.`)} disabled={!connected} className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#D6B56D] bg-[#FCFAF5] px-4 py-2 text-sm font-semibold text-[#755A2D] disabled:opacity-50"><Sparkles size={18}/>{helpLabels[0]}</button>
+                {!examContext&&<button type="button" onClick={()=>live.sendText(`Ich brauche Hilfe. Verbleibende Zeit: ${secondsLeft} Sekunden. Erinnere mich an den aktuellen Schritt und gib mir einen passenden Satzanfang zum Thema.`)} disabled={!connected} className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#D6B56D] bg-[#FCFAF5] px-4 py-2 text-sm font-semibold text-[#755A2D] disabled:opacity-50"><Sparkles size={18}/>{helpLabels[0]}</button>}
                 <button type="button" onClick={endSession} className="flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#B91C1C] px-4 py-2 text-sm font-bold text-white hover:bg-red-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-700"><PhoneOff size={18}/>{t.end}</button>
-              </>:isFinished?<Link href="/espace-etudiant/speaking-training" className="col-span-full rounded-xl bg-[#172B4D] px-5 py-3 text-center text-sm font-semibold text-white">{t.back}</Link>:<>
-                <button type="button" onClick={startSession} disabled={connecting||!wallet?.allowed} className={`${connecting?'':'col-span-full'} flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#172B4D] px-5 py-2 text-sm font-semibold text-white disabled:opacity-50`}><Mic size={18}/>{connecting?t.connecting:t.start}</button>
+              </>:isFinished?(examContext?<div className="col-span-full flex flex-wrap gap-3"><button type="button" disabled={saveState==='saving'||saveState==='saved'||!finalTranscript} onClick={()=>void saveExamTask()} className="rounded-xl bg-[#172B4D] px-5 py-3 text-sm font-semibold text-white disabled:opacity-60">{saveState==='saved'?examCopy[2]:examCopy[1]}</button>{saveState==='saved'&&examReturn&&<Link href={examReturn} className="rounded-xl border border-[#B49760] px-5 py-3 text-sm">{examCopy[0]}</Link>}{saveState==='error'&&<p role="alert">{examCopy[3]}</p>}</div>:<Link href="/espace-etudiant/speaking-training" className="col-span-full rounded-xl bg-[#172B4D] px-5 py-3 text-center text-sm font-semibold text-white">{t.back}</Link>):<>
+                <button type="button" onClick={startSession} disabled={connecting||!wallet?.allowed||Boolean(examContext&&!examTask)} className={`${connecting?'':'col-span-full'} flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#172B4D] px-5 py-2 text-sm font-semibold text-white disabled:opacity-50`}><Mic size={18}/>{connecting?t.connecting:t.start}</button>
                 {connecting&&<button type="button" onClick={()=>live.stop()} className="min-h-12 rounded-xl border border-red-200 px-4 py-2 text-sm font-semibold text-red-700">{cancelLabel}</button>}
               </>}
             </div>
           </footer>
         </section>
-        {isFinished&&finalTranscript!==null&&<SpeakingEvaluation level={level as Level} mode={mode} topic={topic} language={language} transcript={finalTranscript} rewardEvidence={live.getRewardEvidence()} examContext={examContext}/>}
+        {isFinished&&!examContext&&finalTranscript!==null&&<SpeakingEvaluation level={level as Level} mode={mode} topic={topic} language={language} transcript={finalTranscript} rewardEvidence={live.getRewardEvidence()} examContext={examContext}/>}
         <p className="mt-3 text-center text-[11px] text-[#596577]">{t.notice}</p>
       </div>
     </main>

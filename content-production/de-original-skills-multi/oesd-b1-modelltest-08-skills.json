@@ -1,0 +1,1926 @@
+{
+  "package_id": "oesd-b1-modelltest-08",
+  "provider": "oesd",
+  "level": "b1",
+  "catalog_number": 8,
+  "status": "complete-content-audio-pending",
+  "original": false,
+  "lesen_reference": "oesd-b1-lesen-08",
+  "editorial_note": "ÖSD ZB1 adulte. Les scripts Hören compatibles sont partagés par référence avec Goethe B1 sans duplication de fichier audio. Les tâches Schreiben/Sprechen sont originales; évaluations uniquement pédagogiques.",
+  "revisions": [
+    {
+      "model": "oesd-b1-m08-hoeren-shared",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD Zertifikat B1 · Hören · Modelltest 08 (Goethe-Audiopool geteilt)",
+        "minutes": 40,
+        "pass": 60,
+        "skill": "hoeren",
+        "catalog_number": 8,
+        "exam_group_id": "oesd-b1-modelltest-08",
+        "status": "complete-content-audio-pending",
+        "original": false,
+        "audio_status": "scripts-ready-audio-pending-shared-source",
+        "parts": [
+          {
+            "title": "Teil 1 · Kurze Informationen",
+            "instruction": "Sie hören fünf kurze Texte. Zu jedem Text lösen Sie zuerst eine Richtig/Falsch-Aufgabe und danach eine Aufgabe mit drei Antwortmöglichkeiten. Sie hören jeden Text zweimal.",
+            "translations": {
+              "fr": {
+                "title": "Teil 1 · Informations brèves",
+                "instruction": "Vous écoutez cinq annonces, chacune deux fois. Décidez vrai ou faux, puis choisissez une réponse parmi trois propositions."
+              },
+              "en": {
+                "title": "Part 1 · Short announcements",
+                "instruction": "You will hear five short announcements, each twice. Decide true or false and then choose one of three answers."
+              },
+              "ar": {
+                "title": "الجزء الأول · معلومات قصيرة",
+                "instruction": "ستسمع خمس رسائل قصيرة مرتين. حدّد إن كانت العبارة صحيحة أم خاطئة، ثم اختر إجابة من ثلاثة خيارات."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Ansage",
+                  "voice": "de-natural-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Ansage",
+                  "text": "Das Hallenbad Süd bleibt am Donnerstag wegen einer technischen Prüfung bis 15 Uhr geschlossen. Das Freibad am See ist ab 9 Uhr geöffnet."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Der Regionalzug nach Freiburg fährt heute von Gleis 3 ab. Fahrräder dürfen nur im letzten Wagen mitgenommen werden."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Die Fotoausstellung im Kulturhaus ist von Dienstag bis Sonntag geöffnet. Am Montag bleibt das Haus geschlossen. Der Eintritt ist frei."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Der Deutsch-Konversationstreff beginnt am Dienstag um 19 Uhr im Café Linde. Neue Teilnehmende können ohne Anmeldung kommen."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Der Fahrradverleih am Flussufer schließt am Samstag schon um 14 Uhr. Helme können dort nicht ausgeliehen werden."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: reproduce each German announcement exactly with one natural clear German voice, B1 pace about 130 words/minute. Preserve times, days, platform and negatives. Natural pauses, no additions/music/effects. Play twice. Human audition before authenticated Cloudinary FREE upload."
+            },
+            "audio_transcript": "Das Hallenbad Süd bleibt am Donnerstag wegen einer technischen Prüfung bis 15 Uhr geschlossen. Das Freibad am See ist ab 9 Uhr geöffnet.\nDer Regionalzug nach Freiburg fährt heute von Gleis 3 ab. Fahrräder dürfen nur im letzten Wagen mitgenommen werden.\nDie Fotoausstellung im Kulturhaus ist von Dienstag bis Sonntag geöffnet. Am Montag bleibt das Haus geschlossen. Der Eintritt ist frei.\nDer Deutsch-Konversationstreff beginnt am Dienstag um 19 Uhr im Café Linde. Neue Teilnehmende können ohne Anmeldung kommen.\nDer Fahrradverleih am Flussufer schließt am Samstag schon um 14 Uhr. Helme können dort nicht ausgeliehen werden.",
+            "audio_translations": {
+              "fr": "La piscine couverte Süd reste fermée jeudi jusqu’à 15 h pour un contrôle technique. La piscine en plein air près du lac ouvre à 9 h.\nLe train régional pour Fribourg part aujourd’hui du quai 3. Les vélos ne sont acceptés que dans la dernière voiture.\nL’exposition photo de la maison culturelle est ouverte du mardi au dimanche. Le lundi, la maison est fermée. L’entrée est gratuite.\nLe groupe de conversation en allemand commence mardi à 19 h au Café Linde. Les nouveaux participants peuvent venir sans inscription.\nLa location de vélos au bord de la rivière ferme exceptionnellement à 14 h samedi. Il n’est pas possible d’y louer un casque.",
+              "en": "Süd indoor pool is closed until 3 p.m. on Thursday for a technical inspection. The outdoor pool by the lake opens at 9 a.m.\nThe regional train to Freiburg leaves from platform 3 today. Bicycles may be carried only in the last carriage.\nThe photo exhibition at the cultural centre is open Tuesday to Sunday. The centre is closed on Monday. Admission is free.\nThe German conversation group starts at 7 p.m. on Tuesday at Café Linde. New participants can come without registering.\nThe bicycle rental by the river closes early at 2 p.m. on Saturday. Helmets are not available to borrow.",
+              "ar": "يبقى المسبح الداخلي زود مغلقًا يوم الخميس حتى الساعة الثالثة لإجراء فحص تقني. ويفتح المسبح الخارجي عند البحيرة الساعة التاسعة صباحًا.\nيغادر القطار الإقليمي إلى فرايبورغ اليوم من الرصيف 3. ولا يسمح بنقل الدراجات إلا في العربة الأخيرة.\nيفتح معرض الصور في دار الثقافة من الثلاثاء إلى الأحد. وتغلق الدار يوم الاثنين. الدخول مجاني.\nيبدأ لقاء المحادثة الألمانية يوم الثلاثاء الساعة السابعة مساءً في مقهى لينده. ويمكن للمشاركين الجدد الحضور دون تسجيل.\nيغلق تأجير الدراجات عند ضفة النهر مبكرًا يوم السبت، عند الساعة الثانية ظهرًا. ولا يمكن استعارة الخوذ من هناك."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m08h0101",
+                "prompt": "Das Hallenbad Süd öffnet am Donnerstag erst um 15 Uhr.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Es bleibt bis 15 Uhr geschlossen; das ist keine Öffnungszeit.",
+                "evidence": "bleibt am Donnerstag wegen einer technischen Prüfung bis 15 Uhr geschlossen",
+                "translations": {
+                  "fr": {
+                    "prompt": "La piscine couverte Süd n’ouvre jeudi qu’à 15 h.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": [
+                      "Vrai",
+                      "Faux"
+                    ]
+                  },
+                  "en": {
+                    "prompt": "The Süd indoor pool opens at 3 p.m. on Thursday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The recording contradicts the statement."
+                  },
+                  "ar": {
+                    "prompt": "يفتح المسبح الداخلي زود يوم الخميس الساعة الثالثة فقط.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": [
+                      "صحيح",
+                      "خطأ"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0102",
+                "prompt": "Welche Badeanstalt ist am Donnerstag ab 9 Uhr geöffnet?",
+                "options": [
+                  "Das Hallenbad Süd.",
+                  "Das Freibad am See.",
+                  "Beide Bäder."
+                ],
+                "answer": 1,
+                "why": "Das Freibad am See öffnet um 9 Uhr.",
+                "evidence": "Das Freibad am See ist ab 9 Uhr geöffnet.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Quelle piscine est ouverte jeudi dès 9 h ?",
+                    "options": [
+                      "La piscine couverte Süd.",
+                      "La piscine en plein air au lac.",
+                      "Les deux piscines."
+                    ],
+                    "why": "La piscine en plein air ouvre à 9 h."
+                  },
+                  "en": {
+                    "prompt": "Which swimming facility is open from 9 a.m. on Thursday?",
+                    "options": [
+                      "Süd indoor pool.",
+                      "The outdoor pool by the lake.",
+                      "Both pools."
+                    ],
+                    "why": "The recording gives this information: The outdoor pool by the lake."
+                  },
+                  "ar": {
+                    "prompt": "أي مسبح يفتح يوم الخميس من التاسعة صباحًا؟",
+                    "options": [
+                      "المسبح الداخلي زود.",
+                      "المسبح الخارجي عند البحيرة.",
+                      "كلا المسبحين."
+                    ],
+                    "why": "يفتح المسبح الخارجي عند البحيرة الساعة التاسعة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0103",
+                "prompt": "Der Zug nach Freiburg fährt heute von Gleis 3 ab.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Gleis 3 ist genannt.",
+                "evidence": "fährt heute von Gleis 3 ab",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le train pour Fribourg part aujourd’hui du quai 3.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": [
+                      "Vrai",
+                      "Faux"
+                    ]
+                  },
+                  "en": {
+                    "prompt": "The train to Freiburg leaves from platform 3 today.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The recording confirms the statement."
+                  },
+                  "ar": {
+                    "prompt": "يغادر القطار إلى فرايبورغ اليوم من الرصيف 3.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": [
+                      "صحيح",
+                      "خطأ"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0104",
+                "prompt": "Wo dürfen Fahrräder im Zug mitgenommen werden?",
+                "options": [
+                  "Im ersten Wagen.",
+                  "Im letzten Wagen.",
+                  "In jedem Wagen."
+                ],
+                "answer": 1,
+                "why": "Fahrräder sind nur im letzten Wagen erlaubt.",
+                "evidence": "nur im letzten Wagen mitgenommen werden",
+                "translations": {
+                  "fr": {
+                    "prompt": "Où peut-on transporter son vélo dans le train ?",
+                    "options": [
+                      "Dans le premier wagon.",
+                      "Dans le dernier wagon.",
+                      "Dans tous les wagons."
+                    ],
+                    "why": "Le vélo est autorisé uniquement dans le dernier wagon."
+                  },
+                  "en": {
+                    "prompt": "Where may bicycles be carried on the train?",
+                    "options": [
+                      "In the first carriage.",
+                      "In the last carriage.",
+                      "In every carriage."
+                    ],
+                    "why": "The recording gives this information: In the last carriage."
+                  },
+                  "ar": {
+                    "prompt": "أين يمكن نقل الدراجات في القطار؟",
+                    "options": [
+                      "في العربة الأولى.",
+                      "في العربة الأخيرة.",
+                      "في جميع العربات."
+                    ],
+                    "why": "يسمح بالدراجات في العربة الأخيرة فقط."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0105",
+                "prompt": "Die Fotoausstellung ist am Montag geöffnet.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Am Montag ist das Kulturhaus geschlossen.",
+                "evidence": "Am Montag bleibt das Haus geschlossen.",
+                "translations": {
+                  "fr": {
+                    "prompt": "L’exposition photo est ouverte lundi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": [
+                      "Vrai",
+                      "Faux"
+                    ]
+                  },
+                  "en": {
+                    "prompt": "The photo exhibition is open on Monday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The recording contradicts the statement."
+                  },
+                  "ar": {
+                    "prompt": "معرض الصور مفتوح يوم الاثنين.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": [
+                      "صحيح",
+                      "خطأ"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0106",
+                "prompt": "Was kostet der Eintritt zur Fotoausstellung?",
+                "options": [
+                  "Nichts.",
+                  "Drei Euro.",
+                  "Fünf Euro."
+                ],
+                "answer": 0,
+                "why": "Der Eintritt ist frei.",
+                "evidence": "Der Eintritt ist frei.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Combien coûte l’entrée à l’exposition photo ?",
+                    "options": [
+                      "Rien.",
+                      "Trois euros.",
+                      "Cinq euros."
+                    ],
+                    "why": "L’entrée est gratuite."
+                  },
+                  "en": {
+                    "prompt": "How much does entry to the photo exhibition cost?",
+                    "options": [
+                      "Nothing.",
+                      "Three euros.",
+                      "Five euros."
+                    ],
+                    "why": "The recording gives this information: Nothing."
+                  },
+                  "ar": {
+                    "prompt": "كم تبلغ تذكرة دخول معرض الصور؟",
+                    "options": [
+                      "مجانًا.",
+                      "ثلاثة يورو.",
+                      "خمسة يورو."
+                    ],
+                    "why": "الدخول مجاني."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0107",
+                "prompt": "Neue Personen müssen sich für den Konversationstreff anmelden.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Neue Teilnehmende können einfach ohne Anmeldung kommen.",
+                "evidence": "ohne Anmeldung kommen",
+                "translations": {
+                  "fr": {
+                    "prompt": "Les nouveaux participants doivent s’inscrire au groupe de conversation.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": [
+                      "Vrai",
+                      "Faux"
+                    ]
+                  },
+                  "en": {
+                    "prompt": "New participants have to register for the conversation group.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The recording contradicts the statement."
+                  },
+                  "ar": {
+                    "prompt": "يجب على المشاركين الجدد التسجيل في لقاء المحادثة.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": [
+                      "صحيح",
+                      "خطأ"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0108",
+                "prompt": "Wann beginnt der Konversationstreff?",
+                "options": [
+                  "Am Dienstag um 19 Uhr.",
+                  "Am Mittwoch um 19 Uhr.",
+                  "Am Dienstag um 20 Uhr."
+                ],
+                "answer": 0,
+                "why": "Der Treff beginnt dienstags um 19 Uhr.",
+                "evidence": "am Dienstag um 19 Uhr",
+                "translations": {
+                  "fr": {
+                    "prompt": "Quand commence le groupe de conversation ?",
+                    "options": [
+                      "Mardi à 19 h.",
+                      "Mercredi à 19 h.",
+                      "Mardi à 20 h."
+                    ],
+                    "why": "Il commence mardi à 19 h."
+                  },
+                  "en": {
+                    "prompt": "When does the conversation group start?",
+                    "options": [
+                      "Tuesday at 7 p.m.",
+                      "Wednesday at 7 p.m.",
+                      "Tuesday at 8 p.m."
+                    ],
+                    "why": "The recording gives this information: Tuesday at 7 p.m."
+                  },
+                  "ar": {
+                    "prompt": "متى يبدأ لقاء المحادثة؟",
+                    "options": [
+                      "الثلاثاء الساعة السابعة.",
+                      "الأربعاء الساعة السابعة.",
+                      "الثلاثاء الساعة الثامنة."
+                    ],
+                    "why": "يبدأ الثلاثاء الساعة السابعة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0109",
+                "prompt": "Am Samstag kann man bis 16 Uhr Fahrräder ausleihen.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Der Verleih schließt bereits um 14 Uhr.",
+                "evidence": "schließt am Samstag schon um 14 Uhr",
+                "translations": {
+                  "fr": {
+                    "prompt": "On peut louer des vélos jusqu’à 16 h samedi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": [
+                      "Vrai",
+                      "Faux"
+                    ]
+                  },
+                  "en": {
+                    "prompt": "Bicycles can be rented until 4 p.m. on Saturday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The recording contradicts the statement."
+                  },
+                  "ar": {
+                    "prompt": "يمكن استئجار الدراجات حتى الرابعة يوم السبت.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": [
+                      "صحيح",
+                      "خطأ"
+                    ]
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0110",
+                "prompt": "Was kann man beim Fahrradverleih nicht ausleihen?",
+                "options": [
+                  "Einen Helm.",
+                  "Ein Schloss.",
+                  "Eine Luftpumpe."
+                ],
+                "answer": 0,
+                "why": "Helme werden nicht angeboten.",
+                "evidence": "Helme können dort nicht ausgeliehen werden.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Qu’est-ce qu’on ne peut pas louer avec le vélo ?",
+                    "options": [
+                      "Un casque.",
+                      "Un antivol.",
+                      "Une pompe."
+                    ],
+                    "why": "Les casques ne sont pas disponibles."
+                  },
+                  "en": {
+                    "prompt": "What cannot be borrowed at the bicycle rental?",
+                    "options": [
+                      "A helmet.",
+                      "A lock.",
+                      "A pump."
+                    ],
+                    "why": "The recording gives this information: A helmet."
+                  },
+                  "ar": {
+                    "prompt": "ما الذي لا يمكن استعارته من مكتب الدراجات؟",
+                    "options": [
+                      "خوذة.",
+                      "قفل.",
+                      "مضخة."
+                    ],
+                    "why": "لا تتوفر الخوذ."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-08",
+              "source_skill": "hoeren",
+              "part": 1,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 2 · Ein Interview verstehen",
+            "instruction": "Sie hören ein Interview einmal. Wählen Sie bei jeder Aufgabe die richtige Antwort.",
+            "translations": {
+              "fr": {
+                "title": "Teil 2 · Comprendre une interview",
+                "instruction": "Vous écoutez une interview une fois. Choisissez la bonne réponse à chaque question."
+              },
+              "en": {
+                "title": "Part 2 · Understanding an interview",
+                "instruction": "You will hear an interview once. Choose the correct answer for each question."
+              },
+              "ar": {
+                "title": "الجزء الثاني · فهم مقابلة",
+                "instruction": "ستستمع إلى مقابلة مرة واحدة. اختر الإجابة الصحيحة لكل سؤال."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Moderator",
+                  "voice": "de-male-clear"
+                },
+                {
+                  "speaker": "Frau Krüger",
+                  "voice": "de-female-warm"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Moderator",
+                  "text": "Heute zu Gast ist Frau Krüger vom Naturkreis am See. Sie leitet eine Gruppe für Menschen, die Vögel beobachten möchten. Wie kann man mitmachen?"
+                },
+                {
+                  "speaker": "Frau Krüger",
+                  "text": "Man kann einfach zu einem unserer Treffen kommen. Wir treffen uns jeden zweiten Sonntagmorgen am kleinen Parkplatz beim Nordufer."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Braucht man ein Fernglas?"
+                },
+                {
+                  "speaker": "Frau Krüger",
+                  "text": "Es ist hilfreich, aber nicht notwendig. Der Verein hat drei Ferngläser, die man ausleihen kann. Wir erklären auch, woran man die häufigsten Vogelarten erkennt."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Wie lange ist die Gruppe normalerweise unterwegs?"
+                },
+                {
+                  "speaker": "Frau Krüger",
+                  "text": "Meistens etwa zwei Stunden. Wenn das Wetter sehr schlecht ist, sagen wir das Treffen über unsere Internetseite ab."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Muss man sich gut mit Vögeln auskennen?"
+                },
+                {
+                  "speaker": "Frau Krüger",
+                  "text": "Nein, die meisten sind Anfänger. Wir gehen langsam und machen oft Pausen. Wichtig ist, dass man leise bleibt und die Tiere nicht füttert."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Was gefällt Ihnen an der Gruppe besonders?"
+                },
+                {
+                  "speaker": "Frau Krüger",
+                  "text": "Man lernt viel, aber man ist auch draußen und trifft nette Menschen. Nach dem Spaziergang trinken wir manchmal zusammen einen Tee im Kiosk."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: exact German turns with a neutral male host and warm female guest, clearly distinct voices. B1 pronunciation near 130 words/minute, natural short pauses. Preserve all wording; no additions/music/effects. One play. Human review before Cloudinary FREE authenticated upload."
+            },
+            "audio_transcript": "Heute zu Gast ist Frau Krüger vom Naturkreis am See. Sie leitet eine Gruppe für Menschen, die Vögel beobachten möchten. Wie kann man mitmachen?\nMan kann einfach zu einem unserer Treffen kommen. Wir treffen uns jeden zweiten Sonntagmorgen am kleinen Parkplatz beim Nordufer.\nBraucht man ein Fernglas?\nEs ist hilfreich, aber nicht notwendig. Der Verein hat drei Ferngläser, die man ausleihen kann. Wir erklären auch, woran man die häufigsten Vogelarten erkennt.\nWie lange ist die Gruppe normalerweise unterwegs?\nMeistens etwa zwei Stunden. Wenn das Wetter sehr schlecht ist, sagen wir das Treffen über unsere Internetseite ab.\nMuss man sich gut mit Vögeln auskennen?\nNein, die meisten sind Anfänger. Wir gehen langsam und machen oft Pausen. Wichtig ist, dass man leise bleibt und die Tiere nicht füttert.\nWas gefällt Ihnen an der Gruppe besonders?\nMan lernt viel, aber man ist auch draußen und trifft nette Menschen. Nach dem Spaziergang trinken wir manchmal zusammen einen Tee im Kiosk.",
+            "audio_translations": {
+              "fr": "Aujourd’hui, nous recevons Madame Krüger du cercle nature du lac. Elle dirige un groupe d’observation des oiseaux. Comment peut-on participer ?\nOn peut simplement venir à l’une de nos rencontres. Nous nous retrouvons un dimanche matin sur deux au petit parking de la rive nord.\nFaut-il des jumelles ?\nC’est utile, mais pas indispensable. L’association possède trois paires qu’on peut emprunter. Nous expliquons aussi comment reconnaître les espèces les plus courantes.\nCombien de temps dure la sortie ?\nEn général environ deux heures. En cas de très mauvais temps, nous annulons la sortie sur notre site internet.\nFaut-il déjà bien connaître les oiseaux ?\nNon, la plupart sont débutants. Nous marchons lentement et faisons des pauses. Il est important de rester silencieux et de ne pas nourrir les animaux.\nQu’aimez-vous dans ce groupe ?\nOn apprend beaucoup, on est dehors et on rencontre des gens sympathiques. Après la promenade, nous buvons parfois un thé ensemble au kiosque.",
+              "en": "Today we welcome Ms Krüger from the Nature Circle by the Lake. She leads a birdwatching group. How can people join?\nThey can simply come to one of our meetings. We meet every other Sunday morning at the small car park by the north shore.\nDo you need binoculars?\nThey are helpful but not necessary. The club has three pairs that members can borrow. We also explain how to recognise common bird species.\nHow long is the group usually out?\nAbout two hours. If the weather is very bad, we cancel the meeting on our website.\nDo people need to know a lot about birds?\nNo, most are beginners. We walk slowly and take breaks. It is important to be quiet and not feed the animals.\nWhat do you like about the group?\nYou learn a lot, spend time outdoors and meet nice people. After the walk we sometimes have tea together at the kiosk.",
+              "ar": "نستضيف اليوم السيدة كروغر من جمعية الطبيعة عند البحيرة. وهي تقود مجموعة لمراقبة الطيور. كيف يمكن الانضمام؟\nيمكن لأي شخص الحضور إلى أحد لقاءاتنا. نجتمع صباح كل أحدين عند موقف السيارات الصغير قرب الضفة الشمالية.\nهل يحتاج المرء إلى منظار؟\nهو مفيد لكنه ليس ضروريًا. لدى الجمعية ثلاثة مناظير يمكن استعارتها. ونشرح أيضًا كيفية التعرف إلى أنواع الطيور الشائعة.\nكم تستغرق الجولة عادة؟\nنحو ساعتين غالبًا. وإذا كان الطقس سيئًا جدًا نلغي اللقاء عبر موقعنا الإلكتروني.\nهل يجب أن يكون المشاركون خبراء في الطيور؟\nلا، معظمهم مبتدئون. نمشي ببطء ونتوقف للاستراحة. ومن المهم أن نبقى هادئين وألا نطعم الحيوانات.\nما الذي يعجبك في المجموعة؟\nيتعلم المرء الكثير ويخرج إلى الطبيعة ويلتقي بأشخاص لطفاء. وبعد الجولة نشرب الشاي أحيانًا معًا في الكشك."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m08h0201",
+                "prompt": "Wie oft trifft sich die Gruppe?",
+                "options": [
+                  "Jeden Sonntag.",
+                  "Jeden zweiten Sonntag.",
+                  "Einmal im Monat am Samstag."
+                ],
+                "answer": 1,
+                "why": "Die Gruppe trifft sich alle zwei Wochen am Sonntagmorgen.",
+                "evidence": "jeden zweiten Sonntagmorgen",
+                "translations": {
+                  "fr": {
+                    "prompt": "À quelle fréquence le groupe se réunit-il ?",
+                    "options": [
+                      "Chaque dimanche.",
+                      "Un dimanche sur deux.",
+                      "Une fois par mois le samedi."
+                    ],
+                    "why": "Le groupe se réunit un dimanche sur deux le matin."
+                  },
+                  "en": {
+                    "prompt": "How often does the group meet?",
+                    "options": [
+                      "Every Sunday.",
+                      "Every other Sunday.",
+                      "Once a month on Saturday."
+                    ],
+                    "why": "The recording gives this information: Every other Sunday."
+                  },
+                  "ar": {
+                    "prompt": "كم مرة تجتمع المجموعة؟",
+                    "options": [
+                      "كل يوم أحد.",
+                      "كل أحدين.",
+                      "مرة في الشهر يوم السبت."
+                    ],
+                    "why": "تجتمع المجموعة صباح كل أحدين."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0202",
+                "prompt": "Wo beginnt der Spaziergang?",
+                "options": [
+                  "Am Parkplatz am Nordufer.",
+                  "Vor dem Kiosk.",
+                  "Am Bahnhof."
+                ],
+                "answer": 0,
+                "why": "Der Treffpunkt ist der kleine Parkplatz am Nordufer.",
+                "evidence": "am kleinen Parkplatz beim Nordufer",
+                "translations": {
+                  "fr": {
+                    "prompt": "Où commence la promenade ?",
+                    "options": [
+                      "Au parking de la rive nord.",
+                      "Devant le kiosque.",
+                      "À la gare."
+                    ],
+                    "why": "Le rendez-vous est au petit parking de la rive nord."
+                  },
+                  "en": {
+                    "prompt": "Where does the walk begin?",
+                    "options": [
+                      "At the small car park by the north shore.",
+                      "In front of the kiosk.",
+                      "At the station."
+                    ],
+                    "why": "The recording gives this information: At the small car park by the north shore."
+                  },
+                  "ar": {
+                    "prompt": "أين تبدأ الجولة؟",
+                    "options": [
+                      "في موقف السيارات الصغير عند الضفة الشمالية.",
+                      "أمام الكشك.",
+                      "عند المحطة."
+                    ],
+                    "why": "نقطة اللقاء هي موقف السيارات الصغير عند الضفة الشمالية."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0203",
+                "prompt": "Was gilt für ein Fernglas?",
+                "options": [
+                  "Es ist nützlich, aber nicht unbedingt nötig.",
+                  "Jeder muss ein eigenes kaufen.",
+                  "Der Verein hat keines."
+                ],
+                "answer": 0,
+                "why": "Ein Fernglas hilft, kann aber geliehen werden.",
+                "evidence": "hilfreich, aber nicht notwendig",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que faut-il savoir sur les jumelles ?",
+                    "options": [
+                      "Elles sont utiles, mais pas indispensables.",
+                      "Chacun doit en acheter.",
+                      "L’association n’en a pas."
+                    ],
+                    "why": "Elles sont utiles et peuvent être empruntées."
+                  },
+                  "en": {
+                    "prompt": "What is true about binoculars?",
+                    "options": [
+                      "They are useful but not essential.",
+                      "Everyone must buy their own.",
+                      "The club has none."
+                    ],
+                    "why": "The recording gives this information: They are useful but not essential."
+                  },
+                  "ar": {
+                    "prompt": "ماذا نعرف عن المنظار؟",
+                    "options": [
+                      "هو مفيد لكنه غير ضروري.",
+                      "يجب على الجميع شراء واحد.",
+                      "ليس لدى النادي منظار."
+                    ],
+                    "why": "هو مفيد ويمكن استعارته."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0204",
+                "prompt": "Was passiert bei sehr schlechtem Wetter?",
+                "options": [
+                  "Das Treffen wird online abgesagt.",
+                  "Die Gruppe trifft sich im Kiosk.",
+                  "Der Spaziergang wird kürzer."
+                ],
+                "answer": 0,
+                "why": "Die Absage steht auf der Internetseite.",
+                "evidence": "sagen wir das Treffen über unsere Internetseite ab",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que se passe-t-il en cas de très mauvais temps ?",
+                    "options": [
+                      "La réunion est annulée sur le site internet.",
+                      "Le groupe se retrouve au kiosque.",
+                      "La promenade est raccourcie."
+                    ],
+                    "why": "L’annulation est annoncée sur le site."
+                  },
+                  "en": {
+                    "prompt": "What happens in very bad weather?",
+                    "options": [
+                      "The meeting is cancelled on the website.",
+                      "The group meets at the kiosk.",
+                      "The walk is shortened."
+                    ],
+                    "why": "The recording gives this information: The meeting is cancelled on the website."
+                  },
+                  "ar": {
+                    "prompt": "ماذا يحدث عند سوء الطقس الشديد؟",
+                    "options": [
+                      "يُلغى اللقاء على الموقع الإلكتروني.",
+                      "تجتمع المجموعة في الكشك.",
+                      "تُختصر الجولة."
+                    ],
+                    "why": "يُعلن الإلغاء على الموقع الإلكتروني."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0205",
+                "prompt": "Was ist der Gruppe beim Beobachten wichtig?",
+                "options": [
+                  "Leise bleiben und die Vögel nicht füttern.",
+                  "Die Tiere möglichst nahe fotografieren.",
+                  "Nur selten Pausen machen."
+                ],
+                "answer": 0,
+                "why": "Die Teilnehmenden sollen ruhig bleiben und Tiere nicht füttern.",
+                "evidence": "leise bleibt und die Tiere nicht füttert",
+                "translations": {
+                  "fr": {
+                    "prompt": "Qu’est-ce qui est important pour le groupe ?",
+                    "options": [
+                      "Rester silencieux et ne pas nourrir les oiseaux.",
+                      "Photographier les animaux de très près.",
+                      "Faire peu de pauses."
+                    ],
+                    "why": "Il faut rester discret et ne pas nourrir les oiseaux."
+                  },
+                  "en": {
+                    "prompt": "What is important to the group?",
+                    "options": [
+                      "Stay quiet and do not feed the birds.",
+                      "Photograph the animals very closely.",
+                      "Take few breaks."
+                    ],
+                    "why": "The recording gives this information: Stay quiet and do not feed the birds."
+                  },
+                  "ar": {
+                    "prompt": "ما المهم للمجموعة أثناء مراقبة الطيور؟",
+                    "options": [
+                      "الهدوء وعدم إطعام الطيور.",
+                      "تصوير الحيوانات عن قرب جدًا.",
+                      "تقليل الاستراحات."
+                    ],
+                    "why": "ينبغي الهدوء وعدم إطعام الطيور."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-08",
+              "source_skill": "hoeren",
+              "part": 2,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 3 · Informationen richtig oder falsch?",
+            "instruction": "Sie hören einen Radiobeitrag einmal. Lesen Sie die Aussagen 16–22 und entscheiden Sie: richtig oder falsch.",
+            "translations": {
+              "fr": {
+                "title": "Teil 3 · Informations : vrai ou faux ?",
+                "instruction": "Vous écoutez un reportage une fois. Lisez les affirmations 16–22 et décidez si elles sont vraies ou fausses."
+              },
+              "en": {
+                "title": "Part 3 · Information: true or false?",
+                "instruction": "You will hear a report once. Read statements 16–22 and decide true or false."
+              },
+              "ar": {
+                "title": "الجزء الثالث · معلومات: صحيح أم خطأ؟",
+                "instruction": "ستستمع إلى تقرير مرة واحدة. اقرأ العبارات 16–22 وحدد إن كانت صحيحة أم خاطئة."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Reporter",
+                  "voice": "de-female-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Reporter",
+                  "text": "Der Wochenmarkt am Rathausplatz besteht seit sechs Jahren. Er findet jeden Samstag von acht bis dreizehn Uhr statt, auch im Winter. Nur an zwei Feiertagen im Jahr bleibt der Platz leer. Etwa zwanzig Händler verkaufen dort Obst, Gemüse, Käse, Brot und Blumen. Die meisten Betriebe kommen aus der Region, aber einige fahren bis zu sechzig Kilometer zum Markt. Alle Produkte sind frisch; Bio-Zertifikate haben jedoch nicht alle Anbieter. An einem Stand können Kinder samstags ab zehn Uhr kleine Brote formen. Viele Besucher bringen inzwischen eigene Taschen mit. Die Stadt hat außerdem neue Fahrradständer neben dem Markt aufgestellt. Wer mit dem Bus kommt, steigt an der Haltestelle Rathaus aus."
+                }
+              ],
+              "gemini_generation_instruction": "Read the German report exactly, one natural clear German voice, B1 pace about 130 words/minute. Preserve quantities, days and negations; no extra wording/music/effects. Human audition before Cloudinary FREE authenticated storage."
+            },
+            "audio_transcript": "Der Wochenmarkt am Rathausplatz besteht seit sechs Jahren. Er findet jeden Samstag von acht bis dreizehn Uhr statt, auch im Winter. Nur an zwei Feiertagen im Jahr bleibt der Platz leer. Etwa zwanzig Händler verkaufen dort Obst, Gemüse, Käse, Brot und Blumen. Die meisten Betriebe kommen aus der Region, aber einige fahren bis zu sechzig Kilometer zum Markt. Alle Produkte sind frisch; Bio-Zertifikate haben jedoch nicht alle Anbieter. An einem Stand können Kinder samstags ab zehn Uhr kleine Brote formen. Viele Besucher bringen inzwischen eigene Taschen mit. Die Stadt hat außerdem neue Fahrradständer neben dem Markt aufgestellt. Wer mit dem Bus kommt, steigt an der Haltestelle Rathaus aus.",
+            "audio_translations": {
+              "fr": "Le marché hebdomadaire de la place de la mairie existe depuis six ans. Il a lieu chaque samedi de 8 h à 13 h, même en hiver. La place reste vide seulement lors de deux jours fériés par an. Environ vingt commerçants y vendent des fruits, des légumes, du fromage, du pain et des fleurs. La plupart viennent de la région, mais certains parcourent jusqu’à soixante kilomètres. Tous les produits sont frais, mais tous les vendeurs ne disposent pas d’un certificat bio. Le samedi dès 10 h, les enfants peuvent façonner de petits pains à un stand. Beaucoup de visiteurs apportent désormais leurs propres sacs. La ville a aussi installé de nouveaux supports à vélos près du marché. En bus, il faut descendre à l’arrêt Rathaus.",
+              "en": "The weekly market at Town Hall Square has been running for six years. It takes place every Saturday from 8 a.m. to 1 p.m., including in winter. The square is empty on only two public holidays each year. Around twenty traders sell fruit, vegetables, cheese, bread and flowers. Most businesses come from the region, though some travel up to sixty kilometres. All the products are fresh, but not every seller has an organic certificate. On Saturdays from 10 a.m., children can shape small loaves at one stall. Many visitors now bring their own bags. The city has also put new bicycle racks beside the market. Bus passengers should get off at the Rathaus stop.",
+              "ar": "يقام السوق الأسبوعي في ساحة البلدية منذ ست سنوات. ويُفتح كل يوم سبت من الثامنة صباحًا حتى الواحدة ظهرًا، حتى في الشتاء. ولا تخلو الساحة إلا في يومي عطلة رسميين في السنة. يبيع نحو عشرين تاجرًا الفاكهة والخضار والجبن والخبز والزهور. تأتي معظم المتاجر من المنطقة، لكن بعض الباعة يقطعون مسافة تصل إلى ستين كيلومترًا. المنتجات كلها طازجة، لكن ليس لدى جميع الباعة شهادة عضوية. ويستطيع الأطفال يوم السبت ابتداءً من العاشرة تشكيل أرغفة صغيرة في أحد الأكشاك. ويحضر كثير من الزوار الآن أكياسهم الخاصة. كما وضعت المدينة مواقف جديدة للدراجات بجوار السوق. وينزل ركاب الحافلة عند موقف Rathaus."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m08h0301",
+                "prompt": "Der Wochenmarkt besteht seit sechs Jahren.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Der Markt besteht seit sechs Jahren.",
+                "evidence": "besteht seit sechs Jahren",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le marché hebdomadaire existe depuis six ans.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Il existe depuis six ans."
+                  },
+                  "en": {
+                    "prompt": "The weekly market has existed for six years.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "It has been running for six years."
+                  },
+                  "ar": {
+                    "prompt": "يقام السوق الأسبوعي منذ ست سنوات.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يستمر منذ ست سنوات."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0302",
+                "prompt": "Der Markt ist nur im Sommer geöffnet.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Er findet auch im Winter statt.",
+                "evidence": "jeden Samstag von acht bis dreizehn Uhr statt, auch im Winter",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le marché n’est ouvert qu’en été.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Il a lieu aussi en hiver."
+                  },
+                  "en": {
+                    "prompt": "The market is open only in summer.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "It also takes place in winter."
+                  },
+                  "ar": {
+                    "prompt": "يفتح السوق في الصيف فقط.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يقام أيضًا في الشتاء."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0303",
+                "prompt": "Alle Händler kommen aus der unmittelbaren Nachbarschaft.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Einige Händler fahren bis zu sechzig Kilometer.",
+                "evidence": "einige fahren bis zu sechzig Kilometer zum Markt",
+                "translations": {
+                  "fr": {
+                    "prompt": "Tous les commerçants viennent du voisinage immédiat.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Certains parcourent jusqu’à soixante kilomètres."
+                  },
+                  "en": {
+                    "prompt": "All traders come from the immediate neighbourhood.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Some travel up to sixty kilometres."
+                  },
+                  "ar": {
+                    "prompt": "يأتي جميع الباعة من الجوار القريب.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يقطع بعضهم مسافة تصل إلى ستين كيلومترًا."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0304",
+                "prompt": "Jeder Anbieter hat ein Bio-Zertifikat.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Die Produkte sind frisch, aber nicht alle Anbieter haben Zertifikate.",
+                "evidence": "Bio-Zertifikate haben jedoch nicht alle Anbieter",
+                "translations": {
+                  "fr": {
+                    "prompt": "Tous les vendeurs ont un certificat bio.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Les produits sont frais, mais tous n’ont pas de certificat."
+                  },
+                  "en": {
+                    "prompt": "Every seller has an organic certificate.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The products are fresh, but not every seller is certified."
+                  },
+                  "ar": {
+                    "prompt": "لدى جميع الباعة شهادة عضوية.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "المنتجات طازجة لكن ليس لدى الجميع شهادة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0305",
+                "prompt": "Kinder können am Samstag an einem Brotstand mitmachen.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Kinder können dort ab zehn Uhr kleine Brote formen.",
+                "evidence": "Kinder samstags ab zehn Uhr kleine Brote formen",
+                "translations": {
+                  "fr": {
+                    "prompt": "Les enfants peuvent participer à un stand de pain samedi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Ils peuvent façonner de petits pains dès 10 h."
+                  },
+                  "en": {
+                    "prompt": "Children can take part at a bread stall on Saturday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "They can shape small loaves from 10 a.m."
+                  },
+                  "ar": {
+                    "prompt": "يمكن للأطفال المشاركة في كشك الخبز يوم السبت.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يمكنهم تشكيل أرغفة صغيرة ابتداءً من العاشرة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0306",
+                "prompt": "Die Stadt hat Fahrradständer neben dem Markt aufgestellt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Neue supports vélo ont été installés.",
+                "evidence": "neue Fahrradständer neben dem Markt aufgestellt",
+                "translations": {
+                  "fr": {
+                    "prompt": "La ville a installé des supports à vélos près du marché.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "De nouveaux supports ont été installés."
+                  },
+                  "en": {
+                    "prompt": "The city has installed bicycle stands beside the market.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "New bike racks were put up."
+                  },
+                  "ar": {
+                    "prompt": "وضعت المدينة مواقف للدراجات بجوار السوق.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "أُقيمت مواقف جديدة للدراجات."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0307",
+                "prompt": "Die Bushaltestelle am Rathaus heißt „Wochenmarkt“.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Die Haltestelle heißt Rathaus.",
+                "evidence": "an der Haltestelle Rathaus aus",
+                "translations": {
+                  "fr": {
+                    "prompt": "L’arrêt de bus près de la mairie s’appelle « Marché hebdomadaire ».",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "L’arrêt s’appelle Rathaus."
+                  },
+                  "en": {
+                    "prompt": "The bus stop by the town hall is called “Weekly Market”.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The stop is called Rathaus."
+                  },
+                  "ar": {
+                    "prompt": "اسم موقف الحافلة عند البلدية «السوق الأسبوعي».",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "اسم الموقف Rathaus."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-08",
+              "source_skill": "hoeren",
+              "part": 3,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 4 · Einer Diskussion folgen",
+            "instruction": "Sie hören eine Diskussion zweimal. Ordnen Sie die Aussagen 23–30 der sprechenden Person zu: A Moderator, B Frau Seidel oder C Herr May.",
+            "translations": {
+              "fr": {
+                "title": "Teil 4 · Suivre une discussion",
+                "instruction": "Vous écoutez une discussion deux fois. Associez les affirmations 23–30 à la personne : A présentateur, B Mme Seidel ou C M. May."
+              },
+              "en": {
+                "title": "Part 4 · Following a discussion",
+                "instruction": "You will hear a discussion twice. Match statements 23–30 to the speaker: A host, B Ms Seidel or C Mr May."
+              },
+              "ar": {
+                "title": "الجزء الرابع · متابعة نقاش",
+                "instruction": "ستستمع إلى نقاش مرتين. اربط العبارات 23–30 بالمتحدث: أ المذيع، ب السيدة زايدل، أو ج السيد ماي."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Moderator",
+                  "voice": "de-male-clear"
+                },
+                {
+                  "speaker": "Frau Seidel",
+                  "voice": "de-female-warm"
+                },
+                {
+                  "speaker": "Herr May",
+                  "voice": "de-male-warm"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Moderator",
+                  "text": "Heute sprechen wir über Einkaufen im Internet und in Geschäften vor Ort. Frau Seidel, wo kaufen Sie am liebsten?"
+                },
+                {
+                  "speaker": "Frau Seidel",
+                  "text": "Für Kleidung gehe ich gern in ein Geschäft. Ich kann die Sachen anprobieren und werde beraten. Bücher bestelle ich aber oft online, weil ich dort auch gebrauchte Ausgaben finde."
+                },
+                {
+                  "speaker": "Herr May",
+                  "text": "Ich bestelle vieles im Internet, besonders wenn ich wenig Zeit habe. Die Lieferung ist bequem. Trotzdem kaufe ich Lebensmittel fast immer im Laden im Viertel."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Was könnte mehr Menschen in die Geschäfte bringen?"
+                },
+                {
+                  "speaker": "Frau Seidel",
+                  "text": "Eine gute Beratung und kleine Veranstaltungen. In meiner Buchhandlung gibt es einmal im Monat eine Lesung, und danach bleibe ich oft noch dort."
+                },
+                {
+                  "speaker": "Herr May",
+                  "text": "Ich finde längere Öffnungszeiten hilfreich. Manche Geschäfte schließen schon, bevor ich von der Arbeit nach Hause komme."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Sollten lokale Geschäfte auch online verkaufen?"
+                },
+                {
+                  "speaker": "Frau Seidel",
+                  "text": "Ja, eine einfache Internetseite mit Öffnungszeiten und Angeboten wäre gut. Man muss nicht alles sofort liefern."
+                },
+                {
+                  "speaker": "Herr May",
+                  "text": "Ein Abholservice wäre praktisch. Man könnte online bestellen und die Ware später im Geschäft abholen."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Vielen Dank für Ihre Meinungen."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: exact German turns with three distinct natural German voices: neutral male host, warm female guest and calm male guest. B1 clear articulation around 130 words/minute, natural pauses; no additions/music/effects. Play twice. Human audition before Cloudinary FREE authenticated upload."
+            },
+            "audio_transcript": "Heute sprechen wir über Einkaufen im Internet und in Geschäften vor Ort. Frau Seidel, wo kaufen Sie am liebsten?\nFür Kleidung gehe ich gern in ein Geschäft. Ich kann die Sachen anprobieren und werde beraten. Bücher bestelle ich aber oft online, weil ich dort auch gebrauchte Ausgaben finde.\nIch bestelle vieles im Internet, besonders wenn ich wenig Zeit habe. Die Lieferung ist bequem. Trotzdem kaufe ich Lebensmittel fast immer im Laden im Viertel.\nWas könnte mehr Menschen in die Geschäfte bringen?\nEine gute Beratung und kleine Veranstaltungen. In meiner Buchhandlung gibt es einmal im Monat eine Lesung, und danach bleibe ich oft noch dort.\nIch finde längere Öffnungszeiten hilfreich. Manche Geschäfte schließen schon, bevor ich von der Arbeit nach Hause komme.\nSollten lokale Geschäfte auch online verkaufen?\nJa, eine einfache Internetseite mit Öffnungszeiten und Angeboten wäre gut. Man muss nicht alles sofort liefern.\nEin Abholservice wäre praktisch. Man könnte online bestellen und die Ware später im Geschäft abholen.\nVielen Dank für Ihre Meinungen.",
+            "audio_translations": {
+              "fr": "Aujourd’hui, nous parlons des achats en ligne et dans les commerces locaux. Madame Seidel, où préférez-vous faire vos achats ?\nPour les vêtements, j’aime aller dans un magasin. Je peux les essayer et recevoir des conseils. Mais je commande souvent les livres en ligne, car on y trouve aussi des éditions d’occasion.\nJe commande beaucoup sur internet, surtout quand j’ai peu de temps. La livraison est pratique. Pourtant, j’achète presque toujours mes aliments dans les commerces du quartier.\nQu’est-ce qui pourrait attirer plus de clients dans les magasins ?\nDe bons conseils et de petits événements. Dans ma librairie, une lecture est organisée une fois par mois et j’y reste souvent après.\nDes horaires plus longs seraient utiles. Certains magasins ferment avant que je rentre du travail.\nLes commerces locaux devraient-ils aussi vendre en ligne ?\nOui, un site simple avec les horaires et les offres serait bien. Il n’est pas nécessaire de tout livrer tout de suite.\nUn service de retrait serait pratique : on commanderait en ligne et on récupérerait ensuite les articles au magasin.",
+              "en": "Today we are talking about shopping online and in local shops. Ms Seidel, where do you prefer to shop?\nFor clothes I like going to a shop. I can try things on and get advice. But I often order books online because I can also find used editions there.\nI order many things online, especially when I have little time. Delivery is convenient. Still, I buy groceries almost always at shops in my neighbourhood.\nWhat could bring more people into shops?\nGood advice and small events. My bookshop has a reading once a month, and I often stay afterwards.\nLonger opening hours would help. Some shops close before I get home from work.\nShould local shops also sell online?\nYes, a simple website with opening hours and offers would be good. They do not have to deliver everything immediately.\nA collection service would be useful: people could order online and pick up the goods at the shop later.",
+              "ar": "نتحدث اليوم عن التسوق عبر الإنترنت وفي المتاجر المحلية. السيدة زايدل، أين تفضلين التسوق؟\nأحب شراء الملابس من المتجر كي أجربها وأحصل على نصيحة. لكنني أطلب الكتب عبر الإنترنت كثيرًا لأنني أجد هناك نسخًا مستعملة أيضًا.\nأطلب أشياء كثيرة عبر الإنترنت، خصوصًا عندما لا أملك وقتًا. التوصيل مريح. ومع ذلك أشتري الطعام غالبًا من متجر الحي.\nما الذي قد يجذب مزيدًا من الناس إلى المتاجر؟\nالنصيحة الجيدة والفعاليات الصغيرة. تنظم مكتبتي أمسية قراءة مرة في الشهر، وغالبًا ما أبقى بعدها.\nساعات الفتح الأطول مفيدة. فبعض المتاجر تغلق قبل عودتي من العمل.\nهل ينبغي للمتاجر المحلية أن تبيع عبر الإنترنت أيضًا؟\nنعم، سيكون من المفيد إنشاء موقع بسيط يوضح ساعات الفتح والعروض. ولا يلزم توصيل كل شيء فورًا.\nخدمة الاستلام عملية؛ يمكن الطلب عبر الإنترنت ثم استلام البضاعة لاحقًا من المتجر."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m08h0401",
+                "prompt": "Diese Person eröffnet das Gespräch mit der Frage nach dem bevorzugten Einkaufsort.",
+                "options": [
+                  "Moderator",
+                  "Frau Seidel",
+                  "Herr May"
+                ],
+                "answer": 0,
+                "why": "Der Moderator fragt, wo Frau Seidel am liebsten einkauft.",
+                "evidence": "wo kaufen Sie am liebsten?",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne ouvre la discussion sur le lieu d’achat préféré.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Seidel",
+                      "M. May"
+                    ],
+                    "why": "Le présentateur pose la question à Mme Seidel."
+                  },
+                  "en": {
+                    "prompt": "This person opens by asking where the guest prefers to shop.",
+                    "options": [
+                      "Host",
+                      "Ms Seidel",
+                      "Mr May"
+                    ],
+                    "why": "The recording gives this information: Host"
+                  },
+                  "ar": {
+                    "prompt": "يبدأ هذا الشخص بالسؤال عن مكان التسوق المفضل.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زايدل",
+                      "السيد ماي"
+                    ],
+                    "why": "يوجه المذيع السؤال إلى السيدة زايدل."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0402",
+                "prompt": "Diese Person kauft Kleidung lieber in einem Geschäft.",
+                "options": [
+                  "Moderator",
+                  "Frau Seidel",
+                  "Herr May"
+                ],
+                "answer": 1,
+                "why": "Frau Seidel möchte Kleidung anprobieren und Beratung erhalten.",
+                "evidence": "Für Kleidung gehe ich gern in ein Geschäft.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne préfère acheter ses vêtements en magasin.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Seidel",
+                      "M. May"
+                    ],
+                    "why": "Mme Seidel souhaite essayer les vêtements et recevoir des conseils."
+                  },
+                  "en": {
+                    "prompt": "This person prefers buying clothes in a shop.",
+                    "options": [
+                      "Host",
+                      "Ms Seidel",
+                      "Mr May"
+                    ],
+                    "why": "The recording gives this information: Ms Seidel"
+                  },
+                  "ar": {
+                    "prompt": "يفضل هذا الشخص شراء الملابس من متجر.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زايدل",
+                      "السيد ماي"
+                    ],
+                    "why": "تريد السيدة زايدل تجربة الملابس والحصول على نصيحة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0403",
+                "prompt": "Diese Person bestellt vieles im Internet, weil es bequem ist.",
+                "options": [
+                  "Moderator",
+                  "Frau Seidel",
+                  "Herr May"
+                ],
+                "answer": 2,
+                "why": "Herr May nennt wenig Zeit und bequeme Lieferung.",
+                "evidence": "Ich bestelle vieles im Internet, besonders wenn ich wenig Zeit habe. Die Lieferung ist bequem.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne commande beaucoup en ligne pour plus de facilité.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Seidel",
+                      "M. May"
+                    ],
+                    "why": "M. May parle du manque de temps et de la livraison pratique."
+                  },
+                  "en": {
+                    "prompt": "This person orders many things online because it is convenient.",
+                    "options": [
+                      "Host",
+                      "Ms Seidel",
+                      "Mr May"
+                    ],
+                    "why": "The recording gives this information: Mr May"
+                  },
+                  "ar": {
+                    "prompt": "يشتري هذا الشخص أشياء كثيرة عبر الإنترنت لسهولة ذلك.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زايدل",
+                      "السيد ماي"
+                    ],
+                    "why": "يذكر السيد ماي ضيق الوقت وسهولة التوصيل."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0404",
+                "prompt": "Diese Person schlägt Lesungen in Buchhandlungen vor.",
+                "options": [
+                  "Moderator",
+                  "Frau Seidel",
+                  "Herr May"
+                ],
+                "answer": 1,
+                "why": "Frau Seidel erwähnt eine Lesung in ihrer Buchhandlung.",
+                "evidence": "einmal im Monat eine Lesung",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne propose des lectures dans les librairies.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Seidel",
+                      "M. May"
+                    ],
+                    "why": "Mme Seidel parle d’une lecture organisée dans sa librairie."
+                  },
+                  "en": {
+                    "prompt": "This person suggests readings in bookshops.",
+                    "options": [
+                      "Host",
+                      "Ms Seidel",
+                      "Mr May"
+                    ],
+                    "why": "The recording gives this information: Ms Seidel"
+                  },
+                  "ar": {
+                    "prompt": "يقترح هذا الشخص تنظيم قراءات في المكتبات.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زايدل",
+                      "السيد ماي"
+                    ],
+                    "why": "تذكر السيدة زايدل أمسية قراءة في مكتبتها."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0405",
+                "prompt": "Diese Person würde gern längere Öffnungszeiten haben.",
+                "options": [
+                  "Moderator",
+                  "Frau Seidel",
+                  "Herr May"
+                ],
+                "answer": 2,
+                "why": "Herr May kann manche Läden nach der Arbeit nicht mehr erreichen.",
+                "evidence": "Manche Geschäfte schließen schon, bevor ich von der Arbeit nach Hause komme.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne aimerait des horaires d’ouverture plus longs.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Seidel",
+                      "M. May"
+                    ],
+                    "why": "M. May arrive parfois après la fermeture."
+                  },
+                  "en": {
+                    "prompt": "This person would like longer opening hours.",
+                    "options": [
+                      "Host",
+                      "Ms Seidel",
+                      "Mr May"
+                    ],
+                    "why": "The recording gives this information: Mr May"
+                  },
+                  "ar": {
+                    "prompt": "يريد هذا الشخص ساعات فتح أطول.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زايدل",
+                      "السيد ماي"
+                    ],
+                    "why": "يصل السيد ماي أحيانًا بعد إغلاق المتاجر."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0406",
+                "prompt": "Diese Person möchte eine einfache Webseite mit Informationen.",
+                "options": [
+                  "Moderator",
+                  "Frau Seidel",
+                  "Herr May"
+                ],
+                "answer": 1,
+                "why": "Frau Seidel schlägt Öffnungszeiten und Angebote online vor.",
+                "evidence": "eine einfache Internetseite mit Öffnungszeiten und Angeboten",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne souhaite un site simple avec des informations.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Seidel",
+                      "M. May"
+                    ],
+                    "why": "Mme Seidel propose d’y afficher les horaires et les offres."
+                  },
+                  "en": {
+                    "prompt": "This person wants a simple website with information.",
+                    "options": [
+                      "Host",
+                      "Ms Seidel",
+                      "Mr May"
+                    ],
+                    "why": "The recording gives this information: Ms Seidel"
+                  },
+                  "ar": {
+                    "prompt": "يريد هذا الشخص موقعًا بسيطًا للمعلومات.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زايدل",
+                      "السيد ماي"
+                    ],
+                    "why": "تقترح السيدة زايدل نشر المواعيد والعروض عليه."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0407",
+                "prompt": "Diese Person kauft Lebensmittel fast immer im Laden im Viertel.",
+                "options": [
+                  "Moderator",
+                  "Frau Seidel",
+                  "Herr May"
+                ],
+                "answer": 2,
+                "why": "Herr May kauft seine Lebensmittel vor Ort.",
+                "evidence": "Lebensmittel fast immer im Laden im Viertel",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne achète presque toujours ses aliments dans le quartier.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Seidel",
+                      "M. May"
+                    ],
+                    "why": "M. May achète ses aliments dans les commerces locaux."
+                  },
+                  "en": {
+                    "prompt": "This person buys food almost always at a neighbourhood shop.",
+                    "options": [
+                      "Host",
+                      "Ms Seidel",
+                      "Mr May"
+                    ],
+                    "why": "The recording gives this information: Mr May"
+                  },
+                  "ar": {
+                    "prompt": "يشتري هذا الشخص الطعام غالبًا من متجر الحي.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زايدل",
+                      "السيد ماي"
+                    ],
+                    "why": "يشتري السيد ماي البقالة محليًا."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m08h0408",
+                "prompt": "Diese Person findet einen Abholservice praktisch.",
+                "options": [
+                  "Moderator",
+                  "Frau Seidel",
+                  "Herr May"
+                ],
+                "answer": 2,
+                "why": "Herr May schlägt Online-Bestellung und Abholung im Geschäft vor.",
+                "evidence": "online bestellen und die Ware später im Geschäft abholen",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne trouve le retrait en magasin pratique.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Seidel",
+                      "M. May"
+                    ],
+                    "why": "M. May propose de commander en ligne et de retirer en magasin."
+                  },
+                  "en": {
+                    "prompt": "This person thinks click-and-collect is useful.",
+                    "options": [
+                      "Host",
+                      "Ms Seidel",
+                      "Mr May"
+                    ],
+                    "why": "The recording gives this information: Mr May"
+                  },
+                  "ar": {
+                    "prompt": "يرى هذا الشخص أن الاستلام من المتجر عملي.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زايدل",
+                      "السيد ماي"
+                    ],
+                    "why": "يقترح السيد ماي الطلب عبر الإنترنت والاستلام من المتجر."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-08",
+              "source_skill": "hoeren",
+              "part": 4,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "oesd-b1-m08-schreiben",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD B1 · Schreiben · Modelltest 08",
+        "minutes": 60,
+        "pass": 60,
+        "skill": "schreiben",
+        "catalog_number": 8,
+        "exam_group_id": "oesd-b1-modelltest-08",
+        "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+        "preparation_minutes": 0,
+        "parts": [
+          {
+            "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+            "instruction": "Ihr Freund besucht einen Deutschkurs in einer anderen Stadt und möchte wissen, wie Ihr Kurs läuft. Schreiben Sie ihm: berichten Sie von einer interessanten Unterrichtsstunde, beschreiben Sie Ihre Gruppe, nennen Sie eine Schwierigkeit und schlagen Sie einen Besuch vor. Etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "Votre ami suit un cours d’allemand dans une autre ville et veut savoir comment se passe le vôtre. Parlez d’un cours intéressant, décrivez le groupe, mentionnez une difficulté et proposez une visite. Environ 80 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "Your friend attends a German course in another city and asks about yours. Describe an interesting lesson, your group, one difficulty and suggest a visit. About 80 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "يحضر صديقك دورة ألمانية في مدينة أخرى ويريد معرفة أحوال دورتك. اكتب عن درس ممتع ومجموعتك وصعوبة واحدة، واقترح زيارة. نحو 80 كلمة."
+              }
+            },
+            "recommended_minutes": 20,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-08-schreiben-01",
+                "prompt": "Ihr Freund besucht einen Deutschkurs in einer anderen Stadt und möchte wissen, wie Ihr Kurs läuft. Schreiben Sie ihm: berichten Sie von einer interessanten Unterrichtsstunde, beschreiben Sie Ihre Gruppe, nennen Sie eine Schwierigkeit und schlagen Sie einen Besuch vor. Etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all task points, format and purpose",
+                  "Kohärenz: clear organization and linking",
+                  "Wortschatz/Register: appropriate B1 language and register",
+                  "Grammatik/Rechtschreibung: understandable and reasonably accurate"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 90,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Votre ami suit un cours d’allemand dans une autre ville et veut savoir comment se passe le vôtre. Parlez d’un cours intéressant, décrivez le groupe, mentionnez une difficulté et proposez une visite. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your friend attends a German course in another city and asks about yours. Describe an interesting lesson, your group, one difficulty and suggest a visit. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "يحضر صديقك دورة ألمانية في مدينة أخرى ويريد معرفة أحوال دورتك. اكتب عن درس ممتع ومجموعتك وصعوبة واحدة، واقترح زيارة. نحو 80 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+            "instruction": "In Ihrer Lerngruppe wird gefragt: „Lernt man eine Sprache besser allein oder zusammen mit anderen?“ Schreiben Sie Ihre Meinung, nennen Sie Gründe und ein Beispiel und erwähnen Sie einen Nachteil. Etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "Dans votre groupe, on demande : « Apprend-on mieux une langue seul ou avec d’autres ? » Donnez votre avis, des raisons, un exemple et un inconvénient. Environ 80 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "Your study group asks: “Do people learn a language better alone or with others?” Give your opinion, reasons, an example and one disadvantage. About 80 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "تسأل مجموعة التعلم: «هل يتعلم المرء اللغة أفضل بمفرده أم مع الآخرين؟» اكتب رأيك وأسبابه ومثالًا وعيبًا محتملًا. نحو 80 كلمة."
+              }
+            },
+            "recommended_minutes": 25,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-08-schreiben-02",
+                "prompt": "In Ihrer Lerngruppe wird gefragt: „Lernt man eine Sprache besser allein oder zusammen mit anderen?“ Schreiben Sie Ihre Meinung, nennen Sie Gründe und ein Beispiel und erwähnen Sie einen Nachteil. Etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all task points, format and purpose",
+                  "Kohärenz: clear organization and linking",
+                  "Wortschatz/Register: appropriate B1 language and register",
+                  "Grammatik/Rechtschreibung: understandable and reasonably accurate"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 90,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Dans votre groupe, on demande : « Apprend-on mieux une langue seul ou avec d’autres ? » Donnez votre avis, des raisons, un exemple et un inconvénient. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your study group asks: “Do people learn a language better alone or with others?” Give your opinion, reasons, an example and one disadvantage. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "تسأل مجموعة التعلم: «هل يتعلم المرء اللغة أفضل بمفرده أم مع الآخرين؟» اكتب رأيك وأسبابه ومثالًا وعيبًا محتملًا. نحو 80 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+            "instruction": "Sie können an einem vereinbarten Gespräch mit Ihrer Deutschlehrerin nicht teilnehmen. Schreiben Sie eine kurze Nachricht: entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen Ersatztermin. Etwa 40 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "Vous ne pouvez pas participer à un entretien prévu avec votre professeure d’allemand. Excusez-vous, donnez la raison et demandez une autre date. Environ 40 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "You cannot attend a scheduled meeting with your German teacher. Apologize, give the reason and ask for another date. About 40 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "لا تستطيع حضور لقاء مقرر مع معلمة الألمانية. اعتذر، واذكر السبب، واطلب موعدًا آخر. نحو 40 كلمة."
+              }
+            },
+            "recommended_minutes": 15,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-08-schreiben-03",
+                "prompt": "Sie können an einem vereinbarten Gespräch mit Ihrer Deutschlehrerin nicht teilnehmen. Schreiben Sie eine kurze Nachricht: entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen Ersatztermin. Etwa 40 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all task points, format and purpose",
+                  "Kohärenz: clear organization and linking",
+                  "Wortschatz/Register: appropriate B1 language and register",
+                  "Grammatik/Rechtschreibung: understandable and reasonably accurate"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 50,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous ne pouvez pas participer à un entretien prévu avec votre professeure d’allemand. Excusez-vous, donnez la raison et demandez une autre date. Environ 40 mots."
+                  },
+                  "en": {
+                    "prompt": "You cannot attend a scheduled meeting with your German teacher. Apologize, give the reason and ask for another date. About 40 words."
+                  },
+                  "ar": {
+                    "prompt": "لا تستطيع حضور لقاء مقرر مع معلمة الألمانية. اعتذر، واذكر السبب، واطلب موعدًا آخر. نحو 40 كلمة."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "original-content-ready"
+      }
+    },
+    {
+      "model": "oesd-b1-m08-sprechen",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD B1 · Sprechen · Modelltest 08",
+        "minutes": 30,
+        "pass": 60,
+        "skill": "sprechen",
+        "catalog_number": 8,
+        "exam_group_id": "oesd-b1-modelltest-08",
+        "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+        "preparation_minutes": 15,
+        "parts": [
+          {
+            "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+            "instruction": "Organisieren Sie gemeinsam einen Lerntag vor einer Prüfung. Besprechen Sie Lernorte, Pausen, Materialien, Aufgaben und einen Zeitplan.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "نظّما يومًا للمذاكرة قبل امتحان. ناقشا أماكن الدراسة والاستراحات والمواد والمهام والجدول الزمني."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "Plan a study day before an exam. Discuss study locations, breaks, materials, tasks and a timetable."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "خططا يوم مذاكرة قبل امتحان. ناقشا مكان الدراسة والاستراحات والمواد والمهام والجدول."
+              }
+            },
+            "recommended_minutes": 3,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-08-sprechen-01",
+                "prompt": "Organisieren Sie gemeinsam einen Lerntag vor einer Prüfung. Besprechen Sie Lernorte, Pausen, Materialien, Aufgaben und einen Zeitplan.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "نظّما يومًا للمذاكرة قبل امتحان. ناقشا أماكن الدراسة والاستراحات والمواد والمهام والجدول الزمني."
+                  },
+                  "en": {
+                    "prompt": "Plan a study day before an exam. Discuss study locations, breaks, materials, tasks and a timetable."
+                  },
+                  "ar": {
+                    "prompt": "خططا يوم مذاكرة قبل امتحان. ناقشا مكان الدراسة والاستراحات والمواد والمهام والجدول."
+                  }
+                },
+                "response_seconds": 180
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+            "instruction": "Sprechen Sie etwa drei Minuten über „Eine Sprache lernen“. Berichten Sie, wie Sie lernen, was Ihnen besonders hilft, welche Schwierigkeiten auftreten und welches Ziel Sie erreichen möchten.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "Parlez environ trois minutes de l’apprentissage d’une langue : votre méthode, ce qui vous aide, les difficultés et votre objectif."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "Speak for about three minutes on “Learning a language”: how you study, what helps, difficulties and a goal you want to reach."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "تحدث نحو ثلاث دقائق عن «تعلم لغة»: كيف تتعلم، وما الذي يساعدك، والصعوبات، والهدف الذي تريد تحقيقه."
+              }
+            },
+            "recommended_minutes": 3,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-08-sprechen-02",
+                "prompt": "Sprechen Sie etwa drei Minuten über „Eine Sprache lernen“. Berichten Sie, wie Sie lernen, was Ihnen besonders hilft, welche Schwierigkeiten auftreten und welches Ziel Sie erreichen möchten.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–12 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Parlez environ trois minutes de l’apprentissage d’une langue : votre méthode, ce qui vous aide, les difficultés et votre objectif."
+                  },
+                  "en": {
+                    "prompt": "Speak for about three minutes on “Learning a language”: how you study, what helps, difficulties and a goal you want to reach."
+                  },
+                  "ar": {
+                    "prompt": "تحدث نحو ثلاث دقائق عن «تعلم لغة»: كيف تتعلم، وما الذي يساعدك، والصعوبات، والهدف الذي تريد تحقيقه."
+                  }
+                },
+                "response_seconds": 180
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+            "instruction": "Hören Sie den Kurzvortrag Ihrer Partnerin oder Ihres Partners zum Sprachenlernen. Geben Sie eine passende Rückmeldung und stellen Sie eine Frage.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "Écoutez l’exposé sur l’apprentissage des langues. Réagissez de façon appropriée et posez une question."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "Listen to your partner’s talk about language learning. Respond appropriately and ask one question."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "استمع إلى عرض شريكك عن تعلم اللغات. علّق بما يناسب واطرح سؤالًا."
+              }
+            },
+            "recommended_minutes": 2,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-08-sprechen-03",
+                "prompt": "Hören Sie den Kurzvortrag Ihrer Partnerin oder Ihres Partners zum Sprachenlernen. Geben Sie eine passende Rückmeldung und stellen Sie eine Frage.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Écoutez l’exposé sur l’apprentissage des langues. Réagissez de façon appropriée et posez une question."
+                  },
+                  "en": {
+                    "prompt": "Listen to your partner’s talk about language learning. Respond appropriately and ask one question."
+                  },
+                  "ar": {
+                    "prompt": "استمع إلى عرض شريكك عن تعلم اللغات. علّق بما يناسب واطرح سؤالًا."
+                  }
+                },
+                "response_seconds": 120
+              }
+            ]
+          }
+        ],
+        "editorial_status": "original-content-ready"
+      }
+    }
+  ]
+}

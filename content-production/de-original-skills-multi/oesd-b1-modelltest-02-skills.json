@@ -1,0 +1,1896 @@
+{
+  "package_id": "oesd-b1-modelltest-02",
+  "provider": "oesd",
+  "level": "b1",
+  "catalog_number": 2,
+  "status": "complete-content-audio-pending",
+  "original": false,
+  "lesen_reference": "oesd-b1-lesen-02",
+  "editorial_note": "ÖSD ZB1-Inhalte; Hören teilt die kompatiblen Goethe-Audiopisten per Referenz, ohne Audiodateien zu duplizieren. Schreiben/Sprechen sind eigens formuliert. KI-Rückmeldungen sind pädagogische Schätzungen, keine offiziellen Prüfungsnoten.",
+  "revisions": [
+    {
+      "model": null,
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD Zertifikat B1 · Hören · Modelltest 02 (Goethe-Audiopool geteilt)",
+        "minutes": 40,
+        "pass": 60,
+        "skill": "hoeren",
+        "catalog_number": 2,
+        "status": "complete-content-audio-pending",
+        "original": false,
+        "audio_status": "scripts-ready-audio-pending-shared-source",
+        "exam_group_id": "oesd-b1-modelltest-02",
+        "parts": [
+          {
+            "title": "Teil 1 · Kurze Informationen",
+            "instruction": "Sie hören fünf kurze Texte. Zu jedem Text lösen Sie zuerst eine Richtig/Falsch-Aufgabe und danach eine Aufgabe mit drei Antwortmöglichkeiten. Sie hören jeden Text zweimal.",
+            "translations": {
+              "fr": {
+                "title": "Teil 1 · Informations brèves",
+                "instruction": "Vous écoutez cinq messages courts, chacun deux fois. Pour chacun, décidez si l’affirmation est vraie ou fausse puis choisissez une réponse parmi trois propositions."
+              },
+              "en": {
+                "title": "Part 1 · Short announcements",
+                "instruction": "You will hear five short announcements, each twice. For each one, decide true or false and then choose one of three answers."
+              },
+              "ar": {
+                "title": "الجزء الأول · معلومات قصيرة",
+                "instruction": "ستسمع خمس رسائل قصيرة، مرتين لكل واحدة. حدّد إن كانت العبارة صحيحة أم خاطئة ثم اختر إجابة من ثلاثة خيارات."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Ansage",
+                  "voice": "de-natural-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Ansage",
+                  "text": "Der Flughafenzubringer hält heute wegen Bauarbeiten nicht am Terminal A, sondern am Terminal B. Die Abfahrt um 9 Uhr 15 bleibt unverändert."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Der Regionalzug nach Leipzig fährt heute von Gleis 4 ab. Wegen einer technischen Störung ist der Aufzug am Bahnsteig außer Betrieb. Reisende mit Gepäck können den Aufzug am Gleis 2 benutzen."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Die Lebensmittel-Tauschbörse im Nachbarschaftshaus beginnt am Samstag um 12 Uhr. Bringen Sie saubere Behälter mit. Die Teilnahme ist kostenlos; eine Anmeldung ist nicht nötig."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Das Stadtmuseum ist heute bis 18 Uhr geöffnet. Der barrierefreie Eingang befindet sich an der Südseite. Die Führung in einfacher Sprache beginnt um 14 Uhr 30."
+                },
+                {
+                  "speaker": "Ansage",
+                  "text": "Die Elterninformation an der Schule findet am Dienstag um 17 Uhr statt, nicht am Donnerstag. Bitte melden Sie sich am Haupteingang bei Frau Wolf."
+                }
+              ],
+              "gemini_generation_instruction": "Generate the German announcements exactly, one consistent natural German voice, clear B1 articulation at about 130 words/minute. Preserve terminal, platform, dates, times and negations; short pauses, no extra words, music or effects. Play twice. Human audition before authenticated Cloudinary FREE storage."
+            },
+            "audio_transcript": "Der Flughafenzubringer hält heute wegen Bauarbeiten nicht am Terminal A, sondern am Terminal B. Die Abfahrt um 9 Uhr 15 bleibt unverändert.\nDer Regionalzug nach Leipzig fährt heute von Gleis 4 ab. Wegen einer technischen Störung ist der Aufzug am Bahnsteig außer Betrieb. Reisende mit Gepäck können den Aufzug am Gleis 2 benutzen.\nDie Lebensmittel-Tauschbörse im Nachbarschaftshaus beginnt am Samstag um 12 Uhr. Bringen Sie saubere Behälter mit. Die Teilnahme ist kostenlos; eine Anmeldung ist nicht nötig.\nDas Stadtmuseum ist heute bis 18 Uhr geöffnet. Der barrierefreie Eingang befindet sich an der Südseite. Die Führung in einfacher Sprache beginnt um 14 Uhr 30.\nDie Elterninformation an der Schule findet am Dienstag um 17 Uhr statt, nicht am Donnerstag. Bitte melden Sie sich am Haupteingang bei Frau Wolf.",
+            "audio_translations": {
+              "fr": "La navette de l’aéroport ne s’arrête pas aujourd’hui au terminal A à cause des travaux, mais au terminal B. Le départ à 9 h 15 ne change pas.\nLe train régional pour Leipzig part aujourd’hui du quai 4. En raison d’un problème technique, l’ascenseur du quai est hors service. Les voyageurs avec des bagages peuvent utiliser l’ascenseur du quai 2.\nLa bourse alimentaire au centre de quartier commence samedi à midi. Apportez des contenants propres. La participation est gratuite et il n’est pas nécessaire de s’inscrire.\nLe musée municipal est ouvert aujourd’hui jusqu’à 18 h. L’entrée accessible se trouve au sud. La visite en langage simple commence à 14 h 30.\nLa réunion d’information pour les parents aura lieu mardi à 17 h, et non jeudi. Veuillez vous adresser à Mme Wolf à l’entrée principale.",
+              "en": "Because of roadworks, the airport shuttle does not stop at Terminal A today but at Terminal B. The 9:15 departure remains unchanged.\nThe regional train to Leipzig leaves from platform 4 today. Due to a technical problem, the platform lift is out of service. Travellers with luggage can use the lift at platform 2.\nThe neighbourhood food exchange starts at noon on Saturday. Bring clean containers. It is free to attend and registration is not required.\nThe city museum is open until 6 p.m. today. The accessible entrance is on the south side. The easy-language tour starts at 2:30 p.m.\nThe parent information meeting is on Tuesday at 5 p.m., not Thursday. Please contact Ms Wolf at the main entrance.",
+              "ar": "بسبب أعمال الطريق، لا تتوقف حافلة المطار اليوم في المبنى A بل في المبنى B. ولا يتغير موعد الانطلاق عند 9:15.\nيغادر القطار الإقليمي إلى لايبزيغ اليوم من الرصيف 4. المصعد عند الرصيف خارج الخدمة بسبب عطل تقني. ويمكن للمسافرين مع أمتعة استخدام مصعد الرصيف 2.\nيبدأ سوق تبادل الطعام في مركز الحي ظهر يوم السبت. أحضروا أوعية نظيفة. المشاركة مجانية ولا يلزم التسجيل.\nيفتح متحف المدينة اليوم حتى الساعة السادسة مساءً. يقع المدخل المهيأ في الجهة الجنوبية. وتبدأ الجولة باللغة المبسطة الساعة 2:30 بعد الظهر.\nيعقد لقاء أولياء الأمور يوم الثلاثاء الساعة الخامسة مساءً، لا الخميس. يرجى مراجعة السيدة فولف عند المدخل الرئيسي."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m02h0101",
+                "prompt": "Der Bus hält heute am Terminal A.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Heute hält der Bus wegen Bauarbeiten am Terminal B.",
+                "evidence": "nicht am Terminal A, sondern am Terminal B",
+                "translations": {
+                  "fr": {
+                    "prompt": "La navette s’arrête aujourd’hui au terminal A.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "En raison de travaux, le bus s’arrête aujourd’hui au terminal B."
+                  },
+                  "en": {
+                    "prompt": "The shuttle stops at Terminal A today.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Because of construction work, the bus stops at Terminal B today."
+                  },
+                  "ar": {
+                    "prompt": "تتوقف الحافلة اليوم في المبنى A.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "بسبب أعمال البناء، تتوقف الحافلة اليوم عند المبنى B."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0102",
+                "prompt": "Wann fährt der Flughafenzubringer ab?",
+                "options": [
+                  "Um 9.05 Uhr.",
+                  "Um 9.15 Uhr.",
+                  "Um 9.50 Uhr."
+                ],
+                "answer": 1,
+                "why": "Die Abfahrt bleibt um 9 Uhr 15.",
+                "evidence": "Die Abfahrt um 9 Uhr 15 bleibt unverändert.",
+                "translations": {
+                  "fr": {
+                    "prompt": "متى تنطلق حافلة المطار؟",
+                    "options": [
+                      "9:05.",
+                      "9:15.",
+                      "9:50."
+                    ],
+                    "why": "يبقى موعد الانطلاق 9:15."
+                  },
+                  "en": {
+                    "prompt": "When does the airport shuttle leave?",
+                    "options": [
+                      "9:05.",
+                      "9:15.",
+                      "9:50."
+                    ],
+                    "why": "The departure time remains 9:15."
+                  },
+                  "ar": {
+                    "prompt": "متى تنطلق حافلة المطار؟",
+                    "options": [
+                      "9:05.",
+                      "9:15.",
+                      "9:50."
+                    ],
+                    "why": "يبقى موعد الانطلاق في الساعة 9:15."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0103",
+                "prompt": "Der Aufzug am Gleis 4 funktioniert heute.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Der Aufzug dort ist außer Betrieb.",
+                "evidence": "Regionalzug nach Leipzig fährt heute von Gleis 4 ab",
+                "translations": {
+                  "fr": {
+                    "prompt": "L’ascenseur du quai 4 fonctionne aujourd’hui.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "L’ascenseur à cet endroit est hors service."
+                  },
+                  "en": {
+                    "prompt": "The lift on platform 4 is working today.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The lift at that location is out of service."
+                  },
+                  "ar": {
+                    "prompt": "يعمل المصعد في الرصيف 4 اليوم.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "المصعد في ذلك المكان خارج الخدمة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0104",
+                "prompt": "Welchen Aufzug können Reisende mit Gepäck benutzen?",
+                "options": [
+                  "Den Aufzug am Gleis 2.",
+                  "Den Aufzug am Gleis 3.",
+                  "Den Aufzug am Gleis 6."
+                ],
+                "answer": 0,
+                "why": "Der Ersatzaufzug befindet sich an Gleis 2.",
+                "evidence": "den Aufzug am Gleis 2 benutzen",
+                "translations": {
+                  "fr": {
+                    "prompt": "أي مصعد يمكن للمسافرين ذوي الأمتعة استخدامه؟",
+                    "options": [
+                      "المصعد عند الرصيف 2.",
+                      "المصعد عند الرصيف 3.",
+                      "المصعد عند الرصيف 6."
+                    ],
+                    "why": "يوجد المصعد البديل عند الرصيف 2."
+                  },
+                  "en": {
+                    "prompt": "Which lift can travellers with luggage use?",
+                    "options": [
+                      "The lift at platform 2.",
+                      "The lift at platform 3.",
+                      "The lift at platform 6."
+                    ],
+                    "why": "The replacement lift is next to platform 2."
+                  },
+                  "ar": {
+                    "prompt": "أي مصعد يمكن للمسافرين مع أمتعتهم استخدامه؟",
+                    "options": [
+                      "المصعد عند الرصيف 2.",
+                      "المصعد عند الرصيف 3.",
+                      "المصعد عند الرصيف 6."
+                    ],
+                    "why": "يوجد المصعد البديل عند الرصيف 2."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0105",
+                "prompt": "Für die Lebensmittel-Tauschbörse muss man sich anmelden.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Eine Anmeldung ist nicht nötig.",
+                "evidence": "eine Anmeldung ist nicht nötig",
+                "translations": {
+                  "fr": {
+                    "prompt": "Il faut s’inscrire pour la bourse alimentaire.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Il n’est pas nécessaire de s’inscrire."
+                  },
+                  "en": {
+                    "prompt": "You have to register for the food exchange.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "No registration is required."
+                  },
+                  "ar": {
+                    "prompt": "يجب التسجيل في سوق تبادل الطعام.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "لا حاجة إلى التسجيل."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0106",
+                "prompt": "Was sollen die Besucher mitbringen?",
+                "options": [
+                  "Saubere Behälter.",
+                  "Einkaufstaschen.",
+                  "Eine Spende."
+                ],
+                "answer": 0,
+                "why": "Die Besucher sollen saubere Behälter mitbringen.",
+                "evidence": "Bringen Sie saubere Behälter mit.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Que doivent apporter les visiteurs ?",
+                    "options": [
+                      "Des contenants propres.",
+                      "Des sacs de courses.",
+                      "Un don."
+                    ],
+                    "why": "Ils doivent apporter des contenants propres."
+                  },
+                  "en": {
+                    "prompt": "What should visitors bring?",
+                    "options": [
+                      "Clean containers.",
+                      "Shopping bags.",
+                      "A donation."
+                    ],
+                    "why": "Visitors should bring clean containers."
+                  },
+                  "ar": {
+                    "prompt": "ماذا ينبغي للزوار إحضاره؟",
+                    "options": [
+                      "أوعية نظيفة.",
+                      "أكياس تسوق.",
+                      "تبرع."
+                    ],
+                    "why": "ينبغي إحضار أوعية نظيفة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0107",
+                "prompt": "Das Stadtmuseum schließt heute um 17 Uhr.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Es bleibt bis 18 Uhr geöffnet.",
+                "evidence": "bis 18 Uhr geöffnet",
+                "translations": {
+                  "fr": {
+                    "prompt": "Le musée municipal ferme aujourd’hui à 17 h.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Le centre reste ouvert jusqu’à 18 heures."
+                  },
+                  "en": {
+                    "prompt": "The city museum closes at 5 p.m. today.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The centre stays open until 6 p.m."
+                  },
+                  "ar": {
+                    "prompt": "يغلق متحف المدينة اليوم الساعة الخامسة.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يبقى المركز مفتوحًا حتى الساعة السادسة مساءً."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0108",
+                "prompt": "Wo befindet sich der barrierefreie Eingang?",
+                "options": [
+                  "An der Ostseite.",
+                  "An der Südseite.",
+                  "An der Nordseite."
+                ],
+                "answer": 1,
+                "why": "Der Eingang ist an der Südseite.",
+                "evidence": "an der Südseite",
+                "translations": {
+                  "fr": {
+                    "prompt": "Où se trouve l’entrée accessible ?",
+                    "options": [
+                      "Au sud-est.",
+                      "Au sud.",
+                      "Au nord."
+                    ],
+                    "why": "Elle se trouve du côté sud."
+                  },
+                  "en": {
+                    "prompt": "Where is the accessible entrance?",
+                    "options": [
+                      "On the east side.",
+                      "On the south side.",
+                      "On the north side."
+                    ],
+                    "why": "The entrance is on the south side."
+                  },
+                  "ar": {
+                    "prompt": "أين يقع المدخل المهيأ؟",
+                    "options": [
+                      "في الجهة الشرقية.",
+                      "في الجهة الجنوبية.",
+                      "في الجهة الشمالية."
+                    ],
+                    "why": "يقع في الجهة الجنوبية."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0109",
+                "prompt": "Die Elterninformation findet am Donnerstag statt.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Sie findet bereits am Dienstag statt.",
+                "evidence": "am Dienstag um 17 Uhr statt, nicht am Donnerstag",
+                "translations": {
+                  "fr": {
+                    "prompt": "La réunion d’information pour les parents a lieu jeudi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La manifestation a lieu mardi."
+                  },
+                  "en": {
+                    "prompt": "The parent information meeting takes place on Thursday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The event is taking place on Tuesday."
+                  },
+                  "ar": {
+                    "prompt": "تُعقد لقاءات أولياء الأمور يوم الخميس.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "تُقام الفعالية يوم الثلاثاء."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0110",
+                "prompt": "Bei wem sollen sich die Eltern am Eingang melden?",
+                "options": [
+                  "Bei Frau Wolf.",
+                  "Bei Herrn Braun.",
+                  "Bei der Schulleiterin."
+                ],
+                "answer": 0,
+                "why": "Die Ansage nennt Frau Wolf.",
+                "evidence": "bei Frau Wolf",
+                "translations": {
+                  "fr": {
+                    "prompt": "À qui les parents doivent-ils s’adresser à l’entrée ?",
+                    "options": [
+                      "À Mme Wolf.",
+                      "À M. Braun.",
+                      "À la directrice."
+                    ],
+                    "why": "L’annonce indique Mme Wolf."
+                  },
+                  "en": {
+                    "prompt": "Whom should parents contact at the entrance?",
+                    "options": [
+                      "Ms Wolf.",
+                      "Mr Braun.",
+                      "The head teacher."
+                    ],
+                    "why": "The announcement names Ms Wolf as the contact person."
+                  },
+                  "ar": {
+                    "prompt": "بمن يتعين على أولياء الأمور الاستفسار عند المدخل؟",
+                    "options": [
+                      "السيدة فولف.",
+                      "السيد براون.",
+                      "مديرة المدرسة."
+                    ],
+                    "why": "يذكر الإعلان السيدة فولف."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-02",
+              "source_skill": "hoeren",
+              "part": 1,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 2 · Ein Interview verstehen",
+            "instruction": "Sie hören ein Interview einmal. Wählen Sie bei jeder Aufgabe die richtige Antwort.",
+            "translations": {
+              "fr": {
+                "title": "Teil 2 · Comprendre une interview",
+                "instruction": "Vous écoutez une interview une fois. Choisissez la bonne réponse à chaque question."
+              },
+              "en": {
+                "title": "Part 2 · Understanding an interview",
+                "instruction": "You will hear an interview once. Choose the correct answer for each question."
+              },
+              "ar": {
+                "title": "الجزء الثاني · فهم مقابلة",
+                "instruction": "ستستمع إلى مقابلة مرة واحدة. اختر الإجابة الصحيحة لكل سؤال."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Moderatorin",
+                  "voice": "de-female-clear"
+                },
+                {
+                  "speaker": "Herr Ali",
+                  "voice": "de-male-warm"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Moderatorin",
+                  "text": "Willkommen bei Zusammen in der Stadt. Herr Ali, Sie organisieren eine Lebensmittel-Tauschbörse. Was passiert dort?"
+                },
+                {
+                  "speaker": "Herr Ali",
+                  "text": "Menschen bringen Lebensmittel, die sie nicht brauchen, und andere können sie mitnehmen. Wir nehmen nur ungeöffnete und haltbare Produkte an."
+                },
+                {
+                  "speaker": "Moderatorin",
+                  "text": "Wie kam es zu der Idee?"
+                },
+                {
+                  "speaker": "Herr Ali",
+                  "text": "Ich sah oft, dass gutes Essen kurz vor dem Urlaub weggeworfen wurde. Mit zwei Nachbarinnen stellte ich zuerst ein Regal in unserem Hausflur auf."
+                },
+                {
+                  "speaker": "Moderatorin",
+                  "text": "Wie viele Menschen helfen heute mit?"
+                },
+                {
+                  "speaker": "Herr Ali",
+                  "text": "Acht Freiwillige wechseln sich ab. Am Freitagnachmittag sortieren wir die Lebensmittel und prüfen das Mindesthaltbarkeitsdatum."
+                },
+                {
+                  "speaker": "Moderatorin",
+                  "text": "Wo befindet sich die Tauschbörse jetzt?"
+                },
+                {
+                  "speaker": "Herr Ali",
+                  "text": "Seit Januar sind wir im Nachbarschaftshaus. Früher war das Regal im Hausflur zu klein, und dort kamen nicht alle gut vorbei."
+                },
+                {
+                  "speaker": "Moderatorin",
+                  "text": "Was wünschen Sie sich für die Zukunft?"
+                },
+                {
+                  "speaker": "Herr Ali",
+                  "text": "Mehr Menschen sollen wissen, dass man auch kleine Mengen bringen kann. Wir brauchen keine großen Spenden, sondern regelmäßige Hilfe aus der Nachbarschaft."
+                }
+              ],
+              "gemini_generation_instruction": "Render exact German turns, two distinct natural voices (female host, male guest), clear B1 articulation near 130 words/minute. Preserve all content; natural pauses, no additions, music or sound effects. One exam play. Human review before Cloudinary FREE authenticated upload."
+            },
+            "audio_transcript": "Willkommen bei Zusammen in der Stadt. Herr Ali, Sie organisieren eine Lebensmittel-Tauschbörse. Was passiert dort?\nMenschen bringen Lebensmittel, die sie nicht brauchen, und andere können sie mitnehmen. Wir nehmen nur ungeöffnete und haltbare Produkte an.\nWie kam es zu der Idee?\nIch sah oft, dass gutes Essen kurz vor dem Urlaub weggeworfen wurde. Mit zwei Nachbarinnen stellte ich zuerst ein Regal in unserem Hausflur auf.\nWie viele Menschen helfen heute mit?\nAcht Freiwillige wechseln sich ab. Am Freitagnachmittag sortieren wir die Lebensmittel und prüfen das Mindesthaltbarkeitsdatum.\nWo befindet sich die Tauschbörse jetzt?\nSeit Januar sind wir im Nachbarschaftshaus. Früher war das Regal im Hausflur zu klein, und dort kamen nicht alle gut vorbei.\nWas wünschen Sie sich für die Zukunft?\nMehr Menschen sollen wissen, dass man auch kleine Mengen bringen kann. Wir brauchen keine großen Spenden, sondern regelmäßige Hilfe aus der Nachbarschaft.",
+            "audio_translations": {
+              "fr": "Bienvenue dans « Ensemble en ville ». Monsieur Ali, vous organisez une bourse alimentaire. Que s’y passe-t-il ?\nLes gens apportent des aliments dont ils n’ont pas besoin et d’autres peuvent les prendre. Nous acceptons uniquement des produits non ouverts et qui se conservent.\nComment l’idée est-elle née ?\nJe voyais souvent de bons aliments jetés avant les vacances. Avec deux voisines, j’ai d’abord installé une étagère dans le couloir de notre immeuble.\nCombien de personnes aident aujourd’hui ?\nHuit bénévoles se relaient. Le vendredi après-midi, nous trions les produits et vérifions la date de durabilité minimale.\nOù se trouve la bourse maintenant ?\nDepuis janvier, nous sommes au centre de quartier. L’étagère du couloir était trop petite et ne permettait pas à tout le monde de passer facilement.\nQue souhaitez-vous pour la suite ?\nNous voulons que davantage de personnes sachent qu’on peut apporter de petites quantités. Nous n’avons pas besoin de grands dons, mais d’une aide régulière du voisinage.",
+              "en": "Welcome to Together in the City. Mr Ali, you organise a food-sharing exchange. What happens there?\nPeople bring food they do not need, and others can take it. We accept only unopened, shelf-stable products.\nHow did the idea begin?\nI often saw good food being thrown away before holidays. With two neighbours, I first put a shelf in the hallway of our building.\nHow many people help now?\nEight volunteers take turns. On Friday afternoons we sort the food and check the best-before dates.\nWhere is the exchange now?\nSince January we have been at the neighbourhood centre. The hallway shelf was too small and not everyone could get past easily.\nWhat do you hope for in the future?\nWe want more people to know that small amounts are welcome. We do not need huge donations, just regular help from neighbours.",
+              "ar": "مرحبًا بكم في «معًا في المدينة». السيد علي، تنظم سوقًا لتبادل الطعام. ماذا يحدث فيها؟\nيحضر الناس أطعمة لا يحتاجونها ويستطيع آخرون أخذها. نقبل فقط المنتجات غير المفتوحة والقابلة للحفظ.\nكيف بدأت الفكرة؟\nكنت أرى كثيرًا طعامًا جيدًا يُرمى قبل العطلات. ومع جارتين وضعت أولًا رفًا في مدخل المبنى الذي نسكن فيه.\nكم عدد المساعدين الآن؟\nيتناوب ثمانية متطوعين. نفرز الطعام بعد ظهر الجمعة ونتحقق من تاريخ الصلاحية.\nأين يوجد المركز الآن؟\nنحن في مركز الحي منذ يناير. كان رف المدخل صغيرًا ولم يكن المرور سهلًا للجميع.\nماذا تتمنى للمستقبل؟\nنريد أن يعرف عدد أكبر من الناس أنه يمكنهم إحضار كميات قليلة. لا نحتاج إلى تبرعات كبيرة، بل إلى مساعدة منتظمة من الجيران."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m02h0201",
+                "prompt": "Welche Lebensmittel nimmt die Börse an?",
+                "options": [
+                  "Nur ungeöffnete und haltbare Produkte.",
+                  "Frisches Essen aus Restaurants.",
+                  "Selbst gekochte Mahlzeiten."
+                ],
+                "answer": 0,
+                "why": "Angenommen werden nur ungeöffnete, haltbare Lebensmittel.",
+                "evidence": "Wir nehmen nur ungeöffnete und haltbare Produkte an.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Quels aliments la bourse accepte-t-elle ?",
+                    "options": [
+                      "Des produits non ouverts et qui se conservent.",
+                      "Des plats frais de restaurants.",
+                      "Des repas faits maison."
+                    ],
+                    "why": "Seuls les produits non ouverts et conservables sont acceptés."
+                  },
+                  "en": {
+                    "prompt": "Which food does the exchange accept?",
+                    "options": [
+                      "Only unopened, non-perishable products.",
+                      "Fresh restaurant food.",
+                      "Home-cooked meals."
+                    ],
+                    "why": "Only unopened, non-perishable food is accepted."
+                  },
+                  "ar": {
+                    "prompt": "ما الأطعمة التي يقبلها المركز؟",
+                    "options": [
+                      "منتجات غير مفتوحة وقابلة للحفظ.",
+                      "طعام طازج من المطاعم.",
+                      "وجبات مطبوخة في المنزل."
+                    ],
+                    "why": "يقبل فقط المنتجات غير المفتوحة والقابلة للحفظ."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0202",
+                "prompt": "Wie entstand die erste Tauschmöglichkeit?",
+                "options": [
+                  "Mit einem Regal im Hausflur.",
+                  "Mit einem Stand auf dem Markt.",
+                  "Mit einer Internetseite."
+                ],
+                "answer": 0,
+                "why": "Zuerst wurde ein Regal im Hausflur aufgestellt.",
+                "evidence": "stellte ich zuerst ein Regal in unserem Hausflur auf",
+                "translations": {
+                  "fr": {
+                    "prompt": "كيف بدأ أول مكان للتبادل؟",
+                    "options": [
+                      "برفّ في مدخل المبنى.",
+                      "بكشك في السوق.",
+                      "بموقع إلكتروني."
+                    ],
+                    "why": "وُضع رفّ أولًا في مدخل المبنى."
+                  },
+                  "en": {
+                    "prompt": "How did the first exchange point begin?",
+                    "options": [
+                      "With a shelf in the hallway.",
+                      "With a market stall.",
+                      "With a website."
+                    ],
+                    "why": "The first exchange point was a shelf in the building hallway."
+                  },
+                  "ar": {
+                    "prompt": "كيف بدأ أول مكان للتبادل؟",
+                    "options": [
+                      "برف في مدخل المبنى.",
+                      "بكشك في السوق.",
+                      "بموقع إلكتروني."
+                    ],
+                    "why": "وُضع رف أولًا في مدخل المبنى."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0203",
+                "prompt": "Wann sortieren die Helfer die Lebensmittel?",
+                "options": [
+                  "Am Montagmorgen.",
+                  "Am Freitagnachmittag.",
+                  "Am Samstagabend."
+                ],
+                "answer": 1,
+                "why": "Die Sortierung findet freitags am Nachmittag statt.",
+                "evidence": "Am Freitagnachmittag sortieren wir die Lebensmittel",
+                "translations": {
+                  "fr": {
+                    "prompt": "متى يفرز المتطوعون الطعام؟",
+                    "options": [
+                      "صباح الاثنين.",
+                      "بعد ظهر الجمعة.",
+                      "مساء السبت."
+                    ],
+                    "why": "يتم الفرز بعد ظهر الجمعة."
+                  },
+                  "en": {
+                    "prompt": "When do volunteers sort the food?",
+                    "options": [
+                      "Monday morning.",
+                      "Friday afternoon.",
+                      "Saturday evening."
+                    ],
+                    "why": "Food is sorted on Friday afternoons."
+                  },
+                  "ar": {
+                    "prompt": "متى يفرز المتطوعون الطعام؟",
+                    "options": [
+                      "صباح الاثنين.",
+                      "بعد ظهر الجمعة.",
+                      "مساء السبت."
+                    ],
+                    "why": "يتم الفرز بعد ظهر الجمعة."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0204",
+                "prompt": "Warum zog die Börse um?",
+                "options": [
+                  "Das Regal im Hausflur war zu klein.",
+                  "Die Nachbarn wollten keine Lebensmittel mehr.",
+                  "Das Haus wurde verkauft."
+                ],
+                "answer": 0,
+                "why": "Im Hausflur war wenig Platz und nicht alle kamen gut vorbei.",
+                "evidence": "das Regal im Hausflur zu klein",
+                "translations": {
+                  "fr": {
+                    "prompt": "لماذا انتقل المركز إلى مكان آخر؟",
+                    "options": [
+                      "كان الرف في مدخل المبنى صغيرًا.",
+                      "لم يعد الجيران يريدون الطعام.",
+                      "بيع المبنى."
+                    ],
+                    "why": "كان الرف صغيرًا ولم يكن المرور مريحًا للجميع."
+                  },
+                  "en": {
+                    "prompt": "Why did the food exchange move?",
+                    "options": [
+                      "The hallway shelf was too small.",
+                      "Neighbours no longer wanted food.",
+                      "The building was sold."
+                    ],
+                    "why": "There was little room in the hallway, making it difficult for people to pass."
+                  },
+                  "ar": {
+                    "prompt": "لماذا انتقل المركز؟",
+                    "options": [
+                      "كان الرف في المدخل صغيرًا.",
+                      "لم يعد الجيران يريدون الطعام.",
+                      "بيع المبنى."
+                    ],
+                    "why": "كان الرف صغيرًا ولم يكن المرور مريحًا للجميع."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0205",
+                "prompt": "Welche Unterstützung wünscht sich Herr Ali?",
+                "options": [
+                  "Regelmäßige kleine Beiträge aus der Nachbarschaft.",
+                  "Ein großes Lagerhaus.",
+                  "Geld für eine Werbekampagne."
+                ],
+                "answer": 0,
+                "why": "Er bittet um regelmäßige Hilfe und kleine Mengen.",
+                "evidence": "sondern regelmäßige Hilfe aus der Nachbarschaft",
+                "translations": {
+                  "fr": {
+                    "prompt": "Quel soutien M. Ali souhaite-t-il ?",
+                    "options": [
+                      "De petites contributions régulières du voisinage.",
+                      "Un grand entrepôt.",
+                      "De l’argent pour une campagne publicitaire."
+                    ],
+                    "why": "Il demande une aide régulière, même en petite quantité."
+                  },
+                  "en": {
+                    "prompt": "What support does Mr Ali hope for?",
+                    "options": [
+                      "Regular small contributions from local residents.",
+                      "A large warehouse.",
+                      "Money for an advertising campaign."
+                    ],
+                    "why": "He asks for regular help, even if people can only give small amounts."
+                  },
+                  "ar": {
+                    "prompt": "ما الدعم الذي يتمناه السيد علي؟",
+                    "options": [
+                      "مساهمات صغيرة منتظمة من الجيران.",
+                      "مستودع كبير.",
+                      "مال لحملة إعلانية."
+                    ],
+                    "why": "يطلب مساعدة منتظمة حتى لو كانت بكميات صغيرة."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-02",
+              "source_skill": "hoeren",
+              "part": 2,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 3 · Informationen richtig oder falsch?",
+            "instruction": "Sie hören einen Radiobeitrag einmal. Lesen Sie die Aussagen 16–22 und entscheiden Sie: richtig oder falsch.",
+            "translations": {
+              "fr": {
+                "title": "Teil 3 · Informations : vrai ou faux ?",
+                "instruction": "Vous écoutez un reportage une fois. Lisez les affirmations 16–22 et décidez si elles sont vraies ou fausses."
+              },
+              "en": {
+                "title": "Part 3 · Information: true or false?",
+                "instruction": "You will hear a report once. Read statements 16–22 and decide whether each is true or false."
+              },
+              "ar": {
+                "title": "الجزء الثالث · معلومات: صحيح أم خطأ؟",
+                "instruction": "ستستمع إلى تقرير مرة واحدة. اقرأ العبارات 16–22 وحدد إن كانت صحيحة أم خاطئة."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Reporter",
+                  "voice": "de-female-clear"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Reporter",
+                  "text": "Die Stadtbibliothek Westpark hat im Januar einen kleinen Medienraum eröffnet. Dort können Besucher einfache Geräte wie Mikrofone und Aufnahmegeräte ausleihen und ausprobieren. Der Raum ist dienstags und donnerstags geöffnet; am Dienstagvormittag finden dort aber Kurse für Schulklassen statt. Für die Nutzung braucht man einen Bibliotheksausweis. Die Geräte selbst kosten nichts, eine Reservierung ist jedoch nötig. Wer noch keine Erfahrung hat, kann einmal im Monat an einer kostenlosen Einführung teilnehmen. Die Bibliothek hat zwei Mitarbeiterinnen dafür geschult. Fotos und Tonaufnahmen dürfen nur für private Projekte verwendet werden. Im ersten Monat kamen mehr junge Erwachsene als Kinder. Ab Herbst will die Bibliothek zusätzlich einen Workshop zum Schneiden kurzer Videos anbieten."
+                }
+              ],
+              "gemini_generation_instruction": "Read the exact German report with one clear natural reporter voice at about 130 words/minute. Preserve all days, times and rules, no extra words/music/effects. Human review before authenticated Cloudinary FREE upload."
+            },
+            "audio_transcript": "Die Stadtbibliothek Westpark hat im Januar einen kleinen Medienraum eröffnet. Dort können Besucher einfache Geräte wie Mikrofone und Aufnahmegeräte ausleihen und ausprobieren. Der Raum ist dienstags und donnerstags geöffnet; am Dienstagvormittag finden dort aber Kurse für Schulklassen statt. Für die Nutzung braucht man einen Bibliotheksausweis. Die Geräte selbst kosten nichts, eine Reservierung ist jedoch nötig. Wer noch keine Erfahrung hat, kann einmal im Monat an einer kostenlosen Einführung teilnehmen. Die Bibliothek hat zwei Mitarbeiterinnen dafür geschult. Fotos und Tonaufnahmen dürfen nur für private Projekte verwendet werden. Im ersten Monat kamen mehr junge Erwachsene als Kinder. Ab Herbst will die Bibliothek zusätzlich einen Workshop zum Schneiden kurzer Videos anbieten.",
+            "audio_translations": {
+              "fr": "La bibliothèque municipale de Westpark a ouvert en janvier une petite salle multimédia. Les visiteurs peuvent y emprunter et essayer des appareils simples, comme des microphones et des enregistreurs. La salle est ouverte le mardi et le jeudi ; le mardi matin, elle accueille toutefois des cours pour les classes. Il faut avoir une carte de bibliothèque pour l’utiliser. Les appareils sont gratuits, mais il faut réserver. Les débutants peuvent participer une fois par mois à une initiation gratuite. Deux employées de la bibliothèque ont été formées. Les photos et enregistrements audio ne peuvent servir qu’à des projets privés. Le premier mois, il y a eu davantage de jeunes adultes que d’enfants. À partir de l’automne, la bibliothèque veut aussi proposer un atelier de montage de courtes vidéos.",
+              "en": "Westpark City Library opened a small media room in January. Visitors can borrow and try simple devices such as microphones and audio recorders. The room is open on Tuesdays and Thursdays; on Tuesday mornings, however, it hosts classes for school groups. You need a library card to use it. The devices are free, but a reservation is required. Beginners can attend a free introductory session once a month. Two library employees have been trained for this. Photos and recordings may be used only for personal projects. More young adults than children came during the first month. From autumn, the library also plans to offer a workshop on editing short videos.",
+              "ar": "افتتحت مكتبة ويستبارك العامة في يناير غرفة وسائط صغيرة. يستطيع الزوار استعارة أجهزة بسيطة مثل الميكروفونات وأجهزة التسجيل وتجربتها. تفتح الغرفة الثلاثاء والخميس، لكن تُعقد فيها صباح الثلاثاء دورات للصفوف المدرسية. يلزم الحصول على بطاقة مكتبة لاستخدامها. الأجهزة مجانية لكن الحجز ضروري. يستطيع المبتدئون المشاركة مرة في الشهر في لقاء تعريفي مجاني. دُربت موظفتان في المكتبة لهذا الغرض. لا يجوز استخدام الصور والتسجيلات الصوتية إلا في مشاريع خاصة. وفي الشهر الأول زارها شباب بالغون أكثر من الأطفال. وابتداءً من الخريف تريد المكتبة تقديم ورشة إضافية لتحرير مقاطع فيديو قصيرة."
+            },
+            "audio_exam": {
+              "listen_count": 1,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m02h0301",
+                "prompt": "Der Medienraum wurde im Januar eröffnet.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Die Eröffnung fand im Januar statt.",
+                "evidence": "hat im Januar einen kleinen Medienraum eröffnet",
+                "translations": {
+                  "fr": {
+                    "prompt": "La salle multimédia a ouvert en janvier.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "L’ouverture a eu lieu en janvier."
+                  },
+                  "en": {
+                    "prompt": "The media room opened in January.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The media room opened in January."
+                  },
+                  "ar": {
+                    "prompt": "افتُتحت قاعة الوسائط في يناير.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "تم الافتتاح في يناير."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0302",
+                "prompt": "Besucher können Mikrofone ausleihen und ausprobieren.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Mikrofone gehören zu den Geräten, die Besucher testen können.",
+                "evidence": "Mikrofone und Aufnahmegeräte ausleihen und ausprobieren",
+                "translations": {
+                  "fr": {
+                    "prompt": "Les visiteurs peuvent emprunter et tester des microphones.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Les visiteurs peuvent emprunter et tester des microphones."
+                  },
+                  "en": {
+                    "prompt": "Visitors can borrow and try microphones.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Visitors can borrow and try microphones."
+                  },
+                  "ar": {
+                    "prompt": "يمكن للزوار استعارة الميكروفونات وتجربتها.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يمكن للزوار استعارة الميكروفونات وتجربتها."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0303",
+                "prompt": "Der Medienraum ist am Mittwoch geöffnet.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Er ist dienstags und donnerstags geöffnet.",
+                "evidence": "dienstags und donnerstags geöffnet",
+                "translations": {
+                  "fr": {
+                    "prompt": "La salle est ouverte le mercredi.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La salle multimédia est ouverte le mardi et le jeudi."
+                  },
+                  "en": {
+                    "prompt": "The media room is open on Wednesday.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The media room is open on Tuesdays and Thursdays."
+                  },
+                  "ar": {
+                    "prompt": "تفتح القاعة يوم الأربعاء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "قاعة الوسائط مفتوحة يومي الثلاثاء والخميس."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0304",
+                "prompt": "Am Dienstagvormittag gibt es Angebote für Schulklassen.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Zu dieser Zeit finden Kurse für Schulklassen statt.",
+                "evidence": "am Dienstagvormittag finden dort aber Kurse für Schulklassen statt",
+                "translations": {
+                  "fr": {
+                    "prompt": "Des activités pour les classes ont lieu le mardi matin.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "À cette heure-là, la salle accueille des cours pour des classes scolaires."
+                  },
+                  "en": {
+                    "prompt": "There are activities for school classes on Tuesday mornings.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "School classes use the room for courses at that time."
+                  },
+                  "ar": {
+                    "prompt": "تقام أنشطة للصفوف المدرسية صباح الثلاثاء.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "تُقام في ذلك الوقت دروس مخصصة للفصول المدرسية."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0305",
+                "prompt": "Man kann die Geräte ohne Reservierung benutzen.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Eine Reservierung ist erforderlich.",
+                "evidence": "eine Reservierung ist jedoch nötig",
+                "translations": {
+                  "fr": {
+                    "prompt": "On peut utiliser les appareils sans réservation.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Il faut réserver à l’avance."
+                  },
+                  "en": {
+                    "prompt": "The devices can be used without a reservation.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "Visitors have to book in advance."
+                  },
+                  "ar": {
+                    "prompt": "يمكن استخدام الأجهزة دون حجز.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "يجب الحجز مسبقًا."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0306",
+                "prompt": "Die Einführung für Anfänger kostet Geld.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 1,
+                "why": "Die Einführung ist kostenlos.",
+                "evidence": "an einer kostenlosen Einführung teilnehmen",
+                "translations": {
+                  "fr": {
+                    "prompt": "L’initiation pour débutants est payante.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "La séance d’initiation est gratuite."
+                  },
+                  "en": {
+                    "prompt": "The introduction for beginners costs money.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "The introductory session is free."
+                  },
+                  "ar": {
+                    "prompt": "التعريف للمبتدئين مدفوع.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "الجلسة التعريفية مجانية."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0307",
+                "prompt": "Die Bibliothek plant einen Videoworkshop für den Herbst.",
+                "options": [
+                  "Richtig",
+                  "Falsch"
+                ],
+                "answer": 0,
+                "why": "Ab Herbst soll ein Workshop zum Videoschnitt angeboten werden.",
+                "evidence": "Ab Herbst will die Bibliothek zusätzlich einen Workshop zum Schneiden kurzer Videos anbieten.",
+                "translations": {
+                  "fr": {
+                    "prompt": "La bibliothèque prévoit un atelier vidéo pour l’automne.",
+                    "options": [
+                      "Vrai",
+                      "Faux"
+                    ],
+                    "why": "Un atelier de montage vidéo est prévu pour l’automne."
+                  },
+                  "en": {
+                    "prompt": "The library plans a video workshop for autumn.",
+                    "options": [
+                      "True",
+                      "False"
+                    ],
+                    "why": "A video-editing workshop is planned for the autumn."
+                  },
+                  "ar": {
+                    "prompt": "تخطط المكتبة لورشة فيديو في الخريف.",
+                    "options": [
+                      "صحيح",
+                      "خطأ"
+                    ],
+                    "why": "من المقرر تنظيم ورشة لمونتاج الفيديو في الخريف."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-02",
+              "source_skill": "hoeren",
+              "part": 3,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          },
+          {
+            "title": "Teil 4 · Einer Diskussion folgen",
+            "instruction": "Sie hören eine Diskussion zweimal. Ordnen Sie die Aussagen 23–30 der sprechenden Person zu: A Moderator, B Frau Sommer oder C Herr Weber.",
+            "translations": {
+              "fr": {
+                "title": "Teil 4 · Suivre une discussion",
+                "instruction": "Vous écoutez une discussion deux fois. Associez les affirmations 23–30 à la personne : A présentateur, B Mme Sommer ou C M. Weber."
+              },
+              "en": {
+                "title": "Part 4 · Following a discussion",
+                "instruction": "You will hear a discussion twice. Match statements 23–30 to the speaker: A host, B Ms Sommer or C Mr Weber."
+              },
+              "ar": {
+                "title": "الجزء الرابع · متابعة نقاش",
+                "instruction": "ستستمع إلى نقاش مرتين. اربط العبارات 23–30 بالمتحدث: أ المذيع، ب السيدة زومر، أو ج السيد فيبر."
+              }
+            },
+            "audio_script": {
+              "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+              "speakers": [
+                {
+                  "speaker": "Moderator",
+                  "voice": "de-male-clear"
+                },
+                {
+                  "speaker": "Frau Sommer",
+                  "voice": "de-female-warm"
+                },
+                {
+                  "speaker": "Herr Weber",
+                  "voice": "de-male-warm"
+                }
+              ],
+              "turns": [
+                {
+                  "speaker": "Moderator",
+                  "text": "Heute diskutieren wir über Smartphones im Unterricht. Sollten Schulen die Geräte vollständig verbieten? Frau Sommer, Sie unterrichten an einer Gesamtschule."
+                },
+                {
+                  "speaker": "Frau Sommer",
+                  "text": "Ein vollständiges Verbot halte ich nicht für sinnvoll. Smartphones können für ein Wörterbuch oder eine kurze Recherche nützlich sein. Während einer Prüfung müssen sie natürlich ausgeschaltet bleiben."
+                },
+                {
+                  "speaker": "Herr Weber",
+                  "text": "Ich sehe das anders. Viele Jugendliche schauen ständig auf Nachrichten. Das lenkt auch andere ab, selbst wenn das Telefon auf dem Tisch liegt."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Herr Weber, wie kann die Schule das kontrollieren?"
+                },
+                {
+                  "speaker": "Herr Weber",
+                  "text": "Wir sammeln die Geräte nicht ein. In meiner Klasse liegen sie zu Beginn des Unterrichts in einer Tasche. In den Pausen dürfen die Schülerinnen und Schüler sie benutzen."
+                },
+                {
+                  "speaker": "Frau Sommer",
+                  "text": "Bei uns entscheiden die Lehrkräfte je nach Aufgabe. Wenn wir ein digitales Quiz machen, ist das Telefon erlaubt. Beim Gespräch oder bei einer Klassenarbeit bleibt es in der Tasche."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Frau Sommer, gibt es dabei Probleme?"
+                },
+                {
+                  "speaker": "Frau Sommer",
+                  "text": "Man muss die Regeln immer wieder erklären. Die Eltern sollten wissen, wann die Geräte eingesetzt werden. Ein klarer Plan hilft mehr als ein Verbot für den ganzen Tag."
+                },
+                {
+                  "speaker": "Herr Weber",
+                  "text": "Ich könnte mir einen Versuch für ein Schulhalbjahr vorstellen. Danach sollten Schüler, Eltern und Lehrkräfte gemeinsam prüfen, ob es besser läuft."
+                },
+                {
+                  "speaker": "Moderator",
+                  "text": "Vielen Dank für das Gespräch."
+                }
+              ],
+              "gemini_generation_instruction": "Gemini TTS: exactly reproduce the German turns with three distinct natural German voices (neutral male host, warm female teacher, calm male teacher). Preserve every sentence and turn order; B1 pace around 130 words/minute, natural pauses, no added words/music/effects. Play twice; human audition before authenticated Cloudinary FREE upload."
+            },
+            "audio_transcript": "Heute diskutieren wir über Smartphones im Unterricht. Sollten Schulen die Geräte vollständig verbieten? Frau Sommer, Sie unterrichten an einer Gesamtschule.\nEin vollständiges Verbot halte ich nicht für sinnvoll. Smartphones können für ein Wörterbuch oder eine kurze Recherche nützlich sein. Während einer Prüfung müssen sie natürlich ausgeschaltet bleiben.\nIch sehe das anders. Viele Jugendliche schauen ständig auf Nachrichten. Das lenkt auch andere ab, selbst wenn das Telefon auf dem Tisch liegt.\nHerr Weber, wie kann die Schule das kontrollieren?\nWir sammeln die Geräte nicht ein. In meiner Klasse liegen sie zu Beginn des Unterrichts in einer Tasche. In den Pausen dürfen die Schülerinnen und Schüler sie benutzen.\nBei uns entscheiden die Lehrkräfte je nach Aufgabe. Wenn wir ein digitales Quiz machen, ist das Telefon erlaubt. Beim Gespräch oder bei einer Klassenarbeit bleibt es in der Tasche.\nFrau Sommer, gibt es dabei Probleme?\nMan muss die Regeln immer wieder erklären. Die Eltern sollten wissen, wann die Geräte eingesetzt werden. Ein klarer Plan hilft mehr als ein Verbot für den ganzen Tag.\nIch könnte mir einen Versuch für ein Schulhalbjahr vorstellen. Danach sollten Schüler, Eltern und Lehrkräfte gemeinsam prüfen, ob es besser läuft.\nVielen Dank für das Gespräch.",
+            "audio_translations": {
+              "fr": "Aujourd’hui, nous discutons des smartphones en classe. Les écoles devraient-elles les interdire complètement ? Madame Sommer, vous enseignez dans un établissement polyvalent.\nJe ne pense pas qu’une interdiction totale soit judicieuse. Les téléphones peuvent servir de dictionnaire ou pour une courte recherche. Pendant un examen, ils doivent bien sûr rester éteints.\nJe ne suis pas d’accord. Beaucoup de jeunes regardent constamment leurs messages. Cela distrait aussi les autres, même si le téléphone est posé sur la table.\nMonsieur Weber, comment l’école peut-elle contrôler cela ?\nNous ne confisquons pas les appareils. Dans ma classe, ils sont placés dans un sac au début du cours. Les élèves peuvent les utiliser pendant les pauses.\nChez nous, les enseignants décident en fonction de l’activité. Le téléphone est autorisé pour un quiz numérique. Lors d’une discussion ou d’un contrôle, il reste dans le sac.\nY a-t-il des problèmes ?\nIl faut répéter les règles. Les parents doivent savoir quand les appareils sont utilisés. Un plan clair aide davantage qu’une interdiction toute la journée.\nJe pourrais imaginer un essai pendant un semestre. Ensuite, élèves, parents et enseignants pourraient vérifier ensemble si cela fonctionne mieux.",
+              "en": "Today we are discussing smartphones in class. Should schools ban them completely? Ms Sommer, you teach at a comprehensive school.\nI do not think a complete ban makes sense. Smartphones can be useful as dictionaries or for a short search. During an exam, of course, they must stay switched off.\nI see it differently. Many young people constantly check messages. That distracts others too, even when the phone is on the desk.\nMr Weber, how can the school control this?\nWe do not collect the devices. In my class they go in a bag at the start of the lesson. Pupils may use them during breaks.\nAt our school teachers decide according to the task. Phones are allowed for a digital quiz. During a discussion or a test, they stay in the bag.\nAre there problems?\nThe rules have to be explained repeatedly. Parents should know when devices are used. A clear plan helps more than a ban for the whole day.\nI could imagine a trial for one school term. Afterwards pupils, parents and teachers should review together whether things work better.",
+              "ar": "نناقش اليوم الهواتف الذكية في الصف. هل ينبغي للمدارس حظرها بالكامل؟ السيدة زومر، أنت معلمة في مدرسة شاملة.\nلا أرى أن الحظر الكامل فكرة مناسبة. يمكن أن تكون الهواتف مفيدة للقاموس أو للبحث القصير. وينبغي بالطبع إطفاؤها أثناء الامتحان.\nأرى الأمر بصورة مختلفة. يتفقد كثير من الشباب الرسائل باستمرار. وهذا يشتت الآخرين حتى إن كان الهاتف على الطاولة.\nالسيد فيبر، كيف يمكن للمدرسة ضبط ذلك؟\nلا نصادر الأجهزة. في صفي توضع في حقيبة عند بداية الدرس. ويستطيع الطلاب استخدامها أثناء الاستراحة.\nفي مدرستنا يقرر المعلمون بحسب المهمة. يُسمح بالهاتف في اختبار رقمي قصير، أما أثناء النقاش أو الامتحان فيبقى في الحقيبة.\nهل تواجهون مشكلات؟\nيجب شرح القواعد مرارًا. وينبغي أن يعرف الآباء متى تُستخدم الأجهزة. وتساعد خطة واضحة أكثر من الحظر طوال اليوم.\nيمكنني تصور تجربة تستمر فصلًا دراسيًا. وبعدها يقيّم الطلاب والآباء والمعلمون معًا ما إذا كان الوضع قد تحسن."
+            },
+            "audio_exam": {
+              "listen_count": 2,
+              "preparation_seconds": 30,
+              "auto_play": true
+            },
+            "audio_url": null,
+            "audio_storage": {
+              "provider": "Cloudinary",
+              "plan": "FREE only",
+              "folder": "deutsch-erfolg/hoeren",
+              "persist_audio_in_supabase": false,
+              "status": "not-generated"
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesdb1m02h0401",
+                "prompt": "Diese Person findet ein vollständiges Verbot nicht sinnvoll.",
+                "options": [
+                  "Moderator",
+                  "Frau Sommer",
+                  "Herr Weber"
+                ],
+                "answer": 1,
+                "why": "Frau Sommer hält ein vollständiges Verbot für nicht sinnvoll.",
+                "evidence": "Ein vollständiges Verbot halte ich nicht für sinnvoll.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne ne trouve pas qu’une interdiction totale soit utile.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Sommer",
+                      "M. Weber"
+                    ],
+                    "why": "Mme Sommer est contre une interdiction totale."
+                  },
+                  "en": {
+                    "prompt": "This person does not think a complete ban is useful.",
+                    "options": [
+                      "Host",
+                      "Ms Sommer",
+                      "Mr Weber"
+                    ],
+                    "why": "Ms Sommer does not consider a complete ban sensible."
+                  },
+                  "ar": {
+                    "prompt": "لا يرى هذا الشخص أن الحظر الكامل مفيد.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زومر",
+                      "السيد فيبر"
+                    ],
+                    "why": "السيدة زومر تعارض الحظر الكامل."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0402",
+                "prompt": "Diese Person meint, Nachrichten auf dem Handy lenken viele Jugendliche ab.",
+                "options": [
+                  "Moderator",
+                  "Frau Sommer",
+                  "Herr Weber"
+                ],
+                "answer": 2,
+                "why": "Herr Weber nennt Nachrichten als Ablenkung.",
+                "evidence": "schauen ständig auf Nachrichten",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne pense que les messages distraient beaucoup de jeunes.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Sommer",
+                      "M. Weber"
+                    ],
+                    "why": "M. Weber évoque les messages comme distraction."
+                  },
+                  "en": {
+                    "prompt": "This person says messages distract many young people.",
+                    "options": [
+                      "Host",
+                      "Ms Sommer",
+                      "Mr Weber"
+                    ],
+                    "why": "Mr Weber says that messages distract many young people."
+                  },
+                  "ar": {
+                    "prompt": "يرى هذا الشخص أن الرسائل تشتت كثيرًا من الشباب.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زومر",
+                      "السيد فيبر"
+                    ],
+                    "why": "يذكر السيد فيبر الرسائل بوصفها مصدر إلهاء."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0403",
+                "prompt": "Diese Person erlaubt Smartphones für Wörterbücher und Recherchen.",
+                "options": [
+                  "Moderator",
+                  "Frau Sommer",
+                  "Herr Weber"
+                ],
+                "answer": 1,
+                "why": "Frau Sommer nennt beide Lernmöglichkeiten.",
+                "evidence": "für ein Wörterbuch oder eine kurze Recherche nützlich",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne autorise les téléphones pour un dictionnaire et une recherche.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Sommer",
+                      "M. Weber"
+                    ],
+                    "why": "Mme Sommer cite ces usages pédagogiques."
+                  },
+                  "en": {
+                    "prompt": "This person allows phones for dictionaries and research.",
+                    "options": [
+                      "Host",
+                      "Ms Sommer",
+                      "Mr Weber"
+                    ],
+                    "why": "Ms Sommer mentions both learning uses: looking up words and researching topics."
+                  },
+                  "ar": {
+                    "prompt": "يسمح هذا الشخص بالهواتف للقواميس والبحث.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زومر",
+                      "السيد فيبر"
+                    ],
+                    "why": "تذكر السيدة زومر الاستخدامين التعليميين."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0404",
+                "prompt": "Diese Person lässt die Geräte zu Unterrichtsbeginn in einer Tasche liegen.",
+                "options": [
+                  "Moderator",
+                  "Frau Sommer",
+                  "Herr Weber"
+                ],
+                "answer": 2,
+                "why": "Herr Weber beschreibt diese Regel in seiner Klasse.",
+                "evidence": "liegen sie zu Beginn des Unterrichts in einer Tasche",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne demande de mettre les appareils dans un sac au début du cours.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Sommer",
+                      "M. Weber"
+                    ],
+                    "why": "M. Weber décrit cette règle dans sa classe."
+                  },
+                  "en": {
+                    "prompt": "This person has devices placed in a bag at the start of class.",
+                    "options": [
+                      "Host",
+                      "Ms Sommer",
+                      "Mr Weber"
+                    ],
+                    "why": "Mr Weber describes the rule used in his class."
+                  },
+                  "ar": {
+                    "prompt": "يضع هذا الشخص الأجهزة في حقيبة عند بداية الدرس.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زومر",
+                      "السيد فيبر"
+                    ],
+                    "why": "يصف السيد فيبر هذه القاعدة في صفه."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0405",
+                "prompt": "Diese Person entscheidet je nach Lernaufgabe über die Nutzung.",
+                "options": [
+                  "Moderator",
+                  "Frau Sommer",
+                  "Herr Weber"
+                ],
+                "answer": 1,
+                "why": "Frau Sommer passt die Regel an die Aufgabe an.",
+                "evidence": "Bei uns entscheiden die Lehrkräfte je nach Aufgabe.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne décide selon l’activité pédagogique.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Sommer",
+                      "M. Weber"
+                    ],
+                    "why": "Mme Sommer adapte la règle à l’exercice."
+                  },
+                  "en": {
+                    "prompt": "This person decides according to the learning activity.",
+                    "options": [
+                      "Host",
+                      "Ms Sommer",
+                      "Mr Weber"
+                    ],
+                    "why": "Ms Sommer adapts the rule to the task."
+                  },
+                  "ar": {
+                    "prompt": "يقرر هذا الشخص بحسب المهمة التعليمية.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زومر",
+                      "السيد فيبر"
+                    ],
+                    "why": "تكيّف السيدة زومر القاعدة مع النشاط."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0406",
+                "prompt": "Diese Person möchte die Eltern über den Einsatz informieren.",
+                "options": [
+                  "Moderator",
+                  "Frau Sommer",
+                  "Herr Weber"
+                ],
+                "answer": 1,
+                "why": "Frau Sommer möchte die Eltern über den Einsatz aufklären.",
+                "evidence": "Die Eltern sollten wissen, wann die Geräte eingesetzt werden.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne souhaite informer les parents de l’utilisation.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Sommer",
+                      "M. Weber"
+                    ],
+                    "why": "Mme Sommer souhaite expliquer aux parents quand les appareils sont utilisés."
+                  },
+                  "en": {
+                    "prompt": "This person wants parents informed about device use.",
+                    "options": [
+                      "Host",
+                      "Ms Sommer",
+                      "Mr Weber"
+                    ],
+                    "why": "Ms Sommer wants to explain the use of phones to parents."
+                  },
+                  "ar": {
+                    "prompt": "يريد هذا الشخص إطلاع الآباء على استخدام الأجهزة.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زومر",
+                      "السيد فيبر"
+                    ],
+                    "why": "تريد السيدة زومر توضيح أوقات استخدامها."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0407",
+                "prompt": "Diese Person möchte nach einem Halbjahr gemeinsam Bilanz ziehen.",
+                "options": [
+                  "Moderator",
+                  "Frau Sommer",
+                  "Herr Weber"
+                ],
+                "answer": 2,
+                "why": "Herr Weber schlägt eine gemeinsame Prüfung nach einem Semester vor.",
+                "evidence": "Danach sollten Schüler, Eltern und Lehrkräfte gemeinsam prüfen",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne souhaite faire le bilan après un semestre.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Sommer",
+                      "M. Weber"
+                    ],
+                    "why": "M. Weber propose une évaluation collective après un semestre."
+                  },
+                  "en": {
+                    "prompt": "This person wants a joint review after half a school year.",
+                    "options": [
+                      "Host",
+                      "Ms Sommer",
+                      "Mr Weber"
+                    ],
+                    "why": "Mr Weber suggests reviewing the arrangement together after one semester."
+                  },
+                  "ar": {
+                    "prompt": "يريد هذا الشخص تقييم التجربة معًا بعد فصل دراسي.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زومر",
+                      "السيد فيبر"
+                    ],
+                    "why": "يقترح السيد فيبر مراجعة مشتركة بعد فصل دراسي."
+                  }
+                }
+              },
+              {
+                "id": "oesdb1m02h0408",
+                "prompt": "Diese Person sagt, dass Telefone bei Prüfungen ausgeschaltet sein müssen.",
+                "options": [
+                  "Moderator",
+                  "Frau Sommer",
+                  "Herr Weber"
+                ],
+                "answer": 1,
+                "why": "Frau Sommer nennt Prüfungen als Ausnahme.",
+                "evidence": "Während einer Prüfung müssen sie natürlich ausgeschaltet bleiben.",
+                "translations": {
+                  "fr": {
+                    "prompt": "Cette personne dit que les téléphones doivent être éteints pendant les examens.",
+                    "options": [
+                      "Présentateur",
+                      "Mme Sommer",
+                      "M. Weber"
+                    ],
+                    "why": "Mme Sommer cite les examens comme exception."
+                  },
+                  "en": {
+                    "prompt": "This person says phones must be switched off during tests.",
+                    "options": [
+                      "Host",
+                      "Ms Sommer",
+                      "Mr Weber"
+                    ],
+                    "why": "Ms Sommer says phones may be used during tests only in exceptional cases."
+                  },
+                  "ar": {
+                    "prompt": "يقول هذا الشخص إن الهواتف يجب أن تكون مغلقة أثناء الامتحانات.",
+                    "options": [
+                      "المذيع",
+                      "السيدة زومر",
+                      "السيد فيبر"
+                    ],
+                    "why": "تذكر السيدة زومر الامتحانات استثناءً."
+                  }
+                }
+              }
+            ],
+            "shared_audio_asset": {
+              "source_package": "goethe-b1-modelltest-02",
+              "source_skill": "hoeren",
+              "part": 4,
+              "reuse_policy": "shared-reference-no-duplicate-file"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "model": "oesd-b1-m02-schreiben",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD B1 · Schreiben · Modelltest 02",
+        "minutes": 60,
+        "pass": 60,
+        "skill": "schreiben",
+        "catalog_number": 2,
+        "exam_group_id": "oesd-b1-modelltest-02",
+        "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+        "preparation_minutes": 0,
+        "parts": [
+          {
+            "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+            "instruction": "Ihr Freund Karim möchte Sie zu einem Konzert in einer anderen Stadt einladen. Schreiben Sie ihm eine E-Mail: bedanken Sie sich, erklären Sie, warum Sie diesmal nicht mitkommen können, schlagen Sie eine andere gemeinsame Aktivität vor und fragen Sie nach dem Konzertprogramm. Schreiben Sie etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "Votre ami Karim vous invite à un concert dans une autre ville. Écrivez-lui : remerciez-le, expliquez pourquoi vous ne pouvez pas venir cette fois, proposez une autre activité et demandez le programme du concert. Environ 80 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "Your friend Karim invites you to a concert in another city. Write an email: thank him, explain why you cannot join this time, suggest another activity and ask about the concert programme. About 80 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 1 · Informelle E-Mail",
+                "instruction": "يدعوك صديقك كريم إلى حفل موسيقي في مدينة أخرى. اكتب رسالة: اشكره، واشرح لماذا لا تستطيع مرافقته هذه المرة، واقترح نشاطًا آخر، واسأل عن برنامج الحفل. نحو 80 كلمة."
+              }
+            },
+            "recommended_minutes": 20,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-02-schreiben-01",
+                "prompt": "Ihr Freund Karim möchte Sie zu einem Konzert in einer anderen Stadt einladen. Schreiben Sie ihm eine E-Mail: bedanken Sie sich, erklären Sie, warum Sie diesmal nicht mitkommen können, schlagen Sie eine andere gemeinsame Aktivität vor und fragen Sie nach dem Konzertprogramm. Schreiben Sie etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: alle Leitpunkte und passendes Format",
+                  "Kohärenz: klare Struktur und passende Verknüpfungen",
+                  "Wortschatz/Register: themengerecht und adressatenorientiert",
+                  "Grammatik/Rechtschreibung: verständlich und dem Niveau B1 angemessen"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 90,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Votre ami Karim vous invite à un concert dans une autre ville. Écrivez-lui : remerciez-le, expliquez pourquoi vous ne pouvez pas venir cette fois, proposez une autre activité et demandez le programme du concert. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your friend Karim invites you to a concert in another city. Write an email: thank him, explain why you cannot join this time, suggest another activity and ask about the concert programme. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "يدعوك صديقك كريم إلى حفل موسيقي في مدينة أخرى. اكتب رسالة: اشكره، واشرح لماذا لا تستطيع مرافقته هذه المرة، واقترح نشاطًا آخر، واسأل عن برنامج الحفل. نحو 80 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+            "instruction": "Im Kurs sprechen Sie über die Frage: „Ist es besser, in einer großen Stadt oder auf dem Land zu wohnen?“ Schreiben Sie Ihre Meinung. Nennen Sie Gründe, beschreiben Sie eine persönliche Erfahrung und erwähnen Sie einen Nachteil Ihrer bevorzugten Wohnform. Schreiben Sie etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "Dans votre cours, on discute : « Vaut-il mieux habiter dans une grande ville ou à la campagne ? » Donnez votre avis, des raisons, une expérience personnelle et un inconvénient de votre choix. Environ 80 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "In class you discuss: “Is it better to live in a big city or in the countryside?” Give your opinion, reasons, a personal experience and one disadvantage of your preferred option. About 80 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
+                "instruction": "يناقش الصف السؤال: «هل الأفضل العيش في مدينة كبيرة أم في الريف؟» اكتب رأيك وأسبابه وتجربة شخصية، واذكر عيبًا واحدًا للخيار الذي تفضله. نحو 80 كلمة."
+              }
+            },
+            "recommended_minutes": 25,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-02-schreiben-02",
+                "prompt": "Im Kurs sprechen Sie über die Frage: „Ist es besser, in einer großen Stadt oder auf dem Land zu wohnen?“ Schreiben Sie Ihre Meinung. Nennen Sie Gründe, beschreiben Sie eine persönliche Erfahrung und erwähnen Sie einen Nachteil Ihrer bevorzugten Wohnform. Schreiben Sie etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: alle Leitpunkte und passendes Format",
+                  "Kohärenz: klare Struktur und passende Verknüpfungen",
+                  "Wortschatz/Register: themengerecht und adressatenorientiert",
+                  "Grammatik/Rechtschreibung: verständlich und dem Niveau B1 angemessen"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 90,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Dans votre cours, on discute : « Vaut-il mieux habiter dans une grande ville ou à la campagne ? » Donnez votre avis, des raisons, une expérience personnelle et un inconvénient de votre choix. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "In class you discuss: “Is it better to live in a big city or in the countryside?” Give your opinion, reasons, a personal experience and one disadvantage of your preferred option. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "يناقش الصف السؤال: «هل الأفضل العيش في مدينة كبيرة أم في الريف؟» اكتب رأيك وأسبابه وتجربة شخصية، واذكر عيبًا واحدًا للخيار الذي تفضله. نحو 80 كلمة."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+            "instruction": "Sie haben einen Termin mit einer Mitarbeiterin des Sportvereins, können aber nicht kommen. Schreiben Sie eine kurze Nachricht: entschuldigen Sie sich, erklären Sie kurz den Grund und bitten Sie um einen Ersatztermin. Schreiben Sie etwa 40 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "Vous avez rendez-vous avec une employée du club sportif, mais vous ne pouvez pas venir. Écrivez un court message : excusez-vous, expliquez brièvement la raison et demandez une autre date. Environ 40 mots."
+              },
+              "en": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "You have an appointment with a staff member at the sports club but cannot attend. Write a short message: apologize, briefly explain why and ask for another appointment. About 40 words."
+              },
+              "ar": {
+                "title": "Schreiben · Aufgabe 3 · Kurze formelle Nachricht",
+                "instruction": "لديك موعد مع موظفة في النادي الرياضي لكنك لا تستطيع الحضور. اكتب رسالة قصيرة: اعتذر، واشرح السبب بإيجاز، واطلب موعدًا بديلًا. نحو 40 كلمة."
+              }
+            },
+            "recommended_minutes": 15,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-02-schreiben-03",
+                "prompt": "Sie haben einen Termin mit einer Mitarbeiterin des Sportvereins, können aber nicht kommen. Schreiben Sie eine kurze Nachricht: entschuldigen Sie sich, erklären Sie kurz den Grund und bitten Sie um einen Ersatztermin. Schreiben Sie etwa 40 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: alle Leitpunkte und passendes Format",
+                  "Kohärenz: klare Struktur und passende Verknüpfungen",
+                  "Wortschatz/Register: themengerecht und adressatenorientiert",
+                  "Grammatik/Rechtschreibung: verständlich und dem Niveau B1 angemessen"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": 50,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous avez rendez-vous avec une employée du club sportif, mais vous ne pouvez pas venir. Écrivez un court message : excusez-vous, expliquez brièvement la raison et demandez une autre date. Environ 40 mots."
+                  },
+                  "en": {
+                    "prompt": "You have an appointment with a staff member at the sports club but cannot attend. Write a short message: apologize, briefly explain why and ask for another appointment. About 40 words."
+                  },
+                  "ar": {
+                    "prompt": "لديك موعد مع موظفة في النادي الرياضي لكنك لا تستطيع الحضور. اكتب رسالة قصيرة: اعتذر، واشرح السبب بإيجاز، واطلب موعدًا بديلًا. نحو 40 كلمة."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "original-content-ready"
+      }
+    },
+    {
+      "model": "oesd-b1-m02-sprechen",
+      "providers": [
+        "oesd"
+      ],
+      "level": "b1",
+      "free_access": true,
+      "content": {
+        "title": "ÖSD B1 · Sprechen · Modelltest 02",
+        "minutes": 30,
+        "pass": 60,
+        "skill": "sprechen",
+        "catalog_number": 2,
+        "exam_group_id": "oesd-b1-modelltest-02",
+        "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+        "preparation_minutes": 15,
+        "parts": [
+          {
+            "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+            "instruction": "Sie möchten mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner einen Tagesausflug für Ihre Deutschgruppe organisieren. Besprechen Sie Ziel, Verkehrsmittel, Treffpunkt, Verpflegung und Kosten. Legen Sie gemeinsam einen Plan fest.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "Vous souhaitez organiser avec votre partenaire une excursion d’une journée pour votre groupe d’allemand. Discutez de la destination, du transport, du point de rendez-vous, des repas et des coûts. Établissez un plan ensemble."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "You want to organize a day trip for your German group. Discuss destination, transport, meeting point, food and costs, and agree on a plan."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 1 · Gemeinsam planen",
+                "instruction": "تريد تنظيم رحلة يوم واحد لمجموعة الألمانية مع شريكك. ناقشا الوجهة ووسيلة النقل ومكان اللقاء والطعام والتكاليف، واتفقا على خطة."
+              }
+            },
+            "recommended_minutes": 3,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-02-sprechen-01",
+                "prompt": "Sie möchten mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner einen Tagesausflug für Ihre Deutschgruppe organisieren. Besprechen Sie Ziel, Verkehrsmittel, Treffpunkt, Verpflegung und Kosten. Legen Sie gemeinsam einen Plan fest.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous souhaitez organiser avec votre partenaire une excursion d’une journée pour votre groupe d’allemand. Discutez de la destination, du transport, du point de rendez-vous, des repas et des coûts. Établissez un plan ensemble."
+                  },
+                  "en": {
+                    "prompt": "You want to organize a day trip for your German group. Discuss destination, transport, meeting point, food and costs, and agree on a plan."
+                  },
+                  "ar": {
+                    "prompt": "تريد تنظيم رحلة يوم واحد لمجموعة الألمانية مع شريكك. ناقشا الوجهة ووسيلة النقل ومكان اللقاء والطعام والتكاليف، واتفقا على خطة."
+                  }
+                },
+                "response_seconds": 180
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+            "instruction": "Sprechen Sie etwa drei Minuten über das Thema „Ein Hobby lernen“. Erzählen Sie, welches Hobby Sie gern lernen würden, warum es Sie interessiert, wie Sie anfangen könnten und ob Sie schon einmal etwas Neues gelernt haben.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "Parlez environ trois minutes du thème « Apprendre un loisir ». Dites quel loisir vous aimeriez apprendre, pourquoi, comment commencer et si vous avez déjà appris quelque chose de nouveau."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "Speak for about three minutes on “Learning a hobby”. Say what hobby you would like to learn, why it interests you, how you could start and whether you have learned something new before."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
+                "instruction": "تحدث نحو ثلاث دقائق عن «تعلم هواية». قل ما الهواية التي تود تعلمها ولماذا، وكيف يمكنك البدء، وهل تعلمت شيئًا جديدًا من قبل."
+              }
+            },
+            "recommended_minutes": 3,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-02-sprechen-02",
+                "prompt": "Sprechen Sie etwa drei Minuten über das Thema „Ein Hobby lernen“. Erzählen Sie, welches Hobby Sie gern lernen würden, warum es Sie interessiert, wie Sie anfangen könnten und ob Sie schon einmal etwas Neues gelernt haben.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–12 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Parlez environ trois minutes du thème « Apprendre un loisir ». Dites quel loisir vous aimeriez apprendre, pourquoi, comment commencer et si vous avez déjà appris quelque chose de nouveau."
+                  },
+                  "en": {
+                    "prompt": "Speak for about three minutes on “Learning a hobby”. Say what hobby you would like to learn, why it interests you, how you could start and whether you have learned something new before."
+                  },
+                  "ar": {
+                    "prompt": "تحدث نحو ثلاث دقائق عن «تعلم هواية». قل ما الهواية التي تود تعلمها ولماذا، وكيف يمكنك البدء، وهل تعلمت شيئًا جديدًا من قبل."
+                  }
+                },
+                "response_seconds": 180
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+            "instruction": "Hören Sie den Kurzvortrag Ihrer Partnerin oder Ihres Partners. Geben Sie eine passende Rückmeldung und stellen Sie eine Frage zu dem vorgestellten Hobby.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "Écoutez l’exposé de votre partenaire. Réagissez de façon appropriée et posez une question sur le loisir présenté."
+              },
+              "en": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "Listen to your partner’s presentation. Give an appropriate response and ask one question about the hobby."
+              },
+              "ar": {
+                "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",
+                "instruction": "استمع إلى عرض شريكك. علّق بما يناسب واطرح سؤالًا عن الهواية المعروضة."
+              }
+            },
+            "recommended_minutes": 2,
+            "texts": [],
+            "questions": [
+              {
+                "id": "oesd-b1-modelltest-02-sprechen-03",
+                "prompt": "Hören Sie den Kurzvortrag Ihrer Partnerin oder Ihres Partners. Geben Sie eine passende Rückmeldung und stellen Sie eine Frage zu dem vorgestellten Hobby.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 15,
+                "translations": {
+                  "fr": {
+                    "prompt": "Écoutez l’exposé de votre partenaire. Réagissez de façon appropriée et posez une question sur le loisir présenté."
+                  },
+                  "en": {
+                    "prompt": "Listen to your partner’s presentation. Give an appropriate response and ask one question about the hobby."
+                  },
+                  "ar": {
+                    "prompt": "استمع إلى عرض شريكك. علّق بما يناسب واطرح سؤالًا عن الهواية المعروضة."
+                  }
+                },
+                "response_seconds": 120
+              }
+            ]
+          }
+        ],
+        "editorial_status": "original-content-ready"
+      }
+    }
+  ]
+}

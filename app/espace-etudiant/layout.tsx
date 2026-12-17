@@ -14,6 +14,7 @@ import CampusStudentInvitations from '@/components/student/CampusStudentInvitati
 import TrialWelcome from '@/components/student/TrialWelcome'
 
 import AdlerReactionEngine from '@/components/student/adler/AdlerReactionEngine'
+import { isExamSimulationPath } from '@/lib/adler/exam-modes'
 
 import StudentGlobalHeader from '@/components/student/StudentGlobalHeader'
 
@@ -473,7 +474,7 @@ export default function StudentLayout({
           <BirthdayCelebration showWelcome={false} />
           <AdlerReactionEngine />
           <TrialWelcome />
-          {!pathname?.includes('/examens/session/simulation/') && <GlobalDictionary />}
+          {!isExamSimulationPath(pathname) && <GlobalDictionary />}
           {children}</div>
           <FloatingPageTools showOffer={/* DE_ADMIN_LEARNING_V1 */ !isProPage && !isAdmin} showLanguage={false} />
         </SubscriptionContext.Provider>

@@ -3,7 +3,7 @@ import {AdlerChatPanel} from '@/components/student/fadwa/Fadwa'
 import {speakFadwa} from '@/lib/fadwa/voice'
 import {useEffect,useMemo,useRef,useState} from 'react'
 import {createPortal} from 'react-dom'
-import {usePathname} from 'next/navigation'
+import {usePathname, useSearchParams} from 'next/navigation'
 import Link from 'next/link'
 import {useLanguage} from '@/contexts/LanguageContext'
 import {BookOpen, Maximize2, Minimize2, Search, X, Volume2} from 'lucide-react'
@@ -11,6 +11,7 @@ import type {Word} from '@/app/espace-etudiant/apprentissage/woerterbuch-b1/voca
 import {loadDictionary,translation,type DictLanguage,type buildIndex} from '@/lib/quickDictionary'
 import styles from './GlobalDictionary.module.css'
 import {triggerAdlerReaction} from '@/lib/adler/reactions'
+import {isExamSimulationPath} from '@/lib/adler/exam-modes'
 const labels={
  fr:{title:'Dictionnaire',search:'Mot en allemand, français, anglais ou arabe',empty:'Saisis un mot ou une expression.',none:'Aucun résultat dans le dictionnaire.',missing:'Traduction non disponible dans cette langue.',wait:'Chargement du dictionnaire…',error:'Dictionnaire indisponible. Réessaie.',full:'Ouvrir le dictionnaire complet',hover:'Traduction au survol / au toucher',paused:'Survol suspendu pendant les examens et conversations IA.',close:'Fermer',listen:'Écouter',retry:'Réessayer'},
  de:{title:'Wörterbuch',search:'Wort auf Deutsch, Französisch, Englisch oder Arabisch',empty:'Gib ein Wort oder einen Ausdruck ein.',none:'Kein Eintrag gefunden.',missing:'Keine deutsche Definition verfügbar.',wait:'Wörterbuch wird geladen…',error:'Wörterbuch nicht verfügbar. Versuche es erneut.',full:'Ganzes Wörterbuch öffnen',hover:'Übersetzung bei Mauszeiger / Berührung',paused:'Während Prüfungen und KI-Gesprächen pausiert.',close:'Schließen',listen:'Anhören',retry:'Erneut versuchen'},
@@ -66,6 +67,8 @@ function say(s:string){speakFadwa(s,{rate:.85})}
 export default function GlobalDictionary(){
  const {language}=useLanguage() as {language?:DictLanguage}; const lang:DictLanguage=language&&language in labels?language:'de';const t=labels[lang];const d=detailLabels[lang]
  const path=usePathname()||''
+ const search=useSearchParams().toString()
+ const examSimulation=isExamSimulationPath(path,search)
  const paused=!path.startsWith('/espace-etudiant/examens/session/training/') && /\/espace-etudiant\/(examens(?:\/|$)|speaking-training\/session(?:\/|$)|apprentissage\/grundlagen\/coach(?:\/|$))/.test(path)
  const [toolsOpen,setToolsOpen]=useState(false),[hubOpen,setHubOpen]=useState(false),[activeTab,setActiveTab]=useState<'ai'|'dictionary'>('ai'),[expanded,setExpanded]=useState(false)
  useEffect(()=>{setToolsOpen(false);setHubOpen(false);setOpened(false)},[path])

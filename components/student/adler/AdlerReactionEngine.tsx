@@ -6,6 +6,7 @@ import { Sparkles, X } from 'lucide-react'
 import { ADLER_REACTION_EVENT, ADLER_REACTION_PREF_EVENT, isAdlerReactionsEnabled, setAdlerReactionsEnabled, setAdlerLearnerLevel, type AdlerLevel, type AdlerReactionKind } from '@/lib/adler/reactions'
 import '@/components/student/adler/adler-reactions.css'
 import { supabase } from '@/lib/supabase'
+import { isExamSessionPath } from '@/lib/adler/exam-modes'
 
 type Notice = { id: number; kind: AdlerReactionKind; text: string }
 export default function AdlerReactionEngine() {
@@ -34,7 +35,7 @@ export default function AdlerReactionEngine() {
     const timer = window.setTimeout(() => setNotice(null), 4200)
     return () => window.clearTimeout(timer)
   }, [notice])
-  if (path?.includes('/examens/session/') || path?.includes('/speaking-training/session/')) return null
+  if (isExamSessionPath(path)) return null
   const labels = { fr: ['Désactiver les réactions ADLER', 'Activer les réactions ADLER', 'Fermer'], de: ['ADLER-Reaktionen ausschalten', 'ADLER-Reaktionen einschalten', 'Schließen'], en: ['Turn off ADLER reactions', 'Turn on ADLER reactions', 'Close'], ar: ['إيقاف تفاعلات أدلر', 'تشغيل تفاعلات أدلر', 'إغلاق'] }[language as 'fr'|'de'|'en'|'ar'] || ['ADLER-Reaktionen ausschalten', 'ADLER-Reaktionen einschalten', 'Schließen']
   const celebratory = notice && ['perfect', 'unlock', 'reward'].includes(notice.kind)
   return <div className="adler-reaction-dock" aria-live="polite" aria-atomic="true">
