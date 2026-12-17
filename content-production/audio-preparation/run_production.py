@@ -2,6 +2,7 @@
 """One resumable, quota-limited production batch; no student systems are contacted."""
 import argparse
 import fcntl
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -41,6 +42,8 @@ def main():
     if result.returncode:
         print("Génération interrompue. Les prises existantes restent conservées.",flush=True)
     process_ready(a.env_file,assets)
+    subprocess.run([sys.executable,str(ROOT/"playback_plan.py"),"--write"],check=True)
+    subprocess.run([sys.executable,str(ROOT/"export_quality.py")],check=True)
     refs=json.loads(REFS.read_text())["assets"]
     print(json.dumps({"verified_remote":len(refs),"total":len(assets),
                       "remaining":len(assets)-len(refs)},ensure_ascii=False),flush=True)
@@ -52,6 +55,16 @@ def process_ready(env_file,assets):
     for asset in assets:
         fp=asset["fingerprint"]
         if fp in refs or not (LOCAL/(fp+".mp3")).is_file(): continue
+        if asset["references"][0]["part"] == 1:
+            cues=LOCAL/(fp+".cues.json")
+            verified=ROOT/"verified-cues.json"
+            known=json.loads(verified.read_text()) if verified.exists() else {}
+            cue=json.loads(cues.read_text()) if cues.exists() else known.get(fp, {})
+            digest=hashlib.sha256((LOCAL/(fp+".mp3")).read_bytes()).hexdigest()
+            if cue.get("sha256") != digest or len(cue.get("segments", [])) != 5:
+                held+=1
+                print("Repères de lecture à vérifier :",fp,flush=True)
+                continue
         qa=LOCAL/(fp+".qa.json")
         # Technical checks and exact evidence matching are required before upload.
         r=command(["review_audio.py","--fingerprint",fp,"--env-file",env_file])

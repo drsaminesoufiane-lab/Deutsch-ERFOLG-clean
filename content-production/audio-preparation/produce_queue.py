@@ -38,9 +38,14 @@ def sample_approved():
     except (OSError, KeyError, ValueError):
         return False
 
+def individual_texts(asset):
+    # Teil 1 has five independently replayed announcements. Produce separate
+    # takes so the player never has to guess where one announcement ends.
+    return asset["references"][0]["part"] == 1 and len(asset["generation"]["turns"]) == 5
+
 def request_count(asset):
     gen = asset["generation"]
-    return len(gen["turns"]) if gen["method"] == "per-turn-pcm-assembly" else 1
+    return len(gen["turns"]) if individual_texts(asset) or gen["method"] == "per-turn-pcm-assembly" else 1
 
 def ledger_entries():
     entries = json.loads(LEDGER.read_text()) if LEDGER.exists() else []
@@ -76,7 +81,7 @@ def turn_asset(asset, index):
     part["generation"]["turns"] = [turn]
     return part
 
-def assemble(paths, target):
+def assemble(paths, target, gap_seconds=0.22):
     frames = []
     for path in paths:
         with wave.open(str(path), "rb") as wav:
@@ -88,11 +93,35 @@ def assemble(paths, target):
         with tmp.open("xb") as handle:
             with wave.open(handle, "wb") as out:
                 out.setparams((1, 2, 24000, 0, "NONE", "not compressed"))
-                out.writeframes((b"\0\0" * 5280).join(frames))
+                out.writeframes((b"\0\0" * round(24000 * gap_seconds)).join(frames))
         tmp.chmod(0o600)
         os.link(tmp, target)
     finally:
         tmp.unlink(missing_ok=True)
+
+def save_text_cues(asset, final_seconds, raw_seconds, sha256):
+    # Cues are derived from actual PCM take lengths, scaled by the same
+    # time-stretch ratio as the final MP3. Gap midpoints allow clean replays.
+    fp = asset["fingerprint"]
+    paths = [LOCAL / "turns" / fp / (turn_asset(asset, i)["fingerprint"] + ".wav")
+             for i in range(request_count(asset))]
+    durations = []
+    for path in paths:
+        with wave.open(str(path), "rb") as wav:
+            if wav.getframerate() != 24000:
+                raise ValueError("Unexpected sample rate")
+            durations.append(wav.getnframes() / 24000)
+    if abs(sum(durations) + 0.8 * (len(durations)-1) - raw_seconds) > 0.03:
+        raise ValueError("Take durations do not match assembled audio")
+    scale = final_seconds / raw_seconds
+    cursor = 0
+    segments = []
+    for i, duration in enumerate(durations):
+        start = 0 if i == 0 else cursor - 0.4
+        end = cursor + duration + (0.4 if i < len(durations)-1 else 0)
+        segments.append({"start": round(start * scale, 3), "end": round(end * scale, 3)})
+        cursor += duration + 0.8
+    write_json(LOCAL / (fp + ".cues.json"), {"segments": segments, "basis": "separate-pcm-takes", "sha256": sha256})
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
@@ -109,7 +138,8 @@ def main():
     assets = json.loads(MANIFEST.read_text())["assets"]
     refs = json.loads(REFERENCES.read_text())["assets"]
     pending = [a for a in assets if a["fingerprint"] not in refs
-               and not (LOCAL / (a["fingerprint"] + ".mp3")).exists()]
+               and (not (LOCAL / (a["fingerprint"] + ".mp3")).exists()
+                    or (individual_texts(a) and not (LOCAL / (a["fingerprint"] + ".cues.json")).exists()))]
     if not args.run:
         print(json.dumps({"tracks": len(assets), "pending_local_or_remote": len(pending),
                           "estimated_calls_for_pending": sum(map(request_count, pending)),
@@ -135,7 +165,7 @@ def main():
             if not raw.exists():
                 if remote_exists(fp, args.env_file):
                     raise SystemExit("Piste Cloudinary déjà présente sans référence locale : rapprocher avant génération.")
-                if asset["generation"]["method"] == "per-turn-pcm-assembly":
+                if individual_texts(asset) or asset["generation"]["method"] == "per-turn-pcm-assembly":
                     folder = LOCAL / "turns" / fp
                     folder.mkdir(mode=0o700, parents=True, exist_ok=True)
                     pieces = [(turn_asset(asset, i), folder) for i in range(request_count(asset))]
@@ -174,12 +204,24 @@ def main():
                         generate(part, key, directory)
                     paths.append(wav)
                 if len(pieces) > 1:
-                    assemble(paths, raw)
+                    assemble(paths, raw, 0.8 if individual_texts(asset) else 0.22)
+            # Recover cue metadata if encoding succeeded but the process stopped
+            # before writing it. No new speech request is made.
+            if individual_texts(asset) and (LOCAL / (fp + ".mp3")).exists() and not (LOCAL / (fp + ".cues.json")).exists():
+                import hashlib
+                with wave.open(str(raw), "rb") as wav:
+                    raw_seconds = wav.getnframes() / wav.getframerate()
+                words = sum(len(t["text"].split()) for t in asset["generation"]["turns"])
+                digest = hashlib.sha256((LOCAL / (fp + ".mp3")).read_bytes()).hexdigest()
+                save_text_cues(asset, words * 60 / asset["generation"]["target_wpm"], raw_seconds, digest)
             if not (LOCAL / (fp + ".mp3")).exists():
                 words = sum(len(t["text"].split()) for t in asset["generation"]["turns"])
-                subprocess.run(["node", str(ROOT / "finish_mp3.mjs"), str(raw),
+                result = subprocess.run(["node", str(ROOT / "finish_mp3.mjs"), str(raw),
                                 str(LOCAL / (fp + ".mp3")), str(args.lame), str(words),
-                                str(asset["generation"]["target_wpm"])], check=True)
+                                str(asset["generation"]["target_wpm"])], check=True, capture_output=True, text=True)
+                metrics = json.loads(result.stdout)
+                if individual_texts(asset):
+                    save_text_cues(asset, metrics["finalSeconds"], metrics["rawSeconds"], metrics["sha256"])
                 print("Piste prête pour écoute :", fp)
         print("Aucune autre piste à préparer.")
 if __name__ == "__main__":

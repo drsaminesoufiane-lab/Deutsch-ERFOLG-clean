@@ -63,6 +63,23 @@ class ProductionTests(unittest.TestCase):
             (self.local / (fp + ".mp3")).write_bytes(b"changed")
             self.assertFalse(queue.sample_approved())
 
+    def test_separate_announcements_and_cues(self):
+        assets=json.loads(queue.MANIFEST.read_text())["assets"]
+        asset=next(a for a in assets if a["references"][0]["part"] == 1)
+        self.assertEqual(queue.request_count(asset), 5)
+        folder=self.local/"turns"/asset["fingerprint"]
+        folder.mkdir(parents=True)
+        for i in range(5):
+            path=folder/(queue.turn_asset(asset,i)["fingerprint"]+".wav")
+            with wave.open(str(path),"wb") as wav:
+                wav.setparams((1,2,24000,0,"NONE","not compressed"))
+                wav.writeframes(bytes([1,0])*2400)
+        queue.save_text_cues(asset, 3.7, 3.7, "test-hash")
+        cues=json.loads((self.local/(asset["fingerprint"]+".cues.json")).read_text())
+        self.assertEqual(cues["sha256"], "test-hash")
+        self.assertEqual(len(cues["segments"]), 5)
+        self.assertLess(cues["segments"][0]["end"], cues["segments"][1]["start"] + 0.01)
+
     def test_turn_fingerprints_are_distinct(self):
         asset = json.loads(queue.MANIFEST.read_text())["assets"]
         asset = next(a for a in asset if a["generation"]["method"] == "per-turn-pcm-assembly")

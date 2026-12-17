@@ -1,0 +1,828 @@
+{
+  "schema_version": 1,
+  "notice": "Playback metadata; use segments only after audio validation.",
+  "assets": {
+    "9938223c54c63077b86bdd64494bb368ec04f7ca660571da58b527bb88333adf": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-01",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-01",
+          "part": 1
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "each_text",
+      "audio_available": true,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 12.047
+        },
+        {
+          "start": 12.047,
+          "end": 22.322
+        },
+        {
+          "start": 22.322,
+          "end": 32.435
+        },
+        {
+          "start": 32.435,
+          "end": 41.326
+        },
+        {
+          "start": 41.326,
+          "end": 51.364
+        }
+      ],
+      "cue_status": "verified"
+    },
+    "a5eaba76a75a3ee64f193313251ad38740493c2da9baee85ad7d0f5a3cc23a1f": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-01",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-01",
+          "part": 2
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": true,
+      "cue_status": "whole-track"
+    },
+    "c384751096121daf116fb642e8576acd96a4059e1c046260a4808fc5c7de28ec": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-01",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-01",
+          "part": 3
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": true,
+      "cue_status": "whole-track"
+    },
+    "fd58e54fad3b3b9c133e03ab794ff1612209dad1fcad9c02acc9eb044f282b8e": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-01",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-01",
+          "part": 4
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "d29c1c323ec88d14c3cc4d6fd5d0a65beea34d88bd094b4d6b392e6315810efa": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-02",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-02",
+          "part": 1
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "each_text",
+      "audio_available": false,
+      "cue_status": "pending-audio"
+    },
+    "5857f0b4ad304096a7db532a9f850d606af91baf7d508b45162a5a4768adbffb": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-02",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-02",
+          "part": 2
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "d196f1802066a424702ba798dee59bd9471e1d585d36ef361cf1816acc784c04": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-02",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-02",
+          "part": 3
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "56433752e78eec060cc64b2909e6f995440d6d3477da0074c7f79438a3c2afed": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-02",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-02",
+          "part": 4
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "20b9bac71cf212dfc923ddbcdff1c27883034e99b1d4b1560d993ddfb70afb08": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-03",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-03",
+          "part": 1
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "each_text",
+      "audio_available": false,
+      "cue_status": "pending-audio"
+    },
+    "ca3d268f2fd64ec2b45328b36d013f82a47ee7aa712ec081cfcd6007c0a2267b": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-03",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-03",
+          "part": 2
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 60,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "5782e8d6c4c750be7ce0ba8ff75104d29c2806e67ce9e30143e3f490bb36265f": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-03",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-03",
+          "part": 3
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 60,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "639800e6da3ace7891b9457f7e57d20bacdb8f4e87ef6c67620a340dd9aac272": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-03",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-03",
+          "part": 4
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 60,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "8995c1893cc0d6a4161c7fcd2a5c8a3837560fd07cee8c09620e33ae2f9de116": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-04",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-04",
+          "part": 1
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "each_text",
+      "audio_available": false,
+      "cue_status": "pending-audio"
+    },
+    "88d0c3096ff8bdc3914bc3653bad0cfbaf45b398c9896ebcfa33c9379dd9cb10": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-04",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-04",
+          "part": 2
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 60,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "cbba56ab46c20fed7ff18091d4fc5c69cb6bda288e2308e5a4c30751ae3719e0": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-04",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-04",
+          "part": 3
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 60,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "4b86152e8beb420b644a0a2d53508b790f6b989309642733a7dfd50e7919de46": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-04",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-04",
+          "part": 4
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 60,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "90819296c62af65bcf96ca903bd3f4ff3dd4b4ba11a267dd210805c7affd3f9d": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-05",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-05",
+          "part": 1
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "each_text",
+      "audio_available": false,
+      "cue_status": "pending-audio"
+    },
+    "f22933345412d77c1b98af8e440ccc508ba034301072e3ad2412e8fa48befb40": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-05",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-05",
+          "part": 2
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "8f6443ba4f04568d2d3e811a2dbe34c6d4c3050037844d8578c8dcc66217c7fe": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-05",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-05",
+          "part": 3
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "0c79ebee2ceac0687cf536c17cf43e22de421475c4b975163dedecc922d0a2d3": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-05",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-05",
+          "part": 4
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "6538d650900fa250654341800f6ecce8c2724fa4328ebf12ed9ed8d104abb009": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-06",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-06",
+          "part": 1
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "each_text",
+      "audio_available": false,
+      "cue_status": "pending-audio"
+    },
+    "a90092d6454b0f859711b1fd9378b5127e7496aa97deaefb17ee28e61130eab7": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-06",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-06",
+          "part": 2
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "c3e79602fc5d180b3f44644b5ce66d5822846b373c717f463a88edc0f2719f44": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-06",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-06",
+          "part": 3
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "2ce42dd8104e93fafc10a65fd1283de1dc0767884b29d30ce870b7aa0aeb1dce": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-06",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-06",
+          "part": 4
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "403574798b69e3effb380506cd13fa732181e3ee78b16e7ee27bd4a41eeccbf8": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-07",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-07",
+          "part": 1
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "each_text",
+      "audio_available": false,
+      "cue_status": "pending-audio"
+    },
+    "2cc4982ddbcbd9c6b66425ac0e44108362b20e090969a4746ef33294f2b44930": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-07",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-07",
+          "part": 2
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "805c876e17bdbdae4eb19e23fa61612e9a5a8037fd0a61e915267f5bc4ba0f5f": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-07",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-07",
+          "part": 3
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "3a46d8bcf287b718c2546ba0432d0d7be884e19342652a3588c6581cae4e2a70": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-07",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-07",
+          "part": 4
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "e4ccb979b19968ee22196491f84b4737208887dde136d9bb4aca62824d574e5f": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-08",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-08",
+          "part": 1
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "each_text",
+      "audio_available": false,
+      "cue_status": "pending-audio"
+    },
+    "a3d2aefc5e2f55641b698e907241156026a88f21b6561d4b351d80377e5cc5ac": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-08",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-08",
+          "part": 2
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "3b3f5509d022ed8e81ae3ac5b1231000e74c78dba667cdfbcb1f58695f6506c1": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-08",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-08",
+          "part": 3
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "8e4c32fee0f5f0a04de5aec6af2f0237f335b3b7b49ad320562e9dd15e5de1a8": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-08",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-08",
+          "part": 4
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "279c60f6c5721c08df2087c2a4d218cf269a412f9f897357638242837f4d76f2": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-09",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-09",
+          "part": 1
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "each_text",
+      "audio_available": false,
+      "cue_status": "pending-audio"
+    },
+    "f6489563257610e8755b5db5c4f1b6f4c10f5f42228f6bf3dbf587cd5ae89d54": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-09",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-09",
+          "part": 2
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "195f235c21695d7fb01420a4ffad82f85f650a41b01467835056a47b06859349": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-09",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-09",
+          "part": 3
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "79c6f91a8898035a2f586bfd98e8ccbd5dd77feeba82456544187b474466aaf0": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-09",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-09",
+          "part": 4
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "fa1a0b524301c980ad29b302c78d63b397663aec0fdaea50e68e2ff485c8444b": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-10",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-10",
+          "part": 1
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "each_text",
+      "audio_available": false,
+      "cue_status": "pending-audio"
+    },
+    "df319064d4f1db3ff556b9dbebb5919a7928feec74ea40ce2095f9b4a62f8f3d": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-10",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-10",
+          "part": 2
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 30,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "6a030d5b876a47cc7c25094bc5d963e9bfe24a4df4f020b1f0f3364674e63e97": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-10",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-10",
+          "part": 3
+        }
+      ],
+      "listen_count": 1,
+      "preparation_seconds": 45,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    },
+    "6c7bfba33514f317e6f98b0e6e35766362f3bb9c14e97792f7e86300d3ee9228": {
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-10",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-10",
+          "part": 4
+        }
+      ],
+      "listen_count": 2,
+      "preparation_seconds": 60,
+      "auto_play": true,
+      "playback_unit": "whole_track",
+      "audio_available": false,
+      "cue_status": "whole-track"
+    }
+  }
+}
