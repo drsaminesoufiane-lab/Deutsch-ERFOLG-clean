@@ -204,7 +204,7 @@ export function useGeminiLive() {
         }
         appendTranscript('student', content.inputTranscription.text)
       }
-      if (content.outputTranscription?.text) {
+      if (content.outputTranscription?.text && !examGuard.current.pending) {
         appendTranscript('examiner', content.outputTranscription.text)
       }
       if (content.turnComplete) {
