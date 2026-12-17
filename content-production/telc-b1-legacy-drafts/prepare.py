@@ -217,6 +217,10 @@ Mit einer Spende helfen Sie den Braunbären in Slowenien.|Un don aide les ours b
 
 from additional_sets import EXTRA_SETS
 SETS.update(EXTRA_SETS)
+from source_variants import variants
+SETS.update(variants(SETS["Karla"], rows))
+from thomas_jennifer import DATA
+SETS["Thomas / Anna"] = DATA
 
 if __name__ == "__main__":
     for name, data in SETS.items():

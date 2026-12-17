@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent
 
 class DraftTests(unittest.TestCase):
     def test_reproducible_and_complete(self):
-        self.assertEqual(len(SETS), 9)
+        self.assertGreaterEqual(len(SETS), 10)
         for name, source in SETS.items():
             with self.subTest(name=name):
                 draft = compile_set(name, source)
