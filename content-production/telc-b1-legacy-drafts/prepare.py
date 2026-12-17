@@ -219,6 +219,8 @@ from additional_sets import EXTRA_SETS
 SETS.update(EXTRA_SETS)
 from source_variants import variants
 SETS.update(variants(SETS["Karla"], rows))
+from sonja import DATA as SONJA
+SETS["Sonja"] = SONJA
 from thomas_jennifer import DATA
 SETS["Thomas / Anna"] = DATA
 

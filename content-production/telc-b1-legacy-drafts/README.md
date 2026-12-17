@@ -9,3 +9,7 @@ Les noms sont conservés comme repères de source. Ils ne déterminent ni l'iden
 Ces neuf ensembles ne constituent pas un catalogue telc B1 complet. Les réponses portant sur une précision absente de l’annonce, notamment Nadja / Claudia 7 et Miroslav 2 9, restent à revoir avant publication. Aucune donnée de production, aucun B2 et aucun service externe n'ont été modifiés.
 
 Andreas 2 reprend le contenu de Karla dans un autre ordre. Thomas / Anna et Jennifer ont des annonces et situations identiques dans les fichiers transmis et sont préparés une seule fois sous Thomas / Anna.
+
+## Sonja
+
+Le brouillon Sonja reprend les douze annonces et les dix situations transmises, avec traductions et justifications. Les réponses 3, 7 et 8 restent prudentes lorsque la musique en direct, les places en terrasse ou la date précise du concert chanté ne sont pas établies par l'annonce. Vérifier ces points avant tout import. Aucune publication n'a été effectuée.
