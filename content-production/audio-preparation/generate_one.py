@@ -60,6 +60,7 @@ def generate(asset, key, directory=LOCAL):
         with urllib.request.urlopen(request, timeout=180) as response:
             result = json.load(response)
     except urllib.error.HTTPError as exc:
+        attempt.write_text("HTTP "+str(exc.code)+"\n")
         print("Gemini HTTP", exc.code, "— aucune relance automatique.")
         raise SystemExit(1) from None
     except (OSError, ValueError) as exc:

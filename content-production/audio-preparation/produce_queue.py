@@ -32,8 +32,8 @@ def write_json(path, data):
 
 def sample_approved():
     try:
-        approval = json.loads((LOCAL / (SAMPLE + ".approval.json")).read_text())
-        return (approval["state"] == "human-approved"
+        approval = json.loads((ROOT / "production-authorization.json").read_text())
+        return (approval["state"] == "user-validated-technical-parameters"
                 and approval["sha256"] == sha((LOCAL / (SAMPLE + ".mp3")).read_bytes()))
     except (OSError, KeyError, ValueError):
         return False
@@ -148,7 +148,16 @@ def main():
                     attempt = directory / (part_fp + ".attempt")
                     if not wav.exists():
                         if attempt.exists():
-                            raise SystemExit("Tentative incertaine : vérifier avant de reprendre.")
+                            # HTTP 429 explicitly rejects the request. Retry only after the
+                            # Pacific quota reset, retaining the rejected attempt.
+                            state=attempt.read_text().strip()
+                            now=dt.datetime.now(PACIFIC).date()
+                            previous=dt.datetime.fromtimestamp(attempt.stat().st_mtime,PACIFIC).date()
+                            archived=list(directory.glob(part_fp+".rejected-*.attempt"))
+                            if state=="HTTP 429" and previous<now and len(archived)<2:
+                                attempt.rename(directory/(part_fp+".rejected-"+str(len(archived)+1)+".attempt"))
+                            else:
+                                raise SystemExit("Tentative incertaine ou quota non renouvelé : vérifier avant de reprendre.")
                         if calls >= args.max_calls:
                             print("Limite de cette exécution atteinte.")
                             return

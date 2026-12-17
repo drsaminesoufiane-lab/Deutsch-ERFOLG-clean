@@ -53,9 +53,15 @@ class ProductionTests(unittest.TestCase):
         (self.local / (fp + ".mp3")).write_bytes(b"example")
         self.assertFalse(queue.sample_approved())
         cloud.approve(fp, "test review")
-        self.assertTrue(queue.sample_approved())
-        (self.local / (fp + ".mp3")).write_bytes(b"changed")
-        self.assertFalse(queue.sample_approved())
+        self.assertTrue((self.local / (fp + ".approval.json")).exists())
+        import hashlib
+        auth = self.local / "production-authorization.json"
+        auth.write_text(json.dumps({"state":"user-validated-technical-parameters",
+                                    "sha256":hashlib.sha256(b"example").hexdigest()}))
+        with patch.object(queue, "ROOT", self.local):
+            self.assertTrue(queue.sample_approved())
+            (self.local / (fp + ".mp3")).write_bytes(b"changed")
+            self.assertFalse(queue.sample_approved())
 
     def test_turn_fingerprints_are_distinct(self):
         asset = json.loads(queue.MANIFEST.read_text())["assets"]

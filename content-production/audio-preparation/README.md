@@ -25,3 +25,23 @@ Une piste de contrôle M01 Teil 2 est générée localement. Son bilan non secre
 - La file reprend les tours déjà enregistrés, bloque les tentatives incertaines et ne réessaie pas automatiquement après une erreur. Les pistes à trois voix nécessitent des appels par tour. Les fichiers générés attendent leur propre écoute avant envoi. Les références sont locales et peuvent être rapprochées manuellement dans DE Voice Studio.
 
 Tests hors ligne avec `PYTHONDONTWRITEBYTECODE=1 python3 content-production/audio-preparation/test_production.py`. Aucun service payant ni stockage Supabase n’est utilisé.
+
+## Production validée et reprise
+
+La validation technique du premier extrait est consignée dans `production-authorization.json`.
+Les MP3 sont normalisés vers −18 LUFS, avec contrôle de crête après décodage. Les mesures
+utilisent une pondération K et une porte de mesure de 400 ms. Les crêtes sont estimées
+par suréchantillonnage local. La validation automatique compare la transcription et tous
+les passages justificatifs. Les nombres et les abréviations allemands sont normalisés
+avant comparaison. Les fichiers non conformes restent locaux pour examen.
+
+`run_production.py --run --daily 8 --env-file CHEMIN_ENV --lame CHEMIN_LAME` reprend
+un lot, contrôle les pistes, envoie les fichiers validés en accès authentifié et met
+à jour `cloudinary-references.json`. Il conserve les prises intermédiaires des dialogues.
+Les limites locales sont de 8 requêtes TTS par jour et 2 par minute, avec remise à zéro
+du compteur journalier à minuit heure du Pacifique. Le quota partagé réel peut varier.
+Les réponses ambiguës ne sont pas relancées automatiquement. Un refus HTTP 429 peut
+être repris après le changement de journée, au plus deux fois. La transcription utilise
+un modèle texte gratuit et peut être différée en cas d'erreur. Les pauses et nombres
+d'écoutes des exercices restent décrits dans les sujets sources, sans modification de
+l'application ou de Supabase.

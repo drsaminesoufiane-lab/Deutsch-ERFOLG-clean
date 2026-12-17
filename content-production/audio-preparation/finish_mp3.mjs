@@ -2,6 +2,7 @@
 import fs from 'node:fs'
 import vm from 'node:vm'
 import {createHash} from 'node:crypto'
+import {integratedLufs,truePeakDb} from './audio_dsp.mjs'
 
 const [source, output, lamePath, wordsText, targetText='132'] = process.argv.slice(2)
 if (!source || !output || !lamePath || !Number(wordsText)) {
@@ -47,13 +48,28 @@ function stretch(input,speed) {
   result.set(Int16Array.from(out).subarray(0,result.length));return result
 }
 const stretched=stretch(pcm,tempo)
-let peak=0,squares=0
-for(const x of stretched){peak=Math.max(peak,Math.abs(x));squares+=x*x}
-if(!peak)throw Error('Silent recording')
-const rms=Math.sqrt(squares/stretched.length)
-// Conservative gain, with 1 dB peak headroom and no more than 6 dB gain.
-const gain=Math.min(32767*10**(-1/20)/peak,10**(6/20))
-const normalized=Int16Array.from(stretched,x=>Math.max(-32768,Math.min(32767,Math.round(x*gain))))
+const inputLufs=integratedLufs(stretched,rate),inputPeak=truePeakDb(stretched)
+if(!Number.isFinite(inputLufs)||!Number.isFinite(inputPeak))throw Error('Silent recording')
+// A short look-ahead limiter reduces isolated peaks before MP3 encoding.
+function limit(pcm,gain,ceilingDb=-3) {
+  const ceiling=32767*10**(ceilingDb/20), block=120, peaks=[]
+  for(let i=0;i<pcm.length;i+=block){
+    let peak=0;for(let j=i;j<Math.min(i+block,pcm.length);j++)peak=Math.max(peak,Math.abs(pcm[j]*gain))
+    peaks.push(peak)
+  }
+  const out=new Int16Array(pcm.length);let envelope=1
+  for(let k=0;k<peaks.length;k++){
+    const ahead=Math.max(...peaks.slice(k,k+5)),desired=Math.min(1,ceiling/Math.max(1,ahead))
+    for(let i=k*block;i<Math.min((k+1)*block,pcm.length);i++){
+      envelope+= (desired-envelope)*(desired<envelope?1/24:1/1440)
+      out[i]=Math.round(Math.max(-ceiling,Math.min(ceiling,pcm[i]*gain*envelope)))
+    }
+  }
+  return out
+}
+let gainDb=Math.min(-18-inputLufs,12), normalized=limit(stretched,10**(gainDb/20))
+let outputLufs=integratedLufs(normalized,rate),outputPeak=truePeakDb(normalized)
+if(!Number.isFinite(outputLufs)||Math.abs(outputLufs+18)>1)throw Error('Cannot reach -18 LUFS safely; review recording')
 const lame=vm.runInNewContext(fs.readFileSync(lamePath,'utf8')+'\n; lamejs',{})
 const encoder=new lame.Mp3Encoder(1,rate,64),chunks=[]
 for(let i=0;i<normalized.length;i+=1152){const x=encoder.encodeBuffer(normalized.subarray(i,i+1152));if(x.length)chunks.push(Buffer.from(x))}
@@ -61,6 +77,5 @@ chunks.push(Buffer.from(encoder.flush()))
 const mp3=Buffer.concat(chunks)
 fs.writeFileSync(output,mp3,{flag:'wx',mode:0o600})
 console.log(JSON.stringify({rawSeconds:+rawSeconds.toFixed(2),rawWpm:+rawWpm.toFixed(1),tempo:+tempo.toFixed(4),
-  targetWpm:target,finalSeconds:+(normalized.length/rate).toFixed(2),peakDb:+(20*Math.log10(peak/32768)).toFixed(1),
-  rmsDb:+(20*Math.log10(rms/32768)).toFixed(1),gainDb:+(20*Math.log10(gain)).toFixed(1),
+  targetWpm:target,finalSeconds:+(normalized.length/rate).toFixed(2),inputLufs:+inputLufs.toFixed(2),outputLufs:+outputLufs.toFixed(2),truePeakDb:+outputPeak.toFixed(2),gainDb:+gainDb.toFixed(2),
   bytes:mp3.length,sha256:createHash('sha256').update(mp3).digest('hex')}))

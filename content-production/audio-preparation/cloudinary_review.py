@@ -111,9 +111,15 @@ def upload(fp, env_file):
         raise ValueError("Unknown fingerprint")
     identity = public_id(fp)
     mp3 = (LOCAL / (fp + ".mp3")).read_bytes()
-    approval = json.loads((LOCAL / (fp + ".approval.json")).read_text())
-    if approval.get("state") != "human-approved" or approval.get("sha256") != sha(mp3):
-        raise ValueError("Human approval missing or MP3 changed")
+    approvals = [LOCAL / (fp + ".approval.json"), LOCAL / (fp + ".qa.json")]
+    valid = False
+    for path in approvals:
+        if path.exists():
+            approval = json.loads(path.read_text())
+            if approval.get("state") in ("human-approved", "automated-approved") and approval.get("sha256") == sha(mp3):
+                valid = True
+    if not valid:
+        raise ValueError("Approval missing or MP3 changed")
     cloud, key, secret = config(env_file)
     usage(cloud, key, secret)
     refs = read_refs()
