@@ -1,6 +1,6 @@
 # Préparation Hören Goethe et ÖSD B1
 
-Le manifeste décrit 40 enregistrements uniques et 80 références Goethe/ÖSD. Il ne contient aucun audio. Il ne contacte aucun service et ne lit aucune clé.
+Le manifeste décrit 40 enregistrements uniques et 80 références Goethe/ÖSD. Il ne contient aucun audio. Les commandes de vérification du manifeste restent hors ligne.
 
 - `python3 content-production/audio-preparation/prepare_manifest.py --check` vérifie sa reproductibilité.
 - `PYTHONDONTWRITEBYTECODE=1 python3 content-production/audio-preparation/test_preparation.py` vérifie références et formats.
@@ -13,3 +13,15 @@ Avant toute génération, vérifier dans DE Voice Studio les fichiers Cloudinary
 Références
 - https://ai.google.dev/gemini-api/docs/speech-generation
 - https://cloudinary.com/documentation/upload_parameters
+
+## Production et validation
+
+Une piste de contrôle M01 Teil 2 est générée localement. Son bilan non secret figure dans `validation-sample.json`. Les fichiers audio et reçus locaux sont ignorés par Git dans `local-audio/`. L’écoute humaine reste nécessaire avant la génération du lot. Aucun audio n’est publié automatiquement.
+
+- `python3 content-production/audio-preparation/produce_queue.py` affiche le plan sans accès réseau.
+- Écouter le MP3 de contrôle puis enregistrer la décision avec `python3 content-production/audio-preparation/cloudinary_review.py approve --fingerprint EMPREINTE --note "Commentaire de l’écoute"`. Cette commande est réservée à une validation humaine réelle.
+- `python3 content-production/audio-preparation/cloudinary_review.py upload --fingerprint EMPREINTE --env-file CHEMIN_ENV` envoie uniquement un MP3 validé, en mode authentifié. Le contrôle du forfait et de l’empreinte distante précède l’enregistrement de la référence dans `cloudinary-references.json`.
+- `python3 content-production/audio-preparation/produce_queue.py --run --env-file CHEMIN_ENV --lame CHEMIN_LAME --max-calls 2 --wait` prépare les pistes restantes après validation de l’extrait. Le chemin LAME désigne le fichier existant `lamejs/lame.all.js`. Les limites locales par défaut sont de 8 requêtes/jour et 2/minute, avec réserve pour les autres usages. Les quotas réels du projet restent partagés.
+- La file reprend les tours déjà enregistrés, bloque les tentatives incertaines et ne réessaie pas automatiquement après une erreur. Les pistes à trois voix nécessitent des appels par tour. Les fichiers générés attendent leur propre écoute avant envoi. Les références sont locales et peuvent être rapprochées manuellement dans DE Voice Studio.
+
+Tests hors ligne avec `PYTHONDONTWRITEBYTECODE=1 python3 content-production/audio-preparation/test_production.py`. Aucun service payant ni stockage Supabase n’est utilisé.
