@@ -134,13 +134,18 @@ def upload(fp, env_file):
     else:
         boundary = "dehoeren-" + fp[:24]
         fields = {"public_id": identity, "asset_folder": "deutsch-erfolg/hoeren",
-                  "type": "authenticated", "overwrite": "false", "unique_filename": "false"}
+                  "type": "authenticated", "overwrite": "false", "unique_filename": "false",
+                  "timestamp": str(int(time.time()))}
+        # Upload API signatures exclude the file and API key.
+        canonical = "&".join(name + "=" + fields[name] for name in sorted(fields))
+        signature = hashlib.sha1((canonical + secret).encode()).hexdigest()
+        fields.update({"api_key": key, "signature": signature})
         parts = []
         for name, value in fields.items():
             parts.append(("--" + boundary + "\r\nContent-Disposition: form-data; name=\"" + name + "\"\r\n\r\n" + value + "\r\n").encode())
         parts.append(("--" + boundary + "\r\nContent-Disposition: form-data; name=\"file\"; filename=\"hearing.mp3\"\r\nContent-Type: audio/mpeg\r\n\r\n").encode() + mp3 + b"\r\n")
         parts.append(("--" + boundary + "--\r\n").encode())
-        headers = {**auth(key, secret), "Content-Type": "multipart/form-data; boundary=" + boundary}
+        headers = {"Content-Type": "multipart/form-data; boundary=" + boundary}
         remote = json.loads(request(endpoint + "/video/upload", "POST", headers, b"".join(parts)))
     if remote.get("public_id") != identity or remote.get("type") != "authenticated" or int(remote.get("bytes", -1)) != len(mp3):
         raise ValueError("Cloudinary response integrity mismatch; inspect before retry")
