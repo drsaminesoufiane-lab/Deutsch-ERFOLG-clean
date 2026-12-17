@@ -13,3 +13,7 @@ Andreas 2 reprend le contenu de Karla dans un autre ordre. Thomas / Anna et Jenn
 ## Sonja
 
 Le brouillon Sonja reprend les douze annonces et les dix situations transmises, avec traductions et justifications. Les réponses 3, 7 et 8 restent prudentes lorsque la musique en direct, les places en terrasse ou la date précise du concert chanté ne sont pas établies par l'annonce. Vérifier ces points avant tout import. Aucune publication n'a été effectuée.
+
+## Corina
+
+Variante de Karla avec situations réordonnées et précisions différentes pour les annonces. L'annonce du restaurant précise les horaires du lundi. Les deux sources restent séparées et doivent être comparées au catalogue avant import.
