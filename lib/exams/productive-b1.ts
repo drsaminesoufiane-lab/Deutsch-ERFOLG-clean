@@ -51,7 +51,7 @@ export function serializeSpokenAnswer(lines: SpokenLine[]): string {
 
 export function aggregateB1(
   skill:'schreiben'|'sprechen',
-  reports:({points?:number;maximum?:number;part?:number}|undefined)[]
+  reports:({points?:number;maximum?:number;part?:number;unanswered?:boolean;acoustic?:{pronunciation?:{score:number;maxScore:number}}}|undefined)[]
 ):{points:number;maximum:number;complete:boolean}|null {
   if(reports.length!==3)return null
   const expected=skill==='schreiben'?[40,40,20]:[28,40,16]
@@ -62,6 +62,15 @@ export function aggregateB1(
     if(r.part!==i||r.maximum!==expected[i]||typeof r.points!=='number'||
       !Number.isFinite(r.points)||r.points<0||r.points>expected[i])return null
     points+=r.points
+  }
+  if(skill==='sprechen'){
+    // Pronunciation is assessed across the speech actually produced.
+    // An unanswered part earns no task points but supplies no acoustic evidence.
+    const pronunciation=reports.filter(r=>!r?.unanswered).map(r=>r?.acoustic?.pronunciation)
+    if(pronunciation.every(p=>p&&p.maxScore===16&&Number.isFinite(p.score)&&p.score>=0&&p.score<=16)){
+      if(pronunciation.length)points+=Math.round(pronunciation.reduce((sum,p)=>sum+(p?.score??0),0)/pronunciation.length)
+    }else complete=false
+    return {points,maximum:100,complete}
   }
   return {points,maximum:expected.reduce((a,b)=>a+b,0),complete}
 }

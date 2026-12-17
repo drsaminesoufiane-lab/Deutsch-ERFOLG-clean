@@ -5,6 +5,7 @@ import { coinAccount, CoinError } from '@/lib/de-coin/server'
 import {isValidTopic,isValidMode, isValidLevel} from '@/lib/speaking/topics'
 import { buildExaminerPrompt } from '@/lib/speaking/prompt'
 import {isModularB1,speakingSeconds,composeB1Task} from '@/lib/exams/productive-b1'
+import {verifySpeakingConsent} from '@/lib/exams/speaking-audio-server'
 import {speakingRewardTicket} from '@/lib/speaking/reward-server'
 
 export const runtime = 'nodejs'
@@ -25,7 +26,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'missing_gemini_key' }, { status: 503 })
   }
 
-  let body: { level?: unknown; topic?: unknown; voiceGender?: unknown; mode?:unknown; expectedCost?:unknown;attempt?:unknown;question?:unknown }
+  let body: { level?: unknown; topic?: unknown; voiceGender?: unknown; mode?:unknown; expectedCost?:unknown;attempt?:unknown;question?:unknown;consentToken?:unknown }
   try {
     body = await req.json()
   } catch {
@@ -53,6 +54,7 @@ export async function POST(req: Request) {
     if(error||context?.skill!=='sprechen'||context?.response_type!=='audio'||context?.finished||String(context.level).toLowerCase()!==String(level).toLowerCase())return NextResponse.json({error:'exam_task_unavailable'},{status:error?.code==='42501'?403:409})
     examTask=String(context.prompt||'').slice(0,4000)
     if(isModularB1(context.provider,context.level)){
+      if(!verifySpeakingConsent(body.consentToken,{user:account.user,attempt:body.attempt,question:body.question}))return NextResponse.json({error:'consent_required'},{status:403})
       const {data:catalog,error:catalogError}=await userDb.rpc('de_exam_v8_open_tasks',{p_attempt:body.attempt})
       const task=!catalogError&&Array.isArray(catalog?.tasks)?catalog.tasks.find((t:{id:string})=>t.id===body.question):null
       if(!task||!Number.isInteger(task.part)||task.part<0||task.part>2)return NextResponse.json({error:'exam_task_unavailable'},{status:409})
@@ -94,6 +96,7 @@ export async function POST(req: Request) {
     const now = Date.now()
     const token = await client.authTokens.create({
       config: {
+        ...(examSettings?{lockAdditionalFields:[]}:{}), // lock the exam system instruction and voice configuration
         uses: 1, // one session only
         expireTime: new Date(now + 12 * 60 * 1000).toISOString(), // 10 min exam + margin
         newSessionExpireTime: new Date(now + 60 * 1000).toISOString(), // must connect within 1 min

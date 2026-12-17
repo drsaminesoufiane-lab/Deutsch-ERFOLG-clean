@@ -15,7 +15,7 @@ test('B1 modular scoring and task boundaries',()=>{
 test('aggregate requires correct part and scale',()=>{
  const reports=[40,40,20].map((points,part)=>({points,maximum:points,part}))
  assert.deepEqual(aggregateB1('schreiben',reports),{points:100,maximum:100,complete:true})
- assert.deepEqual(aggregateB1('sprechen',[undefined,undefined,undefined]),{points:0,maximum:84,complete:false})
+ assert.deepEqual(aggregateB1('sprechen',[undefined,undefined,undefined]),{points:0,maximum:100,complete:false})
  assert.equal(aggregateB1('schreiben',[reports[1],reports[0],reports[2]]),null)
 })
 test('oral answers accept bounded transcripts only',()=>{
@@ -28,4 +28,19 @@ test('oral answers accept bounded transcripts only',()=>{
 test('stimuli include source texts without repeating the instruction',()=>{
  assert.equal(composeB1Task({instruction:'Write',texts:[{title:'Email',body:'Hallo'}]},'Write'),'Write\n\nEmail\nHallo')
  assert.ok(composeB1Task({instruction:'x'.repeat(6000)},'task').length<=5000)
+})
+
+
+test('oral pronunciation is assessed once across all parts',()=>{
+ const reports=[28,40,16].map((points,part)=>({points,maximum:points,part,
+   acoustic:{pronunciation:{score:12,maxScore:16}}}))
+ assert.deepEqual(aggregateB1('sprechen',reports),{points:96,maximum:100,complete:true})
+ assert.equal(aggregateB1('sprechen',reports.map(({acoustic,...r})=>r)).complete,false)
+ assert.equal(aggregateB1('sprechen',[reports[1],reports[0],reports[2]]),null)
+})
+
+test('unanswered parts do not invent pronunciation evidence',()=>{
+ const reports=[{part:0,points:28,maximum:28,acoustic:{pronunciation:{score:12,maxScore:16}}},
+   {part:1,points:0,maximum:40,unanswered:true},{part:2,points:0,maximum:16,unanswered:true}]
+ assert.deepEqual(aggregateB1('sprechen',reports),{points:40,maximum:100,complete:true})
 })
