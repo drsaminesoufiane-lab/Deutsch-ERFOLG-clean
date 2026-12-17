@@ -215,9 +215,12 @@ Mit einer Spende helfen Sie den Braunbären in Slowenien.|Un don aide les ours b
 },
 })
 
+from additional_sets import EXTRA_SETS
+SETS.update(EXTRA_SETS)
+
 if __name__ == "__main__":
     for name, data in SETS.items():
-        target = ROOT / "lesen-teil-3" / (name.lower() + ".json")
+        target = ROOT / "lesen-teil-3" / (name.lower().replace(" / ", "-") + ".json")
         target.parent.mkdir(exist_ok=True)
         target.write_text(json.dumps(compile_set(name, data), ensure_ascii=False, indent=2) + "\n")
         print(target.relative_to(ROOT))

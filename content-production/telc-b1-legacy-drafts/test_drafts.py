@@ -9,11 +9,11 @@ ROOT = Path(__file__).resolve().parent
 
 class DraftTests(unittest.TestCase):
     def test_reproducible_and_complete(self):
-        self.assertEqual(len(SETS), 5)
+        self.assertEqual(len(SETS), 9)
         for name, source in SETS.items():
             with self.subTest(name=name):
                 draft = compile_set(name, source)
-                saved = json.loads((ROOT / "lesen-teil-3" / (name.lower() + ".json")).read_text())
+                saved = json.loads((ROOT / "lesen-teil-3" / (name.lower().replace(" / ", "-") + ".json")).read_text())
                 self.assertEqual(draft, saved)
                 self.assertEqual(len(draft["ads"]), 12)
                 self.assertEqual(len(draft["situations"]), 10)
