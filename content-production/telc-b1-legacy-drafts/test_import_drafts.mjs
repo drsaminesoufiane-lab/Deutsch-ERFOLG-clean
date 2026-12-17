@@ -24,3 +24,13 @@ for(const file of files){
  }
 }
 console.log('12 packages / 120 questions: application parser, uniqueness, evidence and translations OK')
+
+const batch=JSON.parse(readFileSync(new URL('../de-original-skills-multi/telc-b1-import-drafts.json',import.meta.url),'utf8'))
+const imported=parseExamImportPackage(batch)
+assert.equal(imported.length,14)
+assert.equal(new Set(imported.map(r=>r.model)).size,14)
+assert.ok(imported.every(r=>r.level==='b1'&&r.providers.length===1&&r.providers[0]==='telc'&&!r.free_access))
+assert.equal(imported.filter(r=>r.content.skill==='lesen').length,12)
+assert.equal(imported.filter(r=>r.content.skill==='schreiben').length,1)
+assert.equal(imported.filter(r=>r.content.skill==='sprechen').length,1)
+console.log('Batch: 12 reading drafts and 2 productive modules validated for import')

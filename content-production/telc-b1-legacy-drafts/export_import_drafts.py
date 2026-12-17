@@ -8,6 +8,8 @@ import re
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT.parent / "de-original-skills-multi" / "telc-b1-lesen-teil-3-drafts"
+BATCH = ROOT.parent / "de-original-skills-multi" / "telc-b1-import-drafts.json"
+OPEN = ROOT.parent / "de-original-skills-multi" / "telc-b1-modelltest-01-open-skills.json"
 LANGS = ("fr", "en", "ar")
 NO_MATCH = {"fr": "Aucune annonce", "en": "No matching advertisement", "ar": "لا يوجد إعلان مناسب"}
 
@@ -68,12 +70,21 @@ def main():
             continue  # Same Karla source, reordered advertisements.
         doc = export(json.loads(source_path.read_text()))
         expected[doc["package_id"] + ".json"] = json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
+    revisions = [json.loads(value)["revisions"][0] for _, value in sorted(expected.items())]
+    revisions.extend(json.loads(OPEN.read_text())["revisions"])
+    models = [revision["model"] for revision in revisions]
+    if len(set(models)) != len(models):
+        raise ValueError("Duplicate model identifiers in batch")
+    batch = json.dumps({"status": "draft-editorial-review", "revisions": revisions}, ensure_ascii=False, indent=2) + "\n"
     if args.check:
+        if not BATCH.exists() or BATCH.read_text() != batch:
+            raise SystemExit("Batch differs from sources")
         actual = {p.name: p.read_text() for p in OUTPUT.glob("*.json")}
         if actual != expected:
             raise SystemExit("Export differs from source")
     else:
         OUTPUT.mkdir(parents=True, exist_ok=True)
+        BATCH.write_text(batch)
         for filename, text in expected.items():
             (OUTPUT / filename).write_text(text)
     print(f"{len(expected)} draft packages, {sum(len(json.loads(x)['revisions'][0]['content']['parts'][0]['questions']) for x in expected.values())} questions")

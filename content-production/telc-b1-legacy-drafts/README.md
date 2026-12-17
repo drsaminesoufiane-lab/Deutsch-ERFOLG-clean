@@ -21,3 +21,12 @@ Variante de Karla avec situations réordonnées et précisions différentes pour
 ## Export local
 
 Les 12 paquets (120 questions) sont disponibles dans `content-production/de-original-skills-multi/telc-b1-lesen-teil-3-drafts/`. `export_import_drafts.py --check` compare les exports aux sources. `node --experimental-strip-types content-production/telc-b1-legacy-drafts/test_import_drafts.mjs` vérifie le parseur, les identifiants, les passages et les traductions. Les paquets restent des brouillons à relire et à importer explicitement.
+
+## Import groupé V8
+
+Le fichier `content-production/de-original-skills-multi/telc-b1-import-drafts.json`
+regroupe les 12 brouillons Lesen Teil 3 et les deux modules Schreiben/Sprechen M01
+déjà fournis. Il est accepté par le parseur d’import V8. Les douze lectures sont
+des Teil isolés, à relire et compléter avant publication. L’import crée des brouillons
+et ne modifie aucune donnée à lui seul. Utiliser l’éditeur V8 et son contrôle de
+collisions avant toute importation. Aucun import distant n’est exécuté ici.
