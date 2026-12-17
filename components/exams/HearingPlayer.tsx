@@ -4,40 +4,53 @@ import {Headphones,Play,Pause,RotateCcw,Volume2} from 'lucide-react'
 import type {Level,Provider} from './data'
 import {getHearingAudio,HEARING_PRACTICE_RATES} from './hearing-ui'
 import s from './hearing-studio.module.css'
+import SegmentedHearingPlayer from './SegmentedHearingPlayer'
+import type {HearingCue} from '@/lib/exams/hearing-cues'
 
 const wave=Array.from({length:42},(_,i)=>8+Math.round(27*Math.abs(Math.sin(i*1.77)*Math.cos(i*.39))))
 const clock=(seconds:number)=>Number.isFinite(seconds)?Math.floor(seconds/60)+':'+String(Math.floor(seconds%60)).padStart(2,'0'):'0:00'
 
 export default function HearingPlayer({revision,provider,level,part,partIndex,mode,attempt,onTechnicalError,onReady}:{revision:string;provider:Provider;level:Level;part:string;partIndex:number;mode:string;attempt:string;onTechnicalError?:()=>void;onReady?:()=>void}){
  const audio=useRef<HTMLAudioElement>(null),url=useRef('')
+ const [cues,setCues]=useState<readonly HearingCue[]>()
  const [src,setSrc]=useState(''),[error,setError]=useState(''),[plays,setPlays]=useState(0),[rate,setRate]=useState(1),[retry,setRetry]=useState(0),[prep,setPrep]=useState(10)
- const [playing,setPlaying]=useState(false),[position,setPosition]=useState(0),[duration,setDuration]=useState(0)
- const limit=mode==='exam'?(provider==='goethe'&&level==='b1'&&partIndex===0?2:1):Infinity
+ const [playing,setPlaying]=useState(false),[ended,setEnded]=useState(false),[position,setPosition]=useState(0),[duration,setDuration]=useState(0)
+ const modularB1=(provider==='goethe'||provider==='oesd')&&level==='b1'
+ const limit=mode==='exam'?(modularB1?([2,1,1,2][partIndex]??1):1):Infinity
+ const playKey='de-hearing-plays:'+attempt+':'+partIndex
+ const preparation=mode==='exam'&&modularB1?30:10
  const callbacks=useRef({onTechnicalError,onReady})
  useEffect(()=>{callbacks.current={onTechnicalError,onReady}},[onTechnicalError,onReady])
  const play=useCallback(()=>{
   const a=audio.current
   if(!a||plays>=limit)return
-  setError('');a.currentTime=0;a.playbackRate=mode==='exam'?1:rate;a.preservesPitch=true
+  setError('');setEnded(false);a.currentTime=0;a.playbackRate=mode==='exam'?1:rate;a.preservesPitch=true
   void a.play().catch(()=>{setError('Lecture impossible. Le chronomètre est suspendu jusqu’à la reprise.');callbacks.current.onTechnicalError?.()})
  },[plays,limit,mode,rate])
  useEffect(()=>{
   let live=true
-  setSrc('');setError('');setPlays(0);setPlaying(false);setPosition(0);setDuration(0);setPrep(10)
-  getHearingAudio({revision,provider,part:partIndex,attempt}).then(value=>{
-   if(!live){URL.revokeObjectURL(value);return}
-   url.current=value;setSrc(value);setError('');callbacks.current.onReady?.()
+  setSrc('');setCues(undefined);setError('');setPlaying(false);setEnded(false);setPosition(0);setDuration(0);setPrep(preparation)
+  let used=0
+  if(mode==='exam'){try{const n=Number(localStorage.getItem(playKey)||0);if(Number.isInteger(n)&&n>=0)used=Math.min(limit,n)}catch{}}
+  setPlays(used)
+  getHearingAudio({revision,provider,part:partIndex,attempt,requireCues:mode==='exam'&&modularB1&&partIndex===0}).then(value=>{
+   if(!live){URL.revokeObjectURL(value.url);return}
+   url.current=value.url;setSrc(value.url);setCues(value.cues);setError('');callbacks.current.onReady?.()
   }).catch(()=>{if(live){setError('L’audio est momentanément indisponible. Vos réponses sont conservées.');callbacks.current.onTechnicalError?.()}})
   return()=>{live=false;if(url.current){URL.revokeObjectURL(url.current);url.current=''}}
- },[revision,provider,partIndex,attempt,retry])
+ },[revision,provider,partIndex,attempt,retry,mode,limit,playKey,preparation,modularB1])
  useEffect(()=>{if(mode!=='exam'||!src||prep===0)return;const timer=window.setTimeout(()=>setPrep(n=>Math.max(0,n-1)),1000);return()=>window.clearTimeout(timer)},[mode,src,prep])
- useEffect(()=>{if(mode==='exam'&&src&&prep===0&&plays===0)play()},[mode,src,prep,plays,play])
+ useEffect(()=>{if(mode==='exam'&&!(modularB1&&partIndex===0)&&src&&prep===0&&plays===0)play()},[mode,src,prep,plays,play,modularB1,partIndex])
+ useEffect(()=>{if(mode!=='exam'||!ended||plays>=limit)return
+  const timer=window.setTimeout(()=>play(),10000);return()=>window.clearTimeout(timer)
+ },[mode,ended,plays,limit,play])
  useEffect(()=>{if(audio.current){audio.current.playbackRate=mode==='exam'?1:rate;audio.current.preservesPitch=true}},[rate,mode,src])
  const toggle=()=>{const a=audio.current;if(!a)return;if(!a.paused){if(mode==='practice')a.pause();return}if(mode==='exam'&&(prep>0||plays>=limit))return;play()}
+ if(mode==='exam'&&modularB1&&partIndex===0&&src&&cues)return <SegmentedHearingPlayer key={attempt+':'+partIndex} src={src} cues={cues} attempt={attempt} part={partIndex} onTechnicalError={onTechnicalError} onReady={onReady}/>
  const percent=duration?Math.min(100,position/duration*100):0
  return <section className={s.player} aria-label="Audio Hören">
   <div className={s.heading}><span className={s.icon}><Headphones size={20}/></span><div className={s.headingText}><small>{mode==='exam'?'Hören · Prüfung':'Hören · Training'}</small><strong>{part}</strong></div></div>
-  {src?<><audio ref={audio} src={src} preload="auto" onLoadedMetadata={e=>setDuration(Number.isFinite(e.currentTarget.duration)?e.currentTarget.duration:0)} onTimeUpdate={e=>setPosition(e.currentTarget.currentTime)} onPlay={()=>{setPlaying(true);setError('')}} onPause={()=>setPlaying(false)} onEnded={()=>{setPlaying(false);setPlays(n=>n+1)}} onError={()=>{setError('Erreur de lecture. Le chronomètre est suspendu jusqu’au chargement.');callbacks.current.onTechnicalError?.()}}/>
+  {src?<><audio ref={audio} src={src} preload="auto" onLoadedMetadata={e=>setDuration(Number.isFinite(e.currentTarget.duration)?e.currentTarget.duration:0)} onTimeUpdate={e=>setPosition(e.currentTarget.currentTime)} onPlay={()=>{setPlaying(true);setError('');callbacks.current.onReady?.();if(mode==='exam'){setPlays(n=>{const next=n+1;try{localStorage.setItem(playKey,String(next))}catch{}return next})}}} onPause={()=>setPlaying(false)} onEnded={()=>{setPlaying(false);setEnded(true)}} onError={()=>{setError('Erreur de lecture. Le chronomètre est suspendu jusqu’au chargement.');callbacks.current.onTechnicalError?.()}}/>
    <div className={s.deck}><div className={s.deckTop}><span>Hörtext · Teil {partIndex+1}</span><span>{mode==='exam'?Math.max(0,limit-plays)+'×':'Audio'}</span></div>
     <div className={s.bars} aria-hidden="true">{wave.map((h,i)=><i key={i} className={i/wave.length*100<percent?s.heard:undefined} style={{height:h}}/>)}</div>
     <div className={s.transport}><button type="button" className={s.shellButton} onClick={toggle} disabled={mode==='exam'&&(prep>0||plays>=limit||playing)} aria-label={playing?'Pause':'Écouter'}>{playing?<Pause size={17}/>:<Play size={17} fill="currentColor"/>}</button>
