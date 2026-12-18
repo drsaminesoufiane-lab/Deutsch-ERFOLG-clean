@@ -225,6 +225,42 @@ from sonja import DATA as SONJA
 SETS["Sonja"] = SONJA
 from thomas_jennifer import DATA
 SETS["Thomas / Anna"] = DATA
+from telc_extra import EXTRA, complete_reasons
+SETS.update({name: complete_reasons(data) for name, data in EXTRA.items()})
+# The supplied Andreas 2 differs from Karla: its Thai restaurant closes Monday.
+import copy
+SETS["Andreas 2"] = copy.deepcopy(SETS["Andreas 2"])
+_ad = rows(SETS["Andreas 2"]["ads"], 5)
+_ad[2] = ["NAKORN Thai Restaurant", "Thailändische Küche in Kassel. Dienstags bis sonntags 12 bis 22 Uhr geöffnet; sonntags Brunch.",
+          "Cuisine thaïlandaise à Kassel. Ouvert du mardi au dimanche de 12 à 22 h ; brunch le dimanche.",
+          "Thai food in Kassel. Open Tuesday to Sunday noon to 10 p.m.; Sunday brunch.",
+          "مطبخ تايلاندي في كاسل. مفتوح من الثلاثاء إلى الأحد 12–22 مع برانش الأحد."]
+SETS["Andreas 2"]["ads"] = "\n".join("|".join(row) for row in _ad)
+# Repair language mix-ups in the earlier Mara draft.
+_mara = rows(SETS["Mara"]["reasons"])
+for _index, _german in {
+    1: "NOWA informiert Frauen über Möglichkeiten der Berufsausbildung.",
+    2: "Fit fürs Internet bietet einen Kurs für Computer-Neulinge.",
+    3: "Patricia Lohse erstellt Webseiten und Internetwerbung für internationale Bekanntheit.",
+}.items():
+    _mara[_index]["de"] = _german
+SETS["Mara"]["answers"] = "XECIHFDBJX"
+_mara[5] = dict(zip(LANGS, [
+    "F sucht vormittags Teilzeitarbeit im Verkauf. Für die Aushilfe sind die Zeiten abzusprechen.",
+    "F cherche un emploi de vente à temps partiel le matin. Il faut convenir des horaires.",
+    "F seeks part-time sales work in the morning. The hours need to be agreed.",
+    "تبحث F عن عمل بيع جزئي صباحًا. يجب الاتفاق على المواعيد."
+]))
+SETS["Mara"]["reasons"] = "\n".join("|".join(row[lang] for lang in LANGS) for row in _mara)
+_sets_reasons = rows(SETS["Andreas 2"]["reasons"])
+_sets_reasons[7] = dict(zip(LANGS, [
+    "C ist montags geschlossen. Die Öffnungszeiten gelten erst ab Dienstag.",
+    "C est fermé le lundi. Les horaires commencent le mardi.",
+    "C is closed Monday. The stated opening days begin on Tuesday.",
+    "C مغلق يوم الاثنين. تبدأ أيام العمل المذكورة يوم الثلاثاء."
+]))
+SETS["Andreas 2"]["reasons"] = "\n".join("|".join(row[lang] for lang in LANGS) for row in _sets_reasons)
+SETS["Andreas 2"]["answers"] = "FKBIELXXDJ"
 
 if __name__ == "__main__":
     for name, data in SETS.items():
