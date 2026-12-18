@@ -7,9 +7,9 @@ import unicodedata
 import re
 
 ROOT = Path(__file__).resolve().parent
-OUTPUT = ROOT.parent / "de-original-skills-multi" / "telc-b1-lesen-teil-3-drafts"
+OUTPUT = ROOT / "exports" / "lesen-teil-3"
 BATCH = ROOT.parent / "de-original-skills-multi" / "telc-b1-import-drafts.json"
-OPEN = ROOT.parent / "de-original-skills-multi" / "telc-b1-modelltest-01-open-skills.json"
+OPEN = ROOT / "exports" / "telc-b1-modelltest-01-open-skills.json"
 LANGS = ("fr", "en", "ar")
 NO_MATCH = {"fr": "Aucune annonce", "en": "No matching advertisement", "ar": "لا يوجد إعلان مناسب"}
 

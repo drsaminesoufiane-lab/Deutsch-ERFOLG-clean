@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import {readFileSync,readdirSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
 import {parseExamImportPackage} from '../../lib/exams/import-package.ts'
-const root=fileURLToPath(new URL('../de-original-skills-multi/telc-b1-lesen-teil-3-drafts/',import.meta.url))
+const root=fileURLToPath(new URL('./exports/lesen-teil-3/',import.meta.url))
 const files=readdirSync(root).filter(f=>f.endsWith('.json')).sort()
 assert.equal(files.length,21)
 const models=new Set(), fingerprints=new Set()

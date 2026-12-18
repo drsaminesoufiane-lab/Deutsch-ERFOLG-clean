@@ -10,7 +10,7 @@ Les exercices transmis sont préparés pour l’éditeur V8. Aucun import distan
 - Sprachbausteine Teil 1 et 2 : Alex und Cora, 10 lacunes par partie.
 - Schreiben et Sprechen : deux modules déjà préparés pour M01.
 
-Les 23 révisions du fichier `telc-b1-import-drafts.json` comprennent les 21 variantes Lesen Teil 3 et les deux modules productifs. Les quatre autres parties sont dans `telc-b1-other-teils-drafts.json`. Ce sont des parties isolées, sans numéro de catalogue attribué. Elles ne constituent pas 21 Modelltests complets.
+Les 23 révisions du fichier `telc-b1-import-drafts.json` comprennent les 21 variantes Lesen Teil 3 et les deux modules productifs. Les exports individuels et le module M01 sont conservés dans exports/, hors de la bibliothèque d’administration pour éviter les doublons d’affichage. Les quatre autres parties sont dans `telc-b1-other-teils-drafts.json`. Ce sont des parties isolées, sans numéro de catalogue attribué. Elles ne constituent pas 21 Modelltests complets.
 
 Les variantes de nom Thomas / Anna et Jennifer, Nadja / Claudia et Moritz/Jan, Annika 1 et Andreas 1/Annika 2, Petra et Alicia, et Karla et Andreas 2 partagent des contenus proches. Comparer les versions et leurs détails avant fusion ou import. Andreas 2 diffère notamment de Karla sur les horaires du restaurant du lundi et reste une variante distincte. Une répétition de titre ne suffit jamais à prouver un doublon.
 
