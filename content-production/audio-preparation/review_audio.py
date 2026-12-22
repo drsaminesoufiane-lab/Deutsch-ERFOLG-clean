@@ -125,12 +125,15 @@ def review(fp, env_file):
         if not key: raise ValueError("Gemini key unavailable")
         if attempt.exists():
             state=attempt.read_text().strip()
-            if state not in ("HTTP 429","HTTP 503") or time.time()-attempt.stat().st_mtime<3600:
+            # 503 is a temporary service error. Keep 429 conservative and
+            # retain the bounded retry and cooldown checks below.
+            cooldown = 3600 if state == "HTTP 429" else 120
+            if state not in ("HTTP 429","HTTP 503") or time.time()-attempt.stat().st_mtime<cooldown:
                 raise ValueError("Previous transcription attempt requires review or cooldown")
             retries=list(LOCAL.glob(fp+".qa-retry-*.attempt"))
             if len(retries)>=2: raise ValueError("Transcription retry limit reached")
             attempt=LOCAL/(fp+".qa-retry-"+str(len(retries)+1)+".attempt")
-            if retries and time.time()-max(x.stat().st_mtime for x in retries)<3600:
+            if retries and time.time()-max(x.stat().st_mtime for x in retries)<600:
                 raise ValueError("Transcription retry cooldown")
         with attempt.open("x") as f: f.write("submitted-or-uncertain")
         attempt.chmod(0o600)
