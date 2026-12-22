@@ -121,8 +121,30 @@
       "preparation_seconds": 30,
       "auto_play": true,
       "playback_unit": "each_text",
-      "audio_available": false,
-      "cue_status": "pending-audio-review"
+      "audio_available": true,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 11.15
+        },
+        {
+          "start": 11.15,
+          "end": 24.72
+        },
+        {
+          "start": 24.72,
+          "end": 37.7
+        },
+        {
+          "start": 37.7,
+          "end": 49.03
+        },
+        {
+          "start": 49.03,
+          "end": 58.01
+        }
+      ],
+      "cue_status": "separate-takes"
     },
     "5857f0b4ad304096a7db532a9f850d606af91baf7d508b45162a5a4768adbffb": {
       "references": [
