@@ -25,6 +25,8 @@ def main():
     p.add_argument("--env-file",type=Path)
     p.add_argument("--lame",type=Path)
     p.add_argument("--daily",type=int,default=8)
+    p.add_argument("--single-track",action="store_true")
+    p.add_argument("--validation-fingerprint")
     a=p.parse_args()
     if not a.run or not a.env_file or not a.lame:
         p.error("Explicit --run, --env-file and --lame required")
@@ -37,8 +39,17 @@ def main():
     except BlockingIOError: raise SystemExit("Un lot est déjà en cours.") from None
     # Recover and publish any completed recordings before requesting more.
     process_ready(a.env_file,assets)
+    if a.validation_fingerprint:
+        refs=json.loads(REFS.read_text())["assets"]
+        # An existing MP3 awaiting review must not trigger a different generation.
+        if a.validation_fingerprint in refs or (LOCAL/(a.validation_fingerprint+".mp3")).exists():
+            print("Validation de reprise traitée sans nouvelle génération.",flush=True)
+            subprocess.run([sys.executable,str(ROOT/"playback_plan.py"),"--write"],check=True)
+            subprocess.run([sys.executable,str(ROOT/"export_quality.py")],check=True)
+            return
     result=command(["produce_queue.py","--run","--env-file",a.env_file,"--lame",a.lame,
-                    "--daily",a.daily,"--rpm",2,"--max-calls",a.daily,"--wait"])
+                    "--daily",a.daily,"--rpm",2,"--max-calls",a.daily,"--wait",*(["--single-track"] if a.single_track else []),
+                    *(["--only-fingerprint",a.validation_fingerprint] if a.validation_fingerprint else [])])
     if result.returncode:
         print("Génération interrompue. Les prises existantes restent conservées.",flush=True)
     process_ready(a.env_file,assets)

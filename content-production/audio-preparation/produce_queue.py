@@ -7,6 +7,7 @@ import fcntl
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import time
@@ -43,9 +44,63 @@ def individual_texts(asset):
     # takes so the player never has to guess where one announcement ends.
     return asset["references"][0]["part"] == 1 and len(asset["generation"]["turns"]) == 5
 
-def request_count(asset):
+def split_text(text, limit=40):
+    """Split only at word boundaries, preferring sentence or clause endings."""
+    words = text.split()
+    result = []
+    while len(words) > limit:
+        candidates = [i for i in range(max(1, limit // 2), limit + 1)
+                      if re.search(r"[.!?;,:]$", words[i-1])]
+        end = candidates[-1] if candidates else limit
+        result.append(" ".join(words[:end]))
+        words = words[end:]
+    if words:
+        result.append(" ".join(words))
+    return result
+
+def pieces_for(asset):
     gen = asset["generation"]
-    return len(gen["turns"]) if individual_texts(asset) or gen["method"] == "per-turn-pcm-assembly" else 1
+    split = [(i, text) for i, turn in enumerate(gen["turns"])
+             for text in split_text(turn["text"])]
+    separate = (individual_texts(asset) or gen["method"] == "per-turn-pcm-assembly"
+                or len(split) > 1 and sum(len(t["text"].split()) for t in gen["turns"]) > 45
+                or any(len(t["text"].split()) > 40 for t in gen["turns"]))
+    if not separate:
+        return [asset]
+    pieces = []
+    for index, (turn_index, text) in enumerate(split):
+        part = copy.deepcopy(asset)
+        part["fingerprint"] = hashlib.sha256((asset["fingerprint"] + ":" + str(index)).encode()).hexdigest()
+        original = gen["turns"][turn_index]
+        speaker = original["speaker"]
+        part["generation"]["voices"] = {speaker: gen["voices"][speaker]}
+        part["generation"]["turns"] = [{**original, "text": text}]
+        pieces.append(part)
+    return pieces
+
+def request_count(asset):
+    return len(pieces_for(asset))
+
+def recover_attempt(attempt, now=None):
+    """Archive only safe, aged rejections/timeouts; never retry indefinitely."""
+    now = time.time() if now is None else now
+    state = attempt.read_text().strip()
+    age = now - attempt.stat().st_mtime
+    previous = sorted(attempt.parent.glob(attempt.stem + ".previous-*"))
+    today = dt.datetime.fromtimestamp(now, PACIFIC).date()
+    day = dt.datetime.fromtimestamp(attempt.stat().st_mtime, PACIFIC).date()
+    retryable = (state == "HTTP 429" and day < today or
+                 state == "HTTP 503" and age >= 3600 or
+                 state == "timeout-uncertain" and age >= 86400)
+    # A legacy marker is recoverable only for the specific timeout recorded in
+    # the old log, after 48h. Preserve the marker and its original timestamp.
+    legacy = (state.startswith("submitted-or-uncertain") and
+              attempt.stem == "c71c2b7ab535c38a2c424fd640962abd20e450b829ab1ba5d76fcefe2637ce95" and
+              age >= 172800)
+    if not (retryable or legacy) or len(previous) >= 2:
+        return False
+    attempt.rename(attempt.with_suffix(".previous-" + str(len(previous) + 1)))
+    return True
 
 def ledger_entries():
     entries = json.loads(LEDGER.read_text()) if LEDGER.exists() else []
@@ -132,6 +187,8 @@ def main():
     p.add_argument("--daily", type=int, default=8)
     p.add_argument("--rpm", type=int, default=2)
     p.add_argument("--wait", action="store_true", help="wait for the next local minute window")
+    p.add_argument("--single-track", action="store_true", help="stop after the first new track")
+    p.add_argument("--only-fingerprint", help="restrict recovery to a single track")
     args = p.parse_args()
     if not 1 <= args.max_calls <= 8 or not 1 <= args.daily <= 10 or not 1 <= args.rpm <= 3:
         p.error("Limits exceed free quota")
@@ -140,6 +197,10 @@ def main():
     pending = [a for a in assets if a["fingerprint"] not in refs
                and (not (LOCAL / (a["fingerprint"] + ".mp3")).exists()
                     or (individual_texts(a) and not (LOCAL / (a["fingerprint"] + ".cues.json")).exists()))]
+    if args.only_fingerprint:
+        if not any(a["fingerprint"] == args.only_fingerprint for a in assets):
+            p.error("Unknown validation fingerprint")
+        pending = [a for a in pending if a["fingerprint"] == args.only_fingerprint]
     if not args.run:
         print(json.dumps({"tracks": len(assets), "pending_local_or_remote": len(pending),
                           "estimated_calls_for_pending": sum(map(request_count, pending)),
@@ -165,12 +226,13 @@ def main():
             if not raw.exists():
                 if remote_exists(fp, args.env_file):
                     raise SystemExit("Piste Cloudinary déjà présente sans référence locale : rapprocher avant génération.")
-                if individual_texts(asset) or asset["generation"]["method"] == "per-turn-pcm-assembly":
+                segments = pieces_for(asset)
+                if segments[0] is asset:
+                    pieces = [(asset, LOCAL)]
+                else:
                     folder = LOCAL / "turns" / fp
                     folder.mkdir(mode=0o700, parents=True, exist_ok=True)
-                    pieces = [(turn_asset(asset, i), folder) for i in range(request_count(asset))]
-                else:
-                    pieces = [(asset, LOCAL)]
+                    pieces = [(part, folder) for part in segments]
                 paths = []
                 for part, directory in pieces:
                     part_fp = part["fingerprint"]
@@ -178,15 +240,7 @@ def main():
                     attempt = directory / (part_fp + ".attempt")
                     if not wav.exists():
                         if attempt.exists():
-                            # HTTP 429 explicitly rejects the request. Retry only after the
-                            # Pacific quota reset, retaining the rejected attempt.
-                            state=attempt.read_text().strip()
-                            now=dt.datetime.now(PACIFIC).date()
-                            previous=dt.datetime.fromtimestamp(attempt.stat().st_mtime,PACIFIC).date()
-                            archived=list(directory.glob(part_fp+".rejected-*.attempt"))
-                            if state=="HTTP 429" and previous<now and len(archived)<2:
-                                attempt.rename(directory/(part_fp+".rejected-"+str(len(archived)+1)+".attempt"))
-                            else:
+                            if not recover_attempt(attempt):
                                 raise SystemExit("Tentative incertaine ou quota non renouvelé : vérifier avant de reprendre.")
                         if calls >= args.max_calls:
                             print("Limite de cette exécution atteinte.")
@@ -223,6 +277,8 @@ def main():
                 if individual_texts(asset):
                     save_text_cues(asset, metrics["finalSeconds"], metrics["rawSeconds"], metrics["sha256"])
                 print("Piste prête pour écoute :", fp)
+                if args.single_track:
+                    return
         print("Aucune autre piste à préparer.")
 if __name__ == "__main__":
     try:

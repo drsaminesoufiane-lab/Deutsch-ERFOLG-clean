@@ -20,6 +20,7 @@ LABEL = "com.deutsch-erfolg.hoeren-b1-production"
 GIT_STORE = LOCAL / "production-git"
 PACIFIC = ZoneInfo("America/Los_Angeles")
 FILES = ["cloudinary-references.json", "audio-quality.json", "playback-plans.json"]
+VALIDATION_GATE = LOCAL / "recovery-validation.json"
 ENVIRONMENT = {**os.environ, "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin",
                "PYTHONDONTWRITEBYTECODE": "1", "PYTHONUNBUFFERED": "1",
                "GIT_DIR": str(GIT_STORE), "GIT_WORK_TREE": str(REPO), "HOME": str(Path.home())}
@@ -80,8 +81,16 @@ def main():
         # Recover completed local recordings even when the TTS budget is exhausted.
         # The queue reserves requests against the durable daily ledger before calling TTS.
         if not info["complete"]:
+            gate = json.loads(VALIDATION_GATE.read_text()) if VALIDATION_GATE.exists() else None
             command([sys.executable, str(ROOT / "run_production.py"), "--run", "--daily", "8",
-                     "--env-file", str(ENV), "--lame", str(LAME)])
+                     "--env-file", str(ENV), "--lame", str(LAME), *(["--single-track", "--validation-fingerprint", gate["fingerprint"]] if gate else [])])
+            if gate:
+                refs = json.loads((ROOT / "cloudinary-references.json").read_text())["assets"]
+                if gate["fingerprint"] not in refs:
+                    print("Validation de reprise en attente, production limitée.", flush=True)
+                else:
+                    VALIDATION_GATE.unlink()
+                    print("Reprise validée par une nouvelle piste vérifiée et publiée.", flush=True)
         changed = set(git("diff", "--name-only").splitlines())
         if changed - allowed:
             raise SystemExit("Unexpected changes after production; stopped")

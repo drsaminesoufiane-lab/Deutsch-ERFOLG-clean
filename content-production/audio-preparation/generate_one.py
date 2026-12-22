@@ -4,6 +4,7 @@ import argparse
 import base64
 import json
 import os
+import socket
 import time
 import urllib.error
 import urllib.request
@@ -57,11 +58,22 @@ def generate(asset, key, directory=LOCAL):
         data=data, headers={"x-goog-api-key": key, "Content-Type": "application/json"}, method="POST")
     started = time.monotonic()
     try:
-        with urllib.request.urlopen(request, timeout=180) as response:
+        with urllib.request.urlopen(request, timeout=90) as response:
             result = json.load(response)
     except urllib.error.HTTPError as exc:
         attempt.write_text("HTTP "+str(exc.code)+"\n")
         print("Gemini HTTP", exc.code, "— aucune relance automatique.")
+        raise SystemExit(1) from None
+    except (TimeoutError, socket.timeout):
+        attempt.write_text("timeout-uncertain\n")
+        print("Délai Gemini dépassé, reprise différée et plafonnée.")
+        raise SystemExit(1) from None
+    except urllib.error.URLError as exc:
+        if isinstance(exc.reason, (TimeoutError, socket.timeout)):
+            attempt.write_text("timeout-uncertain\n")
+            print("Délai Gemini dépassé, reprise différée et plafonnée.")
+            raise SystemExit(1) from None
+        print("Connexion Gemini indisponible ; tentative conservée.")
         raise SystemExit(1) from None
     except (OSError, ValueError) as exc:
         print("Réponse Gemini indisponible", type(exc).__name__, "— vérifier avant toute relance.")
