@@ -1,35 +1,41 @@
-# Brouillons telc B1
+# Brouillons pédagogiques telc B1
 
-Les exercices transmis sont préparés pour l’éditeur V8. Aucun import distant ni aucune publication n’a été effectué.
+Travail local, sans import Supabase ni publication. Les fichiers de la bibliothèque d’administration sont des brouillons. Les références audio sont absentes pour telc.
 
-## Contenu
+## Inventaire
 
-- Lesen Teil 3 : 21 variantes, 210 situations, avec annonces, corrigés, justifications et traductions FR/EN/AR. Les annonces sont condensées. Les noms de source sont conservés comme repères.
-- Lesen Teil 1 : Alex und Cora, 5 textes et 10 titres.
-- Lesen Teil 2 : Alex und Cora, 1 article et 5 questions.
-- Sprachbausteine Teil 1 et 2 : Alex und Cora, 10 lacunes par partie.
-- Schreiben et Sprechen : deux modules déjà préparés pour M01.
+| Bibliothèque | Contenu |
+| --- | --- |
+| telc-b1-import-drafts.json | 22 variantes nommées de Lesen Teil 3, 220 situations provenant des sources transmises |
+| telc-b1-other-teils-drafts.json | 4 parties isolées Alex und Cora |
+| telc-b1-lesen-teil1-2-drafts.json | 10 séries de Lesen Teil 1 et 2, 100 tâches |
+| telc-b1-sprachbausteine-drafts.json | 10 séries de Sprachbausteine, 200 lacunes |
+| telc-b1-hoeren-drafts.json | 10 séries Hören, 200 questions et scripts, audios en attente |
+| telc-b1-schreiben-sprechen-drafts.json | 10 Schreiben et 10 Sprechen, trois parties par oral |
 
-Les 23 révisions du fichier `telc-b1-import-drafts.json` comprennent les 21 variantes Lesen Teil 3 et les deux modules productifs. Les exports individuels et le module M01 sont conservés dans exports/, hors de la bibliothèque d’administration pour éviter les doublons d’affichage. Les quatre autres parties sont dans `telc-b1-other-teils-drafts.json`. Ce sont des parties isolées, sans numéro de catalogue attribué. Elles ne constituent pas 21 Modelltests complets.
+Les nouvelles séries s’appuient sur les textes originaux du projet, adaptés aux exercices telc. Les modèles M01 à M10 partagent leur numéro de catalogue. Les 22 variantes nommées de Lesen Teil 3 restent séparées. Leur association aux numéros de modèles demande une décision éditoriale. Elles ne constituent pas 22 examens complets. Les exports individuels sous exports/ servent de références et ne sont pas chargés par la bibliothèque d’administration.
 
-Les variantes de nom Thomas / Anna et Jennifer, Nadja / Claudia et Moritz/Jan, Annika 1 et Andreas 1/Annika 2, Petra et Alicia, et Karla et Andreas 2 partagent des contenus proches. Comparer les versions et leurs détails avant fusion ou import. Andreas 2 diffère notamment de Karla sur les horaires du restaurant du lundi et reste une variante distincte. Une répétition de titre ne suffit jamais à prouver un doublon.
+Les noms des sources sont conservés. Andreas 2 diffère de Karla notamment sur l’ouverture du restaurant le lundi. Comparer les contenus et les horaires avant de fusionner des variantes proches. Les réponses X des sources sans information explicite restent à valider. Pour Lesen Teil 2 Alex und Cora, la source présente deux conseils défendables. Les nouvelles lacunes et leurs distracteurs doivent aussi recevoir une validation pédagogique avant publication. Les traductions et justifications sont fournies en FR, EN et AR.
 
-## Contrôle avant publication
-
-Importer uniquement après comparaison avec le catalogue existant. L’éditeur vérifie les identifiants de modèle, mais cette vérification ne détecte pas un même contenu sous un autre identifiant. Les textes, les réponses et les traductions restent des brouillons pédagogiques. Vérifier les détails discriminants, en particulier les réponses X lorsque les horaires ou qualifications ne sont pas précisés. Lesen Teil 2, question 2, présente deux conseils défendables dans la source. Une décision éditoriale est nécessaire avant publication. Les durées des parties isolées sont des valeurs de travail à vérifier lors de leur association à un vrai catalogue.
+Hören est préparé avec scripts et consignes d’écoute. Les pistes doivent être générées et validées dans DE Voice Studio avant publication. Aucun fichier audio n’est stocké dans Supabase. Les évaluations Schreiben et Sprechen sont des estimations pédagogiques.
 
 ## Vérification locale
 
-```sh
-PYTHONDONTWRITEBYTECODE=1 python3 content-production/telc-b1-legacy-drafts/test_drafts.py
-PYTHONDONTWRITEBYTECODE=1 python3 content-production/telc-b1-legacy-drafts/export_import_drafts.py --check
-PYTHONDONTWRITEBYTECODE=1 python3 content-production/telc-b1-legacy-drafts/export_other_teils.py --check
-node --experimental-strip-types content-production/telc-b1-legacy-drafts/test_import_drafts.mjs
-node --experimental-strip-types content-production/telc-b1-legacy-drafts/test_other_teils.mjs
-```
+Depuis la racine du dépôt
 
-Pour régénérer les exports après modification des sources, exécuter `prepare.py`, puis `export_import_drafts.py` et `export_other_teils.py`. Les imports de l’éditeur créent des brouillons et demandent une action explicite. Ne pas publier une simulation incomplète ou un module Hören sans audio validé.
+\`\`\`sh
+export PYTHONDONTWRITEBYTECODE=1
+for f in prepare_hoeren.py prepare_productive.py prepare_reading.py prepare_language.py export_import_drafts.py export_other_teils.py; do
+  python3 "content-production/telc-b1-legacy-drafts/$f" --check
+done
+python3 content-production/telc-b1-legacy-drafts/test_drafts.py
+for f in test_telc_b1_completion.mjs test_import_drafts.mjs test_other_teils.mjs; do
+  node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types "content-production/telc-b1-legacy-drafts/$f"
+done
+\`\`\`
 
-## Préparation de l’intégration V8
+Pour régénérer les exports, exécuter les scripts prepare_hoeren.py, prepare_productive.py, prepare_reading.py, prepare_language.py, export_import_drafts.py et export_other_teils.py sans --check. Les imports de l’éditeur créent uniquement des brouillons. Vérifier les collisions dans le catalogue avant tout import.
 
-La branche `codex/hoeren-schreiben-sprechen-v8` porte les parcours et le simulateur, la branche `codex/exam-v8-audio-prep` porte les références et la production Hören, et la branche `codex/telc-b1-content` porte ces brouillons. Lors d’une future intégration autorisée, vérifier les conflits et conserver la configuration Campus et Arena déjà en place. Contrôler les droits d’administration, l’intégrité des identifiants et le statut des audios avant publication. Les fichiers SQL, les paramètres de production et les données des étudiants restent inchangés ici.
+## Coordination
+
+Le parcours V8 est développé sur codex/hoeren-schreiben-sprechen-v8 et le producteur Hören sur codex/exam-v8-audio-prep. Le regroupement est préparé sur codex/exam-v8-integration-prep. Les migrations et les fichiers partagés nécessitent une coordination séparée. Aucun changement de base ni déploiement n’est effectué ici.

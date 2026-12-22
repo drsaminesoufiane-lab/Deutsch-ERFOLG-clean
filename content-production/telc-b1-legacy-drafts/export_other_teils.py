@@ -91,6 +91,11 @@ Der Experte betont klare Regeln. Auch zur Fütterung empfiehlt er Fachleute; die
 Der Text nennt den Hund als Teil der Familie; wer den Kuchen backt, bleibt offen.|Le texte présente le chien comme un membre de la famille, sans dire qui prépare le gâteau.|The text calls the dog a family member; it does not say who bakes the cake.|يذكر النص الكلب فردًا من الأسرة دون تحديد من يخبز الكعكة.
 Die Pflege der Tiere gibt den Senioren eine sinnvolle Aufgabe.|Les animaux donnent aux résidents une tâche utile.|Caring for pets gives residents a useful task.|تمنح رعاية الحيوانات كبار السن مهمة مفيدة.
 Fachleute beschreiben Haustiere als Ausgleich bei Stress.|Les spécialistes expliquent que les animaux peuvent aider à se détendre.|Experts describe pets as a way to recover from stress.|يصف المختصون الحيوانات بأنها تساعد على تخفيف الضغط.""")
+ qs[1]=['Welche Eigenschaft sollen die Regeln bei der Hundeerziehung haben?', 'Quelle qualité les règles doivent-elles avoir pour éduquer un chien ?', 'What should the rules for training a dog be like?', 'ما الصفة التي ينبغي أن تتسم بها قواعد تربية الكلب؟']
+ opts[1]=rows("""Sie sollen klar und verständlich sein.|Elles doivent être claires et compréhensibles.|They should be clear and understandable.|ينبغي أن تكون واضحة ومفهومة.
+Sie sollen sich täglich ändern.|Elles doivent changer chaque jour.|They should change daily.|ينبغي أن تتغير يوميًا.
+Sie sollen nur schriftlich gelten.|Elles doivent s’appliquer uniquement par écrit.|They should only apply in writing.|ينبغي تطبيقها كتابيًا فقط.""")
+ rr[1]=['Der Experte sagt ausdrücklich, dass klare, verständliche Regeln wichtig sind.', 'L’expert précise que des règles claires et compréhensibles sont importantes.', 'The expert explicitly says clear, understandable rules matter.', 'يقول الخبير صراحة إن القواعد الواضحة والمفهومة مهمة.']
  answers=[2,0,2,0,2]
  evidence=[article.split('\n\n')[i] for i in [2,3,4,5,6]]
  # Use full aligned translations for the article.

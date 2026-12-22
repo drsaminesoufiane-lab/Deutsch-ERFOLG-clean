@@ -66,12 +66,10 @@ def main():
     args = parser.parse_args()
     expected = {}
     for source_path in sorted((ROOT / "lesen-teil-3").glob("*.json")):
-        if source_path.name == "andreas 2.json":
-            continue  # Same Karla source, reordered advertisements.
         doc = export(json.loads(source_path.read_text()))
         expected[doc["package_id"] + ".json"] = json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
     revisions = [json.loads(value)["revisions"][0] for _, value in sorted(expected.items())]
-    revisions.extend(json.loads(OPEN.read_text())["revisions"])
+    # M01 is listed in the consolidated Schreiben/Sprechen draft package.
     models = [revision["model"] for revision in revisions]
     if len(set(models)) != len(models):
         raise ValueError("Duplicate model identifiers in batch")

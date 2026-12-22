@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url'
 import {parseExamImportPackage} from '../../lib/exams/import-package.ts'
 const root=fileURLToPath(new URL('./exports/lesen-teil-3/',import.meta.url))
 const files=readdirSync(root).filter(f=>f.endsWith('.json')).sort()
-assert.equal(files.length,21)
+assert.equal(files.length,22)
 const models=new Set(), fingerprints=new Set()
 for(const file of files){
  const [revision]=parseExamImportPackage(JSON.parse(readFileSync(root+'/'+file,'utf8')))
@@ -23,14 +23,14 @@ for(const file of files){
   for(const lang of ['fr','en','ar'])assert.ok(q.translations[lang].prompt&&q.translations[lang].why)
  }
 }
-console.log('21 packages / 210 questions: application parser, uniqueness, evidence and translations OK')
+console.log('22 packages / 220 questions: application parser, uniqueness, evidence and translations OK')
 
 const batch=JSON.parse(readFileSync(new URL('../de-original-skills-multi/telc-b1-import-drafts.json',import.meta.url),'utf8'))
 const imported=parseExamImportPackage(batch)
-assert.equal(imported.length,23)
-assert.equal(new Set(imported.map(r=>r.model )).size,23)
+assert.equal(imported.length,22)
+assert.equal(new Set(imported.map(r=>r.model )).size,22)
 assert.ok(imported.every(r=>r.level==='b1'&&r.providers.length===1&&r.providers[0]==='telc'&&!r.free_access))
-assert.equal(imported.filter(r=>r.content.skill==='lesen').length,21)
-assert.equal(imported.filter(r=>r.content.skill==='schreiben').length,1)
-assert.equal(imported.filter(r=>r.content.skill==='sprechen').length,1)
-console.log('Batch: 21 reading drafts and 2 productive modules validated for import')
+assert.equal(imported.filter(r=>r.content.skill==='lesen').length,22)
+assert.equal(imported.filter(r=>r.content.skill==='schreiben').length,0)
+assert.equal(imported.filter(r=>r.content.skill==='sprechen').length,0)
+console.log('Batch: 22 reading drafts validated for import')
