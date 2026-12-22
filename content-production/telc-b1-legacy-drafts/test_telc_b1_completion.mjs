@@ -39,7 +39,7 @@ for(const rev of h){
  assert.deepEqual(rev.content.parts.map(p=>p.audio_exam.listen_count),[1,2,2])
  assert.deepEqual(rev.content.parts.map(p=>p.audio_exam.preparation_seconds),[30,60,30])
 }
-for(const rev of r)assert.deepEqual(rev.content.parts.map(p=>p.questions.length),[5,5])
+for(const rev of r)assert.deepEqual(rev.content.parts.map(p=>p.questions.length),[5,5,10])
 for(const rev of s){
  assert.deepEqual(rev.content.parts.map(p=>p.questions.length),[10,10])
  assert.ok(rev.content.parts[0].questions.every(q=>q.options.length===3))

@@ -6,14 +6,14 @@ Travail local, sans import Supabase ni publication. Les fichiers de la biblioth�
 
 | Bibliothèque | Contenu |
 | --- | --- |
-| telc-b1-import-drafts.json | 22 variantes nommées de Lesen Teil 3, 220 situations provenant des sources transmises |
+| telc-b1-import-drafts.json | 22 variantes nommées de Lesen Teil 3, 220 situations provenant des sources transmises, dont 10 associées aux séries complètes et 12 isolées |
 | telc-b1-other-teils-drafts.json | 4 parties isolées Alex und Cora |
-| telc-b1-lesen-teil1-2-drafts.json | 10 séries de Lesen Teil 1 et 2, 100 tâches |
+| telc-b1-lesen-teil1-2-drafts.json | 10 séries de Lesen Teil 1 à 3, 200 tâches |
 | telc-b1-sprachbausteine-drafts.json | 10 séries de Sprachbausteine, 200 lacunes |
 | telc-b1-hoeren-drafts.json | 10 séries Hören, 200 questions et scripts, audios en attente |
 | telc-b1-schreiben-sprechen-drafts.json | 9 nouveaux Schreiben et 9 nouveaux Sprechen, plus M01 déjà présent dans le paquet de référence ; trois parties par oral |
 
-Les nouvelles séries s’appuient sur les textes originaux du projet, adaptés aux exercices telc. Les modèles M01 à M10 partagent leur numéro de catalogue. Les 22 variantes nommées de Lesen Teil 3 restent séparées. Leur association aux numéros de modèles demande une décision éditoriale. Elles ne constituent pas 22 examens complets. Les exports individuels sous exports/ servent de références et ne sont pas chargés par la bibliothèque d’administration.
+Les nouvelles séries s’appuient sur les textes originaux du projet, adaptés aux exercices telc. Les modèles M01 à M10 partagent leur numéro de catalogue. Les 22 variantes nommées de Lesen Teil 3 restent archivées comme sources. Dix sont associées aux séries M01–M10 selon la proposition explicite de reading_groups.py ; cette association éditoriale reste à valider. Les 12 autres restent des parties isolées. Les fichiers individuels ne sont pas chargés par la bibliothèque. Les exports individuels sous exports/ servent de références et ne sont pas chargés par la bibliothèque d’administration.
 
 Les noms des sources sont conservés. Andreas 2 diffère de Karla notamment sur l’ouverture du restaurant le lundi. Comparer les contenus et les horaires avant de fusionner des variantes proches. Les réponses X des sources sans information explicite restent à valider. Pour Lesen Teil 2 Alex und Cora, la source présente deux conseils défendables. Les nouvelles lacunes et leurs distracteurs doivent aussi recevoir une validation pédagogique avant publication. Les traductions et justifications sont fournies en FR, EN et AR.
 

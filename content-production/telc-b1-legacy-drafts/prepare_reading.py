@@ -3,6 +3,8 @@
 import argparse, copy, json, random, re
 from pathlib import Path
 from reading_extra import EXTRA
+from reading_groups import GROUPS
+from export_import_drafts import export
 ROOT=Path(__file__).resolve().parent
 SRC=ROOT.parent/'de-original-lesen-b1'
 OUT=ROOT.parent/'de-original-skills-b1'/'telc-b1-lesen-teil1-2-drafts.json'
@@ -126,12 +128,16 @@ def generate():
  rev=[]
  for n in range(1,11):
   c=load(n)
-  rev.append({'model':f'telc-b1-m{n:02}-lesen-teil1-2','providers':['telc'],'level':'b1','free_access':False,
-   'content':{'title':f'telc B1 · Lesen Teil 1/2 · Modelltest {n:02}','minutes':30,'pass':60,'skill':'lesen',
+  name=GROUPS[n-1]
+  named=json.loads((ROOT/'lesen-teil-3'/(name+'.json')).read_text())
+  third=export(named)['revisions'][0]['content']['parts'][0]
+  third['source_reference']='telc-b1-lesen-teil3-'+name.replace(' ','-')
+  rev.append({'model':f'telc-b1-m{n:02}-lesen','providers':['telc'],'level':'b1','free_access':False,
+   'content':{'title':f'telc B1 · Lesen · Modelltest {n:02} · {named["title"]}','minutes':30,'pass':60,'skill':'lesen',
     'catalog_number':n,'exam_group_id':f'telc-b1-modelltest-{n:02}',
-    'parts':[notices(n,c['parts'][2]),article(n,c['parts'][4])]}})
+    'parts':[notices(n,c['parts'][2]),article(n,c['parts'][4]),third]}})
  return {'status':'draft-editorial-review','original':True,
-  'editorial_note':'Projektinterne Originaltexte für telc adaptiert; Teil 3 liegt separat in den benannten Vorlagen vor.',
+  'editorial_note':'Projektinterne Originaltexte für telc adaptiert; Die Zuordnung von Teil 3 ist ein redaktioneller Vorschlag.',
   'revisions':rev}
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--check',action='store_true');args=p.parse_args()

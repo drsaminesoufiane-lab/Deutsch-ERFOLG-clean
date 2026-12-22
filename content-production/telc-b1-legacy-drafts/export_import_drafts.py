@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import unicodedata
 import re
+from reading_groups import GROUPS
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / "exports" / "lesen-teil-3"
@@ -65,11 +66,14 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     expected = {}
+    grouped = set(GROUPS)
+    if len(grouped) != 10: raise ValueError("Duplicate group sources")
     for source_path in sorted((ROOT / "lesen-teil-3").glob("*.json")):
         doc = export(json.loads(source_path.read_text()))
         expected[doc["package_id"] + ".json"] = json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
-    revisions = [json.loads(value)["revisions"][0] for _, value in sorted(expected.items())]
-    # M01 is listed in the consolidated Schreiben/Sprechen draft package.
+    revisions = [export(json.loads(p.read_text()))["revisions"][0]
+                 for p in sorted((ROOT / "lesen-teil-3").glob("*.json")) if p.stem not in grouped]
+    if len(revisions) != len(expected) - len(grouped): raise ValueError("Missing named source")
     models = [revision["model"] for revision in revisions]
     if len(set(models)) != len(models):
         raise ValueError("Duplicate model identifiers in batch")
