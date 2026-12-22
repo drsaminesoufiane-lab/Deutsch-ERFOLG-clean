@@ -76,7 +76,7 @@ def notices(n,part):
          'why':f'{headings[i][z+1]} — {trans[l][i]}'}
       for z,(l,label) in enumerate(zip(LANGS,('Titre du texte','Heading for text','عنوان النص')))}
   qs.append({'id':f'telc-b1-m{n:02}-lesen1-{j+1:02}','prompt':f'Welche Überschrift passt zu Text {j+1}?',
-    'options':opts,'answer':order.index(i),'why':f'„{headings[i][0]}“ fasst das Angebot zusammen. {evidence}',
+    'options':opts,'weight':1,'answer':order.index(i),'why':f'„{headings[i][0]}“ fasst das Angebot zusammen. {evidence}',
     'evidence':evidence,'translations':tr,'response_type':'choice'})
  return {'title':'Lesen · Teil 1','instruction':instr[0],
    'texts':[{'title':f'Text {j+1}','body':texts[i]} for j,i in enumerate(selected)],
@@ -89,6 +89,7 @@ def article(n,part):
  qs=[]
  for j,q in enumerate(part['questions']):
   q=copy.deepcopy(q);q['id']=f'telc-b1-m{n:02}-lesen2-{j+1:02}'
+  q['weight']=1
   qs.append(q)
  # The supplementary question uses the same evidence as a directly related rule.
  evidence=[None,None,'Eine Verlängerung ist einmal möglich, wenn keine andere Person das Buch vorgemerkt hat.',
@@ -110,6 +111,7 @@ def article(n,part):
  # Shuffle correct option positions deterministically, retaining translation alignment.
  for j,q in enumerate(qs):
   q['id']=f'telc-b1-m{n:02}-lesen2-{j+1:02}'
+  q['weight']=1
   order=list(range(3));random.Random(n*10+j).shuffle(order)
   q['answer']=order.index(q['answer']);q['options']=[q['options'][k] for k in order]
   for l in LANGS:q['translations'][l]['options']=[q['translations'][l]['options'][k] for k in order]

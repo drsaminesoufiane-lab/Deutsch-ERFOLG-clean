@@ -86,6 +86,8 @@ def make_part(n, part, original, original_number, questions):
     instr = INSTRUCTIONS[part-1]
     script = copy.deepcopy(original['audio_script'])
     transcript = original['audio_transcript']
+    for q in questions:
+        q['weight'] = 0.5 if part == 2 else 1
     return {'title': f'Teil {part} · Hören', 'instruction': instr[0],
             'translations': {lang: {'title': f'{LABELS[lang][2]} · {part}', 'instruction': instr[j]}
                              for j, lang in enumerate(LANGS, 1)},

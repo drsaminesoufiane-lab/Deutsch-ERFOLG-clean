@@ -17,7 +17,7 @@ def build(skill,teil, texts, options, prompts, answers, reasons, evidence, note,
  questions=[]
  for i,(prompt,answer,why,ev) in enumerate(zip(prompts,answers,reasons,evidence)):
   questions.append({'id':f'{key}-{i+1:02}', 'prompt':prompt[0], 'options':[o[0] for o in options],
-    'answer':answer,'why':why[0],'evidence':ev,'translations':trans(prompt[1:],options,why[1:]),'response_type':'choice'})
+    'answer':answer,'why':why[0],'evidence':ev,'weight':1,'translations':trans(prompt[1:],options,why[1:]),'response_type':'choice'})
  part={'title':f'{skill.capitalize()} · Teil {teil}', 'instruction':instruction,
        'texts':[{'title':f'Text {i+1}' if len(texts)>1 else 'Alex und Cora','body':t} for i,t in enumerate(texts)],
        'translations':{l:{'instruction':ti[j],'texts':[t[j] for t in text_trans]} for j,l in enumerate(LANGS)},
@@ -87,15 +87,21 @@ sie auf die älteren Menschen aufpassen.|les animaux surveillent les résidents.
 man mit seinem Hund täglich spazieren gehen sollte.|il faut promener son chien chaque jour.|one should walk one’s dog daily.|ينبغي تمشية الكلب يوميًا.
 man sich durch sein Haustier erholen kann.|on peut se détendre grâce à son animal.|one can relax through one’s pet.|يمكن الاسترخاء بفضل الحيوان الأليف.""")]
  rr=rows("""In ihrer Freizeit ist sie immer mit ihrem Hund zusammen.|Elle dit être toujours avec son chien quand elle est libre.|She says she is always with her dog when free.|تقول إنها تكون دائمًا مع كلبها في وقت الفراغ.
-Der Experte betont klare Regeln. Auch zur Fütterung empfiehlt er Fachleute; diese Antwort ist deshalb mehrdeutig.|L’expert insiste sur les règles. Il recommande aussi des spécialistes pour l’alimentation, ce qui rend la question ambiguë.|The expert stresses clear rules. He also recommends specialists on feeding, making this item ambiguous.|يشدد الخبير على القواعد ويوصي أيضًا بمختصين للتغذية، لذا فالسؤال ملتبس.
+Der Experte nennt klare Regeln als wichtig für die Erziehung. Die beiden anderen Vorschläge widersprechen dem Text.|L’expert juge les règles claires importantes pour l’éducation. Les deux autres propositions contredisent le texte.|The expert stresses clear training rules. Both other suggestions contradict the text.|يشدد الخبير على القواعد الواضحة للتربية. يناقض الاقتراحان الآخران النص.
 Der Text nennt den Hund als Teil der Familie; wer den Kuchen backt, bleibt offen.|Le texte présente le chien comme un membre de la famille, sans dire qui prépare le gâteau.|The text calls the dog a family member; it does not say who bakes the cake.|يذكر النص الكلب فردًا من الأسرة دون تحديد من يخبز الكعكة.
 Die Pflege der Tiere gibt den Senioren eine sinnvolle Aufgabe.|Les animaux donnent aux résidents une tâche utile.|Caring for pets gives residents a useful task.|تمنح رعاية الحيوانات كبار السن مهمة مفيدة.
 Fachleute beschreiben Haustiere als Ausgleich bei Stress.|Les spécialistes expliquent que les animaux peuvent aider à se détendre.|Experts describe pets as a way to recover from stress.|يصف المختصون الحيوانات بأنها تساعد على تخفيف الضغط.""")
- qs[1]=['Welche Eigenschaft sollen die Regeln bei der Hundeerziehung haben?', 'Quelle qualité les règles doivent-elles avoir pour éduquer un chien ?', 'What should the rules for training a dog be like?', 'ما الصفة التي ينبغي أن تتسم بها قواعد تربية الكلب؟']
- opts[1]=rows("""Sie sollen klar und verständlich sein.|Elles doivent être claires et compréhensibles.|They should be clear and understandable.|ينبغي أن تكون واضحة ومفهومة.
-Sie sollen sich täglich ändern.|Elles doivent changer chaque jour.|They should change daily.|ينبغي أن تتغير يوميًا.
-Sie sollen nur schriftlich gelten.|Elles doivent s’appliquer uniquement par écrit.|They should only apply in writing.|ينبغي تطبيقها كتابيًا فقط.""")
+ qs[1]=['Was empfiehlt der Hundeexperte für die Erziehung?', 'Que recommande le spécialiste pour l’éducation du chien ?', 'What does the dog expert recommend for training?', 'ما الذي يوصي به خبير الكلاب لتربيتها؟']
+ opts[1]=rows("""Man soll klare Regeln aufstellen.|Il faut établir des règles claires.|Set clear rules.|ينبغي وضع قواعد واضحة.
+Man soll auf klare Regeln verzichten.|Il faut renoncer aux règles claires.|Do without clear rules.|ينبغي الاستغناء عن القواعد الواضحة.
+Man soll dem Hund kaum Bewegung geben.|Il faut laisser le chien très peu bouger.|Give the dog very little exercise.|ينبغي تقليل حركة الكلب كثيرًا.""")
  rr[1]=['Der Experte sagt ausdrücklich, dass klare, verständliche Regeln wichtig sind.', 'L’expert précise que des règles claires et compréhensibles sont importantes.', 'The expert explicitly says clear, understandable rules matter.', 'يقول الخبير صراحة إن القواعد الواضحة والمفهومة مهمة.']
+ # Clarify the adapted items where an original distractor could also be inferred.
+ opts[2][0]=['sieht ihren Hund nicht als Familienmitglied.','ne considère pas son chien comme un membre de la famille.','does not see her dog as a family member.','لا تعتبر كلبها فردًا من الأسرة.']
+ qs[3]=['Was sagt die Pflegerin über die Tiere im Seniorenheim?', 'Que dit la soignante des animaux en maison de retraite ?', 'What does the care worker say about pets in the care home?', 'ماذا تقول الممرضة عن الحيوانات في دار المسنين؟']
+ opts[3]=rows("""Die Pflege der Tiere tut den Senioren gut.|S’occuper des animaux fait du bien aux résidents.|Caring for pets benefits the residents.|تفيد رعاية الحيوانات كبار السن.
+Die Tiere übernehmen die Pflege der Senioren.|Les animaux s’occupent des résidents.|The animals care for the residents.|تعتني الحيوانات بكبار السن.
+Die Tiere dürfen nur einmal im Monat hinaus.|Les animaux ne peuvent sortir qu’une fois par mois.|Pets may only go outside once a month.|لا تخرج الحيوانات إلا مرة في الشهر.""")
  answers=[2,0,2,0,2]
  evidence=[article.split('\n\n')[i] for i in [2,3,4,5,6]]
  # Use full aligned translations for the article.

@@ -91,6 +91,7 @@
                 "answer": 1,
                 "why": "Es geht um E-Bikes für Mitarbeiter statt um Firmenwagen.",
                 "evidence": "Sie haben Mitarbeiter, die gern mit dem Fahrrad zur Arbeit kommen? Warum dann nicht mehr E-Bikes leasen statt nur teure Firmenwagen? Gerade in Städten kommt man mit einem E-Bike schneller und bequemer ans Ziel als mit dem Auto. Und Parkplatzprobleme gibt es auch nicht. Sie fördern zudem die Gesundheit Ihrer Mitarbeiter und schonen die Umwelt, und dabei können Sie noch Steuern sparen. Bei der BikeLeasing GmbH bekommen Sie Angebote, die zu Ihnen passen. Melden Sie sich bei uns an, und wir kümmern uns um den Rest.",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Quel titre correspond au texte 1 ?",
@@ -161,6 +162,7 @@
                 "answer": 5,
                 "why": "Im Mittelpunkt stehen die unveränderten Bahnticketpreise.",
                 "evidence": "Die Bahn erhöht dieses Jahr die Ticketpreise nicht. Dies soll die Bahn attraktiver machen, sodass mehr Menschen die Züge nutzen. Ob dies wirklich erfolgreich ist, bestreiten manche Experten. Sie argumentieren, dass das Auto in Deutschland zu beliebt ist. Günstiger werden außerdem die Tickets im öffentlichen Nahverkehr, weil dann nicht mehr so viele Berufstätige mit dem Auto zur Arbeit fahren. Ob diese Maßnahmen wirklich erfolgreich sind, wird sich zeigen. Experten sind sich einig: Ein Schritt in die richtige Richtung!",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Quel titre correspond au texte 2 ?",
@@ -231,6 +233,7 @@
                 "answer": 0,
                 "why": "80 Prozent bewerten die Schule positiv, obwohl es Kritik gibt.",
                 "evidence": "Vergangenen Monat wurden etwa tausend Eltern von der Stiftung Schulqualität befragt, ob sie mit der Schule ihrer Kinder zufrieden sind. Dabei sagten 80 Prozent, dass die Schule gut oder sogar sehr gut sei. Und das, obwohl nur 40 Prozent der Eltern denken, dass die Kinder in der Schule auf den Beruf vorbereitet werden. Die Schülerinnen und Schüler sollten mehr über Ökonomie lernen. Außerdem sagten über 60 Prozent, dass das Thema Umweltschutz im Unterricht eine größere Rolle spielen sollte.",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Quel titre correspond au texte 3 ?",
@@ -301,6 +304,7 @@
                 "answer": 9,
                 "why": "Berlin reagiert auf Lehrermangel mit einer geplanten Kampagne.",
                 "evidence": "Berlin. In der Hauptstadt herrscht weiterhin Lehrermangel: Tausende Lehrkräfte fehlen. Mittlerweile unterrichten sogar schon Studierende die Schülerinnen und Schüler der Hauptstadt, weil sich nicht genügend ausgebildete Lehrkräfte finden. Die Unterrichtsqualität leidet stark. Daher plant der Berliner Senat eine Werbekampagne, um den Lehrerberuf attraktiver zu gestalten. Dabei sollen auch Menschen in anderen Berufen angesprochen werden. Zudem denkt man über eine Erhöhung der Gehälter für Lehrerinnen und Lehrer nach.",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Quel titre correspond au texte 4 ?",
@@ -371,6 +375,7 @@
                 "answer": 7,
                 "why": "Der Verband lädt zum Engagement für Natur und Tiere ein.",
                 "evidence": "Der NaturVerband ist der größte Umweltverband in Deutschland. Er engagiert sich für Umwelt- und Tierschutz. Sie wollen sich auch aktiv gegen Umweltverschmutzung einsetzen? Sie wollen sich für mehr Naturschutz engagieren? Dann sind Sie bei uns richtig. Wir haben regelmäßige Treffen und führen Informationsveranstaltungen zu verschiedenen aktuellen Themen durch. Außerdem gibt es eine monatliche Mitgliederzeitschrift. Melden Sie sich einfach bei uns.",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Quel titre correspond au texte 5 ?",
@@ -482,6 +487,7 @@
                 "answer": 2,
                 "why": "In ihrer Freizeit ist sie immer mit ihrem Hund zusammen.",
                 "evidence": "Für den Hund ist manchen Menschen nichts zu teuer. Eine Hundebesitzerin, die überdurchschnittlich viel Geld für ihren Liebling ausgibt, ist Bettina Schröther: „Morgens vor der Arbeit bringe ich meinen Hund in eine sehr gute Tagesbetreuung, in der es auch eine Hundeschule gibt. Aber wenn ich frei habe, sind wir immer zusammen, auch im Urlaub. Ich war mit ihm sogar schon in einem Wellnesshotel für Hunde.“",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Bettina Schröther…",
@@ -515,40 +521,41 @@
               },
               {
                 "id": "telc-b1-alex-und-cora-lesen-2-02",
-                "prompt": "Welche Eigenschaft sollen die Regeln bei der Hundeerziehung haben?",
+                "prompt": "Was empfiehlt der Hundeexperte für die Erziehung?",
                 "options": [
-                  "Sie sollen klar und verständlich sein.",
-                  "Sie sollen sich täglich ändern.",
-                  "Sie sollen nur schriftlich gelten."
+                  "Man soll klare Regeln aufstellen.",
+                  "Man soll auf klare Regeln verzichten.",
+                  "Man soll dem Hund kaum Bewegung geben."
                 ],
                 "answer": 0,
                 "why": "Der Experte sagt ausdrücklich, dass klare, verständliche Regeln wichtig sind.",
                 "evidence": "Der Hundeexperte Marius Klotz kennt solche Fälle, sieht das aber kritisch: „Viele Besitzer meinen es gut und tun zu viel für ihre Hunde. Hier sollte man aufpassen. Für einen Hund ist es sehr wichtig, eine gute Erziehung zu bekommen. Wichtig sind klare Regeln, die er verstehen kann. Außerdem braucht er viel Bewegung und unbedingt passendes Futter. Frisches Futter ist nicht unbedingt das Beste, da sollte man sich gut informieren, am besten Fachleute fragen.“",
+                "weight": 1,
                 "translations": {
                   "fr": {
-                    "prompt": "Quelle qualité les règles doivent-elles avoir pour éduquer un chien ?",
+                    "prompt": "Que recommande le spécialiste pour l’éducation du chien ?",
                     "options": [
-                      "Elles doivent être claires et compréhensibles.",
-                      "Elles doivent changer chaque jour.",
-                      "Elles doivent s’appliquer uniquement par écrit."
+                      "Il faut établir des règles claires.",
+                      "Il faut renoncer aux règles claires.",
+                      "Il faut laisser le chien très peu bouger."
                     ],
                     "why": "L’expert précise que des règles claires et compréhensibles sont importantes."
                   },
                   "en": {
-                    "prompt": "What should the rules for training a dog be like?",
+                    "prompt": "What does the dog expert recommend for training?",
                     "options": [
-                      "They should be clear and understandable.",
-                      "They should change daily.",
-                      "They should only apply in writing."
+                      "Set clear rules.",
+                      "Do without clear rules.",
+                      "Give the dog very little exercise."
                     ],
                     "why": "The expert explicitly says clear, understandable rules matter."
                   },
                   "ar": {
-                    "prompt": "ما الصفة التي ينبغي أن تتسم بها قواعد تربية الكلب؟",
+                    "prompt": "ما الذي يوصي به خبير الكلاب لتربيتها؟",
                     "options": [
-                      "ينبغي أن تكون واضحة ومفهومة.",
-                      "ينبغي أن تتغير يوميًا.",
-                      "ينبغي تطبيقها كتابيًا فقط."
+                      "ينبغي وضع قواعد واضحة.",
+                      "ينبغي الاستغناء عن القواعد الواضحة.",
+                      "ينبغي تقليل حركة الكلب كثيرًا."
                     ],
                     "why": "يقول الخبير صراحة إن القواعد الواضحة والمفهومة مهمة."
                   }
@@ -559,18 +566,19 @@
                 "id": "telc-b1-alex-und-cora-lesen-2-03",
                 "prompt": "Die Hundebesitzerin Ellie Herfried …",
                 "options": [
-                  "backt ihrem Hund zum Geburtstag einen Kuchen.",
+                  "sieht ihren Hund nicht als Familienmitglied.",
                   "feiert ihren Geburtstag immer mit ihrem Hund.",
                   "sieht ihren Hund als festes Familienmitglied."
                 ],
                 "answer": 2,
                 "why": "Der Text nennt den Hund als Teil der Familie; wer den Kuchen backt, bleibt offen.",
                 "evidence": "Viele Menschen sehen ihre Katzen und Hunde als Teil der Familie. So auch Ellie Herfried, Hundebesitzerin aus Erfurt: „Unsere Familie feiert jedes Jahr mit unserem kleinen Schatz Geburtstag. Er bekommt einen Geburtstagshundekuchen, natürlich mit Kerzen, und auch ein Geschenk. Dieses Jahr haben wir außerdem seine Hundefreunde eingeladen.“",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "La propriétaire Ellie Herfried…",
                     "options": [
-                      "prépare elle-même un gâteau d’anniversaire.",
+                      "ne considère pas son chien comme un membre de la famille.",
                       "fête toujours son propre anniversaire avec son chien.",
                       "considère son chien comme un membre de la famille."
                     ],
@@ -579,7 +587,7 @@
                   "en": {
                     "prompt": "Dog owner Ellie Herfried…",
                     "options": [
-                      "bakes her dog a birthday cake.",
+                      "does not see her dog as a family member.",
                       "always celebrates her own birthday with her dog.",
                       "sees her dog as a family member."
                     ],
@@ -588,7 +596,7 @@
                   "ar": {
                     "prompt": "صاحبة الكلب إيلي هيرفريد…",
                     "options": [
-                      "تخبز لكلبها كعكة عيد ميلاده.",
+                      "لا تعتبر كلبها فردًا من الأسرة.",
                       "تحتفل دائمًا بعيد ميلادها مع كلبها.",
                       "تعتبر كلبها فردًا من الأسرة."
                     ],
@@ -599,40 +607,41 @@
               },
               {
                 "id": "telc-b1-alex-und-cora-lesen-2-04",
-                "prompt": "In Seniorenheimen gibt es Tiere, damit …",
+                "prompt": "Was sagt die Pflegerin über die Tiere im Seniorenheim?",
                 "options": [
-                  "die Senioren etwas tun, was gut für sie ist.",
-                  "die Senioren mehr spazieren gehen.",
-                  "sie auf die älteren Menschen aufpassen."
+                  "Die Pflege der Tiere tut den Senioren gut.",
+                  "Die Tiere übernehmen die Pflege der Senioren.",
+                  "Die Tiere dürfen nur einmal im Monat hinaus."
                 ],
                 "answer": 0,
                 "why": "Die Pflege der Tiere gibt den Senioren eine sinnvolle Aufgabe.",
                 "evidence": "Auch in einigen Seniorenheimen sind mittlerweile Tiere erlaubt. Sandra Bärenweger ist Altenpflegerin in Hamburg: „Bei uns im Haus haben einige Senioren einen Hund oder eine Katze. Dadurch haben sie eine Aufgabe, denn sie müssen sich ja um ihr Tier kümmern, es füttern oder mit ihm rausgehen, wenn er ein Hund ist. So haben sie jeden Tag eine sinnvolle Beschäftigung. Das tut den älteren Menschen gut; viele bleiben dadurch fit.“",
+                "weight": 1,
                 "translations": {
                   "fr": {
-                    "prompt": "Dans les foyers, il y a des animaux pour que…",
+                    "prompt": "Que dit la soignante des animaux en maison de retraite ?",
                     "options": [
-                      "les résidents aient une activité qui leur fait du bien.",
-                      "les résidents se promènent davantage.",
-                      "les animaux surveillent les résidents."
+                      "S’occuper des animaux fait du bien aux résidents.",
+                      "Les animaux s’occupent des résidents.",
+                      "Les animaux ne peuvent sortir qu’une fois par mois."
                     ],
                     "why": "Les animaux donnent aux résidents une tâche utile."
                   },
                   "en": {
-                    "prompt": "Care homes have animals so that…",
+                    "prompt": "What does the care worker say about pets in the care home?",
                     "options": [
-                      "older people do something beneficial.",
-                      "older people walk more.",
-                      "animals look after older people."
+                      "Caring for pets benefits the residents.",
+                      "The animals care for the residents.",
+                      "Pets may only go outside once a month."
                     ],
                     "why": "Caring for pets gives residents a useful task."
                   },
                   "ar": {
-                    "prompt": "توجد حيوانات في دور الرعاية لكي…",
+                    "prompt": "ماذا تقول الممرضة عن الحيوانات في دار المسنين؟",
                     "options": [
-                      "يقوم كبار السن بنشاط مفيد لهم.",
-                      "يتمشى كبار السن أكثر.",
-                      "تعتني الحيوانات بكبار السن."
+                      "تفيد رعاية الحيوانات كبار السن.",
+                      "تعتني الحيوانات بكبار السن.",
+                      "لا تخرج الحيوانات إلا مرة في الشهر."
                     ],
                     "why": "تمنح رعاية الحيوانات كبار السن مهمة مفيدة."
                   }
@@ -650,6 +659,7 @@
                 "answer": 2,
                 "why": "Fachleute beschreiben Haustiere als Ausgleich bei Stress.",
                 "evidence": "Der tägliche Spaziergang mit dem Hund oder das Spielen mit der Katze bietet vielen Haustierbesitzern Ruhe und Entspannung, eine kleine Erholung vom Alltag. Das bestätigen auch Fachleute: Haustiere können gerade bei Stress für viele Menschen ein guter Ausgleich sein. Die tägliche Beschäftigung mit seinem Haustier und die Zuneigung, die man von ihm bekommt, spielen dabei eine wichtige Rolle. Das Haustier ist dabei auch viel mehr als ein Hobby, da es ein Lebewesen ist, das schnell zum Familienmitglied wird und das Leben bereichert.",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Les spécialistes pensent que…",
@@ -740,6 +750,7 @@
                 "answer": 0,
                 "why": "Bei „ich“ im Präsens steht „arbeite“.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 1.",
@@ -782,6 +793,7 @@
                 "answer": 2,
                 "why": "Die feste Wendung lautet „in der Nähe“.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 2.",
@@ -824,6 +836,7 @@
                 "answer": 0,
                 "why": "Nach „in“ mit einer Ortsangabe steht hier der Dativ „diesem Haus“.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 3.",
@@ -866,6 +879,7 @@
                 "answer": 0,
                 "why": "„Der enge Kontakt“ steht im Singular. „Kontakten“ passt hier nicht.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 4.",
@@ -908,6 +922,7 @@
                 "answer": 2,
                 "why": "„Besonders“ bestimmt hier „gern“ und wird nicht dekliniert.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 5.",
@@ -950,6 +965,7 @@
                 "answer": 0,
                 "why": "„Ihr ganzes Leben“ bezeichnet Annas Leben.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 6.",
@@ -992,6 +1008,7 @@
                 "answer": 0,
                 "why": "„Hart arbeiten“ beschreibt die Art der Arbeit.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 7.",
@@ -1034,6 +1051,7 @@
                 "answer": 2,
                 "why": "„Weil“ nennt den Grund und stellt das Verb ans Ende.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 8.",
@@ -1076,6 +1094,7 @@
                 "answer": 0,
                 "why": "„Aber“ hebt den Gegensatz zwischen Arbeit und Leidenschaft hervor.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 9.",
@@ -1118,6 +1137,7 @@
                 "answer": 1,
                 "why": "Das Perfekt von „erleben“ mit du lautet „du hast erlebt“.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 10.",
@@ -1220,6 +1240,7 @@
                 "answer": 8,
                 "why": "„Sich informieren“ braucht hier das Reflexivpronomen „mich“ zu ich.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 1.",
@@ -1310,6 +1331,7 @@
                 "answer": 1,
                 "why": "„Freunde und Bekannte“ ist eine übliche Verbindung.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 2.",
@@ -1400,6 +1422,7 @@
                 "answer": 3,
                 "why": "„Dafür“ verweist auf die Feier des Geburtstags.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 3.",
@@ -1490,6 +1513,7 @@
                 "answer": 0,
                 "why": "Fragen richtet man „an“ eine Person.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 4.",
@@ -1580,6 +1604,7 @@
                 "answer": 14,
                 "why": "„Welche“ fragt nach der Auswahl der Gerichte.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 5.",
@@ -1670,6 +1695,7 @@
                 "answer": 5,
                 "why": "„Dass“ leitet den Nebensatz ein und das Verb steht am Ende.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 6.",
@@ -1760,6 +1786,7 @@
                 "answer": 12,
                 "why": "„Sehr“ verstärkt das Adjektiv „freundlich“.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 7.",
@@ -1850,6 +1877,7 @@
                 "answer": 7,
                 "why": "„Kann“ passt zu ich und dem Infinitiv verschicken.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 8.",
@@ -1940,6 +1968,7 @@
                 "answer": 9,
                 "why": "„Mit“ steht mit dem Dativ „genauer Wegbeschreibung“.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 9.",
@@ -2030,6 +2059,7 @@
                 "answer": 2,
                 "why": "„Bereits ausgebucht“ bedeutet, dass die Räume schon gebucht sind.",
                 "evidence": "",
+                "weight": 1,
                 "translations": {
                   "fr": {
                     "prompt": "Complétez la lacune 10.",

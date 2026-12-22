@@ -37,7 +37,7 @@ def export(source):
         questions.append({
             "id": key + "-" + number.zfill(2),
             "prompt": situation["de"], "options": ids[:-1] + ["Keine passende Anzeige"],
-            "answer": ids.index(correct), "why": explanation["de"],
+            "answer": ids.index(correct), "why": explanation["de"], "weight": 0.5,
             # X has no positive quotation. Its explanation names the missing detail.
             "evidence": by_id[correct]["text"] if correct != "X" else "",
             "translations": translations, "response_type": "choice",
