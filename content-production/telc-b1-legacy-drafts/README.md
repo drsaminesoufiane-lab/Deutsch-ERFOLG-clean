@@ -11,7 +11,7 @@ Travail local, sans import Supabase ni publication. Les fichiers de la biblioth�
 | telc-b1-lesen-teil1-2-drafts.json | 10 séries de Lesen Teil 1 et 2, 100 tâches |
 | telc-b1-sprachbausteine-drafts.json | 10 séries de Sprachbausteine, 200 lacunes |
 | telc-b1-hoeren-drafts.json | 10 séries Hören, 200 questions et scripts, audios en attente |
-| telc-b1-schreiben-sprechen-drafts.json | 10 Schreiben et 10 Sprechen, trois parties par oral |
+| telc-b1-schreiben-sprechen-drafts.json | 9 nouveaux Schreiben et 9 nouveaux Sprechen, plus M01 déjà présent dans le paquet de référence ; trois parties par oral |
 
 Les nouvelles séries s’appuient sur les textes originaux du projet, adaptés aux exercices telc. Les modèles M01 à M10 partagent leur numéro de catalogue. Les 22 variantes nommées de Lesen Teil 3 restent séparées. Leur association aux numéros de modèles demande une décision éditoriale. Elles ne constituent pas 22 examens complets. Les exports individuels sous exports/ servent de références et ne sont pas chargés par la bibliothèque d’administration.
 
@@ -23,7 +23,7 @@ Hören est préparé avec scripts et consignes d’écoute. Les pistes doivent �
 
 Depuis la racine du dépôt
 
-\`\`\`sh
+```sh
 export PYTHONDONTWRITEBYTECODE=1
 for f in prepare_hoeren.py prepare_productive.py prepare_reading.py prepare_language.py export_import_drafts.py export_other_teils.py; do
   python3 "content-production/telc-b1-legacy-drafts/$f" --check
@@ -32,7 +32,7 @@ python3 content-production/telc-b1-legacy-drafts/test_drafts.py
 for f in test_telc_b1_completion.mjs test_import_drafts.mjs test_other_teils.mjs; do
   node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types "content-production/telc-b1-legacy-drafts/$f"
 done
-\`\`\`
+```
 
 Pour régénérer les exports, exécuter les scripts prepare_hoeren.py, prepare_productive.py, prepare_reading.py, prepare_language.py, export_import_drafts.py et export_other_teils.py sans --check. Les imports de l’éditeur créent uniquement des brouillons. Vérifier les collisions dans le catalogue avant tout import.
 

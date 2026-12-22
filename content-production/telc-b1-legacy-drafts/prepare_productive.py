@@ -85,9 +85,11 @@ def generate():
                     'rubric_notice': NOTICE, 'preparation_minutes': 0 if skill == 'schreiben' else 20,
                     'editorial_status': 'draft-editorial-review', 'parts': parts}})
     first = json.loads(SOURCE.read_text())['revisions']
+    if len(first)!=2 or {r['content']['skill'] for r in first}!={'schreiben','sprechen'}:
+        raise ValueError('M01 reference must remain in the existing catalogue package')
     return {'status': 'draft-editorial-review', 'original': True,
-            'editorial_note': 'M01 unverändert übernommen. M02–M10 nutzen projektinterne Themen als Anregung für neue telc-Aufgaben. Mustertexte sind Lernhilfen.',
-            'revisions': copy.deepcopy(first) + revisions}
+            'editorial_note': 'M01 bleibt im bestehenden Referenzpaket. M02–M10 nutzen projektinterne Themen als Anregung für neue telc-Aufgaben. Mustertexte sind Lernhilfen.',
+            'revisions': revisions}
 
 def main():
     p = argparse.ArgumentParser()
@@ -99,7 +101,7 @@ def main():
             raise SystemExit('Export stimmt nicht mit den Quellen überein.')
     else:
         OUT.write_text(data)
-    print('20 Entwürfe: 10 Schreiben, 10 Sprechen')
+    print('18 neue Entwürfe: 9 Schreiben, 9 Sprechen; M01 bleibt im Referenzpaket')
 
 if __name__ == '__main__':
     main()

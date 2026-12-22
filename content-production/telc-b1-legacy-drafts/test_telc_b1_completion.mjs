@@ -3,7 +3,8 @@ import {readFileSync} from 'node:fs'
 import {parseExamImportPackage} from '../../lib/exams/import-package.ts'
 const read=name=>JSON.parse(readFileSync(new URL('../de-original-skills-b1/'+name,import.meta.url),'utf8'))
 const h=parseExamImportPackage(read('telc-b1-hoeren-drafts.json'))
-const p=parseExamImportPackage(read('telc-b1-schreiben-sprechen-drafts.json'))
+const first=parseExamImportPackage(JSON.parse(readFileSync(new URL('../de-original-skills-multi/telc-b1-modelltest-01-open-skills.json',import.meta.url),'utf8')))
+const p=[...first,...parseExamImportPackage(read('telc-b1-schreiben-sprechen-drafts.json'))]
 const r=parseExamImportPackage(read('telc-b1-lesen-teil1-2-drafts.json'))
 const s=parseExamImportPackage(read('telc-b1-sprachbausteine-drafts.json'))
 assert.equal(h.length,10);assert.equal(p.length,20);assert.equal(r.length,10);assert.equal(s.length,10)
