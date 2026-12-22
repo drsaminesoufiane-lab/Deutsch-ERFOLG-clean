@@ -51,7 +51,7 @@ const stretched=stretch(pcm,tempo)
 const inputLufs=integratedLufs(stretched,rate),inputPeak=truePeakDb(stretched)
 if(!Number.isFinite(inputLufs)||!Number.isFinite(inputPeak))throw Error('Silent recording')
 // A short look-ahead limiter reduces isolated peaks before MP3 encoding.
-function limit(pcm,gain,ceilingDb=-3) {
+function limit(pcm,gain,ceilingDb=-5) {
   const ceiling=32767*10**(ceilingDb/20), block=120, peaks=[]
   for(let i=0;i<pcm.length;i+=block){
     let peak=0;for(let j=i;j<Math.min(i+block,pcm.length);j++)peak=Math.max(peak,Math.abs(pcm[j]*gain))
