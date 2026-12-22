@@ -1804,7 +1804,7 @@
         "title": "Modelltest 03 · Sprechen · Ein Nachbarschaftsgarten",
         "catalog_number": 3,
         "skill": "sprechen",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "exam_group_id": "goethe-b1-modelltest-03",
         "parts": [
@@ -1822,14 +1822,13 @@
                 "id": "go03-sp1",
                 "prompt": "Halten Sie eine zusammenhängende Präsentation zu den Stichpunkten und beantworten Sie danach eine Rückfrage.",
                 "response_type": "audio",
-                "response_seconds": 90,
+                "response_seconds": 180,
                 "rubric": [
-                  "Behandelt alle vier Stichpunkte",
-                  "Gliedert den Vortrag klar (Einleitung, Hauptteil, Schluss)",
-                  "Begründet die eigene Meinung mit einem Beispiel",
-                  "Reagiert verständlich auf eine Rückfrage",
-                  "Verständliche Aussprache, Wortschatz und Grammatik auf B1-Niveau",
-                  "Pädagogische Schätzung, keine offizielle Goethe-Note"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "notes": "Möglicher Vortrag: In meiner Stadt könnte man freie Flächen in kleine Gemeinschaftsgärten verwandeln. Das wäre gut, weil Menschen dort zusammenkommen und selbst Gemüse anbauen könnten. Ein Problem ist, dass die Beete gepflegt werden müssen. Deshalb sollte die Stadt eine Gruppe von Freiwilligen unterstützen. In meinem Viertel teilen sich die Nachbarn schon die Arbeit in einem kleinen Garten. Ich halte solche Projekte für sinnvoll, wenn alle klare Aufgaben haben.",
                 "translations": {
@@ -1855,7 +1854,8 @@
               "ar": {
                 "instruction": "خططوا معًا لاحتفال صغير في الحديقة. ناقشوا الموعد والمكان والطعام والمهام ونشاطًا واحدًا. قدموا اقتراحات واتفقوا على خطة."
               }
-            }
+            },
+            "recommended_minutes": 3
           },
           {
             "title": "Teil 2 · Präsentation",
@@ -1871,14 +1871,13 @@
                 "id": "go03-sp2",
                 "prompt": "Halten Sie eine zusammenhängende Präsentation zu den Stichpunkten und beantworten Sie danach eine Rückfrage.",
                 "response_type": "audio",
-                "response_seconds": 210,
+                "response_seconds": 180,
                 "rubric": [
-                  "Behandelt alle vier Stichpunkte",
-                  "Gliedert den Vortrag klar (Einleitung, Hauptteil, Schluss)",
-                  "Begründet die eigene Meinung mit einem Beispiel",
-                  "Reagiert verständlich auf eine Rückfrage",
-                  "Verständliche Aussprache, Wortschatz und Grammatik auf B1-Niveau",
-                  "Pädagogische Schätzung, keine offizielle Goethe-Note"
+                  "Erfüllung: 0–12 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "notes": "Möglicher Vortrag: In meiner Stadt könnte man freie Flächen in kleine Gemeinschaftsgärten verwandeln. Das wäre gut, weil Menschen dort zusammenkommen und selbst Gemüse anbauen könnten. Ein Problem ist, dass die Beete gepflegt werden müssen. Deshalb sollte die Stadt eine Gruppe von Freiwilligen unterstützen. In meinem Viertel teilen sich die Nachbarn schon die Arbeit in einem kleinen Garten. Ich halte solche Projekte für sinnvoll, wenn alle klare Aufgaben haben.",
                 "translations": {
@@ -1922,7 +1921,8 @@
                   "صف طريقة لجعل المدينة أكثر خضرة. اذكر الفوائد والصعوبات المحتملة. قدم مثالًا أو تجربة. واذكر ما تراه مفيدًا."
                 ]
               }
-            }
+            },
+            "recommended_minutes": 3
           },
           {
             "title": "Teil 3 · Rückmeldung und Frage",
@@ -1935,11 +1935,8 @@
                 "response_type": "audio",
                 "response_seconds": 120,
                 "rubric": [
-                  "Bezieht sich konkret auf einen Inhalt des Vortrags",
-                  "Formuliert eine höfliche, verständliche Frage",
-                  "Beantwortet eine Rückfrage zum eigenen Thema",
-                  "Zeigt angemessene Gesprächsreaktion und verständliche Sprache",
-                  "Pädagogische Schätzung, keine offizielle Goethe-Note"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "notes": "Die Bewertung von Paarinteraktion ist im Einzelmodus nur eingeschränkt simulierbar.",
                 "translations": {
@@ -1965,7 +1962,8 @@
               "ar": {
                 "instruction": "تفاعل مع عرض شريكك واذكر ما أعجبك واطرح سؤالًا ثم أجب عن سؤال حول موضوعك."
               }
-            }
+            },
+            "recommended_minutes": 2
           }
         ],
         "preparation_minutes": 15,

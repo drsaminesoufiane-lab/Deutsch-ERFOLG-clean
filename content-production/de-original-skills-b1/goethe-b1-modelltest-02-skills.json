@@ -1565,7 +1565,53 @@
         "original": true,
         "parts": [
           {
-            "title": "Aufgabe 1 · Forumsbeitrag",
+            "title": "Aufgabe 1 · Persönliche E-Mail",
+            "instruction": "Dein Freund Ben hilft bei einer Lebensmittel-Tauschbörse. Schreibe ihm eine E-Mail. Erzähle, warum du mitmachen möchtest, wann du Zeit hast und was du mitbringen kannst. Etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Ton ami Ben aide à une bourse d’échange alimentaire. Écris-lui pourquoi tu veux participer, quand tu es libre et ce que tu peux apporter. Environ 80 mots."
+              },
+              "en": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Your friend Ben helps at a food exchange. Email him about why you want to join, when you are free and what you can bring. About 80 words."
+              },
+              "ar": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "يساعد صديقك بن في سوق لتبادل الطعام. اكتب له لماذا تريد المشاركة ومتى تتفرغ وما يمكنك إحضاره. نحو 80 كلمة."
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m02-schreiben-01",
+                "prompt": "Dein Freund Ben hilft bei einer Lebensmittel-Tauschbörse. Schreibe ihm eine E-Mail. Erzähle, warum du mitmachen möchtest, wann du Zeit hast und was du mitbringen kannst. Etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Ton ami Ben aide à une bourse d’échange alimentaire. Écris-lui pourquoi tu veux participer, quand tu es libre et ce que tu peux apporter. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your friend Ben helps at a food exchange. Email him about why you want to join, when you are free and what you can bring. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "يساعد صديقك بن في سوق لتبادل الطعام. اكتب له لماذا تريد المشاركة ومتى تتفرغ وما يمكنك إحضاره. نحو 80 كلمة."
+                  }
+                },
+                "max_words": 120
+              }
+            ],
+            "recommended_minutes": 20
+          },
+          {
+            "title": "Aufgabe 2 · Forumsbeitrag",
             "instruction": "In einem Forum lesen Sie: Sollten Schulen Smartphones während des Unterrichts vollständig verbieten? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, nennen Sie Gründe, berichten Sie von einer Erfahrung und reagieren Sie auf eine andere Meinung.",
             "translations": {
               "fr": {
@@ -1584,15 +1630,15 @@
             "texts": [],
             "questions": [
               {
-                "id": "goethe-b1-m02-schreiben-01",
+                "id": "goethe-b1-m02-schreiben-02",
                 "prompt": "In einem Forum lesen Sie: Sollten Schulen Smartphones während des Unterrichts vollständig verbieten? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, nennen Sie Gründe, berichten Sie von einer Erfahrung und reagieren Sie auf eine andere Meinung.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
                 ],
                 "translations": {
                   "fr": {
@@ -1611,96 +1657,50 @@
             "recommended_minutes": 25
           },
           {
-            "title": "Aufgabe 2 · Halbformelle E-Mail",
-            "instruction": "Sie möchten bei einer Lebensmittel-Tauschbörse mithelfen. Schreiben Sie an den Organisator (circa 80 Wörter): Stellen Sie sich kurz vor, nennen Sie Ihre mögliche Zeit, fragen Sie, welche Aufgaben es gibt, und erkundigen Sie sich, was Sie mitbringen sollen.",
+            "title": "Aufgabe 3 · Formelle E-Mail",
+            "instruction": "Sie kommen später zur Führung im Stadtmuseum. Schreiben Sie dem Museumsbüro: Entschuldigen Sie sich, nennen Sie Ihre Ankunftszeit und fragen Sie, wo die Gruppe wartet. Etwa 40 Wörter.",
             "translations": {
               "fr": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "Vous souhaitez aider une bourse alimentaire. Écrivez à l’organisateur (environ 80 mots) : présentez-vous brièvement, indiquez vos disponibilités, demandez quelles tâches sont prévues et ce que vous devez apporter."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "Vous serez en retard à la visite du musée. Écrivez au bureau du musée : excusez-vous, indiquez votre heure d’arrivée et demandez où attend le groupe. Environ 40 mots."
               },
               "en": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "You would like to help at a food-sharing exchange. Write to the organiser (about 80 words): introduce yourself briefly, say when you are available, ask what tasks need doing and what you should bring."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "You will be late for a museum tour. Write to the museum office: apologize, give your arrival time and ask where the group is waiting. About 40 words."
               },
               "ar": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "تريد المساعدة في سوق لتبادل الطعام. اكتب للمنظم نحو 80 كلمة: عرّف بنفسك باختصار، واذكر أوقات تفرغك، واسأل عن المهام وما ينبغي إحضاره."
-              }
-            },
-            "texts": [],
-            "questions": [
-              {
-                "id": "goethe-b1-m02-schreiben-02",
-                "prompt": "Sie möchten bei einer Lebensmittel-Tauschbörse mithelfen. Schreiben Sie an den Organisator (circa 80 Wörter): Stellen Sie sich kurz vor, nennen Sie Ihre mögliche Zeit, fragen Sie, welche Aufgaben es gibt, und erkundigen Sie sich, was Sie mitbringen sollen.",
-                "response_type": "text",
-                "options": [],
-                "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
-                ],
-                "translations": {
-                  "fr": {
-                    "prompt": "Vous souhaitez aider une bourse alimentaire. Écrivez à l’organisateur (environ 80 mots) : présentez-vous brièvement, indiquez vos disponibilités, demandez quelles tâches sont prévues et ce que vous devez apporter."
-                  },
-                  "en": {
-                    "prompt": "You would like to help at a food-sharing exchange. Write to the organiser (about 80 words): introduce yourself briefly, say when you are available, ask what tasks need doing and what you should bring."
-                  },
-                  "ar": {
-                    "prompt": "تريد المساعدة في سوق لتبادل الطعام. اكتب للمنظم نحو 80 كلمة: عرّف بنفسك باختصار، واذكر أوقات تفرغك، واسأل عن المهام وما ينبغي إحضاره."
-                  }
-                },
-                "max_words": 100
-              }
-            ],
-            "recommended_minutes": 25
-          },
-          {
-            "title": "Aufgabe 3 · Kurze Nachricht",
-            "instruction": "Sie kommen zu spät zu einer Führung im Stadtmuseum. Schreiben Sie Ihrer Freundin circa 40 Wörter. Entschuldigen Sie sich, nennen Sie Ihre voraussichtliche Ankunftszeit und fragen Sie, wo die Gruppe wartet.",
-            "translations": {
-              "fr": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "Vous arriverez en retard à une visite du musée municipal. Écrivez environ 40 mots à une amie : excusez-vous, indiquez votre heure d’arrivée prévue et demandez où le groupe attend."
-              },
-              "en": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "You will be late for a guided tour at the city museum. Write about 40 words to a friend: apologise, say when you expect to arrive and ask where the group is waiting."
-              },
-              "ar": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "ستتأخر عن جولة في متحف المدينة. اكتب لصديقتك نحو 40 كلمة: اعتذر، وحدد موعد وصولك المتوقع، واسأل أين تنتظر المجموعة."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "ستتأخر عن جولة متحف المدينة. اكتب إلى مكتب المتحف معتذرًا واذكر وقت وصولك واسأل أين تنتظر المجموعة. نحو 40 كلمة."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m02-schreiben-03",
-                "prompt": "Sie kommen zu spät zu einer Führung im Stadtmuseum. Schreiben Sie Ihrer Freundin circa 40 Wörter. Entschuldigen Sie sich, nennen Sie Ihre voraussichtliche Ankunftszeit und fragen Sie, wo die Gruppe wartet.",
+                "prompt": "Sie kommen später zur Führung im Stadtmuseum. Schreiben Sie dem Museumsbüro: Entschuldigen Sie sich, nennen Sie Ihre Ankunftszeit und fragen Sie, wo die Gruppe wartet. Etwa 40 Wörter.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–4 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz: 0–6 Punkte",
+                  "Strukturen: 0–6 Punkte"
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Vous arriverez en retard à une visite du musée municipal. Écrivez environ 40 mots à une amie : excusez-vous, indiquez votre heure d’arrivée prévue et demandez où le groupe attend."
+                    "prompt": "Vous serez en retard à la visite du musée. Écrivez au bureau du musée : excusez-vous, indiquez votre heure d’arrivée et demandez où attend le groupe. Environ 40 mots."
                   },
                   "en": {
-                    "prompt": "You will be late for a guided tour at the city museum. Write about 40 words to a friend: apologise, say when you expect to arrive and ask where the group is waiting."
+                    "prompt": "You will be late for a museum tour. Write to the museum office: apologize, give your arrival time and ask where the group is waiting. About 40 words."
                   },
                   "ar": {
-                    "prompt": "ستتأخر عن جولة في متحف المدينة. اكتب لصديقتك نحو 40 كلمة: اعتذر، وحدد موعد وصولك المتوقع، واسأل أين تنتظر المجموعة."
+                    "prompt": "ستتأخر عن جولة متحف المدينة. اكتب إلى مكتب المتحف معتذرًا واذكر وقت وصولك واسأل أين تنتظر المجموعة. نحو 40 كلمة."
                   }
                 },
-                "max_words": 50
+                "max_words": 60
               }
             ],
-            "recommended_minutes": 10
+            "recommended_minutes": 15
           }
         ]
       }
@@ -1714,7 +1714,7 @@
       "free_access": false,
       "content": {
         "title": "Goethe B1 · Sprechen · Modelltest 02",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "skill": "sprechen",
         "catalog_number": 2,
@@ -1747,10 +1747,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -1763,10 +1764,10 @@
                     "prompt": "خطط مع شريكك لزيارة متحف المدينة مع صف الألمانية. ناقشا الموعد والتنقل ونقطة اللقاء والمدخل المهيأ ونشاطًا جماعيًا. قدّما اقتراحات وتفاعلا معًا."
                   }
                 },
-                "response_seconds": 240
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 4
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
@@ -1793,10 +1794,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Gliederung und Zusammenhang: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–12 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -1809,10 +1811,10 @@
                     "prompt": "اختر: أ التسوق عبر الإنترنت أو ب الشراء من المتاجر المحلية. اعرض رأيك والمزايا والعيوب وتجربة شخصية، ثم اختم بخلاصة."
                   }
                 },
-                "response_seconds": 120
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",
@@ -1839,10 +1841,8 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Angemessenheit der Rückmeldung: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -1858,7 +1858,7 @@
                 "response_seconds": 120
               }
             ],
-            "recommended_minutes": 3
+            "recommended_minutes": 2
           }
         ]
       }

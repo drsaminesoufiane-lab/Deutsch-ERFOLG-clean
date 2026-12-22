@@ -26,7 +26,53 @@
         "original": true,
         "parts": [
           {
-            "title": "Aufgabe 1 · Forumsbeitrag",
+            "title": "Aufgabe 1 · Persönliche E-Mail",
+            "instruction": "Deine Freundin Sara möchte mit dir einen Kochkurs besuchen. Schreibe ihr: Sage, warum du Interesse hast, frage nach Preis und Terminen und schlage ein Treffen vor. Etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Ton amie Sara veut suivre un cours de cuisine avec toi. Écris-lui : dis pourquoi cela t’intéresse, demande le prix et les dates et propose une rencontre. Environ 80 mots."
+              },
+              "en": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Your friend Sara wants to take a cooking class with you. Email her: say why you are interested, ask about the price and dates, and suggest meeting. About 80 words."
+              },
+              "ar": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "تريد صديقتك سارة حضور دورة طبخ معك. اكتب لها لماذا تهتم واسأل عن السعر والمواعيد واقترح لقاءً. نحو 80 كلمة."
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m08-schreiben-01",
+                "prompt": "Deine Freundin Sara möchte mit dir einen Kochkurs besuchen. Schreibe ihr: Sage, warum du Interesse hast, frage nach Preis und Terminen und schlage ein Treffen vor. Etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Ton amie Sara veut suivre un cours de cuisine avec toi. Écris-lui : dis pourquoi cela t’intéresse, demande le prix et les dates et propose une rencontre. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your friend Sara wants to take a cooking class with you. Email her: say why you are interested, ask about the price and dates, and suggest meeting. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "تريد صديقتك سارة حضور دورة طبخ معك. اكتب لها لماذا تهتم واسأل عن السعر والمواعيد واقترح لقاءً. نحو 80 كلمة."
+                  }
+                },
+                "max_words": 120
+              }
+            ],
+            "recommended_minutes": 20
+          },
+          {
+            "title": "Aufgabe 2 · Forumsbeitrag",
             "instruction": "Im Forum wird diskutiert: Sollten Schulen mehr praktische Projekte statt zusätzlicher Hausaufgaben anbieten? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, nennen Sie Gründe, berichten Sie von einer Erfahrung und reagieren Sie auf einen Beitrag.",
             "translations": {
               "fr": {
@@ -45,15 +91,15 @@
             "texts": [],
             "questions": [
               {
-                "id": "goethe-b1-m08-schreiben-01",
+                "id": "goethe-b1-m08-schreiben-02",
                 "prompt": "Im Forum wird diskutiert: Sollten Schulen mehr praktische Projekte statt zusätzlicher Hausaufgaben anbieten? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, nennen Sie Gründe, berichten Sie von einer Erfahrung und reagieren Sie auf einen Beitrag.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
                 ],
                 "translations": {
                   "fr": {
@@ -72,96 +118,50 @@
             "recommended_minutes": 25
           },
           {
-            "title": "Aufgabe 2 · Halbformelle E-Mail",
-            "instruction": "Ihre Freundin möchte mit Ihnen einen Kochkurs besuchen. Sie interessieren sich dafür, haben aber eine Frage zum Preis und zu den Terminen. Schreiben Sie circa 80 Wörter: Antworten Sie, fragen Sie nach den Informationen und schlagen Sie vor, sich gemeinsam anzumelden.",
+            "title": "Aufgabe 3 · Formelle E-Mail",
+            "instruction": "Sie können heute nicht zum Treffen Ihrer Lerngruppe kommen. Schreiben Sie dem Kursbüro: Entschuldigen Sie sich, nennen Sie den Grund und fragen Sie nach den Aufgaben für das nächste Treffen. Etwa 40 Wörter.",
             "translations": {
               "fr": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "Votre amie souhaite suivre un cours de cuisine avec vous. Cela vous intéresse, mais vous avez des questions sur le prix et les dates. Écrivez environ 80 mots : répondez, demandez ces informations et proposez de vous inscrire ensemble."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "Vous ne pouvez pas venir aujourd’hui au groupe d’étude. Écrivez au bureau du cours : excusez-vous, donnez la raison et demandez les tâches du prochain rendez-vous. Environ 40 mots."
               },
               "en": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "Your friend wants to take a cooking class with you. You are interested but have questions about the price and dates. Write about 80 words: reply, ask for the details and suggest registering together."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "You cannot attend today’s study-group meeting. Write to the course office: apologize, give the reason and ask about tasks for the next meeting. About 40 words."
               },
               "ar": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "تريد صديقتك حضور دورة طبخ معك. أنت مهتم، لكن لديك سؤال عن السعر والمواعيد. اكتب نحو 80 كلمة: أجب، واسأل عن التفاصيل، واقترح التسجيل معًا."
-              }
-            },
-            "texts": [],
-            "questions": [
-              {
-                "id": "goethe-b1-m08-schreiben-02",
-                "prompt": "Ihre Freundin möchte mit Ihnen einen Kochkurs besuchen. Sie interessieren sich dafür, haben aber eine Frage zum Preis und zu den Terminen. Schreiben Sie circa 80 Wörter: Antworten Sie, fragen Sie nach den Informationen und schlagen Sie vor, sich gemeinsam anzumelden.",
-                "response_type": "text",
-                "options": [],
-                "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
-                ],
-                "translations": {
-                  "fr": {
-                    "prompt": "Votre amie souhaite suivre un cours de cuisine avec vous. Cela vous intéresse, mais vous avez des questions sur le prix et les dates. Écrivez environ 80 mots : répondez, demandez ces informations et proposez de vous inscrire ensemble."
-                  },
-                  "en": {
-                    "prompt": "Your friend wants to take a cooking class with you. You are interested but have questions about the price and dates. Write about 80 words: reply, ask for the details and suggest registering together."
-                  },
-                  "ar": {
-                    "prompt": "تريد صديقتك حضور دورة طبخ معك. أنت مهتم، لكن لديك سؤال عن السعر والمواعيد. اكتب نحو 80 كلمة: أجب، واسأل عن التفاصيل، واقترح التسجيل معًا."
-                  }
-                },
-                "max_words": 100
-              }
-            ],
-            "recommended_minutes": 25
-          },
-          {
-            "title": "Aufgabe 3 · Kurze Nachricht",
-            "instruction": "Sie können heute nicht zum Treffen Ihrer Lerngruppe kommen. Schreiben Sie circa 40 Wörter. Entschuldigen Sie sich, nennen Sie den Grund und fragen Sie, welche Aufgaben Sie bis zum nächsten Treffen erledigen sollen.",
-            "translations": {
-              "fr": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "Vous ne pouvez pas participer aujourd’hui à la réunion de votre groupe d’étude. Écrivez environ 40 mots : excusez-vous, donnez la raison et demandez ce que vous devez préparer pour la prochaine réunion."
-              },
-              "en": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "You cannot attend your study group meeting today. Write about 40 words: apologise, give the reason and ask what you should prepare before the next meeting."
-              },
-              "ar": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "لا تستطيع حضور لقاء مجموعة الدراسة اليوم. اكتب نحو 40 كلمة: اعتذر، واذكر السبب، واسأل عن المهام التي ينبغي إنجازها قبل اللقاء المقبل."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "لا يمكنك حضور لقاء مجموعة الدراسة اليوم. اكتب إلى مكتب الدورة معتذرًا واذكر السبب واسأل عن مهام اللقاء القادم. نحو 40 كلمة."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m08-schreiben-03",
-                "prompt": "Sie können heute nicht zum Treffen Ihrer Lerngruppe kommen. Schreiben Sie circa 40 Wörter. Entschuldigen Sie sich, nennen Sie den Grund und fragen Sie, welche Aufgaben Sie bis zum nächsten Treffen erledigen sollen.",
+                "prompt": "Sie können heute nicht zum Treffen Ihrer Lerngruppe kommen. Schreiben Sie dem Kursbüro: Entschuldigen Sie sich, nennen Sie den Grund und fragen Sie nach den Aufgaben für das nächste Treffen. Etwa 40 Wörter.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–4 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz: 0–6 Punkte",
+                  "Strukturen: 0–6 Punkte"
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Vous ne pouvez pas participer aujourd’hui à la réunion de votre groupe d’étude. Écrivez environ 40 mots : excusez-vous, donnez la raison et demandez ce que vous devez préparer pour la prochaine réunion."
+                    "prompt": "Vous ne pouvez pas venir aujourd’hui au groupe d’étude. Écrivez au bureau du cours : excusez-vous, donnez la raison et demandez les tâches du prochain rendez-vous. Environ 40 mots."
                   },
                   "en": {
-                    "prompt": "You cannot attend your study group meeting today. Write about 40 words: apologise, give the reason and ask what you should prepare before the next meeting."
+                    "prompt": "You cannot attend today’s study-group meeting. Write to the course office: apologize, give the reason and ask about tasks for the next meeting. About 40 words."
                   },
                   "ar": {
-                    "prompt": "لا تستطيع حضور لقاء مجموعة الدراسة اليوم. اكتب نحو 40 كلمة: اعتذر، واذكر السبب، واسأل عن المهام التي ينبغي إنجازها قبل اللقاء المقبل."
+                    "prompt": "لا يمكنك حضور لقاء مجموعة الدراسة اليوم. اكتب إلى مكتب الدورة معتذرًا واذكر السبب واسأل عن مهام اللقاء القادم. نحو 40 كلمة."
                   }
                 },
-                "max_words": 50
+                "max_words": 60
               }
             ],
-            "recommended_minutes": 10
+            "recommended_minutes": 15
           }
         ]
       }
@@ -175,7 +175,7 @@
       "free_access": false,
       "content": {
         "title": "Goethe B1 · Sprechen · Modelltest 08",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "skill": "sprechen",
         "catalog_number": 8,
@@ -208,10 +208,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -224,10 +225,10 @@
                     "prompt": "خططا ليوم رياضي في مدرسة اللغات. ناقشا الرياضات والمكان والوقت والمعدات والمهام. قدّما اقتراحات وتفاعلا معًا."
                   }
                 },
-                "response_seconds": 240
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
@@ -254,10 +255,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
+                  "Erfüllung: 0–12 Punkte",
                   "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -270,10 +272,10 @@
                     "prompt": "اختر: أ التطوع أو ب الاحتفاظ بوقت الفراغ لنفسك. اعرض رأيك والمزايا والعيوب ومثالًا شخصيًا وخلاصة."
                   }
                 },
-                "response_seconds": 120
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",
@@ -300,10 +302,8 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -319,7 +319,7 @@
                 "response_seconds": 120
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 2
           }
         ]
       }

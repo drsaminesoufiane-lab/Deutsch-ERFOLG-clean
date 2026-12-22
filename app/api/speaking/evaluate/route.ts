@@ -27,8 +27,14 @@ export async function POST(req:Request){
   const userDb=createClient(url,pub,{global:{headers:{Authorization:`Bearer ${bearer}`}},auth:{persistSession:false,autoRefreshToken:false}})
   const {data:context,error}=await userDb.rpc('de_exam_v8_open_context',{p_attempt:examContext.attempt,p_question:examContext.question})
   if(error||context?.skill!=='sprechen'||context?.response_type!=='audio'||context?.finished||String(context.level).toLowerCase()!==String(level).toLowerCase())return json({error:'exam_task_unavailable'},error?.code==='42501'?403:409)
-  if(context.mode!=='exam'&&context.mode!=='practice')return json({error:'exam_context_version_unavailable'},503)
-  examSimulation=context.mode==='exam'
+  // B1 modular exams are assessed only after final submission by the
+  // dedicated server endpoint, using the saved response and its rubric.
+  if(['goethe','oesd'].includes(context.provider)&&String(context.level).toLowerCase()==='b1')
+    return json({error:'use_submitted_exam_assessment'},409)
+  const {data:attemptState,error:attemptError}=await userDb.rpc('de_exam_v8',{action:'read',arg:{attempt:examContext.attempt}})
+  if(attemptError||!attemptState||attemptState.finished||!['exam','practice'].includes(attemptState.mode))
+    return json({error:'exam_task_unavailable'},409)
+  examSimulation=attemptState.mode==='exam'
   catalogTask=String(context.prompt||'').slice(0,4000)
  }
  const rewardContext=examContext?null:verifySpeakingRewardTicket(rewardEvidence?.ticket,{user:account.user,level,mode,topic})

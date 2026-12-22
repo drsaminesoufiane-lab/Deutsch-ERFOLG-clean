@@ -1,0 +1,2776 @@
+{
+  "schema_version": 1,
+  "network_actions": false,
+  "notice": "Review-only plan. Voices and audio require listening validation. No MP3 exists by virtue of this manifest.",
+  "assets": [
+    {
+      "fingerprint": "9938223c54c63077b86bdd64494bb368ec04f7ca660571da58b527bb88333adf",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/9938223c54c63077b86bdd64494bb368ec04f7ca660571da58b527bb88333adf",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Ansage": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Ansage",
+            "text": "Die Stadtteilbibliothek informiert: Die Anmeldung für den Deutschkurs am Abend ist noch bis Donnerstag möglich. Der Kurs beginnt am 15. Mai um 18 Uhr im Raum 204."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Achtung am Hauptbahnhof: Der Zug nach Köln hat heute zwanzig Minuten Verspätung. Er fährt von Gleis 6 ab. Ihre Fahrkarte bleibt gültig."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Wegen einer Inventur bleibt die Stadtbibliothek am Sonntag geschlossen. Bücher können Sie trotzdem in den Rückgabekasten links neben dem Haupteingang legen."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Ihre Untersuchung bei Dr. Meyer findet nicht am Montag, sondern am Dienstag um halb zehn statt. Bitte bringen Sie Ihre Versicherungskarte mit."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Am Samstag um 10 Uhr gibt es im Gemeinschaftsgarten einen kostenlosen Workshop. Bringen Sie bitte Arbeitshandschuhe mit. Eine Anmeldung ist erforderlich."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-01",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-01",
+          "part": 1
+        }
+      ]
+    },
+    {
+      "fingerprint": "a5eaba76a75a3ee64f193313251ad38740493c2da9baee85ad7d0f5a3cc23a1f",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/a5eaba76a75a3ee64f193313251ad38740493c2da9baee85ad7d0f5a3cc23a1f",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Moderatorin": "Kore",
+          "Frau Neumann": "Sulafat"
+        },
+        "turns": [
+          {
+            "speaker": "Moderatorin",
+            "text": "Willkommen bei Menschen in unserer Stadt. Frau Neumann, Sie organisieren eine Fahrradwerkstatt im Jugendzentrum. Wie hat das angefangen?"
+          },
+          {
+            "speaker": "Frau Neumann",
+            "text": "Vor drei Jahren wollte mein Sohn sein Fahrrad reparieren, aber wir hatten kein Werkzeug. Ein Nachbar half uns. Danach dachte ich: Das könnten wir auch für andere anbieten."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Wer kann zu Ihrer Werkstatt kommen?"
+          },
+          {
+            "speaker": "Frau Neumann",
+            "text": "Alle sind willkommen, besonders Jugendliche und Familien. Wir zeigen, wie man kleine Reparaturen selbst macht. Wir nehmen keine Fahrräder zur Reparatur mit nach Hause."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Wann ist die Werkstatt geöffnet?"
+          },
+          {
+            "speaker": "Frau Neumann",
+            "text": "Jeden ersten und dritten Samstag im Monat von zehn bis dreizehn Uhr. Im August machen wir eine Pause, weil viele Helfer im Urlaub sind."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Muss man etwas bezahlen?"
+          },
+          {
+            "speaker": "Frau Neumann",
+            "text": "Die Hilfe ist kostenlos. Für neue Ersatzteile bitten wir um einen kleinen Beitrag. Gebrauchte Teile bekommen wir oft gespendet."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Was ist Ihnen bei dem Projekt besonders wichtig?"
+          },
+          {
+            "speaker": "Frau Neumann",
+            "text": "Dass die Besucher selbst aktiv werden. Wir erklären alles Schritt für Schritt. Außerdem lernt man hier Menschen aus der Nachbarschaft kennen."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-01",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-01",
+          "part": 2
+        }
+      ]
+    },
+    {
+      "fingerprint": "c384751096121daf116fb642e8576acd96a4059e1c046260a4808fc5c7de28ec",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/c384751096121daf116fb642e8576acd96a4059e1c046260a4808fc5c7de28ec",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Reporter": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Reporter",
+            "text": "Die Stadt Lindenau pflanzt seit zwei Jahren neue Bäume in Straßen und auf Schulhöfen. Bürgerinnen und Bürger konnten im Frühjahr Vorschläge einreichen. Besonders viele Stimmen erhielt die Straße am Bahnhof, wo es im Sommer kaum Schatten gibt. Dort wurden im Oktober zwölf junge Linden gepflanzt. Die Stadt wählte diese Bäume, weil sie mit wenig Wasser auskommen. Anwohner dürfen die Bäume im ersten Jahr gießen; die Gießkannen stellt der Bauhof bereit. Die Pflege übernimmt danach ein städtisches Team. Für die Pflanzung auf privaten Grundstücken gibt es keine Zuschüsse. Schulen können sich dagegen für ein kostenloses Pflanzenpaket anmelden. Im nächsten Jahr sollen auch Sitzbänke unter den neuen Bäumen aufgestellt werden. Ein Teil der Kosten wird durch eine Spende des örtlichen Energieversorgers bezahlt."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-01",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-01",
+          "part": 3
+        }
+      ]
+    },
+    {
+      "fingerprint": "fd58e54fad3b3b9c133e03ab794ff1612209dad1fcad9c02acc9eb044f282b8e",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/fd58e54fad3b3b9c133e03ab794ff1612209dad1fcad9c02acc9eb044f282b8e",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "per-turn-pcm-assembly",
+        "estimated_requests": 10,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Moderator": "Charon",
+          "Frau Bach": "Sulafat",
+          "Herr König": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Heute sprechen wir über das Mittagessen in Schulen. Soll es für alle Schülerinnen und Schüler kostenlos sein? Frau Bach, was meinen Sie?"
+          },
+          {
+            "speaker": "Frau Bach",
+            "text": "Ich finde, jedes Kind sollte eine warme Mahlzeit bekommen können. Manche Eltern müssen sehr genau rechnen. Ein kostenloses Essen könnte den Schulalltag für alle einfacher machen."
+          },
+          {
+            "speaker": "Herr König",
+            "text": "Das wäre schön, aber die Kosten sind hoch. Vielleicht sollten Familien mit wenig Einkommen weniger bezahlen, statt alle Mahlzeiten kostenlos anzubieten."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Frau Bach, wie ist das an der Schule Ihrer Tochter?"
+          },
+          {
+            "speaker": "Frau Bach",
+            "text": "Das Essen kostet dort fünf Euro. Meine Tochter isst meistens in der Schule, weil ich lange arbeite. Sie wünscht sich mehr vegetarische Gerichte."
+          },
+          {
+            "speaker": "Herr König",
+            "text": "Bei uns kostet das Essen vier Euro. Es gibt jeden Tag ein vegetarisches Gericht. Ich glaube aber, dass die Qualität wichtiger ist als der Preis allein."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Wie könnte die Schule die Qualität verbessern?"
+          },
+          {
+            "speaker": "Frau Bach",
+            "text": "Die Schülerinnen und Schüler sollten regelmäßig sagen dürfen, was ihnen schmeckt. An der Schule meiner Tochter gibt es einmal im Monat eine kleine Umfrage."
+          },
+          {
+            "speaker": "Herr König",
+            "text": "Gute Idee. Außerdem könnte man saisonale Produkte aus der Region kaufen. Das muss nicht unbedingt teurer sein."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Vielen Dank für Ihre Vorschläge."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-01",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-01",
+          "part": 4
+        }
+      ]
+    },
+    {
+      "fingerprint": "d29c1c323ec88d14c3cc4d6fd5d0a65beea34d88bd094b4d6b392e6315810efa",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/d29c1c323ec88d14c3cc4d6fd5d0a65beea34d88bd094b4d6b392e6315810efa",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Ansage": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Ansage",
+            "text": "Der Flughafenzubringer hält heute wegen Bauarbeiten nicht am Terminal A, sondern am Terminal B. Die Abfahrt um 9 Uhr 15 bleibt unverändert."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Der Regionalzug nach Leipzig fährt heute von Gleis 4 ab. Wegen einer technischen Störung ist der Aufzug am Bahnsteig außer Betrieb. Reisende mit Gepäck können den Aufzug am Gleis 2 benutzen."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Die Lebensmittel-Tauschbörse im Nachbarschaftshaus beginnt am Samstag um 12 Uhr. Bringen Sie saubere Behälter mit. Die Teilnahme ist kostenlos; eine Anmeldung ist nicht nötig."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Das Stadtmuseum ist heute bis 18 Uhr geöffnet. Der barrierefreie Eingang befindet sich an der Südseite. Die Führung in einfacher Sprache beginnt um 14 Uhr 30."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Die Elterninformation an der Schule findet am Dienstag um 17 Uhr statt, nicht am Donnerstag. Bitte melden Sie sich am Haupteingang bei Frau Wolf."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-02",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-02",
+          "part": 1
+        }
+      ]
+    },
+    {
+      "fingerprint": "5857f0b4ad304096a7db532a9f850d606af91baf7d508b45162a5a4768adbffb",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/5857f0b4ad304096a7db532a9f850d606af91baf7d508b45162a5a4768adbffb",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Moderatorin": "Kore",
+          "Herr Ali": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderatorin",
+            "text": "Willkommen bei Zusammen in der Stadt. Herr Ali, Sie organisieren eine Lebensmittel-Tauschbörse. Was passiert dort?"
+          },
+          {
+            "speaker": "Herr Ali",
+            "text": "Menschen bringen Lebensmittel, die sie nicht brauchen, und andere können sie mitnehmen. Wir nehmen nur ungeöffnete und haltbare Produkte an."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Wie kam es zu der Idee?"
+          },
+          {
+            "speaker": "Herr Ali",
+            "text": "Ich sah oft, dass gutes Essen kurz vor dem Urlaub weggeworfen wurde. Mit zwei Nachbarinnen stellte ich zuerst ein Regal in unserem Hausflur auf."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Wie viele Menschen helfen heute mit?"
+          },
+          {
+            "speaker": "Herr Ali",
+            "text": "Acht Freiwillige wechseln sich ab. Am Freitagnachmittag sortieren wir die Lebensmittel und prüfen das Mindesthaltbarkeitsdatum."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Wo befindet sich die Tauschbörse jetzt?"
+          },
+          {
+            "speaker": "Herr Ali",
+            "text": "Seit Januar sind wir im Nachbarschaftshaus. Früher war das Regal im Hausflur zu klein, und dort kamen nicht alle gut vorbei."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Was wünschen Sie sich für die Zukunft?"
+          },
+          {
+            "speaker": "Herr Ali",
+            "text": "Mehr Menschen sollen wissen, dass man auch kleine Mengen bringen kann. Wir brauchen keine großen Spenden, sondern regelmäßige Hilfe aus der Nachbarschaft."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-02",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-02",
+          "part": 2
+        }
+      ]
+    },
+    {
+      "fingerprint": "d196f1802066a424702ba798dee59bd9471e1d585d36ef361cf1816acc784c04",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/d196f1802066a424702ba798dee59bd9471e1d585d36ef361cf1816acc784c04",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Reporter": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Reporter",
+            "text": "Die Stadtbibliothek Westpark hat im Januar einen kleinen Medienraum eröffnet. Dort können Besucher einfache Geräte wie Mikrofone und Aufnahmegeräte ausleihen und ausprobieren. Der Raum ist dienstags und donnerstags geöffnet; am Dienstagvormittag finden dort aber Kurse für Schulklassen statt. Für die Nutzung braucht man einen Bibliotheksausweis. Die Geräte selbst kosten nichts, eine Reservierung ist jedoch nötig. Wer noch keine Erfahrung hat, kann einmal im Monat an einer kostenlosen Einführung teilnehmen. Die Bibliothek hat zwei Mitarbeiterinnen dafür geschult. Fotos und Tonaufnahmen dürfen nur für private Projekte verwendet werden. Im ersten Monat kamen mehr junge Erwachsene als Kinder. Ab Herbst will die Bibliothek zusätzlich einen Workshop zum Schneiden kurzer Videos anbieten."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-02",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-02",
+          "part": 3
+        }
+      ]
+    },
+    {
+      "fingerprint": "56433752e78eec060cc64b2909e6f995440d6d3477da0074c7f79438a3c2afed",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/56433752e78eec060cc64b2909e6f995440d6d3477da0074c7f79438a3c2afed",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "per-turn-pcm-assembly",
+        "estimated_requests": 10,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Aussprache, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Moderator": "Charon",
+          "Frau Sommer": "Sulafat",
+          "Herr Weber": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Heute diskutieren wir über Smartphones im Unterricht. Sollten Schulen die Geräte vollständig verbieten? Frau Sommer, Sie unterrichten an einer Gesamtschule."
+          },
+          {
+            "speaker": "Frau Sommer",
+            "text": "Ein vollständiges Verbot halte ich nicht für sinnvoll. Smartphones können für ein Wörterbuch oder eine kurze Recherche nützlich sein. Während einer Prüfung müssen sie natürlich ausgeschaltet bleiben."
+          },
+          {
+            "speaker": "Herr Weber",
+            "text": "Ich sehe das anders. Viele Jugendliche schauen ständig auf Nachrichten. Das lenkt auch andere ab, selbst wenn das Telefon auf dem Tisch liegt."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Herr Weber, wie kann die Schule das kontrollieren?"
+          },
+          {
+            "speaker": "Herr Weber",
+            "text": "Wir sammeln die Geräte nicht ein. In meiner Klasse liegen sie zu Beginn des Unterrichts in einer Tasche. In den Pausen dürfen die Schülerinnen und Schüler sie benutzen."
+          },
+          {
+            "speaker": "Frau Sommer",
+            "text": "Bei uns entscheiden die Lehrkräfte je nach Aufgabe. Wenn wir ein digitales Quiz machen, ist das Telefon erlaubt. Beim Gespräch oder bei einer Klassenarbeit bleibt es in der Tasche."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Frau Sommer, gibt es dabei Probleme?"
+          },
+          {
+            "speaker": "Frau Sommer",
+            "text": "Man muss die Regeln immer wieder erklären. Die Eltern sollten wissen, wann die Geräte eingesetzt werden. Ein klarer Plan hilft mehr als ein Verbot für den ganzen Tag."
+          },
+          {
+            "speaker": "Herr Weber",
+            "text": "Ich könnte mir einen Versuch für ein Schulhalbjahr vorstellen. Danach sollten Schüler, Eltern und Lehrkräfte gemeinsam prüfen, ob es besser läuft."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Vielen Dank für das Gespräch."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-02",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-02",
+          "part": 4
+        }
+      ]
+    },
+    {
+      "fingerprint": "20b9bac71cf212dfc923ddbcdff1c27883034e99b1d4b1560d993ddfb70afb08",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/20b9bac71cf212dfc923ddbcdff1c27883034e99b1d4b1560d993ddfb70afb08",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürlich und deutlich, Zieltempo 130 Wörter pro Minute. Zwischen den fünf Meldungen je 2 Sekunden Pause; keine zusätzliche Musik oder Geräusche.",
+        "voices": {
+          "Ansage": "Aoede"
+        },
+        "turns": [
+          {
+            "speaker": "Ansage",
+            "text": "Am Samstag bleibt der Parkeingang an der Mühlenstraße geschlossen. Besucherinnen und Besucher erreichen den Garten über den Eingang am Fluss."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Der Vortrag über nachhaltiges Wohnen beginnt heute nicht um 18 Uhr, sondern eine halbe Stunde später. Der Raum im Bürgerhaus bleibt derselbe."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Die Stadt verteilt am Donnerstag kostenlos junge Bäume. Bitte bringen Sie einen Behälter mit und melden Sie sich bis Mittwoch im Umweltbüro an."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Wegen Bauarbeiten fährt die Straßenbahnlinie 4 am Sonntag nur bis zum Rathaus. Von dort bringt ein Ersatzbus die Fahrgäste zum Bahnhof."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Der gemeinsame Fahrradcheck findet bei Regen nicht auf dem Marktplatz, sondern in der überdachten Halle neben dem Sportzentrum statt."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-03",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-03",
+          "part": 1
+        }
+      ]
+    },
+    {
+      "fingerprint": "ca3d268f2fd64ec2b45328b36d013f82a47ee7aa712ec081cfcd6007c0a2267b",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/ca3d268f2fd64ec2b45328b36d013f82a47ee7aa712ec081cfcd6007c0a2267b",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Goethe B1 Interview, zwei klar unterscheidbare natürliche Stimmen, etwa 130 Wörter pro Minute, kurze Antwortpausen. Einmal abspielen.",
+        "voices": {
+          "HOST": "Aoede",
+          "GUEST": "Sulafat"
+        },
+        "turns": [
+          {
+            "speaker": "HOST",
+            "text": "Frau Reuter, Ihr Nachbarschaftscafé ist gleichzeitig eine kleine Reparaturstelle. Wie ist die Idee entstanden?"
+          },
+          {
+            "speaker": "GUEST",
+            "text": "Ich war früher Krankenschwester in einem Krankenhaus. Als die Bäckerei hier geschlossen hat, haben viele Nachbarn einen Ort zum Treffen vermisst. Wir hatten einen leeren Raum im Haus und haben ihn gemeinsam vorbereitet."
+          },
+          {
+            "speaker": "HOST",
+            "text": "Was können die Besucher dort machen?"
+          },
+          {
+            "speaker": "GUEST",
+            "text": "Man kann Kaffee trinken, Zeitung lesen oder mit einem kleinen Gerät zu unserer Reparatursprechstunde kommen. Wir möchten verhindern, dass Dinge sofort weggeworfen werden."
+          },
+          {
+            "speaker": "HOST",
+            "text": "Wann sind Sie geöffnet?"
+          },
+          {
+            "speaker": "GUEST",
+            "text": "Dienstag, Donnerstag und Freitag am Nachmittag sowie Samstag von zehn bis dreizehn Uhr. Am Montag bleibt das Café geschlossen, weil wir dann einkaufen und die Räume vorbereiten."
+          },
+          {
+            "speaker": "HOST",
+            "text": "Was sollten die Besucher zu einer Reparatur mitbringen?"
+          },
+          {
+            "speaker": "GUEST",
+            "text": "Das Gerät selbst und, wenn möglich, die Bedienungsanleitung. Ersatzteile haben wir nicht immer. Wenn wir nicht weiterkommen, empfehlen wir eine Werkstatt in der Nähe."
+          },
+          {
+            "speaker": "HOST",
+            "text": "Muss man für die Hilfe bezahlen?"
+          },
+          {
+            "speaker": "GUEST",
+            "text": "Für den Kaffee gibt es normale Preise. Die Reparaturhilfe ist kostenlos, aber eine kleine Spende für Werkzeug ist willkommen."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-03",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-03",
+          "part": 2
+        }
+      ]
+    },
+    {
+      "fingerprint": "5782e8d6c4c750be7ce0ba8ff75104d29c2806e67ce9e30143e3f490bb36265f",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/5782e8d6c4c750be7ce0ba8ff75104d29c2806e67ce9e30143e3f490bb36265f",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Alltagsdialog B1, zwei natürlich unterscheidbare Stimmen, etwa 130 Wörter pro Minute, einmal abspielen.",
+        "voices": {
+          "JULIA": "Aoede",
+          "MARKUS": "Orus"
+        },
+        "turns": [
+          {
+            "speaker": "JULIA",
+            "text": "Hast du Lust, am Samstag zum Gartenfestival am Fluss zu fahren?"
+          },
+          {
+            "speaker": "MARKUS",
+            "text": "Ja, gern. Treffen wir uns um neun am Bahnhof?"
+          },
+          {
+            "speaker": "JULIA",
+            "text": "Lieber um zehn. Der erste Zug ist am Samstag früh ziemlich voll, und ich habe schon zwei Plätze reserviert."
+          },
+          {
+            "speaker": "MARKUS",
+            "text": "Gut. Hast du auch die Eintrittskarten gekauft?"
+          },
+          {
+            "speaker": "JULIA",
+            "text": "Ja, beide online. So müssen wir nicht an der Kasse warten."
+          },
+          {
+            "speaker": "MARKUS",
+            "text": "Sollen wir etwas zu essen mitnehmen?"
+          },
+          {
+            "speaker": "JULIA",
+            "text": "Nein, dort gibt es mehrere Stände. Ich möchte aber eine Flasche Wasser dabeihaben."
+          },
+          {
+            "speaker": "MARKUS",
+            "text": "Was machen wir, wenn es regnet?"
+          },
+          {
+            "speaker": "JULIA",
+            "text": "Ein Teil der Workshops ist dann in der großen Halle. Die Pflanzenstände bleiben draußen, aber die Vorträge finden drinnen statt."
+          },
+          {
+            "speaker": "MARKUS",
+            "text": "Dann nehme ich eine leichte Regenjacke mit. Warm soll es zwar bleiben, aber am Fluss kann es windig werden."
+          },
+          {
+            "speaker": "JULIA",
+            "text": "Gute Idee. Wollen wir bis zum Abend bleiben?"
+          },
+          {
+            "speaker": "MARKUS",
+            "text": "Nicht zu lange. Wenn wir gegen fünf zurückfahren, sind wir vor dem Abendessen zu Hause."
+          },
+          {
+            "speaker": "JULIA",
+            "text": "Einverstanden. Ich schicke dir später noch den Zugfahrplan."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-03",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-03",
+          "part": 3
+        }
+      ]
+    },
+    {
+      "fingerprint": "639800e6da3ace7891b9457f7e57d20bacdb8f4e87ef6c67620a340dd9aac272",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/639800e6da3ace7891b9457f7e57d20bacdb8f4e87ef6c67620a340dd9aac272",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "per-turn-pcm-assembly",
+        "estimated_requests": 9,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Goethe B1-Radiodiskussion, drei klar unterscheidbare Sprecherrollen, etwa 135 Wörter pro Minute, kurze natürliche Wechselpausen, zweimal abspielen.",
+        "voices": {
+          "MOD": "Orus",
+          "HÄNDLER": "Algieba",
+          "LEHRERIN": "Aoede"
+        },
+        "turns": [
+          {
+            "speaker": "MOD",
+            "text": "Guten Abend und willkommen zu unserer Gesprächsrunde. Heute sprechen wir darüber, wie unsere Stadt den Verkehr sicherer und umweltfreundlicher machen kann. Herr Lang, Sie führen einen Fahrradladen. Was ist aus Ihrer Sicht besonders dringend?"
+          },
+          {
+            "speaker": "HÄNDLER",
+            "text": "Es fehlen sichere Radwege, vor allem an den großen Kreuzungen. Viele Menschen fahren nur deshalb mit dem Auto, weil sie sich auf dem Fahrrad unsicher fühlen. Wenn wir Unfälle vermeiden, sparen wir außerdem Geld für Reparaturen und medizinische Versorgung."
+          },
+          {
+            "speaker": "LEHRERIN",
+            "text": "Ich sehe das jeden Morgen vor der Schule. Viele Eltern haben Angst, wenn Kinder zwischen parkenden Autos die Straße überqueren. Ein sicherer Weg bis zum Schultor würde wirklich helfen."
+          },
+          {
+            "speaker": "MOD",
+            "text": "Sollte man die Autos dann ganz aus der Innenstadt verbannen?"
+          },
+          {
+            "speaker": "HÄNDLER",
+            "text": "Das wäre zu einfach. Geschäfte brauchen Lieferungen, und Lieferfahrzeuge müssen zeitweise in die Innenstadt fahren können. Man könnte aber Lieferzeiten festlegen und den übrigen Verkehr reduzieren."
+          },
+          {
+            "speaker": "LEHRERIN",
+            "text": "Auch die Busse müssen besser fahren. Am frühen Abend wartet man manchmal sehr lange. Familien, die außerhalb wohnen, können nicht immer auf das Auto verzichten, wenn der Bus nur selten kommt."
+          },
+          {
+            "speaker": "MOD",
+            "text": "Was halten Sie von Parkplätzen am Stadtrand?"
+          },
+          {
+            "speaker": "LEHRERIN",
+            "text": "Das kann die Luft im Zentrum verbessern, wenn von dort gute Busse und sichere Radwege weiterführen. Wichtig ist, dass Anwohner frühzeitig mitplanen können. Sie kennen gefährliche Stellen im Alltag besser als ein Büro am anderen Ende der Stadt."
+          },
+          {
+            "speaker": "MOD",
+            "text": "Vielen Dank. Wir halten fest: sichere Wege, gute Verbindungen und eine Planung gemeinsam mit den Menschen vor Ort gehören zusammen."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-03",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-03",
+          "part": 4
+        }
+      ]
+    },
+    {
+      "fingerprint": "8995c1893cc0d6a4161c7fcd2a5c8a3837560fd07cee8c09620e33ae2f9de116",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/8995c1893cc0d6a4161c7fcd2a5c8a3837560fd07cee8c09620e33ae2f9de116",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Ansagen, etwa 130 Wörter pro Minute. Die fünf Meldungen werden jeweils zweimal abgespielt, mit einer kurzen natürlichen Pause zwischen den Meldungen. Keine Musik oder Geräusche.",
+        "voices": {
+          "Ansage": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Ansage",
+            "text": "Achtung auf Gleis 3. Der Regionalzug nach Bonn fährt heute nicht von Gleis 3, sondern von Gleis 5 ab. Die Abfahrt bleibt um 8 Uhr 17."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Die Stadtbibliothek schließt am Samstag schon um 13 Uhr. Wer Bücher zurückgeben möchte, kann sie bis 12.45 Uhr am Automaten neben dem Haupteingang abgeben."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "An der Fahrradstation am Markt funktioniert die App heute nicht. Scannen Sie bitte den QR-Code am Fahrrad oder fragen Sie den Mitarbeiter im roten Informationswagen."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Ihre Sprechstunde bei Dr. Keller findet nicht am Mittwoch, sondern am Donnerstag statt. Bitte kommen Sie zehn Minuten früher, damit wir Ihre Daten aufnehmen können."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Am Sonntag beginnt die Führung durch das Stadtmuseum um 11 Uhr. Treffpunkt ist nicht an der Kasse, sondern im Innenhof vor dem großen Brunnen."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-04",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-04",
+          "part": 1
+        }
+      ]
+    },
+    {
+      "fingerprint": "88d0c3096ff8bdc3914bc3653bad0cfbaf45b398c9896ebcfa33c9379dd9cb10",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/88d0c3096ff8bdc3914bc3653bad0cfbaf45b398c9896ebcfa33c9379dd9cb10",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürlich und klar, etwa 130 Wörter pro Minute; keine Musik oder Geräusche.",
+        "voices": {
+          "Interviewerin": "Kore",
+          "Frau Yilmaz": "Charon"
+        },
+        "turns": [
+          {
+            "speaker": "Interviewerin",
+            "text": "Frau Yilmaz, wie ist das Reparaturcafé entstanden?"
+          },
+          {
+            "speaker": "Frau Yilmaz",
+            "text": "Mein Vater hatte ein altes Radio, das plötzlich nicht mehr funktionierte. Er wollte es nicht wegwerfen. Ein Nachbar half uns bei der Reparatur. Dabei kam mir die Idee, solche Hilfe auch anderen anzubieten."
+          },
+          {
+            "speaker": "Interviewerin",
+            "text": "Wie viele Menschen arbeiten heute mit?"
+          },
+          {
+            "speaker": "Frau Yilmaz",
+            "text": "Im Moment sind wir sieben Ehrenamtliche. Wir reparieren kleine Haushaltsgeräte und Fahrräder. Für große Maschinen und Kleidung haben wir weder Platz noch passende Fachleute."
+          },
+          {
+            "speaker": "Interviewerin",
+            "text": "Muss man sich vorher anmelden?"
+          },
+          {
+            "speaker": "Frau Yilmaz",
+            "text": "Nein. Man kann einfach vorbeikommen. Das Café öffnet jeden zweiten Samstag von zehn bis dreizehn Uhr im Raum neben der Stadtbibliothek."
+          },
+          {
+            "speaker": "Interviewerin",
+            "text": "Was kostet die Hilfe?"
+          },
+          {
+            "speaker": "Frau Yilmaz",
+            "text": "Die Reparatur selbst ist kostenlos. Wenn ein Ersatzteil nötig ist, bezahlt man nur dieses Teil. Wir freuen uns über freiwillige Spenden, aber niemand muss etwas geben."
+          },
+          {
+            "speaker": "Interviewerin",
+            "text": "Was ist Ihnen am Projekt besonders wichtig?"
+          },
+          {
+            "speaker": "Frau Yilmaz",
+            "text": "Es geht nicht nur darum, Geld zu sparen. Wir möchten zeigen, dass viele Dinge noch brauchbar sind. Wenn wir sie reparieren, entsteht weniger Müll und man lernt vielleicht selbst etwas dazu."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-04",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-04",
+          "part": 2
+        }
+      ]
+    },
+    {
+      "fingerprint": "cbba56ab46c20fed7ff18091d4fc5c69cb6bda288e2308e5a4c30751ae3719e0",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/cbba56ab46c20fed7ff18091d4fc5c69cb6bda288e2308e5a4c30751ae3719e0",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürlich und klar, etwa 130 Wörter pro Minute; keine Musik oder Geräusche.",
+        "voices": {
+          "Nora": "Kore",
+          "Tim": "Charon"
+        },
+        "turns": [
+          {
+            "speaker": "Nora",
+            "text": "Wie war es gestern beim Nachbarschaftsfest?"
+          },
+          {
+            "speaker": "Tim",
+            "text": "Sehr schön. Es war im Park, nicht auf dem Schulhof. Viele Familien waren da."
+          },
+          {
+            "speaker": "Nora",
+            "text": "Ich dachte, die Band hätte draußen gespielt."
+          },
+          {
+            "speaker": "Tim",
+            "text": "Wegen des Regens war sie im Gemeindesaal. Das Essen draußen wurde später in die Halle gebracht."
+          },
+          {
+            "speaker": "Nora",
+            "text": "Hast du beim Stand mitgeholfen?"
+          },
+          {
+            "speaker": "Tim",
+            "text": "Ja, ich habe Getränke verkauft. Meine Schwester hat die Kinder geschminkt."
+          },
+          {
+            "speaker": "Nora",
+            "text": "Und wann war Schluss?"
+          },
+          {
+            "speaker": "Tim",
+            "text": "Um halb zehn. Die Musik musste früh enden, weil heute Morgen ein Lauftraining im Park stattfindet."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-04",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-04",
+          "part": 3
+        }
+      ]
+    },
+    {
+      "fingerprint": "4b86152e8beb420b644a0a2d53508b790f6b989309642733a7dfd50e7919de46",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/4b86152e8beb420b644a0a2d53508b790f6b989309642733a7dfd50e7919de46",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "per-turn-pcm-assembly",
+        "estimated_requests": 10,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürlich und klar, etwa 130 Wörter pro Minute; keine Musik oder Geräusche.",
+        "voices": {
+          "Moderator": "Kore",
+          "Frau Roth": "Charon",
+          "Herr Seidel": "Sulafat"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Willkommen zu unserer Sendung. Heute sprechen wir über Homeoffice. Frau Roth, was ist für Sie der größte Vorteil?"
+          },
+          {
+            "speaker": "Frau Roth",
+            "text": "Ich kann meinen Arbeitstag besser einteilen. Wenn ich morgens konzentriert arbeiten muss, beginne ich früh und mache später eine längere Pause."
+          },
+          {
+            "speaker": "Herr Seidel",
+            "text": "Das klingt gut, aber für mich ist die Grenze zwischen Arbeit und Freizeit wichtig. Zu Hause schaue ich oft noch am Abend in meine E-Mails."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Frau Roth, wie halten Sie Kontakt zum Team?"
+          },
+          {
+            "speaker": "Frau Roth",
+            "text": "Wir haben jeden Dienstag eine kurze Videokonferenz. Für schwierige Fragen rufe ich lieber direkt an, statt lange Nachrichten zu schreiben."
+          },
+          {
+            "speaker": "Herr Seidel",
+            "text": "Mir fehlt der spontane Austausch in der Küche. Viele kleine Fragen werden im Büro schnell geklärt."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Kann Homeoffice auch Kosten sparen?"
+          },
+          {
+            "speaker": "Frau Roth",
+            "text": "Ja, ich fahre weniger mit dem Auto. Das spart Geld und Zeit. Mein Arbeitgeber hat mir außerdem einen Bildschirm für zu Hause gegeben."
+          },
+          {
+            "speaker": "Herr Seidel",
+            "text": "Für mich passt eine Mischung am besten. Zwei Tage zu Hause und drei Tage im Büro wären ideal."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Vielen Dank für das Gespräch."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-04",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-04",
+          "part": 4
+        }
+      ]
+    },
+    {
+      "fingerprint": "90819296c62af65bcf96ca903bd3f4ff3dd4b4ba11a267dd210805c7affd3f9d",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/90819296c62af65bcf96ca903bd3f4ff3dd4b4ba11a267dd210805c7affd3f9d",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Ansagen, etwa 130 Wörter pro Minute; keine Musik oder Geräusche.",
+        "voices": {
+          "Ansage": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Ansage",
+            "text": "Die Volkshochschule informiert: Anmelden können Sie sich noch bis Freitag online oder persönlich im Büro. Der Fotokurs beginnt am Mittwoch um 18 Uhr und dauert sechs Wochen."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Achtung: Der Bus zum Flughafen fährt heute wegen der Baustelle nicht am Hauptbahnhof ab. Bitte benutzen Sie die Haltestelle am Theater. Der nächste Bus fährt um 10 Uhr 20."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Wegen des großen Interesses findet der Vortrag heute im großen Saal im Erdgeschoss statt. Bitte halten Sie am Eingang Ihre Eintrittskarte bereit."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Unsere Praxis ist am Freitag nur von acht bis zwölf Uhr für Sie da. Bitte bringen Sie Ihre Versicherungskarte und, falls vorhanden, den Medikamentenplan mit."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Die Fahrräder können Sie samstags und sonntags ausleihen. Samstags kostet die Ausleihe fünf Euro; nur am Sonntag ist sie kostenlos. Samstags sind wir von neun bis fünfzehn Uhr geöffnet."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-05",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-05",
+          "part": 1
+        }
+      ]
+    },
+    {
+      "fingerprint": "f22933345412d77c1b98af8e440ccc508ba034301072e3ad2412e8fa48befb40",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/f22933345412d77c1b98af8e440ccc508ba034301072e3ad2412e8fa48befb40",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürlich, klar artikuliert, etwa 130 Wörter pro Minute. Keine Musik oder Geräusche.",
+        "voices": {
+          "Moderatorin": "Kore",
+          "Herr Lang": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderatorin",
+            "text": "Willkommen bei Beruf und Alltag. Heute sprechen wir über eine berufliche Neuorientierung. Herr Lang, Sie haben mit 46 Jahren eine Weiterbildung zum Fahrradmechatroniker gemacht. Warum?"
+          },
+          {
+            "speaker": "Herr Lang",
+            "text": "Ich war lange im Büro tätig, aber ich wollte mehr praktisch arbeiten. Fahrräder haben mich schon immer interessiert. Als mein Betrieb umorganisiert wurde, habe ich die Gelegenheit genutzt."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Wie haben Sie den passenden Kurs gefunden?"
+          },
+          {
+            "speaker": "Herr Lang",
+            "text": "Ich habe zuerst bei der Arbeitsagentur nachgefragt. Dort bekam ich eine Liste mit mehreren Angeboten. Ich entschied mich für einen Kurs am Abend, damit ich tagsüber weiterarbeiten konnte."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Was war für Sie besonders schwierig?"
+          },
+          {
+            "speaker": "Herr Lang",
+            "text": "Am Anfang hatte ich Angst vor der Prüfung in Mathematik. Die Gruppe war aber klein, und wir konnten jederzeit Fragen stellen. Außerdem habe ich mit einem Kollegen zusammen gelernt."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Wie sieht Ihr Arbeitsalltag heute aus?"
+          },
+          {
+            "speaker": "Herr Lang",
+            "text": "Ich arbeite in einer Werkstatt und berate auch Kundinnen und Kunden. Besonders schön ist, dass ich am Abend sehe, was ich geschafft habe. Manchmal ist es körperlich anstrengend."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Was raten Sie anderen, die noch unsicher sind?"
+          },
+          {
+            "speaker": "Herr Lang",
+            "text": "Man sollte sich gut informieren und mit Menschen sprechen, die den Beruf schon kennen. Ein Praktikum kann helfen. Und man muss nicht alles sofort entscheiden."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-05",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-05",
+          "part": 2
+        }
+      ]
+    },
+    {
+      "fingerprint": "8f6443ba4f04568d2d3e811a2dbe34c6d4c3050037844d8578c8dcc66217c7fe",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/8f6443ba4f04568d2d3e811a2dbe34c6d4c3050037844d8578c8dcc66217c7fe",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürlich, klar artikuliert, etwa 130 Wörter pro Minute. Keine Musik oder Geräusche.",
+        "voices": {
+          "Reporter": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Reporter",
+            "text": "Das Stadtbad West hat nach einer Renovierung wieder geöffnet. Die Arbeiten dauerten vier Monate; währenddessen blieb das Bad geschlossen. Jetzt gibt es einen barrierefreien Eingang und einen neuen Aufzug zur Galerie. Das große Becken ist weiterhin 25 Meter lang. Neu ist ein kleiner Ruhebereich mit Liegestühlen, der täglich ab 10 Uhr geöffnet ist. Familien können am Samstagvormittag an einem Schwimmkurs teilnehmen; dafür muss man sich spätestens drei Tage vorher anmelden. Die Eintrittspreise sind gleich geblieben. Kinder unter sechs Jahren haben weiterhin freien Eintritt, wenn eine erwachsene Person sie begleitet. Im Sommer sollen außerdem einzelne Abendstunden länger geöffnet sein. Welche Tage das betrifft, will die Stadt erst im Juni bekannt geben."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-05",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-05",
+          "part": 3
+        }
+      ]
+    },
+    {
+      "fingerprint": "0c79ebee2ceac0687cf536c17cf43e22de421475c4b975163dedecc922d0a2d3",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/0c79ebee2ceac0687cf536c17cf43e22de421475c4b975163dedecc922d0a2d3",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "per-turn-pcm-assembly",
+        "estimated_requests": 10,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürlich, klar artikuliert, etwa 130 Wörter pro Minute. Keine Musik oder Geräusche.",
+        "voices": {
+          "Moderator": "Charon",
+          "Frau Neumann": "Sulafat",
+          "Herr Krüger": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Heute sprechen wir darüber, ob der Unterricht an Schulen später beginnen sollte. Frau Neumann, Sie sind Schülerin. Was halten Sie davon?"
+          },
+          {
+            "speaker": "Frau Neumann",
+            "text": "Ich fände einen Beginn um neun Uhr gut. Viele Jugendliche sind morgens noch müde. In der ersten Stunde kann ich mich oft nicht so gut konzentrieren."
+          },
+          {
+            "speaker": "Herr Krüger",
+            "text": "Ich verstehe das, aber für Eltern mit jüngeren Kindern ist ein späterer Start schwierig. Viele müssen früh zur Arbeit und können ihre Kinder nicht später zur Schule bringen."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Frau Neumann, würden Sie dafür am Nachmittag länger bleiben?"
+          },
+          {
+            "speaker": "Frau Neumann",
+            "text": "Ja, das wäre für mich in Ordnung. Ich würde lieber später anfangen und dafür etwas länger bleiben. Wichtig ist nur, dass Busse und Bahnen noch gut passen."
+          },
+          {
+            "speaker": "Herr Krüger",
+            "text": "Genau, die Verkehrsverbindungen muss man vorher prüfen. Auch Sportvereine beginnen ihre Angebote am Nachmittag. Die Schulen sollten mit ihnen sprechen."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Kann man die Idee erst einmal testen?"
+          },
+          {
+            "speaker": "Frau Neumann",
+            "text": "Das wäre sinnvoll. Vielleicht probiert eine Schule das für ein halbes Jahr aus und fragt danach die Schülerinnen und Schüler."
+          },
+          {
+            "speaker": "Herr Krüger",
+            "text": "Ein Versuch ist möglich. Die Eltern sollten aber vorher informiert werden und ihre Erfahrungen mitteilen können."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Vielen Dank für das Gespräch."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-05",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-05",
+          "part": 4
+        }
+      ]
+    },
+    {
+      "fingerprint": "6538d650900fa250654341800f6ecce8c2724fa4328ebf12ed9ed8d104abb009",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/6538d650900fa250654341800f6ecce8c2724fa4328ebf12ed9ed8d104abb009",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Artikulation, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Ansage": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Ansage",
+            "text": "Das Sportzentrum informiert: Sie können sich noch bis Dienstag anmelden. Der Schwimmkurs beginnt am Donnerstag um 17.30 Uhr und findet sechs Wochen lang statt."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Achtung am Bahnhof: Der Zug nach Mainz fällt heute wegen Bauarbeiten aus. Bitte nehmen Sie den Ersatzbus am Nordeingang. Er fährt um 9.40 Uhr."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Ihr Termin im Bürgerbüro findet nicht am Mittwoch, sondern am Donnerstag statt. Bitte bringen Sie ein aktuelles Passfoto mit."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Die Lesung in der Stadtbibliothek beginnt heute bereits um 19 Uhr. Der Einlass ist ab 18.30 Uhr. Eintrittskarten gibt es noch an der Abendkasse."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Der Wochenmarkt ist samstags von acht bis dreizehn Uhr geöffnet. Heute bekommen Sie zwei Kilo Äpfel für drei Euro."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-06",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-06",
+          "part": 1
+        }
+      ]
+    },
+    {
+      "fingerprint": "a90092d6454b0f859711b1fd9378b5127e7496aa97deaefb17ee28e61130eab7",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/a90092d6454b0f859711b1fd9378b5127e7496aa97deaefb17ee28e61130eab7",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Artikulation, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Moderatorin": "Kore",
+          "Herr Seifert": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderatorin",
+            "text": "Willkommen bei Stadt und Beruf. Herr Seifert, Sie arbeiten seit einem Jahr in einer offenen Werkstatt. Was kann man dort machen?"
+          },
+          {
+            "speaker": "Herr Seifert",
+            "text": "Man kann kleine Geräte reparieren und Werkzeuge benutzen. Viele Besucher kommen mit einem kaputten Toaster oder einem alten Radio. Wir helfen ihnen, selbst eine Lösung zu finden."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Wie haben Sie angefangen?"
+          },
+          {
+            "speaker": "Herr Seifert",
+            "text": "Ich habe früher oft allein zu Hause repariert. Eine Freundin schlug vor, das Wissen mit anderen zu teilen. Dann haben wir im Nachbarschaftshaus einen ersten Reparaturtag organisiert."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Muss man sich anmelden?"
+          },
+          {
+            "speaker": "Herr Seifert",
+            "text": "Für die Werkstatt am Samstag braucht man keinen Termin. Bei unseren Kursen ist eine Anmeldung nötig, weil es nur zehn Plätze gibt."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Welche Kosten entstehen?"
+          },
+          {
+            "speaker": "Herr Seifert",
+            "text": "Die Hilfe ist kostenlos. Wenn ein Ersatzteil gebraucht wird, bezahlen die Besucher nur das Material. Werkzeug und Kaffee stellen wir bereit."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Was wünschen Sie sich für die Zukunft?"
+          },
+          {
+            "speaker": "Herr Seifert",
+            "text": "Wir möchten auch am Mittwochabend öffnen. Dafür suchen wir noch eine Person, die sich mit kleinen Elektrogeräten auskennt."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-06",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-06",
+          "part": 2
+        }
+      ]
+    },
+    {
+      "fingerprint": "c3e79602fc5d180b3f44644b5ce66d5822846b373c717f463a88edc0f2719f44",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/c3e79602fc5d180b3f44644b5ce66d5822846b373c717f463a88edc0f2719f44",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Artikulation, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Reporter": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Reporter",
+            "text": "Die Stadt Lindenfeld hat vor einem Jahr begonnen, Bushaltestellen im Sommer angenehmer zu machen. Zuerst wurden an drei Haltestellen Sonnendächer aufgestellt. Die Stadt fragte danach Fahrgäste, welche Orte besonders heiß sind. Viele nannten die Haltestelle am Krankenhaus, deshalb kam dort im Juni ein weiteres Dach hinzu. An zwei anderen Orten pflanzte die Stadt Bäume. Die Arbeiten kosteten weniger als geplant, weil eine lokale Firma das Material günstiger lieferte. Die neuen Dächer schützen vor Sonne, aber noch nicht vor starkem Regen. Im nächsten Jahr sollen auch Sitzbänke mit Rückenlehne aufgestellt werden. Die Fahrgäste können ihre Wünsche bis Ende September online oder im Bürgerbüro einreichen. Eine zweite Umfrage ist für den kommenden Frühling geplant."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-06",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-06",
+          "part": 3
+        }
+      ]
+    },
+    {
+      "fingerprint": "2ce42dd8104e93fafc10a65fd1283de1dc0767884b29d30ce870b7aa0aeb1dce",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/2ce42dd8104e93fafc10a65fd1283de1dc0767884b29d30ce870b7aa0aeb1dce",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "per-turn-pcm-assembly",
+        "estimated_requests": 10,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Artikulation, etwa 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Moderator": "Charon",
+          "Frau Vogel": "Sulafat",
+          "Herr Lenz": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Heute sprechen wir über Bücher auf Papier und digitale Bücher. Frau Vogel, was lesen Sie lieber?"
+          },
+          {
+            "speaker": "Frau Vogel",
+            "text": "Ich mag gedruckte Bücher. Ich kann darin Notizen machen und blättern. Außerdem lese ich abends gern, ohne auf einen Bildschirm zu schauen."
+          },
+          {
+            "speaker": "Herr Lenz",
+            "text": "Für Reisen finde ich ein Lesegerät praktischer. Es ist leicht, und ich kann mehrere Bücher mitnehmen. Zu Hause lese ich aber oft weiterhin auf Papier."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Sind digitale Bücher günstiger?"
+          },
+          {
+            "speaker": "Frau Vogel",
+            "text": "Manche sind günstiger, aber nicht alle. Für neue Bücher zahle ich manchmal fast denselben Preis wie für eine gedruckte Ausgabe."
+          },
+          {
+            "speaker": "Herr Lenz",
+            "text": "Bei älteren Büchern gibt es viele kostenlose digitale Ausgaben. Das ist auch praktisch, wenn man ein bestimmtes Buch schnell sucht."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Was ist mit dem Ausleihen?"
+          },
+          {
+            "speaker": "Frau Vogel",
+            "text": "In unserer Bibliothek kann ich Bücher mitnehmen und später zurückgeben. Das gefällt mir, weil ich nicht alles kaufen muss."
+          },
+          {
+            "speaker": "Herr Lenz",
+            "text": "Digitale Ausleihe gibt es dort auch, aber die Anmeldung war für mich am Anfang nicht einfach. Die Bibliothek hat mir dann geholfen."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Vielen Dank für Ihre Meinungen."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-06",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-06",
+          "part": 4
+        }
+      ]
+    },
+    {
+      "fingerprint": "403574798b69e3effb380506cd13fa732181e3ee78b16e7ee27bd4a41eeccbf8",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/403574798b69e3effb380506cd13fa732181e3ee78b16e7ee27bd4a41eeccbf8",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Ansage": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Ansage",
+            "text": "Der Kurs „Deutsch im Beruf“ beginnt am 12. September. Die Anmeldung ist noch bis zum 5. September möglich. Der Unterricht findet mittwochs um 18 Uhr im Raum 12 statt."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Am Samstag fährt die Straßenbahn 4 wegen einer Baustelle nicht bis zum Zoo. Bitte steigen Sie an der Haltestelle Parkstraße in den Ersatzbus um."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Das Sommerkonzert im Stadtpark findet heute nicht auf der großen Wiese, sondern im Musikpavillon statt. Der Beginn bleibt um 19 Uhr 30."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Die Stadtbibliothek hat am Freitag länger geöffnet: bis 20 Uhr. Die Rückgabe von Büchern ist auch danach am Automaten neben dem Seiteneingang möglich."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Am Wertstoffmobil können Sie am Dienstag alte Batterien und kleine Elektrogeräte abgeben. Das Fahrzeug steht von 9 bis 12 Uhr hinter der Markthalle."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-07",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-07",
+          "part": 1
+        }
+      ]
+    },
+    {
+      "fingerprint": "2cc4982ddbcbd9c6b66425ac0e44108362b20e090969a4746ef33294f2b44930",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/2cc4982ddbcbd9c6b66425ac0e44108362b20e090969a4746ef33294f2b44930",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Moderatorin": "Kore",
+          "Herr Peters": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderatorin",
+            "text": "Willkommen bei „Zeit für Kinder“. Herr Peters, Sie lesen einmal pro Woche mit Kindern in der Stadtteilbibliothek. Wie kamen Sie dazu?"
+          },
+          {
+            "speaker": "Herr Peters",
+            "text": "Meine Enkel wohnen weit weg. Ich hatte am Nachmittag Zeit und wollte etwas mit Kindern machen. Eine Anzeige im Bürgerbüro hat mich auf das Projekt aufmerksam gemacht."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Was machen Sie bei den Treffen?"
+          },
+          {
+            "speaker": "Herr Peters",
+            "text": "Jedes Kind sucht selbst ein Buch aus. Wir lesen abwechselnd laut. Wenn ein schwieriges Wort kommt, erklären wir es gemeinsam. Es geht nicht um Noten."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Wie lange dauert ein Treffen?"
+          },
+          {
+            "speaker": "Herr Peters",
+            "text": "Ungefähr eine Stunde. Danach gibt es oft noch Zeit zum Malen oder für ein Gespräch. Die Kinder kommen aus zwei Grundschulen in der Nähe."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Was war für Sie am Anfang ungewohnt?"
+          },
+          {
+            "speaker": "Herr Peters",
+            "text": "Ich wollte zuerst zu viel helfen. Die Bibliothekarin hat mir gezeigt, dass Kinder selbst lesen sollen, auch wenn sie langsam sind."
+          },
+          {
+            "speaker": "Moderatorin",
+            "text": "Was würden Sie anderen Freiwilligen sagen?"
+          },
+          {
+            "speaker": "Herr Peters",
+            "text": "Man braucht keine pädagogische Ausbildung. Geduld und Interesse reichen. Vor dem ersten Treffen gibt es eine kurze Einführung in der Bibliothek."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-07",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-07",
+          "part": 2
+        }
+      ]
+    },
+    {
+      "fingerprint": "805c876e17bdbdae4eb19e23fa61612e9a5a8037fd0a61e915267f5bc4ba0f5f",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/805c876e17bdbdae4eb19e23fa61612e9a5a8037fd0a61e915267f5bc4ba0f5f",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Reporter": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Reporter",
+            "text": "Die Gemeinde Eichenfeld verteilt seit März Regentonnen an Haushalte mit Garten. Wer eine Tonne beantragen möchte, muss ein Formular im Bürgerbüro abgeben. Pro Grundstück wird nur eine Tonne ausgegeben. Die ersten zweihundert Tonnen waren nach drei Wochen vergeben. Die Gemeinde bezahlt einen Teil des Preises; die Familien zahlen noch 25 Euro selbst. Die Tonne wird nicht nach Hause geliefert. Sie kann freitags zwischen 14 und 18 Uhr am Bauhof abgeholt werden. Im Juni bietet die Umweltberaterin einen kostenlosen Vortrag über das Sammeln und Verwenden von Regenwasser an. Der Vortrag findet im Gemeindehaus statt, nicht im Bürgerbüro. Für Menschen ohne Garten plant die Gemeinde später ein gemeinsames Wasserbeet im Park."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-07",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-07",
+          "part": 3
+        }
+      ]
+    },
+    {
+      "fingerprint": "3a46d8bcf287b718c2546ba0432d0d7be884e19342652a3588c6581cae4e2a70",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/3a46d8bcf287b718c2546ba0432d0d7be884e19342652a3588c6581cae4e2a70",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "per-turn-pcm-assembly",
+        "estimated_requests": 10,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Moderator": "Charon",
+          "Frau Roth": "Sulafat",
+          "Herr Franke": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Heute sprechen wir über Mehrwegbecher in Cafés. Sollten alle Cafés ein Pfandsystem anbieten? Frau Roth, was meinen Sie?"
+          },
+          {
+            "speaker": "Frau Roth",
+            "text": "Ja, das wäre praktisch. Viele Leute kaufen unterwegs Kaffee und benutzen dann einen Einwegbecher. Wenn man den Becher überall zurückgeben kann, ist das Angebot leichter zu nutzen."
+          },
+          {
+            "speaker": "Herr Franke",
+            "text": "Ich bin nicht ganz überzeugt. Kleine Cafés haben wenig Platz für zusätzliche Becher. Außerdem müssen sie die Becher reinigen und lagern."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Frau Roth, würden Sie selbst Pfand bezahlen?"
+          },
+          {
+            "speaker": "Frau Roth",
+            "text": "Natürlich. Ein oder zwei Euro Pfand wären kein Problem. Wichtig ist, dass ich den Becher auch in einem anderen Café zurückgeben kann."
+          },
+          {
+            "speaker": "Herr Franke",
+            "text": "Eine gemeinsame Lösung könnte funktionieren. Aber sie muss für kleine Betriebe bezahlbar sein. Vielleicht könnte die Stadt bei der Anschaffung helfen."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Wie könnte man testen, ob das System angenommen wird?"
+          },
+          {
+            "speaker": "Frau Roth",
+            "text": "Man könnte es zuerst in einem Stadtteil ein halbes Jahr lang ausprobieren und danach die Kundinnen und Kunden fragen."
+          },
+          {
+            "speaker": "Herr Franke",
+            "text": "Und die Cafés sollten ihre Erfahrungen austauschen. Dann sieht man, ob Reinigung und Rückgabe im Alltag wirklich gut funktionieren."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Vielen Dank für das Gespräch."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-07",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-07",
+          "part": 4
+        }
+      ]
+    },
+    {
+      "fingerprint": "e4ccb979b19968ee22196491f84b4737208887dde136d9bb4aca62824d574e5f",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/e4ccb979b19968ee22196491f84b4737208887dde136d9bb4aca62824d574e5f",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Ansage": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Ansage",
+            "text": "Das Hallenbad Süd bleibt am Donnerstag wegen einer technischen Prüfung bis 15 Uhr geschlossen. Das Freibad am See ist ab 9 Uhr geöffnet."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Der Regionalzug nach Freiburg fährt heute von Gleis 3 ab. Fahrräder dürfen nur im letzten Wagen mitgenommen werden."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Die Fotoausstellung im Kulturhaus ist von Dienstag bis Sonntag geöffnet. Am Montag bleibt das Haus geschlossen. Der Eintritt ist frei."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Der Deutsch-Konversationstreff beginnt am Dienstag um 19 Uhr im Café Linde. Neue Teilnehmende können ohne Anmeldung kommen."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Der Fahrradverleih am Flussufer schließt am Samstag schon um 14 Uhr. Helme können dort nicht ausgeliehen werden."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-08",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-08",
+          "part": 1
+        }
+      ]
+    },
+    {
+      "fingerprint": "a3d2aefc5e2f55641b698e907241156026a88f21b6561d4b351d80377e5cc5ac",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/a3d2aefc5e2f55641b698e907241156026a88f21b6561d4b351d80377e5cc5ac",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Moderator": "Charon",
+          "Frau Krüger": "Sulafat"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Heute zu Gast ist Frau Krüger vom Naturkreis am See. Sie leitet eine Gruppe für Menschen, die Vögel beobachten möchten. Wie kann man mitmachen?"
+          },
+          {
+            "speaker": "Frau Krüger",
+            "text": "Man kann einfach zu einem unserer Treffen kommen. Wir treffen uns jeden zweiten Sonntagmorgen am kleinen Parkplatz beim Nordufer."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Braucht man ein Fernglas?"
+          },
+          {
+            "speaker": "Frau Krüger",
+            "text": "Es ist hilfreich, aber nicht notwendig. Der Verein hat drei Ferngläser, die man ausleihen kann. Wir erklären auch, woran man die häufigsten Vogelarten erkennt."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Wie lange ist die Gruppe normalerweise unterwegs?"
+          },
+          {
+            "speaker": "Frau Krüger",
+            "text": "Meistens etwa zwei Stunden. Wenn das Wetter sehr schlecht ist, sagen wir das Treffen über unsere Internetseite ab."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Muss man sich gut mit Vögeln auskennen?"
+          },
+          {
+            "speaker": "Frau Krüger",
+            "text": "Nein, die meisten sind Anfänger. Wir gehen langsam und machen oft Pausen. Wichtig ist, dass man leise bleibt und die Tiere nicht füttert."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Was gefällt Ihnen an der Gruppe besonders?"
+          },
+          {
+            "speaker": "Frau Krüger",
+            "text": "Man lernt viel, aber man ist auch draußen und trifft nette Menschen. Nach dem Spaziergang trinken wir manchmal zusammen einen Tee im Kiosk."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-08",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-08",
+          "part": 2
+        }
+      ]
+    },
+    {
+      "fingerprint": "3b3f5509d022ed8e81ae3ac5b1231000e74c78dba667cdfbcb1f58695f6506c1",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/3b3f5509d022ed8e81ae3ac5b1231000e74c78dba667cdfbcb1f58695f6506c1",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Reporter": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Reporter",
+            "text": "Der Wochenmarkt am Rathausplatz besteht seit sechs Jahren. Er findet jeden Samstag von acht bis dreizehn Uhr statt, auch im Winter. Nur an zwei Feiertagen im Jahr bleibt der Platz leer. Etwa zwanzig Händler verkaufen dort Obst, Gemüse, Käse, Brot und Blumen. Die meisten Betriebe kommen aus der Region, aber einige fahren bis zu sechzig Kilometer zum Markt. Alle Produkte sind frisch; Bio-Zertifikate haben jedoch nicht alle Anbieter. An einem Stand können Kinder samstags ab zehn Uhr kleine Brote formen. Viele Besucher bringen inzwischen eigene Taschen mit. Die Stadt hat außerdem neue Fahrradständer neben dem Markt aufgestellt. Wer mit dem Bus kommt, steigt an der Haltestelle Rathaus aus."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-08",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-08",
+          "part": 3
+        }
+      ]
+    },
+    {
+      "fingerprint": "8e4c32fee0f5f0a04de5aec6af2f0237f335b3b7b49ad320562e9dd15e5de1a8",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/8e4c32fee0f5f0a04de5aec6af2f0237f335b3b7b49ad320562e9dd15e5de1a8",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "per-turn-pcm-assembly",
+        "estimated_requests": 10,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürliche klare Aussprache, ca. 130 Wörter pro Minute; kurze natürliche Pausen.",
+        "voices": {
+          "Moderator": "Charon",
+          "Frau Seidel": "Sulafat",
+          "Herr May": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Heute sprechen wir über Einkaufen im Internet und in Geschäften vor Ort. Frau Seidel, wo kaufen Sie am liebsten?"
+          },
+          {
+            "speaker": "Frau Seidel",
+            "text": "Für Kleidung gehe ich gern in ein Geschäft. Ich kann die Sachen anprobieren und werde beraten. Bücher bestelle ich aber oft online, weil ich dort auch gebrauchte Ausgaben finde."
+          },
+          {
+            "speaker": "Herr May",
+            "text": "Ich bestelle vieles im Internet, besonders wenn ich wenig Zeit habe. Die Lieferung ist bequem. Trotzdem kaufe ich Lebensmittel fast immer im Laden im Viertel."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Was könnte mehr Menschen in die Geschäfte bringen?"
+          },
+          {
+            "speaker": "Frau Seidel",
+            "text": "Eine gute Beratung und kleine Veranstaltungen. In meiner Buchhandlung gibt es einmal im Monat eine Lesung, und danach bleibe ich oft noch dort."
+          },
+          {
+            "speaker": "Herr May",
+            "text": "Ich finde längere Öffnungszeiten hilfreich. Manche Geschäfte schließen schon, bevor ich von der Arbeit nach Hause komme."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Sollten lokale Geschäfte auch online verkaufen?"
+          },
+          {
+            "speaker": "Frau Seidel",
+            "text": "Ja, eine einfache Internetseite mit Öffnungszeiten und Angeboten wäre gut. Man muss nicht alles sofort liefern."
+          },
+          {
+            "speaker": "Herr May",
+            "text": "Ein Abholservice wäre praktisch. Man könnte online bestellen und die Ware später im Geschäft abholen."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Vielen Dank für Ihre Meinungen."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-08",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-08",
+          "part": 4
+        }
+      ]
+    },
+    {
+      "fingerprint": "279c60f6c5721c08df2087c2a4d218cf269a412f9f897357638242837f4d76f2",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/279c60f6c5721c08df2087c2a4d218cf269a412f9f897357638242837f4d76f2",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "German B1, natural and clearly articulated, about 130 words per minute; short natural pauses.",
+        "voices": {
+          "Ansage": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Ansage",
+            "text": "Die Volkshochschule informiert: Für den Fotokurs können Sie sich noch bis Sonntag anmelden. Der Kurs beginnt am Donnerstag um 17 Uhr 30 und dauert acht Wochen."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Der Regionalzug nach Ulm fährt heute nicht von Gleis 2, sondern von Gleis 4. Wegen einer technischen Störung hat er etwa zwanzig Minuten Verspätung."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Im Stadtmuseum gibt es am Sonntag um 11 Uhr einen Familienworkshop. Die Teilnahme kostet sechs Euro pro Kind; Papier und Farben sind im Preis enthalten."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Das Bürgerbüro bleibt am Mittwoch geschlossen. Bereits vereinbarte Termine werden am Donnerstag zur gleichen Uhrzeit nachgeholt."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Das Repair-Café öffnet am Samstag ausnahmsweise erst um 12 Uhr. Besucher können kleine Elektrogeräte und Fahrräder mitbringen; Ersatzteile sind nicht im Preis enthalten."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-09",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-09",
+          "part": 1
+        }
+      ]
+    },
+    {
+      "fingerprint": "f6489563257610e8755b5db5c4f1b6f4c10f5f42228f6bf3dbf587cd5ae89d54",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/f6489563257610e8755b5db5c4f1b6f4c10f5f42228f6bf3dbf587cd5ae89d54",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "German B1, natural and clearly articulated, about 130 words per minute; short natural pauses.",
+        "voices": {
+          "Moderator": "Charon",
+          "Frau Özdemir": "Sulafat"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Willkommen bei Stadtleben. Heute geht es um Lebensmittel teilen. Frau Özdemir, Sie organisieren seit einem Jahr einen Kühlschrank im Nachbarschaftshaus. Wie begann das Projekt?"
+          },
+          {
+            "speaker": "Frau Özdemir",
+            "text": "Ich habe gesehen, dass im kleinen Supermarkt nebenan jeden Abend noch gutes Brot übrig war. Gemeinsam mit zwei Nachbarn fragte ich die Besitzerin, ob wir Lebensmittel abholen dürfen."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Wer kann etwas in den Kühlschrank legen?"
+          },
+          {
+            "speaker": "Frau Özdemir",
+            "text": "Jede Person aus der Nachbarschaft kann Lebensmittel bringen oder mitnehmen. Wichtig ist, dass die Verpackung geschlossen ist und das Mindesthaltbarkeitsdatum noch nicht überschritten wurde."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Wann ist der Kühlschrank geöffnet?"
+          },
+          {
+            "speaker": "Frau Özdemir",
+            "text": "Das Nachbarschaftshaus ist werktags von neun bis 18 Uhr offen. Am Samstag gibt es eine kurze Öffnungszeit am Vormittag. Sonntags bleibt das Haus geschlossen."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Wie wird die Qualität kontrolliert?"
+          },
+          {
+            "speaker": "Frau Özdemir",
+            "text": "Ein Team schaut jeden Morgen nach dem Kühlschrank. Wenn etwas nicht mehr frisch ist, wird es sofort weggeworfen. Wir schreiben außerdem auf eine Liste, was hineingelegt wurde."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Was möchten Sie als Nächstes verbessern?"
+          },
+          {
+            "speaker": "Frau Özdemir",
+            "text": "Wir suchen noch eine Person, die einmal pro Woche beim Kontrollieren hilft. Außerdem wollen wir im Herbst einen Kochabend mit den geretteten Lebensmitteln organisieren."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-09",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-09",
+          "part": 2
+        }
+      ]
+    },
+    {
+      "fingerprint": "195f235c21695d7fb01420a4ffad82f85f650a41b01467835056a47b06859349",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/195f235c21695d7fb01420a4ffad82f85f650a41b01467835056a47b06859349",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klar und natürlich, etwa 130 Wörter pro Minute.",
+        "voices": {
+          "Reporter": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Reporter",
+            "text": "Die Stadt Lindenfeld hat ein neues Angebot für Lastenräder. Sechs Fahrräder stehen an drei Stationen. Einwohner können sie über eine kostenlose App reservieren. Die ersten zwei Stunden sind kostenlos; danach kostet jede weitere Stunde drei Euro. Ein Rad darf höchstens einen Tag ausgeliehen werden. Die Räder eignen sich besonders für Einkäufe und den Transport von Kindern. Einen Helm gibt es nicht dazu, aber an der Servicestelle kann man einen ausleihen. Im ersten Monat wurden die Fahrräder vor allem am Wochenende genutzt. Im Sommer möchte die Stadt eine Station am Bahnhof ergänzen. Zuerst muss sie prüfen, ob dort genug Platz vorhanden ist."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-09",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-09",
+          "part": 3
+        }
+      ]
+    },
+    {
+      "fingerprint": "79c6f91a8898035a2f586bfd98e8ccbd5dd77feeba82456544187b474466aaf0",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/79c6f91a8898035a2f586bfd98e8ccbd5dd77feeba82456544187b474466aaf0",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "per-turn-pcm-assembly",
+        "estimated_requests": 10,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klar und natürlich, etwa 130 Wörter pro Minute.",
+        "voices": {
+          "Moderator": "Charon",
+          "Frau Ebert": "Sulafat",
+          "Herr Vogt": "Algieba"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Heute diskutieren wir: Sollten Geschäfte nur noch Kartenzahlung anbieten? Frau Ebert, Sie führen ein kleines Café. Was denken Sie?"
+          },
+          {
+            "speaker": "Frau Ebert",
+            "text": "Ich möchte Bargeld weiterhin annehmen. Viele ältere Gäste zahlen lieber bar. Bei einem Stromausfall funktioniert das Kartenlesegerät auch nicht."
+          },
+          {
+            "speaker": "Herr Vogt",
+            "text": "Ich bezahle fast immer mit Karte. Das geht schnell und ich muss kein Kleingeld suchen. Trotzdem sollte jedes Geschäft selbst entscheiden können."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Frau Ebert, ist die Kartenzahlung für Ihr Café teuer?"
+          },
+          {
+            "speaker": "Frau Ebert",
+            "text": "Für jede Zahlung gibt es eine kleine Gebühr. Bei einem sehr kleinen Betrag merken wir das. Früher hatten wir einen Mindestbetrag, aber jetzt nicht mehr."
+          },
+          {
+            "speaker": "Herr Vogt",
+            "text": "Ich finde klare Preise wichtig. Wenn eine Gebühr anfällt, sollte sie nicht einfach den Kundinnen und Kunden zugeschoben werden."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Welche Lösung wäre für beide Seiten gut?"
+          },
+          {
+            "speaker": "Frau Ebert",
+            "text": "Beide Möglichkeiten anzubieten wäre am besten. Wir haben jetzt auch ein günstigeres Gerät, das mit dem Handy verbunden ist."
+          },
+          {
+            "speaker": "Herr Vogt",
+            "text": "Damit kann ich leben. Wichtig ist, dass man vor dem Bezahlen weiß, welche Möglichkeiten es gibt."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Vielen Dank für das Gespräch."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-09",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-09",
+          "part": 4
+        }
+      ]
+    },
+    {
+      "fingerprint": "fa1a0b524301c980ad29b302c78d63b397663aec0fdaea50e68e2ff485c8444b",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/fa1a0b524301c980ad29b302c78d63b397663aec0fdaea50e68e2ff485c8444b",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürlich und klar, ca. 130 Wörter pro Minute.",
+        "voices": {
+          "Ansage": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Ansage",
+            "text": "Das Kindertheater spielt am Sonntag das Stück „Der kleine Drache“. Beginn ist um 15 Uhr. Kindertickets kosten vier Euro, Erwachsene zahlen acht Euro."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Die Stadtbibliothek bleibt am Donnerstagvormittag geschlossen. Bücher können Sie am Seiteneingang in den Rückgabekasten legen."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Der Schwimmkurs für Anfänger beginnt am Montag um 16 Uhr 30. Bitte melden Sie Ihr Kind spätestens bis Mittwoch online an."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "An der Fahrradstation wurde ein roter Rucksack gefunden. Sie können ihn bis 18 Uhr im Büro neben dem Eingang abholen."
+          },
+          {
+            "speaker": "Ansage",
+            "text": "Das Sprachcafé findet am Freitag um 19 Uhr statt. Die Teilnahme ist kostenlos, aber Sie müssen sich vorher anmelden."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-10",
+          "part": 1
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-10",
+          "part": 1
+        }
+      ]
+    },
+    {
+      "fingerprint": "df319064d4f1db3ff556b9dbebb5919a7928feec74ea40ce2095f9b4a62f8f3d",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/df319064d4f1db3ff556b9dbebb5919a7928feec74ea40ce2095f9b4a62f8f3d",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, natürlich und klar, ca. 130 Wörter pro Minute.",
+        "voices": {
+          "Moderator": "Charon",
+          "Frau Keller": "Sulafat"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Willkommen bei Berufswahl heute. Frau Keller, Sie machen eine Ausbildung zur Elektronikerin für Solartechnik. Wie kamen Sie auf diesen Beruf?"
+          },
+          {
+            "speaker": "Frau Keller",
+            "text": "In der Schule mochte ich Physik, aber ich wusste lange nicht, was ich später arbeiten wollte. Bei einem Tag der offenen Tür durfte ich ein kleines Solarmodul selbst anschließen. Das hat mir gefallen."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Wie ist die Ausbildung organisiert?"
+          },
+          {
+            "speaker": "Frau Keller",
+            "text": "Ich bin drei Tage pro Woche im Betrieb und zwei Tage in der Berufsschule. Im Betrieb fahre ich manchmal mit einem Team zu Kundinnen und Kunden. Das ist interessant, aber man muss früh aufstehen."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Was war bisher schwierig?"
+          },
+          {
+            "speaker": "Frau Keller",
+            "text": "Am Anfang hatte ich Schwierigkeiten mit technischen Fachwörtern. Eine Kollegin hat mir geraten, ein kleines Heft zu führen. Ich schreibe dort neue Begriffe und Beispiele auf."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Was gefällt Ihnen besonders?"
+          },
+          {
+            "speaker": "Frau Keller",
+            "text": "Ich sehe, dass unsere Arbeit Energie spart. Bei einem Haus kann man später an der Anzeige erkennen, wie viel Strom die Anlage produziert."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Was möchten Sie nach dem Abschluss machen?"
+          },
+          {
+            "speaker": "Frau Keller",
+            "text": "Zuerst möchte ich ein Jahr Berufserfahrung sammeln. Danach überlege ich, eine Weiterbildung zur Technikerin zu machen."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-10",
+          "part": 2
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-10",
+          "part": 2
+        }
+      ]
+    },
+    {
+      "fingerprint": "6a030d5b876a47cc7c25094bc5d963e9bfe24a4df4f020b1f0f3364674e63e97",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/6a030d5b876a47cc7c25094bc5d963e9bfe24a4df4f020b1f0f3364674e63e97",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "single-request",
+        "estimated_requests": 1,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Standardaussprache, ca. 135 Wörter pro Minute, kurze natürliche Pausen; keine Musik und keine Geräusche.",
+        "voices": {
+          "Moderator": "Kore",
+          "Reporter": "Sulafat"
+        },
+        "turns": [
+          {
+            "speaker": "Moderator",
+            "text": "Guten Morgen. In unserer Reihe Stadt im Wandel geht es heute um Bäume in der Stadt. Sie spenden Schatten, doch viele junge Bäume brauchen in den ersten Jahren besondere Pflege. Unser Reporter Tim Seidel berichtet aus Neustadt."
+          },
+          {
+            "speaker": "Reporter",
+            "text": "Die Stadt hat im letzten Herbst 180 neue Bäume gepflanzt. Dabei wurden zuerst Straßen ausgewählt, an denen es wenig Schatten gibt. Anwohnerinnen und Anwohner konnten online Vorschläge machen. Die Fachleute prüften danach, ob unter dem Gehweg genug Platz für die Wurzeln ist."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Wie werden die jungen Bäume gepflegt?"
+          },
+          {
+            "speaker": "Reporter",
+            "text": "In den ersten zwei Jahren gießt ein städtisches Team sie regelmäßig. Im Sommer bekommen die Stämme zusätzlich große Wassersäcke. Diese geben das Wasser langsam an den Boden ab. An besonders heißen Tagen helfen auch freiwillige Nachbarn beim Gießen. Sie können sich dafür beim Grünflächenamt anmelden."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Kann man überall neue Bäume setzen?"
+          },
+          {
+            "speaker": "Reporter",
+            "text": "Leider nicht. Unter manchen Straßen liegen Leitungen für Strom und Wasser. Dort ist der Boden zu voll. Außerdem braucht jeder Baum genug Abstand zu Häusern und Straßenlaternen. Deshalb wird nicht jeder Vorschlag umgesetzt. Die Stadt informiert die Anwohner vorher mit einem Brief."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Was passiert, wenn ein Baum beschädigt ist?"
+          },
+          {
+            "speaker": "Reporter",
+            "text": "Wer einen kaputten Ast oder einen trockenen Baum sieht, kann das Grünflächenamt anrufen oder das Online-Formular nutzen. Die Telefonnummer steht auf der Internetseite der Stadt. Die Mitarbeitenden kontrollieren die Meldung und schicken, wenn nötig, ein Team."
+          },
+          {
+            "speaker": "Moderator",
+            "text": "Und wie geht das Projekt weiter?"
+          },
+          {
+            "speaker": "Reporter",
+            "text": "Im kommenden Frühjahr sollen weitere 120 Bäume dazukommen. Diesmal liegt der Schwerpunkt auf Schulwegen und Plätzen ohne Sitzgelegenheiten. Eine neue Baumschule ist noch nicht geplant. Die Pflanzen kommen weiterhin von einem regionalen Betrieb."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-10",
+          "part": 3
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-10",
+          "part": 3
+        }
+      ]
+    },
+    {
+      "fingerprint": "6c7bfba33514f317e6f98b0e6e35766362f3bb9c14e97792f7e86300d3ee9228",
+      "state": "pending-human-review-and-generation",
+      "cloudinary": {
+        "folder": "deutsch-erfolg/hoeren",
+        "type": "authenticated",
+        "resource_type": "video",
+        "public_id": "deutsch-erfolg/hoeren/6c7bfba33514f317e6f98b0e6e35766362f3bb9c14e97792f7e86300d3ee9228",
+        "format": "mp3",
+        "bitrate_kbps": 64,
+        "sample_rate_hz": 24000,
+        "channels": 1
+      },
+      "generation": {
+        "method": "per-turn-pcm-assembly",
+        "estimated_requests": 17,
+        "model": "gemini-3.8-flash-lite-tts",
+        "level": "b1",
+        "target_wpm": 132,
+        "style": "Deutsch B1, klare natürliche Standardaussprache, ca. 140 Wörter pro Minute, kurze natürliche Pausen; keine Musik und keine Geräusche.",
+        "voices": {
+          "Lea": "Sulafat",
+          "Jonas": "Orus",
+          "Herr Becker": "Kore"
+        },
+        "turns": [
+          {
+            "speaker": "Herr Becker",
+            "text": "Willkommen zur Schulrunde. Heute sprechen wir über den Vorschlag, mittwochs ein vegetarisches Mittagessen in der Mensa anzubieten. Herr Becker leitet die Küche. Lea und Jonas gehen auf unsere Schule."
+          },
+          {
+            "speaker": "Lea",
+            "text": "Ich finde die Idee gut, aber ich möchte wissen, ob das Essen wirklich satt macht. Bei manchen fleischlosen Gerichten in der Schule war die Portion ziemlich klein."
+          },
+          {
+            "speaker": "Jonas",
+            "text": "Ich freue mich darauf. Ich esse zu Hause oft vegetarisch und probiere gern neue Sachen. Wichtig ist nur, dass man weiterhin auswählen kann."
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "Das bleibt so. Am Mittwoch gibt es ein vegetarisches Gericht, aber niemand wird gezwungen, es zu nehmen. Wir möchten zunächst sehen, ob sich genug Schülerinnen und Schüler dafür interessieren."
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "Warum soll der neue Tag gerade am Mittwoch stattfinden?"
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "In einer Schülerumfrage haben viele einen Tag in der Mitte der Woche vorgeschlagen. Außerdem können wir mittwochs besonders gut frisches Gemüse von unserem regionalen Lieferanten bekommen."
+          },
+          {
+            "speaker": "Lea",
+            "text": "Und wird das Essen dann teurer?"
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "Nein. Wir planen mit saisonalem Gemüse und haben mit dem Lieferanten einen festen Preis vereinbart. Das vegetarische Gericht soll genauso viel kosten wie die anderen Mittagsgerichte."
+          },
+          {
+            "speaker": "Jonas",
+            "text": "Was passiert mit dem Gericht mit Fleisch, das es bisher mittwochs gab?"
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "Es verschwindet nicht von der Speisekarte. Wir bieten es an einem anderen Wochentag an. So bleibt die Auswahl in der Woche erhalten."
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "Wie erfahren die Schülerinnen und Schüler, welche Zutaten im Essen sind?"
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "An der Ausgabe hängen wir eine Karte mit den Zutaten auf. Allergene werden deutlich markiert. Bei Fragen können die Jugendlichen direkt mit dem Küchenteam sprechen."
+          },
+          {
+            "speaker": "Lea",
+            "text": "Das finde ich wichtig. Bei meinem Bruder muss man wegen einer Nussallergie sehr genau aufpassen."
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "Natürlich. Die Zutatenlisten liegen auch im Sekretariat aus. Wir nehmen die Allergien ernst und prüfen die Verpackungen sorgfältig."
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "Wie will die Schule herausfinden, ob der Versuch funktioniert?"
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "Nach sechs Wochen machen wir eine kurze anonyme Umfrage. Die Schülerinnen und Schüler können sagen, ob ihnen das Essen schmeckt und was wir ändern sollten. Danach entscheiden wir gemeinsam, ob wir das Angebot fortsetzen."
+          },
+          {
+            "speaker": "Herr Becker",
+            "text": "Vielen Dank für das Gespräch."
+          }
+        ]
+      },
+      "references": [
+        {
+          "provider": "goethe",
+          "package": "goethe-b1-modelltest-10",
+          "part": 4
+        },
+        {
+          "provider": "oesd",
+          "package": "oesd-b1-modelltest-10",
+          "part": 4
+        }
+      ]
+    }
+  ]
+}

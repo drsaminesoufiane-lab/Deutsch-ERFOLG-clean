@@ -1,0 +1,13 @@
+# Sprechen B1 : analyse acoustique indicative
+
+La capture est réservée aux simulations Goethe / ÖSD B1. Le consentement explicite, non précoché, précède le microphone et la connexion Live. Le serveur signe un consentement lié à l'utilisateur, à la tentative et à la question. Après remise, le navigateur transmet le WAV temporaire au serveur, qui l'envoie à Gemini sans identifiant de compte. Le fichier reste en mémoire du navigateur au plus 30 minutes et n'est jamais écrit dans Supabase. Une actualisation de page ou une expiration oblige à refaire la tâche. Seuls la transcription existante et le rapport pédagogique restent dans le flux de données SQL existant. Les réponses doivent éviter les données personnelles. L'analyse se fait après remise et les rapports existants sont réutilisés.
+
+Le modèle de repli existant est gemini-3.5-flash-lite. Les modèles 3.5 et 3.1 Flash-Lite acceptent l'audio en entrée. La qualité de l'évaluation et la fidélité des scores nécessitent une validation humaine sur des exemples consentis. Les résultats restent indicatifs. L'instruction d'examen et la configuration Live sont verrouillées dans le jeton éphémère. Un prompt ne garantit pas à lui seul la résistance à toutes les tentatives de détournement.
+
+## Conditions d'activation
+
+L'analyse reste désactivée tant que GEMINI_SPEAKING_AUDIO_POLICY n'est pas égal à adult-only-paid-terms-verified. Cette valeur représente une attestation administrative, pas une vérification automatique de l'âge ou du contrat. Ne la renseigner qu'après vérification documentée que le service respecte les conditions d'âge et de région Google et que le projet bénéficie effectivement des conditions de traitement requises. Le code n'active pas de facturation. Aucun appel d'audio étudiant n'a été effectué pendant les tests locaux.
+
+Les conditions Google exigent un public majeur. Pour les utilisateurs de l'EEE, de Suisse et du Royaume-Uni, elles exigent les conditions des services payants, y compris lorsque le quota est gratuit. Les services gratuits peuvent utiliser les données pour améliorer les produits et faire intervenir des personnes. Si les conditions ne sont pas satisfaites, laisser cette fonction désactivée. Voir https://ai.google.dev/gemini-api/terms et https://ai.google.dev/gemini-api/docs/audio.
+
+Les rapports sont réutilisés après remise. Le navigateur envoie les tâches successivement et une limite locale borne les requêtes simultanées par utilisateur sur chaque instance. Le quota du projet Gemini reste la limite globale. Les erreurs 429 sont affichées sans relance automatique. Vérifier dans AI Studio les quotas propres au projet avant activation.

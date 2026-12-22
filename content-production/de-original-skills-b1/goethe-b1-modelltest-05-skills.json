@@ -26,7 +26,53 @@
         "original": true,
         "parts": [
           {
-            "title": "Aufgabe 1 · Forumsbeitrag",
+            "title": "Aufgabe 1 · Persönliche E-Mail",
+            "instruction": "Deine Nachbarin Eva hat dich zu einem Ausflug eingeladen. Du kannst nicht mitkommen. Schreibe ihr: Bedanke dich, erkläre den Grund und schlage einen anderen Ausflug vor. Etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Ta voisine Eva t’a invité à une sortie. Tu ne peux pas venir. Écris-lui : remercie-la, explique pourquoi et propose une autre sortie. Environ 80 mots."
+              },
+              "en": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Your neighbour Eva invited you on a trip. You cannot go. Email her: thank her, explain why and suggest another trip. About 80 words."
+              },
+              "ar": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "دعتك جارتك إيفا إلى نزهة ولا تستطيع الذهاب. اكتب لها شاكراً ومبينًا السبب ومقترحًا نزهة أخرى. نحو 80 كلمة."
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m05-schreiben-01",
+                "prompt": "Deine Nachbarin Eva hat dich zu einem Ausflug eingeladen. Du kannst nicht mitkommen. Schreibe ihr: Bedanke dich, erkläre den Grund und schlage einen anderen Ausflug vor. Etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Ta voisine Eva t’a invité à une sortie. Tu ne peux pas venir. Écris-lui : remercie-la, explique pourquoi et propose une autre sortie. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your neighbour Eva invited you on a trip. You cannot go. Email her: thank her, explain why and suggest another trip. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "دعتك جارتك إيفا إلى نزهة ولا تستطيع الذهاب. اكتب لها شاكراً ومبينًا السبب ومقترحًا نزهة أخرى. نحو 80 كلمة."
+                  }
+                },
+                "max_words": 120
+              }
+            ],
+            "recommended_minutes": 20
+          },
+          {
+            "title": "Aufgabe 2 · Forumsbeitrag",
             "instruction": "In einem Online-Forum diskutieren Sie: Sollten Innenstädte an einem Tag pro Woche autofrei sein? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, nennen Sie Gründe, berichten Sie von einer Erfahrung und reagieren Sie auf eine andere Meinung.",
             "translations": {
               "fr": {
@@ -45,15 +91,15 @@
             "texts": [],
             "questions": [
               {
-                "id": "goethe-b1-m05-schreiben-01",
+                "id": "goethe-b1-m05-schreiben-02",
                 "prompt": "In einem Online-Forum diskutieren Sie: Sollten Innenstädte an einem Tag pro Woche autofrei sein? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, nennen Sie Gründe, berichten Sie von einer Erfahrung und reagieren Sie auf eine andere Meinung.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
                 ],
                 "translations": {
                   "fr": {
@@ -72,96 +118,50 @@
             "recommended_minutes": 25
           },
           {
-            "title": "Aufgabe 2 · Halbformelle E-Mail",
-            "instruction": "Ihre Nachbarin hat Sie zu einem Ausflug am Samstag eingeladen. Sie können nicht mitkommen. Schreiben Sie circa 80 Wörter: Bedanken Sie sich, erklären Sie den Grund, schlagen Sie einen anderen Termin vor und fragen Sie nach Einzelheiten.",
+            "title": "Aufgabe 3 · Formelle E-Mail",
+            "instruction": "Sie können morgen nicht zum vereinbarten Gespräch mit Ihrer Sprachpartnerin im Kursbüro kommen. Schreiben Sie dem Büro: Entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen neuen Termin. Etwa 40 Wörter.",
             "translations": {
               "fr": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "Votre voisine vous a invité à une excursion samedi, mais vous ne pouvez pas venir. Écrivez environ 80 mots : remerciez-la, expliquez pourquoi, proposez une autre date et demandez des précisions."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "Vous ne pouvez pas venir demain au rendez-vous prévu au bureau du cours. Écrivez au bureau : excusez-vous, expliquez pourquoi et demandez un autre rendez-vous. Environ 40 mots."
               },
               "en": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "Your neighbour invited you on an outing on Saturday, but you cannot come. Write about 80 words: thank her, explain why, suggest another date and ask for details."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "You cannot attend tomorrow’s appointment at the course office. Write to the office: apologize, explain why and request another appointment. About 40 words."
               },
               "ar": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "دعتك جارتك إلى نزهة يوم السبت لكنك لا تستطيع الذهاب. اكتب نحو 80 كلمة: اشكرها، واشرح السبب، واقترح موعدًا آخر، واسأل عن التفاصيل."
-              }
-            },
-            "texts": [],
-            "questions": [
-              {
-                "id": "goethe-b1-m05-schreiben-02",
-                "prompt": "Ihre Nachbarin hat Sie zu einem Ausflug am Samstag eingeladen. Sie können nicht mitkommen. Schreiben Sie circa 80 Wörter: Bedanken Sie sich, erklären Sie den Grund, schlagen Sie einen anderen Termin vor und fragen Sie nach Einzelheiten.",
-                "response_type": "text",
-                "options": [],
-                "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
-                ],
-                "translations": {
-                  "fr": {
-                    "prompt": "Votre voisine vous a invité à une excursion samedi, mais vous ne pouvez pas venir. Écrivez environ 80 mots : remerciez-la, expliquez pourquoi, proposez une autre date et demandez des précisions."
-                  },
-                  "en": {
-                    "prompt": "Your neighbour invited you on an outing on Saturday, but you cannot come. Write about 80 words: thank her, explain why, suggest another date and ask for details."
-                  },
-                  "ar": {
-                    "prompt": "دعتك جارتك إلى نزهة يوم السبت لكنك لا تستطيع الذهاب. اكتب نحو 80 كلمة: اشكرها، واشرح السبب، واقترح موعدًا آخر، واسأل عن التفاصيل."
-                  }
-                },
-                "max_words": 100
-              }
-            ],
-            "recommended_minutes": 25
-          },
-          {
-            "title": "Aufgabe 3 · Kurze Nachricht",
-            "instruction": "Sie können morgen nicht zum vereinbarten Termin mit Ihrer Sprachpartnerin kommen. Schreiben Sie circa 40 Wörter. Entschuldigen Sie sich, nennen Sie den Grund und schlagen Sie einen neuen Termin vor.",
-            "translations": {
-              "fr": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "Vous ne pouvez pas vous rendre demain au rendez-vous avec votre partenaire linguistique. Écrivez environ 40 mots : excusez-vous, donnez la raison et proposez une nouvelle date."
-              },
-              "en": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "You cannot attend tomorrow’s appointment with your language partner. Write about 40 words: apologise, give the reason and suggest another time."
-              },
-              "ar": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "لا تستطيع حضور الموعد غدًا مع شريكة اللغة. اكتب نحو 40 كلمة: اعتذر، واذكر السبب، واقترح موعدًا جديدًا."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "لا يمكنك حضور الموعد غدًا في مكتب الدورة. اكتب إلى المكتب معتذرًا واذكر السبب واطلب موعدًا آخر. نحو 40 كلمة."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m05-schreiben-03",
-                "prompt": "Sie können morgen nicht zum vereinbarten Termin mit Ihrer Sprachpartnerin kommen. Schreiben Sie circa 40 Wörter. Entschuldigen Sie sich, nennen Sie den Grund und schlagen Sie einen neuen Termin vor.",
+                "prompt": "Sie können morgen nicht zum vereinbarten Gespräch mit Ihrer Sprachpartnerin im Kursbüro kommen. Schreiben Sie dem Büro: Entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen neuen Termin. Etwa 40 Wörter.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–4 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz: 0–6 Punkte",
+                  "Strukturen: 0–6 Punkte"
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Vous ne pouvez pas vous rendre demain au rendez-vous avec votre partenaire linguistique. Écrivez environ 40 mots : excusez-vous, donnez la raison et proposez une nouvelle date."
+                    "prompt": "Vous ne pouvez pas venir demain au rendez-vous prévu au bureau du cours. Écrivez au bureau : excusez-vous, expliquez pourquoi et demandez un autre rendez-vous. Environ 40 mots."
                   },
                   "en": {
-                    "prompt": "You cannot attend tomorrow’s appointment with your language partner. Write about 40 words: apologise, give the reason and suggest another time."
+                    "prompt": "You cannot attend tomorrow’s appointment at the course office. Write to the office: apologize, explain why and request another appointment. About 40 words."
                   },
                   "ar": {
-                    "prompt": "لا تستطيع حضور الموعد غدًا مع شريكة اللغة. اكتب نحو 40 كلمة: اعتذر، واذكر السبب، واقترح موعدًا جديدًا."
+                    "prompt": "لا يمكنك حضور الموعد غدًا في مكتب الدورة. اكتب إلى المكتب معتذرًا واذكر السبب واطلب موعدًا آخر. نحو 40 كلمة."
                   }
                 },
-                "max_words": 50
+                "max_words": 60
               }
             ],
-            "recommended_minutes": 10
+            "recommended_minutes": 15
           }
         ]
       }
@@ -175,7 +175,7 @@
       "free_access": false,
       "content": {
         "title": "Goethe B1 · Sprechen · Modelltest 05 · Zusammenleben",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "skill": "sprechen",
         "catalog_number": 5,
@@ -208,10 +208,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -224,10 +225,10 @@
                     "prompt": "خططا معًا لحفلة في الحي. ناقشا المكان والموعد والطعام والمهام والإعلان. قدّما اقتراحات وتفاعلا معًا."
                   }
                 },
-                "response_seconds": 240
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
@@ -254,10 +255,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Gliederung und Zusammenhang: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–12 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -270,10 +272,10 @@
                     "prompt": "اختر: أ التعلم بالوسائل الرقمية أو ب وقت الفراغ دون هاتف ذكي. اعرض رأيك والمزايا والعيوب وتجربة وخلاصة. تحدث نحو دقيقتين."
                   }
                 },
-                "response_seconds": 120
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",
@@ -300,10 +302,8 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Angemessenheit der Rückmeldung: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -319,7 +319,7 @@
                 "response_seconds": 120
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 2
           }
         ]
       }

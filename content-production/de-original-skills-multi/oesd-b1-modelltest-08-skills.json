@@ -1763,7 +1763,7 @@
       "free_access": true,
       "content": {
         "title": "ÖSD B1 · Sprechen · Modelltest 08",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "skill": "sprechen",
         "catalog_number": 8,
@@ -1788,7 +1788,7 @@
                 "instruction": "خططا يوم مذاكرة قبل امتحان. ناقشا مكان الدراسة والاستراحات والمواد والمهام والجدول."
               }
             },
-            "recommended_minutes": 4,
+            "recommended_minutes": 3,
             "texts": [],
             "questions": [
               {
@@ -1797,10 +1797,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: relevant content and examples",
-                  "Kohärenz: clear and connected presentation",
-                  "Wortschatz/Grammatik: understandable B1 range and control",
-                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1815,7 +1816,8 @@
                   "ar": {
                     "prompt": "خططا يوم مذاكرة قبل امتحان. ناقشا مكان الدراسة والاستراحات والمواد والمهام والجدول."
                   }
-                }
+                },
+                "response_seconds": 180
               }
             ]
           },
@@ -1845,10 +1847,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: relevant content and examples",
-                  "Kohärenz: clear and connected presentation",
-                  "Wortschatz/Grammatik: understandable B1 range and control",
-                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                  "Erfüllung: 0–12 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1863,7 +1866,8 @@
                   "ar": {
                     "prompt": "تحدث نحو ثلاث دقائق عن «تعلم لغة»: كيف تتعلم، وما الذي يساعدك، والصعوبات، والهدف الذي تريد تحقيقه."
                   }
-                }
+                },
+                "response_seconds": 180
               }
             ]
           },
@@ -1893,10 +1897,8 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: relevant content and examples",
-                  "Kohärenz: clear and connected presentation",
-                  "Wortschatz/Grammatik: understandable B1 range and control",
-                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1911,7 +1913,8 @@
                   "ar": {
                     "prompt": "استمع إلى عرض شريكك عن تعلم اللغات. علّق بما يناسب واطرح سؤالًا."
                   }
-                }
+                },
+                "response_seconds": 120
               }
             ]
           }

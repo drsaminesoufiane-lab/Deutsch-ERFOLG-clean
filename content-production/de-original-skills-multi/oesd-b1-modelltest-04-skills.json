@@ -1769,7 +1769,7 @@
       "free_access": false,
       "content": {
         "title": "OESD B1 · Sprechen · Modelltest 04",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "skill": "sprechen",
         "catalog_number": 4,
@@ -1794,7 +1794,7 @@
                 "instruction": "خطط مع شريكك ليوم أنشطة في مدرستك اللغوية. ناقشا المكان والبرنامج وتقسيم المهام والمواد اللازمة وخطة بديلة عند سوء الطقس، واتخذا القرارات معًا."
               }
             },
-            "recommended_minutes": 4,
+            "recommended_minutes": 3,
             "texts": [],
             "questions": [
               {
@@ -1803,10 +1803,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: ideas and practical decisions",
-                  "Interaktion: propose, ask, respond and agree",
-                  "Wortschatz: familiar planning language",
-                  "Strukturen/Aussprache: understandable B1 speech"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1821,7 +1822,8 @@
                   "ar": {
                     "prompt": "خطط مع شريكك ليوم أنشطة في مدرستك اللغوية. ناقشا المكان والبرنامج وتقسيم المهام والمواد اللازمة وخطة بديلة عند سوء الطقس، واتخذا القرارات معًا."
                   }
-                }
+                },
+                "response_seconds": 180
               }
             ]
           },
@@ -1851,10 +1853,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: experience, examples and personal view",
-                  "Kohärenz: clear short presentation",
-                  "Wortschatz: familiar topic vocabulary",
-                  "Strukturen/Aussprache: understandable B1 speech"
+                  "Erfüllung: 0–12 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1869,7 +1872,8 @@
                   "ar": {
                     "prompt": "تحدث نحو ثلاث دقائق عن «الجوار الجيد». اذكر تجربة شخصية، وطرق مساعدة الجيران بعضهم لبعض، وما الأهم بالنسبة إليك."
                   }
-                }
+                },
+                "response_seconds": 180
               }
             ]
           },
@@ -1899,10 +1903,8 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: relevant feedback and question",
-                  "Interaktion: attentive response",
-                  "Wortschatz/Register: polite and appropriate",
-                  "Aussprache: understandable"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1917,7 +1919,8 @@
                   "ar": {
                     "prompt": "استمع إلى العرض القصير لشريكك. قدّم تعليقًا مناسبًا واطرح سؤالًا مرتبطًا بالعرض."
                   }
-                }
+                },
+                "response_seconds": 120
               }
             ]
           }

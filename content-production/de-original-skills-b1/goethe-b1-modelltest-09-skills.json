@@ -26,7 +26,53 @@
         "original": true,
         "parts": [
           {
-            "title": "Aufgabe 1 · Forumsbeitrag",
+            "title": "Aufgabe 1 · Persönliche E-Mail",
+            "instruction": "Dein Sprachkurs plant einen Museumsbesuch. Deine Freundin Lea organisiert ihn. Schreibe ihr: Bestätige deine Teilnahme, erkläre deine Verspätung und frage nach dem Treffpunkt. Etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Ton cours prévoit une visite au musée. Ton amie Lea l’organise. Écris-lui : confirme ta participation, explique ton retard et demande le lieu de rendez-vous. Environ 80 mots."
+              },
+              "en": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Your class plans a museum visit, organized by your friend Lea. Email her: confirm you are coming, explain your delay and ask where to meet. About 80 words."
+              },
+              "ar": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "تخطط دورتك لزيارة المتحف وتنظمها صديقتك ليا. اكتب لها مؤكدًا مشاركتك وموضحًا تأخرك وسائلًا عن مكان اللقاء. نحو 80 كلمة."
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m09-schreiben-01",
+                "prompt": "Dein Sprachkurs plant einen Museumsbesuch. Deine Freundin Lea organisiert ihn. Schreibe ihr: Bestätige deine Teilnahme, erkläre deine Verspätung und frage nach dem Treffpunkt. Etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Ton cours prévoit une visite au musée. Ton amie Lea l’organise. Écris-lui : confirme ta participation, explique ton retard et demande le lieu de rendez-vous. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your class plans a museum visit, organized by your friend Lea. Email her: confirm you are coming, explain your delay and ask where to meet. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "تخطط دورتك لزيارة المتحف وتنظمها صديقتك ليا. اكتب لها مؤكدًا مشاركتك وموضحًا تأخرك وسائلًا عن مكان اللقاء. نحو 80 كلمة."
+                  }
+                },
+                "max_words": 120
+              }
+            ],
+            "recommended_minutes": 20
+          },
+          {
+            "title": "Aufgabe 2 · Forumsbeitrag",
             "instruction": "In einem Forum steht die Frage: Ist es sinnvoll, eine Fremdsprache mit einer App zu lernen? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, nennen Sie Gründe, berichten Sie von einer Erfahrung und reagieren Sie auf einen Beitrag.",
             "translations": {
               "fr": {
@@ -45,15 +91,15 @@
             "texts": [],
             "questions": [
               {
-                "id": "goethe-b1-m09-schreiben-01",
+                "id": "goethe-b1-m09-schreiben-02",
                 "prompt": "In einem Forum steht die Frage: Ist es sinnvoll, eine Fremdsprache mit einer App zu lernen? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, nennen Sie Gründe, berichten Sie von einer Erfahrung und reagieren Sie auf einen Beitrag.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
                 ],
                 "translations": {
                   "fr": {
@@ -72,96 +118,50 @@
             "recommended_minutes": 25
           },
           {
-            "title": "Aufgabe 2 · Halbformelle E-Mail",
-            "instruction": "Ihr Sprachkurs plant einen gemeinsamen Besuch im Museum. Sie möchten teilnehmen, können aber erst später kommen. Schreiben Sie circa 80 Wörter: Bestätigen Sie Ihre Teilnahme, erklären Sie die Verspätung, fragen Sie nach dem Treffpunkt und bieten Sie Hilfe an.",
+            "title": "Aufgabe 3 · Formelle E-Mail",
+            "instruction": "Ihre Mentorin hat Ihnen bei der Prüfungsvorbereitung geholfen. Schreiben Sie ihr eine kurze E-Mail: Bedanken Sie sich, berichten Sie vom Ergebnis und schlagen Sie ein Gespräch vor. Etwa 40 Wörter.",
             "translations": {
               "fr": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "Votre cours de langue prévoit une visite au musée. Vous souhaitez participer, mais vous arriverez plus tard. Écrivez environ 80 mots : confirmez, expliquez votre retard, demandez le lieu de rendez-vous et proposez votre aide."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "Votre mentore vous a aidé à préparer l’examen. Écrivez-lui : remerciez-la, parlez du résultat et proposez un entretien. Environ 40 mots."
               },
               "en": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "Your language class is planning a museum visit. You want to join but will arrive later. Write about 80 words: confirm, explain your delay, ask where to meet and offer help."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "Your mentor helped you prepare for an exam. Write her a short email: thank her, tell her the result and suggest a meeting. About 40 words."
               },
               "ar": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "يخطط صف اللغة لزيارة متحف. تريد المشاركة لكنك ستصل متأخرًا. اكتب نحو 80 كلمة: أكد حضورك، واشرح التأخر، واسأل عن نقطة اللقاء، واعرض المساعدة."
-              }
-            },
-            "texts": [],
-            "questions": [
-              {
-                "id": "goethe-b1-m09-schreiben-02",
-                "prompt": "Ihr Sprachkurs plant einen gemeinsamen Besuch im Museum. Sie möchten teilnehmen, können aber erst später kommen. Schreiben Sie circa 80 Wörter: Bestätigen Sie Ihre Teilnahme, erklären Sie die Verspätung, fragen Sie nach dem Treffpunkt und bieten Sie Hilfe an.",
-                "response_type": "text",
-                "options": [],
-                "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
-                ],
-                "translations": {
-                  "fr": {
-                    "prompt": "Votre cours de langue prévoit une visite au musée. Vous souhaitez participer, mais vous arriverez plus tard. Écrivez environ 80 mots : confirmez, expliquez votre retard, demandez le lieu de rendez-vous et proposez votre aide."
-                  },
-                  "en": {
-                    "prompt": "Your language class is planning a museum visit. You want to join but will arrive later. Write about 80 words: confirm, explain your delay, ask where to meet and offer help."
-                  },
-                  "ar": {
-                    "prompt": "يخطط صف اللغة لزيارة متحف. تريد المشاركة لكنك ستصل متأخرًا. اكتب نحو 80 كلمة: أكد حضورك، واشرح التأخر، واسأل عن نقطة اللقاء، واعرض المساعدة."
-                  }
-                },
-                "max_words": 100
-              }
-            ],
-            "recommended_minutes": 25
-          },
-          {
-            "title": "Aufgabe 3 · Kurze Nachricht",
-            "instruction": "Ihre Mentorin hat Ihnen bei der Prüfungsvorbereitung geholfen. Schreiben Sie eine kurze Nachricht (circa 40 Wörter). Bedanken Sie sich, erzählen Sie kurz vom Ergebnis und schlagen Sie ein Treffen vor.",
-            "translations": {
-              "fr": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "Votre tutrice vous a aidé à préparer l’examen. Écrivez un message d’environ 40 mots : remerciez-la, dites brièvement le résultat et proposez une rencontre."
-              },
-              "en": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "Your mentor helped you prepare for an exam. Write a short message of about 40 words: thank her, briefly share the result and suggest meeting."
-              },
-              "ar": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "ساعدتك مرشدتك في التحضير للامتحان. اكتب رسالة قصيرة بنحو 40 كلمة: اشكرها، وأخبرها بالنتيجة بإيجاز، واقترح لقاءً."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "ساعدتك مرشدتك في التحضير للامتحان. اكتب لها رسالة قصيرة تشكرها وتذكر النتيجة وتقترح لقاءً. نحو 40 كلمة."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m09-schreiben-03",
-                "prompt": "Ihre Mentorin hat Ihnen bei der Prüfungsvorbereitung geholfen. Schreiben Sie eine kurze Nachricht (circa 40 Wörter). Bedanken Sie sich, erzählen Sie kurz vom Ergebnis und schlagen Sie ein Treffen vor.",
+                "prompt": "Ihre Mentorin hat Ihnen bei der Prüfungsvorbereitung geholfen. Schreiben Sie ihr eine kurze E-Mail: Bedanken Sie sich, berichten Sie vom Ergebnis und schlagen Sie ein Gespräch vor. Etwa 40 Wörter.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–4 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz: 0–6 Punkte",
+                  "Strukturen: 0–6 Punkte"
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Votre tutrice vous a aidé à préparer l’examen. Écrivez un message d’environ 40 mots : remerciez-la, dites brièvement le résultat et proposez une rencontre."
+                    "prompt": "Votre mentore vous a aidé à préparer l’examen. Écrivez-lui : remerciez-la, parlez du résultat et proposez un entretien. Environ 40 mots."
                   },
                   "en": {
-                    "prompt": "Your mentor helped you prepare for an exam. Write a short message of about 40 words: thank her, briefly share the result and suggest meeting."
+                    "prompt": "Your mentor helped you prepare for an exam. Write her a short email: thank her, tell her the result and suggest a meeting. About 40 words."
                   },
                   "ar": {
-                    "prompt": "ساعدتك مرشدتك في التحضير للامتحان. اكتب رسالة قصيرة بنحو 40 كلمة: اشكرها، وأخبرها بالنتيجة بإيجاز، واقترح لقاءً."
+                    "prompt": "ساعدتك مرشدتك في التحضير للامتحان. اكتب لها رسالة قصيرة تشكرها وتذكر النتيجة وتقترح لقاءً. نحو 40 كلمة."
                   }
                 },
-                "max_words": 50
+                "max_words": 60
               }
             ],
-            "recommended_minutes": 10
+            "recommended_minutes": 15
           }
         ]
       }
@@ -175,7 +175,7 @@
       "free_access": false,
       "content": {
         "title": "Goethe B1 · Sprechen · Modelltest 09",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "skill": "sprechen",
         "catalog_number": 9,
@@ -208,10 +208,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -224,10 +225,10 @@
                     "prompt": "خططا لمعرض صغير عن بلديكما في مدرسة اللغات. ناقشا المعروضات والصور والقاعة والدعوات والمهام."
                   }
                 },
-                "response_seconds": 240
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
@@ -254,10 +255,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
+                  "Erfüllung: 0–12 Punkte",
                   "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -270,10 +272,10 @@
                     "prompt": "اختر: أ العيش في مدينة كبيرة أو ب في مدينة صغيرة. اذكر رأيك والمزايا والعيوب وتجربة شخصية وخلاصة."
                   }
                 },
-                "response_seconds": 120
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",
@@ -300,10 +302,8 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -319,7 +319,7 @@
                 "response_seconds": 120
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 2
           }
         ]
       }
