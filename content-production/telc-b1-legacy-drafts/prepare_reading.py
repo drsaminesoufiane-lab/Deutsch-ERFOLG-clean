@@ -145,4 +145,4 @@ if __name__=='__main__':
  if args.check:
   if not OUT.exists() or OUT.read_text()!=data:raise SystemExit('Export stimmt nicht überein.')
  else:OUT.write_text(data)
- print('10 Lesen-Entwürfe, 100 Aufgaben')
+ print('10 Lesen-Entwürfe, 200 Aufgaben')

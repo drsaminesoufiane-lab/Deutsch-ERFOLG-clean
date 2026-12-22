@@ -72,7 +72,7 @@ def part(n, skill, idx, topic):
 
 def generate():
     if len(TOPICS) != 10 or any(len(t) != 4 or any(len(v) != 5 for v in t) for t in TOPICS):
-        raise ValueError('Expected 9 topics with 4 language versions')
+        raise ValueError('Expected 10 topics with 4 language versions')
     revisions = []
     for n,topic in enumerate(TOPICS[1:],2):
         for skill in ('schreiben','sprechen'):
