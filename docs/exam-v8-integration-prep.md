@@ -6,8 +6,8 @@ Cette branche prépare une intégration sélective. Aucun changement n'est inté
 
 - Base de départ : origin/main, 827a40c.
 - Parcours et simulateur : codex/hoeren-schreiben-sprechen-v8, 0188c37.
-- Production Hören : codex/exam-v8-audio-prep, bbc582d.
-- Brouillons telc B1 : codex/telc-b1-content, 46f45fd.
+- Production Hören : codex/exam-v8-audio-prep, d3c7224.
+- Brouillons telc B1 : codex/telc-b1-content, d2af4e8.
 
 Les branches sources restent indépendantes. Les fichiers partagés d'ADLER, de DE Arena, de Campus, les configurations et les migrations ne sont pas repris. Les changements d'autorisation de l'atelier pédagogique sont conservés depuis main.
 
