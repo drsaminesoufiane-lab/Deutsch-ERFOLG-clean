@@ -39,11 +39,19 @@ for(const rev of h){
  assert.deepEqual(rev.content.parts.map(p=>p.audio_exam.listen_count),[1,2,2])
  assert.deepEqual(rev.content.parts.map(p=>p.audio_exam.preparation_seconds),[30,60,30])
 }
-for(const rev of r)assert.deepEqual(rev.content.parts.map(p=>p.questions.length),[5,5,10])
+for(const rev of r){
+ assert.deepEqual(rev.content.parts.map(p=>p.questions.length),[5,5,10])
+ for(const part of [rev.content.parts[0],rev.content.parts[2]]){
+  const matches=part.questions.filter(q=>q.answer!==q.none)
+  assert.ok(part.questions.every(q=>q.unique))
+  assert.equal(new Set(matches.map(q=>q.answer)).size,matches.length)
+ }
+}
 for(const rev of s){
  assert.deepEqual(rev.content.parts.map(p=>p.questions.length),[10,10])
  assert.ok(rev.content.parts[0].questions.every(q=>q.options.length===3))
  const bank=rev.content.parts[1].questions
+ assert.ok(bank.every(q=>q.unique))
  assert.ok(bank.every(q=>q.options.length===15&&new Set(q.options).size===15))
  assert.equal(new Set(bank.map(q=>q.answer)).size,10)
 }
@@ -53,4 +61,4 @@ for(const rev of p){
  assert.equal(rev.content.parts.length,rev.content.skill==='schreiben'?1:3)
  for(const part of rev.content.parts)assert.ok(part.questions[0].rubric.length)
 }
-console.log('50 telc B1 drafts: 10 Lesen, 10 Hören, 10 Schreiben, 10 Sprechen, 10 Sprachbausteine. Import, evidence, translations and structure OK.')
+console.log('50 telc B1 drafts: 10 Lesen 1/2, 10 Hören, 10 Schreiben, 10 Sprechen, 10 Sprachbausteine. Import, evidence, translations and structure OK.')

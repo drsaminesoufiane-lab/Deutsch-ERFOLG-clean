@@ -1,5 +1,6 @@
 import {supabase} from '@/lib/supabase'
 import {verifiedHearingCues} from './hearing-cues'
+import {hearingPlayback} from './hearing-playback'
 import type {Provider,Level} from '@/components/exams/data'
 const key=(revision:string,provider:Provider,part:number,user:string)=>`de-hearing-v8:${provider}:${revision}:${part}:${user}`
 const cache=new Map<string,{blob:Blob;expiresAt:number}>()
@@ -14,17 +15,20 @@ export async function preloadHearing({revision,provider,level,parts,examMode=fal
  try{for(let part=0;part<parts;part++){
   const id=key(revision,provider,part,session.user);let blob=readCache(id)
   if(!blob){const response=await fetch('/api/hearing/audio',{method:'POST',headers:{Authorization:`Bearer ${session.token}`,'Content-Type':'application/json'},body:JSON.stringify({revision,provider,part}),signal});if(!response.ok)throw new Error('Audio validé indisponible. Le chronomètre n’a pas commencé.');blob=await response.blob();await saveCache(id,blob)}
-  if(examMode&&level==='b1'&&(provider==='goethe'||provider==='oesd')&&part===0&&!await verifiedHearingCues(blob))
-   throw new Error('Repères de lecture validés indisponibles. Le chronomètre n’a pas commencé.')
+  const policy=hearingPlayback(provider,level,part)
+  if(examMode&&policy.segments){
+   const cues=await verifiedHearingCues(blob)
+   if(!cues||cues.length!==policy.segments)throw new Error('Repères de lecture validés indisponibles. Le chronomètre n’a pas commencé.')
+  }
   await context.decodeAudioData(await blob.arrayBuffer())
  }}finally{await context.close()}
  return {ready:true,level}
 }
-export async function getHearingAudio({revision,provider,part,attempt,requireCues=false}:{revision:string;provider:Provider;part:number;attempt?:string;requireCues?:boolean}){
+export async function getHearingAudio({revision,provider,part,attempt,requireCues=0}:{revision:string;provider:Provider;part:number;attempt?:string;requireCues?:number}){
  const session=await accessToken(),id=key(revision,provider,part,session.user);let blob=readCache(id)
  if(!blob){const response=await fetch('/api/hearing/audio',{method:'POST',headers:{Authorization:`Bearer ${session.token}`,'Content-Type':'application/json'},body:JSON.stringify({revision,provider,part,attempt})});if(!response.ok)throw new Error('audio_temporarily_unavailable');blob=await response.blob();await saveCache(id,blob)}
  const cues=requireCues?await verifiedHearingCues(blob):undefined
- if(requireCues&&!cues)throw new Error('hearing_cues_unavailable')
+ if(requireCues&&cues?.length!==requireCues)throw new Error('hearing_cues_unavailable')
  return {url:URL.createObjectURL(blob),cues}
 }
 export const clearHearingAudio=(revision:string,provider:Provider)=>{const prefix=`de-hearing-v8:${provider}:${revision}:`;for(const id of cache.keys())if(id.startsWith(prefix))cache.delete(id);try{for(let i=sessionStorage.length-1;i>=0;i--){const id=sessionStorage.key(i);if(id?.startsWith(prefix))sessionStorage.removeItem(id)}}catch{}}

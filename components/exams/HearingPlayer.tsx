@@ -7,6 +7,7 @@ import s from './hearing-studio.module.css'
 import SegmentedHearingPlayer from './SegmentedHearingPlayer'
 import type {HearingCue} from '@/lib/exams/hearing-cues'
 import {hearingPreparation} from '@/lib/exams/hearing-preparation'
+import {hearingPlayback} from '@/lib/exams/hearing-playback'
 
 const wave=Array.from({length:42},(_,i)=>8+Math.round(27*Math.abs(Math.sin(i*1.77)*Math.cos(i*.39))))
 const clock=(seconds:number)=>Number.isFinite(seconds)?Math.floor(seconds/60)+':'+String(Math.floor(seconds%60)).padStart(2,'0'):'0:00'
@@ -16,10 +17,11 @@ export default function HearingPlayer({revision,provider,level,part,partIndex,mo
  const [cues,setCues]=useState<readonly HearingCue[]>()
  const [src,setSrc]=useState(''),[error,setError]=useState(''),[plays,setPlays]=useState(0),[rate,setRate]=useState(1),[retry,setRetry]=useState(0),[prep,setPrep]=useState(10)
  const [playing,setPlaying]=useState(false),[ended,setEnded]=useState(false),[position,setPosition]=useState(0),[duration,setDuration]=useState(0)
- const modularB1=(provider==='goethe'||provider==='oesd')&&level==='b1'
- const limit=mode==='exam'?(modularB1?([2,1,1,2][partIndex]??1):1):Infinity
+ const policy=hearingPlayback(provider,level,partIndex)
+ const segmented=mode==='exam'&&policy.segments>0
+ const limit=mode==='exam'?policy.count:Infinity
  const playKey='de-hearing-plays:'+attempt+':'+partIndex
- const preparation=mode==='exam'?hearingPreparation(provider,level,modelNumber,partIndex):10
+ const preparation=mode==='exam'?(policy.preparation??hearingPreparation(provider,level,modelNumber,partIndex)):10
  const callbacks=useRef({onTechnicalError,onReady})
  useEffect(()=>{callbacks.current={onTechnicalError,onReady}},[onTechnicalError,onReady])
  const play=useCallback(()=>{
@@ -34,20 +36,20 @@ export default function HearingPlayer({revision,provider,level,part,partIndex,mo
   let used=0
   if(mode==='exam'){try{const n=Number(localStorage.getItem(playKey)||0);if(Number.isInteger(n)&&n>=0)used=Math.min(limit,n)}catch{}}
   setPlays(used)
-  getHearingAudio({revision,provider,part:partIndex,attempt,requireCues:mode==='exam'&&modularB1&&partIndex===0}).then(value=>{
+  getHearingAudio({revision,provider,part:partIndex,attempt,requireCues:segmented?policy.segments:0}).then(value=>{
    if(!live){URL.revokeObjectURL(value.url);return}
    url.current=value.url;setSrc(value.url);setCues(value.cues);setError('');callbacks.current.onReady?.()
   }).catch(()=>{if(live){setError('L’audio est momentanément indisponible. Vos réponses sont conservées.');callbacks.current.onTechnicalError?.()}})
   return()=>{live=false;if(url.current){URL.revokeObjectURL(url.current);url.current=''}}
- },[revision,provider,partIndex,attempt,retry,mode,limit,playKey,preparation,modularB1])
+ },[revision,provider,partIndex,attempt,retry,mode,limit,playKey,preparation,segmented,policy.segments])
  useEffect(()=>{if(mode!=='exam'||!src||prep===0)return;const timer=window.setTimeout(()=>setPrep(n=>Math.max(0,n-1)),1000);return()=>window.clearTimeout(timer)},[mode,src,prep])
- useEffect(()=>{if(mode==='exam'&&!(modularB1&&partIndex===0)&&src&&prep===0&&plays===0)play()},[mode,src,prep,plays,play,modularB1,partIndex])
+ useEffect(()=>{if(mode==='exam'&&!segmented&&src&&prep===0&&plays===0)play()},[mode,src,prep,plays,play,segmented,partIndex])
  useEffect(()=>{if(mode!=='exam'||!ended||plays>=limit)return
   const timer=window.setTimeout(()=>play(),10000);return()=>window.clearTimeout(timer)
  },[mode,ended,plays,limit,play])
  useEffect(()=>{if(audio.current){audio.current.playbackRate=mode==='exam'?1:rate;audio.current.preservesPitch=true}},[rate,mode,src])
  const toggle=()=>{const a=audio.current;if(!a)return;if(!a.paused){if(mode==='practice')a.pause();return}if(mode==='exam'&&(prep>0||plays>=limit))return;play()}
- if(mode==='exam'&&modularB1&&partIndex===0&&src&&cues)return <SegmentedHearingPlayer key={attempt+':'+partIndex} src={src} cues={cues} attempt={attempt} part={partIndex} onTechnicalError={onTechnicalError} onReady={onReady}/>
+ if(segmented&&src&&cues)return <SegmentedHearingPlayer key={attempt+':'+partIndex} src={src} cues={cues} attempt={attempt} part={partIndex} repetitions={policy.count} preparation={preparation} onTechnicalError={onTechnicalError} onReady={onReady}/>
  const percent=duration?Math.min(100,position/duration*100):0
  return <section className={s.player} aria-label="Audio Hören">
   <div className={s.heading}><span className={s.icon}><Headphones size={20}/></span><div className={s.headingText}><small>{mode==='exam'?'Hören · Prüfung':'Hören · Training'}</small><strong>{part}</strong></div></div>
