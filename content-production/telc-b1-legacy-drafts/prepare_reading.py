@@ -67,10 +67,10 @@ def notices(n,part):
  rng=random.Random(n*91); selected=sorted(rng.sample(range(10),5))
  order=list(range(10));rng.shuffle(order)
  opts=[headings[i][0] for i in order]
- instr=['Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.',
-        'Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.',
-        'Read the five texts and match the headings. Five headings are not needed.',
-        'اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.']
+ instr=['Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.',
+        'Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.',
+        'Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.',
+        'اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.']
  qs=[]
  for j,i in enumerate(selected):
   evidence=texts[i]
@@ -78,7 +78,7 @@ def notices(n,part):
          'why':f'{headings[i][z+1]} — {trans[l][i]}'}
       for z,(l,label) in enumerate(zip(LANGS,('Titre du texte','Heading for text','عنوان النص')))}
   qs.append({'id':f'telc-b1-m{n:02}-lesen1-{j+1:02}','prompt':f'Welche Überschrift passt zu Text {j+1}?',
-    'options':opts,'weight':1,'answer':order.index(i),'why':f'„{headings[i][0]}“ fasst das Angebot zusammen. {evidence}',
+    'options':opts,'unique':True,'weight':1,'answer':order.index(i),'why':f'„{headings[i][0]}“ fasst das Angebot zusammen. {evidence}',
     'evidence':evidence,'translations':tr,'response_type':'choice'})
  return {'title':'Lesen · Teil 1','instruction':instr[0],
    'texts':[{'title':f'Text {j+1}','body':texts[i]} for j,i in enumerate(selected)],

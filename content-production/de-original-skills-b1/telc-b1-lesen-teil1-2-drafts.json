@@ -20,7 +20,7 @@
         "parts": [
           {
             "title": "Lesen · Teil 1",
-            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.",
+            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.",
             "texts": [
               {
                 "title": "Text 1",
@@ -45,7 +45,7 @@
             ],
             "translations": {
               "fr": {
-                "instruction": "Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.",
+                "instruction": "Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.",
                 "texts": [
                   "Cours du soir de photographie pour débutants, le mardi à partir de 19 h.",
                   "Vous cherchez un logement ? Mise en relation pour des chambres meublées destinées aux étudiants.",
@@ -55,7 +55,7 @@
                 ]
               },
               "en": {
-                "instruction": "Read the five texts and match the headings. Five headings are not needed.",
+                "instruction": "Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.",
                 "texts": [
                   "Evening photography course for beginners, Tuesdays from 7 pm.",
                   "Looking for accommodation? We help students find furnished rooms.",
@@ -65,7 +65,7 @@
                 ]
               },
               "ar": {
-                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.",
+                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.",
                 "texts": [
                   "دورة تصوير مسائية للمبتدئين كل ثلاثاء بدءًا من السابعة.",
                   "تبحث عن سكن؟ نساعد الطلاب في إيجاد غرف مفروشة.",
@@ -91,6 +91,7 @@
                   "Wandern in den Bergen",
                   "Hilfe am Computer für Senioren"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 4,
                 "why": "„Fotografieren am Abend“ fasst das Angebot zusammen. dienstags ab 19 Uhr, für Anfänger.",
@@ -162,6 +163,7 @@
                   "Wandern in den Bergen",
                   "Hilfe am Computer für Senioren"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 5,
                 "why": "„Zimmer für Studierende“ fasst das Angebot zusammen. Wohnung gesucht? Vermittlung möblierter Zimmer für Studierende.",
@@ -233,6 +235,7 @@
                   "Wandern in den Bergen",
                   "Hilfe am Computer für Senioren"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 1,
                 "why": "„Die Stadt mit Kindern entdecken“ fasst das Angebot zusammen. Sonntag, 10 Uhr. Kinder kostenlos.",
@@ -304,6 +307,7 @@
                   "Wandern in den Bergen",
                   "Hilfe am Computer für Senioren"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 6,
                 "why": "„Schwimmen für Erwachsene“ fasst das Angebot zusammen. Montag und Mittwoch, 18 Uhr.",
@@ -375,6 +379,7 @@
                   "Wandern in den Bergen",
                   "Hilfe am Computer für Senioren"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 7,
                 "why": "„Klavier für Fortgeschrittene“ fasst das Angebot zusammen. Klavierunterricht für Fortgeschrittene, Einzelstunden.",
@@ -954,6 +959,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 2,
+                "unique": true,
+                "none": 12,
                 "why": "Ingrid Noll liest am 8. Mai aus ihrem Kriminalroman.",
                 "weight": 0.5,
                 "evidence": "Am 8. Mai um 20 Uhr liest die Krimiautorin Ingrid Noll aus ihrem Roman Selige Witwen.",
@@ -1037,6 +1044,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Viking-Tours bietet Fahrten, aber keine Bootsvermietung an.",
                 "weight": 0.5,
                 "evidence": "",
@@ -1120,6 +1129,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 11,
+                "unique": true,
+                "none": 12,
                 "why": "Das Naturfreunde-Hotel liegt in den Bergen und hat einen Bahnanschluss.",
                 "weight": 0.5,
                 "evidence": "Erholen Sie sich in den Bergen mit Wanderwegen und guter Küche. Das Hotel hat einen eigenen Bahnanschluss.",
@@ -1203,6 +1214,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 7,
+                "unique": true,
+                "none": 12,
                 "why": "Das Aschenputtel wird auf der Theaterbühne gespielt.",
                 "weight": 0.5,
                 "evidence": "Das bekannte Märchen wird mit Musik auf der Bühne der Theaterhalle Bern erzählt und gespielt. Beginn 20.30 Uhr.",
@@ -1286,6 +1299,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 1,
+                "unique": true,
+                "none": 12,
                 "why": "Sarazena hat Fitnessraum, Tennishalle und Schwimmbad.",
                 "weight": 0.5,
                 "evidence": "Gemütliches Ferienhotel mit Fitnessraum, Tennishalle, Schwimmbad und Frühstücksbuffet.",
@@ -1369,6 +1384,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 4,
+                "unique": true,
+                "none": 12,
                 "why": "Der Tierpark Goldau ist auch sonntags geöffnet.",
                 "weight": 0.5,
                 "evidence": "Der Tierpark mit Spielplatz und Restaurant ist 365 Tage im Jahr geöffnet.",
@@ -1452,6 +1469,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 8,
+                "unique": true,
+                "none": 12,
                 "why": "Viking-Tours fährt von Mai bis September täglich.",
                 "weight": 0.5,
                 "evidence": "Von Mai bis September gibt es täglich Schiffsfahrten auf der Aare um 11, 14 und 16 Uhr. Es gibt auch Abendfahrten mit Tanz.",
@@ -1535,6 +1554,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Es wird keine Diskothek am Wochenende angeboten.",
                 "weight": 0.5,
                 "evidence": "",
@@ -1618,6 +1639,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 5,
+                "unique": true,
+                "none": 12,
                 "why": "Im Bahnmuseum Worb gibt es am Wochenende Führungen mit historischen Zügen als Ausstellung.",
                 "weight": 0.5,
                 "evidence": "Historische Lokomotiven und Waggons sind ausgestellt. Führungen für Kinder und Erwachsene finden samstags und sonntags um 11 und 16 Uhr statt.",
@@ -1701,6 +1724,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 6,
+                "unique": true,
+                "none": 12,
                 "why": "Hotel Walser bietet im August eine Wanderwoche mit geprüften Bergführern.",
                 "weight": 0.5,
                 "evidence": "Im August gibt es eine Wanderwoche im Wallis mit Halbpension und Touren mit geprüften Bergführern.",
@@ -1788,7 +1813,7 @@
         "parts": [
           {
             "title": "Lesen · Teil 1",
-            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.",
+            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.",
             "texts": [
               {
                 "title": "Text 1",
@@ -1813,7 +1838,7 @@
             ],
             "translations": {
               "fr": {
-                "instruction": "Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.",
+                "instruction": "Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.",
                 "texts": [
                   "Garde d’enfants à domicile, les soirs en semaine, sur réservation.",
                   "Laverie en libre-service ouverte tous les jours de 6 h à 22 h.",
@@ -1823,7 +1848,7 @@
                 ]
               },
               "en": {
-                "instruction": "Read the five texts and match the headings. Five headings are not needed.",
+                "instruction": "Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.",
                 "texts": [
                   "Childcare at home on weekday evenings, booking required.",
                   "Self-service laundry open every day from 6 am to 10 pm.",
@@ -1833,7 +1858,7 @@
                 ]
               },
               "ar": {
-                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.",
+                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.",
                 "texts": [
                   "رعاية أطفال في المنزل مساء أيام الأسبوع، بالحجز المسبق.",
                   "مغسلة ذاتية الخدمة مفتوحة يوميًا من السادسة صباحًا حتى العاشرة مساءً.",
@@ -1859,6 +1884,7 @@
                   "Schnelle vegetarische Gerichte",
                   "Gebrauchte Haushaltswaren kaufen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 7,
                 "why": "„Kinderbetreuung am Abend“ fasst das Angebot zusammen. Betreuung an Werktag-Abenden, nur mit vorheriger Anmeldung.",
@@ -1930,6 +1956,7 @@
                   "Schnelle vegetarische Gerichte",
                   "Gebrauchte Haushaltswaren kaufen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 4,
                 "why": "„Wäsche selbst waschen“ fasst das Angebot zusammen. täglich von 6 bis 22 Uhr geöffnet.",
@@ -2001,6 +2028,7 @@
                   "Schnelle vegetarische Gerichte",
                   "Gebrauchte Haushaltswaren kaufen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 0,
                 "why": "„Mit Hunden spazieren gehen“ fasst das Angebot zusammen. Hunde-Spaziergänge am Sonntagvormittag. Neue freiwillige Helferinnen und Helfer willkommen.",
@@ -2072,6 +2100,7 @@
                   "Schnelle vegetarische Gerichte",
                   "Gebrauchte Haushaltswaren kaufen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 9,
                 "why": "„Gebrauchte Haushaltswaren kaufen“ fasst das Angebot zusammen. gebrauchte Küchen- und Wohnartikel, Samstag 9 bis 13 Uhr.",
@@ -2143,6 +2172,7 @@
                   "Schnelle vegetarische Gerichte",
                   "Gebrauchte Haushaltswaren kaufen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 1,
                 "why": "„Kleine Fahrradreparaturen“ fasst das Angebot zusammen. kleine Reparaturen und Einstellungen montags und mittwochs.",
@@ -2722,6 +2752,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 4,
+                "unique": true,
+                "none": 12,
                 "why": "E nennt ein Klavierkonzert, aber keinen Termin am Wochenende.",
                 "weight": 0.5,
                 "evidence": "Mozarts Klavierkonzert Nr. 21 mit Pianist Hanno Porter. Karten gibt es bei der Kurverwaltung und an der Abendkasse.",
@@ -2805,6 +2837,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 0,
+                "unique": true,
+                "none": 12,
                 "why": "A ist sonntags auch nachmittags geöffnet; F nur vormittags.",
                 "weight": 0.5,
                 "evidence": "Museum und Staatsgalerie im Hohen Schloss. Dienstags bis sonntags im Sommer 11 bis 16 Uhr, im Winter 14 bis 16 Uhr geöffnet.",
@@ -2888,6 +2922,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 1,
+                "unique": true,
+                "none": 12,
                 "why": "B passt: Gemütliches Restaurant mit Allgäuer und bayerischer Küche. Sonntag Ruhetag.",
                 "weight": 0.5,
                 "evidence": "Gemütliches Restaurant mit Allgäuer und bayerischer Küche. Sonntag Ruhetag.",
@@ -2971,6 +3007,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 10,
+                "unique": true,
+                "none": 12,
                 "why": "K passt: Restaurant mit Fischspezialitäten in der Altstadt. Warme Küche bis 22 Uhr, montags geschlossen.",
                 "weight": 0.5,
                 "evidence": "Restaurant mit Fischspezialitäten in der Altstadt. Warme Küche bis 22 Uhr, montags geschlossen.",
@@ -3054,6 +3092,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 2,
+                "unique": true,
+                "none": 12,
                 "why": "C passt: In Hopferau gibt es Allgäuer Emmentaler, Bergkäse, Tilsiter, frische Milch und Butter.",
                 "weight": 0.5,
                 "evidence": "In Hopferau gibt es Allgäuer Emmentaler, Bergkäse, Tilsiter, frische Milch und Butter.",
@@ -3137,6 +3177,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 9,
+                "unique": true,
+                "none": 12,
                 "why": "J passt: Englisch, Französisch, Italienisch, Spanisch und Deutsch. Einzel- und Kleingruppenunterricht mit flexibler Zeit.",
                 "weight": 0.5,
                 "evidence": "Englisch, Französisch, Italienisch, Spanisch und Deutsch. Einzel- und Kleingruppenunterricht mit flexibler Zeit.",
@@ -3220,6 +3262,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 3,
+                "unique": true,
+                "none": 12,
                 "why": "D passt: Bildungsurlaub für Erwachsene in England, Malta, Frankreich, Spanien, Italien und Kalifornien.",
                 "weight": 0.5,
                 "evidence": "Bildungsurlaub für Erwachsene in England, Malta, Frankreich, Spanien, Italien und Kalifornien.",
@@ -3303,6 +3347,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Kein Angebot nennt Online-Unterricht.",
                 "weight": 0.5,
                 "evidence": "",
@@ -3386,6 +3432,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "H nennt ein Mindestalter von zwölf Jahren. Für ein zehnjähriges Kind passt es nicht.",
                 "weight": 0.5,
                 "evidence": "",
@@ -3469,6 +3517,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 11,
+                "unique": true,
+                "none": 12,
                 "why": "L passt: Hotel, Café und Restaurant in Füssen-Bad Faulenbach.",
                 "weight": 0.5,
                 "evidence": "Hotel, Café und Restaurant in Füssen-Bad Faulenbach.",
@@ -3556,7 +3606,7 @@
         "parts": [
           {
             "title": "Lesen · Teil 1",
-            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.",
+            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.",
             "texts": [
               {
                 "title": "Text 1",
@@ -3581,7 +3631,7 @@
             ],
             "translations": {
               "fr": {
-                "instruction": "Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.",
+                "instruction": "Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.",
                 "texts": [
                   "Le premier samedi du mois, des spécialistes aident à réparer les appareils ménagers en panne. Les visiteurs paient eux-mêmes les pièces.",
                   "Parlez allemand et rencontrez de nouvelles personnes chaque mercredi à 18 h. Activité gratuite ouverte à tous les niveaux.",
@@ -3591,7 +3641,7 @@
                 ]
               },
               "en": {
-                "instruction": "Read the five texts and match the headings. Five headings are not needed.",
+                "instruction": "Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.",
                 "texts": [
                   "On the first Saturday of each month, experts help repair broken household appliances. Visitors pay for replacement parts themselves.",
                   "Speak German and meet new people every Wednesday at 6 pm. Free and open to all levels.",
@@ -3601,7 +3651,7 @@
                 ]
               },
               "ar": {
-                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.",
+                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.",
                 "texts": [
                   "في أول سبت من كل شهر، يساعد متخصصون في إصلاح الأجهزة المنزلية المعطلة. يدفع الزوار ثمن قطع الغيار بأنفسهم.",
                   "تحدث بالألمانية وتعرف على أشخاص جدد كل أربعاء الساعة السادسة مساءً. النشاط مجاني ومفتوح لكل المستويات.",
@@ -3627,6 +3677,7 @@
                   "Sprachcafé am Park",
                   "Gespräch mit der Berufsberatung"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 0,
                 "why": "„Reparaturcafé West“ fasst das Angebot zusammen. Am ersten Samstag des Monats helfen Fachleute, kaputte Haushaltsgeräte zu reparieren. Ersatzteile müssen die Gäste selbst bezahlen.",
@@ -3698,6 +3749,7 @@
                   "Sprachcafé am Park",
                   "Gespräch mit der Berufsberatung"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 8,
                 "why": "„Sprachcafé am Park“ fasst das Angebot zusammen. jeden Mittwoch um 18 Uhr. Das Angebot ist offen für alle Niveaus und kostet nichts.",
@@ -3769,6 +3821,7 @@
                   "Sprachcafé am Park",
                   "Gespräch mit der Berufsberatung"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 1,
                 "why": "„Fahrradkurs für Erwachsene“ fasst das Angebot zusammen. In einem geschützten Hof üben Erwachsene das Fahrradfahren von Anfang an. Fahrräder und Helme werden gestellt. Anmeldung erforderlich.",
@@ -3840,6 +3893,7 @@
                   "Sprachcafé am Park",
                   "Gespräch mit der Berufsberatung"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 2,
                 "why": "„Bewerbungstreff im Rathaus“ fasst das Angebot zusammen. Jeden zweiten Donnerstag können Sie Lebenslauf und Anschreiben prüfen lassen. Bitte bringen Sie Ihre Unterlagen auf Papier mit; eine Anmeldung ist nicht nötig.",
@@ -3911,6 +3965,7 @@
                   "Sprachcafé am Park",
                   "Gespräch mit der Berufsberatung"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 9,
                 "why": "„Gespräch mit der Berufsberatung“ fasst das Angebot zusammen. Sie überlegen, den Beruf zu wechseln? In einem persönlichen Gespräch informieren wir über passende Ausbildungen und Finanzierung. Termine am Vormittag.",
@@ -4490,6 +4545,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 3,
+                "unique": true,
+                "none": 12,
                 "why": "Das Möbelzentrum bietet Geschirr für die Küche an.",
                 "weight": 0.5,
                 "evidence": "Wir ziehen um. Im Angebot sind Möbel, Geschirr, Lampen, Keramik, Teppiche sowie Tisch- und Bettwäsche.",
@@ -4573,6 +4630,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Angeboten werden Reisemobile, aber keine Luxusautos zur Miete für Hochzeiten.",
                 "weight": 0.5,
                 "evidence": "",
@@ -4656,6 +4715,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 6,
+                "unique": true,
+                "none": 12,
                 "why": "Das Thai-Restaurant ist werktags ab 11 Uhr geöffnet, also auch am Montag.",
                 "weight": 0.5,
                 "evidence": "Thailändische Küche in Kassel. Werktags von 11 bis 23 Uhr geöffnet, samstags von 14 bis 23 Uhr und sonntags von 14 bis 22 Uhr.",
@@ -4739,6 +4800,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 0,
+                "unique": true,
+                "none": 12,
                 "why": "Sophia’s kocht auf Wunsch bei Ihnen zu Hause.",
                 "weight": 0.5,
                 "evidence": "Partyservice ab zehn Menüs. Wir liefern Catering und Fingerfood und kochen auf Wunsch bei Ihnen zu Hause thailändische Gerichte.",
@@ -4822,6 +4885,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 5,
+                "unique": true,
+                "none": 12,
                 "why": "KUNO’s zeigt Wohnwagen und berät zu Zubehör.",
                 "weight": 0.5,
                 "evidence": "Wir zeigen Wohnwagen und Reisemobile vom kleinen Modell bis zur Luxusausführung. Fachleute beraten Sie zu Fahrzeugen und Zubehör.",
@@ -4905,6 +4970,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 4,
+                "unique": true,
+                "none": 12,
                 "why": "Das Freitagsseminar bietet gemeinsames Kochen mit thailändischen Gerichten.",
                 "weight": 0.5,
                 "evidence": "Freitagsseminar an der Volkshochschule. Gemeinsam kochen wir preiswerte Gerichte wie Thai-Gemüsepfanne und Weizen-Curry. Danach essen wir zusammen.",
@@ -4988,6 +5055,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 10,
+                "unique": true,
+                "none": 12,
                 "why": "Hier kann man neben dem Transporter auch Helfer buchen.",
                 "weight": 0.5,
                 "evidence": "Transporter und Umzugshilfe. Auf Wunsch kommen zwei Helfer mit einem Lkw; weitere Helfer sind buchbar.",
@@ -5071,6 +5140,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 8,
+                "unique": true,
+                "none": 12,
                 "why": "Das Lernstudio bietet Nachhilfe auch in Mathematik.",
                 "weight": 0.5,
                 "evidence": "Einzelunterricht in Mathematik und Englisch bis zum Abitur. Eine kostenlose Probestunde ist möglich.",
@@ -5154,6 +5225,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 1,
+                "unique": true,
+                "none": 12,
                 "why": "Viehmann liefert Blumensträuße.",
                 "weight": 0.5,
                 "evidence": "Blumen, Pflanzen und Rosen in vielen Farben. Wir gestalten Blumensträuße und bieten einen Lieferservice an.",
@@ -5237,6 +5310,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 9,
+                "unique": true,
+                "none": 12,
                 "why": "Die BUGA hat eine Blumenschau und ein Orchideen-Haus und ist täglich geöffnet.",
                 "weight": 0.5,
                 "evidence": "Die Bundesgartenschau zeigt einen Landschaftspark mit rund zwei Millionen Blumen und ein Orchideen-Haus. Täglich von 9 bis 20 Uhr geöffnet, auch bei Regen.",
@@ -5324,7 +5399,7 @@
         "parts": [
           {
             "title": "Lesen · Teil 1",
-            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.",
+            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.",
             "texts": [
               {
                 "title": "Text 1",
@@ -5349,7 +5424,7 @@
             ],
             "translations": {
               "fr": {
-                "instruction": "Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.",
+                "instruction": "Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.",
                 "texts": [
                   "Empruntez une perceuse ou une machine à coudre pour un petit projet. Gratuit sept jours avec une carte de bibliothèque.",
                   "Le samedi, des bénévoles réparent avec vous grille-pain et lampes. Les pièces restent à votre charge.",
@@ -5359,7 +5434,7 @@
                 ]
               },
               "en": {
-                "instruction": "Read the five texts and match the headings. Five headings are not needed.",
+                "instruction": "Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.",
                 "texts": [
                   "Borrow a drill or sewing machine for a small project. Free for seven days with a library card.",
                   "On Saturdays, volunteers help you repair toasters and lamps. You pay for replacement parts.",
@@ -5369,7 +5444,7 @@
                 ]
               },
               "ar": {
-                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.",
+                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.",
                 "texts": [
                   "استعر مثقابًا أو ماكينة خياطة لمشروع صغير. مجانًا لمدة سبعة أيام ببطاقة المكتبة.",
                   "يساعدك متطوعون يوم السبت على إصلاح المحامص والمصابيح. تدفع ثمن قطع الغيار بنفسك.",
@@ -5395,6 +5470,7 @@
                   "Radtour am Fluss",
                   "Kleidertausch im Gemeindehaus"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 1,
                 "why": "„Werkzeugverleih Mitte“ fasst das Angebot zusammen. Eine Bohrmaschine oder Nähmaschine für ein kleines Projekt ausleihen. Mit Bibliotheksausweis, sieben Tage kostenlos.",
@@ -5466,6 +5542,7 @@
                   "Radtour am Fluss",
                   "Kleidertausch im Gemeindehaus"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 6,
                 "why": "„Reparaturhilfe im Hof“ fasst das Angebot zusammen. Am Samstag reparieren Freiwillige gemeinsam mit Ihnen Toaster und Lampen. Ersatzteile sind selbst zu bezahlen.",
@@ -5537,6 +5614,7 @@
                   "Radtour am Fluss",
                   "Kleidertausch im Gemeindehaus"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 4,
                 "why": "„Kompostberatung im Garten“ fasst das Angebot zusammen. Welche Küchenreste eignen sich? Unsere Fachfrau erklärt kostenlos, wie Sie zu Hause Kompost herstellen.",
@@ -5608,6 +5686,7 @@
                   "Radtour am Fluss",
                   "Kleidertausch im Gemeindehaus"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 0,
                 "why": "„Sprachstammtisch Deutsch“ fasst das Angebot zusammen. Am Dienstagabend sprechen wir in lockerer Runde Deutsch. Menschen mit verschiedenen Sprachniveaus sind willkommen.",
@@ -5679,6 +5758,7 @@
                   "Radtour am Fluss",
                   "Kleidertausch im Gemeindehaus"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 2,
                 "why": "„Kochabend für Familien“ fasst das Angebot zusammen. Gemeinsam einfache Gerichte aus saisonalem Gemüse kochen. Jeden ersten Freitag, Kinder ab acht Jahren willkommen.",
@@ -6258,6 +6338,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 3,
+                "unique": true,
+                "none": 12,
                 "why": "D passt: Ein Sportclub sucht einen Jugendtrainer für Handball, Volleyball, Basketball und Fußball. Zwei Nachmittage pro Woche.",
                 "weight": 0.5,
                 "evidence": "Ein Sportclub sucht einen Jugendtrainer für Handball, Volleyball, Basketball und Fußball. Zwei Nachmittage pro Woche.",
@@ -6341,6 +6423,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "F sucht einen Mann, J eine Frau über 50. Alter und Musikinteresse des Bekannten fehlen; keine sichere Zuordnung.",
                 "weight": 0.5,
                 "evidence": "",
@@ -6424,6 +6508,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 8,
+                "unique": true,
+                "none": 12,
                 "why": "I passt: Für Modeschauen in Deutschland und Österreich werden im Juli und August junge Models gesucht.",
                 "weight": 0.5,
                 "evidence": "Für Modeschauen in Deutschland und Österreich werden im Juli und August junge Models gesucht.",
@@ -6507,6 +6593,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Keine Anzeige verkauft Konzertkarten für dieses Wochenende.",
                 "weight": 0.5,
                 "evidence": "",
@@ -6590,6 +6678,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 1,
+                "unique": true,
+                "none": 12,
                 "why": "B passt: Eine freundliche, flexible Person zwischen 20 und 35 Jahren wird für die Rezeption gesucht. Ganzjährige Stelle.",
                 "weight": 0.5,
                 "evidence": "Eine freundliche, flexible Person zwischen 20 und 35 Jahren wird für die Rezeption gesucht. Ganzjährige Stelle.",
@@ -6673,6 +6763,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 9,
+                "unique": true,
+                "none": 12,
                 "why": "J passt: Ein musikbegeisterter Rentner sucht eine Begleiterin über 50 für Konzerte und Opern.",
                 "weight": 0.5,
                 "evidence": "Ein musikbegeisterter Rentner sucht eine Begleiterin über 50 für Konzerte und Opern.",
@@ -6756,6 +6848,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 10,
+                "unique": true,
+                "none": 12,
                 "why": "K passt: Illustrierte Anleitungen helfen bei vielen Reparaturen am eigenen Auto.",
                 "weight": 0.5,
                 "evidence": "Illustrierte Anleitungen helfen bei vielen Reparaturen am eigenen Auto.",
@@ -6839,6 +6933,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "L verlangt mindestens 21 Jahre. Die Tochter ist erst 18.",
                 "weight": 0.5,
                 "evidence": "",
@@ -6922,6 +7018,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 7,
+                "unique": true,
+                "none": 12,
                 "why": "H passt: Ab September wird eine kreative, geduldige Mitarbeiterin für Kinder gesucht. Teilzeit ist möglich.",
                 "weight": 0.5,
                 "evidence": "Ab September wird eine kreative, geduldige Mitarbeiterin für Kinder gesucht. Teilzeit ist möglich.",
@@ -7005,6 +7103,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 0,
+                "unique": true,
+                "none": 12,
                 "why": "A passt: Ein Ratgeber mit Musterbeispielen und Checklisten hilft bei Bewerbungen und Vorstellungsgesprächen.",
                 "weight": 0.5,
                 "evidence": "Ein Ratgeber mit Musterbeispielen und Checklisten hilft bei Bewerbungen und Vorstellungsgesprächen.",
@@ -7092,7 +7192,7 @@
         "parts": [
           {
             "title": "Lesen · Teil 1",
-            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.",
+            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.",
             "texts": [
               {
                 "title": "Text 1",
@@ -7117,7 +7217,7 @@
             ],
             "translations": {
               "fr": {
-                "instruction": "Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.",
+                "instruction": "Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.",
                 "texts": [
                   "Lundi et mercredi à la maison culturelle. Tapis fournis. Première séance gratuite.",
                   "Le samedi, promenade en forêt. Les personnes sans chien peuvent aussi participer.",
@@ -7127,7 +7227,7 @@
                 ]
               },
               "en": {
-                "instruction": "Read the five texts and match the headings. Five headings are not needed.",
+                "instruction": "Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.",
                 "texts": [
                   "Mondays and Wednesdays at the cultural centre. Mats provided. First class free.",
                   "We walk in the woods together on Saturdays. People without a dog are welcome too.",
@@ -7137,7 +7237,7 @@
                 ]
               },
               "ar": {
-                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.",
+                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.",
                 "texts": [
                   "الاثنين والأربعاء في المركز الثقافي. السجادات متوفرة. الحصة الأولى مجانية.",
                   "نتمشى معًا في الغابة يوم السبت. يمكن لمن لا يملك كلبًا المشاركة أيضًا.",
@@ -7163,6 +7263,7 @@
                   "Schwimmkurs am Morgen",
                   "Hilfe bei Schularbeiten"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 5,
                 "why": "„Yoga für Einsteiger“ fasst das Angebot zusammen. Montag und Mittwoch im Kulturhaus. Matten liegen bereit. Erste Stunde kostenlos.",
@@ -7234,6 +7335,7 @@
                   "Schwimmkurs am Morgen",
                   "Hilfe bei Schularbeiten"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 6,
                 "why": "„Spaziergang mit Hund“ fasst das Angebot zusammen. Samstags gehen wir gemeinsam durch den Wald. Auch Menschen ohne eigenen Hund können mitkommen.",
@@ -7305,6 +7407,7 @@
                   "Schwimmkurs am Morgen",
                   "Hilfe bei Schularbeiten"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 9,
                 "why": "„Hilfe bei Schularbeiten“ fasst das Angebot zusammen. Wir suchen Freiwillige für Kinder der Klassen 3 bis 6. Nachmittags, einmal pro Woche oder öfter.",
@@ -7376,6 +7479,7 @@
                   "Schwimmkurs am Morgen",
                   "Hilfe bei Schularbeiten"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 1,
                 "why": "„Beratung zum Energiesparen“ fasst das Angebot zusammen. Telefonische Sprechstunde für Mieter und Eigentümer, mittwochs von 16 bis 19 Uhr. Kostenlos.",
@@ -7447,6 +7551,7 @@
                   "Schwimmkurs am Morgen",
                   "Hilfe bei Schularbeiten"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 3,
                 "why": "„Zusammen kochen“ fasst das Angebot zusammen. Jeden ersten Freitag bereiten wir ein einfaches Abendessen zu. Kinder ab acht Jahren dürfen mithelfen.",
@@ -8026,6 +8131,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "A bietet Kurse mit Unterkunft, nennt aber keine Kinderbetreuung.",
                 "weight": 0.5,
                 "evidence": "",
@@ -8109,6 +8216,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 3,
+                "unique": true,
+                "none": 12,
                 "why": "D passt: Wir reparieren Auspuff, Bremsen und Kupplung, lackieren und bereiten auf den TÜV vor.",
                 "weight": 0.5,
                 "evidence": "Wir reparieren Auspuff, Bremsen und Kupplung, lackieren und bereiten auf den TÜV vor.",
@@ -8192,6 +8301,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Kein Angebot nennt ein Videoprogramm zum Deutschlernen.",
                 "weight": 0.5,
                 "evidence": "",
@@ -8275,6 +8386,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 2,
+                "unique": true,
+                "none": 12,
                 "why": "C passt: Wir organisieren eine Kanutour für Schulklassen mit Sicherheitsschulung und Bootsverleih.",
                 "weight": 0.5,
                 "evidence": "Wir organisieren eine Kanutour für Schulklassen mit Sicherheitsschulung und Bootsverleih.",
@@ -8358,6 +8471,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 5,
+                "unique": true,
+                "none": 12,
                 "why": "F passt: Reparaturen für Fernseher, HiFi und Video sowie Kabelanschlüsse und Antennenbau.",
                 "weight": 0.5,
                 "evidence": "Reparaturen für Fernseher, HiFi und Video sowie Kabelanschlüsse und Antennenbau.",
@@ -8441,6 +8556,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 7,
+                "unique": true,
+                "none": 12,
                 "why": "H passt: Haushaltsgeräte, Einbauküchen, Besteck, Porzellan und Glaswaren. Auch Geschenkgutscheine und Hochzeitslisten.",
                 "weight": 0.5,
                 "evidence": "Haushaltsgeräte, Einbauküchen, Besteck, Porzellan und Glaswaren. Auch Geschenkgutscheine und Hochzeitslisten.",
@@ -8524,6 +8641,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 6,
+                "unique": true,
+                "none": 12,
                 "why": "G passt: Geschenkideen für Klein und Groß. Wir reparieren Puppen und Stofftiere.",
                 "weight": 0.5,
                 "evidence": "Geschenkideen für Klein und Groß. Wir reparieren Puppen und Stofftiere.",
@@ -8607,6 +8726,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "I bietet Sportmedizin, aber keine Kinderarztpraxis ist genannt.",
                 "weight": 0.5,
                 "evidence": "",
@@ -8690,6 +8811,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 11,
+                "unique": true,
+                "none": 12,
                 "why": "L passt: Wir liefern auch am Wochenende warmes Essen. Es gibt Normalkost, Diätkost und spezielle Kost für Diabetiker.",
                 "weight": 0.5,
                 "evidence": "Wir liefern auch am Wochenende warmes Essen. Es gibt Normalkost, Diätkost und spezielle Kost für Diabetiker.",
@@ -8773,6 +8896,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 8,
+                "unique": true,
+                "none": 12,
                 "why": "I passt: Orthopädie, Chirotherapie und Sportmedizin. Sprechstunden werktags vormittags, Donnerstag auch nachmittags.",
                 "weight": 0.5,
                 "evidence": "Orthopädie, Chirotherapie und Sportmedizin. Sprechstunden werktags vormittags, Donnerstag auch nachmittags.",
@@ -8860,7 +8985,7 @@
         "parts": [
           {
             "title": "Lesen · Teil 1",
-            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.",
+            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.",
             "texts": [
               {
                 "title": "Text 1",
@@ -8885,7 +9010,7 @@
             ],
             "translations": {
               "fr": {
-                "instruction": "Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.",
+                "instruction": "Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.",
                 "texts": [
                   "Essayez appareils et éclairage le samedi de 10 h à 13 h. Gratuit pour les 14–18 ans.",
                   "Pour podcasts et musique. Location à l’heure, micros et casques inclus. Réservation en ligne.",
@@ -8895,7 +9020,7 @@
                 ]
               },
               "en": {
-                "instruction": "Read the five texts and match the headings. Five headings are not needed.",
+                "instruction": "Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.",
                 "texts": [
                   "Try cameras and lighting on Saturdays, 10 am to 1 pm. Free for ages 14 to 18.",
                   "For podcasts and music. Hourly booking, microphones and headphones included. Reserve online.",
@@ -8905,7 +9030,7 @@
                 ]
               },
               "ar": {
-                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.",
+                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.",
                 "texts": [
                   "جرب الكاميرا والإضاءة السبت من العاشرة إلى الواحدة. مجاني للأعمار 14–18.",
                   "للبودكاست والموسيقى. حجز بالساعة مع ميكروفونات وسماعات. احجز عبر الإنترنت.",
@@ -8931,6 +9056,7 @@
                   "Schnittkurs für Podcasts",
                   "Museumsführung am Morgen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 0,
                 "why": "„Fotoatelier für Jugendliche“ fasst das Angebot zusammen. Kamera und Licht ausprobieren. Samstags von 10 bis 13 Uhr, kostenlos für Jugendliche von 14 bis 18 Jahren.",
@@ -9002,6 +9128,7 @@
                   "Schnittkurs für Podcasts",
                   "Museumsführung am Morgen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 2,
                 "why": "„Tonstudio zum Ausleihen“ fasst das Angebot zusammen. Für Podcasts und Musikaufnahmen. Buchung stundenweise, Mikrofone und Kopfhörer inklusive. Reservierung online.",
@@ -9073,6 +9200,7 @@
                   "Schnittkurs für Podcasts",
                   "Museumsführung am Morgen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 1,
                 "why": "„Theatergruppe am Abend“ fasst das Angebot zusammen. Jeden Donnerstag proben Erwachsene ein kurzes Stück. Vorkenntnisse sind nicht nötig; Aufführung im Dezember.",
@@ -9144,6 +9272,7 @@
                   "Schnittkurs für Podcasts",
                   "Museumsführung am Morgen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 8,
                 "why": "„Schnittkurs für Podcasts“ fasst das Angebot zusammen. Lernen Sie, Tondateien am Computer zu schneiden. Zwei Termine am Mittwochabend. Laptop kann ausgeliehen werden.",
@@ -9215,6 +9344,7 @@
                   "Schnittkurs für Podcasts",
                   "Museumsführung am Morgen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 4,
                 "why": "„Tanzabend im Kulturhaus“ fasst das Angebot zusammen. Freitags ab 20 Uhr üben wir Gesellschaftstänze. Partner kann vor Ort gefunden werden; erster Besuch kostenlos.",
@@ -9794,6 +9924,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 4,
+                "unique": true,
+                "none": 12,
                 "why": "Das Freitagsseminar bietet gemeinsames Kochen mit thailändischen Gerichten.",
                 "weight": 0.5,
                 "evidence": "Freitagsseminar an der Volkshochschule. Gemeinsam kochen wir preiswerte Gerichte wie Thai-Gemüsepfanne und Weizen-Curry. Danach essen wir zusammen.",
@@ -9877,6 +10009,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 10,
+                "unique": true,
+                "none": 12,
                 "why": "Hier kann man neben dem Transporter auch Helfer buchen.",
                 "weight": 0.5,
                 "evidence": "Transporter und Umzugshilfe. Auf Wunsch kommen zwei Helfer mit einem Lkw; weitere Helfer sind buchbar.",
@@ -9960,6 +10094,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 8,
+                "unique": true,
+                "none": 12,
                 "why": "Das Lernstudio bietet Nachhilfe auch in Mathematik.",
                 "weight": 0.5,
                 "evidence": "Nachhilfe und Hausaufgabenbetreuung von der Grundschule bis zum Abitur, auch in Mathematik. Kostenloser Probeunterricht.",
@@ -10043,6 +10179,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 1,
+                "unique": true,
+                "none": 12,
                 "why": "Viehmann liefert Blumensträuße.",
                 "weight": 0.5,
                 "evidence": "Blumen, Pflanzen und Rosen in vielen Farben. Wir gestalten Blumensträuße und bieten einen Lieferservice an.",
@@ -10126,6 +10264,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 9,
+                "unique": true,
+                "none": 12,
                 "why": "Die BUGA hat eine Blumenschau und ein Orchideen-Haus und ist täglich geöffnet.",
                 "weight": 0.5,
                 "evidence": "Die Bundesgartenschau bietet einen Landschaftspark mit Millionen Blumen und ein Orchideen-Haus. Täglich von 9 bis 20 Uhr geöffnet.",
@@ -10209,6 +10349,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 3,
+                "unique": true,
+                "none": 12,
                 "why": "Das Möbelzentrum bietet Geschirr für die Küche an.",
                 "weight": 0.5,
                 "evidence": "Wir ziehen um. Im Angebot sind Möbel, Geschirr, Lampen, Keramik, Teppiche sowie Tisch- und Bettwäsche.",
@@ -10292,6 +10434,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Angeboten werden Reisemobile, aber keine Luxusautos zur Miete für Hochzeiten.",
                 "weight": 0.5,
                 "evidence": "",
@@ -10375,6 +10519,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 6,
+                "unique": true,
+                "none": 12,
                 "why": "Das Restaurant bietet Thai-Gerichte; nur der Brunch ist ausdrücklich für Sonntag genannt.",
                 "weight": 0.5,
                 "evidence": "Original thailändische Küche in Kassel. Gerichte können individuell zusammengestellt werden. Sonntags gibt es von 11 bis 15 Uhr Thai-Brunch.",
@@ -10458,6 +10604,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 0,
+                "unique": true,
+                "none": 12,
                 "why": "Sophia’s kocht auf Wunsch bei Ihnen zu Hause.",
                 "weight": 0.5,
                 "evidence": "Partyservice ab zehn Menüs. Wir liefern Catering und Fingerfood und kochen auf Wunsch bei Ihnen zu Hause thailändische Gerichte.",
@@ -10541,6 +10689,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 5,
+                "unique": true,
+                "none": 12,
                 "why": "KUNO’s zeigt Wohnwagen und berät zu Zubehör.",
                 "weight": 0.5,
                 "evidence": "Wir zeigen Wohnwagen und Reisemobile vom kleinen Modell bis zur Luxusausführung. Fachleute beraten Sie zu Fahrzeugen und Zubehör.",
@@ -10628,7 +10778,7 @@
         "parts": [
           {
             "title": "Lesen · Teil 1",
-            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.",
+            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.",
             "texts": [
               {
                 "title": "Text 1",
@@ -10653,7 +10803,7 @@
             ],
             "translations": {
               "fr": {
-                "instruction": "Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.",
+                "instruction": "Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.",
                 "texts": [
                   "Un roman par mois. Réunion le dernier jeudi, ouverte aussi aux apprenants d’allemand.",
                   "Révision de vocabulaire professionnel en petit groupe le mercredi après le travail. Gratuit.",
@@ -10663,7 +10813,7 @@
                 ]
               },
               "en": {
-                "instruction": "Read the five texts and match the headings. Five headings are not needed.",
+                "instruction": "Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.",
                 "texts": [
                   "One novel a month. Meet on the last Thursday; German learners are welcome.",
                   "Review specialist terms in a small group on Wednesdays after work. Free.",
@@ -10673,7 +10823,7 @@
                 ]
               },
               "ar": {
-                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.",
+                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.",
                 "texts": [
                   "رواية كل شهر. اللقاء الخميس الأخير، ويرحب بمتعلمي الألمانية أيضًا.",
                   "مراجعة المصطلحات المتخصصة في مجموعة صغيرة الأربعاء بعد العمل. مجانًا.",
@@ -10699,6 +10849,7 @@
                   "Fotoarchiv ordnen",
                   "Computerkurs für Anfänger"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 4,
                 "why": "„Lesegruppe für Erwachsene“ fasst das Angebot zusammen. Ein Roman pro Monat. Treffen am letzten Donnerstag, auch für Menschen, die langsam Deutsch lernen.",
@@ -10770,6 +10921,7 @@
                   "Fotoarchiv ordnen",
                   "Computerkurs für Anfänger"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 1,
                 "why": "„Lernhilfe für Auszubildende“ fasst das Angebot zusammen. Gemeinsam Fachbegriffe wiederholen. Kleine Gruppe mittwochs nach der Arbeit; kostenlos.",
@@ -10841,6 +10993,7 @@
                   "Fotoarchiv ordnen",
                   "Computerkurs für Anfänger"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 3,
                 "why": "„Bewerbungstraining“ fasst das Angebot zusammen. Lebenslauf und Vorstellungsgespräch üben. Termine am Dienstagabend, persönliche Beratung.",
@@ -10912,6 +11065,7 @@
                   "Fotoarchiv ordnen",
                   "Computerkurs für Anfänger"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 7,
                 "why": "„Bibliothekspraktikum“ fasst das Angebot zusammen. Zwei Wochen im August. Bewerbungen bis 30. Mai, nur für Schülerinnen und Schüler ab 16.",
@@ -10983,6 +11137,7 @@
                   "Fotoarchiv ordnen",
                   "Computerkurs für Anfänger"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 8,
                 "why": "„Fotoarchiv ordnen“ fasst das Angebot zusammen. Freiwillige scannen alte Bilder und schreiben Beschreibungen. Keine Vorkenntnisse nötig, freitags.",
@@ -11562,6 +11717,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "HOT@SPOT bietet Kopien und Internet, aber keine Computerreparatur an.",
                 "weight": 0.5,
                 "evidence": "",
@@ -11645,6 +11802,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 4,
+                "unique": true,
+                "none": 12,
                 "why": "NOWA informiert Frauen über Möglichkeiten der Berufsausbildung.",
                 "weight": 0.5,
                 "evidence": "Das Netzwerk informiert Frauen über Ausbildungsmodelle und arbeitet mit Betrieben aus Frankfurt und Umgebung zusammen.",
@@ -11728,6 +11887,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 2,
+                "unique": true,
+                "none": 12,
                 "why": "Fit fürs Internet bietet einen Kurs für Computer-Neulinge.",
                 "weight": 0.5,
                 "evidence": "Die Volkshochschule bietet Internet-Kurse für Computer-Neulinge. Sie lernen etwa, Waren zu bestellen oder Reisen online zu buchen.",
@@ -11811,6 +11972,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 8,
+                "unique": true,
+                "none": 12,
                 "why": "Patricia Lohse erstellt Webseiten und Internetwerbung für internationale Bekanntheit.",
                 "weight": 0.5,
                 "evidence": "Wir erstellen Webseiten für Unternehmen und bieten Internetwerbung, Suchmaschineneinträge und Online-Shop-Gestaltung für internationale Bekanntheit.",
@@ -11894,6 +12057,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 7,
+                "unique": true,
+                "none": 12,
                 "why": "WALTER bietet Berufskleidung für medizinische Berufe an.",
                 "weight": 0.5,
                 "evidence": "Berufskleidung für Gastronomie, Arbeit und Medizin. Wir bieten unter anderem Hosen für Pflegeberufe an.",
@@ -11977,6 +12142,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 5,
+                "unique": true,
+                "none": 12,
                 "why": "F sucht vormittags Teilzeitarbeit im Verkauf. Für die Aushilfe sind die Zeiten abzusprechen.",
                 "weight": 0.5,
                 "evidence": "Eine 35-jährige Bürokraft oder Verkäuferin sucht vormittags zwischen 8 und 14 Uhr einen Teilzeitjob in Verwaltung, Buchhaltung oder Verkauf.",
@@ -12060,6 +12227,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 3,
+                "unique": true,
+                "none": 12,
                 "why": "Das Haus in Schleswig-Holstein bietet Ferienunterkunft für zwei bis fünf Personen.",
                 "weight": 0.5,
                 "evidence": "Ein renoviertes friesisches Wohnhaus im Norden Deutschlands mit Garten. Geeignet für zwei bis fünf Personen.",
@@ -12143,6 +12312,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 1,
+                "unique": true,
+                "none": 12,
                 "why": "INFURN bietet besondere Designermöbel an.",
                 "weight": 0.5,
                 "evidence": "Designermöbel in hoher Qualität, darunter einzelne besondere Stücke. Im Schlussverkauf gibt es Beratung von Montag bis Freitag.",
@@ -12226,6 +12397,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 9,
+                "unique": true,
+                "none": 12,
                 "why": "ASSO Möbel bietet günstige Kleinmöbel an.",
                 "weight": 0.5,
                 "evidence": "Praktische Kleinmöbel zu niedrigen Preisen. In unseren Möbelmärkten finden Sie viele Angebote.",
@@ -12309,6 +12482,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Die Wohnung liegt nahe der Universität; ein Umzug aufs Land wird nicht angeboten.",
                 "weight": 0.5,
                 "evidence": "",
@@ -12396,7 +12571,7 @@
         "parts": [
           {
             "title": "Lesen · Teil 1",
-            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.",
+            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.",
             "texts": [
               {
                 "title": "Text 1",
@@ -12421,7 +12596,7 @@
             ],
             "translations": {
               "fr": {
-                "instruction": "Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.",
+                "instruction": "Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.",
                 "texts": [
                   "Samedi à 10 h. Vélos disponibles à la location, durée deux heures.",
                   "Parcours avec énigmes pour enfants dès six ans. Dimanche à 14 h, réservation obligatoire.",
@@ -12431,7 +12606,7 @@
                 ]
               },
               "en": {
-                "instruction": "Read the five texts and match the headings. Five headings are not needed.",
+                "instruction": "Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.",
                 "texts": [
                   "Saturdays at 10 am. Bikes can be rented; the tour lasts two hours.",
                   "A puzzle walk for children aged six and over. Sundays at 2 pm; booking required.",
@@ -12441,7 +12616,7 @@
                 ]
               },
               "ar": {
-                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.",
+                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.",
                 "texts": [
                   "السبت الساعة العاشرة. يمكن استئجار الدراجات في المكان، والمدة ساعتان.",
                   "جولة ألغاز للأطفال من ست سنوات. الأحد الساعة الثانية والحجز ضروري.",
@@ -12467,6 +12642,7 @@
                   "Nachtzug-Frühstück",
                   "Schlafplatz im Jugendhaus"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 4,
                 "why": "„Altstadtführung mit dem Rad“ fasst das Angebot zusammen. Samstags um 10 Uhr. Fahrräder können vor Ort gemietet werden; Dauer zwei Stunden.",
@@ -12538,6 +12714,7 @@
                   "Nachtzug-Frühstück",
                   "Schlafplatz im Jugendhaus"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 0,
                 "why": "„Stadtführung für Familien“ fasst das Angebot zusammen. Ein Rundgang mit Rätseln für Kinder ab sechs Jahren. Sonntags um 14 Uhr, Anmeldung erforderlich.",
@@ -12609,6 +12786,7 @@
                   "Nachtzug-Frühstück",
                   "Schlafplatz im Jugendhaus"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 9,
                 "why": "„Schlafplatz im Jugendhaus“ fasst das Angebot zusammen. Günstige Mehrbettzimmer, Küche zur Selbstversorgung. Bettwäsche bitte selbst mitbringen.",
@@ -12680,6 +12858,7 @@
                   "Nachtzug-Frühstück",
                   "Schlafplatz im Jugendhaus"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 5,
                 "why": "„Gepäckservice zum Hotel“ fasst das Angebot zusammen. Wir bringen Ihre Koffer vom Bahnhof zur Unterkunft. Auftrag bis 11 Uhr am Vortag.",
@@ -12751,6 +12930,7 @@
                   "Nachtzug-Frühstück",
                   "Schlafplatz im Jugendhaus"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 8,
                 "why": "„Nachtzug-Frühstück“ fasst das Angebot zusammen. Frühstückspaket für Sitzplatzreisende. Vor Abfahrt online bestellen; für Liegewagen bereits inklusive.",
@@ -13330,6 +13510,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "ASPECT nennt Au-Pair-Angebote im Ausland, aber keine Stelle in Deutschland.",
                 "weight": 0.5,
                 "evidence": "",
@@ -13413,6 +13595,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 2,
+                "unique": true,
+                "none": 12,
                 "why": "Die Anzeige Pflegepersonal nennt Stellen für Krankenpfleger.",
                 "weight": 0.5,
                 "evidence": "Wir vermitteln Stellen für Krankenpflegerinnen und Krankenpfleger, auch in der Nachtwache und in Leitungspositionen.",
@@ -13496,6 +13680,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 6,
+                "unique": true,
+                "none": 12,
                 "why": "Damenmode sucht eine kreative Dekorateurin.",
                 "weight": 0.5,
                 "evidence": "Für unser Modegeschäft suchen wir eine kreative, selbstständige Dekorateurin ab Anfang Juni.",
@@ -13579,6 +13765,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 11,
+                "unique": true,
+                "none": 12,
                 "why": "Die Australienreisen führen unter anderem ins Outback.",
                 "weight": 0.5,
                 "evidence": "Ab Sydney führen Reisen zu den Blue Mountains, ins Hunter Valley, zu Delfinen bei Port Stephens und ins Outback.",
@@ -13662,6 +13850,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 3,
+                "unique": true,
+                "none": 12,
                 "why": "Das freistehende Haus in Winterthur-Seen liegt ruhig und steht zum Verkauf.",
                 "weight": 0.5,
                 "evidence": "In ruhiger und sonniger Lage steht ein freistehendes Haus mit sechseinhalb Zimmern zum Verkauf.",
@@ -13745,6 +13935,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "ASPECT nennt Sprachprogramme in Kanada, keine Kulturreise.",
                 "weight": 0.5,
                 "evidence": "",
@@ -13828,6 +14020,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 0,
+                "unique": true,
+                "none": 12,
                 "why": "Die Interviewer-Stelle ist in Zürich und Winterthur für November und Dezember.",
                 "weight": 0.5,
                 "evidence": "Wir suchen kontaktfreudige Interviewer mit deutscher Muttersprache für November und Dezember. Die Einsatzzeiten sind flexibel.",
@@ -13911,6 +14105,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 4,
+                "unique": true,
+                "none": 12,
                 "why": "Die Einzimmerwohnung in Birmensdorf hat einen Balkon.",
                 "weight": 0.5,
                 "evidence": "Ab August wird eine helle moderne Einzimmerwohnung mit Balkon vermietet. Im Haus gibt es eine Tiefgarage.",
@@ -13994,6 +14190,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 1,
+                "unique": true,
+                "none": 12,
                 "why": "In Kilchberg sind mehrere Büroräume zu vermieten; eine Nutzung als Sprachschule wäre zu klären.",
                 "weight": 0.5,
                 "evidence": "Drei Räume mit insgesamt etwa 100 Quadratmetern, Eingang, Garderobe, WC und Nebenräumen sind ab sofort zu vermieten.",
@@ -14077,6 +14275,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 10,
+                "unique": true,
+                "none": 12,
                 "why": "Plus Reisen bietet tägliche Flüge nach London an.",
                 "weight": 0.5,
                 "evidence": "Flüge nach London täglich ab 295 Franken, inklusive Bahnbillett. Versicherung und Flughafentaxen kommen hinzu.",
@@ -14164,7 +14364,7 @@
         "parts": [
           {
             "title": "Lesen · Teil 1",
-            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.",
+            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.",
             "texts": [
               {
                 "title": "Text 1",
@@ -14189,7 +14389,7 @@
             ],
             "translations": {
               "fr": {
-                "instruction": "Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.",
+                "instruction": "Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.",
                 "texts": [
                   "Dimanche dans la cour. Apportez un livre ou une plante ; entrée gratuite.",
                   "Conseils pour vivre ensemble. Soirée d’information le premier mardi.",
@@ -14199,7 +14399,7 @@
                 ]
               },
               "en": {
-                "instruction": "Read the five texts and match the headings. Five headings are not needed.",
+                "instruction": "Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.",
                 "texts": [
                   "On Sunday in the courtyard. Bring a book or plant; free entry.",
                   "Advice for people wishing to live together. Information evening on the first Tuesday.",
@@ -14209,7 +14409,7 @@
                 ]
               },
               "ar": {
-                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.",
+                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.",
                 "texts": [
                   "الأحد في الفناء. أحضر كتابًا أو نبتة؛ الدخول مجاني.",
                   "استشارات لمن يرغبون في السكن المشترك. أمسية معلومات أول ثلاثاء.",
@@ -14235,6 +14435,7 @@
                   "Saisonkiste vom Bauernhof",
                   "Pflanzen und Bücher tauschen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 9,
                 "why": "„Pflanzen und Bücher tauschen“ fasst das Angebot zusammen. Am Sonntag im Innenhof. Bringen Sie ein Buch oder eine Pflanze mit; Eintritt frei.",
@@ -14306,6 +14507,7 @@
                   "Saisonkiste vom Bauernhof",
                   "Pflanzen und Bücher tauschen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 6,
                 "why": "„Hausgemeinschaft gründen“ fasst das Angebot zusammen. Beratung für Menschen, die gemeinsam wohnen möchten. Infoabend am ersten Dienstag.",
@@ -14377,6 +14579,7 @@
                   "Saisonkiste vom Bauernhof",
                   "Pflanzen und Bücher tauschen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 4,
                 "why": "„Gartenwerkzeug gemeinsam nutzen“ fasst das Angebot zusammen. Schaufeln und Leitern stehen im Gemeinschaftsschuppen. Nutzung gratis, Rückgabe am selben Tag.",
@@ -14448,6 +14651,7 @@
                   "Saisonkiste vom Bauernhof",
                   "Pflanzen und Bücher tauschen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 2,
                 "why": "„Umzugshilfe im Viertel“ fasst das Angebot zusammen. Freiwillige tragen Kisten für ältere Menschen. Anmeldung mindestens drei Tage vorher.",
@@ -14519,6 +14723,7 @@
                   "Saisonkiste vom Bauernhof",
                   "Pflanzen und Bücher tauschen"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 7,
                 "why": "„Fahrradreparatur am Samstag“ fasst das Angebot zusammen. Bremsen und Reifen prüfen. Werkzeug und Ersatzschläuche vorhanden, Teile kosten extra.",
@@ -15098,6 +15303,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 3,
+                "unique": true,
+                "none": 12,
                 "why": "Der kostenlose Kurs gilt bis sechs Jahre bei mindestens sieben Tagen Aufenthalt mit den Eltern.",
                 "weight": 0.5,
                 "evidence": "Kinder bis sechs Jahre bekommen bei einem Aufenthalt von mindestens sieben Tagen mit den Eltern einen kostenlosen Kinderskikurs.",
@@ -15181,6 +15388,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 4,
+                "unique": true,
+                "none": 12,
                 "why": "Der Zoo öffnet am Sonntag besonders für Besucher.",
                 "weight": 0.5,
                 "evidence": "Am Sonntag, 14. Oktober, ist Tag der offenen Tür. Führungen im Aquarium und Affenhaus, Eintritt frei.",
@@ -15264,6 +15473,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 2,
+                "unique": true,
+                "none": 12,
                 "why": "Fashion ist ein monatliches Modemagazin.",
                 "weight": 0.5,
                 "evidence": "Das neue Modemagazin erscheint einmal im Monat. Sie können es zum Einführungspreis bestellen.",
@@ -15347,6 +15558,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 10,
+                "unique": true,
+                "none": 12,
                 "why": "Mode-Claire sucht eine Verkäuferin für 20 Stunden pro Woche.",
                 "weight": 0.5,
                 "evidence": "Die Wiener Boutique sucht eine erfahrene, modebewusste Verkäuferin für 20 Stunden pro Woche.",
@@ -15430,6 +15643,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Die Zirkusvorstellung ist am Sonntagmittag, nicht am Montagabend.",
                 "weight": 0.5,
                 "evidence": "",
@@ -15513,6 +15728,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 5,
+                "unique": true,
+                "none": 12,
                 "why": "Babe ist ein Familienfilm mit Tieren und läuft auch nachmittags.",
                 "weight": 0.5,
                 "evidence": "Der Familienfilm Schweinchen Babe in der großen Stadt läuft um 15.30, 17 und 19 Uhr.",
@@ -15596,6 +15813,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 0,
+                "unique": true,
+                "none": 12,
                 "why": "Adessa bietet günstige Wintermode für die ganze Familie.",
                 "weight": 0.5,
                 "evidence": "Günstige Herbst- und Wintermode für die ganze Familie. Eröffnungsangebote gelten bis Samstag.",
@@ -15679,6 +15898,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Die Anzeige nennt keine Möglichkeit, Skier zu leihen.",
                 "weight": 0.5,
                 "evidence": "",
@@ -15762,6 +15983,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "Die Anzeigen bestätigen keine englische Originalfassung.",
                 "weight": 0.5,
                 "evidence": "",
@@ -15845,6 +16068,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 7,
+                "unique": true,
+                "none": 12,
                 "why": "Mit einer Spende helfen Sie den Braunbären in Slowenien.",
                 "weight": 0.5,
                 "evidence": "Mit einer Spende unterstützen Sie die Wiedereinführung von Braunbären in Sloweniens Wäldern.",
@@ -15932,7 +16157,7 @@
         "parts": [
           {
             "title": "Lesen · Teil 1",
-            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Fünf Überschriften bleiben übrig.",
+            "instruction": "Lesen Sie die fünf Texte. Welche Überschrift passt? Ordnen Sie zu. Jede Überschrift darf nur einmal verwendet werden. Fünf Überschriften bleiben übrig.",
             "texts": [
               {
                 "title": "Text 1",
@@ -15957,7 +16182,7 @@
             ],
             "translations": {
               "fr": {
-                "instruction": "Lisez les cinq textes et associez les titres. Cinq titres restent inutilisés.",
+                "instruction": "Lisez les cinq textes et associez les titres. Chaque titre ne peut être utilisé qu’une fois. Cinq titres restent inutilisés.",
                 "texts": [
                   "goûter des produits régionaux le premier dimanche, inscription obligatoire.",
                   "entretiens individuels sur les intolérances, uniquement sur rendez-vous.",
@@ -15967,7 +16192,7 @@
                 ]
               },
               "en": {
-                "instruction": "Read the five texts and match the headings. Five headings are not needed.",
+                "instruction": "Read the five texts and match the headings. Use each heading at most once. Five headings are not needed.",
                 "texts": [
                   "taste local produce on the first Sunday; registration required.",
                   "individual consultations about intolerances, by appointment only.",
@@ -15977,7 +16202,7 @@
                 ]
               },
               "ar": {
-                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. تبقى خمسة عناوين دون استخدام.",
+                "instruction": "اقرأ النصوص الخمسة وطابق العناوين. استخدم كل عنوان مرة واحدة على الأكثر. تبقى خمسة عناوين دون استخدام.",
                 "texts": [
                   "تذوق منتجات محلية أول أحد مع تسجيل مسبق.",
                   "جلسات فردية لعدم تحمل الطعام، بموعد مسبق فقط.",
@@ -16003,6 +16228,7 @@
                   "Zusammen als Familie kochen",
                   "Beratung bei Unverträglichkeiten"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 7,
                 "why": "„Regionale Produkte im Rathaus“ fasst das Angebot zusammen. regionale Lebensmittel probieren, jeden ersten Sonntag. Anmeldung erforderlich.",
@@ -16074,6 +16300,7 @@
                   "Zusammen als Familie kochen",
                   "Beratung bei Unverträglichkeiten"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 9,
                 "why": "„Beratung bei Unverträglichkeiten“ fasst das Angebot zusammen. individuelle Gespräche für Menschen mit Unverträglichkeiten; Termine nur nach Vereinbarung.",
@@ -16145,6 +16372,7 @@
                   "Zusammen als Familie kochen",
                   "Beratung bei Unverträglichkeiten"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 6,
                 "why": "„Ein Kochkurs für Anfänger“ fasst das Angebot zusammen. einfache Gerichte, mittwochs 18 Uhr; alle Zutaten im Preis enthalten.",
@@ -16216,6 +16444,7 @@
                   "Zusammen als Familie kochen",
                   "Beratung bei Unverträglichkeiten"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 4,
                 "why": "„Einkaufen am Bahnhof“ fasst das Angebot zusammen. jeden Donnerstag bis 19 Uhr; frisches Gemüse, Brot und Käse direkt von Erzeugern.",
@@ -16287,6 +16516,7 @@
                   "Zusammen als Familie kochen",
                   "Beratung bei Unverträglichkeiten"
                 ],
+                "unique": true,
                 "weight": 1,
                 "answer": 8,
                 "why": "„Zusammen als Familie kochen“ fasst das Angebot zusammen. Kinder und Eltern kochen zusammen; sonntags, Betreuung für kleinere Kinder vorhanden.",
@@ -16866,6 +17096,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 7,
+                "unique": true,
+                "none": 12,
                 "why": "Alpenklänge bietet Schweizer Volksmusik in Winterthur.",
                 "weight": 0.5,
                 "evidence": "In Winterthur erklingt am Donnerstag Schweizer Volksmusik mit Geige, Klarinetten, Bassgeige, Hackbrett und Schwyzerörgeli.",
@@ -16949,6 +17181,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "G nennt norwegischen Lachs, aber kein Buch über Norwegen.",
                 "weight": 0.5,
                 "evidence": "",
@@ -17032,6 +17266,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "C nennt koreanische Lieder, aber keine Live-Musik.",
                 "weight": 0.5,
                 "evidence": "",
@@ -17115,6 +17351,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 1,
+                "unique": true,
+                "none": 12,
                 "why": "B bietet ein Magazin und nennt Geschenkideen für Kinder.",
                 "weight": 0.5,
                 "evidence": "SPICK ist ein Kinder- und Jugendmagazin mit vielseitigen Themen und Geschenkideen für Kinder auf der Homepage.",
@@ -17198,6 +17436,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 8,
+                "unique": true,
+                "none": 12,
                 "why": "I ist ein Kochbuch mit über 60 vegetarischen Rezepten.",
                 "weight": 0.5,
                 "evidence": "Das vegetarische Kochbuch enthält über 60 beliebte Rezepte und 120 farbige Abbildungen. Es ist im Buchhandel erhältlich.",
@@ -17281,6 +17521,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 11,
+                "unique": true,
+                "none": 12,
                 "why": "L bietet am Wochenende griechische Speisen an.",
                 "weight": 0.5,
                 "evidence": "Am Wochenende gibt es griechische Speisen.",
@@ -17364,6 +17606,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 12,
+                "unique": true,
+                "none": 12,
                 "why": "E beschreibt einen Innenraum. Außenplätze werden nicht genannt.",
                 "weight": 0.5,
                 "evidence": "",
@@ -17447,6 +17691,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 0,
+                "unique": true,
+                "none": 12,
                 "why": "A nennt eine Chor-Symphonie im Sommer; der genaue Termin dieses Werks bleibt zu prüfen.",
                 "weight": 0.5,
                 "evidence": "Im Sommer spielt Rudolf Buchbinder bei den Münchner Philharmonikern Beethovens viertes Klavierkonzert. Jeden Samstagabend von Juni bis August. Im Programm wird auch eine Chor-Symphonie genannt.",
@@ -17530,6 +17776,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 10,
+                "unique": true,
+                "none": 12,
                 "why": "K bietet Schweizer Handwerk und weitere Geschenke.",
                 "weight": 0.5,
                 "evidence": "Geschenke aus der Schweiz, traditionelle Handarbeit, Panorama-Poster und CDs verschiedener Schweizer Künstler.",
@@ -17613,6 +17861,8 @@
                   "Keine passende Anzeige"
                 ],
                 "answer": 6,
+                "unique": true,
+                "none": 12,
                 "why": "G ist ein Flughafenrestaurant mit norwegischen Gerichten.",
                 "weight": 0.5,
                 "evidence": "Im Flughafenrestaurant werden vom 26. Mai bis 22. Juni norwegische Gerichte mit frischem Fjordlachs angeboten.",

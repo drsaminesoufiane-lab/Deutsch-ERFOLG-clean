@@ -88,7 +88,7 @@ def gap_part(n,part,source):
   translations={l:{'prompt':f'{label} {gap}.','options':opts,'why':f'{reason} („{word}“).'}
     for l,label,reason in zip(LANGS,('Complétez la lacune','Complete gap','أكمل الفراغ'),(fr,en,ar))}
   questions.append({'id':f'telc-b1-m{n:02}-sprach-{gap:02}','prompt':f'Ergänzen Sie Lücke {gap}.',
-   'options':opts,'answer':correct,'why':f'{de} Textstelle: „{evidence}“.','evidence':evidence,'translations':translations,'response_type':'choice'})
+   'options':opts,'answer':correct,**({'unique':True} if part==2 else {}),'why':f'{de} Textstelle: „{evidence}“.','evidence':evidence,'translations':translations,'response_type':'choice'})
  return {'title':f'Sprachbausteine · Teil {part}','instruction':INSTR[part-1][0],
   'texts':[{'title':source['texts'][0]['title'],'body':display}],
   'translations':{l:{'instruction':INSTR[part-1][j], 'texts':source['translations'][l]['texts'],
