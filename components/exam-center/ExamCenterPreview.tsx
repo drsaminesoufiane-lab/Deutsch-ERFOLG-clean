@@ -180,9 +180,9 @@ export default function ExamCenterPreview(){
   </aside>
   <div className={s.main}>
    <div className={s.topbar}><button className={s.mobileMenu} onClick={()=>setMenu(!menu)} aria-label="Menu">{menu?<X/>:<Menu/>}</button><div><small>DEUTSCH ERFOLG</small><strong>Exam Center</strong></div>
-    <select aria-label="Thème de démonstration" value={theme} onChange={e=>setTheme(e.target.value as string)}><option value="navy">Deutsch Erfolg</option><option value="emerald">Campus · Emerald</option><option value="purple">Campus · Purple</option><option value="burgundy">Campus · Burgundy</option></select><select aria-label="Language" value={lang} onChange={e=>setLang(e.target.value as Language)}>{langs.map(l=><option key={l} value={l}>{l.toUpperCase()}</option>)}</select>
+    <div className={s.topControls}><select aria-label="Thème de démonstration" value={theme} onChange={e=>setTheme(e.target.value as string)}><option value="navy">Deutsch Erfolg</option><option value="emerald">Campus · Emerald</option><option value="purple">Campus · Purple</option><option value="burgundy">Campus · Burgundy</option></select><select aria-label="Language" value={lang} onChange={e=>setLang(e.target.value as Language)}>{langs.map(l=><option key={l} value={l}>{l.toUpperCase()}</option>)}</select></div>
    </div>
-   {menu&&<div className={s.mobileNav}>Deutsch Erfolg · Exam Center</div>}
+   {menu&&<nav className={s.mobileNav} aria-label="Exam Center"><strong>Deutsch Erfolg · Exam Center</strong>{order.map(k=><button key={k} onClick={()=>{if(!session)setScope(k);setMenu(false)}}>{names[k]}</button>)}</nav>}
    <main className={s.workspace} ref={frame}>
     {loadError&&<p role="alert">Aperçu indisponible.</p>}
     {!session?<><div className={s.hero}><div className={s.kicker}><ShieldCheck size={15}/> DE EXAM CENTER · LOCAL</div><h1>{t('title')}</h1><p>{t('subtitle')}</p></div>

@@ -128,3 +128,13 @@
 .app .sidebar {background:var(--blue)}
 .app .selectedCard,.app .chosen {background:color-mix(in srgb,var(--blue) 7%,var(--surface))}
 @media(max-width:700px){.topbar{flex-wrap:wrap}.topbar select{margin-inline-start:0}}
+.topControls {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.topControls select {min-width:0}
+@media(max-width:700px){
+ .topbar {display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;padding:10px 14px}
+ .topControls {grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto}
+ .topControls select {width:100%;padding:7px 9px}
+ .mobileNav {display:flex;flex-wrap:wrap;gap:7px}
+ .mobileNav strong {flex-basis:100%;font-size:13px}
+ .mobileNav button {border:1px solid var(--line);background:var(--surface);color:var(--blue);border-radius:8px;padding:7px 10px}
+}
