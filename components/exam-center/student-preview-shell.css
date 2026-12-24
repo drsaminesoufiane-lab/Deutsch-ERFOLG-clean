@@ -1,0 +1,7 @@
+/* Match the student layout's sidebar reservation in the standalone local preview. */
+.de-exam-preview-shell .student-global-content {min-height:100vh;margin-left:255px;min-width:0}
+.de-exam-preview-shell[dir="rtl"] .student-global-content {margin-left:0;margin-right:255px}
+@media(max-width:700px){
+ .de-exam-preview-shell .student-global-content,
+ .de-exam-preview-shell[dir="rtl"] .student-global-content {margin-left:0;margin-right:0}
+}

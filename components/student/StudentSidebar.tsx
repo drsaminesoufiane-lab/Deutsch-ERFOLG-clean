@@ -26,12 +26,13 @@ import { House } from 'lucide-react'
 import { useLanguage } from '@/contexts/LanguageContext'
 import { supabase } from '@/lib/supabase'
 
-export default function StudentSidebar({ isAdmin = false }: { isAdmin?: boolean }) {
+export default function StudentSidebar({ isAdmin = false, previewPath }: { isAdmin?: boolean; previewPath?: string }) {
   // DE_CAMPUS_AFFILIATION_MENU_V485
   const { schools: campusSchoolsForMenu } = useCampusSchoolForMenu()
 
   const router = useRouter()
-  const pathname = usePathname()
+  const currentPath = usePathname()
+  const pathname = previewPath ?? currentPath
   const { t, language } = useLanguage()
   const grammarModuleTitle = useGrammarModuleTitle()
 
@@ -155,7 +156,7 @@ const administrationLabel = {
 
         <nav className="student-menu">
           
-          <StudentMenuV73 items={menu.filter(item => item.href !== '/espace-etudiant/mon-ecole' || campusSchoolsForMenu.length > 0)} onNavigate={()=>setMenuOpen(false)}/>
+          <StudentMenuV73 previewPath={previewPath} items={menu.filter(item => item.href !== '/espace-etudiant/mon-ecole' || campusSchoolsForMenu.length > 0)} onNavigate={()=>setMenuOpen(false)}/>
         </nav>
 
         <div className="sidebar-bottom">

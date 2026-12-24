@@ -1,6 +1,7 @@
 'use client'
 import {useEffect,useMemo,useRef,useState} from 'react'
-import {BookOpen,Headphones,PenLine,Mic,Languages,LayoutDashboard,GraduationCap,ChevronLeft,ChevronRight,Flag,Check,Menu, X, RotateCcw,ShieldCheck} from 'lucide-react'
+import {useLanguage} from '@/contexts/LanguageContext'
+import {BookOpen,Headphones,PenLine,Mic,Languages,GraduationCap,ChevronLeft,ChevronRight,Flag,Check,RotateCcw,ShieldCheck} from 'lucide-react'
 import {duration,skillOrder,names,providerNames,providers,skills,remaining,storageKey,isSession,questionKey,score,sharedBlock,type Provider,type Skill,type Level,type Mode,type Language,type Content,type Session} from '@/lib/exam-center/engine'
 import {ExamHeader} from './ExamHeader'
 import Anzeigen,{isAnzeigenPart} from './Anzeigen'
@@ -40,7 +41,8 @@ const languageIndex:Record<Language,number>={fr:0,de:1,en:2,ar:3}
 const langs:Language[]=['fr','de','en','ar']
 
 export default function ExamCenterPreview(){
- const [lang,setLang]=useState<Language>('fr'),[provider,setProvider]=useState<Provider>('goethe'),[level,setLevel]=useState<Level>('b1')
+ const {language:lang}=useLanguage()
+ const [provider,setProvider]=useState<Provider>('goethe'),[level,setLevel]=useState<Level>('b1')
  const [model,setModel]=useState(1)
  const [mode,setMode]=useState<Mode>('practice'),[scope,setScope]=useState<Skill|'all'>('lesen')
  const [catalog,setCatalog]=useState<Catalog>(emptyCatalog),[loadError,setLoadError]=useState(false)
@@ -60,10 +62,9 @@ export default function ExamCenterPreview(){
   return()=>controller.abort()
  },[session?.finished,session?.mode,session?.model])
 
- const [theme,setTheme]=useState('navy')
  const [reaction,setReaction]=useState('')
  const reactionTimer=useRef<ReturnType<typeof setTimeout>|null>(null)
- const [confirm,setConfirm]=useState(false),[full,setFull]=useState(false),[menu,setMenu]=useState(false),[now,setNow]=useState(0)
+ const [confirm,setConfirm]=useState(false),[full,setFull]=useState(false),[now,setNow]=useState(0)
  const frame=useRef<HTMLElement>(null)
  const t=(key:Word)=>words[key][languageIndex[lang]]
  const order=skillOrder(provider)
@@ -169,20 +170,8 @@ export default function ExamCenterPreview(){
  async function toggleFull(){try{if(document.fullscreenElement)await document.exitFullscreen();else await frame.current?.requestFullscreen()}catch{}}
  const isReview=!!session?.finished&&!reviewing, feedback=!!session&&(session.mode==='practice'||!!session.finished)&&answer!==undefined&&typeof q?.answer==='number'
  const currentIndex=session?allQuestions.findIndex(x=>x.skill===session.position.skill&&x.q.id===q?.id):0
- return <div className={s.app} data-theme={theme} dir={lang==='ar'?'rtl':'ltr'}>
-  <aside className={s.sidebar}><div className={s.logo}><img src="/deutsch-erfolg-logo-officiel.webp" alt="Deutsch Erfolg"/><span>Deutsch<br/><b>Erfolg</b></span></div>
-   <div className={s.sideLabel}>ESPACE ÉTUDIANT</div>
-   <div className={s.sideItem}><LayoutDashboard size={18}/> Tableau de bord</div>
-   <div className={s.sideItem}><BookOpen size={18}/> Apprentissage</div>
-   <div className={s.sideItem}><Mic size={18}/> AI Sprechen</div>
-   <div className={s.sideActive}><GraduationCap size={19}/> Exam Center</div>
-   <div className={s.sideHint}>DE · B1 / B2</div>
-  </aside>
+ return <div className={s.app} dir={lang==='ar'?'rtl':'ltr'}>
   <div className={s.main}>
-   <div className={s.topbar}><button className={s.mobileMenu} onClick={()=>setMenu(!menu)} aria-label="Menu">{menu?<X/>:<Menu/>}</button><div><small>DEUTSCH ERFOLG</small><strong>Exam Center</strong></div>
-    <div className={s.topControls}><select aria-label="Thème de démonstration" value={theme} onChange={e=>setTheme(e.target.value as string)}><option value="navy">Deutsch Erfolg</option><option value="emerald">Campus · Emerald</option><option value="purple">Campus · Purple</option><option value="burgundy">Campus · Burgundy</option></select><select aria-label="Language" value={lang} onChange={e=>setLang(e.target.value as Language)}>{langs.map(l=><option key={l} value={l}>{l.toUpperCase()}</option>)}</select></div>
-   </div>
-   {menu&&<nav className={s.mobileNav} aria-label="Exam Center"><strong>Deutsch Erfolg · Exam Center</strong>{order.map(k=><button key={k} onClick={()=>{if(!session)setScope(k);setMenu(false)}}>{names[k]}</button>)}</nav>}
    <main className={s.workspace} ref={frame}>
     {loadError&&<p role="alert">Aperçu indisponible.</p>}
     {!session?<><div className={s.hero}><div className={s.kicker}><ShieldCheck size={15}/> DE EXAM CENTER · LOCAL</div><h1>{t('title')}</h1><p>{t('subtitle')}</p></div>

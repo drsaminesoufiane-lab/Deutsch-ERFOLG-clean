@@ -33,13 +33,15 @@ const sections: Record<string, Labels> = {
 }
 const skills: Record<string,string> = {lesen:'Lesen',hoeren:'Hören',horen:'Hören',schreiben:'Schreiben',sprechen:'Sprechen',sprachbausteine:'Sprachbausteine'}
 
-export default function StudentGlobalHeader() {
+export default function StudentGlobalHeader({previewPath}:{previewPath?:string} = {}) {
   const campusSubscription=useContext(SubscriptionContext)
-  const path = usePathname() || '/espace-etudiant'
+  const currentPath = usePathname()
+  const path = previewPath || currentPath || '/espace-etudiant'
   const { language, t } = useLanguage()
   const lang: Lang = language || 'de'
   const [profile,setProfile] = useState<Profile|null>(null)
   useEffect(() => {
+    if(previewPath){setProfile({name:({fr:"Étudiant démo",de:"Demo-Lernende",en:"Demo student",ar:"طالب تجريبي"} as const)[lang],level:"B1",paid:false});return}
     let active = true
     let generation = 0
     async function load() {
@@ -63,7 +65,7 @@ export default function StudentGlobalHeader() {
       }
     })
     return () => { active = false; subscription.unsubscribe() }
-  },[path])
+  },[path,previewPath,lang])
   const parts = path.split('/').filter(Boolean).slice(1)
   const key = parts[0] === 'apprentissage' ? (parts[1] || 'apprentissage') : (parts[0] || '')
   const examHome = path === '/espace-etudiant/examens'

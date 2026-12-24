@@ -138,3 +138,7 @@
  .mobileNav strong {flex-basis:100%;font-size:13px}
  .mobileNav button {border:1px solid var(--line);background:var(--surface);color:var(--blue);border-radius:8px;padding:7px 10px}
 }
+/* The preview inherits the real student sidebar and header. Only the exam content is styled here. */
+.app {display:block;min-height:calc(100dvh - 64px);background:transparent;font-family:inherit}
+.main {min-width:0}
+.workspace {width:100%}
