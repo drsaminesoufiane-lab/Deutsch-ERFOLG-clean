@@ -16,3 +16,18 @@ Format references:
 - https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/
 
 No migration, deployment, audio generation or production changes are performed by the preview.
+
+## B2 local preview
+
+M01 contains partial, original practice examples for Goethe, ÖSD and telc.
+The examples cover each skill but are not complete certification mock exams.
+Listening scripts are present without audio. B2 exam mode is disabled until
+full task counts, official scoring rules and audio have been validated.
+No student data is read or written.
+
+Regenerate the demo catalogue with `python3 scripts/exam-center/generate-b2-demo.py`.
+
+Format references
+- https://bfu.goethe.de/b2_mod_2MX6/
+- https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/
+- https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_tipps_zur_Pruefungsvorbereitung.pdf

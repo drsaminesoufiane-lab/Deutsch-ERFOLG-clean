@@ -33,6 +33,7 @@ const words={
  feedback:['Explication','Erklärung','Explanation','التفسير'], words:['mots','Wörter','words','كلمة'],
  answer:['Votre réponse en allemand','Ihre Antwort auf Deutsch','Your answer in German','إجابتك بالألمانية'],
  oral:['Préparation orale','Mündliche Vorbereitung','Speaking preparation','التحضير الشفهي'],
+ demo:['Démonstration B2 partielle · M01, sans audio','Teilweise B2-Vorschau · M01, ohne Audio','Partial B2 preview · M01, no audio','معاينة B2 جزئية · M01 دون صوت'],
  noAudio:['Audio non disponible dans cet aperçu. Le chronomètre reste arrêté.','Audio nicht verfügbar. Die Zeit bleibt angehalten.','Audio unavailable. The timer is paused.','الصوت غير متاح. المؤقت متوقف.'],
  reset:['Nouvelle session','Neue Sitzung','New session','جلسة جديدة'],
 } satisfies Record<string,string[]>
@@ -48,19 +49,19 @@ export default function ExamCenterPreview(){
  const [catalog,setCatalog]=useState<Catalog>(emptyCatalog),[loadError,setLoadError]=useState(false)
  useEffect(()=>{
   const controller=new AbortController();setCatalog(emptyCatalog);setLoadError(false)
-  fetch('/demo/de-exam-center/data?model='+String(model).padStart(2,'0')+'&mode='+mode,{signal:controller.signal,cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('preview');return r.json()}).then(setCatalog).catch(()=>{if(!controller.signal.aborted)setLoadError(true)})
+  fetch('/demo/de-exam-center/data?model='+String(model).padStart(2,'0')+'&level='+level+'&mode='+mode,{signal:controller.signal,cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('preview');return r.json()}).then(setCatalog).catch(()=>{if(!controller.signal.aborted)setLoadError(true)})
   return()=>controller.abort()
- },[model,mode])
+ },[model,mode,level])
  const [session,setSession]=useState<Session|null>(null),[saved,setSaved]=useState(false),[translate,setTranslate]=useState(false)
  const [readyAudio,setReadyAudio]=useState(false),[reviewing,setReviewing]=useState(false)
  const [solutionsReady,setSolutionsReady]=useState(false)
  useEffect(()=>{
   if(!session?.finished||session.mode!=='exam')return
   const controller=new AbortController()
-  fetch('/demo/de-exam-center/data?model='+String(session.model).padStart(2,'0')+'&mode=review',{signal:controller.signal,cache:'no-store'})
+  fetch('/demo/de-exam-center/data?model='+String(session.model).padStart(2,'0')+'&level='+session.level+'&mode=review',{signal:controller.signal,cache:'no-store'})
    .then(r=>{if(!r.ok)throw new Error('review');return r.json()}).then(data=>{setCatalog(data);setSolutionsReady(true)}).catch(()=>{if(!controller.signal.aborted)setLoadError(true)})
   return()=>controller.abort()
- },[session?.finished,session?.mode,session?.model])
+ },[session?.finished,session?.mode,session?.model,session?.level])
 
  const [reaction,setReaction]=useState('')
  const reactionTimer=useRef<ReturnType<typeof setTimeout>|null>(null)
@@ -68,7 +69,7 @@ export default function ExamCenterPreview(){
  const frame=useRef<HTMLElement>(null)
  const t=(key:Word)=>words[key][languageIndex[lang]]
  const order=skillOrder(provider)
- const content=session?.level==='b1'?catalog[session.provider][session.position.skill]:undefined
+ const content=session?catalog[session.provider][session.position.skill]:undefined
  const part=content?.parts[session?.position.part??0]
  const q=part?.questions[session?.position.question??0]
  const key=q&&session?questionKey(session.position.skill,q.id):''
@@ -80,7 +81,7 @@ export default function ExamCenterPreview(){
  const paused=!!session&&!session.finished&&session.position.skill==='hoeren'&&(!part?.preview_audio||!readyAudio)
  const hasAudio=!!catalog[provider].hoeren?.parts.every(p=>!!p.preview_audio)
  const needsAudio=mode==='exam'&&(scope==='all'||scope==='hoeren')
- const available=level==='b1'&&(!needsAudio||hasAudio)&&(scope==='all'?order.every(k=>!!catalog[provider][k]):!!catalog[provider][scope])
+ const available=!(level==='b2'&&mode==='exam')&&(!needsAudio||hasAudio)&&(scope==='all'?order.every(k=>!!catalog[provider][k]):!!catalog[provider][scope])
  useEffect(()=>{
   const listen=(event:Event)=>{
    const payload=(event as CustomEvent<AdlerReactionPayload>).detail
@@ -159,7 +160,7 @@ export default function ExamCenterPreview(){
  }
  function updateAnswer(value:string|number){
   if(session?.finished)return
-  if(session?.mode==='practice'&&typeof value==='number'&&typeof q?.answer==='number')triggerAdlerReaction(value===q.answer?'correct':'incorrect','B1')
+  if(session?.mode==='practice'&&typeof value==='number'&&typeof q?.answer==='number')triggerAdlerReaction(value===q.answer?'correct':'incorrect',session.level.toUpperCase() as 'B1'|'B2')
   setSession(old=>old?{...old,answers:{...old.answers,[key]:value}}:old)
  }
  function audioReady(){
@@ -176,17 +177,17 @@ export default function ExamCenterPreview(){
     {loadError&&<p role="alert">Aperçu indisponible.</p>}
     {!session?<><div className={s.hero}><div className={s.kicker}><ShieldCheck size={15}/> DE EXAM CENTER · LOCAL</div><h1>{t('title')}</h1><p>{t('subtitle')}</p></div>
      <section className={s.config}><label>Certification<select value={provider} onChange={e=>changeProvider(e.target.value as Provider)}>{providers.map(p=><option value={p} key={p}>{providerNames[p]}</option>)}</select></label>
-      <label>Modelltest<select value={model} onChange={e=>setModel(Number(e.target.value))}>{Array.from({length:10},(_,i)=><option key={i} value={i+1}>M{String(i+1).padStart(2,'0')}</option>)}</select></label>
-      <label>Level<select value={level} onChange={e=>setLevel(e.target.value as Level)}><option value="b1">B1</option><option value="b2">B2</option></select></label>
+      <label>Modelltest<select value={model} onChange={e=>setModel(Number(e.target.value))}>{Array.from({length:level==='b2'?1:10},(_,i)=><option key={i} value={i+1}>M{String(i+1).padStart(2,'0')}</option>)}</select></label>
+      <label>Level<select value={level} onChange={e=>{setLevel(e.target.value as Level);setModel(1)}}><option value="b1">B1</option><option value="b2">B2</option></select></label>
       <label>Mode<select value={mode} onChange={e=>setMode(e.target.value as Mode)}><option value="practice">{t('practice')}</option><option value="exam">{t('exam')}</option></select></label>
      </section>
      <div className={s.sectionTitle}><h2>{t('title')}</h2><span>{providerNames[provider]} · {level.toUpperCase()}</span></div>
      <div className={s.skillGrid}>{[...order,'all' as const].map(k=>{const Icon=k==='all'?GraduationCap:icons[k];return <button key={k} className={scope===k?s.selectedCard:s.skillCard} onClick={()=>setScope(k)} aria-pressed={scope===k}><span className={s.skillIcon}><Icon size={23}/></span><strong>{k==='all'?t('all'):names[k]}</strong><small>{k==='all'?order.length+' modules':duration(provider,level,k)+' min'}</small></button>})}</div>
-     <div className={s.startBar}><span>{available? t('saved'):needsAudio&&!hasAudio?t('noAudio'):t('pending')}</span>{saved&&available&&<button className={s.secondary} onClick={()=>start(true)}><RotateCcw size={16}/>{t('resume')}</button>}<button className={s.primary} disabled={!available} onClick={()=>start()}>{t('start')} <ChevronRight size={17}/></button></div>
+     <div className={s.startBar}><span>{level==='b2'&&<strong>{t('demo')} · </strong>}{available? t('saved'):level==='b2'?t('pending'):needsAudio&&!hasAudio?t('noAudio'):t('pending')}</span>{saved&&available&&<button className={s.secondary} onClick={()=>start(true)}><RotateCcw size={16}/>{t('resume')}</button>}<button className={s.primary} disabled={!available} onClick={()=>start()}>{t('start')} <ChevronRight size={17}/></button></div>
     </>:<>
      <div className={s.sessionNav}><button onClick={()=>setConfirm(true)}><ChevronLeft size={16}/>{t('abandon')}</button><span>{providerNames[session.provider]} · {session.level.toUpperCase()}</span></div>
      <ExamHeader title={isReview?t('result'):names[session.position.skill]} subtitle={providerNames[session.provider]+' · '+session.level.toUpperCase()} modeLabel={t(session.mode)} mode={session.mode} progress={progress} total={allQuestions.length} seconds={session.mode==='exam'&&!isReview?(paused?null:seconds):null} fullscreen={full} onFullscreen={()=>void toggleFull()} progressLabel={t('progress')} fullscreenLabel={t('fullscreen')}/>
-     {isReview?<section className={s.result}><h2>{t('result')}</h2>{session.mode==='exam'&&!solutionsReady?<p role="status">…</p>:<PreviewResults session={session} catalog={catalog[session.provider]} skills={activeSkills} lang={lang} onEstimate={(skill,value)=>setSession(old=>old?{...old,estimates:{...old.estimates,[skill]:value}}:old)}/>}<button className={s.primary} onClick={()=>{setSession(null);setReviewing(false);setTranslate(false);setSolutionsReady(false);if(mode==='exam'){setCatalog(emptyCatalog);fetch('/demo/de-exam-center/data?model='+String(model).padStart(2,'0')+'&mode=exam',{cache:'no-store'}).then(r=>r.json()).then(setCatalog).catch(()=>setLoadError(true))}}}>{t('close')}</button><button className={s.secondary} onClick={()=>{setReviewing(true);setTranslate(true)}}>{t('feedback')}</button></section>:<>
+     {isReview?<section className={s.result}><h2>{t('result')}</h2>{session.mode==='exam'&&!solutionsReady?<p role="status">…</p>:<PreviewResults session={session} catalog={catalog[session.provider]} skills={activeSkills} lang={lang} onEstimate={(skill,value)=>setSession(old=>old?{...old,estimates:{...old.estimates,[skill]:value}}:old)}/>}<button className={s.primary} onClick={()=>{setSession(null);setReviewing(false);setTranslate(false);setSolutionsReady(false);if(mode==='exam'){setCatalog(emptyCatalog);fetch('/demo/de-exam-center/data?model='+String(model).padStart(2,'0')+'&level='+level+'&mode=exam',{cache:'no-store'}).then(r=>r.json()).then(setCatalog).catch(()=>setLoadError(true))}}}>{t('close')}</button><button className={s.secondary} onClick={()=>{setReviewing(true);setTranslate(true)}}>{t('feedback')}</button></section>:<>
       {reviewing&&<button className={s.secondary} onClick={()=>setReviewing(false)}>{t('result')}</button>}
       <nav className={s.tabs}>{activeSkills.map(k=><button key={k} aria-current={k===session.position.skill?'step':undefined} disabled={session.mode==='exam'&&!reviewing&&!sharedBlock(session.provider,k,session.position.skill)} onClick={()=>move(k,0,0)}>{names[k]}</button>)}</nav>
       {content&&part&&q&&<>

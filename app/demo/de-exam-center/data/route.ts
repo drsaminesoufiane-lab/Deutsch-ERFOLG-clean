@@ -4,9 +4,9 @@ import {withoutSolutions,type PreviewCatalog} from '@/lib/exam-center/preview-sa
 export const dynamic='force-dynamic'
 export async function GET(request:Request){
  if(process.env.NODE_ENV==='production')return new Response(null,{status:404})
- const url=new URL(request.url),model=url.searchParams.get('model')||'01'
- if(!/^(0[1-9]|10)$/.test(model))return new Response(null,{status:400})
- const raw=await readFile(path.join(process.cwd(),'lib/exam-center/catalog','b1-m'+model+'.json'),'utf8')
+ const url=new URL(request.url),model=url.searchParams.get('model')||'01',level=url.searchParams.get('level')||'b1'
+ if(!['b1','b2'].includes(level)||!(level==='b2'?model==='01':/^(0[1-9]|10)$/.test(model)))return new Response(null,{status:400})
+ const raw=await readFile(path.join(process.cwd(),'lib/exam-center/catalog',level+'-m'+model+'.json'),'utf8')
  const catalog=JSON.parse(raw) as PreviewCatalog
  return Response.json(url.searchParams.get('mode')==='exam'?withoutSolutions(catalog):catalog,{headers:{'Cache-Control':'no-store'}})
 }
