@@ -48,7 +48,10 @@ def choices(body, n):
  if len(chosen)!=10:raise ValueError(f'Only {len(chosen)} distinct grammar words M{n}')
  return sorted(chosen,key=lambda m:m.start())
 def gap_part(n,part,source):
- body=source['texts'][0]['body']; chosen=choices(body,n)
+ # Source drafts occasionally start sentences in lowercase. Normalize only
+ # sentence starts before selecting gaps, keeping all wording and offsets intact.
+ body=re.sub(r'(^|[.!?]\s+)([a-zäöü])',lambda m:m[1]+m[2].upper(),source['texts'][0]['body'])
+ chosen=choices(body,n)
  raw=[m[0] for m in chosen]; words=[w.lower() for w in raw]
  if part==2:
   # Five distractors from other grammatical forms, never duplicates of solutions.
@@ -57,7 +60,10 @@ def gap_part(n,part,source):
    for alt in RULES[word][0]:
     if alt not in words and alt not in distractors: distractors.append(alt)
   if len(distractors)<5:raise ValueError('Not enough bank distractors')
-  bank=words+distractors[:5];random.Random(n).shuffle(bank)
+  # A word at the start of a sentence must retain its capital letter in
+  # the bank, just as in the reconstructed German text.
+  spellings={m[0].lower():m[0] for m in chosen}
+  bank=[spellings[w] for w in words]+distractors[:5];random.Random(n).shuffle(bank)
  else:bank=None
  questions=[];display=body
  for i,m in reversed(list(enumerate(chosen))):
@@ -74,7 +80,7 @@ def gap_part(n,part,source):
    alternatives=['musst','müsst'] if word=='müssen' else ['darfst','dürft']
   if bank:
    opts=list(bank)
-   correct=bank.index(word)
+   correct=next(j for j,w in enumerate(bank) if w.lower()==word)
   else:
    opts=[word]+alternatives;random.Random(n*100+gap).shuffle(opts);correct=opts.index(word)
    if m[0][0].isupper():opts=[w.capitalize() for w in opts]
