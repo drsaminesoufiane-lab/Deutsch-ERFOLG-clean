@@ -1,4 +1,5 @@
 'use client'
+import {ExamHero,HeroStat} from '@/components/exam-center/ExamHero'
 import Link from 'next/link'
 import {BookOpen,Headphones,PenLine,Mic,ArrowUpRight,GraduationCap} from 'lucide-react'
 import {useEffect,useState} from 'react'
@@ -20,7 +21,7 @@ export default function ModelSkills({provider,level,id}:{provider:Provider;level
  const allowed=new Set(skillsForCertification(provider))
  const availableSkills=skills.filter(([, ,slug])=>allowed.has(slug))
  return <main className={styles.shell}><nav className={styles.breadcrumb}><Link href={parent}>‹ Modelltests</Link><span>/</span><span>{t('Compétences','Fertigkeiten','Skills','المهارات')}</span></nav>
- <header className={styles.hero}><div className={styles.heroCopy}><small className={styles.eyebrow}><GraduationCap size={15}/>{providers[provider]} · {level.toUpperCase()}</small><h1>{model?.title??'Modelltest'}</h1><p>{t('Choisissez la compétence à travailler.','Wähle die Fertigkeit, die du trainieren möchtest.','Choose the skill you want to practise.','اختر المهارة التي تريد التدرب عليها.')}</p></div>{model&&<div className={styles.heroStats}><div><strong>{model.parts}</strong><span>{t('parties','Teile','parts','أجزاء')}</span></div><div><strong>{model.minutes}</strong><span>min</span></div></div>}</header>
+ <ExamHero eyebrow={<><GraduationCap size={15}/>{providers[provider]} · {level.toUpperCase()}</>} title={model?.title??'Modelltest'} description={t('Choisissez la compétence à travailler.','Wähle die Fertigkeit, die du trainieren möchtest.','Choose the skill you want to practise.','اختر المهارة التي تريد التدرب عليها.')} aside={model&&<><HeroStat value={model.parts} label={t('parties','Teile','parts','أجزاء')}/><HeroStat value={model.minutes} label="min"/></>}/>
  {model?<><div className={styles.sectionHeading}><div><small className={styles.eyebrow}>{t('COMPÉTENCES DU MODELLTEST','FERTIGKEITEN IM MODELLTEST','MODEL TEST SKILLS','مهارات الاختبار')}</small><h2>{t('Choisir une compétence','Fertigkeit wählen','Choose a skill','اختر المهارة')}</h2></div></div><div className={styles.skillGrid}>{availableSkills.map(([label,Icon,slug])=><Link key={label} className={styles.skillCard} href={parent+'/'+slug}><span className={styles.iconTile}><Icon/></span><span><small>{label.toUpperCase()}</small><h3>{label}</h3><p>{t('Liste des exercices publiés','Veröffentlichte Übungen','Published exercise list','قائمة التدريبات المنشورة')}</p></span><span className={styles.statusReady}>{t('Ouvrir','Öffnen','Open','افتح')}</span><ArrowUpRight className={styles.cardArrow}/></Link>)}</div></>:<p role="status">{failed||model===null?t('Sujet indisponible','Test nicht verfügbar','Test unavailable','الاختبار غير متاح'):'…'}</p>}
  </main>
 }

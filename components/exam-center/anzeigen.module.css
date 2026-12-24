@@ -1,0 +1,43 @@
+.practice, .exam {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .9rem;
+  padding: 1rem;
+}
+.practice .card {
+  border-top: 3px solid var(--primary);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+.card > h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  margin: 0 0 .75rem;
+  padding-bottom: .65rem;
+  border-bottom: 1px dashed var(--line);
+  font-size: 1rem;
+  color: inherit;
+}
+.practice h3 { color: var(--primary); }
+.card svg { flex-shrink: 0; opacity: .7; }
+.card > p {
+  white-space: pre-line;
+  font-size: 1rem;
+  line-height: 1.65;
+  margin: 0;
+}
+.exam { gap: .75rem; }
+.exam .card { border-radius: .25rem; }
+.exam h3 { border-bottom-style: solid; }
+@media (max-width: 760px) {
+  .practice, .exam { grid-template-columns: minmax(0, 1fr); }
+}
