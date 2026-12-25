@@ -79,7 +79,8 @@ def make(p,m,L,join,labels):
     result.append((script,qs,3,1,60))
     # Lecture: identify the main point of each stage, in order.
     focuses=runpy.run_path(str(Path(__file__).with_name('lecture_labels.py')))['load']()[m-1]
-    script=join(seq,'\n')
+    supplement=runpy.run_path(str(Path(__file__).with_name('goethe_lectures.py')))['load']()[m-1]
+    script=join([join(seq,'\n'),supplement],'\n')
     qs=[]
     for i,v in enumerate(seq):
         focus=focuses[i]
