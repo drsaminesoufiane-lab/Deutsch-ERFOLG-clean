@@ -540,8 +540,8 @@
             "prompt": "Unterrichtszeit",
             "options": [
               "Unterricht ist mittwochs um fünfzehn Uhr.",
-              "Material wird digital bereitgestellt.",
-              "Am Ende wird ein Gespräch geführt."
+              "Unterricht ist dienstags um fünfzehn Uhr.",
+              "Material wird digital bereitgestellt."
             ],
             "answer": 0,
             "why": "Beleg: Unterricht ist mittwochs um fünfzehn Uhr.",
@@ -551,8 +551,8 @@
                 "prompt": "horaire cours",
                 "options": [
                   "Le cours est le mercredi à quinze heures.",
-                  "Les supports sont numériques.",
-                  "Un entretien termine le cours."
+                  "Le cours a lieu mardi à quinze heures.",
+                  "Les supports sont numériques."
                 ],
                 "why": "Passage justificatif : Le cours est le mercredi à quinze heures."
               },
@@ -560,8 +560,8 @@
                 "prompt": "class time",
                 "options": [
                   "Classes are Wednesdays at three.",
-                  "Materials are digital.",
-                  "A conversation ends the course."
+                  "Classes are on Tuesdays at three.",
+                  "Materials are digital."
                 ],
                 "why": "Evidence: Classes are Wednesdays at three."
               },
@@ -569,8 +569,8 @@
                 "prompt": "وقت الدرس",
                 "options": [
                   "الدرس الأربعاء الثالثة.",
-                  "تتاح المواد رقميا.",
-                  "تختتم الدورة بمحادثة."
+                  "الدرس الثلاثاء الثالثة.",
+                  "تتاح المواد رقميا."
                 ],
                 "why": "الدليل: الدرس الأربعاء الثالثة."
               }
@@ -621,8 +621,8 @@
             "id": "telc-b2-m08-9",
             "prompt": "Material",
             "options": [
-              "Unterricht ist mittwochs um fünfzehn Uhr.",
               "Am Ende wird ein Gespräch geführt.",
+              "Material wird nur gedruckt ausgegeben.",
               "Material wird digital bereitgestellt."
             ],
             "answer": 2,
@@ -632,8 +632,8 @@
               "fr": {
                 "prompt": "supports",
                 "options": [
-                  "Le cours est le mercredi à quinze heures.",
                   "Un entretien termine le cours.",
+                  "Les supports sont uniquement imprimés.",
                   "Les supports sont numériques."
                 ],
                 "why": "Passage justificatif : Les supports sont numériques."
@@ -641,8 +641,8 @@
               "en": {
                 "prompt": "materials",
                 "options": [
-                  "Classes are Wednesdays at three.",
                   "A conversation ends the course.",
+                  "Materials are only printed.",
                   "Materials are digital."
                 ],
                 "why": "Evidence: Materials are digital."
@@ -650,8 +650,8 @@
               "ar": {
                 "prompt": "المواد",
                 "options": [
-                  "الدرس الأربعاء الثالثة.",
                   "تختتم الدورة بمحادثة.",
+                  "توزع المواد مطبوعة فقط.",
                   "تتاح المواد رقميا."
                 ],
                 "why": "الدليل: تتاح المواد رقميا."

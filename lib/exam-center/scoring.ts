@@ -1,4 +1,4 @@
-import type {Provider,Level,Skill} from './engine'
+import {isCorrect,questionKey,type Question,type Provider,type Level,type Skill} from './engine'
 export type ScoreProfile = {maximum:Partial<Record<Skill,number>>; pass:Partial<Record<Skill,number>>; groups:readonly {skills:readonly Skill[];maximum:number;pass:number}[]; totalPass?:number}
 const modular:ScoreProfile={maximum:{lesen:100,hoeren:100,schreiben:100,sprechen:100},pass:{lesen:60,hoeren:60,schreiben:60,sprechen:60},groups:[]}
 const telc:ScoreProfile={maximum:{lesen:75,sprachbausteine:30,hoeren:75,schreiben:45,sprechen:75},pass:{},groups:[{skills:['lesen','sprachbausteine','hoeren','schreiben'],maximum:225,pass:135},{skills:['sprechen'],maximum:75,pass:45}],totalPass:180}
@@ -34,6 +34,36 @@ export function receptivePoints(provider:Provider,level:Level,skill:Skill,partCo
   const p4=fourth>=9?5:fourth>=7?4:fourth>=5?3:fourth>=3?2:fourth>=1?1:0
   return partCorrect[0]+partCorrect[1]+p3+p4
  }
- if(provider==='oesd'&&skill==='hoeren')return total
+ if(provider==='oesd'&&skill==='hoeren')return undefined // Requires item-level measurement data.
  return Math.round(total/count*(scoreProfile(provider,level).maximum[skill]??100))
+}
+
+// ÖSD ZB2 Hören: Aufgabe 2 uses 45 measurement points converted to 10.
+export function osdB2ListeningPoints(parts:Question[][],answers:Record<string,string|number>):number|undefined {
+ if(parts.length!==2||parts[0].length!==10||parts[1].length!==30||parts[1].some(q=>!q.measurement))return undefined
+ const values=parts[0].map(q=>answers[questionKey('hoeren',q.id)])
+ const labels=parts[0].map((q,i)=>typeof values[i]==='number'?q.options[values[i] as number]:undefined)
+ const uniform=labels.every(v=>v===labels[0])&&(labels[0]==='Richtig'||labels[0]==='Falsch')
+ const first=uniform?0:parts[0].filter(q=>isCorrect(q,answers[questionKey('hoeren',q.id)])).length
+ let measured=0
+ const featureRows=new Map<number,{given:number[];correct:number[]}>()
+ for(const q of parts[1]){
+  const m=q.measurement!,value=answers[questionKey('hoeren',q.id)]
+  if(m.row<5){if(isCorrect(q,value))measured++;continue}
+  const given=typeof value==='number'?m.masks?.[value]:undefined
+  const correct=typeof q.answer==='number'?m.masks?.[q.answer]:undefined
+  if(correct===undefined)return undefined
+  const row=featureRows.get(m.row)??{given:[],correct:[]}
+  row.given.push(given??-1);row.correct.push(correct);featureRows.set(m.row,row)
+ }
+ for(const {given,correct} of featureRows.values()){
+  if(given.every(v=>v===0)||given.every(v=>v===3))continue
+  for(let i=0;i<correct.length;i++){
+   if(given[i]===-1)continue
+   const difference=given[i]^correct[i]
+   measured+=difference===0?2:difference===3?0:1
+  }
+ }
+ const converted=measured>=43?10:measured>=40?9:measured>=37?8:measured>=33?7:measured>=29?6:measured>=24?5:measured>=19?4:measured>=14?3:measured>=9?2:measured>=4?1:0
+ return first+converted
 }

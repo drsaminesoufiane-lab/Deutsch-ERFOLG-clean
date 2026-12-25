@@ -895,8 +895,8 @@
             "id": "goethe-b2-m01-16",
             "prompt": "Öffnung an Werktagen",
             "options": [
-              "Das Institut liefert lediglich die Geräte.",
               "Einzelflächen bleiben ohne Anmeldung zugänglich.",
+              "Die Lernzone öffnet auch sonntags um sieben Uhr.",
               "Die neue Lernzone öffnet werktags um sieben Uhr."
             ],
             "answer": 2,
@@ -906,8 +906,8 @@
               "fr": {
                 "prompt": "ouverture en semaine",
                 "options": [
-                  "L’institut fournit uniquement les appareils.",
                   "Les places individuelles restent libres d’accès.",
+                  "La zone ouvre aussi le dimanche à sept heures.",
                   "La zone d’étude ouvre à sept heures en semaine."
                 ],
                 "why": "La zone d’étude ouvre à sept heures en semaine."
@@ -915,8 +915,8 @@
               "en": {
                 "prompt": "weekday opening",
                 "options": [
-                  "The institute only supplies equipment.",
                   "Individual desks remain accessible without booking.",
+                  "The zone also opens at seven on Sundays.",
                   "The new study zone opens at seven on weekdays."
                 ],
                 "why": "The new study zone opens at seven on weekdays."
@@ -924,8 +924,8 @@
               "ar": {
                 "prompt": "دوام أيام العمل",
                 "options": [
-                  "يوفر المعهد الأجهزة فقط.",
                   "تبقى الأماكن الفردية متاحة دون تسجيل.",
+                  "تفتح المنطقة أيضا الأحد في السابعة.",
                   "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
                 ],
                 "why": "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
@@ -936,9 +936,9 @@
             "id": "goethe-b2-m01-17",
             "prompt": "Anmeldung für Gruppen",
             "options": [
-              "Im Winter wird die Auslastung erneut überprüft.",
+              "Die Kosten für die Umbauten trug die Stadt allein.",
               "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
-              "Die Kosten für die Umbauten trug die Stadt allein."
+              "Gruppenräume können ohne Anmeldung genutzt werden."
             ],
             "answer": 1,
             "why": "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
@@ -947,27 +947,27 @@
               "fr": {
                 "prompt": "inscription des groupes",
                 "options": [
-                  "La fréquentation sera réexaminée en hiver.",
+                  "La ville a financé seule les travaux.",
                   "Il faut réserver les salles de groupe.",
-                  "La ville a financé seule les travaux."
+                  "Les salles de groupe sont libres sans inscription."
                 ],
                 "why": "Il faut réserver les salles de groupe."
               },
               "en": {
                 "prompt": "group registration",
                 "options": [
-                  "Usage will be reviewed again in winter.",
+                  "The city alone paid for the alterations.",
                   "Group rooms require registration.",
-                  "The city alone paid for the alterations."
+                  "Group rooms need no booking."
                 ],
                 "why": "Group rooms require registration."
               },
               "ar": {
                 "prompt": "تسجيل المجموعات",
                 "options": [
-                  "تراجع نسبة الاستخدام مجددا في الشتاء.",
+                  "تحملت المدينة وحدها تكلفة التعديلات.",
                   "تتطلب غرف المجموعات تسجيلا.",
-                  "تحملت المدينة وحدها تكلفة التعديلات."
+                  "لا تحتاج غرف المجموعات تسجيلا."
                 ],
                 "why": "تتطلب غرف المجموعات تسجيلا."
               }
@@ -977,8 +977,8 @@
             "id": "goethe-b2-m01-18",
             "prompt": "freie Einzelplätze",
             "options": [
+              "Einzelplätze müssen vorher gebucht werden.",
               "Das Institut liefert lediglich die Geräte.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr.",
               "Einzelflächen bleiben ohne Anmeldung zugänglich."
             ],
             "answer": 2,
@@ -988,8 +988,8 @@
               "fr": {
                 "prompt": "places individuelles libres",
                 "options": [
+                  "Les places individuelles doivent être réservées.",
                   "L’institut fournit uniquement les appareils.",
-                  "La zone d’étude ouvre à sept heures en semaine.",
                   "Les places individuelles restent libres d’accès."
                 ],
                 "why": "Les places individuelles restent libres d’accès."
@@ -997,8 +997,8 @@
               "en": {
                 "prompt": "unbooked individual desks",
                 "options": [
+                  "Individual desks must be booked.",
                   "The institute only supplies equipment.",
-                  "The new study zone opens at seven on weekdays.",
                   "Individual desks remain accessible without booking."
                 ],
                 "why": "Individual desks remain accessible without booking."
@@ -1006,8 +1006,8 @@
               "ar": {
                 "prompt": "أماكن فردية حرة",
                 "options": [
+                  "يجب حجز الأماكن الفردية.",
                   "يوفر المعهد الأجهزة فقط.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
                   "تبقى الأماكن الفردية متاحة دون تسجيل."
                 ],
                 "why": "تبقى الأماكن الفردية متاحة دون تسجيل."
@@ -1018,8 +1018,8 @@
             "id": "goethe-b2-m01-19",
             "prompt": "Kosten der Stadt",
             "options": [
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
               "Im Winter wird die Auslastung erneut überprüft.",
+              "Das Institut allein finanzierte den Umbau.",
               "Die Kosten für die Umbauten trug die Stadt allein."
             ],
             "answer": 2,
@@ -1029,8 +1029,8 @@
               "fr": {
                 "prompt": "coûts municipaux",
                 "options": [
-                  "Il faut réserver les salles de groupe.",
                   "La fréquentation sera réexaminée en hiver.",
+                  "L’institut a financé seul les travaux.",
                   "La ville a financé seule les travaux."
                 ],
                 "why": "La ville a financé seule les travaux."
@@ -1038,8 +1038,8 @@
               "en": {
                 "prompt": "town costs",
                 "options": [
-                  "Group rooms require registration.",
                   "Usage will be reviewed again in winter.",
+                  "The institute alone funded the alterations.",
                   "The city alone paid for the alterations."
                 ],
                 "why": "The city alone paid for the alterations."
@@ -1047,8 +1047,8 @@
               "ar": {
                 "prompt": "تكاليف المدينة",
                 "options": [
-                  "تتطلب غرف المجموعات تسجيلا.",
                   "تراجع نسبة الاستخدام مجددا في الشتاء.",
+                  "مول المعهد التعديلات وحده.",
                   "تحملت المدينة وحدها تكلفة التعديلات."
                 ],
                 "why": "تحملت المدينة وحدها تكلفة التعديلات."
@@ -1059,8 +1059,8 @@
             "id": "goethe-b2-m01-20",
             "prompt": "Rolle des Instituts",
             "options": [
+              "Die Stadt liefert nur die Geräte.",
               "Die neue Lernzone öffnet werktags um sieben Uhr.",
-              "Einzelflächen bleiben ohne Anmeldung zugänglich.",
               "Das Institut liefert lediglich die Geräte."
             ],
             "answer": 2,
@@ -1070,8 +1070,8 @@
               "fr": {
                 "prompt": "rôle de l’institut",
                 "options": [
+                  "La ville fournit seulement les appareils.",
                   "La zone d’étude ouvre à sept heures en semaine.",
-                  "Les places individuelles restent libres d’accès.",
                   "L’institut fournit uniquement les appareils."
                 ],
                 "why": "L’institut fournit uniquement les appareils."
@@ -1079,8 +1079,8 @@
               "en": {
                 "prompt": "institute role",
                 "options": [
+                  "The town supplies only equipment.",
                   "The new study zone opens at seven on weekdays.",
-                  "Individual desks remain accessible without booking.",
                   "The institute only supplies equipment."
                 ],
                 "why": "The institute only supplies equipment."
@@ -1088,8 +1088,8 @@
               "ar": {
                 "prompt": "دور المعهد",
                 "options": [
+                  "توفر المدينة الأجهزة فقط.",
                   "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
-                  "تبقى الأماكن الفردية متاحة دون تسجيل.",
                   "يوفر المعهد الأجهزة فقط."
                 ],
                 "why": "يوفر المعهد الأجهزة فقط."
@@ -1100,9 +1100,9 @@
             "id": "goethe-b2-m01-21",
             "prompt": "Prüfung im Winter",
             "options": [
-              "Die Kosten für die Umbauten trug die Stadt allein.",
+              "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
               "Im Winter wird die Auslastung erneut überprüft.",
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich."
+              "Die Auslastung wird schon im Sommer geprüft."
             ],
             "answer": 1,
             "why": "Im Winter wird die Auslastung erneut überprüft.",
@@ -1111,27 +1111,27 @@
               "fr": {
                 "prompt": "contrôle en hiver",
                 "options": [
-                  "La ville a financé seule les travaux.",
+                  "Il faut réserver les salles de groupe.",
                   "La fréquentation sera réexaminée en hiver.",
-                  "Il faut réserver les salles de groupe."
+                  "La fréquentation sera vérifiée dès l’été."
                 ],
                 "why": "La fréquentation sera réexaminée en hiver."
               },
               "en": {
                 "prompt": "winter review",
                 "options": [
-                  "The city alone paid for the alterations.",
+                  "Group rooms require registration.",
                   "Usage will be reviewed again in winter.",
-                  "Group rooms require registration."
+                  "Usage will be reviewed in summer."
                 ],
                 "why": "Usage will be reviewed again in winter."
               },
               "ar": {
                 "prompt": "مراجعة الشتاء",
                 "options": [
-                  "تحملت المدينة وحدها تكلفة التعديلات.",
+                  "تتطلب غرف المجموعات تسجيلا.",
                   "تراجع نسبة الاستخدام مجددا في الشتاء.",
-                  "تتطلب غرف المجموعات تسجيلا."
+                  "يراجع الاستخدام في الصيف."
                 ],
                 "why": "تراجع نسبة الاستخدام مجددا في الشتاء."
               }
@@ -1850,11 +1850,11 @@
     "parts": [
       {
         "title": "Teil 1 · Text 1",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m01-31",
-            "prompt": "Als Termin war 18 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 18 Uhr.",
             "options": [
               "Richtig",
               "Falsch"
@@ -1933,13 +1933,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Lesung im Lesesaal ist für 18 Uhr vorgesehen. Es gilt: Eintritt nur mit Ausweis.",
@@ -1955,11 +1955,11 @@
       },
       {
         "title": "Teil 1 · Text 2",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m01-33",
-            "prompt": "Als Termin war Mittwoch vorgesehen.",
+            "prompt": "Der Termin ist Mittwoch.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2038,13 +2038,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Einführung in die Suche ist für Dienstag vorgesehen. Es gilt: Anmeldung am Schalter.",
@@ -2060,11 +2060,11 @@
       },
       {
         "title": "Teil 1 · Text 3",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m01-35",
-            "prompt": "Als Termin war 16 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 16 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2143,13 +2143,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Rückgabe der Tablets ist für 16 Uhr vorgesehen. Es gilt: nur am Haupteingang.",
@@ -2165,11 +2165,11 @@
       },
       {
         "title": "Teil 1 · Text 4",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m01-37",
-            "prompt": "Als Termin war Freitag vorgesehen.",
+            "prompt": "Der Termin ist Freitag.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2248,13 +2248,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Archivführung ist für Samstag vorgesehen. Es gilt: maximal zwölf Personen.",
@@ -2270,11 +2270,11 @@
       },
       {
         "title": "Teil 1 · Text 5",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m01-39",
-            "prompt": "Als Termin war 10 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 10 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2353,13 +2353,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Buchtausch ist für 10 Uhr vorgesehen. Es gilt: kostenlos bei Anmeldung.",
@@ -2375,7 +2375,7 @@
       },
       {
         "title": "Teil 2 · Text 6",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m01-41",
@@ -2626,13 +2626,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Öffnung an Werktagen\nB: Die neue Lernzone öffnet werktags um sieben Uhr.\nA: Anmeldung für Gruppen\nB: Für die Gruppenzimmer ist eine Anmeldung erforderlich.\nA: freie Einzelplätze\nB: Einzelflächen bleiben ohne Anmeldung zugänglich.\nA: Kosten der Stadt\nB: Die Kosten für die Umbauten trug die Stadt allein.\nA: Rolle des Instituts\nB: Das Institut liefert lediglich die Geräte.\nA: Prüfung im Winter\nB: Im Winter wird die Auslastung erneut überprüft.",
@@ -2648,7 +2648,7 @@
       },
       {
         "title": "Teil 3 · Text 7",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m01-47",
@@ -2899,13 +2899,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Ich möchte kurze Besuche ohne jede Anmeldung ermöglichen.\nB: Für konzentrierte Gruppenarbeit sind geschlossene Räume unverzichtbar.\nC: Die Geräte sollten auch abends ausgeliehen werden können.\nA: Eine längere Öffnungszeit lohnt sich nur mit zusätzlichem Personal.\nB: Ich würde zuerst die Beleuchtung verbessern und erst danach neue Möbel kaufen.\nC: Eine kleine Gebühr für Sonderleistungen halte ich für vertretbar.",
@@ -2921,7 +2921,7 @@
       },
       {
         "title": "Teil 4 · Text 8",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m01-53",
@@ -3254,13 +3254,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an.\nDeshalb führte die Leitung ein Buchungssystem ein.\nDas System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.\nUm das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.\nDabei blieb am Abend fast ein Drittel der reservierten Plätze frei.\nDaraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.\nWer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.\nSeitdem lassen sich freie Plätze kurzfristig vergeben.",

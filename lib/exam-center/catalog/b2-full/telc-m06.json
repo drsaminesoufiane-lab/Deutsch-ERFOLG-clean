@@ -540,8 +540,8 @@
             "prompt": "Telefonbuchung",
             "options": [
               "Telefonisch bleibt eine Buchung möglich.",
-              "Freie Termine werden neu vergeben.",
-              "Stornierungen sind online möglich."
+              "Stornierungen sind online möglich.",
+              "Eine telefonische Buchung ist nicht mehr möglich."
             ],
             "answer": 0,
             "why": "Beleg: Telefonisch bleibt eine Buchung möglich.",
@@ -551,8 +551,8 @@
                 "prompt": "réservation téléphone",
                 "options": [
                   "La réservation téléphonique reste possible.",
-                  "Les créneaux libérés sont réattribués.",
-                  "Les annulations sont possibles en ligne."
+                  "Les annulations sont possibles en ligne.",
+                  "La réservation par téléphone est impossible."
                 ],
                 "why": "Passage justificatif : La réservation téléphonique reste possible."
               },
@@ -560,8 +560,8 @@
                 "prompt": "phone booking",
                 "options": [
                   "Phone booking remains possible.",
-                  "Cancelled slots are reallocated.",
-                  "Cancellation is possible online."
+                  "Cancellation is possible online.",
+                  "Phone booking is no longer possible."
                 ],
                 "why": "Evidence: Phone booking remains possible."
               },
@@ -569,8 +569,8 @@
                 "prompt": "الحجز الهاتفي",
                 "options": [
                   "يبقى الحجز الهاتفي ممكنا.",
-                  "تعاد إتاحة المواعيد الملغاة.",
-                  "يمكن الإلغاء إلكترونيا."
+                  "يمكن الإلغاء إلكترونيا.",
+                  "لم يعد الحجز هاتفيا ممكنا."
                 ],
                 "why": "الدليل: يبقى الحجز الهاتفي ممكنا."
               }
@@ -621,9 +621,9 @@
             "id": "telc-b2-m06-9",
             "prompt": "Stornierung",
             "options": [
-              "Telefonisch bleibt eine Buchung möglich.",
+              "Freie Termine werden neu vergeben.",
               "Stornierungen sind online möglich.",
-              "Freie Termine werden neu vergeben."
+              "Stornierungen sind nur am Schalter möglich."
             ],
             "answer": 1,
             "why": "Beleg: Stornierungen sind online möglich.",
@@ -632,27 +632,27 @@
               "fr": {
                 "prompt": "annulation",
                 "options": [
-                  "La réservation téléphonique reste possible.",
+                  "Les créneaux libérés sont réattribués.",
                   "Les annulations sont possibles en ligne.",
-                  "Les créneaux libérés sont réattribués."
+                  "Les annulations se font uniquement au guichet."
                 ],
                 "why": "Passage justificatif : Les annulations sont possibles en ligne."
               },
               "en": {
                 "prompt": "cancellation",
                 "options": [
-                  "Phone booking remains possible.",
+                  "Cancelled slots are reallocated.",
                   "Cancellation is possible online.",
-                  "Cancelled slots are reallocated."
+                  "Cancellations are only possible at the desk."
                 ],
                 "why": "Evidence: Cancellation is possible online."
               },
               "ar": {
                 "prompt": "الإلغاء",
                 "options": [
-                  "يبقى الحجز الهاتفي ممكنا.",
+                  "تعاد إتاحة المواعيد الملغاة.",
                   "يمكن الإلغاء إلكترونيا.",
-                  "تعاد إتاحة المواعيد الملغاة."
+                  "الإلغاء عند الشباك فقط."
                 ],
                 "why": "الدليل: يمكن الإلغاء إلكترونيا."
               }

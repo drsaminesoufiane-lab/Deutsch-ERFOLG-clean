@@ -12,7 +12,9 @@ From the repository root run:
 python3 scripts/exam-center/b2/build-goethe.py
 python3 scripts/exam-center/b2/oesd-scenes.py
 python3 scripts/exam-center/b2/build-other.py
-node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --test tests/exam-center/*.test.mjs
+python3 scripts/exam-center/b2/audio_inventory.py
+python3 scripts/exam-center/b2/review_catalog.py
+node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./tests/exam-center/register.mjs --test tests/exam-center/*.test.mjs
 ```
 
 The generators write only the local B2 catalogue and the original ÖSD SVG
@@ -43,3 +45,20 @@ indicative estimates. No AI evaluations or official grades are issued here.
 
 The formats and scoring are adapted for practice. Official exam administration,
 grading and approval are the responsibility of the certifying organizations.
+
+## Review status
+
+`audio-inventory.json` contains 130 source-script entries (80 Goethe, 20 ÖSD,
+30 telc). These are not recordings. Estimated durations are word-count estimates,
+not measured audio durations. Generation and uploads remain disabled.
+
+`review-report.json` checks structure, IDs and translations, and reports repeated
+text bodies and prompts. A zero structural flag count does not establish B2
+linguistic quality. Some source texts are brief, and repeated generic prompts and
+close distractors still require examiner review. Do not publish these drafts as
+validated official-format examinations.
+
+Official references also include the ÖSD [Hören model and marking rules](https://osd.at/wp-content/uploads/2020/03/ZB2-Modellsatzs_HV.pdf)
+and [scoring sheets](https://osd.at/wp-content/uploads/2020/02/ZB2-AW_s_Ver.3.0_22_01_20.pdf),
+plus the Goethe [Schreiben](https://bfu.goethe.de/b2_mod_2MX6/schreiben.php) and
+[Sprechen](https://bfu.goethe.de/b2_mod_2MX6/sprechen.php) model pages.

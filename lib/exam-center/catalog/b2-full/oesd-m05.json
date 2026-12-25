@@ -54,8 +54,8 @@
             "prompt": "Sauerstoff",
             "options": [
               "Das Labor misst den Sauerstoffgehalt.",
-              "Die Stadt bezahlt die Laborarbeit.",
-              "Die Ergebnisse erscheinen monatlich."
+              "Die Ergebnisse erscheinen monatlich.",
+              "Das Labor misst ausschließlich die Wassertemperatur."
             ],
             "answer": 0,
             "why": "Beleg: Das Labor misst den Sauerstoffgehalt.",
@@ -65,8 +65,8 @@
                 "prompt": "oxygène",
                 "options": [
                   "Le laboratoire mesure l’oxygène.",
-                  "La ville paie le laboratoire.",
-                  "Les résultats paraissent chaque mois."
+                  "Les résultats paraissent chaque mois.",
+                  "Le laboratoire mesure uniquement la température."
                 ],
                 "why": "Passage justificatif : Le laboratoire mesure l’oxygène."
               },
@@ -74,8 +74,8 @@
                 "prompt": "oxygen",
                 "options": [
                   "The lab measures oxygen levels.",
-                  "The town pays for lab work.",
-                  "Results are published monthly."
+                  "Results are published monthly.",
+                  "The lab measures only water temperature."
                 ],
                 "why": "Evidence: The lab measures oxygen levels."
               },
@@ -83,8 +83,8 @@
                 "prompt": "الأكسجين",
                 "options": [
                   "يقيس المختبر الأكسجين.",
-                  "تدفع المدينة تكلفة المختبر.",
-                  "تنشر النتائج شهريا."
+                  "تنشر النتائج شهريا.",
+                  "يقيس المختبر الحرارة فقط."
                 ],
                 "why": "الدليل: يقيس المختبر الأكسجين."
               }
@@ -135,8 +135,8 @@
             "id": "oesd-b2-m05-4",
             "prompt": "Berichte",
             "options": [
-              "Das Labor misst den Sauerstoffgehalt.",
               "Die Stadt bezahlt die Laborarbeit.",
+              "Die Ergebnisse erscheinen wöchentlich.",
               "Die Ergebnisse erscheinen monatlich."
             ],
             "answer": 2,
@@ -146,8 +146,8 @@
               "fr": {
                 "prompt": "rapports",
                 "options": [
-                  "Le laboratoire mesure l’oxygène.",
                   "La ville paie le laboratoire.",
+                  "Les résultats paraissent chaque semaine.",
                   "Les résultats paraissent chaque mois."
                 ],
                 "why": "Passage justificatif : Les résultats paraissent chaque mois."
@@ -155,8 +155,8 @@
               "en": {
                 "prompt": "reports",
                 "options": [
-                  "The lab measures oxygen levels.",
                   "The town pays for lab work.",
+                  "Results are published weekly.",
                   "Results are published monthly."
                 ],
                 "why": "Evidence: Results are published monthly."
@@ -164,8 +164,8 @@
               "ar": {
                 "prompt": "تقارير",
                 "options": [
-                  "يقيس المختبر الأكسجين.",
                   "تدفع المدينة تكلفة المختبر.",
+                  "تنشر النتائج أسبوعيا.",
                   "تنشر النتائج شهريا."
                 ],
                 "why": "الدليل: تنشر النتائج شهريا."
@@ -1930,492 +1930,1502 @@
         "questions": [
           {
             "id": "oesd-b2-m05-51",
-            "prompt": "Welche Angabe gilt für Angebot C bei Beginn?",
+            "prompt": "Angebot A · Beginn",
             "options": [
               "Montag",
               "Freitag",
               "Mittwoch"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Was gilt bei Beginn? B: A: Freitag, B: Montag, C: Mittwoch.",
-            "evidence": "A: Was gilt bei Beginn? B: A: Freitag, B: Montag, C: Mittwoch.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Freitag, für B Montag und für C Mittwoch.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Freitag, für B Montag und für C Mittwoch.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : début ?",
+                "prompt": "Offre A · début",
                 "options": [
-                  "Montag",
-                  "Freitag",
-                  "Mittwoch"
+                  "lundi",
+                  "vendredi",
+                  "mercredi"
                 ],
-                "why": "Passage justificatif : A : Pour début ? B : A : Freitag, B : Montag, C : Mittwoch."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : vendredi, B : lundi, C : mercredi."
               },
               "en": {
-                "prompt": "What is start for offer C?",
+                "prompt": "Offer A · start",
                 "options": [
-                  "Montag",
-                  "Freitag",
-                  "Mittwoch"
+                  "Monday",
+                  "Friday",
+                  "Wednesday"
                 ],
-                "why": "Evidence: A: What about start? B: A: Freitag, B: Montag, C: Mittwoch."
+                "why": "Evidence: A: What about start? B: A: Friday, B: Monday, C: Wednesday."
               },
               "ar": {
-                "prompt": "ما قيمة البداية للعرض C؟",
+                "prompt": "العرض A · البداية",
                 "options": [
-                  "Montag",
-                  "Freitag",
-                  "Mittwoch"
+                  "الاثنين",
+                  "الجمعة",
+                  "الأربعاء"
                 ],
-                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ Freitag، ب Montag، ج Mittwoch."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الجمعة، ب الاثنين، ج الأربعاء."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m05-52",
-            "prompt": "Welche Angabe gilt für Angebot A bei Preis?",
+            "prompt": "Angebot B · Beginn",
             "options": [
-              "15 Euro",
-              "35 Euro",
-              "25 Euro"
+              "Freitag",
+              "Mittwoch",
+              "Montag"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.",
-            "evidence": "A: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.",
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Freitag, für B Montag und für C Mittwoch.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Freitag, für B Montag und für C Mittwoch.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : prix ?",
+                "prompt": "Offre B · début",
                 "options": [
-                  "15 Euro",
-                  "35 Euro",
-                  "25 Euro"
+                  "vendredi",
+                  "mercredi",
+                  "lundi"
                 ],
-                "why": "Passage justificatif : A : Pour prix ? B : A : 15 Euro, B : 25 Euro, C : 35 Euro."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : vendredi, B : lundi, C : mercredi."
               },
               "en": {
-                "prompt": "What is price for offer A?",
+                "prompt": "Offer B · start",
                 "options": [
-                  "15 Euro",
-                  "35 Euro",
-                  "25 Euro"
+                  "Friday",
+                  "Wednesday",
+                  "Monday"
                 ],
-                "why": "Evidence: A: What about price? B: A: 15 Euro, B: 25 Euro, C: 35 Euro."
+                "why": "Evidence: A: What about start? B: A: Friday, B: Monday, C: Wednesday."
               },
               "ar": {
-                "prompt": "ما قيمة السعر للعرض A؟",
+                "prompt": "العرض B · البداية",
                 "options": [
-                  "15 Euro",
-                  "35 Euro",
-                  "25 Euro"
+                  "الجمعة",
+                  "الأربعاء",
+                  "الاثنين"
                 ],
-                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 15 Euro، ب 25 Euro، ج 35 Euro."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الجمعة، ب الاثنين، ج الأربعاء."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 1
             }
           },
           {
             "id": "oesd-b2-m05-53",
-            "prompt": "Welche Angabe gilt für Angebot B bei Umfang?",
+            "prompt": "Angebot C · Beginn",
             "options": [
-              "2 Proben",
-              "4 Proben",
-              "6 Proben"
+              "Mittwoch",
+              "Freitag",
+              "Montag"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Was gilt bei Umfang? B: A: 4 Proben, B: 6 Proben, C: 2 Proben.",
-            "evidence": "A: Was gilt bei Umfang? B: A: 4 Proben, B: 6 Proben, C: 2 Proben.",
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Freitag, für B Montag und für C Mittwoch.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Freitag, für B Montag und für C Mittwoch.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : quantité ?",
+                "prompt": "Offre C · début",
                 "options": [
-                  "2 Proben",
-                  "4 Proben",
-                  "6 Proben"
+                  "mercredi",
+                  "vendredi",
+                  "lundi"
                 ],
-                "why": "Passage justificatif : A : Pour quantité ? B : A : 4 Proben, B : 6 Proben, C : 2 Proben."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : vendredi, B : lundi, C : mercredi."
               },
               "en": {
-                "prompt": "What is quantity for offer B?",
+                "prompt": "Offer C · start",
                 "options": [
-                  "2 Proben",
-                  "4 Proben",
-                  "6 Proben"
+                  "Wednesday",
+                  "Friday",
+                  "Monday"
                 ],
-                "why": "Evidence: A: What about quantity? B: A: 4 Proben, B: 6 Proben, C: 2 Proben."
+                "why": "Evidence: A: What about start? B: A: Friday, B: Monday, C: Wednesday."
               },
               "ar": {
-                "prompt": "ما قيمة الكمية للعرض B؟",
+                "prompt": "العرض C · البداية",
                 "options": [
-                  "2 Proben",
-                  "4 Proben",
-                  "6 Proben"
+                  "الأربعاء",
+                  "الجمعة",
+                  "الاثنين"
                 ],
-                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 4 Proben، ب 6 Proben، ج 2 Proben."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الجمعة، ب الاثنين، ج الأربعاء."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 2
             }
           },
           {
             "id": "oesd-b2-m05-54",
-            "prompt": "Welche Angabe gilt für Angebot C bei Dauer?",
+            "prompt": "Angebot A · Preis",
             "options": [
-              "60 Minuten",
-              "20 Minuten",
-              "40 Minuten"
+              "15 Euro",
+              "25 Euro",
+              "35 Euro"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Was gilt bei Dauer? B: A: 60 Minuten, B: 20 Minuten, C: 40 Minuten.",
-            "evidence": "A: Was gilt bei Dauer? B: A: 60 Minuten, B: 20 Minuten, C: 40 Minuten.",
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : durée ?",
+                "prompt": "Offre A · prix",
                 "options": [
-                  "60 Minuten",
-                  "20 Minuten",
-                  "40 Minuten"
+                  "15 euros",
+                  "25 euros",
+                  "35 euros"
                 ],
-                "why": "Passage justificatif : A : Pour durée ? B : A : 60 Minuten, B : 20 Minuten, C : 40 Minuten."
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 15 euros, B : 25 euros, C : 35 euros."
               },
               "en": {
-                "prompt": "What is duration for offer C?",
+                "prompt": "Offer A · price",
                 "options": [
-                  "60 Minuten",
-                  "20 Minuten",
-                  "40 Minuten"
+                  "15 euros",
+                  "25 euros",
+                  "35 euros"
                 ],
-                "why": "Evidence: A: What about duration? B: A: 60 Minuten, B: 20 Minuten, C: 40 Minuten."
+                "why": "Evidence: A: What about price? B: A: 15 euros, B: 25 euros, C: 35 euros."
               },
               "ar": {
-                "prompt": "ما قيمة المدة للعرض C؟",
+                "prompt": "العرض A · السعر",
                 "options": [
-                  "60 Minuten",
-                  "20 Minuten",
-                  "40 Minuten"
+                  "15 يورو",
+                  "25 يورو",
+                  "35 يورو"
                 ],
-                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 60 Minuten، ب 20 Minuten، ج 40 Minuten."
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 15 يورو، ب 25 يورو، ج 35 يورو."
               }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m05-55",
-            "prompt": "Welche Angabe gilt für Angebot A bei Zusatzangabe?",
+            "prompt": "Angebot B · Preis",
+            "options": [
+              "35 Euro",
+              "25 Euro",
+              "15 Euro"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · prix",
+                "options": [
+                  "35 euros",
+                  "25 euros",
+                  "15 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 15 euros, B : 25 euros, C : 35 euros."
+              },
+              "en": {
+                "prompt": "Offer B · price",
+                "options": [
+                  "35 euros",
+                  "25 euros",
+                  "15 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 15 euros, B: 25 euros, C: 35 euros."
+              },
+              "ar": {
+                "prompt": "العرض B · السعر",
+                "options": [
+                  "35 يورو",
+                  "25 يورو",
+                  "15 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 15 يورو، ب 25 يورو، ج 35 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m05-56",
+            "prompt": "Angebot C · Preis",
+            "options": [
+              "15 Euro",
+              "25 Euro",
+              "35 Euro"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · prix",
+                "options": [
+                  "15 euros",
+                  "25 euros",
+                  "35 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 15 euros, B : 25 euros, C : 35 euros."
+              },
+              "en": {
+                "prompt": "Offer C · price",
+                "options": [
+                  "15 euros",
+                  "25 euros",
+                  "35 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 15 euros, B: 25 euros, C: 35 euros."
+              },
+              "ar": {
+                "prompt": "العرض C · السعر",
+                "options": [
+                  "15 يورو",
+                  "25 يورو",
+                  "35 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 15 يورو، ب 25 يورو، ج 35 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m05-57",
+            "prompt": "Angebot A · Umfang",
+            "options": [
+              "4 Proben",
+              "2 Proben",
+              "6 Proben"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Proben, für B 6 Proben und für C 2 Proben.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Proben, für B 6 Proben und für C 2 Proben.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · quantité",
+                "options": [
+                  "4 échantillons",
+                  "2 échantillons",
+                  "6 échantillons"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 4 échantillons, B : 6 échantillons, C : 2 échantillons."
+              },
+              "en": {
+                "prompt": "Offer A · quantity",
+                "options": [
+                  "4 samples",
+                  "2 samples",
+                  "6 samples"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 4 samples, B: 6 samples, C: 2 samples."
+              },
+              "ar": {
+                "prompt": "العرض A · الكمية",
+                "options": [
+                  "4 عينات",
+                  "2 عينات",
+                  "6 عينات"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 4 عينات، ب 6 عينات، ج 2 عينات."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m05-58",
+            "prompt": "Angebot B · Umfang",
+            "options": [
+              "4 Proben",
+              "2 Proben",
+              "6 Proben"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Proben, für B 6 Proben und für C 2 Proben.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Proben, für B 6 Proben und für C 2 Proben.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · quantité",
+                "options": [
+                  "4 échantillons",
+                  "2 échantillons",
+                  "6 échantillons"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 4 échantillons, B : 6 échantillons, C : 2 échantillons."
+              },
+              "en": {
+                "prompt": "Offer B · quantity",
+                "options": [
+                  "4 samples",
+                  "2 samples",
+                  "6 samples"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 4 samples, B: 6 samples, C: 2 samples."
+              },
+              "ar": {
+                "prompt": "العرض B · الكمية",
+                "options": [
+                  "4 عينات",
+                  "2 عينات",
+                  "6 عينات"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 4 عينات، ب 6 عينات، ج 2 عينات."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m05-59",
+            "prompt": "Angebot C · Umfang",
+            "options": [
+              "2 Proben",
+              "6 Proben",
+              "4 Proben"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Proben, für B 6 Proben und für C 2 Proben.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Proben, für B 6 Proben und für C 2 Proben.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · quantité",
+                "options": [
+                  "2 échantillons",
+                  "6 échantillons",
+                  "4 échantillons"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 4 échantillons, B : 6 échantillons, C : 2 échantillons."
+              },
+              "en": {
+                "prompt": "Offer C · quantity",
+                "options": [
+                  "2 samples",
+                  "6 samples",
+                  "4 samples"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 4 samples, B: 6 samples, C: 2 samples."
+              },
+              "ar": {
+                "prompt": "العرض C · الكمية",
+                "options": [
+                  "2 عينات",
+                  "6 عينات",
+                  "4 عينات"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 4 عينات، ب 6 عينات، ج 2 عينات."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m05-60",
+            "prompt": "Angebot A · Dauer",
+            "options": [
+              "40 Minuten",
+              "20 Minuten",
+              "60 Minuten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 20 Minuten und für C 40 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 20 Minuten und für C 40 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · durée",
+                "options": [
+                  "40 minutes",
+                  "20 minutes",
+                  "60 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 60 minutes, B : 20 minutes, C : 40 minutes."
+              },
+              "en": {
+                "prompt": "Offer A · duration",
+                "options": [
+                  "40 minutes",
+                  "20 minutes",
+                  "60 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 60 minutes, B: 20 minutes, C: 40 minutes."
+              },
+              "ar": {
+                "prompt": "العرض A · المدة",
+                "options": [
+                  "40 دقيقة",
+                  "20 دقيقة",
+                  "60 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 60 دقيقة، ب 20 دقيقة، ج 40 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m05-61",
+            "prompt": "Angebot B · Dauer",
+            "options": [
+              "40 Minuten",
+              "60 Minuten",
+              "20 Minuten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 20 Minuten und für C 40 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 20 Minuten und für C 40 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · durée",
+                "options": [
+                  "40 minutes",
+                  "60 minutes",
+                  "20 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 60 minutes, B : 20 minutes, C : 40 minutes."
+              },
+              "en": {
+                "prompt": "Offer B · duration",
+                "options": [
+                  "40 minutes",
+                  "60 minutes",
+                  "20 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 60 minutes, B: 20 minutes, C: 40 minutes."
+              },
+              "ar": {
+                "prompt": "العرض B · المدة",
+                "options": [
+                  "40 دقيقة",
+                  "60 دقيقة",
+                  "20 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 60 دقيقة، ب 20 دقيقة، ج 40 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m05-62",
+            "prompt": "Angebot C · Dauer",
+            "options": [
+              "40 Minuten",
+              "60 Minuten",
+              "20 Minuten"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 20 Minuten und für C 40 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 20 Minuten und für C 40 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · durée",
+                "options": [
+                  "40 minutes",
+                  "60 minutes",
+                  "20 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 60 minutes, B : 20 minutes, C : 40 minutes."
+              },
+              "en": {
+                "prompt": "Offer C · duration",
+                "options": [
+                  "40 minutes",
+                  "60 minutes",
+                  "20 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 60 minutes, B: 20 minutes, C: 40 minutes."
+              },
+              "ar": {
+                "prompt": "العرض C · المدة",
+                "options": [
+                  "40 دقيقة",
+                  "60 دقيقة",
+                  "20 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 60 دقيقة، ب 20 دقيقة، ج 40 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m05-63",
+            "prompt": "Angebot A · Zusatzangabe",
             "options": [
               "3 Monate",
               "2 Monate",
               "1 Monat"
             ],
             "answer": 2,
-            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 1 Monat, B: 2 Monate, C: 3 Monate.",
-            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 1 Monat, B: 2 Monate, C: 3 Monate.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Monat, für B 2 Monate und für C 3 Monate.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Monat, für B 2 Monate und für C 3 Monate.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : précision ?",
+                "prompt": "Offre A · précision",
                 "options": [
-                  "3 Monate",
-                  "2 Monate",
-                  "1 Monat"
+                  "3 mois",
+                  "2 mois",
+                  "1 mois"
                 ],
-                "why": "Passage justificatif : A : Pour précision ? B : A : 1 Monat, B : 2 Monate, C : 3 Monate."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 1 mois, B : 2 mois, C : 3 mois."
               },
               "en": {
-                "prompt": "What is additional detail for offer A?",
+                "prompt": "Offer A · additional detail",
                 "options": [
-                  "3 Monate",
-                  "2 Monate",
-                  "1 Monat"
+                  "3 months",
+                  "2 months",
+                  "1 month"
                 ],
-                "why": "Evidence: A: What about additional detail? B: A: 1 Monat, B: 2 Monate, C: 3 Monate."
+                "why": "Evidence: A: What about additional detail? B: A: 1 month, B: 2 months, C: 3 months."
               },
               "ar": {
-                "prompt": "ما قيمة تفصيل إضافي للعرض A؟",
+                "prompt": "العرض A · تفصيل إضافي",
                 "options": [
-                  "3 Monate",
-                  "2 Monate",
-                  "1 Monat"
+                  "3 أشهر",
+                  "2 أشهر",
+                  "1 شهر"
                 ],
-                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 1 Monat، ب 2 Monate، ج 3 Monate."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 1 شهر، ب 2 أشهر، ج 3 أشهر."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 0
             }
           },
           {
-            "id": "oesd-b2-m05-56",
-            "prompt": "Welche Angebote enthalten Rohdaten?",
+            "id": "oesd-b2-m05-64",
+            "prompt": "Angebot B · Zusatzangabe",
             "options": [
-              "A",
-              "ABC",
-              "B",
-              "C",
-              "AB",
-              "AC",
-              "BC"
-            ],
-            "answer": 6,
-            "why": "Beleg: A: Und Rohdaten? B: Das bieten B, C an.",
-            "evidence": "A: Und Rohdaten? B: Das bieten B, C an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent données brutes ?",
-                "options": [
-                  "A",
-                  "ABC",
-                  "B",
-                  "C",
-                  "AB",
-                  "AC",
-                  "BC"
-                ],
-                "why": "Passage justificatif : A : Et données brutes ? B : Offres B, C."
-              },
-              "en": {
-                "prompt": "Which offers include raw data?",
-                "options": [
-                  "A",
-                  "ABC",
-                  "B",
-                  "C",
-                  "AB",
-                  "AC",
-                  "BC"
-                ],
-                "why": "Evidence: A: And raw data? B: Offers B, C."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل بيانات خام؟",
-                "options": [
-                  "A",
-                  "ABC",
-                  "B",
-                  "C",
-                  "AB",
-                  "AC",
-                  "BC"
-                ],
-                "why": "الدليل: أ: وماذا عن بيانات خام؟ ب: العروض B, C."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m05-57",
-            "prompt": "Welche Angebote enthalten Laborprüfung?",
-            "options": [
-              "AB",
-              "AC",
-              "BC",
-              "A",
-              "ABC",
-              "B",
-              "C"
+              "2 Monate",
+              "3 Monate",
+              "1 Monat"
             ],
             "answer": 0,
-            "why": "Beleg: A: Und Laborprüfung? B: Das bieten A, B an.",
-            "evidence": "A: Und Laborprüfung? B: Das bieten A, B an.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Monat, für B 2 Monate und für C 3 Monate.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Monat, für B 2 Monate und für C 3 Monate.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent analyse en laboratoire ?",
+                "prompt": "Offre B · précision",
                 "options": [
-                  "AB",
-                  "AC",
-                  "BC",
-                  "A",
-                  "ABC",
-                  "B",
-                  "C"
+                  "2 mois",
+                  "3 mois",
+                  "1 mois"
                 ],
-                "why": "Passage justificatif : A : Et analyse en laboratoire ? B : Offres A, B."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 1 mois, B : 2 mois, C : 3 mois."
               },
               "en": {
-                "prompt": "Which offers include lab test?",
+                "prompt": "Offer B · additional detail",
                 "options": [
-                  "AB",
-                  "AC",
-                  "BC",
-                  "A",
-                  "ABC",
-                  "B",
-                  "C"
+                  "2 months",
+                  "3 months",
+                  "1 month"
                 ],
-                "why": "Evidence: A: And lab test? B: Offers A, B."
+                "why": "Evidence: A: What about additional detail? B: A: 1 month, B: 2 months, C: 3 months."
               },
               "ar": {
-                "prompt": "أي عروض تشمل فحص مختبري؟",
+                "prompt": "العرض B · تفصيل إضافي",
                 "options": [
-                  "AB",
-                  "AC",
-                  "BC",
-                  "A",
-                  "ABC",
-                  "B",
-                  "C"
+                  "2 أشهر",
+                  "3 أشهر",
+                  "1 شهر"
                 ],
-                "why": "الدليل: أ: وماذا عن فحص مختبري؟ ب: العروض A, B."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 1 شهر، ب 2 أشهر، ج 3 أشهر."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 1
             }
           },
           {
-            "id": "oesd-b2-m05-58",
-            "prompt": "Welche Angebote enthalten Schulung?",
+            "id": "oesd-b2-m05-65",
+            "prompt": "Angebot C · Zusatzangabe",
             "options": [
-              "BC",
-              "AB",
-              "ABC",
-              "AC",
-              "A",
-              "C",
-              "B"
-            ],
-            "answer": 5,
-            "why": "Beleg: A: Und Schulung? B: Das bieten C an.",
-            "evidence": "A: Und Schulung? B: Das bieten C an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent formation ?",
-                "options": [
-                  "BC",
-                  "AB",
-                  "ABC",
-                  "AC",
-                  "A",
-                  "C",
-                  "B"
-                ],
-                "why": "Passage justificatif : A : Et formation ? B : Offres C."
-              },
-              "en": {
-                "prompt": "Which offers include training?",
-                "options": [
-                  "BC",
-                  "AB",
-                  "ABC",
-                  "AC",
-                  "A",
-                  "C",
-                  "B"
-                ],
-                "why": "Evidence: A: And training? B: Offers C."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل تدريب؟",
-                "options": [
-                  "BC",
-                  "AB",
-                  "ABC",
-                  "AC",
-                  "A",
-                  "C",
-                  "B"
-                ],
-                "why": "الدليل: أ: وماذا عن تدريب؟ ب: العروض C."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m05-59",
-            "prompt": "Welche Angebote enthalten Warnmeldung?",
-            "options": [
-              "ABC",
-              "AC",
-              "C",
-              "AB",
-              "BC",
-              "A",
-              "B"
+              "2 Monate",
+              "3 Monate",
+              "1 Monat"
             ],
             "answer": 1,
-            "why": "Beleg: A: Und Warnmeldung? B: Das bieten A, C an.",
-            "evidence": "A: Und Warnmeldung? B: Das bieten A, C an.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Monat, für B 2 Monate und für C 3 Monate.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Monat, für B 2 Monate und für C 3 Monate.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent alerte ?",
+                "prompt": "Offre C · précision",
                 "options": [
-                  "ABC",
-                  "AC",
-                  "C",
-                  "AB",
-                  "BC",
-                  "A",
-                  "B"
+                  "2 mois",
+                  "3 mois",
+                  "1 mois"
                 ],
-                "why": "Passage justificatif : A : Et alerte ? B : Offres A, C."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 1 mois, B : 2 mois, C : 3 mois."
               },
               "en": {
-                "prompt": "Which offers include alert?",
+                "prompt": "Offer C · additional detail",
                 "options": [
-                  "ABC",
-                  "AC",
-                  "C",
-                  "AB",
-                  "BC",
-                  "A",
-                  "B"
+                  "2 months",
+                  "3 months",
+                  "1 month"
                 ],
-                "why": "Evidence: A: And alert? B: Offers A, C."
+                "why": "Evidence: A: What about additional detail? B: A: 1 month, B: 2 months, C: 3 months."
               },
               "ar": {
-                "prompt": "أي عروض تشمل تنبيه؟",
+                "prompt": "العرض C · تفصيل إضافي",
                 "options": [
-                  "ABC",
-                  "AC",
-                  "C",
-                  "AB",
-                  "BC",
-                  "A",
-                  "B"
+                  "2 أشهر",
+                  "3 أشهر",
+                  "1 شهر"
                 ],
-                "why": "الدليل: أ: وماذا عن تنبيه؟ ب: العروض A, C."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 1 شهر، ب 2 أشهر، ج 3 أشهر."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 2
             }
           },
           {
-            "id": "oesd-b2-m05-60",
-            "prompt": "Welche Angebote enthalten Vor-Ort-Termin?",
+            "id": "oesd-b2-m05-66",
+            "prompt": "Angebot A · Rohdaten / Laborprüfung",
             "options": [
-              "B",
-              "C",
-              "ABC",
-              "A",
-              "AC",
-              "AB",
-              "BC"
+              "Rohdaten",
+              "Keines",
+              "Laborprüfung",
+              "Beides"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Und Vor-Ort-Termin? B: Das bieten B an.",
-            "evidence": "A: Und Vor-Ort-Termin? B: Das bieten B an.",
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Rohdaten“ und welche „Laborprüfung“? B: Rohdaten gilt für B, C, Laborprüfung für A, B.",
+            "evidence": "A: Welche Angebote haben „Rohdaten“ und welche „Laborprüfung“? B: Rohdaten gilt für B, C, Laborprüfung für A, B.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent visite sur place ?",
+                "prompt": "Offre A · données brutes / analyse en laboratoire",
                 "options": [
-                  "B",
-                  "C",
-                  "ABC",
-                  "A",
-                  "AC",
-                  "AB",
-                  "BC"
+                  "données brutes",
+                  "Aucun",
+                  "analyse en laboratoire",
+                  "Les deux"
                 ],
-                "why": "Passage justificatif : A : Et visite sur place ? B : Offres B."
+                "why": "Passage justificatif : A : Quelles offres ont « données brutes » et « analyse en laboratoire » ? B : données brutes : B, C ; analyse en laboratoire : A, B."
               },
               "en": {
-                "prompt": "Which offers include site visit?",
+                "prompt": "Offer A · raw data / lab test",
                 "options": [
-                  "B",
-                  "C",
-                  "ABC",
-                  "A",
-                  "AC",
-                  "AB",
-                  "BC"
+                  "raw data",
+                  "Neither",
+                  "lab test",
+                  "Both"
                 ],
-                "why": "Evidence: A: And site visit? B: Offers B."
+                "why": "Evidence: A: Which offers have raw data and lab test? B: raw data: B, C; lab test: A, B."
               },
               "ar": {
-                "prompt": "أي عروض تشمل زيارة ميدانية؟",
+                "prompt": "العرض A · بيانات خام / فحص مختبري",
                 "options": [
-                  "B",
-                  "C",
-                  "ABC",
-                  "A",
-                  "AC",
-                  "AB",
-                  "BC"
+                  "بيانات خام",
+                  "لا شيء",
+                  "فحص مختبري",
+                  "كلاهما"
                 ],
-                "why": "الدليل: أ: وماذا عن زيارة ميدانية؟ ب: العروض B."
+                "why": "الدليل: أ: أي عروض تشمل بيانات خام وفحص مختبري؟ ب: بيانات خام B, C، فحص مختبري A, B."
               }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 0,
+              "masks": [
+                1,
+                0,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-67",
+            "prompt": "Angebot B · Rohdaten / Laborprüfung",
+            "options": [
+              "Rohdaten",
+              "Keines",
+              "Laborprüfung",
+              "Beides"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Rohdaten“ und welche „Laborprüfung“? B: Rohdaten gilt für B, C, Laborprüfung für A, B.",
+            "evidence": "A: Welche Angebote haben „Rohdaten“ und welche „Laborprüfung“? B: Rohdaten gilt für B, C, Laborprüfung für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · données brutes / analyse en laboratoire",
+                "options": [
+                  "données brutes",
+                  "Aucun",
+                  "analyse en laboratoire",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « données brutes » et « analyse en laboratoire » ? B : données brutes : B, C ; analyse en laboratoire : A, B."
+              },
+              "en": {
+                "prompt": "Offer B · raw data / lab test",
+                "options": [
+                  "raw data",
+                  "Neither",
+                  "lab test",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have raw data and lab test? B: raw data: B, C; lab test: A, B."
+              },
+              "ar": {
+                "prompt": "العرض B · بيانات خام / فحص مختبري",
+                "options": [
+                  "بيانات خام",
+                  "لا شيء",
+                  "فحص مختبري",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل بيانات خام وفحص مختبري؟ ب: بيانات خام B, C، فحص مختبري A, B."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 1,
+              "masks": [
+                1,
+                0,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-68",
+            "prompt": "Angebot C · Rohdaten / Laborprüfung",
+            "options": [
+              "Laborprüfung",
+              "Rohdaten",
+              "Beides",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Rohdaten“ und welche „Laborprüfung“? B: Rohdaten gilt für B, C, Laborprüfung für A, B.",
+            "evidence": "A: Welche Angebote haben „Rohdaten“ und welche „Laborprüfung“? B: Rohdaten gilt für B, C, Laborprüfung für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · données brutes / analyse en laboratoire",
+                "options": [
+                  "analyse en laboratoire",
+                  "données brutes",
+                  "Les deux",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « données brutes » et « analyse en laboratoire » ? B : données brutes : B, C ; analyse en laboratoire : A, B."
+              },
+              "en": {
+                "prompt": "Offer C · raw data / lab test",
+                "options": [
+                  "lab test",
+                  "raw data",
+                  "Both",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have raw data and lab test? B: raw data: B, C; lab test: A, B."
+              },
+              "ar": {
+                "prompt": "العرض C · بيانات خام / فحص مختبري",
+                "options": [
+                  "فحص مختبري",
+                  "بيانات خام",
+                  "كلاهما",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل بيانات خام وفحص مختبري؟ ب: بيانات خام B, C، فحص مختبري A, B."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 2,
+              "masks": [
+                2,
+                1,
+                3,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-69",
+            "prompt": "Angebot A · Laborprüfung / Schulung",
+            "options": [
+              "Beides",
+              "Laborprüfung",
+              "Schulung",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Laborprüfung“ und welche „Schulung“? B: Laborprüfung gilt für A, B, Schulung für C.",
+            "evidence": "A: Welche Angebote haben „Laborprüfung“ und welche „Schulung“? B: Laborprüfung gilt für A, B, Schulung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · analyse en laboratoire / formation",
+                "options": [
+                  "Les deux",
+                  "analyse en laboratoire",
+                  "formation",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « analyse en laboratoire » et « formation » ? B : analyse en laboratoire : A, B ; formation : C."
+              },
+              "en": {
+                "prompt": "Offer A · lab test / training",
+                "options": [
+                  "Both",
+                  "lab test",
+                  "training",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have lab test and training? B: lab test: A, B; training: C."
+              },
+              "ar": {
+                "prompt": "العرض A · فحص مختبري / تدريب",
+                "options": [
+                  "كلاهما",
+                  "فحص مختبري",
+                  "تدريب",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل فحص مختبري وتدريب؟ ب: فحص مختبري A, B، تدريب C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 0,
+              "masks": [
+                3,
+                1,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-70",
+            "prompt": "Angebot B · Laborprüfung / Schulung",
+            "options": [
+              "Laborprüfung",
+              "Schulung",
+              "Beides",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Laborprüfung“ und welche „Schulung“? B: Laborprüfung gilt für A, B, Schulung für C.",
+            "evidence": "A: Welche Angebote haben „Laborprüfung“ und welche „Schulung“? B: Laborprüfung gilt für A, B, Schulung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · analyse en laboratoire / formation",
+                "options": [
+                  "analyse en laboratoire",
+                  "formation",
+                  "Les deux",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « analyse en laboratoire » et « formation » ? B : analyse en laboratoire : A, B ; formation : C."
+              },
+              "en": {
+                "prompt": "Offer B · lab test / training",
+                "options": [
+                  "lab test",
+                  "training",
+                  "Both",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have lab test and training? B: lab test: A, B; training: C."
+              },
+              "ar": {
+                "prompt": "العرض B · فحص مختبري / تدريب",
+                "options": [
+                  "فحص مختبري",
+                  "تدريب",
+                  "كلاهما",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل فحص مختبري وتدريب؟ ب: فحص مختبري A, B، تدريب C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 1,
+              "masks": [
+                1,
+                2,
+                3,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-71",
+            "prompt": "Angebot C · Laborprüfung / Schulung",
+            "options": [
+              "Laborprüfung",
+              "Schulung",
+              "Beides",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Laborprüfung“ und welche „Schulung“? B: Laborprüfung gilt für A, B, Schulung für C.",
+            "evidence": "A: Welche Angebote haben „Laborprüfung“ und welche „Schulung“? B: Laborprüfung gilt für A, B, Schulung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · analyse en laboratoire / formation",
+                "options": [
+                  "analyse en laboratoire",
+                  "formation",
+                  "Les deux",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « analyse en laboratoire » et « formation » ? B : analyse en laboratoire : A, B ; formation : C."
+              },
+              "en": {
+                "prompt": "Offer C · lab test / training",
+                "options": [
+                  "lab test",
+                  "training",
+                  "Both",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have lab test and training? B: lab test: A, B; training: C."
+              },
+              "ar": {
+                "prompt": "العرض C · فحص مختبري / تدريب",
+                "options": [
+                  "فحص مختبري",
+                  "تدريب",
+                  "كلاهما",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل فحص مختبري وتدريب؟ ب: فحص مختبري A, B، تدريب C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 2,
+              "masks": [
+                1,
+                2,
+                3,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-72",
+            "prompt": "Angebot A · Schulung / Warnmeldung",
+            "options": [
+              "Keines",
+              "Schulung",
+              "Beides",
+              "Warnmeldung"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Schulung“ und welche „Warnmeldung“? B: Schulung gilt für C, Warnmeldung für A, C.",
+            "evidence": "A: Welche Angebote haben „Schulung“ und welche „Warnmeldung“? B: Schulung gilt für C, Warnmeldung für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · formation / alerte",
+                "options": [
+                  "Aucun",
+                  "formation",
+                  "Les deux",
+                  "alerte"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « formation » et « alerte » ? B : formation : C ; alerte : A, C."
+              },
+              "en": {
+                "prompt": "Offer A · training / alert",
+                "options": [
+                  "Neither",
+                  "training",
+                  "Both",
+                  "alert"
+                ],
+                "why": "Evidence: A: Which offers have training and alert? B: training: C; alert: A, C."
+              },
+              "ar": {
+                "prompt": "العرض A · تدريب / تنبيه",
+                "options": [
+                  "لا شيء",
+                  "تدريب",
+                  "كلاهما",
+                  "تنبيه"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تدريب وتنبيه؟ ب: تدريب C، تنبيه A, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 0,
+              "masks": [
+                0,
+                1,
+                3,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-73",
+            "prompt": "Angebot B · Schulung / Warnmeldung",
+            "options": [
+              "Schulung",
+              "Beides",
+              "Keines",
+              "Warnmeldung"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Schulung“ und welche „Warnmeldung“? B: Schulung gilt für C, Warnmeldung für A, C.",
+            "evidence": "A: Welche Angebote haben „Schulung“ und welche „Warnmeldung“? B: Schulung gilt für C, Warnmeldung für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · formation / alerte",
+                "options": [
+                  "formation",
+                  "Les deux",
+                  "Aucun",
+                  "alerte"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « formation » et « alerte » ? B : formation : C ; alerte : A, C."
+              },
+              "en": {
+                "prompt": "Offer B · training / alert",
+                "options": [
+                  "training",
+                  "Both",
+                  "Neither",
+                  "alert"
+                ],
+                "why": "Evidence: A: Which offers have training and alert? B: training: C; alert: A, C."
+              },
+              "ar": {
+                "prompt": "العرض B · تدريب / تنبيه",
+                "options": [
+                  "تدريب",
+                  "كلاهما",
+                  "لا شيء",
+                  "تنبيه"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تدريب وتنبيه؟ ب: تدريب C، تنبيه A, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 1,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-74",
+            "prompt": "Angebot C · Schulung / Warnmeldung",
+            "options": [
+              "Keines",
+              "Warnmeldung",
+              "Schulung",
+              "Beides"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Schulung“ und welche „Warnmeldung“? B: Schulung gilt für C, Warnmeldung für A, C.",
+            "evidence": "A: Welche Angebote haben „Schulung“ und welche „Warnmeldung“? B: Schulung gilt für C, Warnmeldung für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · formation / alerte",
+                "options": [
+                  "Aucun",
+                  "alerte",
+                  "formation",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « formation » et « alerte » ? B : formation : C ; alerte : A, C."
+              },
+              "en": {
+                "prompt": "Offer C · training / alert",
+                "options": [
+                  "Neither",
+                  "alert",
+                  "training",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have training and alert? B: training: C; alert: A, C."
+              },
+              "ar": {
+                "prompt": "العرض C · تدريب / تنبيه",
+                "options": [
+                  "لا شيء",
+                  "تنبيه",
+                  "تدريب",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تدريب وتنبيه؟ ب: تدريب C، تنبيه A, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 2,
+              "masks": [
+                0,
+                2,
+                1,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-75",
+            "prompt": "Angebot A · Warnmeldung / Vor-Ort-Termin",
+            "options": [
+              "Vor-Ort-Termin",
+              "Warnmeldung",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Warnmeldung“ und welche „Vor-Ort-Termin“? B: Warnmeldung gilt für A, C, Vor-Ort-Termin für B.",
+            "evidence": "A: Welche Angebote haben „Warnmeldung“ und welche „Vor-Ort-Termin“? B: Warnmeldung gilt für A, C, Vor-Ort-Termin für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · alerte / visite sur place",
+                "options": [
+                  "visite sur place",
+                  "alerte",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « alerte » et « visite sur place » ? B : alerte : A, C ; visite sur place : B."
+              },
+              "en": {
+                "prompt": "Offer A · alert / site visit",
+                "options": [
+                  "site visit",
+                  "alert",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have alert and site visit? B: alert: A, C; site visit: B."
+              },
+              "ar": {
+                "prompt": "العرض A · تنبيه / زيارة ميدانية",
+                "options": [
+                  "زيارة ميدانية",
+                  "تنبيه",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تنبيه وزيارة ميدانية؟ ب: تنبيه A, C، زيارة ميدانية B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 0,
+              "masks": [
+                2,
+                1,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-76",
+            "prompt": "Angebot B · Warnmeldung / Vor-Ort-Termin",
+            "options": [
+              "Beides",
+              "Keines",
+              "Warnmeldung",
+              "Vor-Ort-Termin"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Warnmeldung“ und welche „Vor-Ort-Termin“? B: Warnmeldung gilt für A, C, Vor-Ort-Termin für B.",
+            "evidence": "A: Welche Angebote haben „Warnmeldung“ und welche „Vor-Ort-Termin“? B: Warnmeldung gilt für A, C, Vor-Ort-Termin für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · alerte / visite sur place",
+                "options": [
+                  "Les deux",
+                  "Aucun",
+                  "alerte",
+                  "visite sur place"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « alerte » et « visite sur place » ? B : alerte : A, C ; visite sur place : B."
+              },
+              "en": {
+                "prompt": "Offer B · alert / site visit",
+                "options": [
+                  "Both",
+                  "Neither",
+                  "alert",
+                  "site visit"
+                ],
+                "why": "Evidence: A: Which offers have alert and site visit? B: alert: A, C; site visit: B."
+              },
+              "ar": {
+                "prompt": "العرض B · تنبيه / زيارة ميدانية",
+                "options": [
+                  "كلاهما",
+                  "لا شيء",
+                  "تنبيه",
+                  "زيارة ميدانية"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تنبيه وزيارة ميدانية؟ ب: تنبيه A, C، زيارة ميدانية B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 1,
+              "masks": [
+                3,
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-77",
+            "prompt": "Angebot C · Warnmeldung / Vor-Ort-Termin",
+            "options": [
+              "Vor-Ort-Termin",
+              "Keines",
+              "Warnmeldung",
+              "Beides"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Warnmeldung“ und welche „Vor-Ort-Termin“? B: Warnmeldung gilt für A, C, Vor-Ort-Termin für B.",
+            "evidence": "A: Welche Angebote haben „Warnmeldung“ und welche „Vor-Ort-Termin“? B: Warnmeldung gilt für A, C, Vor-Ort-Termin für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · alerte / visite sur place",
+                "options": [
+                  "visite sur place",
+                  "Aucun",
+                  "alerte",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « alerte » et « visite sur place » ? B : alerte : A, C ; visite sur place : B."
+              },
+              "en": {
+                "prompt": "Offer C · alert / site visit",
+                "options": [
+                  "site visit",
+                  "Neither",
+                  "alert",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have alert and site visit? B: alert: A, C; site visit: B."
+              },
+              "ar": {
+                "prompt": "العرض C · تنبيه / زيارة ميدانية",
+                "options": [
+                  "زيارة ميدانية",
+                  "لا شيء",
+                  "تنبيه",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تنبيه وزيارة ميدانية؟ ب: تنبيه A, C، زيارة ميدانية B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 2,
+              "masks": [
+                2,
+                0,
+                1,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-78",
+            "prompt": "Angebot A · Vor-Ort-Termin / Rohdaten",
+            "options": [
+              "Rohdaten",
+              "Beides",
+              "Vor-Ort-Termin",
+              "Keines"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Vor-Ort-Termin“ und welche „Rohdaten“? B: Vor-Ort-Termin gilt für B, Rohdaten für B, C.",
+            "evidence": "A: Welche Angebote haben „Vor-Ort-Termin“ und welche „Rohdaten“? B: Vor-Ort-Termin gilt für B, Rohdaten für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · visite sur place / données brutes",
+                "options": [
+                  "données brutes",
+                  "Les deux",
+                  "visite sur place",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « visite sur place » et « données brutes » ? B : visite sur place : B ; données brutes : B, C."
+              },
+              "en": {
+                "prompt": "Offer A · site visit / raw data",
+                "options": [
+                  "raw data",
+                  "Both",
+                  "site visit",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have site visit and raw data? B: site visit: B; raw data: B, C."
+              },
+              "ar": {
+                "prompt": "العرض A · زيارة ميدانية / بيانات خام",
+                "options": [
+                  "بيانات خام",
+                  "كلاهما",
+                  "زيارة ميدانية",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل زيارة ميدانية وبيانات خام؟ ب: زيارة ميدانية B، بيانات خام B, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 0,
+              "masks": [
+                2,
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-79",
+            "prompt": "Angebot B · Vor-Ort-Termin / Rohdaten",
+            "options": [
+              "Vor-Ort-Termin",
+              "Keines",
+              "Beides",
+              "Rohdaten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Vor-Ort-Termin“ und welche „Rohdaten“? B: Vor-Ort-Termin gilt für B, Rohdaten für B, C.",
+            "evidence": "A: Welche Angebote haben „Vor-Ort-Termin“ und welche „Rohdaten“? B: Vor-Ort-Termin gilt für B, Rohdaten für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · visite sur place / données brutes",
+                "options": [
+                  "visite sur place",
+                  "Aucun",
+                  "Les deux",
+                  "données brutes"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « visite sur place » et « données brutes » ? B : visite sur place : B ; données brutes : B, C."
+              },
+              "en": {
+                "prompt": "Offer B · site visit / raw data",
+                "options": [
+                  "site visit",
+                  "Neither",
+                  "Both",
+                  "raw data"
+                ],
+                "why": "Evidence: A: Which offers have site visit and raw data? B: site visit: B; raw data: B, C."
+              },
+              "ar": {
+                "prompt": "العرض B · زيارة ميدانية / بيانات خام",
+                "options": [
+                  "زيارة ميدانية",
+                  "لا شيء",
+                  "كلاهما",
+                  "بيانات خام"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل زيارة ميدانية وبيانات خام؟ ب: زيارة ميدانية B، بيانات خام B, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 1,
+              "masks": [
+                1,
+                0,
+                3,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m05-80",
+            "prompt": "Angebot C · Vor-Ort-Termin / Rohdaten",
+            "options": [
+              "Keines",
+              "Vor-Ort-Termin",
+              "Beides",
+              "Rohdaten"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Vor-Ort-Termin“ und welche „Rohdaten“? B: Vor-Ort-Termin gilt für B, Rohdaten für B, C.",
+            "evidence": "A: Welche Angebote haben „Vor-Ort-Termin“ und welche „Rohdaten“? B: Vor-Ort-Termin gilt für B, Rohdaten für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · visite sur place / données brutes",
+                "options": [
+                  "Aucun",
+                  "visite sur place",
+                  "Les deux",
+                  "données brutes"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « visite sur place » et « données brutes » ? B : visite sur place : B ; données brutes : B, C."
+              },
+              "en": {
+                "prompt": "Offer C · site visit / raw data",
+                "options": [
+                  "Neither",
+                  "site visit",
+                  "Both",
+                  "raw data"
+                ],
+                "why": "Evidence: A: Which offers have site visit and raw data? B: site visit: B; raw data: B, C."
+              },
+              "ar": {
+                "prompt": "العرض C · زيارة ميدانية / بيانات خام",
+                "options": [
+                  "لا شيء",
+                  "زيارة ميدانية",
+                  "كلاهما",
+                  "بيانات خام"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل زيارة ميدانية وبيانات خام؟ ب: زيارة ميدانية B، بيانات خام B, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 2,
+              "masks": [
+                0,
+                1,
+                3,
+                2
+              ]
             }
           }
         ],
@@ -2430,11 +3440,11 @@
             "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
           }
         },
-        "audio_transcript": "A: Wir vergleichen heute drei Messprogramme. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: Freitag, B: Montag, C: Mittwoch.\nA: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.\nA: Was gilt bei Umfang? B: A: 4 Proben, B: 6 Proben, C: 2 Proben.\nA: Was gilt bei Dauer? B: A: 60 Minuten, B: 20 Minuten, C: 40 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 1 Monat, B: 2 Monate, C: 3 Monate.\nA: Und Rohdaten? B: Das bieten B, C an.\nA: Und Laborprüfung? B: Das bieten A, B an.\nA: Und Schulung? B: Das bieten C an.\nA: Und Warnmeldung? B: Das bieten A, C an.\nA: Und Vor-Ort-Termin? B: Das bieten B an.",
+        "audio_transcript": "A: Wir vergleichen heute drei Messprogramme. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Freitag, für B Montag und für C Mittwoch.\nA: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.\nA: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Proben, für B 6 Proben und für C 2 Proben.\nA: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 20 Minuten und für C 40 Minuten.\nA: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Monat, für B 2 Monate und für C 3 Monate.\nA: Welche Angebote haben „Rohdaten“ und welche „Laborprüfung“? B: Rohdaten gilt für B, C, Laborprüfung für A, B.\nA: Welche Angebote haben „Laborprüfung“ und welche „Schulung“? B: Laborprüfung gilt für A, B, Schulung für C.\nA: Welche Angebote haben „Schulung“ und welche „Warnmeldung“? B: Schulung gilt für C, Warnmeldung für A, C.\nA: Welche Angebote haben „Warnmeldung“ und welche „Vor-Ort-Termin“? B: Warnmeldung gilt für A, C, Vor-Ort-Termin für B.\nA: Welche Angebote haben „Vor-Ort-Termin“ und welche „Rohdaten“? B: Vor-Ort-Termin gilt für B, Rohdaten für B, C.",
         "audio_translations": {
-          "fr": "A : Comparons trois programmes de mesure. B : Regardons les détails.\nA : Pour début ? B : A : Freitag, B : Montag, C : Mittwoch.\nA : Pour prix ? B : A : 15 Euro, B : 25 Euro, C : 35 Euro.\nA : Pour quantité ? B : A : 4 Proben, B : 6 Proben, C : 2 Proben.\nA : Pour durée ? B : A : 60 Minuten, B : 20 Minuten, C : 40 Minuten.\nA : Pour précision ? B : A : 1 Monat, B : 2 Monate, C : 3 Monate.\nA : Et données brutes ? B : Offres B, C.\nA : Et analyse en laboratoire ? B : Offres A, B.\nA : Et formation ? B : Offres C.\nA : Et alerte ? B : Offres A, C.\nA : Et visite sur place ? B : Offres B.",
-          "en": "A: Let us compare three monitoring programmes. B: Let us check the details.\nA: What about start? B: A: Freitag, B: Montag, C: Mittwoch.\nA: What about price? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.\nA: What about quantity? B: A: 4 Proben, B: 6 Proben, C: 2 Proben.\nA: What about duration? B: A: 60 Minuten, B: 20 Minuten, C: 40 Minuten.\nA: What about additional detail? B: A: 1 Monat, B: 2 Monate, C: 3 Monate.\nA: And raw data? B: Offers B, C.\nA: And lab test? B: Offers A, B.\nA: And training? B: Offers C.\nA: And alert? B: Offers A, C.\nA: And site visit? B: Offers B.",
-          "ar": "أ: نقارن اليوم ثلاثة برامج قياس. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ Freitag، ب Montag، ج Mittwoch.\nأ: ماذا عن السعر؟ ب: أ 15 Euro، ب 25 Euro، ج 35 Euro.\nأ: ماذا عن الكمية؟ ب: أ 4 Proben، ب 6 Proben، ج 2 Proben.\nأ: ماذا عن المدة؟ ب: أ 60 Minuten، ب 20 Minuten، ج 40 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 1 Monat، ب 2 Monate، ج 3 Monate.\nأ: وماذا عن بيانات خام؟ ب: العروض B, C.\nأ: وماذا عن فحص مختبري؟ ب: العروض A, B.\nأ: وماذا عن تدريب؟ ب: العروض C.\nأ: وماذا عن تنبيه؟ ب: العروض A, C.\nأ: وماذا عن زيارة ميدانية؟ ب: العروض B."
+          "fr": "A : Comparons trois programmes de mesure. B : Regardons les détails.\nA : Pour « début » ? B : A : vendredi, B : lundi, C : mercredi.\nA : Pour « prix » ? B : A : 15 euros, B : 25 euros, C : 35 euros.\nA : Pour « quantité » ? B : A : 4 échantillons, B : 6 échantillons, C : 2 échantillons.\nA : Pour « durée » ? B : A : 60 minutes, B : 20 minutes, C : 40 minutes.\nA : Pour « précision » ? B : A : 1 mois, B : 2 mois, C : 3 mois.\nA : Quelles offres ont « données brutes » et « analyse en laboratoire » ? B : données brutes : B, C ; analyse en laboratoire : A, B.\nA : Quelles offres ont « analyse en laboratoire » et « formation » ? B : analyse en laboratoire : A, B ; formation : C.\nA : Quelles offres ont « formation » et « alerte » ? B : formation : C ; alerte : A, C.\nA : Quelles offres ont « alerte » et « visite sur place » ? B : alerte : A, C ; visite sur place : B.\nA : Quelles offres ont « visite sur place » et « données brutes » ? B : visite sur place : B ; données brutes : B, C.",
+          "en": "A: Let us compare three monitoring programmes. B: Let us check the details.\nA: What about start? B: A: Friday, B: Monday, C: Wednesday.\nA: What about price? B: A: 15 euros, B: 25 euros, C: 35 euros.\nA: What about quantity? B: A: 4 samples, B: 6 samples, C: 2 samples.\nA: What about duration? B: A: 60 minutes, B: 20 minutes, C: 40 minutes.\nA: What about additional detail? B: A: 1 month, B: 2 months, C: 3 months.\nA: Which offers have raw data and lab test? B: raw data: B, C; lab test: A, B.\nA: Which offers have lab test and training? B: lab test: A, B; training: C.\nA: Which offers have training and alert? B: training: C; alert: A, C.\nA: Which offers have alert and site visit? B: alert: A, C; site visit: B.\nA: Which offers have site visit and raw data? B: site visit: B; raw data: B, C.",
+          "ar": "أ: نقارن اليوم ثلاثة برامج قياس. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ الجمعة، ب الاثنين، ج الأربعاء.\nأ: ماذا عن السعر؟ ب: أ 15 يورو، ب 25 يورو، ج 35 يورو.\nأ: ماذا عن الكمية؟ ب: أ 4 عينات، ب 6 عينات، ج 2 عينات.\nأ: ماذا عن المدة؟ ب: أ 60 دقيقة، ب 20 دقيقة، ج 40 دقيقة.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 1 شهر، ب 2 أشهر، ج 3 أشهر.\nأ: أي عروض تشمل بيانات خام وفحص مختبري؟ ب: بيانات خام B, C، فحص مختبري A, B.\nأ: أي عروض تشمل فحص مختبري وتدريب؟ ب: فحص مختبري A, B، تدريب C.\nأ: أي عروض تشمل تدريب وتنبيه؟ ب: تدريب C، تنبيه A, C.\nأ: أي عروض تشمل تنبيه وزيارة ميدانية؟ ب: تنبيه A, C، زيارة ميدانية B.\nأ: أي عروض تشمل زيارة ميدانية وبيانات خام؟ ب: زيارة ميدانية B، بيانات خام B, C."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2453,7 +3463,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m05-62",
+            "id": "oesd-b2-m05-82",
             "prompt": "Sie haben ein Gerät ausgeliehen, dessen Anleitung fehlt. Schreiben Sie an die Werkstatt.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
             "options": [],
             "response_type": "text",
@@ -2496,7 +3506,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m05-63",
+            "id": "oesd-b2-m05-83",
             "prompt": "Sollte Lieferverkehr in Wohnstraßen beschränkt werden?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
             "options": [],
             "response_type": "text",
@@ -2546,7 +3556,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m05-64",
+            "id": "oesd-b2-m05-84",
             "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten Geräte ausgeliehen oder verkauft werden?",
             "options": [],
             "response_type": "audio",
@@ -2589,7 +3599,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m05-61",
+            "id": "oesd-b2-m05-81",
             "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten Geräte ausgeliehen oder verkauft werden?",
             "options": [],
             "response_type": "audio",
@@ -2639,7 +3649,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m05-65",
+            "id": "oesd-b2-m05-85",
             "prompt": "Sollten Geräte ausgeliehen oder verkauft werden?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
             "options": [],
             "response_type": "audio",

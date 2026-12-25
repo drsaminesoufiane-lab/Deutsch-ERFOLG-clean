@@ -53,9 +53,9 @@
             "id": "oesd-b2-m04-2",
             "prompt": "Verfügbarkeit der Geigen",
             "options": [
-              "Eine Versicherung ist verpflichtend.",
+              "Geigen können zurzeit noch ausgeliehen werden.",
               "Geigen sind derzeit ausgebucht.",
-              "Defekte werden vor der Rückgabe erfasst."
+              "Eine Versicherung ist verpflichtend."
             ],
             "answer": 1,
             "why": "Beleg: Geigen sind derzeit ausgebucht.",
@@ -64,27 +64,27 @@
               "fr": {
                 "prompt": "disponibilité des violons",
                 "options": [
-                  "Une assurance est obligatoire.",
+                  "Des violons sont encore disponibles.",
                   "Les violons sont tous réservés.",
-                  "Les défauts sont notés avant le retour."
+                  "Une assurance est obligatoire."
                 ],
                 "why": "Passage justificatif : Les violons sont tous réservés."
               },
               "en": {
                 "prompt": "violin availability",
                 "options": [
-                  "Insurance is mandatory.",
+                  "Violins are still available.",
                   "Violins are fully booked.",
-                  "Faults are recorded before return."
+                  "Insurance is mandatory."
                 ],
                 "why": "Evidence: Violins are fully booked."
               },
               "ar": {
                 "prompt": "توفر الكمان",
                 "options": [
-                  "التأمين إلزامي.",
+                  "ما زال بالإمكان استعارة الكمان.",
                   "الكمان محجوز كله.",
-                  "تسجل العيوب قبل الإرجاع."
+                  "التأمين إلزامي."
                 ],
                 "why": "الدليل: الكمان محجوز كله."
               }
@@ -136,8 +136,8 @@
             "prompt": "Versicherung",
             "options": [
               "Eine Versicherung ist verpflichtend.",
-              "Defekte werden vor der Rückgabe erfasst.",
-              "Geigen sind derzeit ausgebucht."
+              "Eine Versicherung ist freiwillig.",
+              "Defekte werden vor der Rückgabe erfasst."
             ],
             "answer": 0,
             "why": "Beleg: Eine Versicherung ist verpflichtend.",
@@ -147,8 +147,8 @@
                 "prompt": "assurance",
                 "options": [
                   "Une assurance est obligatoire.",
-                  "Les défauts sont notés avant le retour.",
-                  "Les violons sont tous réservés."
+                  "L’assurance est facultative.",
+                  "Les défauts sont notés avant le retour."
                 ],
                 "why": "Passage justificatif : Une assurance est obligatoire."
               },
@@ -156,8 +156,8 @@
                 "prompt": "insurance",
                 "options": [
                   "Insurance is mandatory.",
-                  "Faults are recorded before return.",
-                  "Violins are fully booked."
+                  "Insurance is optional.",
+                  "Faults are recorded before return."
                 ],
                 "why": "Evidence: Insurance is mandatory."
               },
@@ -165,8 +165,8 @@
                 "prompt": "التأمين",
                 "options": [
                   "التأمين إلزامي.",
-                  "تسجل العيوب قبل الإرجاع.",
-                  "الكمان محجوز كله."
+                  "التأمين اختياري.",
+                  "تسجل العيوب قبل الإرجاع."
                 ],
                 "why": "الدليل: التأمين إلزامي."
               }
@@ -1928,492 +1928,1502 @@
         "questions": [
           {
             "id": "oesd-b2-m04-51",
-            "prompt": "Welche Angabe gilt für Angebot B bei Beginn?",
+            "prompt": "Angebot A · Beginn",
             "options": [
               "12 Uhr",
               "9 Uhr",
               "10 Uhr"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Beginn? B: A: 10 Uhr, B: 12 Uhr, C: 9 Uhr.",
-            "evidence": "A: Was gilt bei Beginn? B: A: 10 Uhr, B: 12 Uhr, C: 9 Uhr.",
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 12 Uhr und für C 9 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 12 Uhr und für C 9 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : début ?",
+                "prompt": "Offre A · début",
                 "options": [
-                  "12 Uhr",
-                  "9 Uhr",
-                  "10 Uhr"
+                  "12 h",
+                  "9 h",
+                  "10 h"
                 ],
-                "why": "Passage justificatif : A : Pour début ? B : A : 10 Uhr, B : 12 Uhr, C : 9 Uhr."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 10 h, B : 12 h, C : 9 h."
               },
               "en": {
-                "prompt": "What is start for offer B?",
+                "prompt": "Offer A · start",
                 "options": [
-                  "12 Uhr",
-                  "9 Uhr",
-                  "10 Uhr"
+                  "12 o’clock",
+                  "9 o’clock",
+                  "10 o’clock"
                 ],
-                "why": "Evidence: A: What about start? B: A: 10 Uhr, B: 12 Uhr, C: 9 Uhr."
+                "why": "Evidence: A: What about start? B: A: 10 o’clock, B: 12 o’clock, C: 9 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة البداية للعرض B؟",
+                "prompt": "العرض A · البداية",
                 "options": [
-                  "12 Uhr",
-                  "9 Uhr",
-                  "10 Uhr"
+                  "الساعة 12",
+                  "الساعة 9",
+                  "الساعة 10"
                 ],
-                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 10 Uhr، ب 12 Uhr، ج 9 Uhr."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 10، ب الساعة 12، ج الساعة 9."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m04-52",
-            "prompt": "Welche Angabe gilt für Angebot C bei Preis?",
+            "prompt": "Angebot B · Beginn",
             "options": [
-              "30 Euro",
-              "20 Euro",
-              "10 Euro"
+              "10 Uhr",
+              "9 Uhr",
+              "12 Uhr"
             ],
-            "answer": 1,
-            "why": "Beleg: A: Was gilt bei Preis? B: A: 30 Euro, B: 10 Euro, C: 20 Euro.",
-            "evidence": "A: Was gilt bei Preis? B: A: 30 Euro, B: 10 Euro, C: 20 Euro.",
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 12 Uhr und für C 9 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 12 Uhr und für C 9 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : prix ?",
+                "prompt": "Offre B · début",
                 "options": [
-                  "30 Euro",
-                  "20 Euro",
-                  "10 Euro"
+                  "10 h",
+                  "9 h",
+                  "12 h"
                 ],
-                "why": "Passage justificatif : A : Pour prix ? B : A : 30 Euro, B : 10 Euro, C : 20 Euro."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 10 h, B : 12 h, C : 9 h."
               },
               "en": {
-                "prompt": "What is price for offer C?",
+                "prompt": "Offer B · start",
                 "options": [
-                  "30 Euro",
-                  "20 Euro",
-                  "10 Euro"
+                  "10 o’clock",
+                  "9 o’clock",
+                  "12 o’clock"
                 ],
-                "why": "Evidence: A: What about price? B: A: 30 Euro, B: 10 Euro, C: 20 Euro."
+                "why": "Evidence: A: What about start? B: A: 10 o’clock, B: 12 o’clock, C: 9 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة السعر للعرض C؟",
+                "prompt": "العرض B · البداية",
                 "options": [
-                  "30 Euro",
-                  "20 Euro",
-                  "10 Euro"
+                  "الساعة 10",
+                  "الساعة 9",
+                  "الساعة 12"
                 ],
-                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 30 Euro، ب 10 Euro، ج 20 Euro."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 10، ب الساعة 12، ج الساعة 9."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 1
             }
           },
           {
             "id": "oesd-b2-m04-53",
-            "prompt": "Welche Angabe gilt für Angebot A bei Umfang?",
+            "prompt": "Angebot C · Beginn",
             "options": [
-              "2 Wochen",
-              "4 Wochen",
-              "6 Wochen"
+              "10 Uhr",
+              "12 Uhr",
+              "9 Uhr"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Umfang? B: A: 2 Wochen, B: 4 Wochen, C: 6 Wochen.",
-            "evidence": "A: Was gilt bei Umfang? B: A: 2 Wochen, B: 4 Wochen, C: 6 Wochen.",
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 12 Uhr und für C 9 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 12 Uhr und für C 9 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : quantité ?",
+                "prompt": "Offre C · début",
                 "options": [
-                  "2 Wochen",
-                  "4 Wochen",
-                  "6 Wochen"
+                  "10 h",
+                  "12 h",
+                  "9 h"
                 ],
-                "why": "Passage justificatif : A : Pour quantité ? B : A : 2 Wochen, B : 4 Wochen, C : 6 Wochen."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 10 h, B : 12 h, C : 9 h."
               },
               "en": {
-                "prompt": "What is quantity for offer A?",
+                "prompt": "Offer C · start",
                 "options": [
-                  "2 Wochen",
-                  "4 Wochen",
-                  "6 Wochen"
+                  "10 o’clock",
+                  "12 o’clock",
+                  "9 o’clock"
                 ],
-                "why": "Evidence: A: What about quantity? B: A: 2 Wochen, B: 4 Wochen, C: 6 Wochen."
+                "why": "Evidence: A: What about start? B: A: 10 o’clock, B: 12 o’clock, C: 9 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة الكمية للعرض A؟",
+                "prompt": "العرض C · البداية",
                 "options": [
-                  "2 Wochen",
-                  "4 Wochen",
-                  "6 Wochen"
+                  "الساعة 10",
+                  "الساعة 12",
+                  "الساعة 9"
                 ],
-                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 2 Wochen، ب 4 Wochen، ج 6 Wochen."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 10، ب الساعة 12، ج الساعة 9."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 2
             }
           },
           {
             "id": "oesd-b2-m04-54",
-            "prompt": "Welche Angabe gilt für Angebot B bei Dauer?",
+            "prompt": "Angebot A · Preis",
             "options": [
-              "50 Euro",
-              "100 Euro",
-              "80 Euro"
+              "20 Euro",
+              "10 Euro",
+              "30 Euro"
             ],
-            "answer": 1,
-            "why": "Beleg: A: Was gilt bei Dauer? B: A: 80 Euro, B: 100 Euro, C: 50 Euro.",
-            "evidence": "A: Was gilt bei Dauer? B: A: 80 Euro, B: 100 Euro, C: 50 Euro.",
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 30 Euro, für B 10 Euro und für C 20 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 30 Euro, für B 10 Euro und für C 20 Euro.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : durée ?",
+                "prompt": "Offre A · prix",
                 "options": [
-                  "50 Euro",
-                  "100 Euro",
-                  "80 Euro"
+                  "20 euros",
+                  "10 euros",
+                  "30 euros"
                 ],
-                "why": "Passage justificatif : A : Pour durée ? B : A : 80 Euro, B : 100 Euro, C : 50 Euro."
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 30 euros, B : 10 euros, C : 20 euros."
               },
               "en": {
-                "prompt": "What is duration for offer B?",
+                "prompt": "Offer A · price",
                 "options": [
-                  "50 Euro",
-                  "100 Euro",
-                  "80 Euro"
+                  "20 euros",
+                  "10 euros",
+                  "30 euros"
                 ],
-                "why": "Evidence: A: What about duration? B: A: 80 Euro, B: 100 Euro, C: 50 Euro."
+                "why": "Evidence: A: What about price? B: A: 30 euros, B: 10 euros, C: 20 euros."
               },
               "ar": {
-                "prompt": "ما قيمة المدة للعرض B؟",
+                "prompt": "العرض A · السعر",
                 "options": [
-                  "50 Euro",
-                  "100 Euro",
-                  "80 Euro"
+                  "20 يورو",
+                  "10 يورو",
+                  "30 يورو"
                 ],
-                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 80 Euro، ب 100 Euro، ج 50 Euro."
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 30 يورو، ب 10 يورو، ج 20 يورو."
               }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m04-55",
-            "prompt": "Welche Angabe gilt für Angebot C bei Zusatzangabe?",
+            "prompt": "Angebot B · Preis",
+            "options": [
+              "10 Euro",
+              "30 Euro",
+              "20 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 30 Euro, für B 10 Euro und für C 20 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 30 Euro, für B 10 Euro und für C 20 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · prix",
+                "options": [
+                  "10 euros",
+                  "30 euros",
+                  "20 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 30 euros, B : 10 euros, C : 20 euros."
+              },
+              "en": {
+                "prompt": "Offer B · price",
+                "options": [
+                  "10 euros",
+                  "30 euros",
+                  "20 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 30 euros, B: 10 euros, C: 20 euros."
+              },
+              "ar": {
+                "prompt": "العرض B · السعر",
+                "options": [
+                  "10 يورو",
+                  "30 يورو",
+                  "20 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 30 يورو، ب 10 يورو، ج 20 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m04-56",
+            "prompt": "Angebot C · Preis",
+            "options": [
+              "10 Euro",
+              "20 Euro",
+              "30 Euro"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 30 Euro, für B 10 Euro und für C 20 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 30 Euro, für B 10 Euro und für C 20 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · prix",
+                "options": [
+                  "10 euros",
+                  "20 euros",
+                  "30 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 30 euros, B : 10 euros, C : 20 euros."
+              },
+              "en": {
+                "prompt": "Offer C · price",
+                "options": [
+                  "10 euros",
+                  "20 euros",
+                  "30 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 30 euros, B: 10 euros, C: 20 euros."
+              },
+              "ar": {
+                "prompt": "العرض C · السعر",
+                "options": [
+                  "10 يورو",
+                  "20 يورو",
+                  "30 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 30 يورو، ب 10 يورو، ج 20 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m04-57",
+            "prompt": "Angebot A · Umfang",
+            "options": [
+              "2 Wochen",
+              "6 Wochen",
+              "4 Wochen"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Wochen, für B 4 Wochen und für C 6 Wochen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Wochen, für B 4 Wochen und für C 6 Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · quantité",
+                "options": [
+                  "2 semaines",
+                  "6 semaines",
+                  "4 semaines"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 2 semaines, B : 4 semaines, C : 6 semaines."
+              },
+              "en": {
+                "prompt": "Offer A · quantity",
+                "options": [
+                  "2 weeks",
+                  "6 weeks",
+                  "4 weeks"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 2 weeks, B: 4 weeks, C: 6 weeks."
+              },
+              "ar": {
+                "prompt": "العرض A · الكمية",
+                "options": [
+                  "2 أسابيع",
+                  "6 أسابيع",
+                  "4 أسابيع"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 2 أسابيع، ب 4 أسابيع، ج 6 أسابيع."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m04-58",
+            "prompt": "Angebot B · Umfang",
+            "options": [
+              "4 Wochen",
+              "6 Wochen",
+              "2 Wochen"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Wochen, für B 4 Wochen und für C 6 Wochen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Wochen, für B 4 Wochen und für C 6 Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · quantité",
+                "options": [
+                  "4 semaines",
+                  "6 semaines",
+                  "2 semaines"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 2 semaines, B : 4 semaines, C : 6 semaines."
+              },
+              "en": {
+                "prompt": "Offer B · quantity",
+                "options": [
+                  "4 weeks",
+                  "6 weeks",
+                  "2 weeks"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 2 weeks, B: 4 weeks, C: 6 weeks."
+              },
+              "ar": {
+                "prompt": "العرض B · الكمية",
+                "options": [
+                  "4 أسابيع",
+                  "6 أسابيع",
+                  "2 أسابيع"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 2 أسابيع، ب 4 أسابيع، ج 6 أسابيع."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m04-59",
+            "prompt": "Angebot C · Umfang",
+            "options": [
+              "6 Wochen",
+              "4 Wochen",
+              "2 Wochen"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Wochen, für B 4 Wochen und für C 6 Wochen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Wochen, für B 4 Wochen und für C 6 Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · quantité",
+                "options": [
+                  "6 semaines",
+                  "4 semaines",
+                  "2 semaines"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 2 semaines, B : 4 semaines, C : 6 semaines."
+              },
+              "en": {
+                "prompt": "Offer C · quantity",
+                "options": [
+                  "6 weeks",
+                  "4 weeks",
+                  "2 weeks"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 2 weeks, B: 4 weeks, C: 6 weeks."
+              },
+              "ar": {
+                "prompt": "العرض C · الكمية",
+                "options": [
+                  "6 أسابيع",
+                  "4 أسابيع",
+                  "2 أسابيع"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 2 أسابيع، ب 4 أسابيع، ج 6 أسابيع."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m04-60",
+            "prompt": "Angebot A · Dauer",
+            "options": [
+              "100 Euro",
+              "80 Euro",
+              "50 Euro"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 80 Euro, für B 100 Euro und für C 50 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 80 Euro, für B 100 Euro und für C 50 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · durée",
+                "options": [
+                  "100 euros",
+                  "80 euros",
+                  "50 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 80 euros, B : 100 euros, C : 50 euros."
+              },
+              "en": {
+                "prompt": "Offer A · duration",
+                "options": [
+                  "100 euros",
+                  "80 euros",
+                  "50 euros"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 80 euros, B: 100 euros, C: 50 euros."
+              },
+              "ar": {
+                "prompt": "العرض A · المدة",
+                "options": [
+                  "100 يورو",
+                  "80 يورو",
+                  "50 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 80 يورو، ب 100 يورو، ج 50 يورو."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m04-61",
+            "prompt": "Angebot B · Dauer",
+            "options": [
+              "100 Euro",
+              "80 Euro",
+              "50 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 80 Euro, für B 100 Euro und für C 50 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 80 Euro, für B 100 Euro und für C 50 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · durée",
+                "options": [
+                  "100 euros",
+                  "80 euros",
+                  "50 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 80 euros, B : 100 euros, C : 50 euros."
+              },
+              "en": {
+                "prompt": "Offer B · duration",
+                "options": [
+                  "100 euros",
+                  "80 euros",
+                  "50 euros"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 80 euros, B: 100 euros, C: 50 euros."
+              },
+              "ar": {
+                "prompt": "العرض B · المدة",
+                "options": [
+                  "100 يورو",
+                  "80 يورو",
+                  "50 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 80 يورو، ب 100 يورو، ج 50 يورو."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m04-62",
+            "prompt": "Angebot C · Dauer",
+            "options": [
+              "100 Euro",
+              "80 Euro",
+              "50 Euro"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 80 Euro, für B 100 Euro und für C 50 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 80 Euro, für B 100 Euro und für C 50 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · durée",
+                "options": [
+                  "100 euros",
+                  "80 euros",
+                  "50 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 80 euros, B : 100 euros, C : 50 euros."
+              },
+              "en": {
+                "prompt": "Offer C · duration",
+                "options": [
+                  "100 euros",
+                  "80 euros",
+                  "50 euros"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 80 euros, B: 100 euros, C: 50 euros."
+              },
+              "ar": {
+                "prompt": "العرض C · المدة",
+                "options": [
+                  "100 يورو",
+                  "80 يورو",
+                  "50 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 80 يورو، ب 100 يورو، ج 50 يورو."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m04-63",
+            "prompt": "Angebot A · Zusatzangabe",
+            "options": [
+              "3 Tage",
+              "1 Tag",
+              "2 Tage"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Tage, für B 1 Tag und für C 2 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Tage, für B 1 Tag und für C 2 Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · précision",
+                "options": [
+                  "3 jours",
+                  "1 jour",
+                  "2 jours"
+                ],
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 3 jours, B : 1 jour, C : 2 jours."
+              },
+              "en": {
+                "prompt": "Offer A · additional detail",
+                "options": [
+                  "3 days",
+                  "1 day",
+                  "2 days"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 3 days, B: 1 day, C: 2 days."
+              },
+              "ar": {
+                "prompt": "العرض A · تفصيل إضافي",
+                "options": [
+                  "3 أيام",
+                  "1 يوم",
+                  "2 أيام"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 3 أيام، ب 1 يوم، ج 2 أيام."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m04-64",
+            "prompt": "Angebot B · Zusatzangabe",
             "options": [
               "1 Tag",
               "3 Tage",
               "2 Tage"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 3 Tage, B: 1 Tag, C: 2 Tage.",
-            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 3 Tage, B: 1 Tag, C: 2 Tage.",
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Tage, für B 1 Tag und für C 2 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Tage, für B 1 Tag und für C 2 Tage.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : précision ?",
+                "prompt": "Offre B · précision",
                 "options": [
-                  "1 Tag",
-                  "3 Tage",
-                  "2 Tage"
+                  "1 jour",
+                  "3 jours",
+                  "2 jours"
                 ],
-                "why": "Passage justificatif : A : Pour précision ? B : A : 3 Tage, B : 1 Tag, C : 2 Tage."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 3 jours, B : 1 jour, C : 2 jours."
               },
               "en": {
-                "prompt": "What is additional detail for offer C?",
+                "prompt": "Offer B · additional detail",
                 "options": [
-                  "1 Tag",
-                  "3 Tage",
-                  "2 Tage"
+                  "1 day",
+                  "3 days",
+                  "2 days"
                 ],
-                "why": "Evidence: A: What about additional detail? B: A: 3 Tage, B: 1 Tag, C: 2 Tage."
+                "why": "Evidence: A: What about additional detail? B: A: 3 days, B: 1 day, C: 2 days."
               },
               "ar": {
-                "prompt": "ما قيمة تفصيل إضافي للعرض C؟",
+                "prompt": "العرض B · تفصيل إضافي",
                 "options": [
-                  "1 Tag",
-                  "3 Tage",
-                  "2 Tage"
+                  "1 يوم",
+                  "3 أيام",
+                  "2 أيام"
                 ],
-                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 3 Tage، ب 1 Tag، ج 2 Tage."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 3 أيام، ب 1 يوم، ج 2 أيام."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 1
             }
           },
           {
-            "id": "oesd-b2-m04-56",
-            "prompt": "Welche Angebote enthalten Versicherung?",
+            "id": "oesd-b2-m04-65",
+            "prompt": "Angebot C · Zusatzangabe",
             "options": [
-              "ABC",
-              "C",
-              "BC",
-              "AC",
-              "AB",
-              "A",
-              "B"
+              "2 Tage",
+              "3 Tage",
+              "1 Tag"
             ],
-            "answer": 6,
-            "why": "Beleg: A: Und Versicherung? B: Das bieten B an.",
-            "evidence": "A: Und Versicherung? B: Das bieten B an.",
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Tage, für B 1 Tag und für C 2 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Tage, für B 1 Tag und für C 2 Tage.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent assurance ?",
+                "prompt": "Offre C · précision",
                 "options": [
-                  "ABC",
-                  "C",
-                  "BC",
-                  "AC",
-                  "AB",
-                  "A",
-                  "B"
+                  "2 jours",
+                  "3 jours",
+                  "1 jour"
                 ],
-                "why": "Passage justificatif : A : Et assurance ? B : Offres B."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 3 jours, B : 1 jour, C : 2 jours."
               },
               "en": {
-                "prompt": "Which offers include insurance?",
+                "prompt": "Offer C · additional detail",
                 "options": [
-                  "ABC",
-                  "C",
-                  "BC",
-                  "AC",
-                  "AB",
-                  "A",
-                  "B"
+                  "2 days",
+                  "3 days",
+                  "1 day"
                 ],
-                "why": "Evidence: A: And insurance? B: Offers B."
+                "why": "Evidence: A: What about additional detail? B: A: 3 days, B: 1 day, C: 2 days."
               },
               "ar": {
-                "prompt": "أي عروض تشمل تأمين؟",
+                "prompt": "العرض C · تفصيل إضافي",
                 "options": [
-                  "ABC",
-                  "C",
-                  "BC",
-                  "AC",
-                  "AB",
-                  "A",
-                  "B"
+                  "2 أيام",
+                  "3 أيام",
+                  "1 يوم"
                 ],
-                "why": "الدليل: أ: وماذا عن تأمين؟ ب: العروض B."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 3 أيام، ب 1 يوم، ج 2 أيام."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 2
             }
           },
           {
-            "id": "oesd-b2-m04-57",
-            "prompt": "Welche Angebote enthalten Zubehör?",
+            "id": "oesd-b2-m04-66",
+            "prompt": "Angebot A · Versicherung / Zubehör",
             "options": [
-              "AC",
-              "A",
-              "C",
-              "BC",
-              "AB",
-              "B",
-              "ABC"
+              "Beides",
+              "Zubehör",
+              "Keines",
+              "Versicherung"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Versicherung“ und welche „Zubehör“? B: Versicherung gilt für B, Zubehör für B, C.",
+            "evidence": "A: Welche Angebote haben „Versicherung“ und welche „Zubehör“? B: Versicherung gilt für B, Zubehör für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · assurance / accessoires",
+                "options": [
+                  "Les deux",
+                  "accessoires",
+                  "Aucun",
+                  "assurance"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « assurance » et « accessoires » ? B : assurance : B ; accessoires : B, C."
+              },
+              "en": {
+                "prompt": "Offer A · insurance / accessories",
+                "options": [
+                  "Both",
+                  "accessories",
+                  "Neither",
+                  "insurance"
+                ],
+                "why": "Evidence: A: Which offers have insurance and accessories? B: insurance: B; accessories: B, C."
+              },
+              "ar": {
+                "prompt": "العرض A · تأمين / ملحقات",
+                "options": [
+                  "كلاهما",
+                  "ملحقات",
+                  "لا شيء",
+                  "تأمين"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تأمين وملحقات؟ ب: تأمين B، ملحقات B, C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 0,
+              "masks": [
+                3,
+                2,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-67",
+            "prompt": "Angebot B · Versicherung / Zubehör",
+            "options": [
+              "Zubehör",
+              "Keines",
+              "Beides",
+              "Versicherung"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Versicherung“ und welche „Zubehör“? B: Versicherung gilt für B, Zubehör für B, C.",
+            "evidence": "A: Welche Angebote haben „Versicherung“ und welche „Zubehör“? B: Versicherung gilt für B, Zubehör für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · assurance / accessoires",
+                "options": [
+                  "accessoires",
+                  "Aucun",
+                  "Les deux",
+                  "assurance"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « assurance » et « accessoires » ? B : assurance : B ; accessoires : B, C."
+              },
+              "en": {
+                "prompt": "Offer B · insurance / accessories",
+                "options": [
+                  "accessories",
+                  "Neither",
+                  "Both",
+                  "insurance"
+                ],
+                "why": "Evidence: A: Which offers have insurance and accessories? B: insurance: B; accessories: B, C."
+              },
+              "ar": {
+                "prompt": "العرض B · تأمين / ملحقات",
+                "options": [
+                  "ملحقات",
+                  "لا شيء",
+                  "كلاهما",
+                  "تأمين"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تأمين وملحقات؟ ب: تأمين B، ملحقات B, C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 1,
+              "masks": [
+                2,
+                0,
+                3,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-68",
+            "prompt": "Angebot C · Versicherung / Zubehör",
+            "options": [
+              "Versicherung",
+              "Keines",
+              "Beides",
+              "Zubehör"
             ],
             "answer": 3,
-            "why": "Beleg: A: Und Zubehör? B: Das bieten B, C an.",
-            "evidence": "A: Und Zubehör? B: Das bieten B, C an.",
+            "why": "Beleg: A: Welche Angebote haben „Versicherung“ und welche „Zubehör“? B: Versicherung gilt für B, Zubehör für B, C.",
+            "evidence": "A: Welche Angebote haben „Versicherung“ und welche „Zubehör“? B: Versicherung gilt für B, Zubehör für B, C.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent accessoires ?",
+                "prompt": "Offre C · assurance / accessoires",
                 "options": [
-                  "AC",
-                  "A",
-                  "C",
-                  "BC",
-                  "AB",
-                  "B",
-                  "ABC"
+                  "assurance",
+                  "Aucun",
+                  "Les deux",
+                  "accessoires"
                 ],
-                "why": "Passage justificatif : A : Et accessoires ? B : Offres B, C."
+                "why": "Passage justificatif : A : Quelles offres ont « assurance » et « accessoires » ? B : assurance : B ; accessoires : B, C."
               },
               "en": {
-                "prompt": "Which offers include accessories?",
+                "prompt": "Offer C · insurance / accessories",
                 "options": [
-                  "AC",
-                  "A",
-                  "C",
-                  "BC",
-                  "AB",
-                  "B",
-                  "ABC"
+                  "insurance",
+                  "Neither",
+                  "Both",
+                  "accessories"
                 ],
-                "why": "Evidence: A: And accessories? B: Offers B, C."
+                "why": "Evidence: A: Which offers have insurance and accessories? B: insurance: B; accessories: B, C."
               },
               "ar": {
-                "prompt": "أي عروض تشمل ملحقات؟",
+                "prompt": "العرض C · تأمين / ملحقات",
                 "options": [
-                  "AC",
-                  "A",
-                  "C",
-                  "BC",
-                  "AB",
-                  "B",
-                  "ABC"
+                  "تأمين",
+                  "لا شيء",
+                  "كلاهما",
+                  "ملحقات"
                 ],
-                "why": "الدليل: أ: وماذا عن ملحقات؟ ب: العروض B, C."
+                "why": "الدليل: أ: أي عروض تشمل تأمين وملحقات؟ ب: تأمين B، ملحقات B, C."
               }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 2,
+              "masks": [
+                1,
+                0,
+                3,
+                2
+              ]
             }
           },
           {
-            "id": "oesd-b2-m04-58",
-            "prompt": "Welche Angebote enthalten Lieferung?",
+            "id": "oesd-b2-m04-69",
+            "prompt": "Angebot A · Zubehör / Lieferung",
             "options": [
-              "ABC",
-              "A",
-              "AB",
-              "C",
-              "AC",
-              "B",
-              "BC"
+              "Lieferung",
+              "Zubehör",
+              "Beides",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Zubehör“ und welche „Lieferung“? B: Zubehör gilt für B, C, Lieferung für A, B.",
+            "evidence": "A: Welche Angebote haben „Zubehör“ und welche „Lieferung“? B: Zubehör gilt für B, C, Lieferung für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · accessoires / livraison",
+                "options": [
+                  "livraison",
+                  "accessoires",
+                  "Les deux",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accessoires » et « livraison » ? B : accessoires : B, C ; livraison : A, B."
+              },
+              "en": {
+                "prompt": "Offer A · accessories / delivery",
+                "options": [
+                  "delivery",
+                  "accessories",
+                  "Both",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have accessories and delivery? B: accessories: B, C; delivery: A, B."
+              },
+              "ar": {
+                "prompt": "العرض A · ملحقات / توصيل",
+                "options": [
+                  "توصيل",
+                  "ملحقات",
+                  "كلاهما",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل ملحقات وتوصيل؟ ب: ملحقات B, C، توصيل A, B."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 0,
+              "masks": [
+                2,
+                1,
+                3,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-70",
+            "prompt": "Angebot B · Zubehör / Lieferung",
+            "options": [
+              "Lieferung",
+              "Zubehör",
+              "Beides",
+              "Keines"
             ],
             "answer": 2,
-            "why": "Beleg: A: Und Lieferung? B: Das bieten A, B an.",
-            "evidence": "A: Und Lieferung? B: Das bieten A, B an.",
+            "why": "Beleg: A: Welche Angebote haben „Zubehör“ und welche „Lieferung“? B: Zubehör gilt für B, C, Lieferung für A, B.",
+            "evidence": "A: Welche Angebote haben „Zubehör“ und welche „Lieferung“? B: Zubehör gilt für B, C, Lieferung für A, B.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent livraison ?",
+                "prompt": "Offre B · accessoires / livraison",
                 "options": [
-                  "ABC",
-                  "A",
-                  "AB",
-                  "C",
-                  "AC",
-                  "B",
-                  "BC"
+                  "livraison",
+                  "accessoires",
+                  "Les deux",
+                  "Aucun"
                 ],
-                "why": "Passage justificatif : A : Et livraison ? B : Offres A, B."
+                "why": "Passage justificatif : A : Quelles offres ont « accessoires » et « livraison » ? B : accessoires : B, C ; livraison : A, B."
               },
               "en": {
-                "prompt": "Which offers include delivery?",
+                "prompt": "Offer B · accessories / delivery",
                 "options": [
-                  "ABC",
-                  "A",
-                  "AB",
-                  "C",
-                  "AC",
-                  "B",
-                  "BC"
+                  "delivery",
+                  "accessories",
+                  "Both",
+                  "Neither"
                 ],
-                "why": "Evidence: A: And delivery? B: Offers A, B."
+                "why": "Evidence: A: Which offers have accessories and delivery? B: accessories: B, C; delivery: A, B."
               },
               "ar": {
-                "prompt": "أي عروض تشمل توصيل؟",
+                "prompt": "العرض B · ملحقات / توصيل",
                 "options": [
-                  "ABC",
-                  "A",
-                  "AB",
-                  "C",
-                  "AC",
-                  "B",
-                  "BC"
+                  "توصيل",
+                  "ملحقات",
+                  "كلاهما",
+                  "لا شيء"
                 ],
-                "why": "الدليل: أ: وماذا عن توصيل؟ ب: العروض A, B."
+                "why": "الدليل: أ: أي عروض تشمل ملحقات وتوصيل؟ ب: ملحقات B, C، توصيل A, B."
               }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 1,
+              "masks": [
+                2,
+                1,
+                3,
+                0
+              ]
             }
           },
           {
-            "id": "oesd-b2-m04-59",
-            "prompt": "Welche Angebote enthalten Einweisung?",
+            "id": "oesd-b2-m04-71",
+            "prompt": "Angebot C · Zubehör / Lieferung",
             "options": [
-              "ABC",
-              "C",
-              "BC",
-              "B",
-              "AC",
-              "A",
-              "AB"
+              "Zubehör",
+              "Lieferung",
+              "Beides",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Zubehör“ und welche „Lieferung“? B: Zubehör gilt für B, C, Lieferung für A, B.",
+            "evidence": "A: Welche Angebote haben „Zubehör“ und welche „Lieferung“? B: Zubehör gilt für B, C, Lieferung für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · accessoires / livraison",
+                "options": [
+                  "accessoires",
+                  "livraison",
+                  "Les deux",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accessoires » et « livraison » ? B : accessoires : B, C ; livraison : A, B."
+              },
+              "en": {
+                "prompt": "Offer C · accessories / delivery",
+                "options": [
+                  "accessories",
+                  "delivery",
+                  "Both",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have accessories and delivery? B: accessories: B, C; delivery: A, B."
+              },
+              "ar": {
+                "prompt": "العرض C · ملحقات / توصيل",
+                "options": [
+                  "ملحقات",
+                  "توصيل",
+                  "كلاهما",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل ملحقات وتوصيل؟ ب: ملحقات B, C، توصيل A, B."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 2,
+              "masks": [
+                1,
+                2,
+                3,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-72",
+            "prompt": "Angebot A · Lieferung / Einweisung",
+            "options": [
+              "Beides",
+              "Keines",
+              "Lieferung",
+              "Einweisung"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Lieferung“ und welche „Einweisung“? B: Lieferung gilt für A, B, Einweisung für C.",
+            "evidence": "A: Welche Angebote haben „Lieferung“ und welche „Einweisung“? B: Lieferung gilt für A, B, Einweisung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · livraison / initiation",
+                "options": [
+                  "Les deux",
+                  "Aucun",
+                  "livraison",
+                  "initiation"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « livraison » et « initiation » ? B : livraison : A, B ; initiation : C."
+              },
+              "en": {
+                "prompt": "Offer A · delivery / instruction",
+                "options": [
+                  "Both",
+                  "Neither",
+                  "delivery",
+                  "instruction"
+                ],
+                "why": "Evidence: A: Which offers have delivery and instruction? B: delivery: A, B; instruction: C."
+              },
+              "ar": {
+                "prompt": "العرض A · توصيل / تدريب أولي",
+                "options": [
+                  "كلاهما",
+                  "لا شيء",
+                  "توصيل",
+                  "تدريب أولي"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل توصيل وتدريب أولي؟ ب: توصيل A, B، تدريب أولي C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 0,
+              "masks": [
+                3,
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-73",
+            "prompt": "Angebot B · Lieferung / Einweisung",
+            "options": [
+              "Lieferung",
+              "Beides",
+              "Keines",
+              "Einweisung"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Lieferung“ und welche „Einweisung“? B: Lieferung gilt für A, B, Einweisung für C.",
+            "evidence": "A: Welche Angebote haben „Lieferung“ und welche „Einweisung“? B: Lieferung gilt für A, B, Einweisung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · livraison / initiation",
+                "options": [
+                  "livraison",
+                  "Les deux",
+                  "Aucun",
+                  "initiation"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « livraison » et « initiation » ? B : livraison : A, B ; initiation : C."
+              },
+              "en": {
+                "prompt": "Offer B · delivery / instruction",
+                "options": [
+                  "delivery",
+                  "Both",
+                  "Neither",
+                  "instruction"
+                ],
+                "why": "Evidence: A: Which offers have delivery and instruction? B: delivery: A, B; instruction: C."
+              },
+              "ar": {
+                "prompt": "العرض B · توصيل / تدريب أولي",
+                "options": [
+                  "توصيل",
+                  "كلاهما",
+                  "لا شيء",
+                  "تدريب أولي"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل توصيل وتدريب أولي؟ ب: توصيل A, B، تدريب أولي C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 1,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-74",
+            "prompt": "Angebot C · Lieferung / Einweisung",
+            "options": [
+              "Einweisung",
+              "Beides",
+              "Keines",
+              "Lieferung"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Lieferung“ und welche „Einweisung“? B: Lieferung gilt für A, B, Einweisung für C.",
+            "evidence": "A: Welche Angebote haben „Lieferung“ und welche „Einweisung“? B: Lieferung gilt für A, B, Einweisung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · livraison / initiation",
+                "options": [
+                  "initiation",
+                  "Les deux",
+                  "Aucun",
+                  "livraison"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « livraison » et « initiation » ? B : livraison : A, B ; initiation : C."
+              },
+              "en": {
+                "prompt": "Offer C · delivery / instruction",
+                "options": [
+                  "instruction",
+                  "Both",
+                  "Neither",
+                  "delivery"
+                ],
+                "why": "Evidence: A: Which offers have delivery and instruction? B: delivery: A, B; instruction: C."
+              },
+              "ar": {
+                "prompt": "العرض C · توصيل / تدريب أولي",
+                "options": [
+                  "تدريب أولي",
+                  "كلاهما",
+                  "لا شيء",
+                  "توصيل"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل توصيل وتدريب أولي؟ ب: توصيل A, B، تدريب أولي C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 2,
+              "masks": [
+                2,
+                3,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-75",
+            "prompt": "Angebot A · Einweisung / Onlinebuchung",
+            "options": [
+              "Keines",
+              "Beides",
+              "Onlinebuchung",
+              "Einweisung"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Einweisung“ und welche „Onlinebuchung“? B: Einweisung gilt für C, Onlinebuchung für A, C.",
+            "evidence": "A: Welche Angebote haben „Einweisung“ und welche „Onlinebuchung“? B: Einweisung gilt für C, Onlinebuchung für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · initiation / réservation en ligne",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "réservation en ligne",
+                  "initiation"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « initiation » et « réservation en ligne » ? B : initiation : C ; réservation en ligne : A, C."
+              },
+              "en": {
+                "prompt": "Offer A · instruction / online booking",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "online booking",
+                  "instruction"
+                ],
+                "why": "Evidence: A: Which offers have instruction and online booking? B: instruction: C; online booking: A, C."
+              },
+              "ar": {
+                "prompt": "العرض A · تدريب أولي / حجز إلكتروني",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "حجز إلكتروني",
+                  "تدريب أولي"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تدريب أولي وحجز إلكتروني؟ ب: تدريب أولي C، حجز إلكتروني A, C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 0,
+              "masks": [
+                0,
+                3,
+                2,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-76",
+            "prompt": "Angebot B · Einweisung / Onlinebuchung",
+            "options": [
+              "Beides",
+              "Keines",
+              "Onlinebuchung",
+              "Einweisung"
             ],
             "answer": 1,
-            "why": "Beleg: A: Und Einweisung? B: Das bieten C an.",
-            "evidence": "A: Und Einweisung? B: Das bieten C an.",
+            "why": "Beleg: A: Welche Angebote haben „Einweisung“ und welche „Onlinebuchung“? B: Einweisung gilt für C, Onlinebuchung für A, C.",
+            "evidence": "A: Welche Angebote haben „Einweisung“ und welche „Onlinebuchung“? B: Einweisung gilt für C, Onlinebuchung für A, C.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent initiation ?",
+                "prompt": "Offre B · initiation / réservation en ligne",
                 "options": [
-                  "ABC",
-                  "C",
-                  "BC",
-                  "B",
-                  "AC",
-                  "A",
-                  "AB"
+                  "Les deux",
+                  "Aucun",
+                  "réservation en ligne",
+                  "initiation"
                 ],
-                "why": "Passage justificatif : A : Et initiation ? B : Offres C."
+                "why": "Passage justificatif : A : Quelles offres ont « initiation » et « réservation en ligne » ? B : initiation : C ; réservation en ligne : A, C."
               },
               "en": {
-                "prompt": "Which offers include instruction?",
+                "prompt": "Offer B · instruction / online booking",
                 "options": [
-                  "ABC",
-                  "C",
-                  "BC",
-                  "B",
-                  "AC",
-                  "A",
-                  "AB"
+                  "Both",
+                  "Neither",
+                  "online booking",
+                  "instruction"
                 ],
-                "why": "Evidence: A: And instruction? B: Offers C."
+                "why": "Evidence: A: Which offers have instruction and online booking? B: instruction: C; online booking: A, C."
               },
               "ar": {
-                "prompt": "أي عروض تشمل تدريب أولي؟",
+                "prompt": "العرض B · تدريب أولي / حجز إلكتروني",
                 "options": [
-                  "ABC",
-                  "C",
-                  "BC",
-                  "B",
-                  "AC",
-                  "A",
-                  "AB"
+                  "كلاهما",
+                  "لا شيء",
+                  "حجز إلكتروني",
+                  "تدريب أولي"
                 ],
-                "why": "الدليل: أ: وماذا عن تدريب أولي؟ ب: العروض C."
+                "why": "الدليل: أ: أي عروض تشمل تدريب أولي وحجز إلكتروني؟ ب: تدريب أولي C، حجز إلكتروني A, C."
               }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 1,
+              "masks": [
+                3,
+                0,
+                2,
+                1
+              ]
             }
           },
           {
-            "id": "oesd-b2-m04-60",
-            "prompt": "Welche Angebote enthalten Onlinebuchung?",
+            "id": "oesd-b2-m04-77",
+            "prompt": "Angebot C · Einweisung / Onlinebuchung",
             "options": [
-              "A",
-              "AB",
-              "AC",
-              "ABC",
-              "C",
-              "B",
-              "BC"
+              "Beides",
+              "Keines",
+              "Onlinebuchung",
+              "Einweisung"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Und Onlinebuchung? B: Das bieten A, C an.",
-            "evidence": "A: Und Onlinebuchung? B: Das bieten A, C an.",
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Einweisung“ und welche „Onlinebuchung“? B: Einweisung gilt für C, Onlinebuchung für A, C.",
+            "evidence": "A: Welche Angebote haben „Einweisung“ und welche „Onlinebuchung“? B: Einweisung gilt für C, Onlinebuchung für A, C.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent réservation en ligne ?",
+                "prompt": "Offre C · initiation / réservation en ligne",
                 "options": [
-                  "A",
-                  "AB",
-                  "AC",
-                  "ABC",
-                  "C",
-                  "B",
-                  "BC"
+                  "Les deux",
+                  "Aucun",
+                  "réservation en ligne",
+                  "initiation"
                 ],
-                "why": "Passage justificatif : A : Et réservation en ligne ? B : Offres A, C."
+                "why": "Passage justificatif : A : Quelles offres ont « initiation » et « réservation en ligne » ? B : initiation : C ; réservation en ligne : A, C."
               },
               "en": {
-                "prompt": "Which offers include online booking?",
+                "prompt": "Offer C · instruction / online booking",
                 "options": [
-                  "A",
-                  "AB",
-                  "AC",
-                  "ABC",
-                  "C",
-                  "B",
-                  "BC"
+                  "Both",
+                  "Neither",
+                  "online booking",
+                  "instruction"
                 ],
-                "why": "Evidence: A: And online booking? B: Offers A, C."
+                "why": "Evidence: A: Which offers have instruction and online booking? B: instruction: C; online booking: A, C."
               },
               "ar": {
-                "prompt": "أي عروض تشمل حجز إلكتروني؟",
+                "prompt": "العرض C · تدريب أولي / حجز إلكتروني",
                 "options": [
-                  "A",
-                  "AB",
-                  "AC",
-                  "ABC",
-                  "C",
-                  "B",
-                  "BC"
+                  "كلاهما",
+                  "لا شيء",
+                  "حجز إلكتروني",
+                  "تدريب أولي"
                 ],
-                "why": "الدليل: أ: وماذا عن حجز إلكتروني؟ ب: العروض A, C."
+                "why": "الدليل: أ: أي عروض تشمل تدريب أولي وحجز إلكتروني؟ ب: تدريب أولي C، حجز إلكتروني A, C."
               }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 2,
+              "masks": [
+                3,
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-78",
+            "prompt": "Angebot A · Onlinebuchung / Versicherung",
+            "options": [
+              "Keines",
+              "Onlinebuchung",
+              "Versicherung",
+              "Beides"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Onlinebuchung“ und welche „Versicherung“? B: Onlinebuchung gilt für A, C, Versicherung für B.",
+            "evidence": "A: Welche Angebote haben „Onlinebuchung“ und welche „Versicherung“? B: Onlinebuchung gilt für A, C, Versicherung für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · réservation en ligne / assurance",
+                "options": [
+                  "Aucun",
+                  "réservation en ligne",
+                  "assurance",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « réservation en ligne » et « assurance » ? B : réservation en ligne : A, C ; assurance : B."
+              },
+              "en": {
+                "prompt": "Offer A · online booking / insurance",
+                "options": [
+                  "Neither",
+                  "online booking",
+                  "insurance",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have online booking and insurance? B: online booking: A, C; insurance: B."
+              },
+              "ar": {
+                "prompt": "العرض A · حجز إلكتروني / تأمين",
+                "options": [
+                  "لا شيء",
+                  "حجز إلكتروني",
+                  "تأمين",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل حجز إلكتروني وتأمين؟ ب: حجز إلكتروني A, C، تأمين B."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 0,
+              "masks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-79",
+            "prompt": "Angebot B · Onlinebuchung / Versicherung",
+            "options": [
+              "Versicherung",
+              "Onlinebuchung",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Onlinebuchung“ und welche „Versicherung“? B: Onlinebuchung gilt für A, C, Versicherung für B.",
+            "evidence": "A: Welche Angebote haben „Onlinebuchung“ und welche „Versicherung“? B: Onlinebuchung gilt für A, C, Versicherung für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · réservation en ligne / assurance",
+                "options": [
+                  "assurance",
+                  "réservation en ligne",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « réservation en ligne » et « assurance » ? B : réservation en ligne : A, C ; assurance : B."
+              },
+              "en": {
+                "prompt": "Offer B · online booking / insurance",
+                "options": [
+                  "insurance",
+                  "online booking",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have online booking and insurance? B: online booking: A, C; insurance: B."
+              },
+              "ar": {
+                "prompt": "العرض B · حجز إلكتروني / تأمين",
+                "options": [
+                  "تأمين",
+                  "حجز إلكتروني",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل حجز إلكتروني وتأمين؟ ب: حجز إلكتروني A, C، تأمين B."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 1,
+              "masks": [
+                2,
+                1,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m04-80",
+            "prompt": "Angebot C · Onlinebuchung / Versicherung",
+            "options": [
+              "Beides",
+              "Keines",
+              "Versicherung",
+              "Onlinebuchung"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Onlinebuchung“ und welche „Versicherung“? B: Onlinebuchung gilt für A, C, Versicherung für B.",
+            "evidence": "A: Welche Angebote haben „Onlinebuchung“ und welche „Versicherung“? B: Onlinebuchung gilt für A, C, Versicherung für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · réservation en ligne / assurance",
+                "options": [
+                  "Les deux",
+                  "Aucun",
+                  "assurance",
+                  "réservation en ligne"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « réservation en ligne » et « assurance » ? B : réservation en ligne : A, C ; assurance : B."
+              },
+              "en": {
+                "prompt": "Offer C · online booking / insurance",
+                "options": [
+                  "Both",
+                  "Neither",
+                  "insurance",
+                  "online booking"
+                ],
+                "why": "Evidence: A: Which offers have online booking and insurance? B: online booking: A, C; insurance: B."
+              },
+              "ar": {
+                "prompt": "العرض C · حجز إلكتروني / تأمين",
+                "options": [
+                  "كلاهما",
+                  "لا شيء",
+                  "تأمين",
+                  "حجز إلكتروني"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل حجز إلكتروني وتأمين؟ ب: حجز إلكتروني A, C، تأمين B."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 2,
+              "masks": [
+                3,
+                0,
+                2,
+                1
+              ]
             }
           }
         ],
@@ -2428,11 +3438,11 @@
             "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
           }
         },
-        "audio_transcript": "A: Wir vergleichen heute drei Instrumentenverleihe. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 10 Uhr, B: 12 Uhr, C: 9 Uhr.\nA: Was gilt bei Preis? B: A: 30 Euro, B: 10 Euro, C: 20 Euro.\nA: Was gilt bei Umfang? B: A: 2 Wochen, B: 4 Wochen, C: 6 Wochen.\nA: Was gilt bei Dauer? B: A: 80 Euro, B: 100 Euro, C: 50 Euro.\nA: Was gilt bei Zusatzangabe? B: A: 3 Tage, B: 1 Tag, C: 2 Tage.\nA: Und Versicherung? B: Das bieten B an.\nA: Und Zubehör? B: Das bieten B, C an.\nA: Und Lieferung? B: Das bieten A, B an.\nA: Und Einweisung? B: Das bieten C an.\nA: Und Onlinebuchung? B: Das bieten A, C an.",
+        "audio_transcript": "A: Wir vergleichen heute drei Instrumentenverleihe. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 12 Uhr und für C 9 Uhr.\nA: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 30 Euro, für B 10 Euro und für C 20 Euro.\nA: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Wochen, für B 4 Wochen und für C 6 Wochen.\nA: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 80 Euro, für B 100 Euro und für C 50 Euro.\nA: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Tage, für B 1 Tag und für C 2 Tage.\nA: Welche Angebote haben „Versicherung“ und welche „Zubehör“? B: Versicherung gilt für B, Zubehör für B, C.\nA: Welche Angebote haben „Zubehör“ und welche „Lieferung“? B: Zubehör gilt für B, C, Lieferung für A, B.\nA: Welche Angebote haben „Lieferung“ und welche „Einweisung“? B: Lieferung gilt für A, B, Einweisung für C.\nA: Welche Angebote haben „Einweisung“ und welche „Onlinebuchung“? B: Einweisung gilt für C, Onlinebuchung für A, C.\nA: Welche Angebote haben „Onlinebuchung“ und welche „Versicherung“? B: Onlinebuchung gilt für A, C, Versicherung für B.",
         "audio_translations": {
-          "fr": "A : Comparons trois loueurs d’instruments. B : Regardons les détails.\nA : Pour début ? B : A : 10 Uhr, B : 12 Uhr, C : 9 Uhr.\nA : Pour prix ? B : A : 30 Euro, B : 10 Euro, C : 20 Euro.\nA : Pour quantité ? B : A : 2 Wochen, B : 4 Wochen, C : 6 Wochen.\nA : Pour durée ? B : A : 80 Euro, B : 100 Euro, C : 50 Euro.\nA : Pour précision ? B : A : 3 Tage, B : 1 Tag, C : 2 Tage.\nA : Et assurance ? B : Offres B.\nA : Et accessoires ? B : Offres B, C.\nA : Et livraison ? B : Offres A, B.\nA : Et initiation ? B : Offres C.\nA : Et réservation en ligne ? B : Offres A, C.",
-          "en": "A: Let us compare three instrument loans. B: Let us check the details.\nA: What about start? B: A: 10 Uhr, B: 12 Uhr, C: 9 Uhr.\nA: What about price? B: A: 30 Euro, B: 10 Euro, C: 20 Euro.\nA: What about quantity? B: A: 2 Wochen, B: 4 Wochen, C: 6 Wochen.\nA: What about duration? B: A: 80 Euro, B: 100 Euro, C: 50 Euro.\nA: What about additional detail? B: A: 3 Tage, B: 1 Tag, C: 2 Tage.\nA: And insurance? B: Offers B.\nA: And accessories? B: Offers B, C.\nA: And delivery? B: Offers A, B.\nA: And instruction? B: Offers C.\nA: And online booking? B: Offers A, C.",
-          "ar": "أ: نقارن اليوم ثلاث خدمات لإعارة الآلات. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 10 Uhr، ب 12 Uhr، ج 9 Uhr.\nأ: ماذا عن السعر؟ ب: أ 30 Euro، ب 10 Euro، ج 20 Euro.\nأ: ماذا عن الكمية؟ ب: أ 2 Wochen، ب 4 Wochen، ج 6 Wochen.\nأ: ماذا عن المدة؟ ب: أ 80 Euro، ب 100 Euro، ج 50 Euro.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 3 Tage، ب 1 Tag، ج 2 Tage.\nأ: وماذا عن تأمين؟ ب: العروض B.\nأ: وماذا عن ملحقات؟ ب: العروض B, C.\nأ: وماذا عن توصيل؟ ب: العروض A, B.\nأ: وماذا عن تدريب أولي؟ ب: العروض C.\nأ: وماذا عن حجز إلكتروني؟ ب: العروض A, C."
+          "fr": "A : Comparons trois loueurs d’instruments. B : Regardons les détails.\nA : Pour « début » ? B : A : 10 h, B : 12 h, C : 9 h.\nA : Pour « prix » ? B : A : 30 euros, B : 10 euros, C : 20 euros.\nA : Pour « quantité » ? B : A : 2 semaines, B : 4 semaines, C : 6 semaines.\nA : Pour « durée » ? B : A : 80 euros, B : 100 euros, C : 50 euros.\nA : Pour « précision » ? B : A : 3 jours, B : 1 jour, C : 2 jours.\nA : Quelles offres ont « assurance » et « accessoires » ? B : assurance : B ; accessoires : B, C.\nA : Quelles offres ont « accessoires » et « livraison » ? B : accessoires : B, C ; livraison : A, B.\nA : Quelles offres ont « livraison » et « initiation » ? B : livraison : A, B ; initiation : C.\nA : Quelles offres ont « initiation » et « réservation en ligne » ? B : initiation : C ; réservation en ligne : A, C.\nA : Quelles offres ont « réservation en ligne » et « assurance » ? B : réservation en ligne : A, C ; assurance : B.",
+          "en": "A: Let us compare three instrument loans. B: Let us check the details.\nA: What about start? B: A: 10 o’clock, B: 12 o’clock, C: 9 o’clock.\nA: What about price? B: A: 30 euros, B: 10 euros, C: 20 euros.\nA: What about quantity? B: A: 2 weeks, B: 4 weeks, C: 6 weeks.\nA: What about duration? B: A: 80 euros, B: 100 euros, C: 50 euros.\nA: What about additional detail? B: A: 3 days, B: 1 day, C: 2 days.\nA: Which offers have insurance and accessories? B: insurance: B; accessories: B, C.\nA: Which offers have accessories and delivery? B: accessories: B, C; delivery: A, B.\nA: Which offers have delivery and instruction? B: delivery: A, B; instruction: C.\nA: Which offers have instruction and online booking? B: instruction: C; online booking: A, C.\nA: Which offers have online booking and insurance? B: online booking: A, C; insurance: B.",
+          "ar": "أ: نقارن اليوم ثلاث خدمات لإعارة الآلات. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ الساعة 10، ب الساعة 12، ج الساعة 9.\nأ: ماذا عن السعر؟ ب: أ 30 يورو، ب 10 يورو، ج 20 يورو.\nأ: ماذا عن الكمية؟ ب: أ 2 أسابيع، ب 4 أسابيع، ج 6 أسابيع.\nأ: ماذا عن المدة؟ ب: أ 80 يورو، ب 100 يورو، ج 50 يورو.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 3 أيام، ب 1 يوم، ج 2 أيام.\nأ: أي عروض تشمل تأمين وملحقات؟ ب: تأمين B، ملحقات B, C.\nأ: أي عروض تشمل ملحقات وتوصيل؟ ب: ملحقات B, C، توصيل A, B.\nأ: أي عروض تشمل توصيل وتدريب أولي؟ ب: توصيل A, B، تدريب أولي C.\nأ: أي عروض تشمل تدريب أولي وحجز إلكتروني؟ ب: تدريب أولي C، حجز إلكتروني A, C.\nأ: أي عروض تشمل حجز إلكتروني وتأمين؟ ب: حجز إلكتروني A, C، تأمين B."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2451,7 +3461,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m04-62",
+            "id": "oesd-b2-m04-82",
             "prompt": "Ein Gartenverein will die Wasserzeiten ändern. Schreiben Sie an die Mitglieder.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
             "options": [],
             "response_type": "text",
@@ -2494,7 +3504,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m04-63",
+            "id": "oesd-b2-m04-83",
             "prompt": "Sollten kleine Vereine öffentliche Zuschüsse erhalten?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
             "options": [],
             "response_type": "text",
@@ -2544,7 +3554,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m04-64",
+            "id": "oesd-b2-m04-84",
             "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten alle Gartenbeete gleich groß sein?",
             "options": [],
             "response_type": "audio",
@@ -2587,7 +3597,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m04-61",
+            "id": "oesd-b2-m04-81",
             "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten alle Gartenbeete gleich groß sein?",
             "options": [],
             "response_type": "audio",
@@ -2637,7 +3647,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m04-65",
+            "id": "oesd-b2-m04-85",
             "prompt": "Sollten alle Gartenbeete gleich groß sein?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
             "options": [],
             "response_type": "audio",

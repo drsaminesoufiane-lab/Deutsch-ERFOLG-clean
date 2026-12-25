@@ -896,8 +896,8 @@
             "prompt": "Werktagsbesetzung",
             "options": [
               "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
-              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert."
+              "Die Stelle ist zunächst nur am Wochenende besetzt.",
+              "Für dringende Fälle gilt eine Rückmeldung am selben Tag."
             ],
             "answer": 0,
             "why": "Die neue Stelle ist zunächst an Werktagen besetzt.",
@@ -907,8 +907,8 @@
                 "prompt": "service en semaine",
                 "options": [
                   "Le nouveau service est d’abord ouvert en semaine.",
-                  "Pour les urgences, une réponse est prévue le jour même.",
-                  "Les enregistrements sont conservés quatre semaines au maximum."
+                  "Le poste est occupé le week-end seulement.",
+                  "Pour les urgences, une réponse est prévue le jour même."
                 ],
                 "why": "Le nouveau service est d’abord ouvert en semaine."
               },
@@ -916,8 +916,8 @@
                 "prompt": "weekday staffing",
                 "options": [
                   "The new desk is initially staffed on weekdays.",
-                  "Urgent cases receive a response that day.",
-                  "Recordings are kept at most four weeks."
+                  "The desk is staffed only at weekends.",
+                  "Urgent cases receive a response that day."
                 ],
                 "why": "The new desk is initially staffed on weekdays."
               },
@@ -925,8 +925,8 @@
                 "prompt": "دوام العمل",
                 "options": [
                   "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "يرد على الحالات العاجلة في اليوم نفسه.",
-                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
+                  "يعمل المكتب في العطلة فقط.",
+                  "يرد على الحالات العاجلة في اليوم نفسه."
                 ],
                 "why": "المكتب الجديد مأهول أولا في أيام العمل."
               }
@@ -937,8 +937,8 @@
             "prompt": "arabisches Team",
             "options": [
               "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
-              "Die Einweisung beginnt am zweiten Montag im Mai.",
-              "Schulungsdaten werden vor der Verwendung anonymisiert."
+              "Schulungsdaten werden vor der Verwendung anonymisiert.",
+              "Arabische Anfragen gehen an das allgemeine Team."
             ],
             "answer": 0,
             "why": "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
@@ -948,8 +948,8 @@
                 "prompt": "équipe arabe",
                 "options": [
                   "Les demandes en arabe vont à une équipe spécialisée.",
-                  "La formation commence le deuxième lundi de mai.",
-                  "Les données de formation sont anonymisées avant usage."
+                  "Les données de formation sont anonymisées avant usage.",
+                  "Les demandes en arabe vont à l’équipe générale."
                 ],
                 "why": "Les demandes en arabe vont à une équipe spécialisée."
               },
@@ -957,8 +957,8 @@
                 "prompt": "Arabic team",
                 "options": [
                   "Arabic enquiries go to a specialist team.",
-                  "Training starts on the second Monday in May.",
-                  "Training data is anonymised before use."
+                  "Training data is anonymised before use.",
+                  "Arabic enquiries go to the general team."
                 ],
                 "why": "Arabic enquiries go to a specialist team."
               },
@@ -966,8 +966,8 @@
                 "prompt": "فريق عربي",
                 "options": [
                   "تحول الطلبات العربية إلى فريق متخصص.",
-                  "يبدأ التدريب ثاني اثنين من مايو.",
-                  "تجهل بيانات التدريب قبل استخدامها."
+                  "تجهل بيانات التدريب قبل استخدامها.",
+                  "ترسل الطلبات العربية للفريق العام."
                 ],
                 "why": "تحول الطلبات العربية إلى فريق متخصص."
               }
@@ -977,9 +977,9 @@
             "id": "goethe-b2-m03-18",
             "prompt": "dringende Rückmeldung",
             "options": [
-              "Die neue Stelle ist zunächst an Werktagen besetzt.",
+              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
               "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
-              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert."
+              "Dringende Fälle werden erst nach drei Tagen beantwortet."
             ],
             "answer": 1,
             "why": "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
@@ -988,27 +988,27 @@
               "fr": {
                 "prompt": "réponse urgente",
                 "options": [
-                  "Le nouveau service est d’abord ouvert en semaine.",
+                  "Les enregistrements sont conservés quatre semaines au maximum.",
                   "Pour les urgences, une réponse est prévue le jour même.",
-                  "Les enregistrements sont conservés quatre semaines au maximum."
+                  "Les urgences reçoivent une réponse après trois jours."
                 ],
                 "why": "Pour les urgences, une réponse est prévue le jour même."
               },
               "en": {
                 "prompt": "urgent reply",
                 "options": [
-                  "The new desk is initially staffed on weekdays.",
+                  "Recordings are kept at most four weeks.",
                   "Urgent cases receive a response that day.",
-                  "Recordings are kept at most four weeks."
+                  "Urgent cases get a reply after three days."
                 ],
                 "why": "Urgent cases receive a response that day."
               },
               "ar": {
                 "prompt": "رد عاجل",
                 "options": [
-                  "المكتب الجديد مأهول أولا في أيام العمل.",
+                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى.",
                   "يرد على الحالات العاجلة في اليوم نفسه.",
-                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
+                  "يرد على الحالات العاجلة بعد ثلاثة أيام."
                 ],
                 "why": "يرد على الحالات العاجلة في اليوم نفسه."
               }
@@ -1019,8 +1019,8 @@
             "prompt": "Schulungsdaten",
             "options": [
               "Schulungsdaten werden vor der Verwendung anonymisiert.",
-              "Die Einweisung beginnt am zweiten Montag im Mai.",
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet."
+              "Schulungsdaten werden unverändert verwendet.",
+              "Die Einweisung beginnt am zweiten Montag im Mai."
             ],
             "answer": 0,
             "why": "Schulungsdaten werden vor der Verwendung anonymisiert.",
@@ -1030,8 +1030,8 @@
                 "prompt": "données de formation",
                 "options": [
                   "Les données de formation sont anonymisées avant usage.",
-                  "La formation commence le deuxième lundi de mai.",
-                  "Les demandes en arabe vont à une équipe spécialisée."
+                  "Les données de formation restent inchangées.",
+                  "La formation commence le deuxième lundi de mai."
                 ],
                 "why": "Les données de formation sont anonymisées avant usage."
               },
@@ -1039,8 +1039,8 @@
                 "prompt": "training data",
                 "options": [
                   "Training data is anonymised before use.",
-                  "Training starts on the second Monday in May.",
-                  "Arabic enquiries go to a specialist team."
+                  "Training data are used unchanged.",
+                  "Training starts on the second Monday in May."
                 ],
                 "why": "Training data is anonymised before use."
               },
@@ -1048,8 +1048,8 @@
                 "prompt": "بيانات التدريب",
                 "options": [
                   "تجهل بيانات التدريب قبل استخدامها.",
-                  "يبدأ التدريب ثاني اثنين من مايو.",
-                  "تحول الطلبات العربية إلى فريق متخصص."
+                  "تستخدم بيانات التدريب دون تعديل.",
+                  "يبدأ التدريب ثاني اثنين من مايو."
                 ],
                 "why": "تجهل بيانات التدريب قبل استخدامها."
               }
@@ -1059,9 +1059,9 @@
             "id": "goethe-b2-m03-20",
             "prompt": "Speicherfrist",
             "options": [
-              "Die neue Stelle ist zunächst an Werktagen besetzt.",
+              "Aufzeichnungen bleiben mindestens ein Jahr gespeichert.",
               "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag."
+              "Die neue Stelle ist zunächst an Werktagen besetzt."
             ],
             "answer": 1,
             "why": "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
@@ -1070,27 +1070,27 @@
               "fr": {
                 "prompt": "durée de conservation",
                 "options": [
-                  "Le nouveau service est d’abord ouvert en semaine.",
+                  "Les enregistrements restent un an au moins.",
                   "Les enregistrements sont conservés quatre semaines au maximum.",
-                  "Pour les urgences, une réponse est prévue le jour même."
+                  "Le nouveau service est d’abord ouvert en semaine."
                 ],
                 "why": "Les enregistrements sont conservés quatre semaines au maximum."
               },
               "en": {
                 "prompt": "retention period",
                 "options": [
-                  "The new desk is initially staffed on weekdays.",
+                  "Recordings are stored for at least a year.",
                   "Recordings are kept at most four weeks.",
-                  "Urgent cases receive a response that day."
+                  "The new desk is initially staffed on weekdays."
                 ],
                 "why": "Recordings are kept at most four weeks."
               },
               "ar": {
                 "prompt": "مدة الحفظ",
                 "options": [
-                  "المكتب الجديد مأهول أولا في أيام العمل.",
+                  "تحفظ التسجيلات سنة على الأقل.",
                   "تحفظ التسجيلات أربعة أسابيع كحد أقصى.",
-                  "يرد على الحالات العاجلة في اليوم نفسه."
+                  "المكتب الجديد مأهول أولا في أيام العمل."
                 ],
                 "why": "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
               }
@@ -1100,8 +1100,8 @@
             "id": "goethe-b2-m03-21",
             "prompt": "Schulungsbeginn",
             "options": [
+              "Die Einweisung startet am ersten Montag im Juni.",
               "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
-              "Schulungsdaten werden vor der Verwendung anonymisiert.",
               "Die Einweisung beginnt am zweiten Montag im Mai."
             ],
             "answer": 2,
@@ -1111,8 +1111,8 @@
               "fr": {
                 "prompt": "début formation",
                 "options": [
+                  "La formation commence le premier lundi de juin.",
                   "Les demandes en arabe vont à une équipe spécialisée.",
-                  "Les données de formation sont anonymisées avant usage.",
                   "La formation commence le deuxième lundi de mai."
                 ],
                 "why": "La formation commence le deuxième lundi de mai."
@@ -1120,8 +1120,8 @@
               "en": {
                 "prompt": "training start",
                 "options": [
+                  "Orientation starts on the first Monday in June.",
                   "Arabic enquiries go to a specialist team.",
-                  "Training data is anonymised before use.",
                   "Training starts on the second Monday in May."
                 ],
                 "why": "Training starts on the second Monday in May."
@@ -1129,8 +1129,8 @@
               "ar": {
                 "prompt": "بدء التدريب",
                 "options": [
+                  "تبدأ التهيئة أول اثنين من يونيو.",
                   "تحول الطلبات العربية إلى فريق متخصص.",
-                  "تجهل بيانات التدريب قبل استخدامها.",
                   "يبدأ التدريب ثاني اثنين من مايو."
                 ],
                 "why": "يبدأ التدريب ثاني اثنين من مايو."
@@ -1850,11 +1850,11 @@
     "parts": [
       {
         "title": "Teil 1 · Text 1",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m03-31",
-            "prompt": "Als Termin war Montag vorgesehen.",
+            "prompt": "Der Termin ist Montag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -1933,13 +1933,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Sprachschulung ist für Montag vorgesehen. Es gilt: nur für angemeldete Teams.",
@@ -1955,11 +1955,11 @@
       },
       {
         "title": "Teil 1 · Text 2",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m03-33",
-            "prompt": "Als Termin war 15 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 15 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2038,13 +2038,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Fallbesprechung ist für 14 Uhr vorgesehen. Es gilt: anonymisierte Unterlagen.",
@@ -2060,11 +2060,11 @@
       },
       {
         "title": "Teil 1 · Text 3",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m03-35",
-            "prompt": "Als Termin war Mittwoch vorgesehen.",
+            "prompt": "Der Termin ist Mittwoch.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2143,13 +2143,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Softwareeinführung ist für Mittwoch vorgesehen. Es gilt: im Raum zwei.",
@@ -2165,11 +2165,11 @@
       },
       {
         "title": "Teil 1 · Text 4",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m03-37",
-            "prompt": "Als Termin war 8 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 8 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2248,13 +2248,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Teamübergabe ist für 7 Uhr vorgesehen. Es gilt: schriftliche Bestätigung.",
@@ -2270,11 +2270,11 @@
       },
       {
         "title": "Teil 1 · Text 5",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m03-39",
-            "prompt": "Als Termin war Freitag vorgesehen.",
+            "prompt": "Der Termin ist Freitag.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2353,13 +2353,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Rückfragenrunde ist für Freitag vorgesehen. Es gilt: online per Anmeldung.",
@@ -2375,7 +2375,7 @@
       },
       {
         "title": "Teil 2 · Text 6",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m03-41",
@@ -2626,13 +2626,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Werktagsbesetzung\nB: Die neue Stelle ist zunächst an Werktagen besetzt.\nA: arabisches Team\nB: Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.\nA: dringende Rückmeldung\nB: Für dringende Fälle gilt eine Rückmeldung am selben Tag.\nA: Schulungsdaten\nB: Schulungsdaten werden vor der Verwendung anonymisiert.\nA: Speicherfrist\nB: Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.\nA: Schulungsbeginn\nB: Die Einweisung beginnt am zweiten Montag im Mai.",
@@ -2648,7 +2648,7 @@
       },
       {
         "title": "Teil 3 · Text 7",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m03-47",
@@ -2899,13 +2899,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Automatische Übersetzungen sparen Zeit, müssen aber geprüft werden.\nB: Einheitliche Antworten dürfen individuelle Probleme nicht verdecken.\nC: Für Nachtschichten ist eine gute Übergabe unverzichtbar.\nA: Kunden sollten ihre bevorzugte Sprache jederzeit ändern können.\nB: Schulungen mit echten Fällen wären ohne Anonymisierung riskant.\nC: Eine Hotline hilft wenig, wenn niemand Zuständigkeit übernimmt.",
@@ -2921,7 +2921,7 @@
       },
       {
         "title": "Teil 4 · Text 8",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m03-53",
@@ -3254,13 +3254,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst.\nDabei gingen Rückfragen zwischen den Abteilungen häufig verloren.\nDie Leitung richtete deshalb ein gemeinsames Ticketsystem ein.\nJede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.\nErst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.\nBei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.\nAutomatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.\nNach drei Monaten prüft das Team die Bearbeitungszeiten erneut.",

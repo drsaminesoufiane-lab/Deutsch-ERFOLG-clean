@@ -31,7 +31,7 @@ export function duration(provider:Provider,level:Level,skill:Skill) {
  return formats[provider][level].minutes[skills.indexOf(skill)]
 }
 export type Translation = {prompt?:string;options?:string[];why?:string;notes?:string}
-export type Question = {id:string;prompt:string;options:string[];answer?:number|string;accepted?:string[];why?:string;evidence?:string;response_type?:string;rubric?:string[];max_words?:number;translations?:Partial<Record<Language,Translation>>}
+export type Question = {id:string;prompt:string;options:string[];answer?:number|string;accepted?:string[];why?:string;evidence?:string;response_type?:string;rubric?:string[];max_words?:number;measurement?:{row:number;column:number;masks?:number[]};translations?:Partial<Record<Language,Translation>>}
 export type Part = {title:string;image?:string;instruction:string;texts?:{title:string;body:string}[];questions:Question[];translations?:Partial<Record<Language,{instruction?:string;texts?:string[];titles?:string[]}>>;audio_transcript?:string;audio_translations?:Partial<Record<Language,string>>;preview_audio?:string;audio_exam?:{listen_count?:number;preparation_seconds?:number;auto_play?:boolean}}
 export type Content = {title:string;minutes:number;skill:Skill;parts:Part[]}
 export type Position = {skill:Skill;part:number;question:number}

@@ -895,9 +895,9 @@
             "id": "goethe-b2-m04-16",
             "prompt": "Saisonbeginn",
             "options": [
-              "Der Verein organisiert monatlich einen Pflegetag.",
+              "Der Wasserverbrauch wird nicht einzeln abgerechnet.",
               "Die Gartensaison beginnt am 1. April.",
-              "Der Wasserverbrauch wird nicht einzeln abgerechnet."
+              "Die Gartensaison beginnt am 1. Mai."
             ],
             "answer": 1,
             "why": "Die Gartensaison beginnt am 1. April.",
@@ -906,27 +906,27 @@
               "fr": {
                 "prompt": "début saison",
                 "options": [
-                  "L’association organise une journée d’entretien par mois.",
+                  "L’eau n’est pas facturée individuellement.",
                   "La saison commence le 1er avril.",
-                  "L’eau n’est pas facturée individuellement."
+                  "La saison commence le 1er mai."
                 ],
                 "why": "La saison commence le 1er avril."
               },
               "en": {
                 "prompt": "season start",
                 "options": [
-                  "The association holds a monthly maintenance day.",
+                  "Water use is not billed individually.",
                   "The season starts on 1 April.",
-                  "Water use is not billed individually."
+                  "The season starts on 1 May."
                 ],
                 "why": "The season starts on 1 April."
               },
               "ar": {
                 "prompt": "بدء الموسم",
                 "options": [
-                  "تنظم الجمعية يوم صيانة شهريا.",
+                  "لا تحاسب كل قطعة منفردة على الماء.",
                   "يبدأ الموسم أول أبريل.",
-                  "لا تحاسب كل قطعة منفردة على الماء."
+                  "يبدأ الموسم في الأول من مايو."
                 ],
                 "why": "يبدأ الموسم أول أبريل."
               }
@@ -936,8 +936,8 @@
             "id": "goethe-b2-m04-17",
             "prompt": "Belegungsdauer",
             "options": [
-              "Anträge können auch persönlich gestellt werden.",
               "Werkzeuge werden gegen eine rückzahlbare Kaution verliehen.",
+              "Ein Beet darf höchstens ein Jahr belegt werden.",
               "Ein Beet darf höchstens zwei Jahre belegt werden."
             ],
             "answer": 2,
@@ -947,8 +947,8 @@
               "fr": {
                 "prompt": "durée occupation",
                 "options": [
-                  "Les demandes peuvent aussi être déposées en personne.",
                   "Les outils sont prêtés contre une caution remboursable.",
+                  "Une parcelle est attribuée un an au maximum.",
                   "Une parcelle peut être occupée deux ans au maximum."
                 ],
                 "why": "Une parcelle peut être occupée deux ans au maximum."
@@ -956,8 +956,8 @@
               "en": {
                 "prompt": "occupancy limit",
                 "options": [
-                  "Applications can also be made in person.",
                   "Tools are lent against a refundable deposit.",
+                  "A plot may be held for at most one year.",
                   "A plot may be occupied for at most two years."
                 ],
                 "why": "A plot may be occupied for at most two years."
@@ -965,8 +965,8 @@
               "ar": {
                 "prompt": "مدة الاستخدام",
                 "options": [
-                  "يمكن تقديم الطلبات حضوريا أيضا.",
                   "تعير الأدوات مقابل تأمين مسترد.",
+                  "تخصص القطعة لسنة واحدة كحد أقصى.",
                   "تستخدم القطعة لسنتين كحد أقصى."
                 ],
                 "why": "تستخدم القطعة لسنتين كحد أقصى."
@@ -978,8 +978,8 @@
             "prompt": "Wasserkosten",
             "options": [
               "Der Wasserverbrauch wird nicht einzeln abgerechnet.",
-              "Der Verein organisiert monatlich einen Pflegetag.",
-              "Die Gartensaison beginnt am 1. April."
+              "Der Wasserverbrauch wird einzeln abgerechnet.",
+              "Der Verein organisiert monatlich einen Pflegetag."
             ],
             "answer": 0,
             "why": "Der Wasserverbrauch wird nicht einzeln abgerechnet.",
@@ -989,8 +989,8 @@
                 "prompt": "coût eau",
                 "options": [
                   "L’eau n’est pas facturée individuellement.",
-                  "L’association organise une journée d’entretien par mois.",
-                  "La saison commence le 1er avril."
+                  "La consommation d’eau est facturée individuellement.",
+                  "L’association organise une journée d’entretien par mois."
                 ],
                 "why": "L’eau n’est pas facturée individuellement."
               },
@@ -998,8 +998,8 @@
                 "prompt": "water charges",
                 "options": [
                   "Water use is not billed individually.",
-                  "The association holds a monthly maintenance day.",
-                  "The season starts on 1 April."
+                  "Water use is billed individually.",
+                  "The association holds a monthly maintenance day."
                 ],
                 "why": "Water use is not billed individually."
               },
@@ -1007,8 +1007,8 @@
                 "prompt": "تكلفة الماء",
                 "options": [
                   "لا تحاسب كل قطعة منفردة على الماء.",
-                  "تنظم الجمعية يوم صيانة شهريا.",
-                  "يبدأ الموسم أول أبريل."
+                  "تحسب تكلفة الماء فرديا.",
+                  "تنظم الجمعية يوم صيانة شهريا."
                 ],
                 "why": "لا تحاسب كل قطعة منفردة على الماء."
               }
@@ -1018,9 +1018,9 @@
             "id": "goethe-b2-m04-19",
             "prompt": "Kaution",
             "options": [
-              "Anträge können auch persönlich gestellt werden.",
+              "Die Kaution für Werkzeuge wird nicht zurückgezahlt.",
               "Werkzeuge werden gegen eine rückzahlbare Kaution verliehen.",
-              "Ein Beet darf höchstens zwei Jahre belegt werden."
+              "Anträge können auch persönlich gestellt werden."
             ],
             "answer": 1,
             "why": "Werkzeuge werden gegen eine rückzahlbare Kaution verliehen.",
@@ -1029,27 +1029,27 @@
               "fr": {
                 "prompt": "caution",
                 "options": [
-                  "Les demandes peuvent aussi être déposées en personne.",
+                  "La caution des outils n’est pas rendue.",
                   "Les outils sont prêtés contre une caution remboursable.",
-                  "Une parcelle peut être occupée deux ans au maximum."
+                  "Les demandes peuvent aussi être déposées en personne."
                 ],
                 "why": "Les outils sont prêtés contre une caution remboursable."
               },
               "en": {
                 "prompt": "deposit",
                 "options": [
-                  "Applications can also be made in person.",
+                  "Tool deposits are not refunded.",
                   "Tools are lent against a refundable deposit.",
-                  "A plot may be occupied for at most two years."
+                  "Applications can also be made in person."
                 ],
                 "why": "Tools are lent against a refundable deposit."
               },
               "ar": {
                 "prompt": "تأمين",
                 "options": [
-                  "يمكن تقديم الطلبات حضوريا أيضا.",
+                  "لا يرد تأمين الأدوات.",
                   "تعير الأدوات مقابل تأمين مسترد.",
-                  "تستخدم القطعة لسنتين كحد أقصى."
+                  "يمكن تقديم الطلبات حضوريا أيضا."
                 ],
                 "why": "تعير الأدوات مقابل تأمين مسترد."
               }
@@ -1060,8 +1060,8 @@
             "prompt": "Pflegedienst",
             "options": [
               "Der Verein organisiert monatlich einen Pflegetag.",
-              "Der Wasserverbrauch wird nicht einzeln abgerechnet.",
-              "Die Gartensaison beginnt am 1. April."
+              "Die Gartensaison beginnt am 1. April.",
+              "Der Pflegetag findet nur einmal jährlich statt."
             ],
             "answer": 0,
             "why": "Der Verein organisiert monatlich einen Pflegetag.",
@@ -1071,8 +1071,8 @@
                 "prompt": "entretien",
                 "options": [
                   "L’association organise une journée d’entretien par mois.",
-                  "L’eau n’est pas facturée individuellement.",
-                  "La saison commence le 1er avril."
+                  "La saison commence le 1er avril.",
+                  "La journée d’entretien est annuelle."
                 ],
                 "why": "L’association organise une journée d’entretien par mois."
               },
@@ -1080,8 +1080,8 @@
                 "prompt": "maintenance",
                 "options": [
                   "The association holds a monthly maintenance day.",
-                  "Water use is not billed individually.",
-                  "The season starts on 1 April."
+                  "The season starts on 1 April.",
+                  "The maintenance day occurs once a year."
                 ],
                 "why": "The association holds a monthly maintenance day."
               },
@@ -1089,8 +1089,8 @@
                 "prompt": "صيانة",
                 "options": [
                   "تنظم الجمعية يوم صيانة شهريا.",
-                  "لا تحاسب كل قطعة منفردة على الماء.",
-                  "يبدأ الموسم أول أبريل."
+                  "يبدأ الموسم أول أبريل.",
+                  "يوم الصيانة سنوي فقط."
                 ],
                 "why": "تنظم الجمعية يوم صيانة شهريا."
               }
@@ -1100,9 +1100,9 @@
             "id": "goethe-b2-m04-21",
             "prompt": "Antragsweg",
             "options": [
-              "Werkzeuge werden gegen eine rückzahlbare Kaution verliehen.",
+              "Ein Beet darf höchstens zwei Jahre belegt werden.",
               "Anträge können auch persönlich gestellt werden.",
-              "Ein Beet darf höchstens zwei Jahre belegt werden."
+              "Anträge sind ausschließlich online möglich."
             ],
             "answer": 1,
             "why": "Anträge können auch persönlich gestellt werden.",
@@ -1111,27 +1111,27 @@
               "fr": {
                 "prompt": "dépôt demande",
                 "options": [
-                  "Les outils sont prêtés contre une caution remboursable.",
+                  "Une parcelle peut être occupée deux ans au maximum.",
                   "Les demandes peuvent aussi être déposées en personne.",
-                  "Une parcelle peut être occupée deux ans au maximum."
+                  "Les demandes se font uniquement en ligne."
                 ],
                 "why": "Les demandes peuvent aussi être déposées en personne."
               },
               "en": {
                 "prompt": "application route",
                 "options": [
-                  "Tools are lent against a refundable deposit.",
+                  "A plot may be occupied for at most two years.",
                   "Applications can also be made in person.",
-                  "A plot may be occupied for at most two years."
+                  "Applications are online only."
                 ],
                 "why": "Applications can also be made in person."
               },
               "ar": {
                 "prompt": "طريقة الطلب",
                 "options": [
-                  "تعير الأدوات مقابل تأمين مسترد.",
+                  "تستخدم القطعة لسنتين كحد أقصى.",
                   "يمكن تقديم الطلبات حضوريا أيضا.",
-                  "تستخدم القطعة لسنتين كحد أقصى."
+                  "تقدم الطلبات عبر الإنترنت فقط."
                 ],
                 "why": "يمكن تقديم الطلبات حضوريا أيضا."
               }
@@ -1850,11 +1850,11 @@
     "parts": [
       {
         "title": "Teil 1 · Text 1",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m04-31",
-            "prompt": "Als Termin war Samstag vorgesehen.",
+            "prompt": "Der Termin ist Samstag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -1933,13 +1933,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Saatguttausch ist für Samstag vorgesehen. Es gilt: nur beschriftete Beutel.",
@@ -1955,11 +1955,11 @@
       },
       {
         "title": "Teil 1 · Text 2",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m04-33",
-            "prompt": "Als Termin war 10 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 10 Uhr.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2038,13 +2038,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Werkzeugausgabe ist für 9 Uhr vorgesehen. Es gilt: Kaution erforderlich.",
@@ -2060,11 +2060,11 @@
       },
       {
         "title": "Teil 1 · Text 3",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m04-35",
-            "prompt": "Als Termin war Mittwoch vorgesehen.",
+            "prompt": "Der Termin ist Mittwoch.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2143,13 +2143,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Pflegetag ist für Mittwoch vorgesehen. Es gilt: Handschuhe mitbringen.",
@@ -2165,11 +2165,11 @@
       },
       {
         "title": "Teil 1 · Text 4",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m04-37",
-            "prompt": "Als Termin war 12 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 12 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2248,13 +2248,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Wasserprüfung ist für 11 Uhr vorgesehen. Es gilt: am Gartentor.",
@@ -2270,11 +2270,11 @@
       },
       {
         "title": "Teil 1 · Text 5",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m04-39",
-            "prompt": "Als Termin war Freitag vorgesehen.",
+            "prompt": "Der Termin ist Freitag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2353,13 +2353,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Parzellenvergabe ist für Freitag vorgesehen. Es gilt: persönlich möglich.",
@@ -2375,7 +2375,7 @@
       },
       {
         "title": "Teil 2 · Text 6",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m04-41",
@@ -2626,13 +2626,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Saisonbeginn\nB: Die Gartensaison beginnt am 1. April.\nA: Belegungsdauer\nB: Ein Beet darf höchstens zwei Jahre belegt werden.\nA: Wasserkosten\nB: Der Wasserverbrauch wird nicht einzeln abgerechnet.\nA: Kaution\nB: Werkzeuge werden gegen eine rückzahlbare Kaution verliehen.\nA: Pflegedienst\nB: Der Verein organisiert monatlich einen Pflegetag.\nA: Antragsweg\nB: Anträge können auch persönlich gestellt werden.",
@@ -2648,7 +2648,7 @@
       },
       {
         "title": "Teil 3 · Text 7",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m04-47",
@@ -2899,13 +2899,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Gemeinsame Beete erleichtern den Austausch zwischen Generationen.\nB: Wer viel reist, sollte eine zuverlässige Vertretung haben.\nC: Ich würde Regenwasser sammeln, bevor neue Leitungen gebaut werden.\nA: Ein Garten braucht klare Regeln für die Abendruhe.\nB: Seltene Sorten zu erhalten ist wichtiger als maximale Ernte.\nC: Eine kleine Kaution schützt Geräte, darf aber niemanden ausschließen.",
@@ -2921,7 +2921,7 @@
       },
       {
         "title": "Teil 4 · Text 8",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m04-53",
@@ -3254,13 +3254,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Die Stadt suchte zunächst freie Flächen in dicht bebauten Vierteln.\nEin ehemaliger Parkplatz erwies sich als geeignet.\nVor dem Anlegen der Beete musste jedoch der Boden untersucht werden.\nDie Messungen zeigten erhöhte Werte an einer Ecke.\nDort stellte das Team Hochbeete mit sauberer Erde auf.\nErst danach wurden die Parzellen vergeben.\nJede Gruppe übernahm zusätzlich einen Gemeinschaftsdienst.\nIm Herbst überprüft die Stadt die Nutzungsvereinbarungen.",

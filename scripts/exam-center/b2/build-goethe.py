@@ -78,7 +78,8 @@ for m,p in enumerate(packs,1):
     read.append(part('Teil 2 · Text ergänzen',tr('Welche Sätze passen in die Lücken? Zwei Sätze bleiben übrig.',
       'Quels passages complètent le texte ? Deux restent inutilisés.','Which sentences fill the gaps? Two remain unused.','أي الجمل تكمل الفراغات؟ تبقى جملتان.'),qs,
       [(p['topic'],body)]))
-    qs=[Q(lab,[p['findings'][idx],p['findings'][(idx+2)%6],p['findings'][(idx+4)%6]],0,p['findings'][idx])
+    wrong=runpy.run_path(str(HERE/'false_findings.py'))['FALSE'][m-1]
+    qs=[Q(lab,[p['findings'][idx],wrong[idx],p['findings'][(idx+2)%6]],0,p['findings'][idx])
          for idx,lab in enumerate(labels['findings'])]
     read.append(part('Teil 3 · Bericht',tr('Welche Aussage beantwortet die jeweilige Frage anhand des Berichts?',
       'Quelle proposition répond à la question selon le rapport ?','Which statement answers the question according to the report?','أي عبارة تجيب عن السؤال وفق التقرير؟'),qs,
@@ -102,8 +103,11 @@ for m,p in enumerate(packs,1):
     for j,entry in enumerate(aud):
         script,questions,section,listen,prep=entry
         qs=[Q(prompt,opts,correct,why) for prompt,opts,correct,why in questions]
-        listening.append(part(f'Teil {section} · Text {j+1}',tr('Hören Sie und wählen Sie die passende Antwort.',
-          'Écoutez et choisissez la réponse appropriée.','Listen and choose the appropriate answer.','استمع واختر الإجابة المناسبة.'),qs,
+        listening.append(part(f'Teil {section} · Text {j+1}',tr(
+          'Hören Sie den Text '+('zweimal' if listen==2 else 'einmal')+' und wählen Sie die passende Antwort.',
+          'Écoutez le texte '+('deux fois' if listen==2 else 'une fois')+' et choisissez la réponse appropriée.',
+          'Listen to the text '+('twice' if listen==2 else 'once')+' and choose the appropriate answer.',
+          'استمع إلى النص '+('مرتين' if listen==2 else 'مرة')+' واختر الإجابة المناسبة.'),qs,
           audio=script,listen=listen,prep=prep))
     assert sum(len(x['questions']) for x in read)==30
     assert sum(len(x['questions']) for x in listening)==30

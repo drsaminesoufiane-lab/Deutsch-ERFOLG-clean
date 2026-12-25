@@ -895,9 +895,9 @@
             "id": "goethe-b2-m07-16",
             "prompt": "Antragsfrist",
             "options": [
-              "Der Abschlussbericht umfasst höchstens fünf Seiten.",
+              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
               "Anträge müssen bis zum 15. Mai eingehen.",
-              "Die Jury tagt unter Ausschluss der Öffentlichkeit."
+              "Die Antragsfrist endet am 15. Juni."
             ],
             "answer": 1,
             "why": "Anträge müssen bis zum 15. Mai eingehen.",
@@ -906,27 +906,27 @@
               "fr": {
                 "prompt": "date limite",
                 "options": [
-                  "Le rapport final compte cinq pages au maximum.",
+                  "Le jury siège à huis clos.",
                   "Les demandes arrivent au plus tard le 15 mai.",
-                  "Le jury siège à huis clos."
+                  "La date limite est le 15 juin."
                 ],
                 "why": "Les demandes arrivent au plus tard le 15 mai."
               },
               "en": {
                 "prompt": "deadline",
                 "options": [
-                  "The final report is at most five pages.",
+                  "The panel meets in private.",
                   "Applications must arrive by 15 May.",
-                  "The panel meets in private."
+                  "Applications close on 15 June."
                 ],
                 "why": "Applications must arrive by 15 May."
               },
               "ar": {
                 "prompt": "مهلة",
                 "options": [
-                  "لا يتجاوز التقرير خمس صفحات.",
+                  "تجتمع اللجنة سرا.",
                   "تصل الطلبات حتى 15 مايو.",
-                  "تجتمع اللجنة سرا."
+                  "المهلة 15 يونيو."
                 ],
                 "why": "تصل الطلبات حتى 15 مايو."
               }
@@ -937,8 +937,8 @@
             "prompt": "Eigenanteil",
             "options": [
               "Ein Eigenanteil ist nicht vorgeschrieben.",
-              "Eine Verlängerung muss vor Projektende beantragt werden.",
-              "Ausgaben für Bewirtung werden nicht erstattet."
+              "Ausgaben für Bewirtung werden nicht erstattet.",
+              "Ein Eigenanteil ist zwingend vorgeschrieben."
             ],
             "answer": 0,
             "why": "Ein Eigenanteil ist nicht vorgeschrieben.",
@@ -948,8 +948,8 @@
                 "prompt": "apport personnel",
                 "options": [
                   "Aucun apport personnel n’est obligatoire.",
-                  "Une prolongation se demande avant la fin du projet.",
-                  "Les frais de réception ne sont pas remboursés."
+                  "Les frais de réception ne sont pas remboursés.",
+                  "Une contribution personnelle est obligatoire."
                 ],
                 "why": "Aucun apport personnel n’est obligatoire."
               },
@@ -957,8 +957,8 @@
                 "prompt": "own contribution",
                 "options": [
                   "A contribution of one’s own is not required.",
-                  "Extensions must be requested before project end.",
-                  "Hospitality costs are not reimbursed."
+                  "Hospitality costs are not reimbursed.",
+                  "A contribution is mandatory."
                 ],
                 "why": "A contribution of one’s own is not required."
               },
@@ -966,8 +966,8 @@
                 "prompt": "مساهمة ذاتية",
                 "options": [
                   "لا تشترط مساهمة ذاتية.",
-                  "يطلب التمديد قبل نهاية المشروع.",
-                  "لا تعوض نفقات الضيافة."
+                  "لا تعوض نفقات الضيافة.",
+                  "المساهمة الذاتية إلزامية."
                 ],
                 "why": "لا تشترط مساهمة ذاتية."
               }
@@ -977,9 +977,9 @@
             "id": "goethe-b2-m07-18",
             "prompt": "Jurytagung",
             "options": [
-              "Der Abschlussbericht umfasst höchstens fünf Seiten.",
+              "Die Jury tagt öffentlich.",
               "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-              "Anträge müssen bis zum 15. Mai eingehen."
+              "Der Abschlussbericht umfasst höchstens fünf Seiten."
             ],
             "answer": 1,
             "why": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
@@ -988,27 +988,27 @@
               "fr": {
                 "prompt": "réunion jury",
                 "options": [
-                  "Le rapport final compte cinq pages au maximum.",
+                  "Le jury siège en public.",
                   "Le jury siège à huis clos.",
-                  "Les demandes arrivent au plus tard le 15 mai."
+                  "Le rapport final compte cinq pages au maximum."
                 ],
                 "why": "Le jury siège à huis clos."
               },
               "en": {
                 "prompt": "panel meeting",
                 "options": [
-                  "The final report is at most five pages.",
+                  "The panel meets in public.",
                   "The panel meets in private.",
-                  "Applications must arrive by 15 May."
+                  "The final report is at most five pages."
                 ],
                 "why": "The panel meets in private."
               },
               "ar": {
                 "prompt": "اجتماع اللجنة",
                 "options": [
-                  "لا يتجاوز التقرير خمس صفحات.",
+                  "تجتمع اللجنة علنا.",
                   "تجتمع اللجنة سرا.",
-                  "تصل الطلبات حتى 15 مايو."
+                  "لا يتجاوز التقرير خمس صفحات."
                 ],
                 "why": "تجتمع اللجنة سرا."
               }
@@ -1018,9 +1018,9 @@
             "id": "goethe-b2-m07-19",
             "prompt": "Bewirtung",
             "options": [
-              "Eine Verlängerung muss vor Projektende beantragt werden.",
+              "Bewirtungskosten werden erstattet.",
               "Ausgaben für Bewirtung werden nicht erstattet.",
-              "Ein Eigenanteil ist nicht vorgeschrieben."
+              "Eine Verlängerung muss vor Projektende beantragt werden."
             ],
             "answer": 1,
             "why": "Ausgaben für Bewirtung werden nicht erstattet.",
@@ -1029,27 +1029,27 @@
               "fr": {
                 "prompt": "réception",
                 "options": [
-                  "Une prolongation se demande avant la fin du projet.",
+                  "Les frais d’accueil sont remboursés.",
                   "Les frais de réception ne sont pas remboursés.",
-                  "Aucun apport personnel n’est obligatoire."
+                  "Une prolongation se demande avant la fin du projet."
                 ],
                 "why": "Les frais de réception ne sont pas remboursés."
               },
               "en": {
                 "prompt": "hospitality",
                 "options": [
-                  "Extensions must be requested before project end.",
+                  "Hospitality costs are reimbursed.",
                   "Hospitality costs are not reimbursed.",
-                  "A contribution of one’s own is not required."
+                  "Extensions must be requested before project end."
                 ],
                 "why": "Hospitality costs are not reimbursed."
               },
               "ar": {
                 "prompt": "ضيافة",
                 "options": [
-                  "يطلب التمديد قبل نهاية المشروع.",
+                  "تعوض تكاليف الضيافة.",
                   "لا تعوض نفقات الضيافة.",
-                  "لا تشترط مساهمة ذاتية."
+                  "يطلب التمديد قبل نهاية المشروع."
                 ],
                 "why": "لا تعوض نفقات الضيافة."
               }
@@ -1060,8 +1060,8 @@
             "prompt": "Berichtslänge",
             "options": [
               "Der Abschlussbericht umfasst höchstens fünf Seiten.",
-              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-              "Anträge müssen bis zum 15. Mai eingehen."
+              "Anträge müssen bis zum 15. Mai eingehen.",
+              "Der Abschlussbericht darf zehn Seiten umfassen."
             ],
             "answer": 0,
             "why": "Der Abschlussbericht umfasst höchstens fünf Seiten.",
@@ -1071,8 +1071,8 @@
                 "prompt": "longueur rapport",
                 "options": [
                   "Le rapport final compte cinq pages au maximum.",
-                  "Le jury siège à huis clos.",
-                  "Les demandes arrivent au plus tard le 15 mai."
+                  "Les demandes arrivent au plus tard le 15 mai.",
+                  "Le rapport peut faire dix pages."
                 ],
                 "why": "Le rapport final compte cinq pages au maximum."
               },
@@ -1080,8 +1080,8 @@
                 "prompt": "report length",
                 "options": [
                   "The final report is at most five pages.",
-                  "The panel meets in private.",
-                  "Applications must arrive by 15 May."
+                  "Applications must arrive by 15 May.",
+                  "The final report may be ten pages."
                 ],
                 "why": "The final report is at most five pages."
               },
@@ -1089,8 +1089,8 @@
                 "prompt": "طول التقرير",
                 "options": [
                   "لا يتجاوز التقرير خمس صفحات.",
-                  "تجتمع اللجنة سرا.",
-                  "تصل الطلبات حتى 15 مايو."
+                  "تصل الطلبات حتى 15 مايو.",
+                  "يمكن أن يبلغ التقرير عشر صفحات."
                 ],
                 "why": "لا يتجاوز التقرير خمس صفحات."
               }
@@ -1100,9 +1100,9 @@
             "id": "goethe-b2-m07-21",
             "prompt": "Verlängerung",
             "options": [
-              "Ausgaben für Bewirtung werden nicht erstattet.",
+              "Ein Eigenanteil ist nicht vorgeschrieben.",
               "Eine Verlängerung muss vor Projektende beantragt werden.",
-              "Ein Eigenanteil ist nicht vorgeschrieben."
+              "Eine Verlängerung kann erst nach Projektende beantragt werden."
             ],
             "answer": 1,
             "why": "Eine Verlängerung muss vor Projektende beantragt werden.",
@@ -1111,27 +1111,27 @@
               "fr": {
                 "prompt": "prolongation",
                 "options": [
-                  "Les frais de réception ne sont pas remboursés.",
+                  "Aucun apport personnel n’est obligatoire.",
                   "Une prolongation se demande avant la fin du projet.",
-                  "Aucun apport personnel n’est obligatoire."
+                  "La prolongation se demande après la fin."
                 ],
                 "why": "Une prolongation se demande avant la fin du projet."
               },
               "en": {
                 "prompt": "extension",
                 "options": [
-                  "Hospitality costs are not reimbursed.",
+                  "A contribution of one’s own is not required.",
                   "Extensions must be requested before project end.",
-                  "A contribution of one’s own is not required."
+                  "Extensions can be requested only after the project ends."
                 ],
                 "why": "Extensions must be requested before project end."
               },
               "ar": {
                 "prompt": "تمديد",
                 "options": [
-                  "لا تعوض نفقات الضيافة.",
+                  "لا تشترط مساهمة ذاتية.",
                   "يطلب التمديد قبل نهاية المشروع.",
-                  "لا تشترط مساهمة ذاتية."
+                  "يطلب التمديد بعد نهاية المشروع فقط."
                 ],
                 "why": "يطلب التمديد قبل نهاية المشروع."
               }
@@ -1850,11 +1850,11 @@
     "parts": [
       {
         "title": "Teil 1 · Text 1",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m07-31",
-            "prompt": "Als Termin war 15. Mai vorgesehen.",
+            "prompt": "Der Termin ist 15. Mai.",
             "options": [
               "Falsch",
               "Richtig"
@@ -1933,13 +1933,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Förderberatung ist für 15. Mai vorgesehen. Es gilt: kein Eigenanteil nötig.",
@@ -1955,11 +1955,11 @@
       },
       {
         "title": "Teil 1 · Text 2",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m07-33",
-            "prompt": "Als Termin war Dienstag vorgesehen.",
+            "prompt": "Der Termin ist Dienstag.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2038,13 +2038,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Jurytermin ist für Montag vorgesehen. Es gilt: nicht öffentlich.",
@@ -2060,11 +2060,11 @@
       },
       {
         "title": "Teil 1 · Text 3",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m07-35",
-            "prompt": "Als Termin war 10 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 10 Uhr.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2143,13 +2143,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Kostenberatung ist für 10 Uhr vorgesehen. Es gilt: Bewirtung ausgeschlossen.",
@@ -2165,11 +2165,11 @@
       },
       {
         "title": "Teil 1 · Text 4",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m07-37",
-            "prompt": "Als Termin war Donnerstag vorgesehen.",
+            "prompt": "Der Termin ist Donnerstag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2248,13 +2248,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Berichtsabgabe ist für Freitag vorgesehen. Es gilt: höchstens fünf Seiten.",
@@ -2270,11 +2270,11 @@
       },
       {
         "title": "Teil 1 · Text 5",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m07-39",
-            "prompt": "Als Termin war 16 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 16 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2353,13 +2353,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Verlängerungsantrag ist für 16 Uhr vorgesehen. Es gilt: vor Projektende.",
@@ -2375,7 +2375,7 @@
       },
       {
         "title": "Teil 2 · Text 6",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m07-41",
@@ -2626,13 +2626,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Antragsfrist\nB: Anträge müssen bis zum 15. Mai eingehen.\nA: Eigenanteil\nB: Ein Eigenanteil ist nicht vorgeschrieben.\nA: Jurytagung\nB: Die Jury tagt unter Ausschluss der Öffentlichkeit.\nA: Bewirtung\nB: Ausgaben für Bewirtung werden nicht erstattet.\nA: Berichtslänge\nB: Der Abschlussbericht umfasst höchstens fünf Seiten.\nA: Verlängerung\nB: Eine Verlängerung muss vor Projektende beantragt werden.",
@@ -2648,7 +2648,7 @@
       },
       {
         "title": "Teil 3 · Text 7",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m07-47",
@@ -2899,13 +2899,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Kulturförderung sollte auch kleine Initiativen erreichen.\nB: Eine Jury braucht Regeln gegen Interessenkonflikte.\nC: Kostenlose Veranstaltungen erreichen nicht automatisch alle.\nA: Honorare sind wichtiger als aufwendige Werbung.\nB: Ich würde zuerst die Zugänglichkeit der Räume prüfen.\nC: Ein kurzer Bericht genügt bei kleinen Beträgen.",
@@ -2921,7 +2921,7 @@
       },
       {
         "title": "Teil 4 · Text 8",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m07-53",
@@ -3254,13 +3254,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus.\nDie Zahl der Anträge überstieg das verfügbare Budget.\nEine Jury legte deshalb veröffentlichte Auswahlkriterien fest.\nBesonders berücksichtigt wurden frei zugängliche Veranstaltungen.\nReine Vereinsfeiern erhielten keine Förderung.\nDie bewilligten Projekte erhalten zunächst die Hälfte der Summe.\nDer Rest wird nach Vorlage der Belege ausgezahlt.\nIm Dezember bewertet der Bezirk die erste Runde.",

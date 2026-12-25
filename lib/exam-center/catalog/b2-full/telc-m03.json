@@ -539,9 +539,9 @@
             "id": "telc-b2-m03-7",
             "prompt": "Versandtag",
             "options": [
-              "Die Kisten werden separat berechnet.",
+              "Der Versand erfolgt noch am selben Tag.",
               "Der Versand erfolgt am nächsten Tag.",
-              "Reklamationen gehen an den Vertrieb."
+              "Die Kisten werden separat berechnet."
             ],
             "answer": 1,
             "why": "Beleg: Der Versand erfolgt am nächsten Tag.",
@@ -550,27 +550,27 @@
               "fr": {
                 "prompt": "jour expédition",
                 "options": [
-                  "Les caisses sont facturées séparément.",
+                  "L’envoi a lieu le jour même.",
                   "L’envoi se fait le lendemain.",
-                  "Les réclamations vont au service commercial."
+                  "Les caisses sont facturées séparément."
                 ],
                 "why": "Passage justificatif : L’envoi se fait le lendemain."
               },
               "en": {
                 "prompt": "shipping day",
                 "options": [
-                  "Crates are charged separately.",
+                  "Shipping takes place the same day.",
                   "Shipping takes place the next day.",
-                  "Complaints go to sales."
+                  "Crates are charged separately."
                 ],
                 "why": "Evidence: Shipping takes place the next day."
               },
               "ar": {
                 "prompt": "يوم الشحن",
                 "options": [
-                  "تحاسب الصناديق منفصلة.",
+                  "يشحن في اليوم نفسه.",
                   "يتم الشحن في اليوم التالي.",
-                  "ترسل الشكاوى للمبيعات."
+                  "تحاسب الصناديق منفصلة."
                 ],
                 "why": "الدليل: يتم الشحن في اليوم التالي."
               }
@@ -622,8 +622,8 @@
             "prompt": "Kistenpreis",
             "options": [
               "Die Kisten werden separat berechnet.",
-              "Reklamationen gehen an den Vertrieb.",
-              "Der Versand erfolgt am nächsten Tag."
+              "Die Kisten sind im Warenpreis enthalten.",
+              "Reklamationen gehen an den Vertrieb."
             ],
             "answer": 0,
             "why": "Beleg: Die Kisten werden separat berechnet.",
@@ -633,8 +633,8 @@
                 "prompt": "prix caisses",
                 "options": [
                   "Les caisses sont facturées séparément.",
-                  "Les réclamations vont au service commercial.",
-                  "L’envoi se fait le lendemain."
+                  "Les caisses sont comprises dans le prix.",
+                  "Les réclamations vont au service commercial."
                 ],
                 "why": "Passage justificatif : Les caisses sont facturées séparément."
               },
@@ -642,8 +642,8 @@
                 "prompt": "crate price",
                 "options": [
                   "Crates are charged separately.",
-                  "Complaints go to sales.",
-                  "Shipping takes place the next day."
+                  "Crates are included in the price.",
+                  "Complaints go to sales."
                 ],
                 "why": "Evidence: Crates are charged separately."
               },
@@ -651,8 +651,8 @@
                 "prompt": "سعر الصناديق",
                 "options": [
                   "تحاسب الصناديق منفصلة.",
-                  "ترسل الشكاوى للمبيعات.",
-                  "يتم الشحن في اليوم التالي."
+                  "الصناديق مشمولة بالسعر.",
+                  "ترسل الشكاوى للمبيعات."
                 ],
                 "why": "الدليل: تحاسب الصناديق منفصلة."
               }

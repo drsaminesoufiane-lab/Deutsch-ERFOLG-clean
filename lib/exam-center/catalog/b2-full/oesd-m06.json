@@ -53,9 +53,9 @@
             "id": "oesd-b2-m06-2",
             "prompt": "Fahrerzahl",
             "options": [
-              "Die Temperatur wird bei Übergabe notiert.",
+              "Ein Fahrer übernimmt allein die Strecke.",
               "Zwei Fahrer teilen sich die Strecke.",
-              "Bei Schnee wird ein Ersatzfahrzeug eingesetzt."
+              "Die Temperatur wird bei Übergabe notiert."
             ],
             "answer": 1,
             "why": "Beleg: Zwei Fahrer teilen sich die Strecke.",
@@ -64,27 +64,27 @@
               "fr": {
                 "prompt": "nombre de chauffeurs",
                 "options": [
-                  "La température est notée à la remise.",
+                  "Un seul chauffeur fait le trajet.",
                   "Deux chauffeurs se partagent le trajet.",
-                  "En cas de neige un véhicule de secours est utilisé."
+                  "La température est notée à la remise."
                 ],
                 "why": "Passage justificatif : Deux chauffeurs se partagent le trajet."
               },
               "en": {
                 "prompt": "driver count",
                 "options": [
-                  "Temperature is noted at handover.",
+                  "One driver covers the route alone.",
                   "Two drivers share the route.",
-                  "A backup vehicle is used in snow."
+                  "Temperature is noted at handover."
                 ],
                 "why": "Evidence: Two drivers share the route."
               },
               "ar": {
                 "prompt": "عدد السائقين",
                 "options": [
-                  "تسجل الحرارة عند التسليم.",
+                  "يقوم سائق واحد بالمسار كله.",
                   "يتقاسم سائقان المسار.",
-                  "تستخدم سيارة بديلة عند الثلج."
+                  "تسجل الحرارة عند التسليم."
                 ],
                 "why": "الدليل: يتقاسم سائقان المسار."
               }
@@ -136,8 +136,8 @@
             "prompt": "Temperaturprotokoll",
             "options": [
               "Die Temperatur wird bei Übergabe notiert.",
-              "Zwei Fahrer teilen sich die Strecke.",
-              "Bei Schnee wird ein Ersatzfahrzeug eingesetzt."
+              "Bei Schnee wird ein Ersatzfahrzeug eingesetzt.",
+              "Die Temperatur wird nur beim Start notiert."
             ],
             "answer": 0,
             "why": "Beleg: Die Temperatur wird bei Übergabe notiert.",
@@ -147,8 +147,8 @@
                 "prompt": "relevé température",
                 "options": [
                   "La température est notée à la remise.",
-                  "Deux chauffeurs se partagent le trajet.",
-                  "En cas de neige un véhicule de secours est utilisé."
+                  "En cas de neige un véhicule de secours est utilisé.",
+                  "La température est notée seulement au départ."
                 ],
                 "why": "Passage justificatif : La température est notée à la remise."
               },
@@ -156,8 +156,8 @@
                 "prompt": "temperature log",
                 "options": [
                   "Temperature is noted at handover.",
-                  "Two drivers share the route.",
-                  "A backup vehicle is used in snow."
+                  "A backup vehicle is used in snow.",
+                  "Temperature is noted only at departure."
                 ],
                 "why": "Evidence: Temperature is noted at handover."
               },
@@ -165,8 +165,8 @@
                 "prompt": "سجل الحرارة",
                 "options": [
                   "تسجل الحرارة عند التسليم.",
-                  "يتقاسم سائقان المسار.",
-                  "تستخدم سيارة بديلة عند الثلج."
+                  "تستخدم سيارة بديلة عند الثلج.",
+                  "تسجل الحرارة عند الانطلاق فقط."
                 ],
                 "why": "الدليل: تسجل الحرارة عند التسليم."
               }
@@ -1928,492 +1928,1502 @@
         "questions": [
           {
             "id": "oesd-b2-m06-51",
-            "prompt": "Welche Angabe gilt für Angebot A bei Beginn?",
+            "prompt": "Angebot A · Beginn",
             "options": [
               "21 Uhr",
               "20 Uhr",
               "22 Uhr"
             ],
             "answer": 1,
-            "why": "Beleg: A: Was gilt bei Beginn? B: A: 20 Uhr, B: 21 Uhr, C: 22 Uhr.",
-            "evidence": "A: Was gilt bei Beginn? B: A: 20 Uhr, B: 21 Uhr, C: 22 Uhr.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 20 Uhr, für B 21 Uhr und für C 22 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 20 Uhr, für B 21 Uhr und für C 22 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : début ?",
+                "prompt": "Offre A · début",
                 "options": [
-                  "21 Uhr",
-                  "20 Uhr",
-                  "22 Uhr"
+                  "21 h",
+                  "20 h",
+                  "22 h"
                 ],
-                "why": "Passage justificatif : A : Pour début ? B : A : 20 Uhr, B : 21 Uhr, C : 22 Uhr."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 20 h, B : 21 h, C : 22 h."
               },
               "en": {
-                "prompt": "What is start for offer A?",
+                "prompt": "Offer A · start",
                 "options": [
-                  "21 Uhr",
-                  "20 Uhr",
-                  "22 Uhr"
+                  "21 o’clock",
+                  "20 o’clock",
+                  "22 o’clock"
                 ],
-                "why": "Evidence: A: What about start? B: A: 20 Uhr, B: 21 Uhr, C: 22 Uhr."
+                "why": "Evidence: A: What about start? B: A: 20 o’clock, B: 21 o’clock, C: 22 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة البداية للعرض A؟",
+                "prompt": "العرض A · البداية",
                 "options": [
-                  "21 Uhr",
-                  "20 Uhr",
-                  "22 Uhr"
+                  "الساعة 21",
+                  "الساعة 20",
+                  "الساعة 22"
                 ],
-                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 20 Uhr، ب 21 Uhr، ج 22 Uhr."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 20، ب الساعة 21، ج الساعة 22."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m06-52",
-            "prompt": "Welche Angabe gilt für Angebot B bei Preis?",
+            "prompt": "Angebot B · Beginn",
             "options": [
-              "24 Euro",
-              "18 Euro",
-              "12 Euro"
+              "21 Uhr",
+              "20 Uhr",
+              "22 Uhr"
             ],
             "answer": 0,
-            "why": "Beleg: A: Was gilt bei Preis? B: A: 18 Euro, B: 24 Euro, C: 12 Euro.",
-            "evidence": "A: Was gilt bei Preis? B: A: 18 Euro, B: 24 Euro, C: 12 Euro.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 20 Uhr, für B 21 Uhr und für C 22 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 20 Uhr, für B 21 Uhr und für C 22 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : prix ?",
+                "prompt": "Offre B · début",
                 "options": [
-                  "24 Euro",
-                  "18 Euro",
-                  "12 Euro"
+                  "21 h",
+                  "20 h",
+                  "22 h"
                 ],
-                "why": "Passage justificatif : A : Pour prix ? B : A : 18 Euro, B : 24 Euro, C : 12 Euro."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 20 h, B : 21 h, C : 22 h."
               },
               "en": {
-                "prompt": "What is price for offer B?",
+                "prompt": "Offer B · start",
                 "options": [
-                  "24 Euro",
-                  "18 Euro",
-                  "12 Euro"
+                  "21 o’clock",
+                  "20 o’clock",
+                  "22 o’clock"
                 ],
-                "why": "Evidence: A: What about price? B: A: 18 Euro, B: 24 Euro, C: 12 Euro."
+                "why": "Evidence: A: What about start? B: A: 20 o’clock, B: 21 o’clock, C: 22 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة السعر للعرض B؟",
+                "prompt": "العرض B · البداية",
                 "options": [
-                  "24 Euro",
-                  "18 Euro",
-                  "12 Euro"
+                  "الساعة 21",
+                  "الساعة 20",
+                  "الساعة 22"
                 ],
-                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 18 Euro، ب 24 Euro، ج 12 Euro."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 20، ب الساعة 21، ج الساعة 22."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 1
             }
           },
           {
             "id": "oesd-b2-m06-53",
-            "prompt": "Welche Angabe gilt für Angebot C bei Umfang?",
+            "prompt": "Angebot C · Beginn",
+            "options": [
+              "21 Uhr",
+              "22 Uhr",
+              "20 Uhr"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 20 Uhr, für B 21 Uhr und für C 22 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 20 Uhr, für B 21 Uhr und für C 22 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · début",
+                "options": [
+                  "21 h",
+                  "22 h",
+                  "20 h"
+                ],
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 20 h, B : 21 h, C : 22 h."
+              },
+              "en": {
+                "prompt": "Offer C · start",
+                "options": [
+                  "21 o’clock",
+                  "22 o’clock",
+                  "20 o’clock"
+                ],
+                "why": "Evidence: A: What about start? B: A: 20 o’clock, B: 21 o’clock, C: 22 o’clock."
+              },
+              "ar": {
+                "prompt": "العرض C · البداية",
+                "options": [
+                  "الساعة 21",
+                  "الساعة 22",
+                  "الساعة 20"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 20، ب الساعة 21، ج الساعة 22."
+              }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m06-54",
+            "prompt": "Angebot A · Preis",
+            "options": [
+              "18 Euro",
+              "24 Euro",
+              "12 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 18 Euro, für B 24 Euro und für C 12 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 18 Euro, für B 24 Euro und für C 12 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · prix",
+                "options": [
+                  "18 euros",
+                  "24 euros",
+                  "12 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 18 euros, B : 24 euros, C : 12 euros."
+              },
+              "en": {
+                "prompt": "Offer A · price",
+                "options": [
+                  "18 euros",
+                  "24 euros",
+                  "12 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 18 euros, B: 24 euros, C: 12 euros."
+              },
+              "ar": {
+                "prompt": "العرض A · السعر",
+                "options": [
+                  "18 يورو",
+                  "24 يورو",
+                  "12 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 18 يورو، ب 24 يورو، ج 12 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m06-55",
+            "prompt": "Angebot B · Preis",
+            "options": [
+              "12 Euro",
+              "18 Euro",
+              "24 Euro"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 18 Euro, für B 24 Euro und für C 12 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 18 Euro, für B 24 Euro und für C 12 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · prix",
+                "options": [
+                  "12 euros",
+                  "18 euros",
+                  "24 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 18 euros, B : 24 euros, C : 12 euros."
+              },
+              "en": {
+                "prompt": "Offer B · price",
+                "options": [
+                  "12 euros",
+                  "18 euros",
+                  "24 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 18 euros, B: 24 euros, C: 12 euros."
+              },
+              "ar": {
+                "prompt": "العرض B · السعر",
+                "options": [
+                  "12 يورو",
+                  "18 يورو",
+                  "24 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 18 يورو، ب 24 يورو، ج 12 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m06-56",
+            "prompt": "Angebot C · Preis",
+            "options": [
+              "12 Euro",
+              "24 Euro",
+              "18 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 18 Euro, für B 24 Euro und für C 12 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 18 Euro, für B 24 Euro und für C 12 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · prix",
+                "options": [
+                  "12 euros",
+                  "24 euros",
+                  "18 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 18 euros, B : 24 euros, C : 12 euros."
+              },
+              "en": {
+                "prompt": "Offer C · price",
+                "options": [
+                  "12 euros",
+                  "24 euros",
+                  "18 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 18 euros, B: 24 euros, C: 12 euros."
+              },
+              "ar": {
+                "prompt": "العرض C · السعر",
+                "options": [
+                  "12 يورو",
+                  "24 يورو",
+                  "18 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 18 يورو، ب 24 يورو، ج 12 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m06-57",
+            "prompt": "Angebot A · Umfang",
+            "options": [
+              "7 Stopps",
+              "3 Stopps",
+              "5 Stopps"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 7 Stopps, für B 3 Stopps und für C 5 Stopps.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 7 Stopps, für B 3 Stopps und für C 5 Stopps.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · quantité",
+                "options": [
+                  "7 arrêts",
+                  "3 arrêts",
+                  "5 arrêts"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 7 arrêts, B : 3 arrêts, C : 5 arrêts."
+              },
+              "en": {
+                "prompt": "Offer A · quantity",
+                "options": [
+                  "7 stops",
+                  "3 stops",
+                  "5 stops"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 7 stops, B: 3 stops, C: 5 stops."
+              },
+              "ar": {
+                "prompt": "العرض A · الكمية",
+                "options": [
+                  "7 محطات",
+                  "3 محطات",
+                  "5 محطات"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 7 محطات، ب 3 محطات، ج 5 محطات."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m06-58",
+            "prompt": "Angebot B · Umfang",
+            "options": [
+              "7 Stopps",
+              "5 Stopps",
+              "3 Stopps"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 7 Stopps, für B 3 Stopps und für C 5 Stopps.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 7 Stopps, für B 3 Stopps und für C 5 Stopps.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · quantité",
+                "options": [
+                  "7 arrêts",
+                  "5 arrêts",
+                  "3 arrêts"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 7 arrêts, B : 3 arrêts, C : 5 arrêts."
+              },
+              "en": {
+                "prompt": "Offer B · quantity",
+                "options": [
+                  "7 stops",
+                  "5 stops",
+                  "3 stops"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 7 stops, B: 3 stops, C: 5 stops."
+              },
+              "ar": {
+                "prompt": "العرض B · الكمية",
+                "options": [
+                  "7 محطات",
+                  "5 محطات",
+                  "3 محطات"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 7 محطات، ب 3 محطات، ج 5 محطات."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m06-59",
+            "prompt": "Angebot C · Umfang",
             "options": [
               "3 Stopps",
               "5 Stopps",
               "7 Stopps"
             ],
             "answer": 1,
-            "why": "Beleg: A: Was gilt bei Umfang? B: A: 7 Stopps, B: 3 Stopps, C: 5 Stopps.",
-            "evidence": "A: Was gilt bei Umfang? B: A: 7 Stopps, B: 3 Stopps, C: 5 Stopps.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 7 Stopps, für B 3 Stopps und für C 5 Stopps.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 7 Stopps, für B 3 Stopps und für C 5 Stopps.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : quantité ?",
+                "prompt": "Offre C · quantité",
                 "options": [
-                  "3 Stopps",
-                  "5 Stopps",
-                  "7 Stopps"
+                  "3 arrêts",
+                  "5 arrêts",
+                  "7 arrêts"
                 ],
-                "why": "Passage justificatif : A : Pour quantité ? B : A : 7 Stopps, B : 3 Stopps, C : 5 Stopps."
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 7 arrêts, B : 3 arrêts, C : 5 arrêts."
               },
               "en": {
-                "prompt": "What is quantity for offer C?",
+                "prompt": "Offer C · quantity",
                 "options": [
-                  "3 Stopps",
-                  "5 Stopps",
-                  "7 Stopps"
+                  "3 stops",
+                  "5 stops",
+                  "7 stops"
                 ],
-                "why": "Evidence: A: What about quantity? B: A: 7 Stopps, B: 3 Stopps, C: 5 Stopps."
+                "why": "Evidence: A: What about quantity? B: A: 7 stops, B: 3 stops, C: 5 stops."
               },
               "ar": {
-                "prompt": "ما قيمة الكمية للعرض C؟",
+                "prompt": "العرض C · الكمية",
                 "options": [
-                  "3 Stopps",
-                  "5 Stopps",
-                  "7 Stopps"
+                  "3 محطات",
+                  "5 محطات",
+                  "7 محطات"
                 ],
-                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 7 Stopps، ب 3 Stopps، ج 5 Stopps."
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 7 محطات، ب 3 محطات، ج 5 محطات."
               }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 2
             }
           },
           {
-            "id": "oesd-b2-m06-54",
-            "prompt": "Welche Angabe gilt für Angebot A bei Dauer?",
+            "id": "oesd-b2-m06-60",
+            "prompt": "Angebot A · Dauer",
             "options": [
               "30 Minuten",
               "45 Minuten",
               "60 Minuten"
             ],
             "answer": 0,
-            "why": "Beleg: A: Was gilt bei Dauer? B: A: 30 Minuten, B: 45 Minuten, C: 60 Minuten.",
-            "evidence": "A: Was gilt bei Dauer? B: A: 30 Minuten, B: 45 Minuten, C: 60 Minuten.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 30 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 30 Minuten, für B 45 Minuten und für C 60 Minuten.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : durée ?",
+                "prompt": "Offre A · durée",
                 "options": [
-                  "30 Minuten",
-                  "45 Minuten",
-                  "60 Minuten"
+                  "30 minutes",
+                  "45 minutes",
+                  "60 minutes"
                 ],
-                "why": "Passage justificatif : A : Pour durée ? B : A : 30 Minuten, B : 45 Minuten, C : 60 Minuten."
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 30 minutes, B : 45 minutes, C : 60 minutes."
               },
               "en": {
-                "prompt": "What is duration for offer A?",
+                "prompt": "Offer A · duration",
                 "options": [
-                  "30 Minuten",
-                  "45 Minuten",
-                  "60 Minuten"
+                  "30 minutes",
+                  "45 minutes",
+                  "60 minutes"
                 ],
-                "why": "Evidence: A: What about duration? B: A: 30 Minuten, B: 45 Minuten, C: 60 Minuten."
+                "why": "Evidence: A: What about duration? B: A: 30 minutes, B: 45 minutes, C: 60 minutes."
               },
               "ar": {
-                "prompt": "ما قيمة المدة للعرض A؟",
+                "prompt": "العرض A · المدة",
                 "options": [
-                  "30 Minuten",
-                  "45 Minuten",
-                  "60 Minuten"
+                  "30 دقيقة",
+                  "45 دقيقة",
+                  "60 دقيقة"
                 ],
-                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 30 Minuten، ب 45 Minuten، ج 60 Minuten."
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 30 دقيقة، ب 45 دقيقة، ج 60 دقيقة."
               }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 0
             }
           },
           {
-            "id": "oesd-b2-m06-55",
-            "prompt": "Welche Angabe gilt für Angebot B bei Zusatzangabe?",
+            "id": "oesd-b2-m06-61",
+            "prompt": "Angebot B · Dauer",
             "options": [
-              "2 Fahrer",
+              "60 Minuten",
+              "45 Minuten",
+              "30 Minuten"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 30 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 30 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · durée",
+                "options": [
+                  "60 minutes",
+                  "45 minutes",
+                  "30 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 30 minutes, B : 45 minutes, C : 60 minutes."
+              },
+              "en": {
+                "prompt": "Offer B · duration",
+                "options": [
+                  "60 minutes",
+                  "45 minutes",
+                  "30 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 30 minutes, B: 45 minutes, C: 60 minutes."
+              },
+              "ar": {
+                "prompt": "العرض B · المدة",
+                "options": [
+                  "60 دقيقة",
+                  "45 دقيقة",
+                  "30 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 30 دقيقة، ب 45 دقيقة، ج 60 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m06-62",
+            "prompt": "Angebot C · Dauer",
+            "options": [
+              "45 Minuten",
+              "30 Minuten",
+              "60 Minuten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 30 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 30 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · durée",
+                "options": [
+                  "45 minutes",
+                  "30 minutes",
+                  "60 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 30 minutes, B : 45 minutes, C : 60 minutes."
+              },
+              "en": {
+                "prompt": "Offer C · duration",
+                "options": [
+                  "45 minutes",
+                  "30 minutes",
+                  "60 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 30 minutes, B: 45 minutes, C: 60 minutes."
+              },
+              "ar": {
+                "prompt": "العرض C · المدة",
+                "options": [
+                  "45 دقيقة",
+                  "30 دقيقة",
+                  "60 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 30 دقيقة، ب 45 دقيقة، ج 60 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m06-63",
+            "prompt": "Angebot A · Zusatzangabe",
+            "options": [
+              "4 Fahrer",
               "3 Fahrer",
+              "2 Fahrer"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Fahrer, für B 4 Fahrer und für C 2 Fahrer.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Fahrer, für B 4 Fahrer und für C 2 Fahrer.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · précision",
+                "options": [
+                  "4 conducteurs",
+                  "3 conducteurs",
+                  "2 conducteurs"
+                ],
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 3 conducteurs, B : 4 conducteurs, C : 2 conducteurs."
+              },
+              "en": {
+                "prompt": "Offer A · additional detail",
+                "options": [
+                  "4 drivers",
+                  "3 drivers",
+                  "2 drivers"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 3 drivers, B: 4 drivers, C: 2 drivers."
+              },
+              "ar": {
+                "prompt": "العرض A · تفصيل إضافي",
+                "options": [
+                  "4 سائقون",
+                  "3 سائقون",
+                  "2 سائقون"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 3 سائقون، ب 4 سائقون، ج 2 سائقون."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m06-64",
+            "prompt": "Angebot B · Zusatzangabe",
+            "options": [
+              "3 Fahrer",
+              "2 Fahrer",
               "4 Fahrer"
             ],
             "answer": 2,
-            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 3 Fahrer, B: 4 Fahrer, C: 2 Fahrer.",
-            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 3 Fahrer, B: 4 Fahrer, C: 2 Fahrer.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Fahrer, für B 4 Fahrer und für C 2 Fahrer.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Fahrer, für B 4 Fahrer und für C 2 Fahrer.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : précision ?",
+                "prompt": "Offre B · précision",
                 "options": [
-                  "2 Fahrer",
-                  "3 Fahrer",
-                  "4 Fahrer"
+                  "3 conducteurs",
+                  "2 conducteurs",
+                  "4 conducteurs"
                 ],
-                "why": "Passage justificatif : A : Pour précision ? B : A : 3 Fahrer, B : 4 Fahrer, C : 2 Fahrer."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 3 conducteurs, B : 4 conducteurs, C : 2 conducteurs."
               },
               "en": {
-                "prompt": "What is additional detail for offer B?",
+                "prompt": "Offer B · additional detail",
                 "options": [
-                  "2 Fahrer",
-                  "3 Fahrer",
-                  "4 Fahrer"
+                  "3 drivers",
+                  "2 drivers",
+                  "4 drivers"
                 ],
-                "why": "Evidence: A: What about additional detail? B: A: 3 Fahrer, B: 4 Fahrer, C: 2 Fahrer."
+                "why": "Evidence: A: What about additional detail? B: A: 3 drivers, B: 4 drivers, C: 2 drivers."
               },
               "ar": {
-                "prompt": "ما قيمة تفصيل إضافي للعرض B؟",
+                "prompt": "العرض B · تفصيل إضافي",
                 "options": [
-                  "2 Fahrer",
-                  "3 Fahrer",
-                  "4 Fahrer"
+                  "3 سائقون",
+                  "2 سائقون",
+                  "4 سائقون"
                 ],
-                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 3 Fahrer، ب 4 Fahrer، ج 2 Fahrer."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 3 سائقون، ب 4 سائقون، ج 2 سائقون."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 1
             }
           },
           {
-            "id": "oesd-b2-m06-56",
-            "prompt": "Welche Angebote enthalten Kühlboxen?",
+            "id": "oesd-b2-m06-65",
+            "prompt": "Angebot C · Zusatzangabe",
             "options": [
-              "A",
-              "AC",
-              "ABC",
-              "C",
-              "AB",
-              "BC",
-              "B"
-            ],
-            "answer": 4,
-            "why": "Beleg: A: Und Kühlboxen? B: Das bieten A, B an.",
-            "evidence": "A: Und Kühlboxen? B: Das bieten A, B an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent caisses froides ?",
-                "options": [
-                  "A",
-                  "AC",
-                  "ABC",
-                  "C",
-                  "AB",
-                  "BC",
-                  "B"
-                ],
-                "why": "Passage justificatif : A : Et caisses froides ? B : Offres A, B."
-              },
-              "en": {
-                "prompt": "Which offers include cool boxes?",
-                "options": [
-                  "A",
-                  "AC",
-                  "ABC",
-                  "C",
-                  "AB",
-                  "BC",
-                  "B"
-                ],
-                "why": "Evidence: A: And cool boxes? B: Offers A, B."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل صناديق تبريد؟",
-                "options": [
-                  "A",
-                  "AC",
-                  "ABC",
-                  "C",
-                  "AB",
-                  "BC",
-                  "B"
-                ],
-                "why": "الدليل: أ: وماذا عن صناديق تبريد؟ ب: العروض A, B."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m06-57",
-            "prompt": "Welche Angebote enthalten Ersatzwagen?",
-            "options": [
-              "C",
-              "AC",
-              "BC",
-              "AB",
-              "B",
-              "A",
-              "ABC"
-            ],
-            "answer": 0,
-            "why": "Beleg: A: Und Ersatzwagen? B: Das bieten C an.",
-            "evidence": "A: Und Ersatzwagen? B: Das bieten C an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent véhicule de secours ?",
-                "options": [
-                  "C",
-                  "AC",
-                  "BC",
-                  "AB",
-                  "B",
-                  "A",
-                  "ABC"
-                ],
-                "why": "Passage justificatif : A : Et véhicule de secours ? B : Offres C."
-              },
-              "en": {
-                "prompt": "Which offers include backup van?",
-                "options": [
-                  "C",
-                  "AC",
-                  "BC",
-                  "AB",
-                  "B",
-                  "A",
-                  "ABC"
-                ],
-                "why": "Evidence: A: And backup van? B: Offers C."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل سيارة بديلة؟",
-                "options": [
-                  "C",
-                  "AC",
-                  "BC",
-                  "AB",
-                  "B",
-                  "A",
-                  "ABC"
-                ],
-                "why": "الدليل: أ: وماذا عن سيارة بديلة؟ ب: العروض C."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m06-58",
-            "prompt": "Welche Angebote enthalten digitale Quittung?",
-            "options": [
-              "ABC",
-              "C",
-              "BC",
-              "AB",
-              "A",
-              "B",
-              "AC"
-            ],
-            "answer": 6,
-            "why": "Beleg: A: Und digitale Quittung? B: Das bieten A, C an.",
-            "evidence": "A: Und digitale Quittung? B: Das bieten A, C an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent reçu numérique ?",
-                "options": [
-                  "ABC",
-                  "C",
-                  "BC",
-                  "AB",
-                  "A",
-                  "B",
-                  "AC"
-                ],
-                "why": "Passage justificatif : A : Et reçu numérique ? B : Offres A, C."
-              },
-              "en": {
-                "prompt": "Which offers include digital receipt?",
-                "options": [
-                  "ABC",
-                  "C",
-                  "BC",
-                  "AB",
-                  "A",
-                  "B",
-                  "AC"
-                ],
-                "why": "Evidence: A: And digital receipt? B: Offers A, C."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل إيصال رقمي؟",
-                "options": [
-                  "ABC",
-                  "C",
-                  "BC",
-                  "AB",
-                  "A",
-                  "B",
-                  "AC"
-                ],
-                "why": "الدليل: أ: وماذا عن إيصال رقمي؟ ب: العروض A, C."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m06-59",
-            "prompt": "Welche Angebote enthalten Live-Tracking?",
-            "options": [
-              "AC",
-              "AB",
-              "BC",
-              "B",
-              "C",
-              "A",
-              "ABC"
-            ],
-            "answer": 3,
-            "why": "Beleg: A: Und Live-Tracking? B: Das bieten B an.",
-            "evidence": "A: Und Live-Tracking? B: Das bieten B an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent suivi en direct ?",
-                "options": [
-                  "AC",
-                  "AB",
-                  "BC",
-                  "B",
-                  "C",
-                  "A",
-                  "ABC"
-                ],
-                "why": "Passage justificatif : A : Et suivi en direct ? B : Offres B."
-              },
-              "en": {
-                "prompt": "Which offers include live tracking?",
-                "options": [
-                  "AC",
-                  "AB",
-                  "BC",
-                  "B",
-                  "C",
-                  "A",
-                  "ABC"
-                ],
-                "why": "Evidence: A: And live tracking? B: Offers B."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل تتبع مباشر؟",
-                "options": [
-                  "AC",
-                  "AB",
-                  "BC",
-                  "B",
-                  "C",
-                  "A",
-                  "ABC"
-                ],
-                "why": "الدليل: أ: وماذا عن تتبع مباشر؟ ب: العروض B."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m06-60",
-            "prompt": "Welche Angebote enthalten Wochenenddienst?",
-            "options": [
-              "AC",
-              "AB",
-              "BC",
-              "ABC",
-              "A",
-              "C",
-              "B"
+              "3 Fahrer",
+              "4 Fahrer",
+              "2 Fahrer"
             ],
             "answer": 2,
-            "why": "Beleg: A: Und Wochenenddienst? B: Das bieten B, C an.",
-            "evidence": "A: Und Wochenenddienst? B: Das bieten B, C an.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Fahrer, für B 4 Fahrer und für C 2 Fahrer.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Fahrer, für B 4 Fahrer und für C 2 Fahrer.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent service le week-end ?",
+                "prompt": "Offre C · précision",
                 "options": [
-                  "AC",
-                  "AB",
-                  "BC",
-                  "ABC",
-                  "A",
-                  "C",
-                  "B"
+                  "3 conducteurs",
+                  "4 conducteurs",
+                  "2 conducteurs"
                 ],
-                "why": "Passage justificatif : A : Et service le week-end ? B : Offres B, C."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 3 conducteurs, B : 4 conducteurs, C : 2 conducteurs."
               },
               "en": {
-                "prompt": "Which offers include weekend service?",
+                "prompt": "Offer C · additional detail",
                 "options": [
-                  "AC",
-                  "AB",
-                  "BC",
-                  "ABC",
-                  "A",
-                  "C",
-                  "B"
+                  "3 drivers",
+                  "4 drivers",
+                  "2 drivers"
                 ],
-                "why": "Evidence: A: And weekend service? B: Offers B, C."
+                "why": "Evidence: A: What about additional detail? B: A: 3 drivers, B: 4 drivers, C: 2 drivers."
               },
               "ar": {
-                "prompt": "أي عروض تشمل خدمة العطلة؟",
+                "prompt": "العرض C · تفصيل إضافي",
                 "options": [
-                  "AC",
-                  "AB",
-                  "BC",
-                  "ABC",
-                  "A",
-                  "C",
-                  "B"
+                  "3 سائقون",
+                  "4 سائقون",
+                  "2 سائقون"
                 ],
-                "why": "الدليل: أ: وماذا عن خدمة العطلة؟ ب: العروض B, C."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 3 سائقون، ب 4 سائقون، ج 2 سائقون."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m06-66",
+            "prompt": "Angebot A · Kühlboxen / Ersatzwagen",
+            "options": [
+              "Ersatzwagen",
+              "Beides",
+              "Kühlboxen",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Kühlboxen“ und welche „Ersatzwagen“? B: Kühlboxen gilt für A, B, Ersatzwagen für C.",
+            "evidence": "A: Welche Angebote haben „Kühlboxen“ und welche „Ersatzwagen“? B: Kühlboxen gilt für A, B, Ersatzwagen für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · caisses froides / véhicule de secours",
+                "options": [
+                  "véhicule de secours",
+                  "Les deux",
+                  "caisses froides",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « caisses froides » et « véhicule de secours » ? B : caisses froides : A, B ; véhicule de secours : C."
+              },
+              "en": {
+                "prompt": "Offer A · cool boxes / backup van",
+                "options": [
+                  "backup van",
+                  "Both",
+                  "cool boxes",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have cool boxes and backup van? B: cool boxes: A, B; backup van: C."
+              },
+              "ar": {
+                "prompt": "العرض A · صناديق تبريد / سيارة بديلة",
+                "options": [
+                  "سيارة بديلة",
+                  "كلاهما",
+                  "صناديق تبريد",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل صناديق تبريد وسيارة بديلة؟ ب: صناديق تبريد A, B، سيارة بديلة C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 0,
+              "masks": [
+                2,
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-67",
+            "prompt": "Angebot B · Kühlboxen / Ersatzwagen",
+            "options": [
+              "Ersatzwagen",
+              "Beides",
+              "Kühlboxen",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Kühlboxen“ und welche „Ersatzwagen“? B: Kühlboxen gilt für A, B, Ersatzwagen für C.",
+            "evidence": "A: Welche Angebote haben „Kühlboxen“ und welche „Ersatzwagen“? B: Kühlboxen gilt für A, B, Ersatzwagen für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · caisses froides / véhicule de secours",
+                "options": [
+                  "véhicule de secours",
+                  "Les deux",
+                  "caisses froides",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « caisses froides » et « véhicule de secours » ? B : caisses froides : A, B ; véhicule de secours : C."
+              },
+              "en": {
+                "prompt": "Offer B · cool boxes / backup van",
+                "options": [
+                  "backup van",
+                  "Both",
+                  "cool boxes",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have cool boxes and backup van? B: cool boxes: A, B; backup van: C."
+              },
+              "ar": {
+                "prompt": "العرض B · صناديق تبريد / سيارة بديلة",
+                "options": [
+                  "سيارة بديلة",
+                  "كلاهما",
+                  "صناديق تبريد",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل صناديق تبريد وسيارة بديلة؟ ب: صناديق تبريد A, B، سيارة بديلة C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 1,
+              "masks": [
+                2,
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-68",
+            "prompt": "Angebot C · Kühlboxen / Ersatzwagen",
+            "options": [
+              "Kühlboxen",
+              "Keines",
+              "Beides",
+              "Ersatzwagen"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Kühlboxen“ und welche „Ersatzwagen“? B: Kühlboxen gilt für A, B, Ersatzwagen für C.",
+            "evidence": "A: Welche Angebote haben „Kühlboxen“ und welche „Ersatzwagen“? B: Kühlboxen gilt für A, B, Ersatzwagen für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · caisses froides / véhicule de secours",
+                "options": [
+                  "caisses froides",
+                  "Aucun",
+                  "Les deux",
+                  "véhicule de secours"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « caisses froides » et « véhicule de secours » ? B : caisses froides : A, B ; véhicule de secours : C."
+              },
+              "en": {
+                "prompt": "Offer C · cool boxes / backup van",
+                "options": [
+                  "cool boxes",
+                  "Neither",
+                  "Both",
+                  "backup van"
+                ],
+                "why": "Evidence: A: Which offers have cool boxes and backup van? B: cool boxes: A, B; backup van: C."
+              },
+              "ar": {
+                "prompt": "العرض C · صناديق تبريد / سيارة بديلة",
+                "options": [
+                  "صناديق تبريد",
+                  "لا شيء",
+                  "كلاهما",
+                  "سيارة بديلة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل صناديق تبريد وسيارة بديلة؟ ب: صناديق تبريد A, B، سيارة بديلة C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 2,
+              "masks": [
+                1,
+                0,
+                3,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-69",
+            "prompt": "Angebot A · Ersatzwagen / digitale Quittung",
+            "options": [
+              "Keines",
+              "Beides",
+              "digitale Quittung",
+              "Ersatzwagen"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Ersatzwagen“ und welche „digitale Quittung“? B: Ersatzwagen gilt für C, digitale Quittung für A, C.",
+            "evidence": "A: Welche Angebote haben „Ersatzwagen“ und welche „digitale Quittung“? B: Ersatzwagen gilt für C, digitale Quittung für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · véhicule de secours / reçu numérique",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "reçu numérique",
+                  "véhicule de secours"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « véhicule de secours » et « reçu numérique » ? B : véhicule de secours : C ; reçu numérique : A, C."
+              },
+              "en": {
+                "prompt": "Offer A · backup van / digital receipt",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "digital receipt",
+                  "backup van"
+                ],
+                "why": "Evidence: A: Which offers have backup van and digital receipt? B: backup van: C; digital receipt: A, C."
+              },
+              "ar": {
+                "prompt": "العرض A · سيارة بديلة / إيصال رقمي",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "إيصال رقمي",
+                  "سيارة بديلة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل سيارة بديلة وإيصال رقمي؟ ب: سيارة بديلة C، إيصال رقمي A, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 0,
+              "masks": [
+                0,
+                3,
+                2,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-70",
+            "prompt": "Angebot B · Ersatzwagen / digitale Quittung",
+            "options": [
+              "Beides",
+              "Ersatzwagen",
+              "digitale Quittung",
+              "Keines"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Ersatzwagen“ und welche „digitale Quittung“? B: Ersatzwagen gilt für C, digitale Quittung für A, C.",
+            "evidence": "A: Welche Angebote haben „Ersatzwagen“ und welche „digitale Quittung“? B: Ersatzwagen gilt für C, digitale Quittung für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · véhicule de secours / reçu numérique",
+                "options": [
+                  "Les deux",
+                  "véhicule de secours",
+                  "reçu numérique",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « véhicule de secours » et « reçu numérique » ? B : véhicule de secours : C ; reçu numérique : A, C."
+              },
+              "en": {
+                "prompt": "Offer B · backup van / digital receipt",
+                "options": [
+                  "Both",
+                  "backup van",
+                  "digital receipt",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have backup van and digital receipt? B: backup van: C; digital receipt: A, C."
+              },
+              "ar": {
+                "prompt": "العرض B · سيارة بديلة / إيصال رقمي",
+                "options": [
+                  "كلاهما",
+                  "سيارة بديلة",
+                  "إيصال رقمي",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل سيارة بديلة وإيصال رقمي؟ ب: سيارة بديلة C، إيصال رقمي A, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 1,
+              "masks": [
+                3,
+                1,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-71",
+            "prompt": "Angebot C · Ersatzwagen / digitale Quittung",
+            "options": [
+              "Keines",
+              "Beides",
+              "Ersatzwagen",
+              "digitale Quittung"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Ersatzwagen“ und welche „digitale Quittung“? B: Ersatzwagen gilt für C, digitale Quittung für A, C.",
+            "evidence": "A: Welche Angebote haben „Ersatzwagen“ und welche „digitale Quittung“? B: Ersatzwagen gilt für C, digitale Quittung für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · véhicule de secours / reçu numérique",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "véhicule de secours",
+                  "reçu numérique"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « véhicule de secours » et « reçu numérique » ? B : véhicule de secours : C ; reçu numérique : A, C."
+              },
+              "en": {
+                "prompt": "Offer C · backup van / digital receipt",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "backup van",
+                  "digital receipt"
+                ],
+                "why": "Evidence: A: Which offers have backup van and digital receipt? B: backup van: C; digital receipt: A, C."
+              },
+              "ar": {
+                "prompt": "العرض C · سيارة بديلة / إيصال رقمي",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "سيارة بديلة",
+                  "إيصال رقمي"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل سيارة بديلة وإيصال رقمي؟ ب: سيارة بديلة C، إيصال رقمي A, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 2,
+              "masks": [
+                0,
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-72",
+            "prompt": "Angebot A · digitale Quittung / Live-Tracking",
+            "options": [
+              "Keines",
+              "digitale Quittung",
+              "Beides",
+              "Live-Tracking"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „digitale Quittung“ und welche „Live-Tracking“? B: digitale Quittung gilt für A, C, Live-Tracking für B.",
+            "evidence": "A: Welche Angebote haben „digitale Quittung“ und welche „Live-Tracking“? B: digitale Quittung gilt für A, C, Live-Tracking für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · reçu numérique / suivi en direct",
+                "options": [
+                  "Aucun",
+                  "reçu numérique",
+                  "Les deux",
+                  "suivi en direct"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « reçu numérique » et « suivi en direct » ? B : reçu numérique : A, C ; suivi en direct : B."
+              },
+              "en": {
+                "prompt": "Offer A · digital receipt / live tracking",
+                "options": [
+                  "Neither",
+                  "digital receipt",
+                  "Both",
+                  "live tracking"
+                ],
+                "why": "Evidence: A: Which offers have digital receipt and live tracking? B: digital receipt: A, C; live tracking: B."
+              },
+              "ar": {
+                "prompt": "العرض A · إيصال رقمي / تتبع مباشر",
+                "options": [
+                  "لا شيء",
+                  "إيصال رقمي",
+                  "كلاهما",
+                  "تتبع مباشر"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل إيصال رقمي وتتبع مباشر؟ ب: إيصال رقمي A, C، تتبع مباشر B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 0,
+              "masks": [
+                0,
+                1,
+                3,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-73",
+            "prompt": "Angebot B · digitale Quittung / Live-Tracking",
+            "options": [
+              "Live-Tracking",
+              "Keines",
+              "digitale Quittung",
+              "Beides"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „digitale Quittung“ und welche „Live-Tracking“? B: digitale Quittung gilt für A, C, Live-Tracking für B.",
+            "evidence": "A: Welche Angebote haben „digitale Quittung“ und welche „Live-Tracking“? B: digitale Quittung gilt für A, C, Live-Tracking für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · reçu numérique / suivi en direct",
+                "options": [
+                  "suivi en direct",
+                  "Aucun",
+                  "reçu numérique",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « reçu numérique » et « suivi en direct » ? B : reçu numérique : A, C ; suivi en direct : B."
+              },
+              "en": {
+                "prompt": "Offer B · digital receipt / live tracking",
+                "options": [
+                  "live tracking",
+                  "Neither",
+                  "digital receipt",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have digital receipt and live tracking? B: digital receipt: A, C; live tracking: B."
+              },
+              "ar": {
+                "prompt": "العرض B · إيصال رقمي / تتبع مباشر",
+                "options": [
+                  "تتبع مباشر",
+                  "لا شيء",
+                  "إيصال رقمي",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل إيصال رقمي وتتبع مباشر؟ ب: إيصال رقمي A, C، تتبع مباشر B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 1,
+              "masks": [
+                2,
+                0,
+                1,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-74",
+            "prompt": "Angebot C · digitale Quittung / Live-Tracking",
+            "options": [
+              "digitale Quittung",
+              "Keines",
+              "Live-Tracking",
+              "Beides"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „digitale Quittung“ und welche „Live-Tracking“? B: digitale Quittung gilt für A, C, Live-Tracking für B.",
+            "evidence": "A: Welche Angebote haben „digitale Quittung“ und welche „Live-Tracking“? B: digitale Quittung gilt für A, C, Live-Tracking für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · reçu numérique / suivi en direct",
+                "options": [
+                  "reçu numérique",
+                  "Aucun",
+                  "suivi en direct",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « reçu numérique » et « suivi en direct » ? B : reçu numérique : A, C ; suivi en direct : B."
+              },
+              "en": {
+                "prompt": "Offer C · digital receipt / live tracking",
+                "options": [
+                  "digital receipt",
+                  "Neither",
+                  "live tracking",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have digital receipt and live tracking? B: digital receipt: A, C; live tracking: B."
+              },
+              "ar": {
+                "prompt": "العرض C · إيصال رقمي / تتبع مباشر",
+                "options": [
+                  "إيصال رقمي",
+                  "لا شيء",
+                  "تتبع مباشر",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل إيصال رقمي وتتبع مباشر؟ ب: إيصال رقمي A, C، تتبع مباشر B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 2,
+              "masks": [
+                1,
+                0,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-75",
+            "prompt": "Angebot A · Live-Tracking / Wochenenddienst",
+            "options": [
+              "Keines",
+              "Beides",
+              "Live-Tracking",
+              "Wochenenddienst"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Live-Tracking“ und welche „Wochenenddienst“? B: Live-Tracking gilt für B, Wochenenddienst für B, C.",
+            "evidence": "A: Welche Angebote haben „Live-Tracking“ und welche „Wochenenddienst“? B: Live-Tracking gilt für B, Wochenenddienst für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · suivi en direct / service le week-end",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "suivi en direct",
+                  "service le week-end"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « suivi en direct » et « service le week-end » ? B : suivi en direct : B ; service le week-end : B, C."
+              },
+              "en": {
+                "prompt": "Offer A · live tracking / weekend service",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "live tracking",
+                  "weekend service"
+                ],
+                "why": "Evidence: A: Which offers have live tracking and weekend service? B: live tracking: B; weekend service: B, C."
+              },
+              "ar": {
+                "prompt": "العرض A · تتبع مباشر / خدمة العطلة",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "تتبع مباشر",
+                  "خدمة العطلة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تتبع مباشر وخدمة العطلة؟ ب: تتبع مباشر B، خدمة العطلة B, C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 0,
+              "masks": [
+                0,
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-76",
+            "prompt": "Angebot B · Live-Tracking / Wochenenddienst",
+            "options": [
+              "Beides",
+              "Live-Tracking",
+              "Keines",
+              "Wochenenddienst"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Live-Tracking“ und welche „Wochenenddienst“? B: Live-Tracking gilt für B, Wochenenddienst für B, C.",
+            "evidence": "A: Welche Angebote haben „Live-Tracking“ und welche „Wochenenddienst“? B: Live-Tracking gilt für B, Wochenenddienst für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · suivi en direct / service le week-end",
+                "options": [
+                  "Les deux",
+                  "suivi en direct",
+                  "Aucun",
+                  "service le week-end"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « suivi en direct » et « service le week-end » ? B : suivi en direct : B ; service le week-end : B, C."
+              },
+              "en": {
+                "prompt": "Offer B · live tracking / weekend service",
+                "options": [
+                  "Both",
+                  "live tracking",
+                  "Neither",
+                  "weekend service"
+                ],
+                "why": "Evidence: A: Which offers have live tracking and weekend service? B: live tracking: B; weekend service: B, C."
+              },
+              "ar": {
+                "prompt": "العرض B · تتبع مباشر / خدمة العطلة",
+                "options": [
+                  "كلاهما",
+                  "تتبع مباشر",
+                  "لا شيء",
+                  "خدمة العطلة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تتبع مباشر وخدمة العطلة؟ ب: تتبع مباشر B، خدمة العطلة B, C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 1,
+              "masks": [
+                3,
+                1,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-77",
+            "prompt": "Angebot C · Live-Tracking / Wochenenddienst",
+            "options": [
+              "Keines",
+              "Beides",
+              "Live-Tracking",
+              "Wochenenddienst"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Live-Tracking“ und welche „Wochenenddienst“? B: Live-Tracking gilt für B, Wochenenddienst für B, C.",
+            "evidence": "A: Welche Angebote haben „Live-Tracking“ und welche „Wochenenddienst“? B: Live-Tracking gilt für B, Wochenenddienst für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · suivi en direct / service le week-end",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "suivi en direct",
+                  "service le week-end"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « suivi en direct » et « service le week-end » ? B : suivi en direct : B ; service le week-end : B, C."
+              },
+              "en": {
+                "prompt": "Offer C · live tracking / weekend service",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "live tracking",
+                  "weekend service"
+                ],
+                "why": "Evidence: A: Which offers have live tracking and weekend service? B: live tracking: B; weekend service: B, C."
+              },
+              "ar": {
+                "prompt": "العرض C · تتبع مباشر / خدمة العطلة",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "تتبع مباشر",
+                  "خدمة العطلة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تتبع مباشر وخدمة العطلة؟ ب: تتبع مباشر B، خدمة العطلة B, C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 2,
+              "masks": [
+                0,
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-78",
+            "prompt": "Angebot A · Wochenenddienst / Kühlboxen",
+            "options": [
+              "Beides",
+              "Wochenenddienst",
+              "Kühlboxen",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Wochenenddienst“ und welche „Kühlboxen“? B: Wochenenddienst gilt für B, C, Kühlboxen für A, B.",
+            "evidence": "A: Welche Angebote haben „Wochenenddienst“ und welche „Kühlboxen“? B: Wochenenddienst gilt für B, C, Kühlboxen für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · service le week-end / caisses froides",
+                "options": [
+                  "Les deux",
+                  "service le week-end",
+                  "caisses froides",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « service le week-end » et « caisses froides » ? B : service le week-end : B, C ; caisses froides : A, B."
+              },
+              "en": {
+                "prompt": "Offer A · weekend service / cool boxes",
+                "options": [
+                  "Both",
+                  "weekend service",
+                  "cool boxes",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have weekend service and cool boxes? B: weekend service: B, C; cool boxes: A, B."
+              },
+              "ar": {
+                "prompt": "العرض A · خدمة العطلة / صناديق تبريد",
+                "options": [
+                  "كلاهما",
+                  "خدمة العطلة",
+                  "صناديق تبريد",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خدمة العطلة وصناديق تبريد؟ ب: خدمة العطلة B, C، صناديق تبريد A, B."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 0,
+              "masks": [
+                3,
+                1,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-79",
+            "prompt": "Angebot B · Wochenenddienst / Kühlboxen",
+            "options": [
+              "Kühlboxen",
+              "Wochenenddienst",
+              "Beides",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Wochenenddienst“ und welche „Kühlboxen“? B: Wochenenddienst gilt für B, C, Kühlboxen für A, B.",
+            "evidence": "A: Welche Angebote haben „Wochenenddienst“ und welche „Kühlboxen“? B: Wochenenddienst gilt für B, C, Kühlboxen für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · service le week-end / caisses froides",
+                "options": [
+                  "caisses froides",
+                  "service le week-end",
+                  "Les deux",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « service le week-end » et « caisses froides » ? B : service le week-end : B, C ; caisses froides : A, B."
+              },
+              "en": {
+                "prompt": "Offer B · weekend service / cool boxes",
+                "options": [
+                  "cool boxes",
+                  "weekend service",
+                  "Both",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have weekend service and cool boxes? B: weekend service: B, C; cool boxes: A, B."
+              },
+              "ar": {
+                "prompt": "العرض B · خدمة العطلة / صناديق تبريد",
+                "options": [
+                  "صناديق تبريد",
+                  "خدمة العطلة",
+                  "كلاهما",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خدمة العطلة وصناديق تبريد؟ ب: خدمة العطلة B, C، صناديق تبريد A, B."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 1,
+              "masks": [
+                2,
+                1,
+                3,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m06-80",
+            "prompt": "Angebot C · Wochenenddienst / Kühlboxen",
+            "options": [
+              "Keines",
+              "Kühlboxen",
+              "Wochenenddienst",
+              "Beides"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Wochenenddienst“ und welche „Kühlboxen“? B: Wochenenddienst gilt für B, C, Kühlboxen für A, B.",
+            "evidence": "A: Welche Angebote haben „Wochenenddienst“ und welche „Kühlboxen“? B: Wochenenddienst gilt für B, C, Kühlboxen für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · service le week-end / caisses froides",
+                "options": [
+                  "Aucun",
+                  "caisses froides",
+                  "service le week-end",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « service le week-end » et « caisses froides » ? B : service le week-end : B, C ; caisses froides : A, B."
+              },
+              "en": {
+                "prompt": "Offer C · weekend service / cool boxes",
+                "options": [
+                  "Neither",
+                  "cool boxes",
+                  "weekend service",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have weekend service and cool boxes? B: weekend service: B, C; cool boxes: A, B."
+              },
+              "ar": {
+                "prompt": "العرض C · خدمة العطلة / صناديق تبريد",
+                "options": [
+                  "لا شيء",
+                  "صناديق تبريد",
+                  "خدمة العطلة",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خدمة العطلة وصناديق تبريد؟ ب: خدمة العطلة B, C، صناديق تبريد A, B."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 2,
+              "masks": [
+                0,
+                2,
+                1,
+                3
+              ]
             }
           }
         ],
@@ -2428,11 +3438,11 @@
             "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
           }
         },
-        "audio_transcript": "A: Wir vergleichen heute drei Lieferdienste. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 20 Uhr, B: 21 Uhr, C: 22 Uhr.\nA: Was gilt bei Preis? B: A: 18 Euro, B: 24 Euro, C: 12 Euro.\nA: Was gilt bei Umfang? B: A: 7 Stopps, B: 3 Stopps, C: 5 Stopps.\nA: Was gilt bei Dauer? B: A: 30 Minuten, B: 45 Minuten, C: 60 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 3 Fahrer, B: 4 Fahrer, C: 2 Fahrer.\nA: Und Kühlboxen? B: Das bieten A, B an.\nA: Und Ersatzwagen? B: Das bieten C an.\nA: Und digitale Quittung? B: Das bieten A, C an.\nA: Und Live-Tracking? B: Das bieten B an.\nA: Und Wochenenddienst? B: Das bieten B, C an.",
+        "audio_transcript": "A: Wir vergleichen heute drei Lieferdienste. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 20 Uhr, für B 21 Uhr und für C 22 Uhr.\nA: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 18 Euro, für B 24 Euro und für C 12 Euro.\nA: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 7 Stopps, für B 3 Stopps und für C 5 Stopps.\nA: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 30 Minuten, für B 45 Minuten und für C 60 Minuten.\nA: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 3 Fahrer, für B 4 Fahrer und für C 2 Fahrer.\nA: Welche Angebote haben „Kühlboxen“ und welche „Ersatzwagen“? B: Kühlboxen gilt für A, B, Ersatzwagen für C.\nA: Welche Angebote haben „Ersatzwagen“ und welche „digitale Quittung“? B: Ersatzwagen gilt für C, digitale Quittung für A, C.\nA: Welche Angebote haben „digitale Quittung“ und welche „Live-Tracking“? B: digitale Quittung gilt für A, C, Live-Tracking für B.\nA: Welche Angebote haben „Live-Tracking“ und welche „Wochenenddienst“? B: Live-Tracking gilt für B, Wochenenddienst für B, C.\nA: Welche Angebote haben „Wochenenddienst“ und welche „Kühlboxen“? B: Wochenenddienst gilt für B, C, Kühlboxen für A, B.",
         "audio_translations": {
-          "fr": "A : Comparons trois services de livraison. B : Regardons les détails.\nA : Pour début ? B : A : 20 Uhr, B : 21 Uhr, C : 22 Uhr.\nA : Pour prix ? B : A : 18 Euro, B : 24 Euro, C : 12 Euro.\nA : Pour quantité ? B : A : 7 Stopps, B : 3 Stopps, C : 5 Stopps.\nA : Pour durée ? B : A : 30 Minuten, B : 45 Minuten, C : 60 Minuten.\nA : Pour précision ? B : A : 3 Fahrer, B : 4 Fahrer, C : 2 Fahrer.\nA : Et caisses froides ? B : Offres A, B.\nA : Et véhicule de secours ? B : Offres C.\nA : Et reçu numérique ? B : Offres A, C.\nA : Et suivi en direct ? B : Offres B.\nA : Et service le week-end ? B : Offres B, C.",
-          "en": "A: Let us compare three delivery services. B: Let us check the details.\nA: What about start? B: A: 20 Uhr, B: 21 Uhr, C: 22 Uhr.\nA: What about price? B: A: 18 Euro, B: 24 Euro, C: 12 Euro.\nA: What about quantity? B: A: 7 Stopps, B: 3 Stopps, C: 5 Stopps.\nA: What about duration? B: A: 30 Minuten, B: 45 Minuten, C: 60 Minuten.\nA: What about additional detail? B: A: 3 Fahrer, B: 4 Fahrer, C: 2 Fahrer.\nA: And cool boxes? B: Offers A, B.\nA: And backup van? B: Offers C.\nA: And digital receipt? B: Offers A, C.\nA: And live tracking? B: Offers B.\nA: And weekend service? B: Offers B, C.",
-          "ar": "أ: نقارن اليوم ثلاث خدمات توصيل. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 20 Uhr، ب 21 Uhr، ج 22 Uhr.\nأ: ماذا عن السعر؟ ب: أ 18 Euro، ب 24 Euro، ج 12 Euro.\nأ: ماذا عن الكمية؟ ب: أ 7 Stopps، ب 3 Stopps، ج 5 Stopps.\nأ: ماذا عن المدة؟ ب: أ 30 Minuten، ب 45 Minuten، ج 60 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 3 Fahrer، ب 4 Fahrer، ج 2 Fahrer.\nأ: وماذا عن صناديق تبريد؟ ب: العروض A, B.\nأ: وماذا عن سيارة بديلة؟ ب: العروض C.\nأ: وماذا عن إيصال رقمي؟ ب: العروض A, C.\nأ: وماذا عن تتبع مباشر؟ ب: العروض B.\nأ: وماذا عن خدمة العطلة؟ ب: العروض B, C."
+          "fr": "A : Comparons trois services de livraison. B : Regardons les détails.\nA : Pour « début » ? B : A : 20 h, B : 21 h, C : 22 h.\nA : Pour « prix » ? B : A : 18 euros, B : 24 euros, C : 12 euros.\nA : Pour « quantité » ? B : A : 7 arrêts, B : 3 arrêts, C : 5 arrêts.\nA : Pour « durée » ? B : A : 30 minutes, B : 45 minutes, C : 60 minutes.\nA : Pour « précision » ? B : A : 3 conducteurs, B : 4 conducteurs, C : 2 conducteurs.\nA : Quelles offres ont « caisses froides » et « véhicule de secours » ? B : caisses froides : A, B ; véhicule de secours : C.\nA : Quelles offres ont « véhicule de secours » et « reçu numérique » ? B : véhicule de secours : C ; reçu numérique : A, C.\nA : Quelles offres ont « reçu numérique » et « suivi en direct » ? B : reçu numérique : A, C ; suivi en direct : B.\nA : Quelles offres ont « suivi en direct » et « service le week-end » ? B : suivi en direct : B ; service le week-end : B, C.\nA : Quelles offres ont « service le week-end » et « caisses froides » ? B : service le week-end : B, C ; caisses froides : A, B.",
+          "en": "A: Let us compare three delivery services. B: Let us check the details.\nA: What about start? B: A: 20 o’clock, B: 21 o’clock, C: 22 o’clock.\nA: What about price? B: A: 18 euros, B: 24 euros, C: 12 euros.\nA: What about quantity? B: A: 7 stops, B: 3 stops, C: 5 stops.\nA: What about duration? B: A: 30 minutes, B: 45 minutes, C: 60 minutes.\nA: What about additional detail? B: A: 3 drivers, B: 4 drivers, C: 2 drivers.\nA: Which offers have cool boxes and backup van? B: cool boxes: A, B; backup van: C.\nA: Which offers have backup van and digital receipt? B: backup van: C; digital receipt: A, C.\nA: Which offers have digital receipt and live tracking? B: digital receipt: A, C; live tracking: B.\nA: Which offers have live tracking and weekend service? B: live tracking: B; weekend service: B, C.\nA: Which offers have weekend service and cool boxes? B: weekend service: B, C; cool boxes: A, B.",
+          "ar": "أ: نقارن اليوم ثلاث خدمات توصيل. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ الساعة 20، ب الساعة 21، ج الساعة 22.\nأ: ماذا عن السعر؟ ب: أ 18 يورو، ب 24 يورو، ج 12 يورو.\nأ: ماذا عن الكمية؟ ب: أ 7 محطات، ب 3 محطات، ج 5 محطات.\nأ: ماذا عن المدة؟ ب: أ 30 دقيقة، ب 45 دقيقة، ج 60 دقيقة.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 3 سائقون، ب 4 سائقون، ج 2 سائقون.\nأ: أي عروض تشمل صناديق تبريد وسيارة بديلة؟ ب: صناديق تبريد A, B، سيارة بديلة C.\nأ: أي عروض تشمل سيارة بديلة وإيصال رقمي؟ ب: سيارة بديلة C، إيصال رقمي A, C.\nأ: أي عروض تشمل إيصال رقمي وتتبع مباشر؟ ب: إيصال رقمي A, C، تتبع مباشر B.\nأ: أي عروض تشمل تتبع مباشر وخدمة العطلة؟ ب: تتبع مباشر B، خدمة العطلة B, C.\nأ: أي عروض تشمل خدمة العطلة وصناديق تبريد؟ ب: خدمة العطلة B, C، صناديق تبريد A, B."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2451,7 +3461,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m06-62",
+            "id": "oesd-b2-m06-82",
             "prompt": "Ihr Ersatzbus hielt am falschen Eingang. Schreiben Sie an das Reisebüro.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
             "options": [],
             "response_type": "text",
@@ -2494,7 +3504,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m06-63",
+            "id": "oesd-b2-m06-83",
             "prompt": "Sollten Behörden nur noch digitale Termine anbieten?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
             "options": [],
             "response_type": "text",
@@ -2544,7 +3554,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m06-64",
+            "id": "oesd-b2-m06-84",
             "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten Reisende bei Ausfällen sofort Ersatz bekommen?",
             "options": [],
             "response_type": "audio",
@@ -2587,7 +3597,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m06-61",
+            "id": "oesd-b2-m06-81",
             "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten Reisende bei Ausfällen sofort Ersatz bekommen?",
             "options": [],
             "response_type": "audio",
@@ -2637,7 +3647,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m06-65",
+            "id": "oesd-b2-m06-85",
             "prompt": "Sollten Reisende bei Ausfällen sofort Ersatz bekommen?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
             "options": [],
             "response_type": "audio",

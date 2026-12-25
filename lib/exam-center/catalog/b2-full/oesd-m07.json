@@ -53,9 +53,9 @@
             "id": "oesd-b2-m07-2",
             "prompt": "Übersetzungsprüfung",
             "options": [
-              "Die Kosten trägt ein Förderverein.",
+              "Gedruckte Hefte liegen am Eingang.",
               "Die Übersetzung wird vor der Premiere geprüft.",
-              "Gedruckte Hefte liegen am Eingang."
+              "Die Übersetzung wird erst nach der Premiere geprüft."
             ],
             "answer": 1,
             "why": "Beleg: Die Übersetzung wird vor der Premiere geprüft.",
@@ -64,27 +64,27 @@
               "fr": {
                 "prompt": "contrôle traduction",
                 "options": [
-                  "Une association finance les coûts.",
+                  "Les brochures sont à l’entrée.",
                   "La traduction est vérifiée avant la première.",
-                  "Les brochures sont à l’entrée."
+                  "La traduction est vérifiée après la première."
                 ],
                 "why": "Passage justificatif : La traduction est vérifiée avant la première."
               },
               "en": {
                 "prompt": "translation review",
                 "options": [
-                  "A support association pays the costs.",
+                  "Printed booklets are at the entrance.",
                   "Translations are checked before opening night.",
-                  "Printed booklets are at the entrance."
+                  "Translation is checked after opening night."
                 ],
                 "why": "Evidence: Translations are checked before opening night."
               },
               "ar": {
                 "prompt": "مراجعة الترجمة",
                 "options": [
-                  "تتحمل جمعية الدعم التكاليف.",
+                  "الكتيبات المطبوعة عند المدخل.",
                   "تراجع الترجمة قبل الافتتاح.",
-                  "الكتيبات المطبوعة عند المدخل."
+                  "تراجع الترجمة بعد العرض الأول."
                 ],
                 "why": "الدليل: تراجع الترجمة قبل الافتتاح."
               }
@@ -136,8 +136,8 @@
             "prompt": "gedruckte Hefte",
             "options": [
               "Gedruckte Hefte liegen am Eingang.",
-              "Die Kosten trägt ein Förderverein.",
-              "Die Übersetzung wird vor der Premiere geprüft."
+              "Gedruckte Hefte liegen nur am Ausgang.",
+              "Die Kosten trägt ein Förderverein."
             ],
             "answer": 0,
             "why": "Beleg: Gedruckte Hefte liegen am Eingang.",
@@ -147,8 +147,8 @@
                 "prompt": "brochures papier",
                 "options": [
                   "Les brochures sont à l’entrée.",
-                  "Une association finance les coûts.",
-                  "La traduction est vérifiée avant la première."
+                  "Les brochures sont à la sortie uniquement.",
+                  "Une association finance les coûts."
                 ],
                 "why": "Passage justificatif : Les brochures sont à l’entrée."
               },
@@ -156,8 +156,8 @@
                 "prompt": "printed booklets",
                 "options": [
                   "Printed booklets are at the entrance.",
-                  "A support association pays the costs.",
-                  "Translations are checked before opening night."
+                  "Printed booklets are only at the exit.",
+                  "A support association pays the costs."
                 ],
                 "why": "Evidence: Printed booklets are at the entrance."
               },
@@ -165,8 +165,8 @@
                 "prompt": "كتيبات مطبوعة",
                 "options": [
                   "الكتيبات المطبوعة عند المدخل.",
-                  "تتحمل جمعية الدعم التكاليف.",
-                  "تراجع الترجمة قبل الافتتاح."
+                  "الكتيبات عند المخرج فقط.",
+                  "تتحمل جمعية الدعم التكاليف."
                 ],
                 "why": "الدليل: الكتيبات المطبوعة عند المدخل."
               }
@@ -1930,492 +1930,1502 @@
         "questions": [
           {
             "id": "oesd-b2-m07-51",
-            "prompt": "Welche Angabe gilt für Angebot B bei Beginn?",
+            "prompt": "Angebot A · Beginn",
             "options": [
               "17 Uhr",
               "15 Uhr",
               "13 Uhr"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Beginn? B: A: 15 Uhr, B: 17 Uhr, C: 13 Uhr.",
-            "evidence": "A: Was gilt bei Beginn? B: A: 15 Uhr, B: 17 Uhr, C: 13 Uhr.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 15 Uhr, für B 17 Uhr und für C 13 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 15 Uhr, für B 17 Uhr und für C 13 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : début ?",
+                "prompt": "Offre A · début",
                 "options": [
-                  "17 Uhr",
-                  "15 Uhr",
-                  "13 Uhr"
+                  "17 h",
+                  "15 h",
+                  "13 h"
                 ],
-                "why": "Passage justificatif : A : Pour début ? B : A : 15 Uhr, B : 17 Uhr, C : 13 Uhr."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 15 h, B : 17 h, C : 13 h."
               },
               "en": {
-                "prompt": "What is start for offer B?",
+                "prompt": "Offer A · start",
                 "options": [
-                  "17 Uhr",
-                  "15 Uhr",
-                  "13 Uhr"
+                  "17 o’clock",
+                  "15 o’clock",
+                  "13 o’clock"
                 ],
-                "why": "Evidence: A: What about start? B: A: 15 Uhr, B: 17 Uhr, C: 13 Uhr."
+                "why": "Evidence: A: What about start? B: A: 15 o’clock, B: 17 o’clock, C: 13 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة البداية للعرض B؟",
+                "prompt": "العرض A · البداية",
                 "options": [
-                  "17 Uhr",
-                  "15 Uhr",
-                  "13 Uhr"
+                  "الساعة 17",
+                  "الساعة 15",
+                  "الساعة 13"
                 ],
-                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 15 Uhr، ب 17 Uhr، ج 13 Uhr."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 15، ب الساعة 17، ج الساعة 13."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m07-52",
-            "prompt": "Welche Angabe gilt für Angebot C bei Preis?",
+            "prompt": "Angebot B · Beginn",
             "options": [
-              "14 Euro",
-              "9 Euro",
-              "19 Euro"
+              "13 Uhr",
+              "17 Uhr",
+              "15 Uhr"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Preis? B: A: 19 Euro, B: 9 Euro, C: 14 Euro.",
-            "evidence": "A: Was gilt bei Preis? B: A: 19 Euro, B: 9 Euro, C: 14 Euro.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 15 Uhr, für B 17 Uhr und für C 13 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 15 Uhr, für B 17 Uhr und für C 13 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : prix ?",
+                "prompt": "Offre B · début",
                 "options": [
-                  "14 Euro",
-                  "9 Euro",
-                  "19 Euro"
+                  "13 h",
+                  "17 h",
+                  "15 h"
                 ],
-                "why": "Passage justificatif : A : Pour prix ? B : A : 19 Euro, B : 9 Euro, C : 14 Euro."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 15 h, B : 17 h, C : 13 h."
               },
               "en": {
-                "prompt": "What is price for offer C?",
+                "prompt": "Offer B · start",
                 "options": [
-                  "14 Euro",
-                  "9 Euro",
-                  "19 Euro"
+                  "13 o’clock",
+                  "17 o’clock",
+                  "15 o’clock"
                 ],
-                "why": "Evidence: A: What about price? B: A: 19 Euro, B: 9 Euro, C: 14 Euro."
+                "why": "Evidence: A: What about start? B: A: 15 o’clock, B: 17 o’clock, C: 13 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة السعر للعرض C؟",
+                "prompt": "العرض B · البداية",
                 "options": [
-                  "14 Euro",
-                  "9 Euro",
-                  "19 Euro"
+                  "الساعة 13",
+                  "الساعة 17",
+                  "الساعة 15"
                 ],
-                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 19 Euro، ب 9 Euro، ج 14 Euro."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 15، ب الساعة 17، ج الساعة 13."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 1
             }
           },
           {
             "id": "oesd-b2-m07-53",
-            "prompt": "Welche Angabe gilt für Angebot A bei Umfang?",
+            "prompt": "Angebot C · Beginn",
             "options": [
-              "20 Personen",
-              "10 Personen",
-              "15 Personen"
+              "13 Uhr",
+              "15 Uhr",
+              "17 Uhr"
             ],
-            "answer": 1,
-            "why": "Beleg: A: Was gilt bei Umfang? B: A: 10 Personen, B: 15 Personen, C: 20 Personen.",
-            "evidence": "A: Was gilt bei Umfang? B: A: 10 Personen, B: 15 Personen, C: 20 Personen.",
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 15 Uhr, für B 17 Uhr und für C 13 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 15 Uhr, für B 17 Uhr und für C 13 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : quantité ?",
+                "prompt": "Offre C · début",
                 "options": [
-                  "20 Personen",
-                  "10 Personen",
-                  "15 Personen"
+                  "13 h",
+                  "15 h",
+                  "17 h"
                 ],
-                "why": "Passage justificatif : A : Pour quantité ? B : A : 10 Personen, B : 15 Personen, C : 20 Personen."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 15 h, B : 17 h, C : 13 h."
               },
               "en": {
-                "prompt": "What is quantity for offer A?",
+                "prompt": "Offer C · start",
                 "options": [
-                  "20 Personen",
-                  "10 Personen",
-                  "15 Personen"
+                  "13 o’clock",
+                  "15 o’clock",
+                  "17 o’clock"
                 ],
-                "why": "Evidence: A: What about quantity? B: A: 10 Personen, B: 15 Personen, C: 20 Personen."
+                "why": "Evidence: A: What about start? B: A: 15 o’clock, B: 17 o’clock, C: 13 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة الكمية للعرض A؟",
+                "prompt": "العرض C · البداية",
                 "options": [
-                  "20 Personen",
-                  "10 Personen",
-                  "15 Personen"
+                  "الساعة 13",
+                  "الساعة 15",
+                  "الساعة 17"
                 ],
-                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 10 Personen، ب 15 Personen، ج 20 Personen."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 15، ب الساعة 17، ج الساعة 13."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 2
             }
           },
           {
             "id": "oesd-b2-m07-54",
-            "prompt": "Welche Angabe gilt für Angebot B bei Dauer?",
+            "prompt": "Angebot A · Preis",
             "options": [
-              "80 Minuten",
-              "60 Minuten",
-              "40 Minuten"
+              "9 Euro",
+              "19 Euro",
+              "14 Euro"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Dauer? B: A: 60 Minuten, B: 80 Minuten, C: 40 Minuten.",
-            "evidence": "A: Was gilt bei Dauer? B: A: 60 Minuten, B: 80 Minuten, C: 40 Minuten.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 19 Euro, für B 9 Euro und für C 14 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 19 Euro, für B 9 Euro und für C 14 Euro.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : durée ?",
+                "prompt": "Offre A · prix",
                 "options": [
-                  "80 Minuten",
-                  "60 Minuten",
-                  "40 Minuten"
+                  "9 euros",
+                  "19 euros",
+                  "14 euros"
                 ],
-                "why": "Passage justificatif : A : Pour durée ? B : A : 60 Minuten, B : 80 Minuten, C : 40 Minuten."
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 19 euros, B : 9 euros, C : 14 euros."
               },
               "en": {
-                "prompt": "What is duration for offer B?",
+                "prompt": "Offer A · price",
                 "options": [
-                  "80 Minuten",
-                  "60 Minuten",
-                  "40 Minuten"
+                  "9 euros",
+                  "19 euros",
+                  "14 euros"
                 ],
-                "why": "Evidence: A: What about duration? B: A: 60 Minuten, B: 80 Minuten, C: 40 Minuten."
+                "why": "Evidence: A: What about price? B: A: 19 euros, B: 9 euros, C: 14 euros."
               },
               "ar": {
-                "prompt": "ما قيمة المدة للعرض B؟",
+                "prompt": "العرض A · السعر",
                 "options": [
-                  "80 Minuten",
-                  "60 Minuten",
-                  "40 Minuten"
+                  "9 يورو",
+                  "19 يورو",
+                  "14 يورو"
                 ],
-                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 60 Minuten، ب 80 Minuten، ج 40 Minuten."
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 19 يورو، ب 9 يورو، ج 14 يورو."
               }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m07-55",
-            "prompt": "Welche Angabe gilt für Angebot C bei Zusatzangabe?",
+            "prompt": "Angebot B · Preis",
             "options": [
-              "2 Sprachen",
-              "4 Sprachen",
-              "1 Sprache"
+              "14 Euro",
+              "19 Euro",
+              "9 Euro"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 4 Sprachen, B: 1 Sprache, C: 2 Sprachen.",
-            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 4 Sprachen, B: 1 Sprache, C: 2 Sprachen.",
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 19 Euro, für B 9 Euro und für C 14 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 19 Euro, für B 9 Euro und für C 14 Euro.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : précision ?",
+                "prompt": "Offre B · prix",
                 "options": [
-                  "2 Sprachen",
-                  "4 Sprachen",
-                  "1 Sprache"
+                  "14 euros",
+                  "19 euros",
+                  "9 euros"
                 ],
-                "why": "Passage justificatif : A : Pour précision ? B : A : 4 Sprachen, B : 1 Sprache, C : 2 Sprachen."
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 19 euros, B : 9 euros, C : 14 euros."
               },
               "en": {
-                "prompt": "What is additional detail for offer C?",
+                "prompt": "Offer B · price",
                 "options": [
-                  "2 Sprachen",
-                  "4 Sprachen",
-                  "1 Sprache"
+                  "14 euros",
+                  "19 euros",
+                  "9 euros"
                 ],
-                "why": "Evidence: A: What about additional detail? B: A: 4 Sprachen, B: 1 Sprache, C: 2 Sprachen."
+                "why": "Evidence: A: What about price? B: A: 19 euros, B: 9 euros, C: 14 euros."
               },
               "ar": {
-                "prompt": "ما قيمة تفصيل إضافي للعرض C؟",
+                "prompt": "العرض B · السعر",
                 "options": [
-                  "2 Sprachen",
-                  "4 Sprachen",
-                  "1 Sprache"
+                  "14 يورو",
+                  "19 يورو",
+                  "9 يورو"
                 ],
-                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 4 Sprachen، ب 1 Sprache، ج 2 Sprachen."
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 19 يورو، ب 9 يورو، ج 14 يورو."
               }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 1
             }
           },
           {
             "id": "oesd-b2-m07-56",
-            "prompt": "Welche Angebote enthalten Bühnenzugang?",
+            "prompt": "Angebot C · Preis",
             "options": [
-              "ABC",
-              "AB",
-              "C",
-              "A",
-              "AC",
-              "B",
-              "BC"
+              "9 Euro",
+              "19 Euro",
+              "14 Euro"
             ],
             "answer": 2,
-            "why": "Beleg: A: Und Bühnenzugang? B: Das bieten C an.",
-            "evidence": "A: Und Bühnenzugang? B: Das bieten C an.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 19 Euro, für B 9 Euro und für C 14 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 19 Euro, für B 9 Euro und für C 14 Euro.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent accès à la scène ?",
+                "prompt": "Offre C · prix",
                 "options": [
-                  "ABC",
-                  "AB",
-                  "C",
-                  "A",
-                  "AC",
-                  "B",
-                  "BC"
+                  "9 euros",
+                  "19 euros",
+                  "14 euros"
                 ],
-                "why": "Passage justificatif : A : Et accès à la scène ? B : Offres C."
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 19 euros, B : 9 euros, C : 14 euros."
               },
               "en": {
-                "prompt": "Which offers include stage access?",
+                "prompt": "Offer C · price",
                 "options": [
-                  "ABC",
-                  "AB",
-                  "C",
-                  "A",
-                  "AC",
-                  "B",
-                  "BC"
+                  "9 euros",
+                  "19 euros",
+                  "14 euros"
                 ],
-                "why": "Evidence: A: And stage access? B: Offers C."
+                "why": "Evidence: A: What about price? B: A: 19 euros, B: 9 euros, C: 14 euros."
               },
               "ar": {
-                "prompt": "أي عروض تشمل وصول للمسرح؟",
+                "prompt": "العرض C · السعر",
                 "options": [
-                  "ABC",
-                  "AB",
-                  "C",
-                  "A",
-                  "AC",
-                  "B",
-                  "BC"
+                  "9 يورو",
+                  "19 يورو",
+                  "14 يورو"
                 ],
-                "why": "الدليل: أ: وماذا عن وصول للمسرح؟ ب: العروض C."
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 19 يورو، ب 9 يورو، ج 14 يورو."
               }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 2
             }
           },
           {
             "id": "oesd-b2-m07-57",
-            "prompt": "Welche Angebote enthalten Programmheft?",
+            "prompt": "Angebot A · Umfang",
             "options": [
-              "B",
-              "BC",
-              "AC",
-              "A",
-              "AB",
-              "ABC",
-              "C"
+              "15 Personen",
+              "10 Personen",
+              "20 Personen"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Und Programmheft? B: Das bieten A, C an.",
-            "evidence": "A: Und Programmheft? B: Das bieten A, C an.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 10 Personen, für B 15 Personen und für C 20 Personen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 10 Personen, für B 15 Personen und für C 20 Personen.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent programme papier ?",
+                "prompt": "Offre A · quantité",
                 "options": [
-                  "B",
-                  "BC",
-                  "AC",
-                  "A",
-                  "AB",
-                  "ABC",
-                  "C"
+                  "15 personnes",
+                  "10 personnes",
+                  "20 personnes"
                 ],
-                "why": "Passage justificatif : A : Et programme papier ? B : Offres A, C."
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 10 personnes, B : 15 personnes, C : 20 personnes."
               },
               "en": {
-                "prompt": "Which offers include printed programme?",
+                "prompt": "Offer A · quantity",
                 "options": [
-                  "B",
-                  "BC",
-                  "AC",
-                  "A",
-                  "AB",
-                  "ABC",
-                  "C"
+                  "15 people",
+                  "10 people",
+                  "20 people"
                 ],
-                "why": "Evidence: A: And printed programme? B: Offers A, C."
+                "why": "Evidence: A: What about quantity? B: A: 10 people, B: 15 people, C: 20 people."
               },
               "ar": {
-                "prompt": "أي عروض تشمل برنامج مطبوع؟",
+                "prompt": "العرض A · الكمية",
                 "options": [
-                  "B",
-                  "BC",
-                  "AC",
-                  "A",
-                  "AB",
-                  "ABC",
-                  "C"
+                  "15 أشخاص",
+                  "10 أشخاص",
+                  "20 أشخاص"
                 ],
-                "why": "الدليل: أ: وماذا عن برنامج مطبوع؟ ب: العروض A, C."
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 10 أشخاص، ب 15 أشخاص، ج 20 أشخاص."
               }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m07-58",
-            "prompt": "Welche Angebote enthalten Untertitel?",
+            "prompt": "Angebot B · Umfang",
             "options": [
-              "ABC",
-              "A",
-              "B",
-              "C",
-              "AB",
-              "BC",
-              "AC"
+              "15 Personen",
+              "10 Personen",
+              "20 Personen"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Und Untertitel? B: Das bieten B an.",
-            "evidence": "A: Und Untertitel? B: Das bieten B an.",
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 10 Personen, für B 15 Personen und für C 20 Personen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 10 Personen, für B 15 Personen und für C 20 Personen.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent sous-titres ?",
+                "prompt": "Offre B · quantité",
                 "options": [
-                  "ABC",
-                  "A",
-                  "B",
-                  "C",
-                  "AB",
-                  "BC",
-                  "AC"
+                  "15 personnes",
+                  "10 personnes",
+                  "20 personnes"
                 ],
-                "why": "Passage justificatif : A : Et sous-titres ? B : Offres B."
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 10 personnes, B : 15 personnes, C : 20 personnes."
               },
               "en": {
-                "prompt": "Which offers include subtitles?",
+                "prompt": "Offer B · quantity",
                 "options": [
-                  "ABC",
-                  "A",
-                  "B",
-                  "C",
-                  "AB",
-                  "BC",
-                  "AC"
+                  "15 people",
+                  "10 people",
+                  "20 people"
                 ],
-                "why": "Evidence: A: And subtitles? B: Offers B."
+                "why": "Evidence: A: What about quantity? B: A: 10 people, B: 15 people, C: 20 people."
               },
               "ar": {
-                "prompt": "أي عروض تشمل ترجمة مكتوبة؟",
+                "prompt": "العرض B · الكمية",
                 "options": [
-                  "ABC",
-                  "A",
-                  "B",
-                  "C",
-                  "AB",
-                  "BC",
-                  "AC"
+                  "15 أشخاص",
+                  "10 أشخاص",
+                  "20 أشخاص"
                 ],
-                "why": "الدليل: أ: وماذا عن ترجمة مكتوبة؟ ب: العروض B."
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 10 أشخاص، ب 15 أشخاص، ج 20 أشخاص."
               }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 1
             }
           },
           {
             "id": "oesd-b2-m07-59",
-            "prompt": "Welche Angebote enthalten Fotopause?",
+            "prompt": "Angebot C · Umfang",
             "options": [
-              "C",
-              "AB",
-              "A",
-              "AC",
-              "BC",
-              "B",
-              "ABC"
+              "10 Personen",
+              "20 Personen",
+              "15 Personen"
             ],
-            "answer": 4,
-            "why": "Beleg: A: Und Fotopause? B: Das bieten B, C an.",
-            "evidence": "A: Und Fotopause? B: Das bieten B, C an.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 10 Personen, für B 15 Personen und für C 20 Personen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 10 Personen, für B 15 Personen und für C 20 Personen.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent pause photo ?",
+                "prompt": "Offre C · quantité",
                 "options": [
-                  "C",
-                  "AB",
-                  "A",
-                  "AC",
-                  "BC",
-                  "B",
-                  "ABC"
+                  "10 personnes",
+                  "20 personnes",
+                  "15 personnes"
                 ],
-                "why": "Passage justificatif : A : Et pause photo ? B : Offres B, C."
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 10 personnes, B : 15 personnes, C : 20 personnes."
               },
               "en": {
-                "prompt": "Which offers include photo break?",
+                "prompt": "Offer C · quantity",
                 "options": [
-                  "C",
-                  "AB",
-                  "A",
-                  "AC",
-                  "BC",
-                  "B",
-                  "ABC"
+                  "10 people",
+                  "20 people",
+                  "15 people"
                 ],
-                "why": "Evidence: A: And photo break? B: Offers B, C."
+                "why": "Evidence: A: What about quantity? B: A: 10 people, B: 15 people, C: 20 people."
               },
               "ar": {
-                "prompt": "أي عروض تشمل استراحة تصوير؟",
+                "prompt": "العرض C · الكمية",
                 "options": [
-                  "C",
-                  "AB",
-                  "A",
-                  "AC",
-                  "BC",
-                  "B",
-                  "ABC"
+                  "10 أشخاص",
+                  "20 أشخاص",
+                  "15 أشخاص"
                 ],
-                "why": "الدليل: أ: وماذا عن استراحة تصوير؟ ب: العروض B, C."
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 10 أشخاص، ب 15 أشخاص، ج 20 أشخاص."
               }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 2
             }
           },
           {
             "id": "oesd-b2-m07-60",
-            "prompt": "Welche Angebote enthalten Gruppenrabatt?",
+            "prompt": "Angebot A · Dauer",
             "options": [
-              "C",
-              "AB",
-              "BC",
-              "AC",
-              "A",
-              "B",
-              "ABC"
+              "40 Minuten",
+              "60 Minuten",
+              "80 Minuten"
             ],
             "answer": 1,
-            "why": "Beleg: A: Und Gruppenrabatt? B: Das bieten A, B an.",
-            "evidence": "A: Und Gruppenrabatt? B: Das bieten A, B an.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 80 Minuten und für C 40 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 80 Minuten und für C 40 Minuten.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent réduction groupe ?",
+                "prompt": "Offre A · durée",
                 "options": [
-                  "C",
-                  "AB",
-                  "BC",
-                  "AC",
-                  "A",
-                  "B",
-                  "ABC"
+                  "40 minutes",
+                  "60 minutes",
+                  "80 minutes"
                 ],
-                "why": "Passage justificatif : A : Et réduction groupe ? B : Offres A, B."
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 60 minutes, B : 80 minutes, C : 40 minutes."
               },
               "en": {
-                "prompt": "Which offers include group discount?",
+                "prompt": "Offer A · duration",
                 "options": [
-                  "C",
-                  "AB",
-                  "BC",
-                  "AC",
-                  "A",
-                  "B",
-                  "ABC"
+                  "40 minutes",
+                  "60 minutes",
+                  "80 minutes"
                 ],
-                "why": "Evidence: A: And group discount? B: Offers A, B."
+                "why": "Evidence: A: What about duration? B: A: 60 minutes, B: 80 minutes, C: 40 minutes."
               },
               "ar": {
-                "prompt": "أي عروض تشمل خصم مجموعة؟",
+                "prompt": "العرض A · المدة",
                 "options": [
-                  "C",
-                  "AB",
-                  "BC",
-                  "AC",
-                  "A",
-                  "B",
-                  "ABC"
+                  "40 دقيقة",
+                  "60 دقيقة",
+                  "80 دقيقة"
                 ],
-                "why": "الدليل: أ: وماذا عن خصم مجموعة؟ ب: العروض A, B."
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 60 دقيقة، ب 80 دقيقة، ج 40 دقيقة."
               }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m07-61",
+            "prompt": "Angebot B · Dauer",
+            "options": [
+              "80 Minuten",
+              "40 Minuten",
+              "60 Minuten"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 80 Minuten und für C 40 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 80 Minuten und für C 40 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · durée",
+                "options": [
+                  "80 minutes",
+                  "40 minutes",
+                  "60 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 60 minutes, B : 80 minutes, C : 40 minutes."
+              },
+              "en": {
+                "prompt": "Offer B · duration",
+                "options": [
+                  "80 minutes",
+                  "40 minutes",
+                  "60 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 60 minutes, B: 80 minutes, C: 40 minutes."
+              },
+              "ar": {
+                "prompt": "العرض B · المدة",
+                "options": [
+                  "80 دقيقة",
+                  "40 دقيقة",
+                  "60 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 60 دقيقة، ب 80 دقيقة، ج 40 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m07-62",
+            "prompt": "Angebot C · Dauer",
+            "options": [
+              "60 Minuten",
+              "80 Minuten",
+              "40 Minuten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 80 Minuten und für C 40 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 80 Minuten und für C 40 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · durée",
+                "options": [
+                  "60 minutes",
+                  "80 minutes",
+                  "40 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 60 minutes, B : 80 minutes, C : 40 minutes."
+              },
+              "en": {
+                "prompt": "Offer C · duration",
+                "options": [
+                  "60 minutes",
+                  "80 minutes",
+                  "40 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 60 minutes, B: 80 minutes, C: 40 minutes."
+              },
+              "ar": {
+                "prompt": "العرض C · المدة",
+                "options": [
+                  "60 دقيقة",
+                  "80 دقيقة",
+                  "40 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 60 دقيقة، ب 80 دقيقة، ج 40 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m07-63",
+            "prompt": "Angebot A · Zusatzangabe",
+            "options": [
+              "4 Sprachen",
+              "2 Sprachen",
+              "1 Sprache"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Sprachen, für B 1 Sprache und für C 2 Sprachen.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Sprachen, für B 1 Sprache und für C 2 Sprachen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · précision",
+                "options": [
+                  "4 langues",
+                  "2 langues",
+                  "1 langue"
+                ],
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 4 langues, B : 1 langue, C : 2 langues."
+              },
+              "en": {
+                "prompt": "Offer A · additional detail",
+                "options": [
+                  "4 languages",
+                  "2 languages",
+                  "1 language"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 4 languages, B: 1 language, C: 2 languages."
+              },
+              "ar": {
+                "prompt": "العرض A · تفصيل إضافي",
+                "options": [
+                  "4 لغات",
+                  "2 لغات",
+                  "1 لغة"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 4 لغات، ب 1 لغة، ج 2 لغات."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m07-64",
+            "prompt": "Angebot B · Zusatzangabe",
+            "options": [
+              "1 Sprache",
+              "2 Sprachen",
+              "4 Sprachen"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Sprachen, für B 1 Sprache und für C 2 Sprachen.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Sprachen, für B 1 Sprache und für C 2 Sprachen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · précision",
+                "options": [
+                  "1 langue",
+                  "2 langues",
+                  "4 langues"
+                ],
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 4 langues, B : 1 langue, C : 2 langues."
+              },
+              "en": {
+                "prompt": "Offer B · additional detail",
+                "options": [
+                  "1 language",
+                  "2 languages",
+                  "4 languages"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 4 languages, B: 1 language, C: 2 languages."
+              },
+              "ar": {
+                "prompt": "العرض B · تفصيل إضافي",
+                "options": [
+                  "1 لغة",
+                  "2 لغات",
+                  "4 لغات"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 4 لغات، ب 1 لغة، ج 2 لغات."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m07-65",
+            "prompt": "Angebot C · Zusatzangabe",
+            "options": [
+              "1 Sprache",
+              "2 Sprachen",
+              "4 Sprachen"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Sprachen, für B 1 Sprache und für C 2 Sprachen.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Sprachen, für B 1 Sprache und für C 2 Sprachen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · précision",
+                "options": [
+                  "1 langue",
+                  "2 langues",
+                  "4 langues"
+                ],
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 4 langues, B : 1 langue, C : 2 langues."
+              },
+              "en": {
+                "prompt": "Offer C · additional detail",
+                "options": [
+                  "1 language",
+                  "2 languages",
+                  "4 languages"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 4 languages, B: 1 language, C: 2 languages."
+              },
+              "ar": {
+                "prompt": "العرض C · تفصيل إضافي",
+                "options": [
+                  "1 لغة",
+                  "2 لغات",
+                  "4 لغات"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 4 لغات، ب 1 لغة، ج 2 لغات."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m07-66",
+            "prompt": "Angebot A · Bühnenzugang / Programmheft",
+            "options": [
+              "Programmheft",
+              "Beides",
+              "Bühnenzugang",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Bühnenzugang“ und welche „Programmheft“? B: Bühnenzugang gilt für C, Programmheft für A, C.",
+            "evidence": "A: Welche Angebote haben „Bühnenzugang“ und welche „Programmheft“? B: Bühnenzugang gilt für C, Programmheft für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · accès à la scène / programme papier",
+                "options": [
+                  "programme papier",
+                  "Les deux",
+                  "accès à la scène",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accès à la scène » et « programme papier » ? B : accès à la scène : C ; programme papier : A, C."
+              },
+              "en": {
+                "prompt": "Offer A · stage access / printed programme",
+                "options": [
+                  "printed programme",
+                  "Both",
+                  "stage access",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have stage access and printed programme? B: stage access: C; printed programme: A, C."
+              },
+              "ar": {
+                "prompt": "العرض A · وصول للمسرح / برنامج مطبوع",
+                "options": [
+                  "برنامج مطبوع",
+                  "كلاهما",
+                  "وصول للمسرح",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل وصول للمسرح وبرنامج مطبوع؟ ب: وصول للمسرح C، برنامج مطبوع A, C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 0,
+              "masks": [
+                2,
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-67",
+            "prompt": "Angebot B · Bühnenzugang / Programmheft",
+            "options": [
+              "Programmheft",
+              "Bühnenzugang",
+              "Beides",
+              "Keines"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Bühnenzugang“ und welche „Programmheft“? B: Bühnenzugang gilt für C, Programmheft für A, C.",
+            "evidence": "A: Welche Angebote haben „Bühnenzugang“ und welche „Programmheft“? B: Bühnenzugang gilt für C, Programmheft für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · accès à la scène / programme papier",
+                "options": [
+                  "programme papier",
+                  "accès à la scène",
+                  "Les deux",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accès à la scène » et « programme papier » ? B : accès à la scène : C ; programme papier : A, C."
+              },
+              "en": {
+                "prompt": "Offer B · stage access / printed programme",
+                "options": [
+                  "printed programme",
+                  "stage access",
+                  "Both",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have stage access and printed programme? B: stage access: C; printed programme: A, C."
+              },
+              "ar": {
+                "prompt": "العرض B · وصول للمسرح / برنامج مطبوع",
+                "options": [
+                  "برنامج مطبوع",
+                  "وصول للمسرح",
+                  "كلاهما",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل وصول للمسرح وبرنامج مطبوع؟ ب: وصول للمسرح C، برنامج مطبوع A, C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 1,
+              "masks": [
+                2,
+                1,
+                3,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-68",
+            "prompt": "Angebot C · Bühnenzugang / Programmheft",
+            "options": [
+              "Beides",
+              "Bühnenzugang",
+              "Programmheft",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Bühnenzugang“ und welche „Programmheft“? B: Bühnenzugang gilt für C, Programmheft für A, C.",
+            "evidence": "A: Welche Angebote haben „Bühnenzugang“ und welche „Programmheft“? B: Bühnenzugang gilt für C, Programmheft für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · accès à la scène / programme papier",
+                "options": [
+                  "Les deux",
+                  "accès à la scène",
+                  "programme papier",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accès à la scène » et « programme papier » ? B : accès à la scène : C ; programme papier : A, C."
+              },
+              "en": {
+                "prompt": "Offer C · stage access / printed programme",
+                "options": [
+                  "Both",
+                  "stage access",
+                  "printed programme",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have stage access and printed programme? B: stage access: C; printed programme: A, C."
+              },
+              "ar": {
+                "prompt": "العرض C · وصول للمسرح / برنامج مطبوع",
+                "options": [
+                  "كلاهما",
+                  "وصول للمسرح",
+                  "برنامج مطبوع",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل وصول للمسرح وبرنامج مطبوع؟ ب: وصول للمسرح C، برنامج مطبوع A, C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 2,
+              "masks": [
+                3,
+                1,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-69",
+            "prompt": "Angebot A · Programmheft / Untertitel",
+            "options": [
+              "Keines",
+              "Untertitel",
+              "Beides",
+              "Programmheft"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Programmheft“ und welche „Untertitel“? B: Programmheft gilt für A, C, Untertitel für B.",
+            "evidence": "A: Welche Angebote haben „Programmheft“ und welche „Untertitel“? B: Programmheft gilt für A, C, Untertitel für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · programme papier / sous-titres",
+                "options": [
+                  "Aucun",
+                  "sous-titres",
+                  "Les deux",
+                  "programme papier"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « programme papier » et « sous-titres » ? B : programme papier : A, C ; sous-titres : B."
+              },
+              "en": {
+                "prompt": "Offer A · printed programme / subtitles",
+                "options": [
+                  "Neither",
+                  "subtitles",
+                  "Both",
+                  "printed programme"
+                ],
+                "why": "Evidence: A: Which offers have printed programme and subtitles? B: printed programme: A, C; subtitles: B."
+              },
+              "ar": {
+                "prompt": "العرض A · برنامج مطبوع / ترجمة مكتوبة",
+                "options": [
+                  "لا شيء",
+                  "ترجمة مكتوبة",
+                  "كلاهما",
+                  "برنامج مطبوع"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل برنامج مطبوع وترجمة مكتوبة؟ ب: برنامج مطبوع A, C، ترجمة مكتوبة B."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 0,
+              "masks": [
+                0,
+                2,
+                3,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-70",
+            "prompt": "Angebot B · Programmheft / Untertitel",
+            "options": [
+              "Untertitel",
+              "Keines",
+              "Programmheft",
+              "Beides"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Programmheft“ und welche „Untertitel“? B: Programmheft gilt für A, C, Untertitel für B.",
+            "evidence": "A: Welche Angebote haben „Programmheft“ und welche „Untertitel“? B: Programmheft gilt für A, C, Untertitel für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · programme papier / sous-titres",
+                "options": [
+                  "sous-titres",
+                  "Aucun",
+                  "programme papier",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « programme papier » et « sous-titres » ? B : programme papier : A, C ; sous-titres : B."
+              },
+              "en": {
+                "prompt": "Offer B · printed programme / subtitles",
+                "options": [
+                  "subtitles",
+                  "Neither",
+                  "printed programme",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have printed programme and subtitles? B: printed programme: A, C; subtitles: B."
+              },
+              "ar": {
+                "prompt": "العرض B · برنامج مطبوع / ترجمة مكتوبة",
+                "options": [
+                  "ترجمة مكتوبة",
+                  "لا شيء",
+                  "برنامج مطبوع",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل برنامج مطبوع وترجمة مكتوبة؟ ب: برنامج مطبوع A, C، ترجمة مكتوبة B."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 1,
+              "masks": [
+                2,
+                0,
+                1,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-71",
+            "prompt": "Angebot C · Programmheft / Untertitel",
+            "options": [
+              "Beides",
+              "Untertitel",
+              "Programmheft",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Programmheft“ und welche „Untertitel“? B: Programmheft gilt für A, C, Untertitel für B.",
+            "evidence": "A: Welche Angebote haben „Programmheft“ und welche „Untertitel“? B: Programmheft gilt für A, C, Untertitel für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · programme papier / sous-titres",
+                "options": [
+                  "Les deux",
+                  "sous-titres",
+                  "programme papier",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « programme papier » et « sous-titres » ? B : programme papier : A, C ; sous-titres : B."
+              },
+              "en": {
+                "prompt": "Offer C · printed programme / subtitles",
+                "options": [
+                  "Both",
+                  "subtitles",
+                  "printed programme",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have printed programme and subtitles? B: printed programme: A, C; subtitles: B."
+              },
+              "ar": {
+                "prompt": "العرض C · برنامج مطبوع / ترجمة مكتوبة",
+                "options": [
+                  "كلاهما",
+                  "ترجمة مكتوبة",
+                  "برنامج مطبوع",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل برنامج مطبوع وترجمة مكتوبة؟ ب: برنامج مطبوع A, C، ترجمة مكتوبة B."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 2,
+              "masks": [
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-72",
+            "prompt": "Angebot A · Untertitel / Fotopause",
+            "options": [
+              "Keines",
+              "Fotopause",
+              "Beides",
+              "Untertitel"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Untertitel“ und welche „Fotopause“? B: Untertitel gilt für B, Fotopause für B, C.",
+            "evidence": "A: Welche Angebote haben „Untertitel“ und welche „Fotopause“? B: Untertitel gilt für B, Fotopause für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · sous-titres / pause photo",
+                "options": [
+                  "Aucun",
+                  "pause photo",
+                  "Les deux",
+                  "sous-titres"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « sous-titres » et « pause photo » ? B : sous-titres : B ; pause photo : B, C."
+              },
+              "en": {
+                "prompt": "Offer A · subtitles / photo break",
+                "options": [
+                  "Neither",
+                  "photo break",
+                  "Both",
+                  "subtitles"
+                ],
+                "why": "Evidence: A: Which offers have subtitles and photo break? B: subtitles: B; photo break: B, C."
+              },
+              "ar": {
+                "prompt": "العرض A · ترجمة مكتوبة / استراحة تصوير",
+                "options": [
+                  "لا شيء",
+                  "استراحة تصوير",
+                  "كلاهما",
+                  "ترجمة مكتوبة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل ترجمة مكتوبة واستراحة تصوير؟ ب: ترجمة مكتوبة B، استراحة تصوير B, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 0,
+              "masks": [
+                0,
+                2,
+                3,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-73",
+            "prompt": "Angebot B · Untertitel / Fotopause",
+            "options": [
+              "Fotopause",
+              "Keines",
+              "Beides",
+              "Untertitel"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Untertitel“ und welche „Fotopause“? B: Untertitel gilt für B, Fotopause für B, C.",
+            "evidence": "A: Welche Angebote haben „Untertitel“ und welche „Fotopause“? B: Untertitel gilt für B, Fotopause für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · sous-titres / pause photo",
+                "options": [
+                  "pause photo",
+                  "Aucun",
+                  "Les deux",
+                  "sous-titres"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « sous-titres » et « pause photo » ? B : sous-titres : B ; pause photo : B, C."
+              },
+              "en": {
+                "prompt": "Offer B · subtitles / photo break",
+                "options": [
+                  "photo break",
+                  "Neither",
+                  "Both",
+                  "subtitles"
+                ],
+                "why": "Evidence: A: Which offers have subtitles and photo break? B: subtitles: B; photo break: B, C."
+              },
+              "ar": {
+                "prompt": "العرض B · ترجمة مكتوبة / استراحة تصوير",
+                "options": [
+                  "استراحة تصوير",
+                  "لا شيء",
+                  "كلاهما",
+                  "ترجمة مكتوبة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل ترجمة مكتوبة واستراحة تصوير؟ ب: ترجمة مكتوبة B، استراحة تصوير B, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 1,
+              "masks": [
+                2,
+                0,
+                3,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-74",
+            "prompt": "Angebot C · Untertitel / Fotopause",
+            "options": [
+              "Untertitel",
+              "Fotopause",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Untertitel“ und welche „Fotopause“? B: Untertitel gilt für B, Fotopause für B, C.",
+            "evidence": "A: Welche Angebote haben „Untertitel“ und welche „Fotopause“? B: Untertitel gilt für B, Fotopause für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · sous-titres / pause photo",
+                "options": [
+                  "sous-titres",
+                  "pause photo",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « sous-titres » et « pause photo » ? B : sous-titres : B ; pause photo : B, C."
+              },
+              "en": {
+                "prompt": "Offer C · subtitles / photo break",
+                "options": [
+                  "subtitles",
+                  "photo break",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have subtitles and photo break? B: subtitles: B; photo break: B, C."
+              },
+              "ar": {
+                "prompt": "العرض C · ترجمة مكتوبة / استراحة تصوير",
+                "options": [
+                  "ترجمة مكتوبة",
+                  "استراحة تصوير",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل ترجمة مكتوبة واستراحة تصوير؟ ب: ترجمة مكتوبة B، استراحة تصوير B, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 2,
+              "masks": [
+                1,
+                2,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-75",
+            "prompt": "Angebot A · Fotopause / Gruppenrabatt",
+            "options": [
+              "Gruppenrabatt",
+              "Beides",
+              "Fotopause",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Fotopause“ und welche „Gruppenrabatt“? B: Fotopause gilt für B, C, Gruppenrabatt für A, B.",
+            "evidence": "A: Welche Angebote haben „Fotopause“ und welche „Gruppenrabatt“? B: Fotopause gilt für B, C, Gruppenrabatt für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · pause photo / réduction groupe",
+                "options": [
+                  "réduction groupe",
+                  "Les deux",
+                  "pause photo",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « pause photo » et « réduction groupe » ? B : pause photo : B, C ; réduction groupe : A, B."
+              },
+              "en": {
+                "prompt": "Offer A · photo break / group discount",
+                "options": [
+                  "group discount",
+                  "Both",
+                  "photo break",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have photo break and group discount? B: photo break: B, C; group discount: A, B."
+              },
+              "ar": {
+                "prompt": "العرض A · استراحة تصوير / خصم مجموعة",
+                "options": [
+                  "خصم مجموعة",
+                  "كلاهما",
+                  "استراحة تصوير",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل استراحة تصوير وخصم مجموعة؟ ب: استراحة تصوير B, C، خصم مجموعة A, B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 0,
+              "masks": [
+                2,
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-76",
+            "prompt": "Angebot B · Fotopause / Gruppenrabatt",
+            "options": [
+              "Gruppenrabatt",
+              "Beides",
+              "Fotopause",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Fotopause“ und welche „Gruppenrabatt“? B: Fotopause gilt für B, C, Gruppenrabatt für A, B.",
+            "evidence": "A: Welche Angebote haben „Fotopause“ und welche „Gruppenrabatt“? B: Fotopause gilt für B, C, Gruppenrabatt für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · pause photo / réduction groupe",
+                "options": [
+                  "réduction groupe",
+                  "Les deux",
+                  "pause photo",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « pause photo » et « réduction groupe » ? B : pause photo : B, C ; réduction groupe : A, B."
+              },
+              "en": {
+                "prompt": "Offer B · photo break / group discount",
+                "options": [
+                  "group discount",
+                  "Both",
+                  "photo break",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have photo break and group discount? B: photo break: B, C; group discount: A, B."
+              },
+              "ar": {
+                "prompt": "العرض B · استراحة تصوير / خصم مجموعة",
+                "options": [
+                  "خصم مجموعة",
+                  "كلاهما",
+                  "استراحة تصوير",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل استراحة تصوير وخصم مجموعة؟ ب: استراحة تصوير B, C، خصم مجموعة A, B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 1,
+              "masks": [
+                2,
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-77",
+            "prompt": "Angebot C · Fotopause / Gruppenrabatt",
+            "options": [
+              "Keines",
+              "Fotopause",
+              "Gruppenrabatt",
+              "Beides"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Fotopause“ und welche „Gruppenrabatt“? B: Fotopause gilt für B, C, Gruppenrabatt für A, B.",
+            "evidence": "A: Welche Angebote haben „Fotopause“ und welche „Gruppenrabatt“? B: Fotopause gilt für B, C, Gruppenrabatt für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · pause photo / réduction groupe",
+                "options": [
+                  "Aucun",
+                  "pause photo",
+                  "réduction groupe",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « pause photo » et « réduction groupe » ? B : pause photo : B, C ; réduction groupe : A, B."
+              },
+              "en": {
+                "prompt": "Offer C · photo break / group discount",
+                "options": [
+                  "Neither",
+                  "photo break",
+                  "group discount",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have photo break and group discount? B: photo break: B, C; group discount: A, B."
+              },
+              "ar": {
+                "prompt": "العرض C · استراحة تصوير / خصم مجموعة",
+                "options": [
+                  "لا شيء",
+                  "استراحة تصوير",
+                  "خصم مجموعة",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل استراحة تصوير وخصم مجموعة؟ ب: استراحة تصوير B, C، خصم مجموعة A, B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 2,
+              "masks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-78",
+            "prompt": "Angebot A · Gruppenrabatt / Bühnenzugang",
+            "options": [
+              "Bühnenzugang",
+              "Beides",
+              "Keines",
+              "Gruppenrabatt"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Gruppenrabatt“ und welche „Bühnenzugang“? B: Gruppenrabatt gilt für A, B, Bühnenzugang für C.",
+            "evidence": "A: Welche Angebote haben „Gruppenrabatt“ und welche „Bühnenzugang“? B: Gruppenrabatt gilt für A, B, Bühnenzugang für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · réduction groupe / accès à la scène",
+                "options": [
+                  "accès à la scène",
+                  "Les deux",
+                  "Aucun",
+                  "réduction groupe"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « réduction groupe » et « accès à la scène » ? B : réduction groupe : A, B ; accès à la scène : C."
+              },
+              "en": {
+                "prompt": "Offer A · group discount / stage access",
+                "options": [
+                  "stage access",
+                  "Both",
+                  "Neither",
+                  "group discount"
+                ],
+                "why": "Evidence: A: Which offers have group discount and stage access? B: group discount: A, B; stage access: C."
+              },
+              "ar": {
+                "prompt": "العرض A · خصم مجموعة / وصول للمسرح",
+                "options": [
+                  "وصول للمسرح",
+                  "كلاهما",
+                  "لا شيء",
+                  "خصم مجموعة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خصم مجموعة ووصول للمسرح؟ ب: خصم مجموعة A, B، وصول للمسرح C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 0,
+              "masks": [
+                2,
+                3,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-79",
+            "prompt": "Angebot B · Gruppenrabatt / Bühnenzugang",
+            "options": [
+              "Keines",
+              "Beides",
+              "Bühnenzugang",
+              "Gruppenrabatt"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Gruppenrabatt“ und welche „Bühnenzugang“? B: Gruppenrabatt gilt für A, B, Bühnenzugang für C.",
+            "evidence": "A: Welche Angebote haben „Gruppenrabatt“ und welche „Bühnenzugang“? B: Gruppenrabatt gilt für A, B, Bühnenzugang für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · réduction groupe / accès à la scène",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "accès à la scène",
+                  "réduction groupe"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « réduction groupe » et « accès à la scène » ? B : réduction groupe : A, B ; accès à la scène : C."
+              },
+              "en": {
+                "prompt": "Offer B · group discount / stage access",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "stage access",
+                  "group discount"
+                ],
+                "why": "Evidence: A: Which offers have group discount and stage access? B: group discount: A, B; stage access: C."
+              },
+              "ar": {
+                "prompt": "العرض B · خصم مجموعة / وصول للمسرح",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "وصول للمسرح",
+                  "خصم مجموعة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خصم مجموعة ووصول للمسرح؟ ب: خصم مجموعة A, B، وصول للمسرح C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 1,
+              "masks": [
+                0,
+                3,
+                2,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m07-80",
+            "prompt": "Angebot C · Gruppenrabatt / Bühnenzugang",
+            "options": [
+              "Gruppenrabatt",
+              "Beides",
+              "Keines",
+              "Bühnenzugang"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Gruppenrabatt“ und welche „Bühnenzugang“? B: Gruppenrabatt gilt für A, B, Bühnenzugang für C.",
+            "evidence": "A: Welche Angebote haben „Gruppenrabatt“ und welche „Bühnenzugang“? B: Gruppenrabatt gilt für A, B, Bühnenzugang für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · réduction groupe / accès à la scène",
+                "options": [
+                  "réduction groupe",
+                  "Les deux",
+                  "Aucun",
+                  "accès à la scène"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « réduction groupe » et « accès à la scène » ? B : réduction groupe : A, B ; accès à la scène : C."
+              },
+              "en": {
+                "prompt": "Offer C · group discount / stage access",
+                "options": [
+                  "group discount",
+                  "Both",
+                  "Neither",
+                  "stage access"
+                ],
+                "why": "Evidence: A: Which offers have group discount and stage access? B: group discount: A, B; stage access: C."
+              },
+              "ar": {
+                "prompt": "العرض C · خصم مجموعة / وصول للمسرح",
+                "options": [
+                  "خصم مجموعة",
+                  "كلاهما",
+                  "لا شيء",
+                  "وصول للمسرح"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خصم مجموعة ووصول للمسرح؟ ب: خصم مجموعة A, B، وصول للمسرح C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 2,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
             }
           }
         ],
@@ -2430,11 +3440,11 @@
             "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
           }
         },
-        "audio_transcript": "A: Wir vergleichen heute drei Theaterführungen. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 15 Uhr, B: 17 Uhr, C: 13 Uhr.\nA: Was gilt bei Preis? B: A: 19 Euro, B: 9 Euro, C: 14 Euro.\nA: Was gilt bei Umfang? B: A: 10 Personen, B: 15 Personen, C: 20 Personen.\nA: Was gilt bei Dauer? B: A: 60 Minuten, B: 80 Minuten, C: 40 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 4 Sprachen, B: 1 Sprache, C: 2 Sprachen.\nA: Und Bühnenzugang? B: Das bieten C an.\nA: Und Programmheft? B: Das bieten A, C an.\nA: Und Untertitel? B: Das bieten B an.\nA: Und Fotopause? B: Das bieten B, C an.\nA: Und Gruppenrabatt? B: Das bieten A, B an.",
+        "audio_transcript": "A: Wir vergleichen heute drei Theaterführungen. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 15 Uhr, für B 17 Uhr und für C 13 Uhr.\nA: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 19 Euro, für B 9 Euro und für C 14 Euro.\nA: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 10 Personen, für B 15 Personen und für C 20 Personen.\nA: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 60 Minuten, für B 80 Minuten und für C 40 Minuten.\nA: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Sprachen, für B 1 Sprache und für C 2 Sprachen.\nA: Welche Angebote haben „Bühnenzugang“ und welche „Programmheft“? B: Bühnenzugang gilt für C, Programmheft für A, C.\nA: Welche Angebote haben „Programmheft“ und welche „Untertitel“? B: Programmheft gilt für A, C, Untertitel für B.\nA: Welche Angebote haben „Untertitel“ und welche „Fotopause“? B: Untertitel gilt für B, Fotopause für B, C.\nA: Welche Angebote haben „Fotopause“ und welche „Gruppenrabatt“? B: Fotopause gilt für B, C, Gruppenrabatt für A, B.\nA: Welche Angebote haben „Gruppenrabatt“ und welche „Bühnenzugang“? B: Gruppenrabatt gilt für A, B, Bühnenzugang für C.",
         "audio_translations": {
-          "fr": "A : Comparons trois visites de théâtre. B : Regardons les détails.\nA : Pour début ? B : A : 15 Uhr, B : 17 Uhr, C : 13 Uhr.\nA : Pour prix ? B : A : 19 Euro, B : 9 Euro, C : 14 Euro.\nA : Pour quantité ? B : A : 10 Personen, B : 15 Personen, C : 20 Personen.\nA : Pour durée ? B : A : 60 Minuten, B : 80 Minuten, C : 40 Minuten.\nA : Pour précision ? B : A : 4 Sprachen, B : 1 Sprache, C : 2 Sprachen.\nA : Et accès à la scène ? B : Offres C.\nA : Et programme papier ? B : Offres A, C.\nA : Et sous-titres ? B : Offres B.\nA : Et pause photo ? B : Offres B, C.\nA : Et réduction groupe ? B : Offres A, B.",
-          "en": "A: Let us compare three theatre tours. B: Let us check the details.\nA: What about start? B: A: 15 Uhr, B: 17 Uhr, C: 13 Uhr.\nA: What about price? B: A: 19 Euro, B: 9 Euro, C: 14 Euro.\nA: What about quantity? B: A: 10 Personen, B: 15 Personen, C: 20 Personen.\nA: What about duration? B: A: 60 Minuten, B: 80 Minuten, C: 40 Minuten.\nA: What about additional detail? B: A: 4 Sprachen, B: 1 Sprache, C: 2 Sprachen.\nA: And stage access? B: Offers C.\nA: And printed programme? B: Offers A, C.\nA: And subtitles? B: Offers B.\nA: And photo break? B: Offers B, C.\nA: And group discount? B: Offers A, B.",
-          "ar": "أ: نقارن اليوم ثلاث جولات مسرحية. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 15 Uhr، ب 17 Uhr، ج 13 Uhr.\nأ: ماذا عن السعر؟ ب: أ 19 Euro، ب 9 Euro، ج 14 Euro.\nأ: ماذا عن الكمية؟ ب: أ 10 Personen، ب 15 Personen، ج 20 Personen.\nأ: ماذا عن المدة؟ ب: أ 60 Minuten، ب 80 Minuten، ج 40 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 4 Sprachen، ب 1 Sprache، ج 2 Sprachen.\nأ: وماذا عن وصول للمسرح؟ ب: العروض C.\nأ: وماذا عن برنامج مطبوع؟ ب: العروض A, C.\nأ: وماذا عن ترجمة مكتوبة؟ ب: العروض B.\nأ: وماذا عن استراحة تصوير؟ ب: العروض B, C.\nأ: وماذا عن خصم مجموعة؟ ب: العروض A, B."
+          "fr": "A : Comparons trois visites de théâtre. B : Regardons les détails.\nA : Pour « début » ? B : A : 15 h, B : 17 h, C : 13 h.\nA : Pour « prix » ? B : A : 19 euros, B : 9 euros, C : 14 euros.\nA : Pour « quantité » ? B : A : 10 personnes, B : 15 personnes, C : 20 personnes.\nA : Pour « durée » ? B : A : 60 minutes, B : 80 minutes, C : 40 minutes.\nA : Pour « précision » ? B : A : 4 langues, B : 1 langue, C : 2 langues.\nA : Quelles offres ont « accès à la scène » et « programme papier » ? B : accès à la scène : C ; programme papier : A, C.\nA : Quelles offres ont « programme papier » et « sous-titres » ? B : programme papier : A, C ; sous-titres : B.\nA : Quelles offres ont « sous-titres » et « pause photo » ? B : sous-titres : B ; pause photo : B, C.\nA : Quelles offres ont « pause photo » et « réduction groupe » ? B : pause photo : B, C ; réduction groupe : A, B.\nA : Quelles offres ont « réduction groupe » et « accès à la scène » ? B : réduction groupe : A, B ; accès à la scène : C.",
+          "en": "A: Let us compare three theatre tours. B: Let us check the details.\nA: What about start? B: A: 15 o’clock, B: 17 o’clock, C: 13 o’clock.\nA: What about price? B: A: 19 euros, B: 9 euros, C: 14 euros.\nA: What about quantity? B: A: 10 people, B: 15 people, C: 20 people.\nA: What about duration? B: A: 60 minutes, B: 80 minutes, C: 40 minutes.\nA: What about additional detail? B: A: 4 languages, B: 1 language, C: 2 languages.\nA: Which offers have stage access and printed programme? B: stage access: C; printed programme: A, C.\nA: Which offers have printed programme and subtitles? B: printed programme: A, C; subtitles: B.\nA: Which offers have subtitles and photo break? B: subtitles: B; photo break: B, C.\nA: Which offers have photo break and group discount? B: photo break: B, C; group discount: A, B.\nA: Which offers have group discount and stage access? B: group discount: A, B; stage access: C.",
+          "ar": "أ: نقارن اليوم ثلاث جولات مسرحية. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ الساعة 15، ب الساعة 17، ج الساعة 13.\nأ: ماذا عن السعر؟ ب: أ 19 يورو، ب 9 يورو، ج 14 يورو.\nأ: ماذا عن الكمية؟ ب: أ 10 أشخاص، ب 15 أشخاص، ج 20 أشخاص.\nأ: ماذا عن المدة؟ ب: أ 60 دقيقة، ب 80 دقيقة، ج 40 دقيقة.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 4 لغات، ب 1 لغة، ج 2 لغات.\nأ: أي عروض تشمل وصول للمسرح وبرنامج مطبوع؟ ب: وصول للمسرح C، برنامج مطبوع A, C.\nأ: أي عروض تشمل برنامج مطبوع وترجمة مكتوبة؟ ب: برنامج مطبوع A, C، ترجمة مكتوبة B.\nأ: أي عروض تشمل ترجمة مكتوبة واستراحة تصوير؟ ب: ترجمة مكتوبة B، استراحة تصوير B, C.\nأ: أي عروض تشمل استراحة تصوير وخصم مجموعة؟ ب: استراحة تصوير B, C، خصم مجموعة A, B.\nأ: أي عروض تشمل خصم مجموعة ووصول للمسرح؟ ب: خصم مجموعة A, B، وصول للمسرح C."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2453,7 +3463,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m07-62",
+            "id": "oesd-b2-m07-82",
             "prompt": "Ihr Verein braucht eine Bestätigung für einen barrierefreien Eingang. Schreiben Sie an den Saalbetreiber.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
             "options": [],
             "response_type": "text",
@@ -2496,7 +3506,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m07-63",
+            "id": "oesd-b2-m07-83",
             "prompt": "Sollte Weiterbildung während der Arbeitszeit stattfinden?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
             "options": [],
             "response_type": "text",
@@ -2546,7 +3556,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m07-64",
+            "id": "oesd-b2-m07-84",
             "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten kleine Vereine öffentliche Zuschüsse erhalten?",
             "options": [],
             "response_type": "audio",
@@ -2589,7 +3599,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m07-61",
+            "id": "oesd-b2-m07-81",
             "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten kleine Vereine öffentliche Zuschüsse erhalten?",
             "options": [],
             "response_type": "audio",
@@ -2639,7 +3649,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m07-65",
+            "id": "oesd-b2-m07-85",
             "prompt": "Sollten kleine Vereine öffentliche Zuschüsse erhalten?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
             "options": [],
             "response_type": "audio",

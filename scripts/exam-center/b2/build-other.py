@@ -57,7 +57,7 @@ def generate(provider,m,p):
         # Aufgabe 1: five three-choice questions on a single report.
         labs=p['findings']
         read=[P('Aufgabe 1 · Reportage',L('Lesen Sie den Bericht und wählen Sie A, B oder C.','Lisez le reportage et choisissez A, B ou C.','Read the report and choose A, B or C.','اقرأ التقرير واختر A أو B أو C.'),
-            [q(focuses[i],[findings[i],findings[(i+2)%6],findings[(i+4)%6]],0,findings[i]) for i in range(5)],[(topic,join([contexts(provider)[m-1]]+findings))])]
+            [q(focuses[i],[findings[i],false_claims[(i//2)%3],findings[(i+2)%6]] if i%2 else [findings[i],findings[(i+2)%6],findings[(i+4)%6]],0,findings[i]) for i in range(5)],[(topic,join([contexts(provider)[m-1]]+findings))])]
         # Five short texts are matched to ten headings; headings are not the texts.
         hs=focuses[:5]+[focuses[5]]+rules
         order=list(range(10));rng.shuffle(order)
@@ -126,32 +126,51 @@ def generate(provider,m,p):
           'A: Let us compare '+title['en']+'. B: Let us check the details.',
           'أ: نقارن اليوم '+title['ar']+'. ب: لنراجع التفاصيل.')]
         qs=[]
-        for i,(label,values) in enumerate(rows):
-            if i<5:
-                opts=values
-                turns.append(L('A: Was gilt bei '+label['de']+'? B: A: '+values[0]['de']+', B: '+values[1]['de']+', C: '+values[2]['de']+'.',
-                  'A : Pour '+label['fr']+' ? B : A : '+values[0]['fr']+', B : '+values[1]['fr']+', C : '+values[2]['fr']+'.',
-                  'A: What about '+label['en']+'? B: A: '+values[0]['en']+', B: '+values[1]['en']+', C: '+values[2]['en']+'.',
-                  'أ: ماذا عن '+label['ar']+'؟ ب: أ '+values[0]['ar']+'، ب '+values[1]['ar']+'، ج '+values[2]['ar']+'.'))
-                # Select a requested offer, rather than echoing a value in the question.
-                target=(m+i)%3
-                prompt=L('Welche Angabe gilt für Angebot '+'ABC'[target]+' bei '+label['de']+'?',
-                  'Quelle valeur pour l’offre '+'ABC'[target]+' : '+label['fr']+' ?',
-                  'What is '+label['en']+' for offer '+'ABC'[target]+'?',
-                  'ما قيمة '+label['ar']+' للعرض '+'ABC'[target]+'؟')
-                qs.append(q(prompt,opts,target,turns[-1]))
-            else:
-                letters='ABC'; present=''.join(c for c,yes in zip(letters,values) if yes)
-                combos=['A','B','C','AB','AC','BC','ABC']
-                turns.append(L('A: Und '+label['de']+'? B: Das bieten '+', '.join(c for c,yes in zip(letters,values) if yes)+' an.',
-                  'A : Et '+label['fr']+' ? B : Offres '+', '.join(c for c,yes in zip(letters,values) if yes)+'.',
-                  'A: And '+label['en']+'? B: Offers '+', '.join(c for c,yes in zip(letters,values) if yes)+'.',
-                  'أ: وماذا عن '+label['ar']+'؟ ب: العروض '+', '.join(c for c,yes in zip(letters,values) if yes)+'.'))
-                prompt=L('Welche Angebote enthalten '+label['de']+'?',
-                  'Quelles offres incluent '+label['fr']+' ?',
-                  'Which offers include '+label['en']+'?',
-                  'أي عروض تشمل '+label['ar']+'؟')
-                qs.append(q(prompt,[lit(c) for c in combos],combos.index(present),turns[-1]))
+        def append_turn(de,fr,en,ar):
+            v=L(de,fr,en,ar)
+            turns.append(v)
+            return v
+        for i,(label,values) in enumerate(rows[:5]):
+            speech=append_turn(
+              'A: Was gilt beim Merkmal „'+label['de']+'“? B: Für Angebot A gilt '+values[0]['de']+', für B '+values[1]['de']+' und für C '+values[2]['de']+'.',
+              'A : Pour « '+label['fr']+' » ? B : A : '+values[0]['fr']+', B : '+values[1]['fr']+', C : '+values[2]['fr']+'.',
+              'A: What about '+label['en']+'? B: A: '+values[0]['en']+', B: '+values[1]['en']+', C: '+values[2]['en']+'.',
+              'أ: ماذا عن '+label['ar']+'؟ ب: أ '+values[0]['ar']+'، ب '+values[1]['ar']+'، ج '+values[2]['ar']+'.')
+            for target in range(3):
+                letter='ABC'[target]
+                prompt=L('Angebot '+letter+' · '+label['de'],
+                         'Offre '+letter+' · '+label['fr'],
+                         'Offer '+letter+' · '+label['en'],
+                         'العرض '+letter+' · '+label['ar'])
+                item=q(prompt,values,target,speech)
+                item['measurement']={'row':i,'column':target}
+                qs.append(item)
+        # Each feature row compares two independent features across all three offers.
+        # The fifth feature is paired with the first on the last row.
+        for j in range(5):
+            label1,mask1=rows[5+j]
+            label2,mask2=rows[5+(j+1)%5]
+            letters='ABC'
+            def present(mask):return ', '.join(c for c,yes in zip(letters,mask) if yes)
+            speech=append_turn(
+              'A: Welche Angebote haben „'+label1['de']+'“ und welche „'+label2['de']+'“? B: '+label1['de']+' gilt für '+present(mask1)+', '+label2['de']+' für '+present(mask2)+'.',
+              'A : Quelles offres ont « '+label1['fr']+' » et « '+label2['fr']+' » ? B : '+label1['fr']+' : '+present(mask1)+' ; '+label2['fr']+' : '+present(mask2)+'.',
+              'A: Which offers have '+label1['en']+' and '+label2['en']+'? B: '+label1['en']+': '+present(mask1)+'; '+label2['en']+': '+present(mask2)+'.',
+              'أ: أي عروض تشمل '+label1['ar']+' و'+label2['ar']+'؟ ب: '+label1['ar']+' '+present(mask1)+'، '+label2['ar']+' '+present(mask2)+'.')
+            for target in range(3):
+                letter=letters[target]
+                prompt=L('Angebot '+letter+' · '+label1['de']+' / '+label2['de'],
+                         'Offre '+letter+' · '+label1['fr']+' / '+label2['fr'],
+                         'Offer '+letter+' · '+label1['en']+' / '+label2['en'],
+                         'العرض '+letter+' · '+label1['ar']+' / '+label2['ar'])
+                opts=[L('Keines','Aucun','Neither','لا شيء'),label1,label2,
+                      L('Beides','Les deux','Both','كلاهما')]
+                masks=[0,1,2,3]
+                item=q(prompt,opts,int(mask1[target])+2*int(mask2[target]),speech)
+                # Keep the shuffled display indices mapped to selected feature bits.
+                item['measurement']={'row':5+j,'column':target,'masks':[
+                    next(k for k,o in enumerate(opts) if o['de']==display) for display in item['options']]}
+                qs.append(item)
         listen.append(P('Aufgabe 2 · Vergleichsgespräch',L('Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.',
           'Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes.',
           'Listen once and compare the three offers. Select the matching information.',
@@ -163,7 +182,7 @@ def generate(provider,m,p):
           [q(L('Text '+str(i+1),'Texte '+str(i+1),'Text '+str(i+1),'النص '+str(i+1)),hs,i,views[i]) for i in range(5)],
           [(lit(chr(65+i)),v) for i,v in enumerate(hs)]+[(lit('Texte 1–5'),join(views[:5],'\n'))])]
         read.append(P('Teil 2 · Detailverstehen',L('Lesen Sie den Bericht und wählen Sie A, B oder C.','Lisez le rapport et choisissez A, B ou C.','Read the report and choose A, B or C.','اقرأ التقرير واختر A أو B أو C.'),
-          [q(focuses[i],[findings[i],findings[(i+2)%6],findings[(i+4)%6]],0,findings[i]) for i in range(5)],[(topic,join([contexts(provider)[m-1]]+findings))]))
+          [q(focuses[i],[findings[i],false_claims[(i//2)%3],findings[(i+2)%6]] if i%2 else [findings[i],findings[(i+2)%6],findings[(i+4)%6]],0,findings[i]) for i in range(5)],[(topic,join([contexts(provider)[m-1]]+findings))]))
         # Twelve notices for ten situations. Two situations have no matching notice.
         from telc_notices import load as extra_notices
         extra=extra_notices()[m-1]

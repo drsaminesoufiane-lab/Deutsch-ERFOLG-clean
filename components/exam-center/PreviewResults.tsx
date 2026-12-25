@@ -1,5 +1,5 @@
 'use client'
-import {assess,scoreProfile,receptivePoints} from '@/lib/exam-center/scoring'
+import {assess,scoreProfile,receptivePoints,osdB2ListeningPoints} from '@/lib/exam-center/scoring'
 import {names,score,questionKey,isCorrect,type Content,type Language,type Session,type Skill} from '@/lib/exam-center/engine'
 import s from './center.module.css'
 const labels={
@@ -20,7 +20,7 @@ export function PreviewResults({session,catalog,skills,lang,onEstimate}:{session
   const parts=catalog[skill]?.parts??[]
   const totals=parts.map(p=>p.questions.filter(q=>q.answer!==undefined).length)
   const correct=parts.map(p=>p.questions.filter(q=>isCorrect(q,session.answers[questionKey(skill,q.id)])).length)
-  const value=open?session.estimates?.[skill]:receptivePoints(session.provider,session.level,skill,correct,totals)
+  const value=open?session.estimates?.[skill]:session.provider==='oesd'&&session.level==='b2'&&skill==='hoeren'?osdB2ListeningPoints(parts.map(p=>p.questions),session.answers):receptivePoints(session.provider,session.level,skill,correct,totals)
   if(value!==undefined)points[skill]=value
   return {skill,max,result,open,value}
  })

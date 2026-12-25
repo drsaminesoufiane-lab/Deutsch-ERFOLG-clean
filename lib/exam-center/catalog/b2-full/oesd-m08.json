@@ -53,8 +53,8 @@
             "id": "oesd-b2-m08-2",
             "prompt": "erste Prüfung",
             "options": [
-              "Schäden werden anonymisiert ausgewertet.",
               "Die Reparatur dauert meist zwei Tage.",
+              "Die Werkstatt prüft zuerst die Beleuchtung.",
               "Die Werkstatt prüft Bremsen zuerst."
             ],
             "answer": 2,
@@ -64,8 +64,8 @@
               "fr": {
                 "prompt": "premier contrôle",
                 "options": [
-                  "Les dégâts sont analysés sans noms.",
                   "La réparation prend souvent deux jours.",
+                  "L’atelier vérifie d’abord l’éclairage.",
                   "L’atelier vérifie d’abord les freins."
                 ],
                 "why": "Passage justificatif : L’atelier vérifie d’abord les freins."
@@ -73,8 +73,8 @@
               "en": {
                 "prompt": "first check",
                 "options": [
-                  "Damage is analysed anonymously.",
                   "Repairs usually take two days.",
+                  "The workshop checks lights first.",
                   "The workshop checks brakes first."
                 ],
                 "why": "Evidence: The workshop checks brakes first."
@@ -82,8 +82,8 @@
               "ar": {
                 "prompt": "الفحص الأول",
                 "options": [
-                  "تحلل الأضرار دون أسماء.",
                   "يستغرق الإصلاح يومين عادة.",
+                  "تفحص الورشة الإضاءة أولا.",
                   "تفحص الورشة المكابح أولا."
                 ],
                 "why": "الدليل: تفحص الورشة المكابح أولا."
@@ -135,9 +135,9 @@
             "id": "oesd-b2-m08-4",
             "prompt": "Reparaturdauer",
             "options": [
-              "Die Werkstatt prüft Bremsen zuerst.",
+              "Schäden werden anonymisiert ausgewertet.",
               "Die Reparatur dauert meist zwei Tage.",
-              "Schäden werden anonymisiert ausgewertet."
+              "Die Reparatur dauert meistens eine Woche."
             ],
             "answer": 1,
             "why": "Beleg: Die Reparatur dauert meist zwei Tage.",
@@ -146,27 +146,27 @@
               "fr": {
                 "prompt": "durée réparation",
                 "options": [
-                  "L’atelier vérifie d’abord les freins.",
+                  "Les dégâts sont analysés sans noms.",
                   "La réparation prend souvent deux jours.",
-                  "Les dégâts sont analysés sans noms."
+                  "La réparation dure généralement une semaine."
                 ],
                 "why": "Passage justificatif : La réparation prend souvent deux jours."
               },
               "en": {
                 "prompt": "repair duration",
                 "options": [
-                  "The workshop checks brakes first.",
+                  "Damage is analysed anonymously.",
                   "Repairs usually take two days.",
-                  "Damage is analysed anonymously."
+                  "Repairs usually take a week."
                 ],
                 "why": "Evidence: Repairs usually take two days."
               },
               "ar": {
                 "prompt": "مدة الإصلاح",
                 "options": [
-                  "تفحص الورشة المكابح أولا.",
+                  "تحلل الأضرار دون أسماء.",
                   "يستغرق الإصلاح يومين عادة.",
-                  "تحلل الأضرار دون أسماء."
+                  "يستغرق الإصلاح عادة أسبوعا."
                 ],
                 "why": "الدليل: يستغرق الإصلاح يومين عادة."
               }
@@ -1928,492 +1928,1502 @@
         "questions": [
           {
             "id": "oesd-b2-m08-51",
-            "prompt": "Welche Angabe gilt für Angebot C bei Beginn?",
+            "prompt": "Angebot A · Beginn",
             "options": [
               "8 Uhr",
               "10 Uhr",
               "9 Uhr"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Was gilt bei Beginn? B: A: 10 Uhr, B: 8 Uhr, C: 9 Uhr.",
-            "evidence": "A: Was gilt bei Beginn? B: A: 10 Uhr, B: 8 Uhr, C: 9 Uhr.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 8 Uhr und für C 9 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 8 Uhr und für C 9 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : début ?",
+                "prompt": "Offre A · début",
                 "options": [
-                  "8 Uhr",
-                  "10 Uhr",
-                  "9 Uhr"
+                  "8 h",
+                  "10 h",
+                  "9 h"
                 ],
-                "why": "Passage justificatif : A : Pour début ? B : A : 10 Uhr, B : 8 Uhr, C : 9 Uhr."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 10 h, B : 8 h, C : 9 h."
               },
               "en": {
-                "prompt": "What is start for offer C?",
+                "prompt": "Offer A · start",
                 "options": [
-                  "8 Uhr",
-                  "10 Uhr",
-                  "9 Uhr"
+                  "8 o’clock",
+                  "10 o’clock",
+                  "9 o’clock"
                 ],
-                "why": "Evidence: A: What about start? B: A: 10 Uhr, B: 8 Uhr, C: 9 Uhr."
+                "why": "Evidence: A: What about start? B: A: 10 o’clock, B: 8 o’clock, C: 9 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة البداية للعرض C؟",
+                "prompt": "العرض A · البداية",
                 "options": [
-                  "8 Uhr",
-                  "10 Uhr",
-                  "9 Uhr"
+                  "الساعة 8",
+                  "الساعة 10",
+                  "الساعة 9"
                 ],
-                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 10 Uhr، ب 8 Uhr، ج 9 Uhr."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 10، ب الساعة 8، ج الساعة 9."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m08-52",
-            "prompt": "Welche Angabe gilt für Angebot A bei Preis?",
+            "prompt": "Angebot B · Beginn",
             "options": [
-              "15 Euro",
-              "25 Euro",
-              "35 Euro"
+              "10 Uhr",
+              "8 Uhr",
+              "9 Uhr"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.",
-            "evidence": "A: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 8 Uhr und für C 9 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 8 Uhr und für C 9 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : prix ?",
+                "prompt": "Offre B · début",
                 "options": [
-                  "15 Euro",
-                  "25 Euro",
-                  "35 Euro"
+                  "10 h",
+                  "8 h",
+                  "9 h"
                 ],
-                "why": "Passage justificatif : A : Pour prix ? B : A : 15 Euro, B : 25 Euro, C : 35 Euro."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 10 h, B : 8 h, C : 9 h."
               },
               "en": {
-                "prompt": "What is price for offer A?",
+                "prompt": "Offer B · start",
                 "options": [
-                  "15 Euro",
-                  "25 Euro",
-                  "35 Euro"
+                  "10 o’clock",
+                  "8 o’clock",
+                  "9 o’clock"
                 ],
-                "why": "Evidence: A: What about price? B: A: 15 Euro, B: 25 Euro, C: 35 Euro."
+                "why": "Evidence: A: What about start? B: A: 10 o’clock, B: 8 o’clock, C: 9 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة السعر للعرض A؟",
+                "prompt": "العرض B · البداية",
                 "options": [
-                  "15 Euro",
-                  "25 Euro",
-                  "35 Euro"
+                  "الساعة 10",
+                  "الساعة 8",
+                  "الساعة 9"
                 ],
-                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 15 Euro، ب 25 Euro، ج 35 Euro."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 10، ب الساعة 8، ج الساعة 9."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 1
             }
           },
           {
             "id": "oesd-b2-m08-53",
-            "prompt": "Welche Angabe gilt für Angebot B bei Umfang?",
+            "prompt": "Angebot C · Beginn",
             "options": [
-              "3 Tage",
-              "1 Tag",
-              "2 Tage"
+              "8 Uhr",
+              "9 Uhr",
+              "10 Uhr"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Umfang? B: A: 2 Tage, B: 3 Tage, C: 1 Tag.",
-            "evidence": "A: Was gilt bei Umfang? B: A: 2 Tage, B: 3 Tage, C: 1 Tag.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 8 Uhr und für C 9 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 8 Uhr und für C 9 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : quantité ?",
+                "prompt": "Offre C · début",
                 "options": [
-                  "3 Tage",
-                  "1 Tag",
-                  "2 Tage"
+                  "8 h",
+                  "9 h",
+                  "10 h"
                 ],
-                "why": "Passage justificatif : A : Pour quantité ? B : A : 2 Tage, B : 3 Tage, C : 1 Tag."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 10 h, B : 8 h, C : 9 h."
               },
               "en": {
-                "prompt": "What is quantity for offer B?",
+                "prompt": "Offer C · start",
                 "options": [
-                  "3 Tage",
-                  "1 Tag",
-                  "2 Tage"
+                  "8 o’clock",
+                  "9 o’clock",
+                  "10 o’clock"
                 ],
-                "why": "Evidence: A: What about quantity? B: A: 2 Tage, B: 3 Tage, C: 1 Tag."
+                "why": "Evidence: A: What about start? B: A: 10 o’clock, B: 8 o’clock, C: 9 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة الكمية للعرض B؟",
+                "prompt": "العرض C · البداية",
                 "options": [
-                  "3 Tage",
-                  "1 Tag",
-                  "2 Tage"
+                  "الساعة 8",
+                  "الساعة 9",
+                  "الساعة 10"
                 ],
-                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 2 Tage، ب 3 Tage، ج 1 Tag."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 10، ب الساعة 8، ج الساعة 9."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 2
             }
           },
           {
             "id": "oesd-b2-m08-54",
-            "prompt": "Welche Angabe gilt für Angebot C bei Dauer?",
+            "prompt": "Angebot A · Preis",
+            "options": [
+              "25 Euro",
+              "15 Euro",
+              "35 Euro"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · prix",
+                "options": [
+                  "25 euros",
+                  "15 euros",
+                  "35 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 15 euros, B : 25 euros, C : 35 euros."
+              },
+              "en": {
+                "prompt": "Offer A · price",
+                "options": [
+                  "25 euros",
+                  "15 euros",
+                  "35 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 15 euros, B: 25 euros, C: 35 euros."
+              },
+              "ar": {
+                "prompt": "العرض A · السعر",
+                "options": [
+                  "25 يورو",
+                  "15 يورو",
+                  "35 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 15 يورو، ب 25 يورو، ج 35 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m08-55",
+            "prompt": "Angebot B · Preis",
+            "options": [
+              "35 Euro",
+              "25 Euro",
+              "15 Euro"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · prix",
+                "options": [
+                  "35 euros",
+                  "25 euros",
+                  "15 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 15 euros, B : 25 euros, C : 35 euros."
+              },
+              "en": {
+                "prompt": "Offer B · price",
+                "options": [
+                  "35 euros",
+                  "25 euros",
+                  "15 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 15 euros, B: 25 euros, C: 35 euros."
+              },
+              "ar": {
+                "prompt": "العرض B · السعر",
+                "options": [
+                  "35 يورو",
+                  "25 يورو",
+                  "15 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 15 يورو، ب 25 يورو، ج 35 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m08-56",
+            "prompt": "Angebot C · Preis",
+            "options": [
+              "35 Euro",
+              "25 Euro",
+              "15 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · prix",
+                "options": [
+                  "35 euros",
+                  "25 euros",
+                  "15 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 15 euros, B : 25 euros, C : 35 euros."
+              },
+              "en": {
+                "prompt": "Offer C · price",
+                "options": [
+                  "35 euros",
+                  "25 euros",
+                  "15 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 15 euros, B: 25 euros, C: 35 euros."
+              },
+              "ar": {
+                "prompt": "العرض C · السعر",
+                "options": [
+                  "35 يورو",
+                  "25 يورو",
+                  "15 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 15 يورو، ب 25 يورو، ج 35 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m08-57",
+            "prompt": "Angebot A · Umfang",
+            "options": [
+              "2 Tage",
+              "1 Tag",
+              "3 Tage"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Tage, für B 3 Tage und für C 1 Tag.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Tage, für B 3 Tage und für C 1 Tag.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · quantité",
+                "options": [
+                  "2 jours",
+                  "1 jour",
+                  "3 jours"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 2 jours, B : 3 jours, C : 1 jour."
+              },
+              "en": {
+                "prompt": "Offer A · quantity",
+                "options": [
+                  "2 days",
+                  "1 day",
+                  "3 days"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 2 days, B: 3 days, C: 1 day."
+              },
+              "ar": {
+                "prompt": "العرض A · الكمية",
+                "options": [
+                  "2 أيام",
+                  "1 يوم",
+                  "3 أيام"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 2 أيام، ب 3 أيام، ج 1 يوم."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m08-58",
+            "prompt": "Angebot B · Umfang",
+            "options": [
+              "3 Tage",
+              "2 Tage",
+              "1 Tag"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Tage, für B 3 Tage und für C 1 Tag.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Tage, für B 3 Tage und für C 1 Tag.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · quantité",
+                "options": [
+                  "3 jours",
+                  "2 jours",
+                  "1 jour"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 2 jours, B : 3 jours, C : 1 jour."
+              },
+              "en": {
+                "prompt": "Offer B · quantity",
+                "options": [
+                  "3 days",
+                  "2 days",
+                  "1 day"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 2 days, B: 3 days, C: 1 day."
+              },
+              "ar": {
+                "prompt": "العرض B · الكمية",
+                "options": [
+                  "3 أيام",
+                  "2 أيام",
+                  "1 يوم"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 2 أيام، ب 3 أيام، ج 1 يوم."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m08-59",
+            "prompt": "Angebot C · Umfang",
+            "options": [
+              "1 Tag",
+              "3 Tage",
+              "2 Tage"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Tage, für B 3 Tage und für C 1 Tag.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Tage, für B 3 Tage und für C 1 Tag.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · quantité",
+                "options": [
+                  "1 jour",
+                  "3 jours",
+                  "2 jours"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 2 jours, B : 3 jours, C : 1 jour."
+              },
+              "en": {
+                "prompt": "Offer C · quantity",
+                "options": [
+                  "1 day",
+                  "3 days",
+                  "2 days"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 2 days, B: 3 days, C: 1 day."
+              },
+              "ar": {
+                "prompt": "العرض C · الكمية",
+                "options": [
+                  "1 يوم",
+                  "3 أيام",
+                  "2 أيام"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 2 أيام، ب 3 أيام، ج 1 يوم."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m08-60",
+            "prompt": "Angebot A · Dauer",
+            "options": [
+              "30 Minuten",
+              "50 Minuten",
+              "20 Minuten"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 50 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 50 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · durée",
+                "options": [
+                  "30 minutes",
+                  "50 minutes",
+                  "20 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 50 minutes, B : 20 minutes, C : 30 minutes."
+              },
+              "en": {
+                "prompt": "Offer A · duration",
+                "options": [
+                  "30 minutes",
+                  "50 minutes",
+                  "20 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 50 minutes, B: 20 minutes, C: 30 minutes."
+              },
+              "ar": {
+                "prompt": "العرض A · المدة",
+                "options": [
+                  "30 دقيقة",
+                  "50 دقيقة",
+                  "20 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 50 دقيقة، ب 20 دقيقة، ج 30 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m08-61",
+            "prompt": "Angebot B · Dauer",
             "options": [
               "20 Minuten",
               "50 Minuten",
               "30 Minuten"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Was gilt bei Dauer? B: A: 50 Minuten, B: 20 Minuten, C: 30 Minuten.",
-            "evidence": "A: Was gilt bei Dauer? B: A: 50 Minuten, B: 20 Minuten, C: 30 Minuten.",
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 50 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 50 Minuten, für B 20 Minuten und für C 30 Minuten.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : durée ?",
+                "prompt": "Offre B · durée",
                 "options": [
-                  "20 Minuten",
-                  "50 Minuten",
-                  "30 Minuten"
+                  "20 minutes",
+                  "50 minutes",
+                  "30 minutes"
                 ],
-                "why": "Passage justificatif : A : Pour durée ? B : A : 50 Minuten, B : 20 Minuten, C : 30 Minuten."
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 50 minutes, B : 20 minutes, C : 30 minutes."
               },
               "en": {
-                "prompt": "What is duration for offer C?",
+                "prompt": "Offer B · duration",
                 "options": [
-                  "20 Minuten",
-                  "50 Minuten",
-                  "30 Minuten"
+                  "20 minutes",
+                  "50 minutes",
+                  "30 minutes"
                 ],
-                "why": "Evidence: A: What about duration? B: A: 50 Minuten, B: 20 Minuten, C: 30 Minuten."
+                "why": "Evidence: A: What about duration? B: A: 50 minutes, B: 20 minutes, C: 30 minutes."
               },
               "ar": {
-                "prompt": "ما قيمة المدة للعرض C؟",
+                "prompt": "العرض B · المدة",
                 "options": [
-                  "20 Minuten",
-                  "50 Minuten",
-                  "30 Minuten"
+                  "20 دقيقة",
+                  "50 دقيقة",
+                  "30 دقيقة"
                 ],
-                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 50 Minuten، ب 20 Minuten، ج 30 Minuten."
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 50 دقيقة، ب 20 دقيقة، ج 30 دقيقة."
               }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 1
             }
           },
           {
-            "id": "oesd-b2-m08-55",
-            "prompt": "Welche Angabe gilt für Angebot A bei Zusatzangabe?",
+            "id": "oesd-b2-m08-62",
+            "prompt": "Angebot C · Dauer",
+            "options": [
+              "30 Minuten",
+              "50 Minuten",
+              "20 Minuten"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 50 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 50 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · durée",
+                "options": [
+                  "30 minutes",
+                  "50 minutes",
+                  "20 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 50 minutes, B : 20 minutes, C : 30 minutes."
+              },
+              "en": {
+                "prompt": "Offer C · duration",
+                "options": [
+                  "30 minutes",
+                  "50 minutes",
+                  "20 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 50 minutes, B: 20 minutes, C: 30 minutes."
+              },
+              "ar": {
+                "prompt": "العرض C · المدة",
+                "options": [
+                  "30 دقيقة",
+                  "50 دقيقة",
+                  "20 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 50 دقيقة، ب 20 دقيقة، ج 30 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m08-63",
+            "prompt": "Angebot A · Zusatzangabe",
+            "options": [
+              "6 Stationen",
+              "8 Stationen",
+              "4 Stationen"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Stationen, für B 6 Stationen und für C 8 Stationen.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Stationen, für B 6 Stationen und für C 8 Stationen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · précision",
+                "options": [
+                  "6 stations",
+                  "8 stations",
+                  "4 stations"
+                ],
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 4 stations, B : 6 stations, C : 8 stations."
+              },
+              "en": {
+                "prompt": "Offer A · additional detail",
+                "options": [
+                  "6 stations",
+                  "8 stations",
+                  "4 stations"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 4 stations, B: 6 stations, C: 8 stations."
+              },
+              "ar": {
+                "prompt": "العرض A · تفصيل إضافي",
+                "options": [
+                  "6 محطات",
+                  "8 محطات",
+                  "4 محطات"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 4 محطات، ب 6 محطات، ج 8 محطات."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m08-64",
+            "prompt": "Angebot B · Zusatzangabe",
             "options": [
               "8 Stationen",
               "6 Stationen",
               "4 Stationen"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 4 Stationen, B: 6 Stationen, C: 8 Stationen.",
-            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 4 Stationen, B: 6 Stationen, C: 8 Stationen.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Stationen, für B 6 Stationen und für C 8 Stationen.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Stationen, für B 6 Stationen und für C 8 Stationen.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : précision ?",
+                "prompt": "Offre B · précision",
                 "options": [
-                  "8 Stationen",
-                  "6 Stationen",
-                  "4 Stationen"
+                  "8 stations",
+                  "6 stations",
+                  "4 stations"
                 ],
-                "why": "Passage justificatif : A : Pour précision ? B : A : 4 Stationen, B : 6 Stationen, C : 8 Stationen."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 4 stations, B : 6 stations, C : 8 stations."
               },
               "en": {
-                "prompt": "What is additional detail for offer A?",
+                "prompt": "Offer B · additional detail",
                 "options": [
-                  "8 Stationen",
-                  "6 Stationen",
-                  "4 Stationen"
+                  "8 stations",
+                  "6 stations",
+                  "4 stations"
                 ],
-                "why": "Evidence: A: What about additional detail? B: A: 4 Stationen, B: 6 Stationen, C: 8 Stationen."
+                "why": "Evidence: A: What about additional detail? B: A: 4 stations, B: 6 stations, C: 8 stations."
               },
               "ar": {
-                "prompt": "ما قيمة تفصيل إضافي للعرض A؟",
+                "prompt": "العرض B · تفصيل إضافي",
                 "options": [
-                  "8 Stationen",
-                  "6 Stationen",
-                  "4 Stationen"
+                  "8 محطات",
+                  "6 محطات",
+                  "4 محطات"
                 ],
-                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 4 Stationen، ب 6 Stationen، ج 8 Stationen."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 4 محطات، ب 6 محطات، ج 8 محطات."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 1
             }
           },
           {
-            "id": "oesd-b2-m08-56",
-            "prompt": "Welche Angebote enthalten Ersatzteile?",
+            "id": "oesd-b2-m08-65",
+            "prompt": "Angebot C · Zusatzangabe",
             "options": [
-              "B",
-              "ABC",
-              "C",
-              "AC",
-              "BC",
-              "AB",
-              "A"
+              "6 Stationen",
+              "8 Stationen",
+              "4 Stationen"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Stationen, für B 6 Stationen und für C 8 Stationen.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Stationen, für B 6 Stationen und für C 8 Stationen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · précision",
+                "options": [
+                  "6 stations",
+                  "8 stations",
+                  "4 stations"
+                ],
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 4 stations, B : 6 stations, C : 8 stations."
+              },
+              "en": {
+                "prompt": "Offer C · additional detail",
+                "options": [
+                  "6 stations",
+                  "8 stations",
+                  "4 stations"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 4 stations, B: 6 stations, C: 8 stations."
+              },
+              "ar": {
+                "prompt": "العرض C · تفصيل إضافي",
+                "options": [
+                  "6 محطات",
+                  "8 محطات",
+                  "4 محطات"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 4 محطات، ب 6 محطات، ج 8 محطات."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m08-66",
+            "prompt": "Angebot A · Ersatzteile / Abholservice",
+            "options": [
+              "Beides",
+              "Abholservice",
+              "Ersatzteile",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Ersatzteile“ und welche „Abholservice“? B: Ersatzteile gilt für A, C, Abholservice für B.",
+            "evidence": "A: Welche Angebote haben „Ersatzteile“ und welche „Abholservice“? B: Ersatzteile gilt für A, C, Abholservice für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · pièces / collecte",
+                "options": [
+                  "Les deux",
+                  "collecte",
+                  "pièces",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « pièces » et « collecte » ? B : pièces : A, C ; collecte : B."
+              },
+              "en": {
+                "prompt": "Offer A · spare parts / collection service",
+                "options": [
+                  "Both",
+                  "collection service",
+                  "spare parts",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have spare parts and collection service? B: spare parts: A, C; collection service: B."
+              },
+              "ar": {
+                "prompt": "العرض A · قطع غيار / خدمة جمع",
+                "options": [
+                  "كلاهما",
+                  "خدمة جمع",
+                  "قطع غيار",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل قطع غيار وخدمة جمع؟ ب: قطع غيار A, C، خدمة جمع B."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 0,
+              "masks": [
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-67",
+            "prompt": "Angebot B · Ersatzteile / Abholservice",
+            "options": [
+              "Ersatzteile",
+              "Keines",
+              "Abholservice",
+              "Beides"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Ersatzteile“ und welche „Abholservice“? B: Ersatzteile gilt für A, C, Abholservice für B.",
+            "evidence": "A: Welche Angebote haben „Ersatzteile“ und welche „Abholservice“? B: Ersatzteile gilt für A, C, Abholservice für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · pièces / collecte",
+                "options": [
+                  "pièces",
+                  "Aucun",
+                  "collecte",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « pièces » et « collecte » ? B : pièces : A, C ; collecte : B."
+              },
+              "en": {
+                "prompt": "Offer B · spare parts / collection service",
+                "options": [
+                  "spare parts",
+                  "Neither",
+                  "collection service",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have spare parts and collection service? B: spare parts: A, C; collection service: B."
+              },
+              "ar": {
+                "prompt": "العرض B · قطع غيار / خدمة جمع",
+                "options": [
+                  "قطع غيار",
+                  "لا شيء",
+                  "خدمة جمع",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل قطع غيار وخدمة جمع؟ ب: قطع غيار A, C، خدمة جمع B."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 1,
+              "masks": [
+                1,
+                0,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-68",
+            "prompt": "Angebot C · Ersatzteile / Abholservice",
+            "options": [
+              "Beides",
+              "Ersatzteile",
+              "Abholservice",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Ersatzteile“ und welche „Abholservice“? B: Ersatzteile gilt für A, C, Abholservice für B.",
+            "evidence": "A: Welche Angebote haben „Ersatzteile“ und welche „Abholservice“? B: Ersatzteile gilt für A, C, Abholservice für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · pièces / collecte",
+                "options": [
+                  "Les deux",
+                  "pièces",
+                  "collecte",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « pièces » et « collecte » ? B : pièces : A, C ; collecte : B."
+              },
+              "en": {
+                "prompt": "Offer C · spare parts / collection service",
+                "options": [
+                  "Both",
+                  "spare parts",
+                  "collection service",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have spare parts and collection service? B: spare parts: A, C; collection service: B."
+              },
+              "ar": {
+                "prompt": "العرض C · قطع غيار / خدمة جمع",
+                "options": [
+                  "كلاهما",
+                  "قطع غيار",
+                  "خدمة جمع",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل قطع غيار وخدمة جمع؟ ب: قطع غيار A, C، خدمة جمع B."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 2,
+              "masks": [
+                3,
+                1,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-69",
+            "prompt": "Angebot A · Abholservice / Reparaturbericht",
+            "options": [
+              "Reparaturbericht",
+              "Keines",
+              "Beides",
+              "Abholservice"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Abholservice“ und welche „Reparaturbericht“? B: Abholservice gilt für B, Reparaturbericht für B, C.",
+            "evidence": "A: Welche Angebote haben „Abholservice“ und welche „Reparaturbericht“? B: Abholservice gilt für B, Reparaturbericht für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · collecte / rapport réparation",
+                "options": [
+                  "rapport réparation",
+                  "Aucun",
+                  "Les deux",
+                  "collecte"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « collecte » et « rapport réparation » ? B : collecte : B ; rapport réparation : B, C."
+              },
+              "en": {
+                "prompt": "Offer A · collection service / repair report",
+                "options": [
+                  "repair report",
+                  "Neither",
+                  "Both",
+                  "collection service"
+                ],
+                "why": "Evidence: A: Which offers have collection service and repair report? B: collection service: B; repair report: B, C."
+              },
+              "ar": {
+                "prompt": "العرض A · خدمة جمع / تقرير إصلاح",
+                "options": [
+                  "تقرير إصلاح",
+                  "لا شيء",
+                  "كلاهما",
+                  "خدمة جمع"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خدمة جمع وتقرير إصلاح؟ ب: خدمة جمع B، تقرير إصلاح B, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 0,
+              "masks": [
+                2,
+                0,
+                3,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-70",
+            "prompt": "Angebot B · Abholservice / Reparaturbericht",
+            "options": [
+              "Beides",
+              "Reparaturbericht",
+              "Keines",
+              "Abholservice"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Abholservice“ und welche „Reparaturbericht“? B: Abholservice gilt für B, Reparaturbericht für B, C.",
+            "evidence": "A: Welche Angebote haben „Abholservice“ und welche „Reparaturbericht“? B: Abholservice gilt für B, Reparaturbericht für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · collecte / rapport réparation",
+                "options": [
+                  "Les deux",
+                  "rapport réparation",
+                  "Aucun",
+                  "collecte"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « collecte » et « rapport réparation » ? B : collecte : B ; rapport réparation : B, C."
+              },
+              "en": {
+                "prompt": "Offer B · collection service / repair report",
+                "options": [
+                  "Both",
+                  "repair report",
+                  "Neither",
+                  "collection service"
+                ],
+                "why": "Evidence: A: Which offers have collection service and repair report? B: collection service: B; repair report: B, C."
+              },
+              "ar": {
+                "prompt": "العرض B · خدمة جمع / تقرير إصلاح",
+                "options": [
+                  "كلاهما",
+                  "تقرير إصلاح",
+                  "لا شيء",
+                  "خدمة جمع"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خدمة جمع وتقرير إصلاح؟ ب: خدمة جمع B، تقرير إصلاح B, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 1,
+              "masks": [
+                3,
+                2,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-71",
+            "prompt": "Angebot C · Abholservice / Reparaturbericht",
+            "options": [
+              "Keines",
+              "Beides",
+              "Reparaturbericht",
+              "Abholservice"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Abholservice“ und welche „Reparaturbericht“? B: Abholservice gilt für B, Reparaturbericht für B, C.",
+            "evidence": "A: Welche Angebote haben „Abholservice“ und welche „Reparaturbericht“? B: Abholservice gilt für B, Reparaturbericht für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · collecte / rapport réparation",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "rapport réparation",
+                  "collecte"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « collecte » et « rapport réparation » ? B : collecte : B ; rapport réparation : B, C."
+              },
+              "en": {
+                "prompt": "Offer C · collection service / repair report",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "repair report",
+                  "collection service"
+                ],
+                "why": "Evidence: A: Which offers have collection service and repair report? B: collection service: B; repair report: B, C."
+              },
+              "ar": {
+                "prompt": "العرض C · خدمة جمع / تقرير إصلاح",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "تقرير إصلاح",
+                  "خدمة جمع"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خدمة جمع وتقرير إصلاح؟ ب: خدمة جمع B، تقرير إصلاح B, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 2,
+              "masks": [
+                0,
+                3,
+                2,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-72",
+            "prompt": "Angebot A · Reparaturbericht / Notdienst",
+            "options": [
+              "Beides",
+              "Notdienst",
+              "Reparaturbericht",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Reparaturbericht“ und welche „Notdienst“? B: Reparaturbericht gilt für B, C, Notdienst für A, B.",
+            "evidence": "A: Welche Angebote haben „Reparaturbericht“ und welche „Notdienst“? B: Reparaturbericht gilt für B, C, Notdienst für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · rapport réparation / service urgence",
+                "options": [
+                  "Les deux",
+                  "service urgence",
+                  "rapport réparation",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « rapport réparation » et « service urgence » ? B : rapport réparation : B, C ; service urgence : A, B."
+              },
+              "en": {
+                "prompt": "Offer A · repair report / emergency service",
+                "options": [
+                  "Both",
+                  "emergency service",
+                  "repair report",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have repair report and emergency service? B: repair report: B, C; emergency service: A, B."
+              },
+              "ar": {
+                "prompt": "العرض A · تقرير إصلاح / طوارئ",
+                "options": [
+                  "كلاهما",
+                  "طوارئ",
+                  "تقرير إصلاح",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تقرير إصلاح وطوارئ؟ ب: تقرير إصلاح B, C، طوارئ A, B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 0,
+              "masks": [
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-73",
+            "prompt": "Angebot B · Reparaturbericht / Notdienst",
+            "options": [
+              "Beides",
+              "Keines",
+              "Notdienst",
+              "Reparaturbericht"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Reparaturbericht“ und welche „Notdienst“? B: Reparaturbericht gilt für B, C, Notdienst für A, B.",
+            "evidence": "A: Welche Angebote haben „Reparaturbericht“ und welche „Notdienst“? B: Reparaturbericht gilt für B, C, Notdienst für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · rapport réparation / service urgence",
+                "options": [
+                  "Les deux",
+                  "Aucun",
+                  "service urgence",
+                  "rapport réparation"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « rapport réparation » et « service urgence » ? B : rapport réparation : B, C ; service urgence : A, B."
+              },
+              "en": {
+                "prompt": "Offer B · repair report / emergency service",
+                "options": [
+                  "Both",
+                  "Neither",
+                  "emergency service",
+                  "repair report"
+                ],
+                "why": "Evidence: A: Which offers have repair report and emergency service? B: repair report: B, C; emergency service: A, B."
+              },
+              "ar": {
+                "prompt": "العرض B · تقرير إصلاح / طوارئ",
+                "options": [
+                  "كلاهما",
+                  "لا شيء",
+                  "طوارئ",
+                  "تقرير إصلاح"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تقرير إصلاح وطوارئ؟ ب: تقرير إصلاح B, C، طوارئ A, B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 1,
+              "masks": [
+                3,
+                0,
+                2,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-74",
+            "prompt": "Angebot C · Reparaturbericht / Notdienst",
+            "options": [
+              "Notdienst",
+              "Beides",
+              "Reparaturbericht",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Reparaturbericht“ und welche „Notdienst“? B: Reparaturbericht gilt für B, C, Notdienst für A, B.",
+            "evidence": "A: Welche Angebote haben „Reparaturbericht“ und welche „Notdienst“? B: Reparaturbericht gilt für B, C, Notdienst für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · rapport réparation / service urgence",
+                "options": [
+                  "service urgence",
+                  "Les deux",
+                  "rapport réparation",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « rapport réparation » et « service urgence » ? B : rapport réparation : B, C ; service urgence : A, B."
+              },
+              "en": {
+                "prompt": "Offer C · repair report / emergency service",
+                "options": [
+                  "emergency service",
+                  "Both",
+                  "repair report",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have repair report and emergency service? B: repair report: B, C; emergency service: A, B."
+              },
+              "ar": {
+                "prompt": "العرض C · تقرير إصلاح / طوارئ",
+                "options": [
+                  "طوارئ",
+                  "كلاهما",
+                  "تقرير إصلاح",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل تقرير إصلاح وطوارئ؟ ب: تقرير إصلاح B, C، طوارئ A, B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 2,
+              "masks": [
+                2,
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-75",
+            "prompt": "Angebot A · Notdienst / App-Meldung",
+            "options": [
+              "Beides",
+              "Notdienst",
+              "Keines",
+              "App-Meldung"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Notdienst“ und welche „App-Meldung“? B: Notdienst gilt für A, B, App-Meldung für C.",
+            "evidence": "A: Welche Angebote haben „Notdienst“ und welche „App-Meldung“? B: Notdienst gilt für A, B, App-Meldung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · service urgence / signalement par application",
+                "options": [
+                  "Les deux",
+                  "service urgence",
+                  "Aucun",
+                  "signalement par application"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « service urgence » et « signalement par application » ? B : service urgence : A, B ; signalement par application : C."
+              },
+              "en": {
+                "prompt": "Offer A · emergency service / app reporting",
+                "options": [
+                  "Both",
+                  "emergency service",
+                  "Neither",
+                  "app reporting"
+                ],
+                "why": "Evidence: A: Which offers have emergency service and app reporting? B: emergency service: A, B; app reporting: C."
+              },
+              "ar": {
+                "prompt": "العرض A · طوارئ / بلاغ بالتطبيق",
+                "options": [
+                  "كلاهما",
+                  "طوارئ",
+                  "لا شيء",
+                  "بلاغ بالتطبيق"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل طوارئ وبلاغ بالتطبيق؟ ب: طوارئ A, B، بلاغ بالتطبيق C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 0,
+              "masks": [
+                3,
+                1,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-76",
+            "prompt": "Angebot B · Notdienst / App-Meldung",
+            "options": [
+              "Notdienst",
+              "App-Meldung",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Notdienst“ und welche „App-Meldung“? B: Notdienst gilt für A, B, App-Meldung für C.",
+            "evidence": "A: Welche Angebote haben „Notdienst“ und welche „App-Meldung“? B: Notdienst gilt für A, B, App-Meldung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · service urgence / signalement par application",
+                "options": [
+                  "service urgence",
+                  "signalement par application",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « service urgence » et « signalement par application » ? B : service urgence : A, B ; signalement par application : C."
+              },
+              "en": {
+                "prompt": "Offer B · emergency service / app reporting",
+                "options": [
+                  "emergency service",
+                  "app reporting",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have emergency service and app reporting? B: emergency service: A, B; app reporting: C."
+              },
+              "ar": {
+                "prompt": "العرض B · طوارئ / بلاغ بالتطبيق",
+                "options": [
+                  "طوارئ",
+                  "بلاغ بالتطبيق",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل طوارئ وبلاغ بالتطبيق؟ ب: طوارئ A, B، بلاغ بالتطبيق C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 1,
+              "masks": [
+                1,
+                2,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-77",
+            "prompt": "Angebot C · Notdienst / App-Meldung",
+            "options": [
+              "Beides",
+              "Notdienst",
+              "App-Meldung",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Notdienst“ und welche „App-Meldung“? B: Notdienst gilt für A, B, App-Meldung für C.",
+            "evidence": "A: Welche Angebote haben „Notdienst“ und welche „App-Meldung“? B: Notdienst gilt für A, B, App-Meldung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · service urgence / signalement par application",
+                "options": [
+                  "Les deux",
+                  "service urgence",
+                  "signalement par application",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « service urgence » et « signalement par application » ? B : service urgence : A, B ; signalement par application : C."
+              },
+              "en": {
+                "prompt": "Offer C · emergency service / app reporting",
+                "options": [
+                  "Both",
+                  "emergency service",
+                  "app reporting",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have emergency service and app reporting? B: emergency service: A, B; app reporting: C."
+              },
+              "ar": {
+                "prompt": "العرض C · طوارئ / بلاغ بالتطبيق",
+                "options": [
+                  "كلاهما",
+                  "طوارئ",
+                  "بلاغ بالتطبيق",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل طوارئ وبلاغ بالتطبيق؟ ب: طوارئ A, B، بلاغ بالتطبيق C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 2,
+              "masks": [
+                3,
+                1,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m08-78",
+            "prompt": "Angebot A · App-Meldung / Ersatzteile",
+            "options": [
+              "Beides",
+              "App-Meldung",
+              "Keines",
+              "Ersatzteile"
             ],
             "answer": 3,
-            "why": "Beleg: A: Und Ersatzteile? B: Das bieten A, C an.",
-            "evidence": "A: Und Ersatzteile? B: Das bieten A, C an.",
+            "why": "Beleg: A: Welche Angebote haben „App-Meldung“ und welche „Ersatzteile“? B: App-Meldung gilt für C, Ersatzteile für A, C.",
+            "evidence": "A: Welche Angebote haben „App-Meldung“ und welche „Ersatzteile“? B: App-Meldung gilt für C, Ersatzteile für A, C.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent pièces ?",
+                "prompt": "Offre A · signalement par application / pièces",
                 "options": [
-                  "B",
-                  "ABC",
-                  "C",
-                  "AC",
-                  "BC",
-                  "AB",
-                  "A"
+                  "Les deux",
+                  "signalement par application",
+                  "Aucun",
+                  "pièces"
                 ],
-                "why": "Passage justificatif : A : Et pièces ? B : Offres A, C."
+                "why": "Passage justificatif : A : Quelles offres ont « signalement par application » et « pièces » ? B : signalement par application : C ; pièces : A, C."
               },
               "en": {
-                "prompt": "Which offers include spare parts?",
+                "prompt": "Offer A · app reporting / spare parts",
                 "options": [
-                  "B",
-                  "ABC",
-                  "C",
-                  "AC",
-                  "BC",
-                  "AB",
-                  "A"
+                  "Both",
+                  "app reporting",
+                  "Neither",
+                  "spare parts"
                 ],
-                "why": "Evidence: A: And spare parts? B: Offers A, C."
+                "why": "Evidence: A: Which offers have app reporting and spare parts? B: app reporting: C; spare parts: A, C."
               },
               "ar": {
-                "prompt": "أي عروض تشمل قطع غيار؟",
+                "prompt": "العرض A · بلاغ بالتطبيق / قطع غيار",
                 "options": [
-                  "B",
-                  "ABC",
-                  "C",
-                  "AC",
-                  "BC",
-                  "AB",
-                  "A"
+                  "كلاهما",
+                  "بلاغ بالتطبيق",
+                  "لا شيء",
+                  "قطع غيار"
                 ],
-                "why": "الدليل: أ: وماذا عن قطع غيار؟ ب: العروض A, C."
+                "why": "الدليل: أ: أي عروض تشمل بلاغ بالتطبيق وقطع غيار؟ ب: بلاغ بالتطبيق C، قطع غيار A, C."
               }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 0,
+              "masks": [
+                3,
+                1,
+                0,
+                2
+              ]
             }
           },
           {
-            "id": "oesd-b2-m08-57",
-            "prompt": "Welche Angebote enthalten Abholservice?",
+            "id": "oesd-b2-m08-79",
+            "prompt": "Angebot B · App-Meldung / Ersatzteile",
             "options": [
-              "ABC",
-              "AC",
-              "BC",
-              "A",
-              "AB",
-              "C",
-              "B"
+              "Keines",
+              "App-Meldung",
+              "Beides",
+              "Ersatzteile"
             ],
-            "answer": 6,
-            "why": "Beleg: A: Und Abholservice? B: Das bieten B an.",
-            "evidence": "A: Und Abholservice? B: Das bieten B an.",
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „App-Meldung“ und welche „Ersatzteile“? B: App-Meldung gilt für C, Ersatzteile für A, C.",
+            "evidence": "A: Welche Angebote haben „App-Meldung“ und welche „Ersatzteile“? B: App-Meldung gilt für C, Ersatzteile für A, C.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent collecte ?",
+                "prompt": "Offre B · signalement par application / pièces",
                 "options": [
-                  "ABC",
-                  "AC",
-                  "BC",
-                  "A",
-                  "AB",
-                  "C",
-                  "B"
+                  "Aucun",
+                  "signalement par application",
+                  "Les deux",
+                  "pièces"
                 ],
-                "why": "Passage justificatif : A : Et collecte ? B : Offres B."
+                "why": "Passage justificatif : A : Quelles offres ont « signalement par application » et « pièces » ? B : signalement par application : C ; pièces : A, C."
               },
               "en": {
-                "prompt": "Which offers include collection service?",
+                "prompt": "Offer B · app reporting / spare parts",
                 "options": [
-                  "ABC",
-                  "AC",
-                  "BC",
-                  "A",
-                  "AB",
-                  "C",
-                  "B"
+                  "Neither",
+                  "app reporting",
+                  "Both",
+                  "spare parts"
                 ],
-                "why": "Evidence: A: And collection service? B: Offers B."
+                "why": "Evidence: A: Which offers have app reporting and spare parts? B: app reporting: C; spare parts: A, C."
               },
               "ar": {
-                "prompt": "أي عروض تشمل خدمة جمع؟",
+                "prompt": "العرض B · بلاغ بالتطبيق / قطع غيار",
                 "options": [
-                  "ABC",
-                  "AC",
-                  "BC",
-                  "A",
-                  "AB",
-                  "C",
-                  "B"
+                  "لا شيء",
+                  "بلاغ بالتطبيق",
+                  "كلاهما",
+                  "قطع غيار"
                 ],
-                "why": "الدليل: أ: وماذا عن خدمة جمع؟ ب: العروض B."
+                "why": "الدليل: أ: أي عروض تشمل بلاغ بالتطبيق وقطع غيار؟ ب: بلاغ بالتطبيق C، قطع غيار A, C."
               }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 1,
+              "masks": [
+                0,
+                1,
+                3,
+                2
+              ]
             }
           },
           {
-            "id": "oesd-b2-m08-58",
-            "prompt": "Welche Angebote enthalten Reparaturbericht?",
+            "id": "oesd-b2-m08-80",
+            "prompt": "Angebot C · App-Meldung / Ersatzteile",
             "options": [
-              "B",
-              "C",
-              "ABC",
-              "A",
-              "AC",
-              "BC",
-              "AB"
+              "App-Meldung",
+              "Ersatzteile",
+              "Keines",
+              "Beides"
             ],
-            "answer": 5,
-            "why": "Beleg: A: Und Reparaturbericht? B: Das bieten B, C an.",
-            "evidence": "A: Und Reparaturbericht? B: Das bieten B, C an.",
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „App-Meldung“ und welche „Ersatzteile“? B: App-Meldung gilt für C, Ersatzteile für A, C.",
+            "evidence": "A: Welche Angebote haben „App-Meldung“ und welche „Ersatzteile“? B: App-Meldung gilt für C, Ersatzteile für A, C.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent rapport réparation ?",
+                "prompt": "Offre C · signalement par application / pièces",
                 "options": [
-                  "B",
-                  "C",
-                  "ABC",
-                  "A",
-                  "AC",
-                  "BC",
-                  "AB"
+                  "signalement par application",
+                  "pièces",
+                  "Aucun",
+                  "Les deux"
                 ],
-                "why": "Passage justificatif : A : Et rapport réparation ? B : Offres B, C."
+                "why": "Passage justificatif : A : Quelles offres ont « signalement par application » et « pièces » ? B : signalement par application : C ; pièces : A, C."
               },
               "en": {
-                "prompt": "Which offers include repair report?",
+                "prompt": "Offer C · app reporting / spare parts",
                 "options": [
-                  "B",
-                  "C",
-                  "ABC",
-                  "A",
-                  "AC",
-                  "BC",
-                  "AB"
+                  "app reporting",
+                  "spare parts",
+                  "Neither",
+                  "Both"
                 ],
-                "why": "Evidence: A: And repair report? B: Offers B, C."
+                "why": "Evidence: A: Which offers have app reporting and spare parts? B: app reporting: C; spare parts: A, C."
               },
               "ar": {
-                "prompt": "أي عروض تشمل تقرير إصلاح؟",
+                "prompt": "العرض C · بلاغ بالتطبيق / قطع غيار",
                 "options": [
-                  "B",
-                  "C",
-                  "ABC",
-                  "A",
-                  "AC",
-                  "BC",
-                  "AB"
+                  "بلاغ بالتطبيق",
+                  "قطع غيار",
+                  "لا شيء",
+                  "كلاهما"
                 ],
-                "why": "الدليل: أ: وماذا عن تقرير إصلاح؟ ب: العروض B, C."
+                "why": "الدليل: أ: أي عروض تشمل بلاغ بالتطبيق وقطع غيار؟ ب: بلاغ بالتطبيق C، قطع غيار A, C."
               }
-            }
-          },
-          {
-            "id": "oesd-b2-m08-59",
-            "prompt": "Welche Angebote enthalten Notdienst?",
-            "options": [
-              "BC",
-              "C",
-              "AC",
-              "A",
-              "AB",
-              "B",
-              "ABC"
-            ],
-            "answer": 4,
-            "why": "Beleg: A: Und Notdienst? B: Das bieten A, B an.",
-            "evidence": "A: Und Notdienst? B: Das bieten A, B an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent service urgence ?",
-                "options": [
-                  "BC",
-                  "C",
-                  "AC",
-                  "A",
-                  "AB",
-                  "B",
-                  "ABC"
-                ],
-                "why": "Passage justificatif : A : Et service urgence ? B : Offres A, B."
-              },
-              "en": {
-                "prompt": "Which offers include emergency service?",
-                "options": [
-                  "BC",
-                  "C",
-                  "AC",
-                  "A",
-                  "AB",
-                  "B",
-                  "ABC"
-                ],
-                "why": "Evidence: A: And emergency service? B: Offers A, B."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل طوارئ؟",
-                "options": [
-                  "BC",
-                  "C",
-                  "AC",
-                  "A",
-                  "AB",
-                  "B",
-                  "ABC"
-                ],
-                "why": "الدليل: أ: وماذا عن طوارئ؟ ب: العروض A, B."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m08-60",
-            "prompt": "Welche Angebote enthalten App-Meldung?",
-            "options": [
-              "BC",
-              "AC",
-              "A",
-              "B",
-              "ABC",
-              "C",
-              "AB"
-            ],
-            "answer": 5,
-            "why": "Beleg: A: Und App-Meldung? B: Das bieten C an.",
-            "evidence": "A: Und App-Meldung? B: Das bieten C an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent signalement par application ?",
-                "options": [
-                  "BC",
-                  "AC",
-                  "A",
-                  "B",
-                  "ABC",
-                  "C",
-                  "AB"
-                ],
-                "why": "Passage justificatif : A : Et signalement par application ? B : Offres C."
-              },
-              "en": {
-                "prompt": "Which offers include app reporting?",
-                "options": [
-                  "BC",
-                  "AC",
-                  "A",
-                  "B",
-                  "ABC",
-                  "C",
-                  "AB"
-                ],
-                "why": "Evidence: A: And app reporting? B: Offers C."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل بلاغ بالتطبيق؟",
-                "options": [
-                  "BC",
-                  "AC",
-                  "A",
-                  "B",
-                  "ABC",
-                  "C",
-                  "AB"
-                ],
-                "why": "الدليل: أ: وماذا عن بلاغ بالتطبيق؟ ب: العروض C."
-              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 2,
+              "masks": [
+                1,
+                2,
+                0,
+                3
+              ]
             }
           }
         ],
@@ -2428,11 +3438,11 @@
             "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
           }
         },
-        "audio_transcript": "A: Wir vergleichen heute drei Fahrradwerkstätten. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 10 Uhr, B: 8 Uhr, C: 9 Uhr.\nA: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.\nA: Was gilt bei Umfang? B: A: 2 Tage, B: 3 Tage, C: 1 Tag.\nA: Was gilt bei Dauer? B: A: 50 Minuten, B: 20 Minuten, C: 30 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 4 Stationen, B: 6 Stationen, C: 8 Stationen.\nA: Und Ersatzteile? B: Das bieten A, C an.\nA: Und Abholservice? B: Das bieten B an.\nA: Und Reparaturbericht? B: Das bieten B, C an.\nA: Und Notdienst? B: Das bieten A, B an.\nA: Und App-Meldung? B: Das bieten C an.",
+        "audio_transcript": "A: Wir vergleichen heute drei Fahrradwerkstätten. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 10 Uhr, für B 8 Uhr und für C 9 Uhr.\nA: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 15 Euro, für B 25 Euro und für C 35 Euro.\nA: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 2 Tage, für B 3 Tage und für C 1 Tag.\nA: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 50 Minuten, für B 20 Minuten und für C 30 Minuten.\nA: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 4 Stationen, für B 6 Stationen und für C 8 Stationen.\nA: Welche Angebote haben „Ersatzteile“ und welche „Abholservice“? B: Ersatzteile gilt für A, C, Abholservice für B.\nA: Welche Angebote haben „Abholservice“ und welche „Reparaturbericht“? B: Abholservice gilt für B, Reparaturbericht für B, C.\nA: Welche Angebote haben „Reparaturbericht“ und welche „Notdienst“? B: Reparaturbericht gilt für B, C, Notdienst für A, B.\nA: Welche Angebote haben „Notdienst“ und welche „App-Meldung“? B: Notdienst gilt für A, B, App-Meldung für C.\nA: Welche Angebote haben „App-Meldung“ und welche „Ersatzteile“? B: App-Meldung gilt für C, Ersatzteile für A, C.",
         "audio_translations": {
-          "fr": "A : Comparons trois ateliers vélo. B : Regardons les détails.\nA : Pour début ? B : A : 10 Uhr, B : 8 Uhr, C : 9 Uhr.\nA : Pour prix ? B : A : 15 Euro, B : 25 Euro, C : 35 Euro.\nA : Pour quantité ? B : A : 2 Tage, B : 3 Tage, C : 1 Tag.\nA : Pour durée ? B : A : 50 Minuten, B : 20 Minuten, C : 30 Minuten.\nA : Pour précision ? B : A : 4 Stationen, B : 6 Stationen, C : 8 Stationen.\nA : Et pièces ? B : Offres A, C.\nA : Et collecte ? B : Offres B.\nA : Et rapport réparation ? B : Offres B, C.\nA : Et service urgence ? B : Offres A, B.\nA : Et signalement par application ? B : Offres C.",
-          "en": "A: Let us compare three bicycle workshops. B: Let us check the details.\nA: What about start? B: A: 10 Uhr, B: 8 Uhr, C: 9 Uhr.\nA: What about price? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.\nA: What about quantity? B: A: 2 Tage, B: 3 Tage, C: 1 Tag.\nA: What about duration? B: A: 50 Minuten, B: 20 Minuten, C: 30 Minuten.\nA: What about additional detail? B: A: 4 Stationen, B: 6 Stationen, C: 8 Stationen.\nA: And spare parts? B: Offers A, C.\nA: And collection service? B: Offers B.\nA: And repair report? B: Offers B, C.\nA: And emergency service? B: Offers A, B.\nA: And app reporting? B: Offers C.",
-          "ar": "أ: نقارن اليوم ثلاث ورش دراجات. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 10 Uhr، ب 8 Uhr، ج 9 Uhr.\nأ: ماذا عن السعر؟ ب: أ 15 Euro، ب 25 Euro، ج 35 Euro.\nأ: ماذا عن الكمية؟ ب: أ 2 Tage، ب 3 Tage، ج 1 Tag.\nأ: ماذا عن المدة؟ ب: أ 50 Minuten، ب 20 Minuten، ج 30 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 4 Stationen، ب 6 Stationen، ج 8 Stationen.\nأ: وماذا عن قطع غيار؟ ب: العروض A, C.\nأ: وماذا عن خدمة جمع؟ ب: العروض B.\nأ: وماذا عن تقرير إصلاح؟ ب: العروض B, C.\nأ: وماذا عن طوارئ؟ ب: العروض A, B.\nأ: وماذا عن بلاغ بالتطبيق؟ ب: العروض C."
+          "fr": "A : Comparons trois ateliers vélo. B : Regardons les détails.\nA : Pour « début » ? B : A : 10 h, B : 8 h, C : 9 h.\nA : Pour « prix » ? B : A : 15 euros, B : 25 euros, C : 35 euros.\nA : Pour « quantité » ? B : A : 2 jours, B : 3 jours, C : 1 jour.\nA : Pour « durée » ? B : A : 50 minutes, B : 20 minutes, C : 30 minutes.\nA : Pour « précision » ? B : A : 4 stations, B : 6 stations, C : 8 stations.\nA : Quelles offres ont « pièces » et « collecte » ? B : pièces : A, C ; collecte : B.\nA : Quelles offres ont « collecte » et « rapport réparation » ? B : collecte : B ; rapport réparation : B, C.\nA : Quelles offres ont « rapport réparation » et « service urgence » ? B : rapport réparation : B, C ; service urgence : A, B.\nA : Quelles offres ont « service urgence » et « signalement par application » ? B : service urgence : A, B ; signalement par application : C.\nA : Quelles offres ont « signalement par application » et « pièces » ? B : signalement par application : C ; pièces : A, C.",
+          "en": "A: Let us compare three bicycle workshops. B: Let us check the details.\nA: What about start? B: A: 10 o’clock, B: 8 o’clock, C: 9 o’clock.\nA: What about price? B: A: 15 euros, B: 25 euros, C: 35 euros.\nA: What about quantity? B: A: 2 days, B: 3 days, C: 1 day.\nA: What about duration? B: A: 50 minutes, B: 20 minutes, C: 30 minutes.\nA: What about additional detail? B: A: 4 stations, B: 6 stations, C: 8 stations.\nA: Which offers have spare parts and collection service? B: spare parts: A, C; collection service: B.\nA: Which offers have collection service and repair report? B: collection service: B; repair report: B, C.\nA: Which offers have repair report and emergency service? B: repair report: B, C; emergency service: A, B.\nA: Which offers have emergency service and app reporting? B: emergency service: A, B; app reporting: C.\nA: Which offers have app reporting and spare parts? B: app reporting: C; spare parts: A, C.",
+          "ar": "أ: نقارن اليوم ثلاث ورش دراجات. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ الساعة 10، ب الساعة 8، ج الساعة 9.\nأ: ماذا عن السعر؟ ب: أ 15 يورو، ب 25 يورو، ج 35 يورو.\nأ: ماذا عن الكمية؟ ب: أ 2 أيام، ب 3 أيام، ج 1 يوم.\nأ: ماذا عن المدة؟ ب: أ 50 دقيقة، ب 20 دقيقة، ج 30 دقيقة.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 4 محطات، ب 6 محطات، ج 8 محطات.\nأ: أي عروض تشمل قطع غيار وخدمة جمع؟ ب: قطع غيار A, C، خدمة جمع B.\nأ: أي عروض تشمل خدمة جمع وتقرير إصلاح؟ ب: خدمة جمع B، تقرير إصلاح B, C.\nأ: أي عروض تشمل تقرير إصلاح وطوارئ؟ ب: تقرير إصلاح B, C، طوارئ A, B.\nأ: أي عروض تشمل طوارئ وبلاغ بالتطبيق؟ ب: طوارئ A, B، بلاغ بالتطبيق C.\nأ: أي عروض تشمل بلاغ بالتطبيق وقطع غيار؟ ب: بلاغ بالتطبيق C، قطع غيار A, C."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2451,7 +3461,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m08-62",
+            "id": "oesd-b2-m08-82",
             "prompt": "Ein Lieferwagen blockierte den Radweg vor Ihrem Geschäft. Schreiben Sie an die Verkehrsverwaltung.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
             "options": [],
             "response_type": "text",
@@ -2494,7 +3504,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m08-63",
+            "id": "oesd-b2-m08-83",
             "prompt": "Brauchen öffentliche Lernräume längere Öffnungszeiten?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
             "options": [],
             "response_type": "text",
@@ -2544,7 +3554,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m08-64",
+            "id": "oesd-b2-m08-84",
             "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollte Lieferverkehr in Wohnstraßen beschränkt werden?",
             "options": [],
             "response_type": "audio",
@@ -2587,7 +3597,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m08-61",
+            "id": "oesd-b2-m08-81",
             "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollte Lieferverkehr in Wohnstraßen beschränkt werden?",
             "options": [],
             "response_type": "audio",
@@ -2637,7 +3647,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m08-65",
+            "id": "oesd-b2-m08-85",
             "prompt": "Sollte Lieferverkehr in Wohnstraßen beschränkt werden?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
             "options": [],
             "response_type": "audio",

@@ -895,8 +895,8 @@
             "id": "goethe-b2-m05-16",
             "prompt": "Kleingeräte",
             "options": [
-              "Die Abholung ist innerhalb von vier Wochen möglich.",
               "Ersatzteile werden gesondert berechnet.",
+              "Die Werkstatt nimmt auch Großgeräte an.",
               "Die Werkstatt nimmt nur Kleingeräte an."
             ],
             "answer": 2,
@@ -906,8 +906,8 @@
               "fr": {
                 "prompt": "petits appareils",
                 "options": [
-                  "Le retrait est possible sous quatre semaines.",
                   "Les pièces sont facturées séparément.",
+                  "L’atelier accepte aussi les gros appareils.",
                   "L’atelier accepte seulement de petits appareils."
                 ],
                 "why": "L’atelier accepte seulement de petits appareils."
@@ -915,8 +915,8 @@
               "en": {
                 "prompt": "small devices",
                 "options": [
-                  "Collection is possible within four weeks.",
                   "Parts are charged separately.",
+                  "The workshop also accepts large appliances.",
                   "The workshop accepts only small appliances."
                 ],
                 "why": "The workshop accepts only small appliances."
@@ -924,8 +924,8 @@
               "ar": {
                 "prompt": "أجهزة صغيرة",
                 "options": [
-                  "يمكن الاستلام خلال أربعة أسابيع.",
                   "تحسب القطع بشكل منفصل.",
+                  "تقبل الورشة الأجهزة الكبيرة أيضا.",
                   "تقبل الورشة الأجهزة الصغيرة فقط."
                 ],
                 "why": "تقبل الورشة الأجهزة الصغيرة فقط."
@@ -936,9 +936,9 @@
             "id": "goethe-b2-m05-17",
             "prompt": "Diagnosekosten",
             "options": [
-              "Für Kinder unter zwölf ist eine Begleitperson nötig.",
+              "Die Diagnose ist bei erfolgloser Reparatur kostenlos.",
               "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-              "Termine können bis zum Vorabend abgesagt werden."
+              "Für Kinder unter zwölf ist eine Begleitperson nötig."
             ],
             "answer": 1,
             "why": "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
@@ -947,27 +947,27 @@
               "fr": {
                 "prompt": "coût diagnostic",
                 "options": [
-                  "Un adulte doit accompagner les moins de douze ans.",
+                  "Le diagnostic est gratuit si la réparation échoue.",
                   "Le diagnostic coûte cinq euros même si la réparation échoue.",
-                  "On peut annuler jusqu’à la veille au soir."
+                  "Un adulte doit accompagner les moins de douze ans."
                 ],
                 "why": "Le diagnostic coûte cinq euros même si la réparation échoue."
               },
               "en": {
                 "prompt": "diagnosis cost",
                 "options": [
-                  "Children under twelve need an accompanying adult.",
+                  "Diagnosis is free if repair fails.",
                   "Diagnosis costs five euros even if repair fails.",
-                  "Appointments can be cancelled until the previous evening."
+                  "Children under twelve need an accompanying adult."
                 ],
                 "why": "Diagnosis costs five euros even if repair fails."
               },
               "ar": {
                 "prompt": "تكلفة التشخيص",
                 "options": [
-                  "يحتاج من دون الثانية عشرة إلى مرافق.",
+                  "التشخيص مجاني إذا فشل الإصلاح.",
                   "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
-                  "يمكن الإلغاء حتى مساء اليوم السابق."
+                  "يحتاج من دون الثانية عشرة إلى مرافق."
                 ],
                 "why": "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
               }
@@ -977,8 +977,8 @@
             "id": "goethe-b2-m05-18",
             "prompt": "Ersatzteilkosten",
             "options": [
+              "Ersatzteile sind im Grundpreis enthalten.",
               "Die Abholung ist innerhalb von vier Wochen möglich.",
-              "Die Werkstatt nimmt nur Kleingeräte an.",
               "Ersatzteile werden gesondert berechnet."
             ],
             "answer": 2,
@@ -988,8 +988,8 @@
               "fr": {
                 "prompt": "prix pièces",
                 "options": [
+                  "Les pièces sont comprises dans le prix.",
                   "Le retrait est possible sous quatre semaines.",
-                  "L’atelier accepte seulement de petits appareils.",
                   "Les pièces sont facturées séparément."
                 ],
                 "why": "Les pièces sont facturées séparément."
@@ -997,8 +997,8 @@
               "en": {
                 "prompt": "parts costs",
                 "options": [
+                  "Parts are included in the basic price.",
                   "Collection is possible within four weeks.",
-                  "The workshop accepts only small appliances.",
                   "Parts are charged separately."
                 ],
                 "why": "Parts are charged separately."
@@ -1006,8 +1006,8 @@
               "ar": {
                 "prompt": "تكلفة القطع",
                 "options": [
+                  "القطع مشمولة بالسعر الأساسي.",
                   "يمكن الاستلام خلال أربعة أسابيع.",
-                  "تقبل الورشة الأجهزة الصغيرة فقط.",
                   "تحسب القطع بشكل منفصل."
                 ],
                 "why": "تحسب القطع بشكل منفصل."
@@ -1018,8 +1018,8 @@
             "id": "goethe-b2-m05-19",
             "prompt": "Begleitperson",
             "options": [
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
               "Termine können bis zum Vorabend abgesagt werden.",
+              "Kinder unter zwölf dürfen allein kommen.",
               "Für Kinder unter zwölf ist eine Begleitperson nötig."
             ],
             "answer": 2,
@@ -1029,8 +1029,8 @@
               "fr": {
                 "prompt": "accompagnateur",
                 "options": [
-                  "Le diagnostic coûte cinq euros même si la réparation échoue.",
                   "On peut annuler jusqu’à la veille au soir.",
+                  "Les moins de douze ans peuvent venir seuls.",
                   "Un adulte doit accompagner les moins de douze ans."
                 ],
                 "why": "Un adulte doit accompagner les moins de douze ans."
@@ -1038,8 +1038,8 @@
               "en": {
                 "prompt": "accompanying adult",
                 "options": [
-                  "Diagnosis costs five euros even if repair fails.",
                   "Appointments can be cancelled until the previous evening.",
+                  "Children under twelve may come alone.",
                   "Children under twelve need an accompanying adult."
                 ],
                 "why": "Children under twelve need an accompanying adult."
@@ -1047,8 +1047,8 @@
               "ar": {
                 "prompt": "مرافق",
                 "options": [
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
                   "يمكن الإلغاء حتى مساء اليوم السابق.",
+                  "يمكن لمن دون الثانية عشرة الحضور وحدهم.",
                   "يحتاج من دون الثانية عشرة إلى مرافق."
                 ],
                 "why": "يحتاج من دون الثانية عشرة إلى مرافق."
@@ -1060,8 +1060,8 @@
             "prompt": "Abholfrist",
             "options": [
               "Die Abholung ist innerhalb von vier Wochen möglich.",
-              "Ersatzteile werden gesondert berechnet.",
-              "Die Werkstatt nimmt nur Kleingeräte an."
+              "Die Werkstatt nimmt nur Kleingeräte an.",
+              "Geräte müssen innerhalb einer Woche abgeholt werden."
             ],
             "answer": 0,
             "why": "Die Abholung ist innerhalb von vier Wochen möglich.",
@@ -1071,8 +1071,8 @@
                 "prompt": "délai retrait",
                 "options": [
                   "Le retrait est possible sous quatre semaines.",
-                  "Les pièces sont facturées séparément.",
-                  "L’atelier accepte seulement de petits appareils."
+                  "L’atelier accepte seulement de petits appareils.",
+                  "Il faut retirer l’appareil sous une semaine."
                 ],
                 "why": "Le retrait est possible sous quatre semaines."
               },
@@ -1080,8 +1080,8 @@
                 "prompt": "collection period",
                 "options": [
                   "Collection is possible within four weeks.",
-                  "Parts are charged separately.",
-                  "The workshop accepts only small appliances."
+                  "The workshop accepts only small appliances.",
+                  "Devices must be collected within a week."
                 ],
                 "why": "Collection is possible within four weeks."
               },
@@ -1089,8 +1089,8 @@
                 "prompt": "مهلة الاستلام",
                 "options": [
                   "يمكن الاستلام خلال أربعة أسابيع.",
-                  "تحسب القطع بشكل منفصل.",
-                  "تقبل الورشة الأجهزة الصغيرة فقط."
+                  "تقبل الورشة الأجهزة الصغيرة فقط.",
+                  "يجب استلام الأجهزة خلال أسبوع."
                 ],
                 "why": "يمكن الاستلام خلال أربعة أسابيع."
               }
@@ -1101,8 +1101,8 @@
             "prompt": "Absagefrist",
             "options": [
               "Termine können bis zum Vorabend abgesagt werden.",
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-              "Für Kinder unter zwölf ist eine Begleitperson nötig."
+              "Termine können noch am selben Morgen abgesagt werden.",
+              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert."
             ],
             "answer": 0,
             "why": "Termine können bis zum Vorabend abgesagt werden.",
@@ -1112,8 +1112,8 @@
                 "prompt": "délai annulation",
                 "options": [
                   "On peut annuler jusqu’à la veille au soir.",
-                  "Le diagnostic coûte cinq euros même si la réparation échoue.",
-                  "Un adulte doit accompagner les moins de douze ans."
+                  "On peut annuler le matin même.",
+                  "Le diagnostic coûte cinq euros même si la réparation échoue."
                 ],
                 "why": "On peut annuler jusqu’à la veille au soir."
               },
@@ -1121,8 +1121,8 @@
                 "prompt": "cancellation deadline",
                 "options": [
                   "Appointments can be cancelled until the previous evening.",
-                  "Diagnosis costs five euros even if repair fails.",
-                  "Children under twelve need an accompanying adult."
+                  "Appointments can be cancelled that morning.",
+                  "Diagnosis costs five euros even if repair fails."
                 ],
                 "why": "Appointments can be cancelled until the previous evening."
               },
@@ -1130,8 +1130,8 @@
                 "prompt": "مهلة الإلغاء",
                 "options": [
                   "يمكن الإلغاء حتى مساء اليوم السابق.",
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
-                  "يحتاج من دون الثانية عشرة إلى مرافق."
+                  "يمكن إلغاء الموعد صباح اليوم نفسه.",
+                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
                 ],
                 "why": "يمكن الإلغاء حتى مساء اليوم السابق."
               }
@@ -1850,11 +1850,11 @@
     "parts": [
       {
         "title": "Teil 1 · Text 1",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m05-31",
-            "prompt": "Als Termin war Montag vorgesehen.",
+            "prompt": "Der Termin ist Montag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -1933,13 +1933,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Geräteannahme ist für Montag vorgesehen. Es gilt: nur Kleingeräte.",
@@ -1955,11 +1955,11 @@
       },
       {
         "title": "Teil 1 · Text 2",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m05-33",
-            "prompt": "Als Termin war 14 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 14 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2038,13 +2038,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Diagnoseberatung ist für 13 Uhr vorgesehen. Es gilt: Gebühr auch bei Abbruch.",
@@ -2060,11 +2060,11 @@
       },
       {
         "title": "Teil 1 · Text 3",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m05-35",
-            "prompt": "Als Termin war Donnerstag vorgesehen.",
+            "prompt": "Der Termin ist Donnerstag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2143,13 +2143,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Ersatzteilsprechstunde ist für Donnerstag vorgesehen. Es gilt: Teile separat berechnet.",
@@ -2165,11 +2165,11 @@
       },
       {
         "title": "Teil 1 · Text 4",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m05-37",
-            "prompt": "Als Termin war 18 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 18 Uhr.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2248,13 +2248,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Abholung reparierter Geräte ist für 16 Uhr vorgesehen. Es gilt: Beleg mitbringen.",
@@ -2270,11 +2270,11 @@
       },
       {
         "title": "Teil 1 · Text 5",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m05-39",
-            "prompt": "Als Termin war Samstag vorgesehen.",
+            "prompt": "Der Termin ist Samstag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2353,13 +2353,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Werkstattführung ist für Samstag vorgesehen. Es gilt: Kinder nur mit Begleitung.",
@@ -2375,7 +2375,7 @@
       },
       {
         "title": "Teil 2 · Text 6",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m05-41",
@@ -2626,13 +2626,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Kleingeräte\nB: Die Werkstatt nimmt nur Kleingeräte an.\nA: Diagnosekosten\nB: Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.\nA: Ersatzteilkosten\nB: Ersatzteile werden gesondert berechnet.\nA: Begleitperson\nB: Für Kinder unter zwölf ist eine Begleitperson nötig.\nA: Abholfrist\nB: Die Abholung ist innerhalb von vier Wochen möglich.\nA: Absagefrist\nB: Termine können bis zum Vorabend abgesagt werden.",
@@ -2648,7 +2648,7 @@
       },
       {
         "title": "Teil 3 · Text 7",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m05-47",
@@ -2899,13 +2899,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Reparieren sollte schon in der Schule gelehrt werden.\nB: Eine Diagnosegebühr ist fair, wenn sie vorher bekannt ist.\nC: Hersteller sollten Ersatzteile länger anbieten.\nA: Ein Terminplan darf spontane Besuche nicht ganz ausschließen.\nB: Ehrenamtliche brauchen eine Haftpflichtversicherung.\nC: Nicht jedes Gerät lohnt eine Reparatur.",
@@ -2921,7 +2921,7 @@
       },
       {
         "title": "Teil 4 · Text 8",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m05-53",
@@ -3254,13 +3254,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt.\nDie Nachfrage stieg schneller als erwartet.\nDeshalb wurden zwei weitere Samstage im Kalender reserviert.\nDie Räume standen aber erst ab Mittag zur Verfügung.\nDie ersten Termine wurden daher auf den Nachmittag gelegt.\nEin Teil der Ersatzteile kam verspätet an.\nBetroffene Geräte blieben bis zum nächsten Termin im Lager.\nIm Juni wird geprüft, ob ein zusätzlicher Raum nötig ist.",

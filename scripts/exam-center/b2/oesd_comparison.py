@@ -42,13 +42,20 @@ CATEGORIES=[
 "Beginn|début|start|البداية","Preis|prix|price|السعر","Umfang|quantité|quantity|الكمية","Dauer|durée|duration|المدة","Zusatzangabe|précision|additional detail|تفصيل إضافي"]
 # Each row rotates the three quantities to avoid a fixed ordering.
 MASKS=['AB','C','AC','B','BC']
+def value_words(v):
+ days={"Montag":"Montag|lundi|Monday|الاثنين","Mittwoch":"Mittwoch|mercredi|Wednesday|الأربعاء","Donnerstag":"Donnerstag|jeudi|Thursday|الخميس","Freitag":"Freitag|vendredi|Friday|الجمعة"}
+ if v in days:return L(days[v])
+ number,unit=v.split(' ',1)
+ units={"Uhr":("h","o’clock","الساعة"),"Euro":("euros","euros","يورو"),"Plätze":("places","seats","مقاعد"),"Minuten":("minutes","minutes","دقيقة"),"Tag":("jour","day","يوم"),"Tage":("jours","days","أيام"),"Wochen":("semaines","weeks","أسابيع"),"Woche":("semaine","week","أسبوع"),"Fächer":("compartiments","compartments","خانات"),"Personen":("personnes","people","أشخاص"),"Proben":("échantillons","samples","عينات"),"Stopps":("arrêts","stops","محطات"),"Fahrer":("conducteurs","drivers","سائقون"),"Sprache":("langue","language","لغة"),"Sprachen":("langues","languages","لغات"),"Stationen":("stations","stations","محطات"),"Seiten":("pages","pages","صفحات"),"Monat":("mois","month","شهر"),"Monate":("mois","months","أشهر")}
+ fr,en,ar=units[unit]
+ return dict(de=v,fr=number+' '+fr,en=number+' '+en,ar=(ar+' '+number if unit=='Uhr' else number+' '+ar))
 def make(m):
  title,*items=DATA[m-1]
  rows=[]
  for i,values in enumerate(items[:5]):
   offset=(m+i)%3
   vals=values[offset:]+values[:offset]
-  rows.append((L(CATEGORIES[i]),[dict.fromkeys(('de','fr','en','ar'),v) for v in vals]))
+  rows.append((L(CATEGORIES[i]),[value_words(v) for v in vals]))
  for i,feature in enumerate(items[5]):
   mask=MASKS[(i+m-1)%5]
   rows.append((L(feature),[c in mask for c in 'ABC']))

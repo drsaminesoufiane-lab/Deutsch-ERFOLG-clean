@@ -895,9 +895,9 @@
             "id": "goethe-b2-m06-16",
             "prompt": "Fahrradmitnahme",
             "options": [
-              "Tickets gelten auch im Ersatzbus.",
+              "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
               "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Bei Ausfall des Aufzugs hilft das Servicepersonal."
+              "Fahrräder sind nur während der Hauptverkehrszeit erlaubt."
             ],
             "answer": 1,
             "why": "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
@@ -906,27 +906,27 @@
               "fr": {
                 "prompt": "transport vélo",
                 "options": [
-                  "Les billets sont valables dans le bus de remplacement.",
+                  "En cas de panne d’ascenseur le personnel aide.",
                   "Les vélos sont admis hors heures de pointe.",
-                  "En cas de panne d’ascenseur le personnel aide."
+                  "Les vélos sont admis uniquement aux heures de pointe."
                 ],
                 "why": "Les vélos sont admis hors heures de pointe."
               },
               "en": {
                 "prompt": "bike carriage",
                 "options": [
-                  "Tickets also cover replacement buses.",
+                  "Service staff assist if the lift fails.",
                   "Bikes may be carried outside peak hours.",
-                  "Service staff assist if the lift fails."
+                  "Bikes are allowed only at peak times."
                 ],
                 "why": "Bikes may be carried outside peak hours."
               },
               "ar": {
                 "prompt": "نقل الدراجة",
                 "options": [
-                  "تصلح التذاكر في حافلة البديل.",
+                  "يساعد الموظفون عند تعطل المصعد.",
                   "تقبل الدراجات خارج أوقات الذروة.",
-                  "يساعد الموظفون عند تعطل المصعد."
+                  "تسمح الدراجات في وقت الذروة فقط."
                 ],
                 "why": "تقبل الدراجات خارج أوقات الذروة."
               }
@@ -936,9 +936,9 @@
             "id": "goethe-b2-m06-17",
             "prompt": "Gruppengröße",
             "options": [
-              "Im Ruheabteil sind Telefonate nicht gestattet.",
+              "Gruppen brauchen erst ab zwanzig Personen eine Anmeldung.",
               "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
-              "Erstattungsanträge sind binnen sieben Tagen einzureichen."
+              "Im Ruheabteil sind Telefonate nicht gestattet."
             ],
             "answer": 1,
             "why": "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
@@ -947,27 +947,27 @@
               "fr": {
                 "prompt": "taille groupe",
                 "options": [
-                  "Les appels sont interdits en voiture calme.",
+                  "Seuls les groupes de vingt doivent s’inscrire.",
                   "Les groupes dès dix personnes doivent s’inscrire.",
-                  "Les remboursements sont demandés sous sept jours."
+                  "Les appels sont interdits en voiture calme."
                 ],
                 "why": "Les groupes dès dix personnes doivent s’inscrire."
               },
               "en": {
                 "prompt": "group size",
                 "options": [
-                  "Calls are not permitted in the quiet carriage.",
+                  "Only groups of twenty need to register.",
                   "Groups of ten or more must register.",
-                  "Refund claims must be filed within seven days."
+                  "Calls are not permitted in the quiet carriage."
                 ],
                 "why": "Groups of ten or more must register."
               },
               "ar": {
                 "prompt": "حجم المجموعة",
                 "options": [
-                  "تمنع المكالمات في العربة الهادئة.",
+                  "تسجل المجموعات من عشرين شخصا فقط.",
                   "يلزم تسجيل المجموعات من عشرة أشخاص.",
-                  "تقدم طلبات الاسترداد خلال سبعة أيام."
+                  "تمنع المكالمات في العربة الهادئة."
                 ],
                 "why": "يلزم تسجيل المجموعات من عشرة أشخاص."
               }
@@ -978,8 +978,8 @@
             "prompt": "Aufzugshilfe",
             "options": [
               "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Tickets gelten auch im Ersatzbus."
+              "Tickets gelten auch im Ersatzbus.",
+              "Bei Aufzugsausfall gibt es keine Hilfe vom Personal."
             ],
             "answer": 0,
             "why": "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
@@ -989,8 +989,8 @@
                 "prompt": "aide ascenseur",
                 "options": [
                   "En cas de panne d’ascenseur le personnel aide.",
-                  "Les vélos sont admis hors heures de pointe.",
-                  "Les billets sont valables dans le bus de remplacement."
+                  "Les billets sont valables dans le bus de remplacement.",
+                  "Le personnel n’aide pas en cas de panne."
                 ],
                 "why": "En cas de panne d’ascenseur le personnel aide."
               },
@@ -998,8 +998,8 @@
                 "prompt": "lift help",
                 "options": [
                   "Service staff assist if the lift fails.",
-                  "Bikes may be carried outside peak hours.",
-                  "Tickets also cover replacement buses."
+                  "Tickets also cover replacement buses.",
+                  "Staff cannot help when the lift fails."
                 ],
                 "why": "Service staff assist if the lift fails."
               },
@@ -1007,8 +1007,8 @@
                 "prompt": "مساعدة المصعد",
                 "options": [
                   "يساعد الموظفون عند تعطل المصعد.",
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "تصلح التذاكر في حافلة البديل."
+                  "تصلح التذاكر في حافلة البديل.",
+                  "لا يساعد الموظفون عند تعطل المصعد."
                 ],
                 "why": "يساعد الموظفون عند تعطل المصعد."
               }
@@ -1018,8 +1018,8 @@
             "id": "goethe-b2-m06-19",
             "prompt": "Telefonverbot",
             "options": [
+              "Im Ruheabteil sind Telefonate erlaubt.",
               "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
               "Im Ruheabteil sind Telefonate nicht gestattet."
             ],
             "answer": 2,
@@ -1029,8 +1029,8 @@
               "fr": {
                 "prompt": "appels interdits",
                 "options": [
+                  "Les appels sont permis en voiture calme.",
                   "Les remboursements sont demandés sous sept jours.",
-                  "Les groupes dès dix personnes doivent s’inscrire.",
                   "Les appels sont interdits en voiture calme."
                 ],
                 "why": "Les appels sont interdits en voiture calme."
@@ -1038,8 +1038,8 @@
               "en": {
                 "prompt": "call ban",
                 "options": [
+                  "Calls are permitted in the quiet carriage.",
                   "Refund claims must be filed within seven days.",
-                  "Groups of ten or more must register.",
                   "Calls are not permitted in the quiet carriage."
                 ],
                 "why": "Calls are not permitted in the quiet carriage."
@@ -1047,8 +1047,8 @@
               "ar": {
                 "prompt": "منع الاتصال",
                 "options": [
+                  "يسمح بالمكالمات في العربة الهادئة.",
                   "تقدم طلبات الاسترداد خلال سبعة أيام.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص.",
                   "تمنع المكالمات في العربة الهادئة."
                 ],
                 "why": "تمنع المكالمات في العربة الهادئة."
@@ -1059,8 +1059,8 @@
             "id": "goethe-b2-m06-20",
             "prompt": "Ersatzverkehr",
             "options": [
+              "Tickets gelten im Ersatzbus nicht.",
               "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
               "Tickets gelten auch im Ersatzbus."
             ],
             "answer": 2,
@@ -1070,8 +1070,8 @@
               "fr": {
                 "prompt": "transport remplacement",
                 "options": [
+                  "Les billets ne sont pas valables dans le bus.",
                   "Les vélos sont admis hors heures de pointe.",
-                  "En cas de panne d’ascenseur le personnel aide.",
                   "Les billets sont valables dans le bus de remplacement."
                 ],
                 "why": "Les billets sont valables dans le bus de remplacement."
@@ -1079,8 +1079,8 @@
               "en": {
                 "prompt": "replacement service",
                 "options": [
+                  "Tickets are invalid on replacement buses.",
                   "Bikes may be carried outside peak hours.",
-                  "Service staff assist if the lift fails.",
                   "Tickets also cover replacement buses."
                 ],
                 "why": "Tickets also cover replacement buses."
@@ -1088,8 +1088,8 @@
               "ar": {
                 "prompt": "نقل بديل",
                 "options": [
+                  "لا تسري التذاكر في الحافلة البديلة.",
                   "تقبل الدراجات خارج أوقات الذروة.",
-                  "يساعد الموظفون عند تعطل المصعد.",
                   "تصلح التذاكر في حافلة البديل."
                 ],
                 "why": "تصلح التذاكر في حافلة البديل."
@@ -1100,9 +1100,9 @@
             "id": "goethe-b2-m06-21",
             "prompt": "Erstattungsfrist",
             "options": [
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
+              "Erstattungsanträge müssen binnen drei Tagen eingehen.",
               "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
-              "Im Ruheabteil sind Telefonate nicht gestattet."
+              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig."
             ],
             "answer": 1,
             "why": "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
@@ -1111,27 +1111,27 @@
               "fr": {
                 "prompt": "délai remboursement",
                 "options": [
-                  "Les groupes dès dix personnes doivent s’inscrire.",
+                  "Le délai de remboursement est de trois jours.",
                   "Les remboursements sont demandés sous sept jours.",
-                  "Les appels sont interdits en voiture calme."
+                  "Les groupes dès dix personnes doivent s’inscrire."
                 ],
                 "why": "Les remboursements sont demandés sous sept jours."
               },
               "en": {
                 "prompt": "refund deadline",
                 "options": [
-                  "Groups of ten or more must register.",
+                  "Refund claims must arrive within three days.",
                   "Refund claims must be filed within seven days.",
-                  "Calls are not permitted in the quiet carriage."
+                  "Groups of ten or more must register."
                 ],
                 "why": "Refund claims must be filed within seven days."
               },
               "ar": {
                 "prompt": "مهلة الاسترداد",
                 "options": [
-                  "يلزم تسجيل المجموعات من عشرة أشخاص.",
+                  "مهلة طلب التعويض ثلاثة أيام.",
                   "تقدم طلبات الاسترداد خلال سبعة أيام.",
-                  "تمنع المكالمات في العربة الهادئة."
+                  "يلزم تسجيل المجموعات من عشرة أشخاص."
                 ],
                 "why": "تقدم طلبات الاسترداد خلال سبعة أيام."
               }
@@ -1850,11 +1850,11 @@
     "parts": [
       {
         "title": "Teil 1 · Text 1",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m06-31",
-            "prompt": "Als Termin war ab 10 Uhr vorgesehen.",
+            "prompt": "Der Termin ist ab 10 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -1933,13 +1933,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Radmitnahme ist für ab 10 Uhr vorgesehen. Es gilt: nicht zur Hauptverkehrszeit.",
@@ -1955,11 +1955,11 @@
       },
       {
         "title": "Teil 1 · Text 2",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m06-33",
-            "prompt": "Als Termin war Samstag vorgesehen.",
+            "prompt": "Der Termin ist Samstag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2038,13 +2038,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Gruppenfahrt ist für Freitag vorgesehen. Es gilt: ab zehn Personen anmelden.",
@@ -2060,11 +2060,11 @@
       },
       {
         "title": "Teil 1 · Text 3",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m06-35",
-            "prompt": "Als Termin war 8 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 8 Uhr.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2143,13 +2143,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Aufzugservice ist für 8 Uhr vorgesehen. Es gilt: am Bahnsteig anfragen.",
@@ -2165,11 +2165,11 @@
       },
       {
         "title": "Teil 1 · Text 4",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m06-37",
-            "prompt": "Als Termin war 21 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 21 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2248,13 +2248,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Ersatzbus ist für 20 Uhr vorgesehen. Es gilt: Fahrkarten gelten weiter.",
@@ -2270,11 +2270,11 @@
       },
       {
         "title": "Teil 1 · Text 5",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m06-39",
-            "prompt": "Als Termin war Mittwoch vorgesehen.",
+            "prompt": "Der Termin ist Mittwoch.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2353,13 +2353,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Erstattungsberatung ist für Mittwoch vorgesehen. Es gilt: Antrag binnen sieben Tagen.",
@@ -2375,7 +2375,7 @@
       },
       {
         "title": "Teil 2 · Text 6",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m06-41",
@@ -2626,13 +2626,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Fahrradmitnahme\nB: Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.\nA: Gruppengröße\nB: Für Gruppen ab zehn Personen ist eine Anmeldung nötig.\nA: Aufzugshilfe\nB: Bei Ausfall des Aufzugs hilft das Servicepersonal.\nA: Telefonverbot\nB: Im Ruheabteil sind Telefonate nicht gestattet.\nA: Ersatzverkehr\nB: Tickets gelten auch im Ersatzbus.\nA: Erstattungsfrist\nB: Erstattungsanträge sind binnen sieben Tagen einzureichen.",
@@ -2648,7 +2648,7 @@
       },
       {
         "title": "Teil 3 · Text 7",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m06-47",
@@ -2899,13 +2899,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Ein dichter Takt ist wichtiger als ein billiges Monatsticket.\nB: Anschlüsse sollten bei kleinen Verspätungen warten.\nC: Barrierefreiheit muss schon bei der Planung berücksichtigt werden.\nA: Für längere Strecken bevorzuge ich einen Sitzplatz mit Tisch.\nB: Eine App ersetzt keine verständliche Ansage am Bahnsteig.\nC: Wochenendpendler dürfen bei der Planung nicht fehlen.",
@@ -2921,7 +2921,7 @@
       },
       {
         "title": "Teil 4 · Text 8",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m06-53",
@@ -3254,13 +3254,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke.\nBesonders häufig verpassten Reisende den Anschluss am Knotenpunkt.\nDie Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.\nDafür musste der Zug am Startbahnhof früher abfahren.\nDie neue Abfahrt gilt zunächst nur werktags.\nAn Wochenenden blieb der alte Fahrplan bestehen.\nNach sechs Wochen sank die Zahl verpasster Anschlüsse.\nOb die Änderung bleibt, entscheidet die Bahn im Dezember.",

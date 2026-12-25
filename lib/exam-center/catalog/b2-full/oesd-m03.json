@@ -54,8 +54,8 @@
             "prompt": "Temperaturmessung",
             "options": [
               "Die Temperatur wird stündlich erfasst.",
-              "Stromkosten werden nach Verbrauch geteilt.",
-              "Lieferungen sind nur bis acht Uhr möglich."
+              "Lieferungen sind nur bis acht Uhr möglich.",
+              "Die Temperatur wird nur einmal täglich erfasst."
             ],
             "answer": 0,
             "why": "Beleg: Die Temperatur wird stündlich erfasst.",
@@ -65,8 +65,8 @@
                 "prompt": "mesure de température",
                 "options": [
                   "La température est relevée chaque heure.",
-                  "Les frais d’électricité suivent la consommation.",
-                  "Les livraisons sont possibles jusqu’à huit heures."
+                  "Les livraisons sont possibles jusqu’à huit heures.",
+                  "La température est relevée une fois par jour seulement."
                 ],
                 "why": "Passage justificatif : La température est relevée chaque heure."
               },
@@ -74,8 +74,8 @@
                 "prompt": "temperature checks",
                 "options": [
                   "Temperature is recorded hourly.",
-                  "Power costs are shared by usage.",
-                  "Deliveries are allowed until eight."
+                  "Deliveries are allowed until eight.",
+                  "Temperature is recorded only once a day."
                 ],
                 "why": "Evidence: Temperature is recorded hourly."
               },
@@ -83,8 +83,8 @@
                 "prompt": "قياس الحرارة",
                 "options": [
                   "تسجل الحرارة كل ساعة.",
-                  "تقسم تكلفة الكهرباء حسب الاستهلاك.",
-                  "يسمح بالتسليم حتى الثامنة."
+                  "يسمح بالتسليم حتى الثامنة.",
+                  "تسجل الحرارة مرة واحدة يوميا فقط."
                 ],
                 "why": "الدليل: تسجل الحرارة كل ساعة."
               }
@@ -135,8 +135,8 @@
             "id": "oesd-b2-m03-4",
             "prompt": "Lieferzeiten",
             "options": [
+              "Lieferungen sind bis zehn Uhr möglich.",
               "Stromkosten werden nach Verbrauch geteilt.",
-              "Die Temperatur wird stündlich erfasst.",
               "Lieferungen sind nur bis acht Uhr möglich."
             ],
             "answer": 2,
@@ -146,8 +146,8 @@
               "fr": {
                 "prompt": "horaires de livraison",
                 "options": [
+                  "Les livraisons sont possibles jusqu’à dix heures.",
                   "Les frais d’électricité suivent la consommation.",
-                  "La température est relevée chaque heure.",
                   "Les livraisons sont possibles jusqu’à huit heures."
                 ],
                 "why": "Passage justificatif : Les livraisons sont possibles jusqu’à huit heures."
@@ -155,8 +155,8 @@
               "en": {
                 "prompt": "delivery hours",
                 "options": [
+                  "Deliveries are possible until ten.",
                   "Power costs are shared by usage.",
-                  "Temperature is recorded hourly.",
                   "Deliveries are allowed until eight."
                 ],
                 "why": "Evidence: Deliveries are allowed until eight."
@@ -164,8 +164,8 @@
               "ar": {
                 "prompt": "أوقات التسليم",
                 "options": [
+                  "التسليم ممكن حتى العاشرة.",
                   "تقسم تكلفة الكهرباء حسب الاستهلاك.",
-                  "تسجل الحرارة كل ساعة.",
                   "يسمح بالتسليم حتى الثامنة."
                 ],
                 "why": "الدليل: يسمح بالتسليم حتى الثامنة."
@@ -1928,492 +1928,1502 @@
         "questions": [
           {
             "id": "oesd-b2-m03-51",
-            "prompt": "Welche Angabe gilt für Angebot A bei Beginn?",
+            "prompt": "Angebot A · Beginn",
             "options": [
               "8 Uhr",
               "6 Uhr",
               "7 Uhr"
             ],
             "answer": 1,
-            "why": "Beleg: A: Was gilt bei Beginn? B: A: 6 Uhr, B: 7 Uhr, C: 8 Uhr.",
-            "evidence": "A: Was gilt bei Beginn? B: A: 6 Uhr, B: 7 Uhr, C: 8 Uhr.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : début ?",
+                "prompt": "Offre A · début",
                 "options": [
-                  "8 Uhr",
-                  "6 Uhr",
-                  "7 Uhr"
+                  "8 h",
+                  "6 h",
+                  "7 h"
                 ],
-                "why": "Passage justificatif : A : Pour début ? B : A : 6 Uhr, B : 7 Uhr, C : 8 Uhr."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 6 h, B : 7 h, C : 8 h."
               },
               "en": {
-                "prompt": "What is start for offer A?",
+                "prompt": "Offer A · start",
                 "options": [
-                  "8 Uhr",
-                  "6 Uhr",
-                  "7 Uhr"
+                  "8 o’clock",
+                  "6 o’clock",
+                  "7 o’clock"
                 ],
-                "why": "Evidence: A: What about start? B: A: 6 Uhr, B: 7 Uhr, C: 8 Uhr."
+                "why": "Evidence: A: What about start? B: A: 6 o’clock, B: 7 o’clock, C: 8 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة البداية للعرض A؟",
+                "prompt": "العرض A · البداية",
                 "options": [
-                  "8 Uhr",
-                  "6 Uhr",
-                  "7 Uhr"
+                  "الساعة 8",
+                  "الساعة 6",
+                  "الساعة 7"
                 ],
-                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 6 Uhr، ب 7 Uhr، ج 8 Uhr."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 6، ب الساعة 7، ج الساعة 8."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m03-52",
-            "prompt": "Welche Angabe gilt für Angebot B bei Preis?",
+            "prompt": "Angebot B · Beginn",
             "options": [
-              "30 Euro",
-              "20 Euro",
-              "25 Euro"
+              "7 Uhr",
+              "8 Uhr",
+              "6 Uhr"
             ],
             "answer": 0,
-            "why": "Beleg: A: Was gilt bei Preis? B: A: 25 Euro, B: 30 Euro, C: 20 Euro.",
-            "evidence": "A: Was gilt bei Preis? B: A: 25 Euro, B: 30 Euro, C: 20 Euro.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : prix ?",
+                "prompt": "Offre B · début",
                 "options": [
-                  "30 Euro",
-                  "20 Euro",
-                  "25 Euro"
+                  "7 h",
+                  "8 h",
+                  "6 h"
                 ],
-                "why": "Passage justificatif : A : Pour prix ? B : A : 25 Euro, B : 30 Euro, C : 20 Euro."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 6 h, B : 7 h, C : 8 h."
               },
               "en": {
-                "prompt": "What is price for offer B?",
+                "prompt": "Offer B · start",
                 "options": [
-                  "30 Euro",
-                  "20 Euro",
-                  "25 Euro"
+                  "7 o’clock",
+                  "8 o’clock",
+                  "6 o’clock"
                 ],
-                "why": "Evidence: A: What about price? B: A: 25 Euro, B: 30 Euro, C: 20 Euro."
+                "why": "Evidence: A: What about start? B: A: 6 o’clock, B: 7 o’clock, C: 8 o’clock."
               },
               "ar": {
-                "prompt": "ما قيمة السعر للعرض B؟",
+                "prompt": "العرض B · البداية",
                 "options": [
-                  "30 Euro",
-                  "20 Euro",
-                  "25 Euro"
+                  "الساعة 7",
+                  "الساعة 8",
+                  "الساعة 6"
                 ],
-                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 25 Euro، ب 30 Euro، ج 20 Euro."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 6، ب الساعة 7، ج الساعة 8."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 1
             }
           },
           {
             "id": "oesd-b2-m03-53",
-            "prompt": "Welche Angabe gilt für Angebot C bei Umfang?",
+            "prompt": "Angebot C · Beginn",
+            "options": [
+              "8 Uhr",
+              "7 Uhr",
+              "6 Uhr"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · début",
+                "options": [
+                  "8 h",
+                  "7 h",
+                  "6 h"
+                ],
+                "why": "Passage justificatif : A : Pour « début » ? B : A : 6 h, B : 7 h, C : 8 h."
+              },
+              "en": {
+                "prompt": "Offer C · start",
+                "options": [
+                  "8 o’clock",
+                  "7 o’clock",
+                  "6 o’clock"
+                ],
+                "why": "Evidence: A: What about start? B: A: 6 o’clock, B: 7 o’clock, C: 8 o’clock."
+              },
+              "ar": {
+                "prompt": "العرض C · البداية",
+                "options": [
+                  "الساعة 8",
+                  "الساعة 7",
+                  "الساعة 6"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 6، ب الساعة 7، ج الساعة 8."
+              }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m03-54",
+            "prompt": "Angebot A · Preis",
+            "options": [
+              "20 Euro",
+              "30 Euro",
+              "25 Euro"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · prix",
+                "options": [
+                  "20 euros",
+                  "30 euros",
+                  "25 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 25 euros, B : 30 euros, C : 20 euros."
+              },
+              "en": {
+                "prompt": "Offer A · price",
+                "options": [
+                  "20 euros",
+                  "30 euros",
+                  "25 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 25 euros, B: 30 euros, C: 20 euros."
+              },
+              "ar": {
+                "prompt": "العرض A · السعر",
+                "options": [
+                  "20 يورو",
+                  "30 يورو",
+                  "25 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 25 يورو، ب 30 يورو، ج 20 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m03-55",
+            "prompt": "Angebot B · Preis",
+            "options": [
+              "30 Euro",
+              "25 Euro",
+              "20 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · prix",
+                "options": [
+                  "30 euros",
+                  "25 euros",
+                  "20 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 25 euros, B : 30 euros, C : 20 euros."
+              },
+              "en": {
+                "prompt": "Offer B · price",
+                "options": [
+                  "30 euros",
+                  "25 euros",
+                  "20 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 25 euros, B: 30 euros, C: 20 euros."
+              },
+              "ar": {
+                "prompt": "العرض B · السعر",
+                "options": [
+                  "30 يورو",
+                  "25 يورو",
+                  "20 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 25 يورو، ب 30 يورو، ج 20 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m03-56",
+            "prompt": "Angebot C · Preis",
+            "options": [
+              "25 Euro",
+              "30 Euro",
+              "20 Euro"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · prix",
+                "options": [
+                  "25 euros",
+                  "30 euros",
+                  "20 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 25 euros, B : 30 euros, C : 20 euros."
+              },
+              "en": {
+                "prompt": "Offer C · price",
+                "options": [
+                  "25 euros",
+                  "30 euros",
+                  "20 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 25 euros, B: 30 euros, C: 20 euros."
+              },
+              "ar": {
+                "prompt": "العرض C · السعر",
+                "options": [
+                  "25 يورو",
+                  "30 يورو",
+                  "20 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 25 يورو، ب 30 يورو، ج 20 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m03-57",
+            "prompt": "Angebot A · Umfang",
             "options": [
               "8 Fächer",
               "4 Fächer",
               "12 Fächer"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Umfang? B: A: 12 Fächer, B: 4 Fächer, C: 8 Fächer.",
-            "evidence": "A: Was gilt bei Umfang? B: A: 12 Fächer, B: 4 Fächer, C: 8 Fächer.",
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : quantité ?",
+                "prompt": "Offre A · quantité",
                 "options": [
-                  "8 Fächer",
-                  "4 Fächer",
-                  "12 Fächer"
+                  "8 compartiments",
+                  "4 compartiments",
+                  "12 compartiments"
                 ],
-                "why": "Passage justificatif : A : Pour quantité ? B : A : 12 Fächer, B : 4 Fächer, C : 8 Fächer."
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 12 compartiments, B : 4 compartiments, C : 8 compartiments."
               },
               "en": {
-                "prompt": "What is quantity for offer C?",
+                "prompt": "Offer A · quantity",
                 "options": [
-                  "8 Fächer",
-                  "4 Fächer",
-                  "12 Fächer"
+                  "8 compartments",
+                  "4 compartments",
+                  "12 compartments"
                 ],
-                "why": "Evidence: A: What about quantity? B: A: 12 Fächer, B: 4 Fächer, C: 8 Fächer."
+                "why": "Evidence: A: What about quantity? B: A: 12 compartments, B: 4 compartments, C: 8 compartments."
               },
               "ar": {
-                "prompt": "ما قيمة الكمية للعرض C؟",
+                "prompt": "العرض A · الكمية",
                 "options": [
-                  "8 Fächer",
-                  "4 Fächer",
-                  "12 Fächer"
+                  "8 خانات",
+                  "4 خانات",
+                  "12 خانات"
                 ],
-                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 12 Fächer، ب 4 Fächer، ج 8 Fächer."
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 12 خانات، ب 4 خانات، ج 8 خانات."
               }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 0
             }
           },
           {
-            "id": "oesd-b2-m03-54",
-            "prompt": "Welche Angabe gilt für Angebot A bei Dauer?",
+            "id": "oesd-b2-m03-58",
+            "prompt": "Angebot B · Umfang",
             "options": [
-              "30 Minuten",
+              "4 Fächer",
+              "8 Fächer",
+              "12 Fächer"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · quantité",
+                "options": [
+                  "4 compartiments",
+                  "8 compartiments",
+                  "12 compartiments"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 12 compartiments, B : 4 compartiments, C : 8 compartiments."
+              },
+              "en": {
+                "prompt": "Offer B · quantity",
+                "options": [
+                  "4 compartments",
+                  "8 compartments",
+                  "12 compartments"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 12 compartments, B: 4 compartments, C: 8 compartments."
+              },
+              "ar": {
+                "prompt": "العرض B · الكمية",
+                "options": [
+                  "4 خانات",
+                  "8 خانات",
+                  "12 خانات"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 12 خانات، ب 4 خانات، ج 8 خانات."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m03-59",
+            "prompt": "Angebot C · Umfang",
+            "options": [
+              "4 Fächer",
+              "8 Fächer",
+              "12 Fächer"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · quantité",
+                "options": [
+                  "4 compartiments",
+                  "8 compartiments",
+                  "12 compartiments"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 12 compartiments, B : 4 compartiments, C : 8 compartiments."
+              },
+              "en": {
+                "prompt": "Offer C · quantity",
+                "options": [
+                  "4 compartments",
+                  "8 compartments",
+                  "12 compartments"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 12 compartments, B: 4 compartments, C: 8 compartments."
+              },
+              "ar": {
+                "prompt": "العرض C · الكمية",
+                "options": [
+                  "4 خانات",
+                  "8 خانات",
+                  "12 خانات"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 12 خانات، ب 4 خانات، ج 8 خانات."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m03-60",
+            "prompt": "Angebot A · Dauer",
+            "options": [
               "20 Minuten",
+              "30 Minuten",
               "15 Minuten"
             ],
             "answer": 2,
-            "why": "Beleg: A: Was gilt bei Dauer? B: A: 15 Minuten, B: 20 Minuten, C: 30 Minuten.",
-            "evidence": "A: Was gilt bei Dauer? B: A: 15 Minuten, B: 20 Minuten, C: 30 Minuten.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : durée ?",
+                "prompt": "Offre A · durée",
                 "options": [
-                  "30 Minuten",
-                  "20 Minuten",
-                  "15 Minuten"
+                  "20 minutes",
+                  "30 minutes",
+                  "15 minutes"
                 ],
-                "why": "Passage justificatif : A : Pour durée ? B : A : 15 Minuten, B : 20 Minuten, C : 30 Minuten."
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 15 minutes, B : 20 minutes, C : 30 minutes."
               },
               "en": {
-                "prompt": "What is duration for offer A?",
+                "prompt": "Offer A · duration",
                 "options": [
-                  "30 Minuten",
-                  "20 Minuten",
-                  "15 Minuten"
+                  "20 minutes",
+                  "30 minutes",
+                  "15 minutes"
                 ],
-                "why": "Evidence: A: What about duration? B: A: 15 Minuten, B: 20 Minuten, C: 30 Minuten."
+                "why": "Evidence: A: What about duration? B: A: 15 minutes, B: 20 minutes, C: 30 minutes."
               },
               "ar": {
-                "prompt": "ما قيمة المدة للعرض A؟",
+                "prompt": "العرض A · المدة",
                 "options": [
-                  "30 Minuten",
-                  "20 Minuten",
-                  "15 Minuten"
+                  "20 دقيقة",
+                  "30 دقيقة",
+                  "15 دقيقة"
                 ],
-                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 15 Minuten، ب 20 Minuten، ج 30 Minuten."
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 15 دقيقة، ب 20 دقيقة، ج 30 دقيقة."
               }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 0
             }
           },
           {
-            "id": "oesd-b2-m03-55",
-            "prompt": "Welche Angabe gilt für Angebot B bei Zusatzangabe?",
+            "id": "oesd-b2-m03-61",
+            "prompt": "Angebot B · Dauer",
+            "options": [
+              "15 Minuten",
+              "30 Minuten",
+              "20 Minuten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · durée",
+                "options": [
+                  "15 minutes",
+                  "30 minutes",
+                  "20 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 15 minutes, B : 20 minutes, C : 30 minutes."
+              },
+              "en": {
+                "prompt": "Offer B · duration",
+                "options": [
+                  "15 minutes",
+                  "30 minutes",
+                  "20 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 15 minutes, B: 20 minutes, C: 30 minutes."
+              },
+              "ar": {
+                "prompt": "العرض B · المدة",
+                "options": [
+                  "15 دقيقة",
+                  "30 دقيقة",
+                  "20 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 15 دقيقة، ب 20 دقيقة، ج 30 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m03-62",
+            "prompt": "Angebot C · Dauer",
+            "options": [
+              "15 Minuten",
+              "20 Minuten",
+              "30 Minuten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · durée",
+                "options": [
+                  "15 minutes",
+                  "20 minutes",
+                  "30 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 15 minutes, B : 20 minutes, C : 30 minutes."
+              },
+              "en": {
+                "prompt": "Offer C · duration",
+                "options": [
+                  "15 minutes",
+                  "20 minutes",
+                  "30 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 15 minutes, B: 20 minutes, C: 30 minutes."
+              },
+              "ar": {
+                "prompt": "العرض C · المدة",
+                "options": [
+                  "15 دقيقة",
+                  "20 دقيقة",
+                  "30 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 15 دقيقة، ب 20 دقيقة، ج 30 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m03-63",
+            "prompt": "Angebot A · Zusatzangabe",
             "options": [
               "7 Tage",
               "5 Tage",
               "3 Tage"
             ],
-            "answer": 0,
-            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 5 Tage, B: 7 Tage, C: 3 Tage.",
-            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 5 Tage, B: 7 Tage, C: 3 Tage.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : précision ?",
+                "prompt": "Offre A · précision",
                 "options": [
-                  "7 Tage",
-                  "5 Tage",
-                  "3 Tage"
+                  "7 jours",
+                  "5 jours",
+                  "3 jours"
                 ],
-                "why": "Passage justificatif : A : Pour précision ? B : A : 5 Tage, B : 7 Tage, C : 3 Tage."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 5 jours, B : 7 jours, C : 3 jours."
               },
               "en": {
-                "prompt": "What is additional detail for offer B?",
+                "prompt": "Offer A · additional detail",
                 "options": [
-                  "7 Tage",
-                  "5 Tage",
-                  "3 Tage"
+                  "7 days",
+                  "5 days",
+                  "3 days"
                 ],
-                "why": "Evidence: A: What about additional detail? B: A: 5 Tage, B: 7 Tage, C: 3 Tage."
+                "why": "Evidence: A: What about additional detail? B: A: 5 days, B: 7 days, C: 3 days."
               },
               "ar": {
-                "prompt": "ما قيمة تفصيل إضافي للعرض B؟",
+                "prompt": "العرض A · تفصيل إضافي",
                 "options": [
-                  "7 Tage",
-                  "5 Tage",
-                  "3 Tage"
+                  "7 أيام",
+                  "5 أيام",
+                  "3 أيام"
                 ],
-                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 5 Tage، ب 7 Tage، ج 3 Tage."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 5 أيام، ب 7 أيام، ج 3 أيام."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 0
             }
           },
           {
-            "id": "oesd-b2-m03-56",
-            "prompt": "Welche Angebote enthalten Temperaturalarm?",
+            "id": "oesd-b2-m03-64",
+            "prompt": "Angebot B · Zusatzangabe",
             "options": [
-              "ABC",
-              "A",
-              "AB",
-              "B",
-              "C",
-              "BC",
-              "AC"
+              "3 Tage",
+              "7 Tage",
+              "5 Tage"
             ],
-            "answer": 6,
-            "why": "Beleg: A: Und Temperaturalarm? B: Das bieten A, C an.",
-            "evidence": "A: Und Temperaturalarm? B: Das bieten A, C an.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent alarme température ?",
+                "prompt": "Offre B · précision",
                 "options": [
-                  "ABC",
-                  "A",
-                  "AB",
-                  "B",
-                  "C",
-                  "BC",
-                  "AC"
+                  "3 jours",
+                  "7 jours",
+                  "5 jours"
                 ],
-                "why": "Passage justificatif : A : Et alarme température ? B : Offres A, C."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 5 jours, B : 7 jours, C : 3 jours."
               },
               "en": {
-                "prompt": "Which offers include temperature alarm?",
+                "prompt": "Offer B · additional detail",
                 "options": [
-                  "ABC",
-                  "A",
-                  "AB",
-                  "B",
-                  "C",
-                  "BC",
-                  "AC"
+                  "3 days",
+                  "7 days",
+                  "5 days"
                 ],
-                "why": "Evidence: A: And temperature alarm? B: Offers A, C."
+                "why": "Evidence: A: What about additional detail? B: A: 5 days, B: 7 days, C: 3 days."
               },
               "ar": {
-                "prompt": "أي عروض تشمل إنذار الحرارة؟",
+                "prompt": "العرض B · تفصيل إضافي",
                 "options": [
-                  "ABC",
-                  "A",
-                  "AB",
-                  "B",
-                  "C",
-                  "BC",
-                  "AC"
+                  "3 أيام",
+                  "7 أيام",
+                  "5 أيام"
                 ],
-                "why": "الدليل: أ: وماذا عن إنذار الحرارة؟ ب: العروض A, C."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 5 أيام، ب 7 أيام، ج 3 أيام."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 1
             }
           },
           {
-            "id": "oesd-b2-m03-57",
-            "prompt": "Welche Angebote enthalten Rampe?",
+            "id": "oesd-b2-m03-65",
+            "prompt": "Angebot C · Zusatzangabe",
             "options": [
-              "AB",
-              "C",
-              "A",
-              "B",
-              "BC",
-              "ABC",
-              "AC"
+              "3 Tage",
+              "5 Tage",
+              "7 Tage"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · précision",
+                "options": [
+                  "3 jours",
+                  "5 jours",
+                  "7 jours"
+                ],
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 5 jours, B : 7 jours, C : 3 jours."
+              },
+              "en": {
+                "prompt": "Offer C · additional detail",
+                "options": [
+                  "3 days",
+                  "5 days",
+                  "7 days"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 5 days, B: 7 days, C: 3 days."
+              },
+              "ar": {
+                "prompt": "العرض C · تفصيل إضافي",
+                "options": [
+                  "3 أيام",
+                  "5 أيام",
+                  "7 أيام"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 5 أيام، ب 7 أيام، ج 3 أيام."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m03-66",
+            "prompt": "Angebot A · Temperaturalarm / Rampe",
+            "options": [
+              "Rampe",
+              "Temperaturalarm",
+              "Beides",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
+            "evidence": "A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · alarme température / rampe",
+                "options": [
+                  "rampe",
+                  "alarme température",
+                  "Les deux",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « alarme température » et « rampe » ? B : alarme température : A, C ; rampe : B."
+              },
+              "en": {
+                "prompt": "Offer A · temperature alarm / ramp",
+                "options": [
+                  "ramp",
+                  "temperature alarm",
+                  "Both",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have temperature alarm and ramp? B: temperature alarm: A, C; ramp: B."
+              },
+              "ar": {
+                "prompt": "العرض A · إنذار الحرارة / منحدر",
+                "options": [
+                  "منحدر",
+                  "إنذار الحرارة",
+                  "كلاهما",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل إنذار الحرارة ومنحدر؟ ب: إنذار الحرارة A, C، منحدر B."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 0,
+              "masks": [
+                2,
+                1,
+                3,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-67",
+            "prompt": "Angebot B · Temperaturalarm / Rampe",
+            "options": [
+              "Keines",
+              "Temperaturalarm",
+              "Beides",
+              "Rampe"
             ],
             "answer": 3,
-            "why": "Beleg: A: Und Rampe? B: Das bieten B an.",
-            "evidence": "A: Und Rampe? B: Das bieten B an.",
+            "why": "Beleg: A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
+            "evidence": "A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent rampe ?",
+                "prompt": "Offre B · alarme température / rampe",
                 "options": [
-                  "AB",
-                  "C",
-                  "A",
-                  "B",
-                  "BC",
-                  "ABC",
-                  "AC"
+                  "Aucun",
+                  "alarme température",
+                  "Les deux",
+                  "rampe"
                 ],
-                "why": "Passage justificatif : A : Et rampe ? B : Offres B."
+                "why": "Passage justificatif : A : Quelles offres ont « alarme température » et « rampe » ? B : alarme température : A, C ; rampe : B."
               },
               "en": {
-                "prompt": "Which offers include ramp?",
+                "prompt": "Offer B · temperature alarm / ramp",
                 "options": [
-                  "AB",
-                  "C",
-                  "A",
-                  "B",
-                  "BC",
-                  "ABC",
-                  "AC"
+                  "Neither",
+                  "temperature alarm",
+                  "Both",
+                  "ramp"
                 ],
-                "why": "Evidence: A: And ramp? B: Offers B."
+                "why": "Evidence: A: Which offers have temperature alarm and ramp? B: temperature alarm: A, C; ramp: B."
               },
               "ar": {
-                "prompt": "أي عروض تشمل منحدر؟",
+                "prompt": "العرض B · إنذار الحرارة / منحدر",
                 "options": [
-                  "AB",
-                  "C",
-                  "A",
-                  "B",
-                  "BC",
-                  "ABC",
-                  "AC"
+                  "لا شيء",
+                  "إنذار الحرارة",
+                  "كلاهما",
+                  "منحدر"
                 ],
-                "why": "الدليل: أ: وماذا عن منحدر؟ ب: العروض B."
+                "why": "الدليل: أ: أي عروض تشمل إنذار الحرارة ومنحدر؟ ب: إنذار الحرارة A, C، منحدر B."
               }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 1,
+              "masks": [
+                0,
+                1,
+                3,
+                2
+              ]
             }
           },
           {
-            "id": "oesd-b2-m03-58",
-            "prompt": "Welche Angebote enthalten Nachtzugang?",
+            "id": "oesd-b2-m03-68",
+            "prompt": "Angebot C · Temperaturalarm / Rampe",
             "options": [
-              "AB",
-              "C",
-              "ABC",
-              "A",
-              "BC",
-              "AC",
-              "B"
-            ],
-            "answer": 4,
-            "why": "Beleg: A: Und Nachtzugang? B: Das bieten B, C an.",
-            "evidence": "A: Und Nachtzugang? B: Das bieten B, C an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent accès de nuit ?",
-                "options": [
-                  "AB",
-                  "C",
-                  "ABC",
-                  "A",
-                  "BC",
-                  "AC",
-                  "B"
-                ],
-                "why": "Passage justificatif : A : Et accès de nuit ? B : Offres B, C."
-              },
-              "en": {
-                "prompt": "Which offers include night access?",
-                "options": [
-                  "AB",
-                  "C",
-                  "ABC",
-                  "A",
-                  "BC",
-                  "AC",
-                  "B"
-                ],
-                "why": "Evidence: A: And night access? B: Offers B, C."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل دخول ليلي؟",
-                "options": [
-                  "AB",
-                  "C",
-                  "ABC",
-                  "A",
-                  "BC",
-                  "AC",
-                  "B"
-                ],
-                "why": "الدليل: أ: وماذا عن دخول ليلي؟ ب: العروض B, C."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m03-59",
-            "prompt": "Welche Angebote enthalten Reinigungsdienst?",
-            "options": [
-              "BC",
-              "B",
-              "AB",
-              "A",
-              "C",
-              "ABC",
-              "AC"
+              "Keines",
+              "Beides",
+              "Temperaturalarm",
+              "Rampe"
             ],
             "answer": 2,
-            "why": "Beleg: A: Und Reinigungsdienst? B: Das bieten A, B an.",
-            "evidence": "A: Und Reinigungsdienst? B: Das bieten A, B an.",
+            "why": "Beleg: A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
+            "evidence": "A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent nettoyage ?",
+                "prompt": "Offre C · alarme température / rampe",
                 "options": [
-                  "BC",
-                  "B",
-                  "AB",
-                  "A",
-                  "C",
-                  "ABC",
-                  "AC"
+                  "Aucun",
+                  "Les deux",
+                  "alarme température",
+                  "rampe"
                 ],
-                "why": "Passage justificatif : A : Et nettoyage ? B : Offres A, B."
+                "why": "Passage justificatif : A : Quelles offres ont « alarme température » et « rampe » ? B : alarme température : A, C ; rampe : B."
               },
               "en": {
-                "prompt": "Which offers include cleaning service?",
+                "prompt": "Offer C · temperature alarm / ramp",
                 "options": [
-                  "BC",
-                  "B",
-                  "AB",
-                  "A",
-                  "C",
-                  "ABC",
-                  "AC"
+                  "Neither",
+                  "Both",
+                  "temperature alarm",
+                  "ramp"
                 ],
-                "why": "Evidence: A: And cleaning service? B: Offers A, B."
+                "why": "Evidence: A: Which offers have temperature alarm and ramp? B: temperature alarm: A, C; ramp: B."
               },
               "ar": {
-                "prompt": "أي عروض تشمل خدمة تنظيف؟",
+                "prompt": "العرض C · إنذار الحرارة / منحدر",
                 "options": [
-                  "BC",
-                  "B",
-                  "AB",
-                  "A",
-                  "C",
-                  "ABC",
-                  "AC"
+                  "لا شيء",
+                  "كلاهما",
+                  "إنذار الحرارة",
+                  "منحدر"
                 ],
-                "why": "الدليل: أ: وماذا عن خدمة تنظيف؟ ب: العروض A, B."
+                "why": "الدليل: أ: أي عروض تشمل إنذار الحرارة ومنحدر؟ ب: إنذار الحرارة A, C، منحدر B."
               }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 2,
+              "masks": [
+                0,
+                3,
+                1,
+                2
+              ]
             }
           },
           {
-            "id": "oesd-b2-m03-60",
-            "prompt": "Welche Angebote enthalten Notstrom?",
+            "id": "oesd-b2-m03-69",
+            "prompt": "Angebot A · Rampe / Nachtzugang",
             "options": [
-              "C",
-              "B",
-              "ABC",
-              "AC",
-              "A",
-              "BC",
-              "AB"
+              "Keines",
+              "Beides",
+              "Rampe",
+              "Nachtzugang"
             ],
             "answer": 0,
-            "why": "Beleg: A: Und Notstrom? B: Das bieten C an.",
-            "evidence": "A: Und Notstrom? B: Das bieten C an.",
+            "why": "Beleg: A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "evidence": "A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent courant de secours ?",
+                "prompt": "Offre A · rampe / accès de nuit",
                 "options": [
-                  "C",
-                  "B",
-                  "ABC",
-                  "AC",
-                  "A",
-                  "BC",
-                  "AB"
+                  "Aucun",
+                  "Les deux",
+                  "rampe",
+                  "accès de nuit"
                 ],
-                "why": "Passage justificatif : A : Et courant de secours ? B : Offres C."
+                "why": "Passage justificatif : A : Quelles offres ont « rampe » et « accès de nuit » ? B : rampe : B ; accès de nuit : B, C."
               },
               "en": {
-                "prompt": "Which offers include backup power?",
+                "prompt": "Offer A · ramp / night access",
                 "options": [
-                  "C",
-                  "B",
-                  "ABC",
-                  "AC",
-                  "A",
-                  "BC",
-                  "AB"
+                  "Neither",
+                  "Both",
+                  "ramp",
+                  "night access"
                 ],
-                "why": "Evidence: A: And backup power? B: Offers C."
+                "why": "Evidence: A: Which offers have ramp and night access? B: ramp: B; night access: B, C."
               },
               "ar": {
-                "prompt": "أي عروض تشمل كهرباء احتياطية؟",
+                "prompt": "العرض A · منحدر / دخول ليلي",
                 "options": [
-                  "C",
-                  "B",
-                  "ABC",
-                  "AC",
-                  "A",
-                  "BC",
-                  "AB"
+                  "لا شيء",
+                  "كلاهما",
+                  "منحدر",
+                  "دخول ليلي"
                 ],
-                "why": "الدليل: أ: وماذا عن كهرباء احتياطية؟ ب: العروض C."
+                "why": "الدليل: أ: أي عروض تشمل منحدر ودخول ليلي؟ ب: منحدر B، دخول ليلي B, C."
               }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 0,
+              "masks": [
+                0,
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-70",
+            "prompt": "Angebot B · Rampe / Nachtzugang",
+            "options": [
+              "Rampe",
+              "Beides",
+              "Keines",
+              "Nachtzugang"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "evidence": "A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · rampe / accès de nuit",
+                "options": [
+                  "rampe",
+                  "Les deux",
+                  "Aucun",
+                  "accès de nuit"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « rampe » et « accès de nuit » ? B : rampe : B ; accès de nuit : B, C."
+              },
+              "en": {
+                "prompt": "Offer B · ramp / night access",
+                "options": [
+                  "ramp",
+                  "Both",
+                  "Neither",
+                  "night access"
+                ],
+                "why": "Evidence: A: Which offers have ramp and night access? B: ramp: B; night access: B, C."
+              },
+              "ar": {
+                "prompt": "العرض B · منحدر / دخول ليلي",
+                "options": [
+                  "منحدر",
+                  "كلاهما",
+                  "لا شيء",
+                  "دخول ليلي"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل منحدر ودخول ليلي؟ ب: منحدر B، دخول ليلي B, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 1,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-71",
+            "prompt": "Angebot C · Rampe / Nachtzugang",
+            "options": [
+              "Nachtzugang",
+              "Beides",
+              "Keines",
+              "Rampe"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "evidence": "A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · rampe / accès de nuit",
+                "options": [
+                  "accès de nuit",
+                  "Les deux",
+                  "Aucun",
+                  "rampe"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « rampe » et « accès de nuit » ? B : rampe : B ; accès de nuit : B, C."
+              },
+              "en": {
+                "prompt": "Offer C · ramp / night access",
+                "options": [
+                  "night access",
+                  "Both",
+                  "Neither",
+                  "ramp"
+                ],
+                "why": "Evidence: A: Which offers have ramp and night access? B: ramp: B; night access: B, C."
+              },
+              "ar": {
+                "prompt": "العرض C · منحدر / دخول ليلي",
+                "options": [
+                  "دخول ليلي",
+                  "كلاهما",
+                  "لا شيء",
+                  "منحدر"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل منحدر ودخول ليلي؟ ب: منحدر B، دخول ليلي B, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 2,
+              "masks": [
+                2,
+                3,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-72",
+            "prompt": "Angebot A · Nachtzugang / Reinigungsdienst",
+            "options": [
+              "Beides",
+              "Reinigungsdienst",
+              "Keines",
+              "Nachtzugang"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "evidence": "A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · accès de nuit / nettoyage",
+                "options": [
+                  "Les deux",
+                  "nettoyage",
+                  "Aucun",
+                  "accès de nuit"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accès de nuit » et « nettoyage » ? B : accès de nuit : B, C ; nettoyage : A, B."
+              },
+              "en": {
+                "prompt": "Offer A · night access / cleaning service",
+                "options": [
+                  "Both",
+                  "cleaning service",
+                  "Neither",
+                  "night access"
+                ],
+                "why": "Evidence: A: Which offers have night access and cleaning service? B: night access: B, C; cleaning service: A, B."
+              },
+              "ar": {
+                "prompt": "العرض A · دخول ليلي / خدمة تنظيف",
+                "options": [
+                  "كلاهما",
+                  "خدمة تنظيف",
+                  "لا شيء",
+                  "دخول ليلي"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل دخول ليلي وخدمة تنظيف؟ ب: دخول ليلي B, C، خدمة تنظيف A, B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 0,
+              "masks": [
+                3,
+                2,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-73",
+            "prompt": "Angebot B · Nachtzugang / Reinigungsdienst",
+            "options": [
+              "Nachtzugang",
+              "Beides",
+              "Keines",
+              "Reinigungsdienst"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "evidence": "A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · accès de nuit / nettoyage",
+                "options": [
+                  "accès de nuit",
+                  "Les deux",
+                  "Aucun",
+                  "nettoyage"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accès de nuit » et « nettoyage » ? B : accès de nuit : B, C ; nettoyage : A, B."
+              },
+              "en": {
+                "prompt": "Offer B · night access / cleaning service",
+                "options": [
+                  "night access",
+                  "Both",
+                  "Neither",
+                  "cleaning service"
+                ],
+                "why": "Evidence: A: Which offers have night access and cleaning service? B: night access: B, C; cleaning service: A, B."
+              },
+              "ar": {
+                "prompt": "العرض B · دخول ليلي / خدمة تنظيف",
+                "options": [
+                  "دخول ليلي",
+                  "كلاهما",
+                  "لا شيء",
+                  "خدمة تنظيف"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل دخول ليلي وخدمة تنظيف؟ ب: دخول ليلي B, C، خدمة تنظيف A, B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 1,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-74",
+            "prompt": "Angebot C · Nachtzugang / Reinigungsdienst",
+            "options": [
+              "Keines",
+              "Nachtzugang",
+              "Reinigungsdienst",
+              "Beides"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "evidence": "A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · accès de nuit / nettoyage",
+                "options": [
+                  "Aucun",
+                  "accès de nuit",
+                  "nettoyage",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accès de nuit » et « nettoyage » ? B : accès de nuit : B, C ; nettoyage : A, B."
+              },
+              "en": {
+                "prompt": "Offer C · night access / cleaning service",
+                "options": [
+                  "Neither",
+                  "night access",
+                  "cleaning service",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have night access and cleaning service? B: night access: B, C; cleaning service: A, B."
+              },
+              "ar": {
+                "prompt": "العرض C · دخول ليلي / خدمة تنظيف",
+                "options": [
+                  "لا شيء",
+                  "دخول ليلي",
+                  "خدمة تنظيف",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل دخول ليلي وخدمة تنظيف؟ ب: دخول ليلي B, C، خدمة تنظيف A, B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 2,
+              "masks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-75",
+            "prompt": "Angebot A · Reinigungsdienst / Notstrom",
+            "options": [
+              "Reinigungsdienst",
+              "Beides",
+              "Keines",
+              "Notstrom"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "evidence": "A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · nettoyage / courant de secours",
+                "options": [
+                  "nettoyage",
+                  "Les deux",
+                  "Aucun",
+                  "courant de secours"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « nettoyage » et « courant de secours » ? B : nettoyage : A, B ; courant de secours : C."
+              },
+              "en": {
+                "prompt": "Offer A · cleaning service / backup power",
+                "options": [
+                  "cleaning service",
+                  "Both",
+                  "Neither",
+                  "backup power"
+                ],
+                "why": "Evidence: A: Which offers have cleaning service and backup power? B: cleaning service: A, B; backup power: C."
+              },
+              "ar": {
+                "prompt": "العرض A · خدمة تنظيف / كهرباء احتياطية",
+                "options": [
+                  "خدمة تنظيف",
+                  "كلاهما",
+                  "لا شيء",
+                  "كهرباء احتياطية"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خدمة تنظيف وكهرباء احتياطية؟ ب: خدمة تنظيف A, B، كهرباء احتياطية C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 0,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-76",
+            "prompt": "Angebot B · Reinigungsdienst / Notstrom",
+            "options": [
+              "Beides",
+              "Notstrom",
+              "Reinigungsdienst",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "evidence": "A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · nettoyage / courant de secours",
+                "options": [
+                  "Les deux",
+                  "courant de secours",
+                  "nettoyage",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « nettoyage » et « courant de secours » ? B : nettoyage : A, B ; courant de secours : C."
+              },
+              "en": {
+                "prompt": "Offer B · cleaning service / backup power",
+                "options": [
+                  "Both",
+                  "backup power",
+                  "cleaning service",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have cleaning service and backup power? B: cleaning service: A, B; backup power: C."
+              },
+              "ar": {
+                "prompt": "العرض B · خدمة تنظيف / كهرباء احتياطية",
+                "options": [
+                  "كلاهما",
+                  "كهرباء احتياطية",
+                  "خدمة تنظيف",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خدمة تنظيف وكهرباء احتياطية؟ ب: خدمة تنظيف A, B، كهرباء احتياطية C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 1,
+              "masks": [
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-77",
+            "prompt": "Angebot C · Reinigungsdienst / Notstrom",
+            "options": [
+              "Reinigungsdienst",
+              "Keines",
+              "Notstrom",
+              "Beides"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "evidence": "A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · nettoyage / courant de secours",
+                "options": [
+                  "nettoyage",
+                  "Aucun",
+                  "courant de secours",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « nettoyage » et « courant de secours » ? B : nettoyage : A, B ; courant de secours : C."
+              },
+              "en": {
+                "prompt": "Offer C · cleaning service / backup power",
+                "options": [
+                  "cleaning service",
+                  "Neither",
+                  "backup power",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have cleaning service and backup power? B: cleaning service: A, B; backup power: C."
+              },
+              "ar": {
+                "prompt": "العرض C · خدمة تنظيف / كهرباء احتياطية",
+                "options": [
+                  "خدمة تنظيف",
+                  "لا شيء",
+                  "كهرباء احتياطية",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل خدمة تنظيف وكهرباء احتياطية؟ ب: خدمة تنظيف A, B، كهرباء احتياطية C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 2,
+              "masks": [
+                1,
+                0,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-78",
+            "prompt": "Angebot A · Notstrom / Temperaturalarm",
+            "options": [
+              "Beides",
+              "Temperaturalarm",
+              "Notstrom",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "evidence": "A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · courant de secours / alarme température",
+                "options": [
+                  "Les deux",
+                  "alarme température",
+                  "courant de secours",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « courant de secours » et « alarme température » ? B : courant de secours : C ; alarme température : A, C."
+              },
+              "en": {
+                "prompt": "Offer A · backup power / temperature alarm",
+                "options": [
+                  "Both",
+                  "temperature alarm",
+                  "backup power",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have backup power and temperature alarm? B: backup power: C; temperature alarm: A, C."
+              },
+              "ar": {
+                "prompt": "العرض A · كهرباء احتياطية / إنذار الحرارة",
+                "options": [
+                  "كلاهما",
+                  "إنذار الحرارة",
+                  "كهرباء احتياطية",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل كهرباء احتياطية وإنذار الحرارة؟ ب: كهرباء احتياطية C، إنذار الحرارة A, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 0,
+              "masks": [
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-79",
+            "prompt": "Angebot B · Notstrom / Temperaturalarm",
+            "options": [
+              "Temperaturalarm",
+              "Notstrom",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "evidence": "A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · courant de secours / alarme température",
+                "options": [
+                  "alarme température",
+                  "courant de secours",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « courant de secours » et « alarme température » ? B : courant de secours : C ; alarme température : A, C."
+              },
+              "en": {
+                "prompt": "Offer B · backup power / temperature alarm",
+                "options": [
+                  "temperature alarm",
+                  "backup power",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have backup power and temperature alarm? B: backup power: C; temperature alarm: A, C."
+              },
+              "ar": {
+                "prompt": "العرض B · كهرباء احتياطية / إنذار الحرارة",
+                "options": [
+                  "إنذار الحرارة",
+                  "كهرباء احتياطية",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل كهرباء احتياطية وإنذار الحرارة؟ ب: كهرباء احتياطية C، إنذار الحرارة A, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 1,
+              "masks": [
+                2,
+                1,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-80",
+            "prompt": "Angebot C · Notstrom / Temperaturalarm",
+            "options": [
+              "Beides",
+              "Temperaturalarm",
+              "Notstrom",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "evidence": "A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · courant de secours / alarme température",
+                "options": [
+                  "Les deux",
+                  "alarme température",
+                  "courant de secours",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « courant de secours » et « alarme température » ? B : courant de secours : C ; alarme température : A, C."
+              },
+              "en": {
+                "prompt": "Offer C · backup power / temperature alarm",
+                "options": [
+                  "Both",
+                  "temperature alarm",
+                  "backup power",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have backup power and temperature alarm? B: backup power: C; temperature alarm: A, C."
+              },
+              "ar": {
+                "prompt": "العرض C · كهرباء احتياطية / إنذار الحرارة",
+                "options": [
+                  "كلاهما",
+                  "إنذار الحرارة",
+                  "كهرباء احتياطية",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل كهرباء احتياطية وإنذار الحرارة؟ ب: كهرباء احتياطية C، إنذار الحرارة A, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 2,
+              "masks": [
+                3,
+                2,
+                1,
+                0
+              ]
             }
           }
         ],
@@ -2428,11 +3438,11 @@
             "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
           }
         },
-        "audio_transcript": "A: Wir vergleichen heute drei Kühlräume. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 6 Uhr, B: 7 Uhr, C: 8 Uhr.\nA: Was gilt bei Preis? B: A: 25 Euro, B: 30 Euro, C: 20 Euro.\nA: Was gilt bei Umfang? B: A: 12 Fächer, B: 4 Fächer, C: 8 Fächer.\nA: Was gilt bei Dauer? B: A: 15 Minuten, B: 20 Minuten, C: 30 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 5 Tage, B: 7 Tage, C: 3 Tage.\nA: Und Temperaturalarm? B: Das bieten A, C an.\nA: Und Rampe? B: Das bieten B an.\nA: Und Nachtzugang? B: Das bieten B, C an.\nA: Und Reinigungsdienst? B: Das bieten A, B an.\nA: Und Notstrom? B: Das bieten C an.",
+        "audio_transcript": "A: Wir vergleichen heute drei Kühlräume. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.\nA: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.\nA: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.\nA: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.\nA: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.\nA: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.\nA: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.\nA: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.\nA: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.\nA: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
         "audio_translations": {
-          "fr": "A : Comparons trois chambres froides. B : Regardons les détails.\nA : Pour début ? B : A : 6 Uhr, B : 7 Uhr, C : 8 Uhr.\nA : Pour prix ? B : A : 25 Euro, B : 30 Euro, C : 20 Euro.\nA : Pour quantité ? B : A : 12 Fächer, B : 4 Fächer, C : 8 Fächer.\nA : Pour durée ? B : A : 15 Minuten, B : 20 Minuten, C : 30 Minuten.\nA : Pour précision ? B : A : 5 Tage, B : 7 Tage, C : 3 Tage.\nA : Et alarme température ? B : Offres A, C.\nA : Et rampe ? B : Offres B.\nA : Et accès de nuit ? B : Offres B, C.\nA : Et nettoyage ? B : Offres A, B.\nA : Et courant de secours ? B : Offres C.",
-          "en": "A: Let us compare three cold rooms. B: Let us check the details.\nA: What about start? B: A: 6 Uhr, B: 7 Uhr, C: 8 Uhr.\nA: What about price? B: A: 25 Euro, B: 30 Euro, C: 20 Euro.\nA: What about quantity? B: A: 12 Fächer, B: 4 Fächer, C: 8 Fächer.\nA: What about duration? B: A: 15 Minuten, B: 20 Minuten, C: 30 Minuten.\nA: What about additional detail? B: A: 5 Tage, B: 7 Tage, C: 3 Tage.\nA: And temperature alarm? B: Offers A, C.\nA: And ramp? B: Offers B.\nA: And night access? B: Offers B, C.\nA: And cleaning service? B: Offers A, B.\nA: And backup power? B: Offers C.",
-          "ar": "أ: نقارن اليوم ثلاث غرف تبريد. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 6 Uhr، ب 7 Uhr، ج 8 Uhr.\nأ: ماذا عن السعر؟ ب: أ 25 Euro، ب 30 Euro، ج 20 Euro.\nأ: ماذا عن الكمية؟ ب: أ 12 Fächer، ب 4 Fächer، ج 8 Fächer.\nأ: ماذا عن المدة؟ ب: أ 15 Minuten، ب 20 Minuten، ج 30 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 5 Tage، ب 7 Tage، ج 3 Tage.\nأ: وماذا عن إنذار الحرارة؟ ب: العروض A, C.\nأ: وماذا عن منحدر؟ ب: العروض B.\nأ: وماذا عن دخول ليلي؟ ب: العروض B, C.\nأ: وماذا عن خدمة تنظيف؟ ب: العروض A, B.\nأ: وماذا عن كهرباء احتياطية؟ ب: العروض C."
+          "fr": "A : Comparons trois chambres froides. B : Regardons les détails.\nA : Pour « début » ? B : A : 6 h, B : 7 h, C : 8 h.\nA : Pour « prix » ? B : A : 25 euros, B : 30 euros, C : 20 euros.\nA : Pour « quantité » ? B : A : 12 compartiments, B : 4 compartiments, C : 8 compartiments.\nA : Pour « durée » ? B : A : 15 minutes, B : 20 minutes, C : 30 minutes.\nA : Pour « précision » ? B : A : 5 jours, B : 7 jours, C : 3 jours.\nA : Quelles offres ont « alarme température » et « rampe » ? B : alarme température : A, C ; rampe : B.\nA : Quelles offres ont « rampe » et « accès de nuit » ? B : rampe : B ; accès de nuit : B, C.\nA : Quelles offres ont « accès de nuit » et « nettoyage » ? B : accès de nuit : B, C ; nettoyage : A, B.\nA : Quelles offres ont « nettoyage » et « courant de secours » ? B : nettoyage : A, B ; courant de secours : C.\nA : Quelles offres ont « courant de secours » et « alarme température » ? B : courant de secours : C ; alarme température : A, C.",
+          "en": "A: Let us compare three cold rooms. B: Let us check the details.\nA: What about start? B: A: 6 o’clock, B: 7 o’clock, C: 8 o’clock.\nA: What about price? B: A: 25 euros, B: 30 euros, C: 20 euros.\nA: What about quantity? B: A: 12 compartments, B: 4 compartments, C: 8 compartments.\nA: What about duration? B: A: 15 minutes, B: 20 minutes, C: 30 minutes.\nA: What about additional detail? B: A: 5 days, B: 7 days, C: 3 days.\nA: Which offers have temperature alarm and ramp? B: temperature alarm: A, C; ramp: B.\nA: Which offers have ramp and night access? B: ramp: B; night access: B, C.\nA: Which offers have night access and cleaning service? B: night access: B, C; cleaning service: A, B.\nA: Which offers have cleaning service and backup power? B: cleaning service: A, B; backup power: C.\nA: Which offers have backup power and temperature alarm? B: backup power: C; temperature alarm: A, C.",
+          "ar": "أ: نقارن اليوم ثلاث غرف تبريد. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ الساعة 6، ب الساعة 7، ج الساعة 8.\nأ: ماذا عن السعر؟ ب: أ 25 يورو، ب 30 يورو، ج 20 يورو.\nأ: ماذا عن الكمية؟ ب: أ 12 خانات، ب 4 خانات، ج 8 خانات.\nأ: ماذا عن المدة؟ ب: أ 15 دقيقة، ب 20 دقيقة، ج 30 دقيقة.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 5 أيام، ب 7 أيام، ج 3 أيام.\nأ: أي عروض تشمل إنذار الحرارة ومنحدر؟ ب: إنذار الحرارة A, C، منحدر B.\nأ: أي عروض تشمل منحدر ودخول ليلي؟ ب: منحدر B، دخول ليلي B, C.\nأ: أي عروض تشمل دخول ليلي وخدمة تنظيف؟ ب: دخول ليلي B, C، خدمة تنظيف A, B.\nأ: أي عروض تشمل خدمة تنظيف وكهرباء احتياطية؟ ب: خدمة تنظيف A, B، كهرباء احتياطية C.\nأ: أي عروض تشمل كهرباء احتياطية وإنذار الحرارة؟ ب: كهرباء احتياطية C، إنذار الحرارة A, C."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2451,7 +3461,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m03-62",
+            "id": "oesd-b2-m03-82",
             "prompt": "Nach einer Schulung fehlen Ihnen Unterlagen zur Schichtübergabe. Schreiben Sie an die Leitung.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
             "options": [],
             "response_type": "text",
@@ -2494,7 +3504,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m03-63",
+            "id": "oesd-b2-m03-83",
             "prompt": "Sollten Reisende bei Ausfällen sofort Ersatz bekommen?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
             "options": [],
             "response_type": "text",
@@ -2544,7 +3554,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m03-64",
+            "id": "oesd-b2-m03-84",
             "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten Schichtkräfte gemeinsam oder getrennt lernen?",
             "options": [],
             "response_type": "audio",
@@ -2587,7 +3597,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m03-61",
+            "id": "oesd-b2-m03-81",
             "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten Schichtkräfte gemeinsam oder getrennt lernen?",
             "options": [],
             "response_type": "audio",
@@ -2637,7 +3647,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m03-65",
+            "id": "oesd-b2-m03-85",
             "prompt": "Sollten Schichtkräfte gemeinsam oder getrennt lernen?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
             "options": [],
             "response_type": "audio",

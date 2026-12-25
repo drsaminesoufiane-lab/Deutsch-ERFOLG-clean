@@ -21,7 +21,7 @@ def make(p,m,L,join,labels):
                      'تنبيه: '+e['ar']+' في '+t['ar']+'. الشرط: '+c['ar']+'.')
         script=announcement(event,time,condition)
         selected=time if j%2==0 else old
-        claim=words('Als Termin war '+selected['de']+' vorgesehen.',
+        claim=words('Der Termin ist '+selected['de']+'.',
                     'Le créneau prévu est '+selected['fr']+'.','The scheduled time is '+selected['en']+'.','الموعد المحدد هو '+selected['ar']+'.')
         prompt=words('Welcher Termin gilt für '+event['de']+'?', 'Quel créneau vaut pour '+event['fr']+' ?',
                      'When is '+event['en']+'?', 'متى موعد '+event['ar']+'؟')

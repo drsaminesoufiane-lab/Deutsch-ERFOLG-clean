@@ -7,7 +7,7 @@ const read=(p,i)=>JSON.parse(readFileSync(new URL('../../lib/exam-center/catalog
 test('30 B2 papers have certification-specific sections and multilingual corrections',()=>{
  const counts={
   goethe:{lesen:[9,6,6,6,3],hoeren:[2,2,2,2,2,6,6,8],schreiben:[1,1],sprechen:[1,1]},
-  oesd:{lesen:[5,5,20,10],hoeren:[10,10],schreiben:[1,1],sprechen:[1,1,1]},
+  oesd:{lesen:[5,5,20,10],hoeren:[10,30],schreiben:[1,1],sprechen:[1,1,1]},
   telc:{lesen:[5,5,10],sprachbausteine:[10,10],hoeren:[5,10,5],schreiben:[1],sprechen:[1,1,1]}
  }
  const ids=new Set()

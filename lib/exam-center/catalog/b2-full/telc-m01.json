@@ -540,8 +540,8 @@
             "prompt": "Tagesgebühr",
             "options": [
               "Die Leihgebühr beträgt acht Euro pro Tag.",
-              "Ein Ausweis muss vorgelegt werden.",
-              "Schäden werden gemeinsam dokumentiert."
+              "Die Leihgebühr beträgt zehn Euro pro Tag.",
+              "Ein Ausweis muss vorgelegt werden."
             ],
             "answer": 0,
             "why": "Beleg: Die Leihgebühr beträgt acht Euro pro Tag.",
@@ -551,8 +551,8 @@
                 "prompt": "tarif journalier",
                 "options": [
                   "Le prêt coûte huit euros par jour.",
-                  "Il faut présenter une pièce d’identité.",
-                  "Les dégâts sont documentés ensemble."
+                  "Le tarif est de dix euros par jour.",
+                  "Il faut présenter une pièce d’identité."
                 ],
                 "why": "Passage justificatif : Le prêt coûte huit euros par jour."
               },
@@ -560,8 +560,8 @@
                 "prompt": "daily fee",
                 "options": [
                   "Loans cost eight euros per day.",
-                  "ID must be shown.",
-                  "Damage is documented jointly."
+                  "The fee is ten euros per day.",
+                  "ID must be shown."
                 ],
                 "why": "Evidence: Loans cost eight euros per day."
               },
@@ -569,8 +569,8 @@
                 "prompt": "الرسم اليومي",
                 "options": [
                   "تبلغ الرسوم ثمانية يورو يوميا.",
-                  "تلزم هوية.",
-                  "توثق الأضرار معا."
+                  "الرسم عشرة يورو يوميا.",
+                  "تلزم هوية."
                 ],
                 "why": "الدليل: تبلغ الرسوم ثمانية يورو يوميا."
               }
@@ -621,9 +621,9 @@
             "id": "telc-b2-m01-9",
             "prompt": "Ausweis",
             "options": [
-              "Schäden werden gemeinsam dokumentiert.",
+              "Ein Ausweis ist nicht erforderlich.",
               "Ein Ausweis muss vorgelegt werden.",
-              "Die Leihgebühr beträgt acht Euro pro Tag."
+              "Schäden werden gemeinsam dokumentiert."
             ],
             "answer": 1,
             "why": "Beleg: Ein Ausweis muss vorgelegt werden.",
@@ -632,27 +632,27 @@
               "fr": {
                 "prompt": "identité",
                 "options": [
-                  "Les dégâts sont documentés ensemble.",
+                  "Aucune pièce d’identité n’est nécessaire.",
                   "Il faut présenter une pièce d’identité.",
-                  "Le prêt coûte huit euros par jour."
+                  "Les dégâts sont documentés ensemble."
                 ],
                 "why": "Passage justificatif : Il faut présenter une pièce d’identité."
               },
               "en": {
                 "prompt": "ID",
                 "options": [
-                  "Damage is documented jointly.",
+                  "No ID is required.",
                   "ID must be shown.",
-                  "Loans cost eight euros per day."
+                  "Damage is documented jointly."
                 ],
                 "why": "Evidence: ID must be shown."
               },
               "ar": {
                 "prompt": "الهوية",
                 "options": [
-                  "توثق الأضرار معا.",
+                  "لا تطلب هوية.",
                   "تلزم هوية.",
-                  "تبلغ الرسوم ثمانية يورو يوميا."
+                  "توثق الأضرار معا."
                 ],
                 "why": "الدليل: تلزم هوية."
               }

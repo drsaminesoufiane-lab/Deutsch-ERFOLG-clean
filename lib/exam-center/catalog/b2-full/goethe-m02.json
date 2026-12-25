@@ -896,8 +896,8 @@
             "prompt": "Freitagstermin",
             "options": [
               "Der Markt findet künftig jeden Freitag statt.",
-              "Für einen Wasseranschluss ist ein Zuschlag fällig.",
-              "Jeder Betrieb entsorgt seine Verpackungen selbst."
+              "Der Markt findet künftig jeden Donnerstag statt.",
+              "Für einen Wasseranschluss ist ein Zuschlag fällig."
             ],
             "answer": 0,
             "why": "Der Markt findet künftig jeden Freitag statt.",
@@ -907,8 +907,8 @@
                 "prompt": "marché du vendredi",
                 "options": [
                   "Le marché aura désormais lieu chaque vendredi.",
-                  "Un raccordement à l’eau entraîne un supplément.",
-                  "Chaque entreprise élimine ses emballages."
+                  "Le marché aura lieu le jeudi.",
+                  "Un raccordement à l’eau entraîne un supplément."
                 ],
                 "why": "Le marché aura désormais lieu chaque vendredi."
               },
@@ -916,8 +916,8 @@
                 "prompt": "Friday market",
                 "options": [
                   "The market will take place every Friday.",
-                  "A water connection costs extra.",
-                  "Each business disposes of its own packaging."
+                  "The market will be on Thursdays.",
+                  "A water connection costs extra."
                 ],
                 "why": "The market will take place every Friday."
               },
@@ -925,8 +925,8 @@
                 "prompt": "سوق الجمعة",
                 "options": [
                   "سيقام السوق كل جمعة.",
-                  "تفرض رسوم إضافية لوصلة الماء.",
-                  "تتخلص كل شركة من عبواتها بنفسها."
+                  "سيقام السوق الخميس.",
+                  "تفرض رسوم إضافية لوصلة الماء."
                 ],
                 "why": "سيقام السوق كل جمعة."
               }
@@ -936,9 +936,9 @@
             "id": "goethe-b2-m02-17",
             "prompt": "Flächenpreis",
             "options": [
-              "Die Gemeinde trägt die Kosten für die Reinigung der Wege.",
+              "Die Gebühr ist für alle Standgrößen gleich.",
               "Die Standgebühr richtet sich nach der Standfläche.",
-              "Die Bewerbungsfrist endet am 30. April."
+              "Die Gemeinde trägt die Kosten für die Reinigung der Wege."
             ],
             "answer": 1,
             "why": "Die Standgebühr richtet sich nach der Standfläche.",
@@ -947,27 +947,27 @@
               "fr": {
                 "prompt": "tarif selon surface",
                 "options": [
-                  "La commune paie le nettoyage des allées.",
+                  "Le tarif est identique quelle que soit la surface.",
                   "Le tarif dépend de la surface du stand.",
-                  "La date limite est le 30 avril."
+                  "La commune paie le nettoyage des allées."
                 ],
                 "why": "Le tarif dépend de la surface du stand."
               },
               "en": {
                 "prompt": "area fee",
                 "options": [
-                  "The municipality pays for cleaning paths.",
+                  "The fee is the same for all stall sizes.",
                   "The fee depends on stall area.",
-                  "Applications close on 30 April."
+                  "The municipality pays for cleaning paths."
                 ],
                 "why": "The fee depends on stall area."
               },
               "ar": {
                 "prompt": "رسوم المساحة",
                 "options": [
-                  "تدفع البلدية تكلفة تنظيف الممرات.",
+                  "الرسوم متساوية لكل المساحات.",
                   "تعتمد الرسوم على مساحة المنصة.",
-                  "ينتهي التسجيل في 30 أبريل."
+                  "تدفع البلدية تكلفة تنظيف الممرات."
                 ],
                 "why": "تعتمد الرسوم على مساحة المنصة."
               }
@@ -978,8 +978,8 @@
             "prompt": "Wasseranschluss",
             "options": [
               "Für einen Wasseranschluss ist ein Zuschlag fällig.",
-              "Der Markt findet künftig jeden Freitag statt.",
-              "Jeder Betrieb entsorgt seine Verpackungen selbst."
+              "Jeder Betrieb entsorgt seine Verpackungen selbst.",
+              "Der Wasseranschluss ist kostenlos."
             ],
             "answer": 0,
             "why": "Für einen Wasseranschluss ist ein Zuschlag fällig.",
@@ -989,8 +989,8 @@
                 "prompt": "raccordement eau",
                 "options": [
                   "Un raccordement à l’eau entraîne un supplément.",
-                  "Le marché aura désormais lieu chaque vendredi.",
-                  "Chaque entreprise élimine ses emballages."
+                  "Chaque entreprise élimine ses emballages.",
+                  "Le raccordement est gratuit."
                 ],
                 "why": "Un raccordement à l’eau entraîne un supplément."
               },
@@ -998,8 +998,8 @@
                 "prompt": "water connection",
                 "options": [
                   "A water connection costs extra.",
-                  "The market will take place every Friday.",
-                  "Each business disposes of its own packaging."
+                  "Each business disposes of its own packaging.",
+                  "Water connection is free."
                 ],
                 "why": "A water connection costs extra."
               },
@@ -1007,8 +1007,8 @@
                 "prompt": "وصلة الماء",
                 "options": [
                   "تفرض رسوم إضافية لوصلة الماء.",
-                  "سيقام السوق كل جمعة.",
-                  "تتخلص كل شركة من عبواتها بنفسها."
+                  "تتخلص كل شركة من عبواتها بنفسها.",
+                  "توصيل الماء مجاني."
                 ],
                 "why": "تفرض رسوم إضافية لوصلة الماء."
               }
@@ -1018,8 +1018,8 @@
             "id": "goethe-b2-m02-19",
             "prompt": "Wege reinigen",
             "options": [
+              "Die Händler bezahlen die Reinigung der Wege.",
               "Die Bewerbungsfrist endet am 30. April.",
-              "Die Standgebühr richtet sich nach der Standfläche.",
               "Die Gemeinde trägt die Kosten für die Reinigung der Wege."
             ],
             "answer": 2,
@@ -1029,8 +1029,8 @@
               "fr": {
                 "prompt": "nettoyer les allées",
                 "options": [
+                  "Les commerçants paient le nettoyage.",
                   "La date limite est le 30 avril.",
-                  "Le tarif dépend de la surface du stand.",
                   "La commune paie le nettoyage des allées."
                 ],
                 "why": "La commune paie le nettoyage des allées."
@@ -1038,8 +1038,8 @@
               "en": {
                 "prompt": "path cleaning",
                 "options": [
+                  "Sellers pay for cleaning paths.",
                   "Applications close on 30 April.",
-                  "The fee depends on stall area.",
                   "The municipality pays for cleaning paths."
                 ],
                 "why": "The municipality pays for cleaning paths."
@@ -1047,8 +1047,8 @@
               "ar": {
                 "prompt": "تنظيف الممرات",
                 "options": [
+                  "يدفع البائعون تنظيف الممرات.",
                   "ينتهي التسجيل في 30 أبريل.",
-                  "تعتمد الرسوم على مساحة المنصة.",
                   "تدفع البلدية تكلفة تنظيف الممرات."
                 ],
                 "why": "تدفع البلدية تكلفة تنظيف الممرات."
@@ -1059,9 +1059,9 @@
             "id": "goethe-b2-m02-20",
             "prompt": "Verpackungen",
             "options": [
-              "Der Markt findet künftig jeden Freitag statt.",
+              "Die Gemeinde entsorgt alle Verpackungen.",
               "Jeder Betrieb entsorgt seine Verpackungen selbst.",
-              "Für einen Wasseranschluss ist ein Zuschlag fällig."
+              "Der Markt findet künftig jeden Freitag statt."
             ],
             "answer": 1,
             "why": "Jeder Betrieb entsorgt seine Verpackungen selbst.",
@@ -1070,27 +1070,27 @@
               "fr": {
                 "prompt": "emballages",
                 "options": [
-                  "Le marché aura désormais lieu chaque vendredi.",
+                  "La commune enlève tous les emballages.",
                   "Chaque entreprise élimine ses emballages.",
-                  "Un raccordement à l’eau entraîne un supplément."
+                  "Le marché aura désormais lieu chaque vendredi."
                 ],
                 "why": "Chaque entreprise élimine ses emballages."
               },
               "en": {
                 "prompt": "packaging",
                 "options": [
-                  "The market will take place every Friday.",
+                  "The town disposes of all packaging.",
                   "Each business disposes of its own packaging.",
-                  "A water connection costs extra."
+                  "The market will take place every Friday."
                 ],
                 "why": "Each business disposes of its own packaging."
               },
               "ar": {
                 "prompt": "عبوات",
                 "options": [
-                  "سيقام السوق كل جمعة.",
+                  "تزيل البلدية كل العبوات.",
                   "تتخلص كل شركة من عبواتها بنفسها.",
-                  "تفرض رسوم إضافية لوصلة الماء."
+                  "سيقام السوق كل جمعة."
                 ],
                 "why": "تتخلص كل شركة من عبواتها بنفسها."
               }
@@ -1100,9 +1100,9 @@
             "id": "goethe-b2-m02-21",
             "prompt": "Antragsfrist",
             "options": [
-              "Die Gemeinde trägt die Kosten für die Reinigung der Wege.",
+              "Die Standgebühr richtet sich nach der Standfläche.",
               "Die Bewerbungsfrist endet am 30. April.",
-              "Die Standgebühr richtet sich nach der Standfläche."
+              "Bewerbungen sind bis zum 30. Mai möglich."
             ],
             "answer": 1,
             "why": "Die Bewerbungsfrist endet am 30. April.",
@@ -1111,27 +1111,27 @@
               "fr": {
                 "prompt": "date limite",
                 "options": [
-                  "La commune paie le nettoyage des allées.",
+                  "Le tarif dépend de la surface du stand.",
                   "La date limite est le 30 avril.",
-                  "Le tarif dépend de la surface du stand."
+                  "On peut candidater jusqu’au 30 mai."
                 ],
                 "why": "La date limite est le 30 avril."
               },
               "en": {
                 "prompt": "deadline",
                 "options": [
-                  "The municipality pays for cleaning paths.",
+                  "The fee depends on stall area.",
                   "Applications close on 30 April.",
-                  "The fee depends on stall area."
+                  "Applications close on 30 May."
                 ],
                 "why": "Applications close on 30 April."
               },
               "ar": {
                 "prompt": "المهلة",
                 "options": [
-                  "تدفع البلدية تكلفة تنظيف الممرات.",
+                  "تعتمد الرسوم على مساحة المنصة.",
                   "ينتهي التسجيل في 30 أبريل.",
-                  "تعتمد الرسوم على مساحة المنصة."
+                  "ينتهي التقديم في 30 مايو."
                 ],
                 "why": "ينتهي التسجيل في 30 أبريل."
               }
@@ -1850,11 +1850,11 @@
     "parts": [
       {
         "title": "Teil 1 · Text 1",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m02-31",
-            "prompt": "Als Termin war Freitag vorgesehen.",
+            "prompt": "Der Termin ist Freitag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -1933,13 +1933,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Gemüseverkauf ist für Freitag vorgesehen. Es gilt: nur am Nordtor.",
@@ -1955,11 +1955,11 @@
       },
       {
         "title": "Teil 1 · Text 2",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m02-33",
-            "prompt": "Als Termin war 7 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 7 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2038,13 +2038,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Marktaufbau ist für 6 Uhr vorgesehen. Es gilt: Zufahrt mit Anmeldung.",
@@ -2060,11 +2060,11 @@
       },
       {
         "title": "Teil 1 · Text 3",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m02-35",
-            "prompt": "Als Termin war 8 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 8 Uhr.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2143,13 +2143,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Kühlkontrolle ist für 8 Uhr vorgesehen. Es gilt: Messgerät mitbringen.",
@@ -2165,11 +2165,11 @@
       },
       {
         "title": "Teil 1 · Text 4",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m02-37",
-            "prompt": "Als Termin war Dienstag vorgesehen.",
+            "prompt": "Der Termin ist Dienstag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2248,13 +2248,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Standvergabe ist für Montag vorgesehen. Es gilt: nur schriftlich.",
@@ -2270,11 +2270,11 @@
       },
       {
         "title": "Teil 1 · Text 5",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m02-39",
-            "prompt": "Als Termin war 15 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 15 Uhr.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2353,13 +2353,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Abrechnung ist für 15 Uhr vorgesehen. Es gilt: Belege erforderlich.",
@@ -2375,7 +2375,7 @@
       },
       {
         "title": "Teil 2 · Text 6",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m02-41",
@@ -2626,13 +2626,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Freitagstermin\nB: Der Markt findet künftig jeden Freitag statt.\nA: Flächenpreis\nB: Die Standgebühr richtet sich nach der Standfläche.\nA: Wasseranschluss\nB: Für einen Wasseranschluss ist ein Zuschlag fällig.\nA: Wege reinigen\nB: Die Gemeinde trägt die Kosten für die Reinigung der Wege.\nA: Verpackungen\nB: Jeder Betrieb entsorgt seine Verpackungen selbst.\nA: Antragsfrist\nB: Die Bewerbungsfrist endet am 30. April.",
@@ -2648,7 +2648,7 @@
       },
       {
         "title": "Teil 3 · Text 7",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m02-47",
@@ -2899,13 +2899,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Ein Markt ohne Bargeld schließt manche Kunden aus.\nB: Längere Öffnungszeiten helfen Berufstätigen, erhöhen aber die Personalkosten.\nC: Ein gemeinsames Pfandsystem würde Verpackungen sparen.\nA: Ich würde regionale Herkunft stärker kontrollieren.\nB: Vor allem der überdachte Bereich sollte erweitert werden.\nC: Eine App kann die persönliche Beratung ergänzen, aber nicht ersetzen.",
@@ -2921,7 +2921,7 @@
       },
       {
         "title": "Teil 4 · Text 8",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m02-53",
@@ -3254,13 +3254,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Der Markt wurde zunächst probeweise auf den Rathausplatz verlegt.\nDa dort nur zwei Stromanschlüsse vorhanden waren, mussten einige Händler ihre Waren anders kühlen.\nDie Stadt ließ deshalb vier weitere Anschlüsse installieren.\nWährend der Arbeiten blieb der Markt auf dem alten Gelände geöffnet.\nErst nach der technischen Abnahme zogen die Stände um.\nSeit dem Umzug wird die Zufahrt am Vormittag für Autos gesperrt.\nFür Lieferungen öffnet die Schranke nun bereits um sechs Uhr.\nDie Stadt will im Herbst die Händler zum neuen Ablauf befragen.",

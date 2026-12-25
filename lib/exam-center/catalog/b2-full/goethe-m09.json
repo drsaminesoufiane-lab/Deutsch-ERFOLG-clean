@@ -896,8 +896,8 @@
             "prompt": "verbindliche Termine",
             "options": [
               "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Nachrichten enthalten keine Diagnosen.",
-              "Die Praxis antwortet werktags innerhalb von zwei Tagen."
+              "Das Portal vergibt ohne Bestätigung verbindliche Termine.",
+              "Nachrichten enthalten keine Diagnosen."
             ],
             "answer": 0,
             "why": "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
@@ -907,8 +907,8 @@
                 "prompt": "rendez-vous valides",
                 "options": [
                   "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "Les messages ne contiennent pas de diagnostics.",
-                  "Le cabinet répond sous deux jours ouvrés."
+                  "Le portail fixe les rendez-vous sans confirmation.",
+                  "Les messages ne contiennent pas de diagnostics."
                 ],
                 "why": "Le portail ne confirme aucun rendez-vous sans validation."
               },
@@ -916,8 +916,8 @@
                 "prompt": "binding appointments",
                 "options": [
                   "The portal gives no binding appointment without confirmation.",
-                  "Messages contain no diagnoses.",
-                  "The practice replies within two working days."
+                  "The portal books binding appointments without confirmation.",
+                  "Messages contain no diagnoses."
                 ],
                 "why": "The portal gives no binding appointment without confirmation."
               },
@@ -925,8 +925,8 @@
                 "prompt": "مواعيد ملزمة",
                 "options": [
                   "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "لا تتضمن الرسائل تشخيصات.",
-                  "ترد العيادة خلال يومي عمل."
+                  "يحجز الموقع مواعيد ملزمة دون تأكيد.",
+                  "لا تتضمن الرسائل تشخيصات."
                 ],
                 "why": "لا تمنح البوابة موعدا ملزما دون تأكيد."
               }
@@ -937,8 +937,8 @@
             "prompt": "Telefonbuchung",
             "options": [
               "Eine telefonische Buchung bleibt möglich.",
-              "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
-              "Vollmachten müssen vorab geprüft werden."
+              "Vollmachten müssen vorab geprüft werden.",
+              "Telefonische Buchungen sind nicht mehr möglich."
             ],
             "answer": 0,
             "why": "Eine telefonische Buchung bleibt möglich.",
@@ -948,8 +948,8 @@
                 "prompt": "réservation téléphone",
                 "options": [
                   "La réservation téléphonique reste possible.",
-                  "En cas de panne le numéro du site fait foi.",
-                  "Les procurations sont vérifiées à l’avance."
+                  "Les procurations sont vérifiées à l’avance.",
+                  "La réservation téléphonique est supprimée."
                 ],
                 "why": "La réservation téléphonique reste possible."
               },
@@ -957,8 +957,8 @@
                 "prompt": "phone booking",
                 "options": [
                   "Telephone booking remains possible.",
-                  "If the system fails use the number on the website.",
-                  "Authorisations must be checked in advance."
+                  "Authorisations must be checked in advance.",
+                  "Telephone booking is no longer possible."
                 ],
                 "why": "Telephone booking remains possible."
               },
@@ -966,8 +966,8 @@
                 "prompt": "حجز هاتفي",
                 "options": [
                   "يبقى الحجز الهاتفي متاحا.",
-                  "عند العطل يستخدم رقم الموقع.",
-                  "تراجع التفويضات مسبقا."
+                  "تراجع التفويضات مسبقا.",
+                  "لم يعد الحجز الهاتفي ممكنا."
                 ],
                 "why": "يبقى الحجز الهاتفي متاحا."
               }
@@ -977,8 +977,8 @@
             "id": "goethe-b2-m09-18",
             "prompt": "Nachrichteninhalt",
             "options": [
+              "Nachrichten enthalten immer Diagnosen.",
               "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
               "Nachrichten enthalten keine Diagnosen."
             ],
             "answer": 2,
@@ -988,8 +988,8 @@
               "fr": {
                 "prompt": "contenu messages",
                 "options": [
+                  "Les messages contiennent toujours des diagnostics.",
                   "Le cabinet répond sous deux jours ouvrés.",
-                  "Le portail ne confirme aucun rendez-vous sans validation.",
                   "Les messages ne contiennent pas de diagnostics."
                 ],
                 "why": "Les messages ne contiennent pas de diagnostics."
@@ -997,8 +997,8 @@
               "en": {
                 "prompt": "message content",
                 "options": [
+                  "Messages always contain diagnoses.",
                   "The practice replies within two working days.",
-                  "The portal gives no binding appointment without confirmation.",
                   "Messages contain no diagnoses."
                 ],
                 "why": "Messages contain no diagnoses."
@@ -1006,8 +1006,8 @@
               "ar": {
                 "prompt": "محتوى الرسائل",
                 "options": [
+                  "تتضمن الرسائل التشخيص دائما.",
                   "ترد العيادة خلال يومي عمل.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد.",
                   "لا تتضمن الرسائل تشخيصات."
                 ],
                 "why": "لا تتضمن الرسائل تشخيصات."
@@ -1019,8 +1019,8 @@
             "prompt": "Vollmachtenprüfung",
             "options": [
               "Vollmachten müssen vorab geprüft werden.",
-              "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
-              "Eine telefonische Buchung bleibt möglich."
+              "Vollmachten werden erst nach dem Termin geprüft.",
+              "Bei einem Systemausfall gilt die Telefonnummer auf der Website."
             ],
             "answer": 0,
             "why": "Vollmachten müssen vorab geprüft werden.",
@@ -1030,8 +1030,8 @@
                 "prompt": "contrôle procurations",
                 "options": [
                   "Les procurations sont vérifiées à l’avance.",
-                  "En cas de panne le numéro du site fait foi.",
-                  "La réservation téléphonique reste possible."
+                  "Les procurations sont vérifiées après le rendez-vous.",
+                  "En cas de panne le numéro du site fait foi."
                 ],
                 "why": "Les procurations sont vérifiées à l’avance."
               },
@@ -1039,8 +1039,8 @@
                 "prompt": "authorisation checks",
                 "options": [
                   "Authorisations must be checked in advance.",
-                  "If the system fails use the number on the website.",
-                  "Telephone booking remains possible."
+                  "Authorisations are checked after appointments.",
+                  "If the system fails use the number on the website."
                 ],
                 "why": "Authorisations must be checked in advance."
               },
@@ -1048,8 +1048,8 @@
                 "prompt": "فحص التفويض",
                 "options": [
                   "تراجع التفويضات مسبقا.",
-                  "عند العطل يستخدم رقم الموقع.",
-                  "يبقى الحجز الهاتفي متاحا."
+                  "تفحص التفويضات بعد الموعد.",
+                  "عند العطل يستخدم رقم الموقع."
                 ],
                 "why": "تراجع التفويضات مسبقا."
               }
@@ -1060,8 +1060,8 @@
             "prompt": "Antwortfrist",
             "options": [
               "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
-              "Nachrichten enthalten keine Diagnosen.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung."
+              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
+              "Die Praxis antwortet innerhalb einer Woche."
             ],
             "answer": 0,
             "why": "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
@@ -1071,8 +1071,8 @@
                 "prompt": "délai réponse",
                 "options": [
                   "Le cabinet répond sous deux jours ouvrés.",
-                  "Les messages ne contiennent pas de diagnostics.",
-                  "Le portail ne confirme aucun rendez-vous sans validation."
+                  "Le portail ne confirme aucun rendez-vous sans validation.",
+                  "Le cabinet répond sous une semaine."
                 ],
                 "why": "Le cabinet répond sous deux jours ouvrés."
               },
@@ -1080,8 +1080,8 @@
                 "prompt": "reply time",
                 "options": [
                   "The practice replies within two working days.",
-                  "Messages contain no diagnoses.",
-                  "The portal gives no binding appointment without confirmation."
+                  "The portal gives no binding appointment without confirmation.",
+                  "The practice replies within a week."
                 ],
                 "why": "The practice replies within two working days."
               },
@@ -1089,8 +1089,8 @@
                 "prompt": "مهلة الرد",
                 "options": [
                   "ترد العيادة خلال يومي عمل.",
-                  "لا تتضمن الرسائل تشخيصات.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد."
+                  "لا تمنح البوابة موعدا ملزما دون تأكيد.",
+                  "يرد العيادة خلال أسبوع."
                 ],
                 "why": "ترد العيادة خلال يومي عمل."
               }
@@ -1101,8 +1101,8 @@
             "prompt": "Systemausfall",
             "options": [
               "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
-              "Vollmachten müssen vorab geprüft werden.",
-              "Eine telefonische Buchung bleibt möglich."
+              "Eine telefonische Buchung bleibt möglich.",
+              "Bei Ausfall gibt es keine Telefonnummer."
             ],
             "answer": 0,
             "why": "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
@@ -1112,8 +1112,8 @@
                 "prompt": "panne",
                 "options": [
                   "En cas de panne le numéro du site fait foi.",
-                  "Les procurations sont vérifiées à l’avance.",
-                  "La réservation téléphonique reste possible."
+                  "La réservation téléphonique reste possible.",
+                  "En cas de panne, aucun numéro n’est disponible."
                 ],
                 "why": "En cas de panne le numéro du site fait foi."
               },
@@ -1121,8 +1121,8 @@
                 "prompt": "system failure",
                 "options": [
                   "If the system fails use the number on the website.",
-                  "Authorisations must be checked in advance.",
-                  "Telephone booking remains possible."
+                  "Telephone booking remains possible.",
+                  "There is no phone number during outages."
                 ],
                 "why": "If the system fails use the number on the website."
               },
@@ -1130,8 +1130,8 @@
                 "prompt": "عطل النظام",
                 "options": [
                   "عند العطل يستخدم رقم الموقع.",
-                  "تراجع التفويضات مسبقا.",
-                  "يبقى الحجز الهاتفي متاحا."
+                  "يبقى الحجز الهاتفي متاحا.",
+                  "لا يوجد رقم هاتفي عند العطل."
                 ],
                 "why": "عند العطل يستخدم رقم الموقع."
               }
@@ -1850,11 +1850,11 @@
     "parts": [
       {
         "title": "Teil 1 · Text 1",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m09-31",
-            "prompt": "Als Termin war Montag vorgesehen.",
+            "prompt": "Der Termin ist Montag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -1933,13 +1933,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Portalberatung ist für Montag vorgesehen. Es gilt: Bestätigung erforderlich.",
@@ -1955,11 +1955,11 @@
       },
       {
         "title": "Teil 1 · Text 2",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m09-33",
-            "prompt": "Als Termin war 15 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 15 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2038,13 +2038,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Telefonsprechstunde ist für 14 Uhr vorgesehen. Es gilt: Buchung möglich.",
@@ -2060,11 +2060,11 @@
       },
       {
         "title": "Teil 1 · Text 3",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m09-35",
-            "prompt": "Als Termin war Mittwoch vorgesehen.",
+            "prompt": "Der Termin ist Mittwoch.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2143,13 +2143,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Nachrichtenprüfung ist für Mittwoch vorgesehen. Es gilt: keine Diagnosen im Text.",
@@ -2165,11 +2165,11 @@
       },
       {
         "title": "Teil 1 · Text 4",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m09-37",
-            "prompt": "Als Termin war 11 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 11 Uhr.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2248,13 +2248,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Vollmachtsprüfung ist für 10 Uhr vorgesehen. Es gilt: vor dem Termin.",
@@ -2270,11 +2270,11 @@
       },
       {
         "title": "Teil 1 · Text 5",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m09-39",
-            "prompt": "Als Termin war Freitag vorgesehen.",
+            "prompt": "Der Termin ist Freitag.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2353,13 +2353,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Ausfallservice ist für Freitag vorgesehen. Es gilt: Telefonnummer auf der Website.",
@@ -2375,7 +2375,7 @@
       },
       {
         "title": "Teil 2 · Text 6",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m09-41",
@@ -2626,13 +2626,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: verbindliche Termine\nB: Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.\nA: Telefonbuchung\nB: Eine telefonische Buchung bleibt möglich.\nA: Nachrichteninhalt\nB: Nachrichten enthalten keine Diagnosen.\nA: Vollmachtenprüfung\nB: Vollmachten müssen vorab geprüft werden.\nA: Antwortfrist\nB: Die Praxis antwortet werktags innerhalb von zwei Tagen.\nA: Systemausfall\nB: Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
@@ -2648,7 +2648,7 @@
       },
       {
         "title": "Teil 3 · Text 7",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m09-47",
@@ -2899,13 +2899,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Ein Portal darf persönliche Beratung nicht verdrängen.\nB: Kurze Speicherfristen stärken das Vertrauen.\nC: Ein Pflichtfeld kann Rückfragen reduzieren.\nA: Angehörige brauchen klare Regeln für Vollmachten.\nB: Dringende Fälle gehören nicht in eine normale Warteschlange.\nC: Eine App sollte auch mit älteren Geräten funktionieren.",
@@ -2921,7 +2921,7 @@
       },
       {
         "title": "Teil 4 · Text 8",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m09-53",
@@ -3254,13 +3254,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Die Praxis testete zunächst ein Formular für Terminwünsche.\nDie Anfragen gingen schneller ein als erwartet.\nAllerdings fehlten oft Angaben zur Erreichbarkeit.\nDeshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.\nDie Mitarbeitenden prüften weiterhin jeden Antrag persönlich.\nBei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.\nNach vier Wochen sank die Zahl der Rückfragen.\nOb das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst.",

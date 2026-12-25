@@ -895,8 +895,8 @@
             "id": "goethe-b2-m08-16",
             "prompt": "maximale Nutzungszeit",
             "options": [
-              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
               "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
+              "Ladezonen dürfen dreißig Minuten genutzt werden.",
               "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden."
             ],
             "answer": 2,
@@ -906,8 +906,8 @@
               "fr": {
                 "prompt": "durée maximale",
                 "options": [
-                  "Les livraisons avant sept heures sont interdites en zone résidentielle.",
                   "Les coursiers ne bloquent pas les trottoirs.",
+                  "Les zones sont utilisables trente minutes.",
                   "Les aires sont utilisables vingt minutes au maximum."
                 ],
                 "why": "Les aires sont utilisables vingt minutes au maximum."
@@ -915,8 +915,8 @@
               "en": {
                 "prompt": "maximum time",
                 "options": [
-                  "Deliveries before seven are banned in residential zones.",
                   "Cycle couriers must not block pavements.",
+                  "Loading bays can be used for thirty minutes.",
                   "Loading zones may be used for at most twenty minutes."
                 ],
                 "why": "Loading zones may be used for at most twenty minutes."
@@ -924,8 +924,8 @@
               "ar": {
                 "prompt": "المدة القصوى",
                 "options": [
-                  "يمنع التوصيل قبل السابعة في المنطقة السكنية.",
                   "لا يجوز لسعاة الدراجات سد الأرصفة.",
+                  "تستخدم مناطق التحميل ثلاثين دقيقة.",
                   "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
                 ],
                 "why": "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
@@ -936,9 +936,9 @@
             "id": "goethe-b2-m08-17",
             "prompt": "kostenlose Buchung",
             "options": [
-              "Die Stadt veröffentlicht monatlich Belegungszahlen.",
+              "Sondergenehmigungen gelten nur für den angegebenen Tag.",
               "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
-              "Sondergenehmigungen gelten nur für den angegebenen Tag."
+              "Eine kostenlose Buchung ist verpflichtend."
             ],
             "answer": 1,
             "why": "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
@@ -947,27 +947,27 @@
               "fr": {
                 "prompt": "réservation gratuite",
                 "options": [
-                  "La ville publie les taux d’occupation chaque mois.",
+                  "Les autorisations spéciales ne valent que pour le jour indiqué.",
                   "La réservation est gratuite mais facultative.",
-                  "Les autorisations spéciales ne valent que pour le jour indiqué."
+                  "La réservation gratuite est obligatoire."
                 ],
                 "why": "La réservation est gratuite mais facultative."
               },
               "en": {
                 "prompt": "free booking",
                 "options": [
-                  "The city publishes occupancy figures monthly.",
+                  "Special permits apply only on the stated day.",
                   "Booking is free but optional.",
-                  "Special permits apply only on the stated day."
+                  "Free booking is mandatory."
                 ],
                 "why": "Booking is free but optional."
               },
               "ar": {
                 "prompt": "حجز مجاني",
                 "options": [
-                  "تنشر المدينة نسب الإشغال شهريا.",
+                  "تسري التصاريح الخاصة في اليوم المحدد فقط.",
                   "الحجز مجاني لكنه غير إلزامي.",
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط."
+                  "الحجز المجاني إلزامي."
                 ],
                 "why": "الحجز مجاني لكنه غير إلزامي."
               }
@@ -977,8 +977,8 @@
             "id": "goethe-b2-m08-18",
             "prompt": "Gehwege",
             "options": [
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
               "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
+              "Fahrradkurierdienste dürfen Gehwege blockieren.",
               "Fahrradkurierdienste dürfen keine Gehwege blockieren."
             ],
             "answer": 2,
@@ -988,8 +988,8 @@
               "fr": {
                 "prompt": "trottoirs",
                 "options": [
-                  "Les aires sont utilisables vingt minutes au maximum.",
                   "Les livraisons avant sept heures sont interdites en zone résidentielle.",
+                  "Les coursiers peuvent bloquer les trottoirs.",
                   "Les coursiers ne bloquent pas les trottoirs."
                 ],
                 "why": "Les coursiers ne bloquent pas les trottoirs."
@@ -997,8 +997,8 @@
               "en": {
                 "prompt": "pavements",
                 "options": [
-                  "Loading zones may be used for at most twenty minutes.",
                   "Deliveries before seven are banned in residential zones.",
+                  "Cycle couriers may block pavements.",
                   "Cycle couriers must not block pavements."
                 ],
                 "why": "Cycle couriers must not block pavements."
@@ -1006,8 +1006,8 @@
               "ar": {
                 "prompt": "أرصفة",
                 "options": [
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
                   "يمنع التوصيل قبل السابعة في المنطقة السكنية.",
+                  "يمكن لسعاة الدراجات إغلاق الأرصفة.",
                   "لا يجوز لسعاة الدراجات سد الأرصفة."
                 ],
                 "why": "لا يجوز لسعاة الدراجات سد الأرصفة."
@@ -1018,9 +1018,9 @@
             "id": "goethe-b2-m08-19",
             "prompt": "Sondergenehmigung",
             "options": [
-              "Die Stadt veröffentlicht monatlich Belegungszahlen.",
+              "Sondergenehmigungen gelten eine ganze Woche.",
               "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend."
+              "Die Stadt veröffentlicht monatlich Belegungszahlen."
             ],
             "answer": 1,
             "why": "Sondergenehmigungen gelten nur für den angegebenen Tag.",
@@ -1029,27 +1029,27 @@
               "fr": {
                 "prompt": "permis spécial",
                 "options": [
-                  "La ville publie les taux d’occupation chaque mois.",
+                  "Les permis valent une semaine.",
                   "Les autorisations spéciales ne valent que pour le jour indiqué.",
-                  "La réservation est gratuite mais facultative."
+                  "La ville publie les taux d’occupation chaque mois."
                 ],
                 "why": "Les autorisations spéciales ne valent que pour le jour indiqué."
               },
               "en": {
                 "prompt": "special permit",
                 "options": [
-                  "The city publishes occupancy figures monthly.",
+                  "Special permits last a week.",
                   "Special permits apply only on the stated day.",
-                  "Booking is free but optional."
+                  "The city publishes occupancy figures monthly."
                 ],
                 "why": "Special permits apply only on the stated day."
               },
               "ar": {
                 "prompt": "تصريح خاص",
                 "options": [
-                  "تنشر المدينة نسب الإشغال شهريا.",
+                  "تسري التصاريح الخاصة أسبوعا.",
                   "تسري التصاريح الخاصة في اليوم المحدد فقط.",
-                  "الحجز مجاني لكنه غير إلزامي."
+                  "تنشر المدينة نسب الإشغال شهريا."
                 ],
                 "why": "تسري التصاريح الخاصة في اليوم المحدد فقط."
               }
@@ -1059,8 +1059,8 @@
             "id": "goethe-b2-m08-20",
             "prompt": "frühe Lieferungen",
             "options": [
+              "Lieferungen vor sieben Uhr sind erlaubt.",
               "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
-              "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
               "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt."
             ],
             "answer": 2,
@@ -1070,8 +1070,8 @@
               "fr": {
                 "prompt": "livraisons tôt",
                 "options": [
+                  "Les livraisons avant sept heures sont permises.",
                   "Les aires sont utilisables vingt minutes au maximum.",
-                  "Les coursiers ne bloquent pas les trottoirs.",
                   "Les livraisons avant sept heures sont interdites en zone résidentielle."
                 ],
                 "why": "Les livraisons avant sept heures sont interdites en zone résidentielle."
@@ -1079,8 +1079,8 @@
               "en": {
                 "prompt": "early deliveries",
                 "options": [
+                  "Deliveries before seven are allowed.",
                   "Loading zones may be used for at most twenty minutes.",
-                  "Cycle couriers must not block pavements.",
                   "Deliveries before seven are banned in residential zones."
                 ],
                 "why": "Deliveries before seven are banned in residential zones."
@@ -1088,8 +1088,8 @@
               "ar": {
                 "prompt": "تسليم مبكر",
                 "options": [
+                  "يسمح بالتسليم قبل السابعة.",
                   "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
-                  "لا يجوز لسعاة الدراجات سد الأرصفة.",
                   "يمنع التوصيل قبل السابعة في المنطقة السكنية."
                 ],
                 "why": "يمنع التوصيل قبل السابعة في المنطقة السكنية."
@@ -1100,9 +1100,9 @@
             "id": "goethe-b2-m08-21",
             "prompt": "Statistik",
             "options": [
-              "Sondergenehmigungen gelten nur für den angegebenen Tag.",
+              "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
               "Die Stadt veröffentlicht monatlich Belegungszahlen.",
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend."
+              "Die Stadt veröffentlicht die Zahlen jährlich."
             ],
             "answer": 1,
             "why": "Die Stadt veröffentlicht monatlich Belegungszahlen.",
@@ -1111,27 +1111,27 @@
               "fr": {
                 "prompt": "statistiques",
                 "options": [
-                  "Les autorisations spéciales ne valent que pour le jour indiqué.",
+                  "La réservation est gratuite mais facultative.",
                   "La ville publie les taux d’occupation chaque mois.",
-                  "La réservation est gratuite mais facultative."
+                  "La ville publie les chiffres chaque année."
                 ],
                 "why": "La ville publie les taux d’occupation chaque mois."
               },
               "en": {
                 "prompt": "statistics",
                 "options": [
-                  "Special permits apply only on the stated day.",
+                  "Booking is free but optional.",
                   "The city publishes occupancy figures monthly.",
-                  "Booking is free but optional."
+                  "The town publishes figures yearly."
                 ],
                 "why": "The city publishes occupancy figures monthly."
               },
               "ar": {
                 "prompt": "إحصاءات",
                 "options": [
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط.",
+                  "الحجز مجاني لكنه غير إلزامي.",
                   "تنشر المدينة نسب الإشغال شهريا.",
-                  "الحجز مجاني لكنه غير إلزامي."
+                  "تنشر المدينة الأرقام سنويا."
                 ],
                 "why": "تنشر المدينة نسب الإشغال شهريا."
               }
@@ -1850,11 +1850,11 @@
     "parts": [
       {
         "title": "Teil 1 · Text 1",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m08-31",
-            "prompt": "Als Termin war Dienstag vorgesehen.",
+            "prompt": "Der Termin ist Dienstag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -1933,13 +1933,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Ladezonenprüfung ist für Dienstag vorgesehen. Es gilt: höchstens zwanzig Minuten.",
@@ -1955,11 +1955,11 @@
       },
       {
         "title": "Teil 1 · Text 2",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m08-33",
-            "prompt": "Als Termin war 10 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 10 Uhr.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2038,13 +2038,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Buchungsservice ist für 9 Uhr vorgesehen. Es gilt: Buchung freiwillig.",
@@ -2060,11 +2060,11 @@
       },
       {
         "title": "Teil 1 · Text 3",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m08-35",
-            "prompt": "Als Termin war Donnerstag vorgesehen.",
+            "prompt": "Der Termin ist Donnerstag.",
             "options": [
               "Falsch",
               "Richtig"
@@ -2143,13 +2143,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Radwegkontrolle ist für Donnerstag vorgesehen. Es gilt: Gehwege frei halten.",
@@ -2165,11 +2165,11 @@
       },
       {
         "title": "Teil 1 · Text 4",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m08-37",
-            "prompt": "Als Termin war 12 Uhr vorgesehen.",
+            "prompt": "Der Termin ist 12 Uhr.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2248,13 +2248,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Sondergenehmigung ist für 11 Uhr vorgesehen. Es gilt: nur für einen Tag.",
@@ -2270,11 +2270,11 @@
       },
       {
         "title": "Teil 1 · Text 5",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m08-39",
-            "prompt": "Als Termin war Freitag vorgesehen.",
+            "prompt": "Der Termin ist Freitag.",
             "options": [
               "Richtig",
               "Falsch"
@@ -2353,13 +2353,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Hinweis für alle: Lieferstatistik ist für Freitag vorgesehen. Es gilt: monatliche Veröffentlichung.",
@@ -2375,7 +2375,7 @@
       },
       {
         "title": "Teil 2 · Text 6",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m08-41",
@@ -2626,13 +2626,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: maximale Nutzungszeit\nB: Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.\nA: kostenlose Buchung\nB: Eine Buchung ist kostenlos, aber nicht verpflichtend.\nA: Gehwege\nB: Fahrradkurierdienste dürfen keine Gehwege blockieren.\nA: Sondergenehmigung\nB: Sondergenehmigungen gelten nur für den angegebenen Tag.\nA: frühe Lieferungen\nB: Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.\nA: Statistik\nB: Die Stadt veröffentlicht monatlich Belegungszahlen.",
@@ -2648,7 +2648,7 @@
       },
       {
         "title": "Teil 3 · Text 7",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text einmal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m08-47",
@@ -2899,13 +2899,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte une fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text once and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرة واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "A: Kontrollen allein lösen den Platzmangel nicht.\nB: Lieferzeiten müssen auf die Wohnbevölkerung Rücksicht nehmen.\nC: Ein gemeinsames Depot könnte Fahrten bündeln.\nA: Ich bevorzuge flexible Buchungen für kleine Betriebe.\nB: Radwege dürfen auch bei Lieferengpässen nicht blockiert werden.\nC: Zahlen zur Auslastung sollten öffentlich sein.",
@@ -2921,7 +2921,7 @@
       },
       {
         "title": "Teil 4 · Text 8",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "instruction": "Hören Sie den Text zweimal und wählen Sie die passende Antwort.",
         "questions": [
           {
             "id": "goethe-b2-m08-53",
@@ -3254,13 +3254,13 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
+            "instruction": "Écoutez le texte deux fois et choisissez la réponse appropriée."
           },
           "en": {
-            "instruction": "Listen and choose the appropriate answer."
+            "instruction": "Listen to the text twice and choose the appropriate answer."
           },
           "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
+            "instruction": "استمع إلى النص مرتين واختر الإجابة المناسبة."
           }
         },
         "audio_transcript": "Die Stadt markierte zunächst sechs neue Ladezonen.\nDie Zonen waren morgens häufig von Privatwagen belegt.\nDaraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.\nDie Zahl der Falschparker ging zurück.\nEinige Lieferbetriebe meldeten dennoch längere Wartezeiten.\nDie Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.\nZwischen elf und zwölf war die Nachfrage am höchsten.\nAb September gelten dort kürzere Buchungsfenster.",

@@ -54,8 +54,8 @@
             "prompt": "Treffen",
             "options": [
               "Tandems treffen sich jeden Donnerstag.",
-              "Die Teilnahme ist freiwillig.",
-              "Fehlzeiten werden nur intern erfasst."
+              "Fehlzeiten werden nur intern erfasst.",
+              "Tandems treffen sich jeden Dienstag."
             ],
             "answer": 0,
             "why": "Beleg: Tandems treffen sich jeden Donnerstag.",
@@ -65,8 +65,8 @@
                 "prompt": "rencontres",
                 "options": [
                   "Les binômes se voient le jeudi.",
-                  "La participation est volontaire.",
-                  "Les absences restent internes."
+                  "Les absences restent internes.",
+                  "Les tandems se retrouvent le mardi."
                 ],
                 "why": "Passage justificatif : Les binômes se voient le jeudi."
               },
@@ -74,8 +74,8 @@
                 "prompt": "meetings",
                 "options": [
                   "Pairs meet every Thursday.",
-                  "Participation is voluntary.",
-                  "Absences are recorded internally only."
+                  "Absences are recorded internally only.",
+                  "Tandems meet on Tuesdays."
                 ],
                 "why": "Evidence: Pairs meet every Thursday."
               },
@@ -83,8 +83,8 @@
                 "prompt": "اللقاءات",
                 "options": [
                   "يلتقي الثنائي الخميس.",
-                  "المشاركة طوعية.",
-                  "يسجل الغياب داخليا فقط."
+                  "يسجل الغياب داخليا فقط.",
+                  "تلتقي الثنائيات الثلاثاء."
                 ],
                 "why": "الدليل: يلتقي الثنائي الخميس."
               }
@@ -135,9 +135,9 @@
             "id": "oesd-b2-m10-4",
             "prompt": "Fehlzeiten",
             "options": [
-              "Die Teilnahme ist freiwillig.",
+              "Fehlzeiten werden öffentlich ausgehängt.",
               "Fehlzeiten werden nur intern erfasst.",
-              "Tandems treffen sich jeden Donnerstag."
+              "Die Teilnahme ist freiwillig."
             ],
             "answer": 1,
             "why": "Beleg: Fehlzeiten werden nur intern erfasst.",
@@ -146,27 +146,27 @@
               "fr": {
                 "prompt": "absences",
                 "options": [
-                  "La participation est volontaire.",
+                  "Les absences sont affichées publiquement.",
                   "Les absences restent internes.",
-                  "Les binômes se voient le jeudi."
+                  "La participation est volontaire."
                 ],
                 "why": "Passage justificatif : Les absences restent internes."
               },
               "en": {
                 "prompt": "absences",
                 "options": [
-                  "Participation is voluntary.",
+                  "Absences are posted publicly.",
                   "Absences are recorded internally only.",
-                  "Pairs meet every Thursday."
+                  "Participation is voluntary."
                 ],
                 "why": "Evidence: Absences are recorded internally only."
               },
               "ar": {
                 "prompt": "الغياب",
                 "options": [
-                  "المشاركة طوعية.",
+                  "يعلن الغياب للجميع.",
                   "يسجل الغياب داخليا فقط.",
-                  "يلتقي الثنائي الخميس."
+                  "المشاركة طوعية."
                 ],
                 "why": "الدليل: يسجل الغياب داخليا فقط."
               }
@@ -1928,492 +1928,1502 @@
         "questions": [
           {
             "id": "oesd-b2-m10-51",
-            "prompt": "Welche Angabe gilt für Angebot B bei Beginn?",
+            "prompt": "Angebot A · Beginn",
             "options": [
               "Montag",
               "Donnerstag",
               "Freitag"
             ],
-            "answer": 2,
-            "why": "Beleg: A: Was gilt bei Beginn? B: A: Donnerstag, B: Freitag, C: Montag.",
-            "evidence": "A: Was gilt bei Beginn? B: A: Donnerstag, B: Freitag, C: Montag.",
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Donnerstag, für B Freitag und für C Montag.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Donnerstag, für B Freitag und für C Montag.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : début ?",
+                "prompt": "Offre A · début",
                 "options": [
-                  "Montag",
-                  "Donnerstag",
-                  "Freitag"
+                  "lundi",
+                  "jeudi",
+                  "vendredi"
                 ],
-                "why": "Passage justificatif : A : Pour début ? B : A : Donnerstag, B : Freitag, C : Montag."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : jeudi, B : vendredi, C : lundi."
               },
               "en": {
-                "prompt": "What is start for offer B?",
+                "prompt": "Offer A · start",
                 "options": [
-                  "Montag",
-                  "Donnerstag",
-                  "Freitag"
+                  "Monday",
+                  "Thursday",
+                  "Friday"
                 ],
-                "why": "Evidence: A: What about start? B: A: Donnerstag, B: Freitag, C: Montag."
+                "why": "Evidence: A: What about start? B: A: Thursday, B: Friday, C: Monday."
               },
               "ar": {
-                "prompt": "ما قيمة البداية للعرض B؟",
+                "prompt": "العرض A · البداية",
                 "options": [
-                  "Montag",
-                  "Donnerstag",
-                  "Freitag"
+                  "الاثنين",
+                  "الخميس",
+                  "الجمعة"
                 ],
-                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ Donnerstag، ب Freitag، ج Montag."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الخميس، ب الجمعة، ج الاثنين."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 0
             }
           },
           {
             "id": "oesd-b2-m10-52",
-            "prompt": "Welche Angabe gilt für Angebot C bei Preis?",
+            "prompt": "Angebot B · Beginn",
             "options": [
-              "60 Euro",
-              "40 Euro",
-              "20 Euro"
+              "Donnerstag",
+              "Montag",
+              "Freitag"
             ],
-            "answer": 1,
-            "why": "Beleg: A: Was gilt bei Preis? B: A: 60 Euro, B: 20 Euro, C: 40 Euro.",
-            "evidence": "A: Was gilt bei Preis? B: A: 60 Euro, B: 20 Euro, C: 40 Euro.",
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Donnerstag, für B Freitag und für C Montag.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Donnerstag, für B Freitag und für C Montag.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : prix ?",
+                "prompt": "Offre B · début",
                 "options": [
-                  "60 Euro",
-                  "40 Euro",
-                  "20 Euro"
+                  "jeudi",
+                  "lundi",
+                  "vendredi"
                 ],
-                "why": "Passage justificatif : A : Pour prix ? B : A : 60 Euro, B : 20 Euro, C : 40 Euro."
+                "why": "Passage justificatif : A : Pour « début » ? B : A : jeudi, B : vendredi, C : lundi."
               },
               "en": {
-                "prompt": "What is price for offer C?",
+                "prompt": "Offer B · start",
                 "options": [
-                  "60 Euro",
-                  "40 Euro",
-                  "20 Euro"
+                  "Thursday",
+                  "Monday",
+                  "Friday"
                 ],
-                "why": "Evidence: A: What about price? B: A: 60 Euro, B: 20 Euro, C: 40 Euro."
+                "why": "Evidence: A: What about start? B: A: Thursday, B: Friday, C: Monday."
               },
               "ar": {
-                "prompt": "ما قيمة السعر للعرض C؟",
+                "prompt": "العرض B · البداية",
                 "options": [
-                  "60 Euro",
-                  "40 Euro",
-                  "20 Euro"
+                  "الخميس",
+                  "الاثنين",
+                  "الجمعة"
                 ],
-                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 60 Euro، ب 20 Euro، ج 40 Euro."
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الخميس، ب الجمعة، ج الاثنين."
               }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 1
             }
           },
           {
             "id": "oesd-b2-m10-53",
-            "prompt": "Welche Angabe gilt für Angebot A bei Umfang?",
+            "prompt": "Angebot C · Beginn",
+            "options": [
+              "Montag",
+              "Freitag",
+              "Donnerstag"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Donnerstag, für B Freitag und für C Montag.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Donnerstag, für B Freitag und für C Montag.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · début",
+                "options": [
+                  "lundi",
+                  "vendredi",
+                  "jeudi"
+                ],
+                "why": "Passage justificatif : A : Pour « début » ? B : A : jeudi, B : vendredi, C : lundi."
+              },
+              "en": {
+                "prompt": "Offer C · start",
+                "options": [
+                  "Monday",
+                  "Friday",
+                  "Thursday"
+                ],
+                "why": "Evidence: A: What about start? B: A: Thursday, B: Friday, C: Monday."
+              },
+              "ar": {
+                "prompt": "العرض C · البداية",
+                "options": [
+                  "الاثنين",
+                  "الجمعة",
+                  "الخميس"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ الخميس، ب الجمعة، ج الاثنين."
+              }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m10-54",
+            "prompt": "Angebot A · Preis",
+            "options": [
+              "20 Euro",
+              "60 Euro",
+              "40 Euro"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 60 Euro, für B 20 Euro und für C 40 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 60 Euro, für B 20 Euro und für C 40 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · prix",
+                "options": [
+                  "20 euros",
+                  "60 euros",
+                  "40 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 60 euros, B : 20 euros, C : 40 euros."
+              },
+              "en": {
+                "prompt": "Offer A · price",
+                "options": [
+                  "20 euros",
+                  "60 euros",
+                  "40 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 60 euros, B: 20 euros, C: 40 euros."
+              },
+              "ar": {
+                "prompt": "العرض A · السعر",
+                "options": [
+                  "20 يورو",
+                  "60 يورو",
+                  "40 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 60 يورو، ب 20 يورو، ج 40 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m10-55",
+            "prompt": "Angebot B · Preis",
+            "options": [
+              "20 Euro",
+              "60 Euro",
+              "40 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 60 Euro, für B 20 Euro und für C 40 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 60 Euro, für B 20 Euro und für C 40 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · prix",
+                "options": [
+                  "20 euros",
+                  "60 euros",
+                  "40 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 60 euros, B : 20 euros, C : 40 euros."
+              },
+              "en": {
+                "prompt": "Offer B · price",
+                "options": [
+                  "20 euros",
+                  "60 euros",
+                  "40 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 60 euros, B: 20 euros, C: 40 euros."
+              },
+              "ar": {
+                "prompt": "العرض B · السعر",
+                "options": [
+                  "20 يورو",
+                  "60 يورو",
+                  "40 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 60 يورو، ب 20 يورو، ج 40 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m10-56",
+            "prompt": "Angebot C · Preis",
+            "options": [
+              "40 Euro",
+              "60 Euro",
+              "20 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 60 Euro, für B 20 Euro und für C 40 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 60 Euro, für B 20 Euro und für C 40 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · prix",
+                "options": [
+                  "40 euros",
+                  "60 euros",
+                  "20 euros"
+                ],
+                "why": "Passage justificatif : A : Pour « prix » ? B : A : 60 euros, B : 20 euros, C : 40 euros."
+              },
+              "en": {
+                "prompt": "Offer C · price",
+                "options": [
+                  "40 euros",
+                  "60 euros",
+                  "20 euros"
+                ],
+                "why": "Evidence: A: What about price? B: A: 60 euros, B: 20 euros, C: 40 euros."
+              },
+              "ar": {
+                "prompt": "العرض C · السعر",
+                "options": [
+                  "40 يورو",
+                  "60 يورو",
+                  "20 يورو"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 60 يورو، ب 20 يورو، ج 40 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m10-57",
+            "prompt": "Angebot A · Umfang",
             "options": [
               "12 Wochen",
               "8 Wochen",
               "4 Wochen"
             ],
             "answer": 2,
-            "why": "Beleg: A: Was gilt bei Umfang? B: A: 4 Wochen, B: 8 Wochen, C: 12 Wochen.",
-            "evidence": "A: Was gilt bei Umfang? B: A: 4 Wochen, B: 8 Wochen, C: 12 Wochen.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Wochen, für B 8 Wochen und für C 12 Wochen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Wochen, für B 8 Wochen und für C 12 Wochen.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre A : quantité ?",
+                "prompt": "Offre A · quantité",
                 "options": [
-                  "12 Wochen",
-                  "8 Wochen",
-                  "4 Wochen"
+                  "12 semaines",
+                  "8 semaines",
+                  "4 semaines"
                 ],
-                "why": "Passage justificatif : A : Pour quantité ? B : A : 4 Wochen, B : 8 Wochen, C : 12 Wochen."
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 4 semaines, B : 8 semaines, C : 12 semaines."
               },
               "en": {
-                "prompt": "What is quantity for offer A?",
+                "prompt": "Offer A · quantity",
                 "options": [
-                  "12 Wochen",
-                  "8 Wochen",
-                  "4 Wochen"
+                  "12 weeks",
+                  "8 weeks",
+                  "4 weeks"
                 ],
-                "why": "Evidence: A: What about quantity? B: A: 4 Wochen, B: 8 Wochen, C: 12 Wochen."
+                "why": "Evidence: A: What about quantity? B: A: 4 weeks, B: 8 weeks, C: 12 weeks."
               },
               "ar": {
-                "prompt": "ما قيمة الكمية للعرض A؟",
+                "prompt": "العرض A · الكمية",
                 "options": [
-                  "12 Wochen",
-                  "8 Wochen",
-                  "4 Wochen"
+                  "12 أسابيع",
+                  "8 أسابيع",
+                  "4 أسابيع"
                 ],
-                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 4 Wochen، ب 8 Wochen، ج 12 Wochen."
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 4 أسابيع، ب 8 أسابيع، ج 12 أسابيع."
               }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 0
             }
           },
           {
-            "id": "oesd-b2-m10-54",
-            "prompt": "Welche Angabe gilt für Angebot B bei Dauer?",
+            "id": "oesd-b2-m10-58",
+            "prompt": "Angebot B · Umfang",
             "options": [
-              "60 Minuten",
-              "45 Minuten",
-              "30 Minuten"
+              "4 Wochen",
+              "12 Wochen",
+              "8 Wochen"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Wochen, für B 8 Wochen und für C 12 Wochen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Wochen, für B 8 Wochen und für C 12 Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · quantité",
+                "options": [
+                  "4 semaines",
+                  "12 semaines",
+                  "8 semaines"
+                ],
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 4 semaines, B : 8 semaines, C : 12 semaines."
+              },
+              "en": {
+                "prompt": "Offer B · quantity",
+                "options": [
+                  "4 weeks",
+                  "12 weeks",
+                  "8 weeks"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 4 weeks, B: 8 weeks, C: 12 weeks."
+              },
+              "ar": {
+                "prompt": "العرض B · الكمية",
+                "options": [
+                  "4 أسابيع",
+                  "12 أسابيع",
+                  "8 أسابيع"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 4 أسابيع، ب 8 أسابيع، ج 12 أسابيع."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m10-59",
+            "prompt": "Angebot C · Umfang",
+            "options": [
+              "12 Wochen",
+              "4 Wochen",
+              "8 Wochen"
             ],
             "answer": 0,
-            "why": "Beleg: A: Was gilt bei Dauer? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.",
-            "evidence": "A: Was gilt bei Dauer? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Wochen, für B 8 Wochen und für C 12 Wochen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Wochen, für B 8 Wochen und für C 12 Wochen.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre B : durée ?",
+                "prompt": "Offre C · quantité",
                 "options": [
-                  "60 Minuten",
-                  "45 Minuten",
-                  "30 Minuten"
+                  "12 semaines",
+                  "4 semaines",
+                  "8 semaines"
                 ],
-                "why": "Passage justificatif : A : Pour durée ? B : A : 45 Minuten, B : 60 Minuten, C : 30 Minuten."
+                "why": "Passage justificatif : A : Pour « quantité » ? B : A : 4 semaines, B : 8 semaines, C : 12 semaines."
               },
               "en": {
-                "prompt": "What is duration for offer B?",
+                "prompt": "Offer C · quantity",
                 "options": [
-                  "60 Minuten",
-                  "45 Minuten",
-                  "30 Minuten"
+                  "12 weeks",
+                  "4 weeks",
+                  "8 weeks"
                 ],
-                "why": "Evidence: A: What about duration? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten."
+                "why": "Evidence: A: What about quantity? B: A: 4 weeks, B: 8 weeks, C: 12 weeks."
               },
               "ar": {
-                "prompt": "ما قيمة المدة للعرض B؟",
+                "prompt": "العرض C · الكمية",
                 "options": [
-                  "60 Minuten",
-                  "45 Minuten",
-                  "30 Minuten"
+                  "12 أسابيع",
+                  "4 أسابيع",
+                  "8 أسابيع"
                 ],
-                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 45 Minuten، ب 60 Minuten، ج 30 Minuten."
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 4 أسابيع، ب 8 أسابيع، ج 12 أسابيع."
               }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 2
             }
           },
           {
-            "id": "oesd-b2-m10-55",
-            "prompt": "Welche Angabe gilt für Angebot C bei Zusatzangabe?",
+            "id": "oesd-b2-m10-60",
+            "prompt": "Angebot A · Dauer",
+            "options": [
+              "45 Minuten",
+              "30 Minuten",
+              "60 Minuten"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 45 Minuten, für B 60 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 45 Minuten, für B 60 Minuten und für C 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · durée",
+                "options": [
+                  "45 minutes",
+                  "30 minutes",
+                  "60 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 45 minutes, B : 60 minutes, C : 30 minutes."
+              },
+              "en": {
+                "prompt": "Offer A · duration",
+                "options": [
+                  "45 minutes",
+                  "30 minutes",
+                  "60 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 45 minutes, B: 60 minutes, C: 30 minutes."
+              },
+              "ar": {
+                "prompt": "العرض A · المدة",
+                "options": [
+                  "45 دقيقة",
+                  "30 دقيقة",
+                  "60 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 45 دقيقة، ب 60 دقيقة، ج 30 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m10-61",
+            "prompt": "Angebot B · Dauer",
+            "options": [
+              "45 Minuten",
+              "60 Minuten",
+              "30 Minuten"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 45 Minuten, für B 60 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 45 Minuten, für B 60 Minuten und für C 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · durée",
+                "options": [
+                  "45 minutes",
+                  "60 minutes",
+                  "30 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 45 minutes, B : 60 minutes, C : 30 minutes."
+              },
+              "en": {
+                "prompt": "Offer B · duration",
+                "options": [
+                  "45 minutes",
+                  "60 minutes",
+                  "30 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 45 minutes, B: 60 minutes, C: 30 minutes."
+              },
+              "ar": {
+                "prompt": "العرض B · المدة",
+                "options": [
+                  "45 دقيقة",
+                  "60 دقيقة",
+                  "30 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 45 دقيقة، ب 60 دقيقة، ج 30 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m10-62",
+            "prompt": "Angebot C · Dauer",
+            "options": [
+              "30 Minuten",
+              "45 Minuten",
+              "60 Minuten"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 45 Minuten, für B 60 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 45 Minuten, für B 60 Minuten und für C 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · durée",
+                "options": [
+                  "30 minutes",
+                  "45 minutes",
+                  "60 minutes"
+                ],
+                "why": "Passage justificatif : A : Pour « durée » ? B : A : 45 minutes, B : 60 minutes, C : 30 minutes."
+              },
+              "en": {
+                "prompt": "Offer C · duration",
+                "options": [
+                  "30 minutes",
+                  "45 minutes",
+                  "60 minutes"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 45 minutes, B: 60 minutes, C: 30 minutes."
+              },
+              "ar": {
+                "prompt": "العرض C · المدة",
+                "options": [
+                  "30 دقيقة",
+                  "45 دقيقة",
+                  "60 دقيقة"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 45 دقيقة، ب 60 دقيقة، ج 30 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m10-63",
+            "prompt": "Angebot A · Zusatzangabe",
+            "options": [
+              "6 Personen",
+              "12 Personen",
+              "9 Personen"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 12 Personen, für B 6 Personen und für C 9 Personen.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 12 Personen, für B 6 Personen und für C 9 Personen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · précision",
+                "options": [
+                  "6 personnes",
+                  "12 personnes",
+                  "9 personnes"
+                ],
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 12 personnes, B : 6 personnes, C : 9 personnes."
+              },
+              "en": {
+                "prompt": "Offer A · additional detail",
+                "options": [
+                  "6 people",
+                  "12 people",
+                  "9 people"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 12 people, B: 6 people, C: 9 people."
+              },
+              "ar": {
+                "prompt": "العرض A · تفصيل إضافي",
+                "options": [
+                  "6 أشخاص",
+                  "12 أشخاص",
+                  "9 أشخاص"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 12 أشخاص، ب 6 أشخاص، ج 9 أشخاص."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m10-64",
+            "prompt": "Angebot B · Zusatzangabe",
+            "options": [
+              "9 Personen",
+              "12 Personen",
+              "6 Personen"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 12 Personen, für B 6 Personen und für C 9 Personen.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 12 Personen, für B 6 Personen und für C 9 Personen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · précision",
+                "options": [
+                  "9 personnes",
+                  "12 personnes",
+                  "6 personnes"
+                ],
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 12 personnes, B : 6 personnes, C : 9 personnes."
+              },
+              "en": {
+                "prompt": "Offer B · additional detail",
+                "options": [
+                  "9 people",
+                  "12 people",
+                  "6 people"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 12 people, B: 6 people, C: 9 people."
+              },
+              "ar": {
+                "prompt": "العرض B · تفصيل إضافي",
+                "options": [
+                  "9 أشخاص",
+                  "12 أشخاص",
+                  "6 أشخاص"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 12 أشخاص، ب 6 أشخاص، ج 9 أشخاص."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m10-65",
+            "prompt": "Angebot C · Zusatzangabe",
             "options": [
               "6 Personen",
               "12 Personen",
               "9 Personen"
             ],
             "answer": 2,
-            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 12 Personen, B: 6 Personen, C: 9 Personen.",
-            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 12 Personen, B: 6 Personen, C: 9 Personen.",
+            "why": "Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 12 Personen, für B 6 Personen und für C 9 Personen.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 12 Personen, für B 6 Personen und für C 9 Personen.",
             "translations": {
               "fr": {
-                "prompt": "Quelle valeur pour l’offre C : précision ?",
+                "prompt": "Offre C · précision",
                 "options": [
-                  "6 Personen",
-                  "12 Personen",
-                  "9 Personen"
+                  "6 personnes",
+                  "12 personnes",
+                  "9 personnes"
                 ],
-                "why": "Passage justificatif : A : Pour précision ? B : A : 12 Personen, B : 6 Personen, C : 9 Personen."
+                "why": "Passage justificatif : A : Pour « précision » ? B : A : 12 personnes, B : 6 personnes, C : 9 personnes."
               },
               "en": {
-                "prompt": "What is additional detail for offer C?",
+                "prompt": "Offer C · additional detail",
                 "options": [
-                  "6 Personen",
-                  "12 Personen",
-                  "9 Personen"
+                  "6 people",
+                  "12 people",
+                  "9 people"
                 ],
-                "why": "Evidence: A: What about additional detail? B: A: 12 Personen, B: 6 Personen, C: 9 Personen."
+                "why": "Evidence: A: What about additional detail? B: A: 12 people, B: 6 people, C: 9 people."
               },
               "ar": {
-                "prompt": "ما قيمة تفصيل إضافي للعرض C؟",
+                "prompt": "العرض C · تفصيل إضافي",
                 "options": [
-                  "6 Personen",
-                  "12 Personen",
-                  "9 Personen"
+                  "6 أشخاص",
+                  "12 أشخاص",
+                  "9 أشخاص"
                 ],
-                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 12 Personen، ب 6 Personen، ج 9 Personen."
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 12 أشخاص، ب 6 أشخاص، ج 9 أشخاص."
               }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 2
             }
           },
           {
-            "id": "oesd-b2-m10-56",
-            "prompt": "Welche Angebote enthalten Partnervermittlung?",
+            "id": "oesd-b2-m10-66",
+            "prompt": "Angebot A · Partnervermittlung / Lernmaterial",
             "options": [
-              "AC",
-              "ABC",
-              "B",
-              "C",
-              "BC",
-              "A",
-              "AB"
+              "Partnervermittlung",
+              "Beides",
+              "Keines",
+              "Lernmaterial"
             ],
-            "answer": 4,
-            "why": "Beleg: A: Und Partnervermittlung? B: Das bieten B, C an.",
-            "evidence": "A: Und Partnervermittlung? B: Das bieten B, C an.",
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Partnervermittlung“ und welche „Lernmaterial“? B: Partnervermittlung gilt für B, C, Lernmaterial für A, B.",
+            "evidence": "A: Welche Angebote haben „Partnervermittlung“ und welche „Lernmaterial“? B: Partnervermittlung gilt für B, C, Lernmaterial für A, B.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent mise en relation ?",
+                "prompt": "Offre A · mise en relation / supports",
                 "options": [
-                  "AC",
-                  "ABC",
-                  "B",
-                  "C",
-                  "BC",
-                  "A",
-                  "AB"
+                  "mise en relation",
+                  "Les deux",
+                  "Aucun",
+                  "supports"
                 ],
-                "why": "Passage justificatif : A : Et mise en relation ? B : Offres B, C."
+                "why": "Passage justificatif : A : Quelles offres ont « mise en relation » et « supports » ? B : mise en relation : B, C ; supports : A, B."
               },
               "en": {
-                "prompt": "Which offers include partner matching?",
+                "prompt": "Offer A · partner matching / materials",
                 "options": [
-                  "AC",
-                  "ABC",
-                  "B",
-                  "C",
-                  "BC",
-                  "A",
-                  "AB"
+                  "partner matching",
+                  "Both",
+                  "Neither",
+                  "materials"
                 ],
-                "why": "Evidence: A: And partner matching? B: Offers B, C."
+                "why": "Evidence: A: Which offers have partner matching and materials? B: partner matching: B, C; materials: A, B."
               },
               "ar": {
-                "prompt": "أي عروض تشمل توفيق الشركاء؟",
+                "prompt": "العرض A · توفيق الشركاء / مواد تعليمية",
                 "options": [
-                  "AC",
-                  "ABC",
-                  "B",
-                  "C",
-                  "BC",
-                  "A",
-                  "AB"
+                  "توفيق الشركاء",
+                  "كلاهما",
+                  "لا شيء",
+                  "مواد تعليمية"
                 ],
-                "why": "الدليل: أ: وماذا عن توفيق الشركاء؟ ب: العروض B, C."
+                "why": "الدليل: أ: أي عروض تشمل توفيق الشركاء ومواد تعليمية؟ ب: توفيق الشركاء B, C، مواد تعليمية A, B."
               }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 0,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
             }
           },
           {
-            "id": "oesd-b2-m10-57",
-            "prompt": "Welche Angebote enthalten Lernmaterial?",
+            "id": "oesd-b2-m10-67",
+            "prompt": "Angebot B · Partnervermittlung / Lernmaterial",
             "options": [
-              "A",
-              "BC",
-              "AB",
-              "AC",
-              "ABC",
-              "B",
-              "C"
-            ],
-            "answer": 2,
-            "why": "Beleg: A: Und Lernmaterial? B: Das bieten A, B an.",
-            "evidence": "A: Und Lernmaterial? B: Das bieten A, B an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent supports ?",
-                "options": [
-                  "A",
-                  "BC",
-                  "AB",
-                  "AC",
-                  "ABC",
-                  "B",
-                  "C"
-                ],
-                "why": "Passage justificatif : A : Et supports ? B : Offres A, B."
-              },
-              "en": {
-                "prompt": "Which offers include materials?",
-                "options": [
-                  "A",
-                  "BC",
-                  "AB",
-                  "AC",
-                  "ABC",
-                  "B",
-                  "C"
-                ],
-                "why": "Evidence: A: And materials? B: Offers A, B."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل مواد تعليمية؟",
-                "options": [
-                  "A",
-                  "BC",
-                  "AB",
-                  "AC",
-                  "ABC",
-                  "B",
-                  "C"
-                ],
-                "why": "الدليل: أ: وماذا عن مواد تعليمية؟ ب: العروض A, B."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m10-58",
-            "prompt": "Welche Angebote enthalten Beratung?",
-            "options": [
-              "C",
-              "ABC",
-              "B",
-              "BC",
-              "AC",
-              "A",
-              "AB"
-            ],
-            "answer": 0,
-            "why": "Beleg: A: Und Beratung? B: Das bieten C an.",
-            "evidence": "A: Und Beratung? B: Das bieten C an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent conseil ?",
-                "options": [
-                  "C",
-                  "ABC",
-                  "B",
-                  "BC",
-                  "AC",
-                  "A",
-                  "AB"
-                ],
-                "why": "Passage justificatif : A : Et conseil ? B : Offres C."
-              },
-              "en": {
-                "prompt": "Which offers include advice?",
-                "options": [
-                  "C",
-                  "ABC",
-                  "B",
-                  "BC",
-                  "AC",
-                  "A",
-                  "AB"
-                ],
-                "why": "Evidence: A: And advice? B: Offers C."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل استشارة؟",
-                "options": [
-                  "C",
-                  "ABC",
-                  "B",
-                  "BC",
-                  "AC",
-                  "A",
-                  "AB"
-                ],
-                "why": "الدليل: أ: وماذا عن استشارة؟ ب: العروض C."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m10-59",
-            "prompt": "Welche Angebote enthalten Bescheinigung?",
-            "options": [
-              "AB",
-              "A",
-              "AC",
-              "ABC",
-              "C",
-              "B",
-              "BC"
-            ],
-            "answer": 2,
-            "why": "Beleg: A: Und Bescheinigung? B: Das bieten A, C an.",
-            "evidence": "A: Und Bescheinigung? B: Das bieten A, C an.",
-            "translations": {
-              "fr": {
-                "prompt": "Quelles offres incluent attestation ?",
-                "options": [
-                  "AB",
-                  "A",
-                  "AC",
-                  "ABC",
-                  "C",
-                  "B",
-                  "BC"
-                ],
-                "why": "Passage justificatif : A : Et attestation ? B : Offres A, C."
-              },
-              "en": {
-                "prompt": "Which offers include certificate?",
-                "options": [
-                  "AB",
-                  "A",
-                  "AC",
-                  "ABC",
-                  "C",
-                  "B",
-                  "BC"
-                ],
-                "why": "Evidence: A: And certificate? B: Offers A, C."
-              },
-              "ar": {
-                "prompt": "أي عروض تشمل شهادة؟",
-                "options": [
-                  "AB",
-                  "A",
-                  "AC",
-                  "ABC",
-                  "C",
-                  "B",
-                  "BC"
-                ],
-                "why": "الدليل: أ: وماذا عن شهادة؟ ب: العروض A, C."
-              }
-            }
-          },
-          {
-            "id": "oesd-b2-m10-60",
-            "prompt": "Welche Angebote enthalten Onlinezugang?",
-            "options": [
-              "BC",
-              "B",
-              "C",
-              "ABC",
-              "AC",
-              "AB",
-              "A"
+              "Lernmaterial",
+              "Beides",
+              "Partnervermittlung",
+              "Keines"
             ],
             "answer": 1,
-            "why": "Beleg: A: Und Onlinezugang? B: Das bieten B an.",
-            "evidence": "A: Und Onlinezugang? B: Das bieten B an.",
+            "why": "Beleg: A: Welche Angebote haben „Partnervermittlung“ und welche „Lernmaterial“? B: Partnervermittlung gilt für B, C, Lernmaterial für A, B.",
+            "evidence": "A: Welche Angebote haben „Partnervermittlung“ und welche „Lernmaterial“? B: Partnervermittlung gilt für B, C, Lernmaterial für A, B.",
             "translations": {
               "fr": {
-                "prompt": "Quelles offres incluent accès en ligne ?",
+                "prompt": "Offre B · mise en relation / supports",
                 "options": [
-                  "BC",
-                  "B",
-                  "C",
-                  "ABC",
-                  "AC",
-                  "AB",
-                  "A"
+                  "supports",
+                  "Les deux",
+                  "mise en relation",
+                  "Aucun"
                 ],
-                "why": "Passage justificatif : A : Et accès en ligne ? B : Offres B."
+                "why": "Passage justificatif : A : Quelles offres ont « mise en relation » et « supports » ? B : mise en relation : B, C ; supports : A, B."
               },
               "en": {
-                "prompt": "Which offers include online access?",
+                "prompt": "Offer B · partner matching / materials",
                 "options": [
-                  "BC",
-                  "B",
-                  "C",
-                  "ABC",
-                  "AC",
-                  "AB",
-                  "A"
+                  "materials",
+                  "Both",
+                  "partner matching",
+                  "Neither"
                 ],
-                "why": "Evidence: A: And online access? B: Offers B."
+                "why": "Evidence: A: Which offers have partner matching and materials? B: partner matching: B, C; materials: A, B."
               },
               "ar": {
-                "prompt": "أي عروض تشمل وصول إلكتروني؟",
+                "prompt": "العرض B · توفيق الشركاء / مواد تعليمية",
                 "options": [
-                  "BC",
-                  "B",
-                  "C",
-                  "ABC",
-                  "AC",
-                  "AB",
-                  "A"
+                  "مواد تعليمية",
+                  "كلاهما",
+                  "توفيق الشركاء",
+                  "لا شيء"
                 ],
-                "why": "الدليل: أ: وماذا عن وصول إلكتروني؟ ب: العروض B."
+                "why": "الدليل: أ: أي عروض تشمل توفيق الشركاء ومواد تعليمية؟ ب: توفيق الشركاء B, C، مواد تعليمية A, B."
               }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 1,
+              "masks": [
+                2,
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-68",
+            "prompt": "Angebot C · Partnervermittlung / Lernmaterial",
+            "options": [
+              "Keines",
+              "Beides",
+              "Partnervermittlung",
+              "Lernmaterial"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Partnervermittlung“ und welche „Lernmaterial“? B: Partnervermittlung gilt für B, C, Lernmaterial für A, B.",
+            "evidence": "A: Welche Angebote haben „Partnervermittlung“ und welche „Lernmaterial“? B: Partnervermittlung gilt für B, C, Lernmaterial für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · mise en relation / supports",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "mise en relation",
+                  "supports"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « mise en relation » et « supports » ? B : mise en relation : B, C ; supports : A, B."
+              },
+              "en": {
+                "prompt": "Offer C · partner matching / materials",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "partner matching",
+                  "materials"
+                ],
+                "why": "Evidence: A: Which offers have partner matching and materials? B: partner matching: B, C; materials: A, B."
+              },
+              "ar": {
+                "prompt": "العرض C · توفيق الشركاء / مواد تعليمية",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "توفيق الشركاء",
+                  "مواد تعليمية"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل توفيق الشركاء ومواد تعليمية؟ ب: توفيق الشركاء B, C، مواد تعليمية A, B."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 2,
+              "masks": [
+                0,
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-69",
+            "prompt": "Angebot A · Lernmaterial / Beratung",
+            "options": [
+              "Beides",
+              "Lernmaterial",
+              "Keines",
+              "Beratung"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Lernmaterial“ und welche „Beratung“? B: Lernmaterial gilt für A, B, Beratung für C.",
+            "evidence": "A: Welche Angebote haben „Lernmaterial“ und welche „Beratung“? B: Lernmaterial gilt für A, B, Beratung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · supports / conseil",
+                "options": [
+                  "Les deux",
+                  "supports",
+                  "Aucun",
+                  "conseil"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « supports » et « conseil » ? B : supports : A, B ; conseil : C."
+              },
+              "en": {
+                "prompt": "Offer A · materials / advice",
+                "options": [
+                  "Both",
+                  "materials",
+                  "Neither",
+                  "advice"
+                ],
+                "why": "Evidence: A: Which offers have materials and advice? B: materials: A, B; advice: C."
+              },
+              "ar": {
+                "prompt": "العرض A · مواد تعليمية / استشارة",
+                "options": [
+                  "كلاهما",
+                  "مواد تعليمية",
+                  "لا شيء",
+                  "استشارة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل مواد تعليمية واستشارة؟ ب: مواد تعليمية A, B، استشارة C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 0,
+              "masks": [
+                3,
+                1,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-70",
+            "prompt": "Angebot B · Lernmaterial / Beratung",
+            "options": [
+              "Beratung",
+              "Keines",
+              "Lernmaterial",
+              "Beides"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Lernmaterial“ und welche „Beratung“? B: Lernmaterial gilt für A, B, Beratung für C.",
+            "evidence": "A: Welche Angebote haben „Lernmaterial“ und welche „Beratung“? B: Lernmaterial gilt für A, B, Beratung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · supports / conseil",
+                "options": [
+                  "conseil",
+                  "Aucun",
+                  "supports",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « supports » et « conseil » ? B : supports : A, B ; conseil : C."
+              },
+              "en": {
+                "prompt": "Offer B · materials / advice",
+                "options": [
+                  "advice",
+                  "Neither",
+                  "materials",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have materials and advice? B: materials: A, B; advice: C."
+              },
+              "ar": {
+                "prompt": "العرض B · مواد تعليمية / استشارة",
+                "options": [
+                  "استشارة",
+                  "لا شيء",
+                  "مواد تعليمية",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل مواد تعليمية واستشارة؟ ب: مواد تعليمية A, B، استشارة C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 1,
+              "masks": [
+                2,
+                0,
+                1,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-71",
+            "prompt": "Angebot C · Lernmaterial / Beratung",
+            "options": [
+              "Lernmaterial",
+              "Beratung",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Lernmaterial“ und welche „Beratung“? B: Lernmaterial gilt für A, B, Beratung für C.",
+            "evidence": "A: Welche Angebote haben „Lernmaterial“ und welche „Beratung“? B: Lernmaterial gilt für A, B, Beratung für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · supports / conseil",
+                "options": [
+                  "supports",
+                  "conseil",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « supports » et « conseil » ? B : supports : A, B ; conseil : C."
+              },
+              "en": {
+                "prompt": "Offer C · materials / advice",
+                "options": [
+                  "materials",
+                  "advice",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have materials and advice? B: materials: A, B; advice: C."
+              },
+              "ar": {
+                "prompt": "العرض C · مواد تعليمية / استشارة",
+                "options": [
+                  "مواد تعليمية",
+                  "استشارة",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل مواد تعليمية واستشارة؟ ب: مواد تعليمية A, B، استشارة C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 2,
+              "masks": [
+                1,
+                2,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-72",
+            "prompt": "Angebot A · Beratung / Bescheinigung",
+            "options": [
+              "Bescheinigung",
+              "Beides",
+              "Beratung",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Beratung“ und welche „Bescheinigung“? B: Beratung gilt für C, Bescheinigung für A, C.",
+            "evidence": "A: Welche Angebote haben „Beratung“ und welche „Bescheinigung“? B: Beratung gilt für C, Bescheinigung für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · conseil / attestation",
+                "options": [
+                  "attestation",
+                  "Les deux",
+                  "conseil",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « conseil » et « attestation » ? B : conseil : C ; attestation : A, C."
+              },
+              "en": {
+                "prompt": "Offer A · advice / certificate",
+                "options": [
+                  "certificate",
+                  "Both",
+                  "advice",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have advice and certificate? B: advice: C; certificate: A, C."
+              },
+              "ar": {
+                "prompt": "العرض A · استشارة / شهادة",
+                "options": [
+                  "شهادة",
+                  "كلاهما",
+                  "استشارة",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل استشارة وشهادة؟ ب: استشارة C، شهادة A, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 0,
+              "masks": [
+                2,
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-73",
+            "prompt": "Angebot B · Beratung / Bescheinigung",
+            "options": [
+              "Bescheinigung",
+              "Beides",
+              "Beratung",
+              "Keines"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Welche Angebote haben „Beratung“ und welche „Bescheinigung“? B: Beratung gilt für C, Bescheinigung für A, C.",
+            "evidence": "A: Welche Angebote haben „Beratung“ und welche „Bescheinigung“? B: Beratung gilt für C, Bescheinigung für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · conseil / attestation",
+                "options": [
+                  "attestation",
+                  "Les deux",
+                  "conseil",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « conseil » et « attestation » ? B : conseil : C ; attestation : A, C."
+              },
+              "en": {
+                "prompt": "Offer B · advice / certificate",
+                "options": [
+                  "certificate",
+                  "Both",
+                  "advice",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have advice and certificate? B: advice: C; certificate: A, C."
+              },
+              "ar": {
+                "prompt": "العرض B · استشارة / شهادة",
+                "options": [
+                  "شهادة",
+                  "كلاهما",
+                  "استشارة",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل استشارة وشهادة؟ ب: استشارة C، شهادة A, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 1,
+              "masks": [
+                2,
+                3,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-74",
+            "prompt": "Angebot C · Beratung / Bescheinigung",
+            "options": [
+              "Beides",
+              "Bescheinigung",
+              "Keines",
+              "Beratung"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Beratung“ und welche „Bescheinigung“? B: Beratung gilt für C, Bescheinigung für A, C.",
+            "evidence": "A: Welche Angebote haben „Beratung“ und welche „Bescheinigung“? B: Beratung gilt für C, Bescheinigung für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · conseil / attestation",
+                "options": [
+                  "Les deux",
+                  "attestation",
+                  "Aucun",
+                  "conseil"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « conseil » et « attestation » ? B : conseil : C ; attestation : A, C."
+              },
+              "en": {
+                "prompt": "Offer C · advice / certificate",
+                "options": [
+                  "Both",
+                  "certificate",
+                  "Neither",
+                  "advice"
+                ],
+                "why": "Evidence: A: Which offers have advice and certificate? B: advice: C; certificate: A, C."
+              },
+              "ar": {
+                "prompt": "العرض C · استشارة / شهادة",
+                "options": [
+                  "كلاهما",
+                  "شهادة",
+                  "لا شيء",
+                  "استشارة"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل استشارة وشهادة؟ ب: استشارة C، شهادة A, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 2,
+              "masks": [
+                3,
+                2,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-75",
+            "prompt": "Angebot A · Bescheinigung / Onlinezugang",
+            "options": [
+              "Onlinezugang",
+              "Bescheinigung",
+              "Beides",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Bescheinigung“ und welche „Onlinezugang“? B: Bescheinigung gilt für A, C, Onlinezugang für B.",
+            "evidence": "A: Welche Angebote haben „Bescheinigung“ und welche „Onlinezugang“? B: Bescheinigung gilt für A, C, Onlinezugang für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · attestation / accès en ligne",
+                "options": [
+                  "accès en ligne",
+                  "attestation",
+                  "Les deux",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « attestation » et « accès en ligne » ? B : attestation : A, C ; accès en ligne : B."
+              },
+              "en": {
+                "prompt": "Offer A · certificate / online access",
+                "options": [
+                  "online access",
+                  "certificate",
+                  "Both",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have certificate and online access? B: certificate: A, C; online access: B."
+              },
+              "ar": {
+                "prompt": "العرض A · شهادة / وصول إلكتروني",
+                "options": [
+                  "وصول إلكتروني",
+                  "شهادة",
+                  "كلاهما",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل شهادة ووصول إلكتروني؟ ب: شهادة A, C، وصول إلكتروني B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 0,
+              "masks": [
+                2,
+                1,
+                3,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-76",
+            "prompt": "Angebot B · Bescheinigung / Onlinezugang",
+            "options": [
+              "Bescheinigung",
+              "Beides",
+              "Onlinezugang",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Welche Angebote haben „Bescheinigung“ und welche „Onlinezugang“? B: Bescheinigung gilt für A, C, Onlinezugang für B.",
+            "evidence": "A: Welche Angebote haben „Bescheinigung“ und welche „Onlinezugang“? B: Bescheinigung gilt für A, C, Onlinezugang für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · attestation / accès en ligne",
+                "options": [
+                  "attestation",
+                  "Les deux",
+                  "accès en ligne",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « attestation » et « accès en ligne » ? B : attestation : A, C ; accès en ligne : B."
+              },
+              "en": {
+                "prompt": "Offer B · certificate / online access",
+                "options": [
+                  "certificate",
+                  "Both",
+                  "online access",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have certificate and online access? B: certificate: A, C; online access: B."
+              },
+              "ar": {
+                "prompt": "العرض B · شهادة / وصول إلكتروني",
+                "options": [
+                  "شهادة",
+                  "كلاهما",
+                  "وصول إلكتروني",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل شهادة ووصول إلكتروني؟ ب: شهادة A, C، وصول إلكتروني B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 1,
+              "masks": [
+                1,
+                3,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-77",
+            "prompt": "Angebot C · Bescheinigung / Onlinezugang",
+            "options": [
+              "Bescheinigung",
+              "Onlinezugang",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Welche Angebote haben „Bescheinigung“ und welche „Onlinezugang“? B: Bescheinigung gilt für A, C, Onlinezugang für B.",
+            "evidence": "A: Welche Angebote haben „Bescheinigung“ und welche „Onlinezugang“? B: Bescheinigung gilt für A, C, Onlinezugang für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · attestation / accès en ligne",
+                "options": [
+                  "attestation",
+                  "accès en ligne",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « attestation » et « accès en ligne » ? B : attestation : A, C ; accès en ligne : B."
+              },
+              "en": {
+                "prompt": "Offer C · certificate / online access",
+                "options": [
+                  "certificate",
+                  "online access",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "Evidence: A: Which offers have certificate and online access? B: certificate: A, C; online access: B."
+              },
+              "ar": {
+                "prompt": "العرض C · شهادة / وصول إلكتروني",
+                "options": [
+                  "شهادة",
+                  "وصول إلكتروني",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل شهادة ووصول إلكتروني؟ ب: شهادة A, C، وصول إلكتروني B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 2,
+              "masks": [
+                1,
+                2,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-78",
+            "prompt": "Angebot A · Onlinezugang / Partnervermittlung",
+            "options": [
+              "Beides",
+              "Keines",
+              "Onlinezugang",
+              "Partnervermittlung"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Onlinezugang“ und welche „Partnervermittlung“? B: Onlinezugang gilt für B, Partnervermittlung für B, C.",
+            "evidence": "A: Welche Angebote haben „Onlinezugang“ und welche „Partnervermittlung“? B: Onlinezugang gilt für B, Partnervermittlung für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · accès en ligne / mise en relation",
+                "options": [
+                  "Les deux",
+                  "Aucun",
+                  "accès en ligne",
+                  "mise en relation"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accès en ligne » et « mise en relation » ? B : accès en ligne : B ; mise en relation : B, C."
+              },
+              "en": {
+                "prompt": "Offer A · online access / partner matching",
+                "options": [
+                  "Both",
+                  "Neither",
+                  "online access",
+                  "partner matching"
+                ],
+                "why": "Evidence: A: Which offers have online access and partner matching? B: online access: B; partner matching: B, C."
+              },
+              "ar": {
+                "prompt": "العرض A · وصول إلكتروني / توفيق الشركاء",
+                "options": [
+                  "كلاهما",
+                  "لا شيء",
+                  "وصول إلكتروني",
+                  "توفيق الشركاء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل وصول إلكتروني وتوفيق الشركاء؟ ب: وصول إلكتروني B، توفيق الشركاء B, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 0,
+              "masks": [
+                3,
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-79",
+            "prompt": "Angebot B · Onlinezugang / Partnervermittlung",
+            "options": [
+              "Onlinezugang",
+              "Beides",
+              "Partnervermittlung",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Onlinezugang“ und welche „Partnervermittlung“? B: Onlinezugang gilt für B, Partnervermittlung für B, C.",
+            "evidence": "A: Welche Angebote haben „Onlinezugang“ und welche „Partnervermittlung“? B: Onlinezugang gilt für B, Partnervermittlung für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · accès en ligne / mise en relation",
+                "options": [
+                  "accès en ligne",
+                  "Les deux",
+                  "mise en relation",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accès en ligne » et « mise en relation » ? B : accès en ligne : B ; mise en relation : B, C."
+              },
+              "en": {
+                "prompt": "Offer B · online access / partner matching",
+                "options": [
+                  "online access",
+                  "Both",
+                  "partner matching",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have online access and partner matching? B: online access: B; partner matching: B, C."
+              },
+              "ar": {
+                "prompt": "العرض B · وصول إلكتروني / توفيق الشركاء",
+                "options": [
+                  "وصول إلكتروني",
+                  "كلاهما",
+                  "توفيق الشركاء",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل وصول إلكتروني وتوفيق الشركاء؟ ب: وصول إلكتروني B، توفيق الشركاء B, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 1,
+              "masks": [
+                1,
+                3,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m10-80",
+            "prompt": "Angebot C · Onlinezugang / Partnervermittlung",
+            "options": [
+              "Beides",
+              "Partnervermittlung",
+              "Onlinezugang",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Welche Angebote haben „Onlinezugang“ und welche „Partnervermittlung“? B: Onlinezugang gilt für B, Partnervermittlung für B, C.",
+            "evidence": "A: Welche Angebote haben „Onlinezugang“ und welche „Partnervermittlung“? B: Onlinezugang gilt für B, Partnervermittlung für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · accès en ligne / mise en relation",
+                "options": [
+                  "Les deux",
+                  "mise en relation",
+                  "accès en ligne",
+                  "Aucun"
+                ],
+                "why": "Passage justificatif : A : Quelles offres ont « accès en ligne » et « mise en relation » ? B : accès en ligne : B ; mise en relation : B, C."
+              },
+              "en": {
+                "prompt": "Offer C · online access / partner matching",
+                "options": [
+                  "Both",
+                  "partner matching",
+                  "online access",
+                  "Neither"
+                ],
+                "why": "Evidence: A: Which offers have online access and partner matching? B: online access: B; partner matching: B, C."
+              },
+              "ar": {
+                "prompt": "العرض C · وصول إلكتروني / توفيق الشركاء",
+                "options": [
+                  "كلاهما",
+                  "توفيق الشركاء",
+                  "وصول إلكتروني",
+                  "لا شيء"
+                ],
+                "why": "الدليل: أ: أي عروض تشمل وصول إلكتروني وتوفيق الشركاء؟ ب: وصول إلكتروني B، توفيق الشركاء B, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 2,
+              "masks": [
+                3,
+                2,
+                1,
+                0
+              ]
             }
           }
         ],
@@ -2428,11 +3438,11 @@
             "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
           }
         },
-        "audio_transcript": "A: Wir vergleichen heute drei Lernprogramme. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: Donnerstag, B: Freitag, C: Montag.\nA: Was gilt bei Preis? B: A: 60 Euro, B: 20 Euro, C: 40 Euro.\nA: Was gilt bei Umfang? B: A: 4 Wochen, B: 8 Wochen, C: 12 Wochen.\nA: Was gilt bei Dauer? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 12 Personen, B: 6 Personen, C: 9 Personen.\nA: Und Partnervermittlung? B: Das bieten B, C an.\nA: Und Lernmaterial? B: Das bieten A, B an.\nA: Und Beratung? B: Das bieten C an.\nA: Und Bescheinigung? B: Das bieten A, C an.\nA: Und Onlinezugang? B: Das bieten B an.",
+        "audio_transcript": "A: Wir vergleichen heute drei Lernprogramme. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt Donnerstag, für B Freitag und für C Montag.\nA: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 60 Euro, für B 20 Euro und für C 40 Euro.\nA: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 4 Wochen, für B 8 Wochen und für C 12 Wochen.\nA: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 45 Minuten, für B 60 Minuten und für C 30 Minuten.\nA: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 12 Personen, für B 6 Personen und für C 9 Personen.\nA: Welche Angebote haben „Partnervermittlung“ und welche „Lernmaterial“? B: Partnervermittlung gilt für B, C, Lernmaterial für A, B.\nA: Welche Angebote haben „Lernmaterial“ und welche „Beratung“? B: Lernmaterial gilt für A, B, Beratung für C.\nA: Welche Angebote haben „Beratung“ und welche „Bescheinigung“? B: Beratung gilt für C, Bescheinigung für A, C.\nA: Welche Angebote haben „Bescheinigung“ und welche „Onlinezugang“? B: Bescheinigung gilt für A, C, Onlinezugang für B.\nA: Welche Angebote haben „Onlinezugang“ und welche „Partnervermittlung“? B: Onlinezugang gilt für B, Partnervermittlung für B, C.",
         "audio_translations": {
-          "fr": "A : Comparons trois programmes d’étude. B : Regardons les détails.\nA : Pour début ? B : A : Donnerstag, B : Freitag, C : Montag.\nA : Pour prix ? B : A : 60 Euro, B : 20 Euro, C : 40 Euro.\nA : Pour quantité ? B : A : 4 Wochen, B : 8 Wochen, C : 12 Wochen.\nA : Pour durée ? B : A : 45 Minuten, B : 60 Minuten, C : 30 Minuten.\nA : Pour précision ? B : A : 12 Personen, B : 6 Personen, C : 9 Personen.\nA : Et mise en relation ? B : Offres B, C.\nA : Et supports ? B : Offres A, B.\nA : Et conseil ? B : Offres C.\nA : Et attestation ? B : Offres A, C.\nA : Et accès en ligne ? B : Offres B.",
-          "en": "A: Let us compare three learning programmes. B: Let us check the details.\nA: What about start? B: A: Donnerstag, B: Freitag, C: Montag.\nA: What about price? B: A: 60 Euro, B: 20 Euro, C: 40 Euro.\nA: What about quantity? B: A: 4 Wochen, B: 8 Wochen, C: 12 Wochen.\nA: What about duration? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.\nA: What about additional detail? B: A: 12 Personen, B: 6 Personen, C: 9 Personen.\nA: And partner matching? B: Offers B, C.\nA: And materials? B: Offers A, B.\nA: And advice? B: Offers C.\nA: And certificate? B: Offers A, C.\nA: And online access? B: Offers B.",
-          "ar": "أ: نقارن اليوم ثلاثة برامج تعلم. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ Donnerstag، ب Freitag، ج Montag.\nأ: ماذا عن السعر؟ ب: أ 60 Euro، ب 20 Euro، ج 40 Euro.\nأ: ماذا عن الكمية؟ ب: أ 4 Wochen، ب 8 Wochen، ج 12 Wochen.\nأ: ماذا عن المدة؟ ب: أ 45 Minuten، ب 60 Minuten، ج 30 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 12 Personen، ب 6 Personen، ج 9 Personen.\nأ: وماذا عن توفيق الشركاء؟ ب: العروض B, C.\nأ: وماذا عن مواد تعليمية؟ ب: العروض A, B.\nأ: وماذا عن استشارة؟ ب: العروض C.\nأ: وماذا عن شهادة؟ ب: العروض A, C.\nأ: وماذا عن وصول إلكتروني؟ ب: العروض B."
+          "fr": "A : Comparons trois programmes d’étude. B : Regardons les détails.\nA : Pour « début » ? B : A : jeudi, B : vendredi, C : lundi.\nA : Pour « prix » ? B : A : 60 euros, B : 20 euros, C : 40 euros.\nA : Pour « quantité » ? B : A : 4 semaines, B : 8 semaines, C : 12 semaines.\nA : Pour « durée » ? B : A : 45 minutes, B : 60 minutes, C : 30 minutes.\nA : Pour « précision » ? B : A : 12 personnes, B : 6 personnes, C : 9 personnes.\nA : Quelles offres ont « mise en relation » et « supports » ? B : mise en relation : B, C ; supports : A, B.\nA : Quelles offres ont « supports » et « conseil » ? B : supports : A, B ; conseil : C.\nA : Quelles offres ont « conseil » et « attestation » ? B : conseil : C ; attestation : A, C.\nA : Quelles offres ont « attestation » et « accès en ligne » ? B : attestation : A, C ; accès en ligne : B.\nA : Quelles offres ont « accès en ligne » et « mise en relation » ? B : accès en ligne : B ; mise en relation : B, C.",
+          "en": "A: Let us compare three learning programmes. B: Let us check the details.\nA: What about start? B: A: Thursday, B: Friday, C: Monday.\nA: What about price? B: A: 60 euros, B: 20 euros, C: 40 euros.\nA: What about quantity? B: A: 4 weeks, B: 8 weeks, C: 12 weeks.\nA: What about duration? B: A: 45 minutes, B: 60 minutes, C: 30 minutes.\nA: What about additional detail? B: A: 12 people, B: 6 people, C: 9 people.\nA: Which offers have partner matching and materials? B: partner matching: B, C; materials: A, B.\nA: Which offers have materials and advice? B: materials: A, B; advice: C.\nA: Which offers have advice and certificate? B: advice: C; certificate: A, C.\nA: Which offers have certificate and online access? B: certificate: A, C; online access: B.\nA: Which offers have online access and partner matching? B: online access: B; partner matching: B, C.",
+          "ar": "أ: نقارن اليوم ثلاثة برامج تعلم. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ الخميس، ب الجمعة، ج الاثنين.\nأ: ماذا عن السعر؟ ب: أ 60 يورو، ب 20 يورو، ج 40 يورو.\nأ: ماذا عن الكمية؟ ب: أ 4 أسابيع، ب 8 أسابيع، ج 12 أسابيع.\nأ: ماذا عن المدة؟ ب: أ 45 دقيقة، ب 60 دقيقة، ج 30 دقيقة.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 12 أشخاص، ب 6 أشخاص، ج 9 أشخاص.\nأ: أي عروض تشمل توفيق الشركاء ومواد تعليمية؟ ب: توفيق الشركاء B, C، مواد تعليمية A, B.\nأ: أي عروض تشمل مواد تعليمية واستشارة؟ ب: مواد تعليمية A, B، استشارة C.\nأ: أي عروض تشمل استشارة وشهادة؟ ب: استشارة C، شهادة A, C.\nأ: أي عروض تشمل شهادة ووصول إلكتروني؟ ب: شهادة A, C، وصول إلكتروني B.\nأ: أي عروض تشمل وصول إلكتروني وتوفيق الشركاء؟ ب: وصول إلكتروني B، توفيق الشركاء B, C."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2451,7 +3461,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m10-62",
+            "id": "oesd-b2-m10-82",
             "prompt": "Die Schulung wurde in Ihre Arbeitszeit verlegt. Schreiben Sie an die Schichtleitung.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
             "options": [],
             "response_type": "text",
@@ -2494,7 +3504,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m10-63",
+            "id": "oesd-b2-m10-83",
             "prompt": "Sollten Schichtkräfte gemeinsam oder getrennt lernen?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
             "options": [],
             "response_type": "text",
@@ -2544,7 +3554,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m10-64",
+            "id": "oesd-b2-m10-84",
             "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollte Weiterbildung während der Arbeitszeit stattfinden?",
             "options": [],
             "response_type": "audio",
@@ -2587,7 +3597,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m10-61",
+            "id": "oesd-b2-m10-81",
             "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollte Weiterbildung während der Arbeitszeit stattfinden?",
             "options": [],
             "response_type": "audio",
@@ -2637,7 +3647,7 @@
         "instruction": "Bearbeiten Sie die Aufgabe.",
         "questions": [
           {
-            "id": "oesd-b2-m10-65",
+            "id": "oesd-b2-m10-85",
             "prompt": "Sollte Weiterbildung während der Arbeitszeit stattfinden?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
             "options": [],
             "response_type": "audio",
