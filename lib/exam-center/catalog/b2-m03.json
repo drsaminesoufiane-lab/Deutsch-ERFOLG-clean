@@ -1,0 +1,1526 @@
+{
+  "goethe": {
+    "lesen": {
+      "title": "lesen · B2 · M03",
+      "skill": "lesen",
+      "minutes": 65,
+      "parts": [
+        {
+          "title": "Teil 3 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m03-lesen-1-1",
+              "prompt": "Welche Bedingung gilt für den Zuschuss?",
+              "options": [
+                "Parkticket für sechs Monate abgeben",
+                "Umzug ins Stadtzentrum",
+                "Teilnahme an einer Befragung vorab"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quelle condition s’applique à l’aide ?",
+                  "options": [
+                    "Rendre la carte de stationnement pour six mois",
+                    "Déménager au centre-ville",
+                    "Participer à une enquête préalable"
+                  ],
+                  "why": "Il faut rendre la carte pour six mois."
+                },
+                "en": {
+                  "prompt": "What condition applies to the subsidy?",
+                  "options": [
+                    "Give up the parking pass for six months",
+                    "Move downtown",
+                    "Complete a prior survey"
+                  ],
+                  "why": "The subsidy requires giving up the pass for six months."
+                },
+                "ar": {
+                  "prompt": "ما شرط الدعم؟",
+                  "options": [
+                    "تسليم بطاقة الموقف لستة أشهر",
+                    "الانتقال إلى وسط المدينة",
+                    "المشاركة في استطلاع مسبق"
+                  ],
+                  "why": "يتطلب الدعم تسليم البطاقة لستة أشهر."
+                }
+              },
+              "answer": 0,
+              "why": "Der Zuschuss setzt die Abgabe des Parktickets für sechs Monate voraus.",
+              "evidence": "Der Zuschuss setzt die Abgabe des Parktickets für sechs Monate voraus."
+            },
+            {
+              "id": "goethe-b2-m03-lesen-1-2",
+              "prompt": "Welche Alternative gibt es außerhalb des Netzes?",
+              "options": [
+                "Ein Taxi auf Kosten der Firma",
+                "Eine Fahrgemeinschaft",
+                "Ein kostenloser Parkplatz für alle"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quelle alternative existe hors réseau ?",
+                  "options": [
+                    "Un taxi payé par l’entreprise",
+                    "Un covoiturage",
+                    "Un parking gratuit pour tous"
+                  ],
+                  "why": "Le covoiturage est proposé à ces salariés."
+                },
+                "en": {
+                  "prompt": "What alternative is available outside the network?",
+                  "options": [
+                    "A company-paid taxi",
+                    "A car pool",
+                    "Free parking for everyone"
+                  ],
+                  "why": "A car pool is offered to these employees."
+                },
+                "ar": {
+                  "prompt": "ما البديل خارج الشبكة؟",
+                  "options": [
+                    "سيارة أجرة تدفعها الشركة",
+                    "سيارة مشتركة",
+                    "موقف مجاني للجميع"
+                  ],
+                  "why": "يعرض على هؤلاء الموظفين خيار السيارة المشتركة."
+                }
+              },
+              "answer": 1,
+              "why": "Für diese Beschäftigten wird eine Fahrgemeinschaft angeboten.",
+              "evidence": "Für diese Beschäftigten wird eine Fahrgemeinschaft angeboten."
+            },
+            {
+              "id": "goethe-b2-m03-lesen-1-3",
+              "prompt": "Wie wird die Erfahrung ausgewertet?",
+              "options": [
+                "Durch persönliche Prüfungen",
+                "Durch eine anonyme Befragung",
+                "Durch Kontrolle der Fahrkarten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Comment l’expérience sera-t-elle évaluée ?",
+                  "options": [
+                    "Par des examens individuels",
+                    "Par une enquête anonyme",
+                    "Par contrôle des billets"
+                  ],
+                  "why": "Une enquête anonyme est prévue à l’automne."
+                },
+                "en": {
+                  "prompt": "How will the experience be assessed?",
+                  "options": [
+                    "Through personal tests",
+                    "Through an anonymous survey",
+                    "By checking tickets"
+                  ],
+                  "why": "An anonymous survey is planned for autumn."
+                },
+                "ar": {
+                  "prompt": "كيف تقيم التجربة؟",
+                  "options": [
+                    "باختبارات فردية",
+                    "باستطلاع مجهول",
+                    "بفحص التذاكر"
+                  ],
+                  "why": "من المقرر إجراء استطلاع مجهول في الخريف."
+                }
+              },
+              "answer": 1,
+              "why": "Im Herbst ist eine anonyme Befragung vorgesehen.",
+              "evidence": "Im Herbst ist eine anonyme Befragung vorgesehen."
+            },
+            {
+              "id": "goethe-b2-m03-lesen-extra-1",
+              "prompt": "Wie lange muss das Parkticket abgegeben werden?",
+              "options": [
+                "Sechs Monate",
+                "Drei Monate",
+                "Ein Jahr"
+              ],
+              "answer": 0,
+              "why": "Der Zuschuss gilt bei Abgabe für sechs Monate.",
+              "evidence": "Der Zuschuss gilt bei Abgabe für sechs Monate.",
+              "translations": {
+                "fr": {
+                  "prompt": "Pour combien de temps faut-il rendre la carte ?",
+                  "options": [
+                    "Six mois",
+                    "Trois mois",
+                    "Un an"
+                  ],
+                  "why": "L’aide exige de rendre la carte pour six mois."
+                },
+                "en": {
+                  "prompt": "For how long must the parking pass be surrendered?",
+                  "options": [
+                    "Six months",
+                    "Three months",
+                    "One year"
+                  ],
+                  "why": "The subsidy requires surrender for six months."
+                },
+                "ar": {
+                  "prompt": "لأي مدة تسلم بطاقة الموقف؟",
+                  "options": [
+                    "ستة أشهر",
+                    "ثلاثة أشهر",
+                    "سنة"
+                  ],
+                  "why": "يتطلب الدعم تسليم البطاقة لستة أشهر."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m03-lesen-extra-2",
+              "prompt": "Ist die Teilnahme verpflichtend?",
+              "options": [
+                "Ja, für alle",
+                "Nur im Herbst",
+                "Nein, sie ist freiwillig"
+              ],
+              "answer": 2,
+              "why": "Der Text nennt die Teilnahme ausdrücklich freiwillig.",
+              "evidence": "Der Text nennt die Teilnahme ausdrücklich freiwillig.",
+              "translations": {
+                "fr": {
+                  "prompt": "La participation est-elle obligatoire ?",
+                  "options": [
+                    "Oui, pour tous",
+                    "Seulement en automne",
+                    "Non, elle est volontaire"
+                  ],
+                  "why": "Le texte précise que la participation est volontaire."
+                },
+                "en": {
+                  "prompt": "Is participation compulsory?",
+                  "options": [
+                    "Yes, for everyone",
+                    "Only in autumn",
+                    "No, it is voluntary"
+                  ],
+                  "why": "The text explicitly calls participation voluntary."
+                },
+                "ar": {
+                  "prompt": "هل المشاركة إلزامية؟",
+                  "options": [
+                    "نعم للجميع",
+                    "في الخريف فقط",
+                    "لا، هي طوعية"
+                  ],
+                  "why": "ينص النص على أن المشاركة طوعية."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "Une entreprise de Salzbourg teste depuis avril les trajets sans voiture. Les salariés reçoivent une aide pour leur abonnement mensuel s’ils rendent leur carte de stationnement pour six mois. Ceux qui habitent hors du réseau peuvent covoiturer. La participation est volontaire. Une enquête anonyme aura lieu à l’automne."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "A Salzburg company has trialled car-free commutes since April. Employees receive a monthly ticket subsidy if they give up their parking pass for six months. Those outside the transit network can join a car pool. Participation is voluntary. An anonymous survey will assess experiences in autumn."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تجرب شركة في سالزبورغ منذ أبريل التنقل دون سيارة. يحصل الموظفون على دعم للاشتراك الشهري إذا سلموا بطاقة الموقف لستة أشهر. يمكن لمن يسكن خارج شبكة النقل المشاركة في سيارة مشتركة. المشاركة طوعية. تقيم التجربة باستطلاع مجهول في الخريف."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Ein Betrieb in Salzburg erprobt seit April einen autofreien Arbeitsweg. Beschäftigte erhalten für das Monatsticket einen Zuschuss, wenn sie ihr Parkticket für sechs Monate abgeben. Wer außerhalb des Verkehrsnetzes wohnt, kann an einer Fahrgemeinschaft teilnehmen. Die Teilnahme ist freiwillig. Im Herbst werden die Erfahrungen in einer anonymen Befragung ausgewertet."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M03",
+      "skill": "hoeren",
+      "minutes": 40,
+      "parts": [
+        {
+          "title": "Teil 2 · Gespräch",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m03-hoeren-1-1",
+              "prompt": "Wer schickt den Link?",
+              "options": [
+                "Mira",
+                "Jonas",
+                "Die Kundin"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Qui envoie le lien ?",
+                  "options": [
+                    "Mira",
+                    "Jonas",
+                    "La cliente"
+                  ],
+                  "why": "Jonas dit qu’il enverra le lien aujourd’hui."
+                },
+                "en": {
+                  "prompt": "Who sends the link?",
+                  "options": [
+                    "Mira",
+                    "Jonas",
+                    "The client"
+                  ],
+                  "why": "Jonas says he will send the link today."
+                },
+                "ar": {
+                  "prompt": "من يرسل الرابط؟",
+                  "options": [
+                    "ميرا",
+                    "يوناس",
+                    "العميلة"
+                  ],
+                  "why": "يقول يوناس إنه سيرسل الرابط اليوم."
+                }
+              },
+              "answer": 1,
+              "why": "Jonas sagt, dass er den Link heute schickt.",
+              "evidence": "Jonas sagt, dass er den Link heute schickt."
+            },
+            {
+              "id": "goethe-b2-m03-hoeren-1-2",
+              "prompt": "Wann spricht Mira mit der Kundin?",
+              "options": [
+                "Um neun",
+                "Um zehn",
+                "Um elf"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand Mira parle-t-elle à la cliente ?",
+                  "options": [
+                    "À 9 h",
+                    "À 10 h",
+                    "À 11 h"
+                  ],
+                  "why": "Mira assure la visioconférence à 11 h."
+                },
+                "en": {
+                  "prompt": "When does Mira speak to the client?",
+                  "options": [
+                    "At nine",
+                    "At ten",
+                    "At eleven"
+                  ],
+                  "why": "Mira handles the video call at eleven."
+                },
+                "ar": {
+                  "prompt": "متى تتحدث ميرا مع العميلة؟",
+                  "options": [
+                    "التاسعة",
+                    "العاشرة",
+                    "الحادية عشرة"
+                  ],
+                  "why": "تتولى ميرا مكالمة الفيديو في الحادية عشرة."
+                }
+              },
+              "answer": 2,
+              "why": "Mira übernimmt das Videogespräch um elf.",
+              "evidence": "Mira übernimmt das Videogespräch um elf."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Mira: Können wir die Besprechung am Freitag digital machen? Ich bin vormittags in Graz.\nJonas: Um zehn Uhr geht es bei mir, aber die Kundin kommt erst um elf.\nMira: Dann besprechen wir intern um zehn die Zahlen. Das Gespräch mit der Kundin übernehme ich um elf per Video.\nJonas: Gut, ich schicke ihr heute noch den Link.",
+          "audio_translations": {
+            "fr": "Mira : pouvons-nous faire la réunion de vendredi en ligne ? Je suis à Graz le matin.\nJonas : 10 h me convient, mais la cliente arrive à 11 h.\nMira : discutons des chiffres à 10 h en interne. Je parlerai à la cliente en vidéo à 11 h.\nJonas : je lui envoie le lien aujourd’hui.",
+            "en": "Mira: Can we hold Friday’s meeting online? I will be in Graz in the morning.\nJonas: Ten works for me, but the client comes at eleven.\nMira: Then we can review the figures internally at ten. I will meet the client by video at eleven.\nJonas: I will send her the link today.",
+            "ar": "ميرا: هل نعقد اجتماع الجمعة عبر الإنترنت؟ سأكون في غراتس صباحا.\nيوناس: العاشرة تناسبني لكن العميلة تأتي في الحادية عشرة.\nميرا: نناقش الأرقام داخليا في العاشرة وأتحدث مع العميلة بالفيديو في الحادية عشرة.\nيوناس: سأرسل لها الرابط اليوم."
+          },
+          "audio_exam": {
+            "listen_count": 2,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M03",
+      "skill": "schreiben",
+      "minutes": 75,
+      "parts": [
+        {
+          "title": "Teil 1 · Stellungnahme",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m03-schreiben-1-1",
+              "prompt": "Schreiben Sie eine Stellungnahme zum Zuschuss für öffentliche Verkehrsmittel. Nennen Sie Vorteile und mögliche Nachteile für Beschäftigte und schlagen Sie eine faire Regelung vor.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un avis sur les aides aux transports publics. Présentez avantages et inconvénients pour les salariés et proposez une règle équitable.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a position piece on public transport subsidies. Explain benefits and possible drawbacks for employees and propose a fair rule.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب رأيا حول دعم النقل العام. اذكر المزايا والعيوب المحتملة للموظفين واقترح قاعدة عادلة.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M03",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m03-sprechen-1-1",
+              "prompt": "Planen Sie zu zweit einen autofreien Aktionstag im Betrieb. Einigen Sie sich auf Termin, Information, Kosten und Angebote für Menschen ohne gute Verbindung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez à deux une journée sans voiture au travail. Décidez du moment, de la communication, des coûts et des solutions pour les personnes mal desservies.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Plan a car-free day at work with a partner. Agree on timing, communication, costs and options for people with poor transport links.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "خططا معا ليوم دون سيارات في العمل. اتفقا على الموعد والإعلام والتكاليف وحلول لمن لا تتوفر لهم مواصلات جيدة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oesd": {
+    "lesen": {
+      "title": "lesen · B2 · M03",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Textverständnis",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m03-lesen-1-1",
+              "prompt": "Welche Bedingung gilt für den Zuschuss?",
+              "options": [
+                "Parkticket für sechs Monate abgeben",
+                "Umzug ins Stadtzentrum",
+                "Teilnahme an einer Befragung vorab"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quelle condition s’applique à l’aide ?",
+                  "options": [
+                    "Rendre la carte de stationnement pour six mois",
+                    "Déménager au centre-ville",
+                    "Participer à une enquête préalable"
+                  ],
+                  "why": "Il faut rendre la carte pour six mois."
+                },
+                "en": {
+                  "prompt": "What condition applies to the subsidy?",
+                  "options": [
+                    "Give up the parking pass for six months",
+                    "Move downtown",
+                    "Complete a prior survey"
+                  ],
+                  "why": "The subsidy requires giving up the pass for six months."
+                },
+                "ar": {
+                  "prompt": "ما شرط الدعم؟",
+                  "options": [
+                    "تسليم بطاقة الموقف لستة أشهر",
+                    "الانتقال إلى وسط المدينة",
+                    "المشاركة في استطلاع مسبق"
+                  ],
+                  "why": "يتطلب الدعم تسليم البطاقة لستة أشهر."
+                }
+              },
+              "answer": 0,
+              "why": "Der Zuschuss setzt die Abgabe des Parktickets für sechs Monate voraus.",
+              "evidence": "Der Zuschuss setzt die Abgabe des Parktickets für sechs Monate voraus."
+            },
+            {
+              "id": "oesd-b2-m03-lesen-1-2",
+              "prompt": "Welche Alternative gibt es außerhalb des Netzes?",
+              "options": [
+                "Ein Taxi auf Kosten der Firma",
+                "Eine Fahrgemeinschaft",
+                "Ein kostenloser Parkplatz für alle"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quelle alternative existe hors réseau ?",
+                  "options": [
+                    "Un taxi payé par l’entreprise",
+                    "Un covoiturage",
+                    "Un parking gratuit pour tous"
+                  ],
+                  "why": "Le covoiturage est proposé à ces salariés."
+                },
+                "en": {
+                  "prompt": "What alternative is available outside the network?",
+                  "options": [
+                    "A company-paid taxi",
+                    "A car pool",
+                    "Free parking for everyone"
+                  ],
+                  "why": "A car pool is offered to these employees."
+                },
+                "ar": {
+                  "prompt": "ما البديل خارج الشبكة؟",
+                  "options": [
+                    "سيارة أجرة تدفعها الشركة",
+                    "سيارة مشتركة",
+                    "موقف مجاني للجميع"
+                  ],
+                  "why": "يعرض على هؤلاء الموظفين خيار السيارة المشتركة."
+                }
+              },
+              "answer": 1,
+              "why": "Für diese Beschäftigten wird eine Fahrgemeinschaft angeboten.",
+              "evidence": "Für diese Beschäftigten wird eine Fahrgemeinschaft angeboten."
+            },
+            {
+              "id": "oesd-b2-m03-lesen-1-3",
+              "prompt": "Wie wird die Erfahrung ausgewertet?",
+              "options": [
+                "Durch persönliche Prüfungen",
+                "Durch eine anonyme Befragung",
+                "Durch Kontrolle der Fahrkarten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Comment l’expérience sera-t-elle évaluée ?",
+                  "options": [
+                    "Par des examens individuels",
+                    "Par une enquête anonyme",
+                    "Par contrôle des billets"
+                  ],
+                  "why": "Une enquête anonyme est prévue à l’automne."
+                },
+                "en": {
+                  "prompt": "How will the experience be assessed?",
+                  "options": [
+                    "Through personal tests",
+                    "Through an anonymous survey",
+                    "By checking tickets"
+                  ],
+                  "why": "An anonymous survey is planned for autumn."
+                },
+                "ar": {
+                  "prompt": "كيف تقيم التجربة؟",
+                  "options": [
+                    "باختبارات فردية",
+                    "باستطلاع مجهول",
+                    "بفحص التذاكر"
+                  ],
+                  "why": "من المقرر إجراء استطلاع مجهول في الخريف."
+                }
+              },
+              "answer": 1,
+              "why": "Im Herbst ist eine anonyme Befragung vorgesehen.",
+              "evidence": "Im Herbst ist eine anonyme Befragung vorgesehen."
+            },
+            {
+              "id": "oesd-b2-m03-lesen-extra-1",
+              "prompt": "Wie lange muss das Parkticket abgegeben werden?",
+              "options": [
+                "Drei Monate",
+                "Ein Jahr",
+                "Sechs Monate"
+              ],
+              "answer": 2,
+              "why": "Der Zuschuss gilt bei Abgabe für sechs Monate.",
+              "evidence": "Der Zuschuss gilt bei Abgabe für sechs Monate.",
+              "translations": {
+                "fr": {
+                  "prompt": "Pour combien de temps faut-il rendre la carte ?",
+                  "options": [
+                    "Trois mois",
+                    "Un an",
+                    "Six mois"
+                  ],
+                  "why": "L’aide exige de rendre la carte pour six mois."
+                },
+                "en": {
+                  "prompt": "For how long must the parking pass be surrendered?",
+                  "options": [
+                    "Three months",
+                    "One year",
+                    "Six months"
+                  ],
+                  "why": "The subsidy requires surrender for six months."
+                },
+                "ar": {
+                  "prompt": "لأي مدة تسلم بطاقة الموقف؟",
+                  "options": [
+                    "ثلاثة أشهر",
+                    "سنة",
+                    "ستة أشهر"
+                  ],
+                  "why": "يتطلب الدعم تسليم البطاقة لستة أشهر."
+                }
+              }
+            },
+            {
+              "id": "oesd-b2-m03-lesen-extra-2",
+              "prompt": "Ist die Teilnahme verpflichtend?",
+              "options": [
+                "Nur im Herbst",
+                "Nein, sie ist freiwillig",
+                "Ja, für alle"
+              ],
+              "answer": 1,
+              "why": "Der Text nennt die Teilnahme ausdrücklich freiwillig.",
+              "evidence": "Der Text nennt die Teilnahme ausdrücklich freiwillig.",
+              "translations": {
+                "fr": {
+                  "prompt": "La participation est-elle obligatoire ?",
+                  "options": [
+                    "Seulement en automne",
+                    "Non, elle est volontaire",
+                    "Oui, pour tous"
+                  ],
+                  "why": "Le texte précise que la participation est volontaire."
+                },
+                "en": {
+                  "prompt": "Is participation compulsory?",
+                  "options": [
+                    "Only in autumn",
+                    "No, it is voluntary",
+                    "Yes, for everyone"
+                  ],
+                  "why": "The text explicitly calls participation voluntary."
+                },
+                "ar": {
+                  "prompt": "هل المشاركة إلزامية؟",
+                  "options": [
+                    "في الخريف فقط",
+                    "لا، هي طوعية",
+                    "نعم للجميع"
+                  ],
+                  "why": "ينص النص على أن المشاركة طوعية."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "Une entreprise de Salzbourg teste depuis avril les trajets sans voiture. Les salariés reçoivent une aide pour leur abonnement mensuel s’ils rendent leur carte de stationnement pour six mois. Ceux qui habitent hors du réseau peuvent covoiturer. La participation est volontaire. Une enquête anonyme aura lieu à l’automne."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "A Salzburg company has trialled car-free commutes since April. Employees receive a monthly ticket subsidy if they give up their parking pass for six months. Those outside the transit network can join a car pool. Participation is voluntary. An anonymous survey will assess experiences in autumn."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تجرب شركة في سالزبورغ منذ أبريل التنقل دون سيارة. يحصل الموظفون على دعم للاشتراك الشهري إذا سلموا بطاقة الموقف لستة أشهر. يمكن لمن يسكن خارج شبكة النقل المشاركة في سيارة مشتركة. المشاركة طوعية. تقيم التجربة باستطلاع مجهول في الخريف."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Ein Betrieb in Salzburg erprobt seit April einen autofreien Arbeitsweg. Beschäftigte erhalten für das Monatsticket einen Zuschuss, wenn sie ihr Parkticket für sechs Monate abgeben. Wer außerhalb des Verkehrsnetzes wohnt, kann an einer Fahrgemeinschaft teilnehmen. Die Teilnahme ist freiwillig. Im Herbst werden die Erfahrungen in einer anonymen Befragung ausgewertet."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M03",
+      "skill": "hoeren",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Aufgabe 2 · Gespräch",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m03-hoeren-1-1",
+              "prompt": "Wer schickt den Link?",
+              "options": [
+                "Mira",
+                "Jonas",
+                "Die Kundin"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Qui envoie le lien ?",
+                  "options": [
+                    "Mira",
+                    "Jonas",
+                    "La cliente"
+                  ],
+                  "why": "Jonas dit qu’il enverra le lien aujourd’hui."
+                },
+                "en": {
+                  "prompt": "Who sends the link?",
+                  "options": [
+                    "Mira",
+                    "Jonas",
+                    "The client"
+                  ],
+                  "why": "Jonas says he will send the link today."
+                },
+                "ar": {
+                  "prompt": "من يرسل الرابط؟",
+                  "options": [
+                    "ميرا",
+                    "يوناس",
+                    "العميلة"
+                  ],
+                  "why": "يقول يوناس إنه سيرسل الرابط اليوم."
+                }
+              },
+              "answer": 1,
+              "why": "Jonas sagt, dass er den Link heute schickt.",
+              "evidence": "Jonas sagt, dass er den Link heute schickt."
+            },
+            {
+              "id": "oesd-b2-m03-hoeren-1-2",
+              "prompt": "Wann spricht Mira mit der Kundin?",
+              "options": [
+                "Um neun",
+                "Um zehn",
+                "Um elf"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand Mira parle-t-elle à la cliente ?",
+                  "options": [
+                    "À 9 h",
+                    "À 10 h",
+                    "À 11 h"
+                  ],
+                  "why": "Mira assure la visioconférence à 11 h."
+                },
+                "en": {
+                  "prompt": "When does Mira speak to the client?",
+                  "options": [
+                    "At nine",
+                    "At ten",
+                    "At eleven"
+                  ],
+                  "why": "Mira handles the video call at eleven."
+                },
+                "ar": {
+                  "prompt": "متى تتحدث ميرا مع العميلة؟",
+                  "options": [
+                    "التاسعة",
+                    "العاشرة",
+                    "الحادية عشرة"
+                  ],
+                  "why": "تتولى ميرا مكالمة الفيديو في الحادية عشرة."
+                }
+              },
+              "answer": 2,
+              "why": "Mira übernimmt das Videogespräch um elf.",
+              "evidence": "Mira übernimmt das Videogespräch um elf."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Mira: Können wir die Besprechung am Freitag digital machen? Ich bin vormittags in Graz.\nJonas: Um zehn Uhr geht es bei mir, aber die Kundin kommt erst um elf.\nMira: Dann besprechen wir intern um zehn die Zahlen. Das Gespräch mit der Kundin übernehme ich um elf per Video.\nJonas: Gut, ich schicke ihr heute noch den Link.",
+          "audio_translations": {
+            "fr": "Mira : pouvons-nous faire la réunion de vendredi en ligne ? Je suis à Graz le matin.\nJonas : 10 h me convient, mais la cliente arrive à 11 h.\nMira : discutons des chiffres à 10 h en interne. Je parlerai à la cliente en vidéo à 11 h.\nJonas : je lui envoie le lien aujourd’hui.",
+            "en": "Mira: Can we hold Friday’s meeting online? I will be in Graz in the morning.\nJonas: Ten works for me, but the client comes at eleven.\nMira: Then we can review the figures internally at ten. I will meet the client by video at eleven.\nJonas: I will send her the link today.",
+            "ar": "ميرا: هل نعقد اجتماع الجمعة عبر الإنترنت؟ سأكون في غراتس صباحا.\nيوناس: العاشرة تناسبني لكن العميلة تأتي في الحادية عشرة.\nميرا: نناقش الأرقام داخليا في العاشرة وأتحدث مع العميلة بالفيديو في الحادية عشرة.\nيوناس: سأرسل لها الرابط اليوم."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M03",
+      "skill": "schreiben",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 2 · Stellungnahme",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m03-schreiben-1-1",
+              "prompt": "Schreiben Sie eine Stellungnahme zum Zuschuss für öffentliche Verkehrsmittel. Nennen Sie Vorteile und mögliche Nachteile für Beschäftigte und schlagen Sie eine faire Regelung vor.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un avis sur les aides aux transports publics. Présentez avantages et inconvénients pour les salariés et proposez une règle équitable.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a position piece on public transport subsidies. Explain benefits and possible drawbacks for employees and propose a fair rule.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب رأيا حول دعم النقل العام. اذكر المزايا والعيوب المحتملة للموظفين واقترح قاعدة عادلة.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M03",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Aufgabe 3 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m03-sprechen-1-1",
+              "prompt": "Planen Sie zu zweit einen autofreien Aktionstag im Betrieb. Einigen Sie sich auf Termin, Information, Kosten und Angebote für Menschen ohne gute Verbindung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez à deux une journée sans voiture au travail. Décidez du moment, de la communication, des coûts et des solutions pour les personnes mal desservies.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Plan a car-free day at work with a partner. Agree on timing, communication, costs and options for people with poor transport links.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "خططا معا ليوم دون سيارات في العمل. اتفقا على الموعد والإعلام والتكاليف وحلول لمن لا تتوفر لهم مواصلات جيدة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "telc": {
+    "lesen": {
+      "title": "lesen · B2 · M03",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 2 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m03-lesen-1-1",
+              "prompt": "Welche Bedingung gilt für den Zuschuss?",
+              "options": [
+                "Parkticket für sechs Monate abgeben",
+                "Umzug ins Stadtzentrum",
+                "Teilnahme an einer Befragung vorab"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quelle condition s’applique à l’aide ?",
+                  "options": [
+                    "Rendre la carte de stationnement pour six mois",
+                    "Déménager au centre-ville",
+                    "Participer à une enquête préalable"
+                  ],
+                  "why": "Il faut rendre la carte pour six mois."
+                },
+                "en": {
+                  "prompt": "What condition applies to the subsidy?",
+                  "options": [
+                    "Give up the parking pass for six months",
+                    "Move downtown",
+                    "Complete a prior survey"
+                  ],
+                  "why": "The subsidy requires giving up the pass for six months."
+                },
+                "ar": {
+                  "prompt": "ما شرط الدعم؟",
+                  "options": [
+                    "تسليم بطاقة الموقف لستة أشهر",
+                    "الانتقال إلى وسط المدينة",
+                    "المشاركة في استطلاع مسبق"
+                  ],
+                  "why": "يتطلب الدعم تسليم البطاقة لستة أشهر."
+                }
+              },
+              "answer": 0,
+              "why": "Der Zuschuss setzt die Abgabe des Parktickets für sechs Monate voraus.",
+              "evidence": "Der Zuschuss setzt die Abgabe des Parktickets für sechs Monate voraus."
+            },
+            {
+              "id": "telc-b2-m03-lesen-1-2",
+              "prompt": "Welche Alternative gibt es außerhalb des Netzes?",
+              "options": [
+                "Ein Taxi auf Kosten der Firma",
+                "Eine Fahrgemeinschaft",
+                "Ein kostenloser Parkplatz für alle"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quelle alternative existe hors réseau ?",
+                  "options": [
+                    "Un taxi payé par l’entreprise",
+                    "Un covoiturage",
+                    "Un parking gratuit pour tous"
+                  ],
+                  "why": "Le covoiturage est proposé à ces salariés."
+                },
+                "en": {
+                  "prompt": "What alternative is available outside the network?",
+                  "options": [
+                    "A company-paid taxi",
+                    "A car pool",
+                    "Free parking for everyone"
+                  ],
+                  "why": "A car pool is offered to these employees."
+                },
+                "ar": {
+                  "prompt": "ما البديل خارج الشبكة؟",
+                  "options": [
+                    "سيارة أجرة تدفعها الشركة",
+                    "سيارة مشتركة",
+                    "موقف مجاني للجميع"
+                  ],
+                  "why": "يعرض على هؤلاء الموظفين خيار السيارة المشتركة."
+                }
+              },
+              "answer": 1,
+              "why": "Für diese Beschäftigten wird eine Fahrgemeinschaft angeboten.",
+              "evidence": "Für diese Beschäftigten wird eine Fahrgemeinschaft angeboten."
+            },
+            {
+              "id": "telc-b2-m03-lesen-1-3",
+              "prompt": "Wie wird die Erfahrung ausgewertet?",
+              "options": [
+                "Durch persönliche Prüfungen",
+                "Durch eine anonyme Befragung",
+                "Durch Kontrolle der Fahrkarten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Comment l’expérience sera-t-elle évaluée ?",
+                  "options": [
+                    "Par des examens individuels",
+                    "Par une enquête anonyme",
+                    "Par contrôle des billets"
+                  ],
+                  "why": "Une enquête anonyme est prévue à l’automne."
+                },
+                "en": {
+                  "prompt": "How will the experience be assessed?",
+                  "options": [
+                    "Through personal tests",
+                    "Through an anonymous survey",
+                    "By checking tickets"
+                  ],
+                  "why": "An anonymous survey is planned for autumn."
+                },
+                "ar": {
+                  "prompt": "كيف تقيم التجربة؟",
+                  "options": [
+                    "باختبارات فردية",
+                    "باستطلاع مجهول",
+                    "بفحص التذاكر"
+                  ],
+                  "why": "من المقرر إجراء استطلاع مجهول في الخريف."
+                }
+              },
+              "answer": 1,
+              "why": "Im Herbst ist eine anonyme Befragung vorgesehen.",
+              "evidence": "Im Herbst ist eine anonyme Befragung vorgesehen."
+            },
+            {
+              "id": "telc-b2-m03-lesen-extra-1",
+              "prompt": "Wie lange muss das Parkticket abgegeben werden?",
+              "options": [
+                "Ein Jahr",
+                "Sechs Monate",
+                "Drei Monate"
+              ],
+              "answer": 1,
+              "why": "Der Zuschuss gilt bei Abgabe für sechs Monate.",
+              "evidence": "Der Zuschuss gilt bei Abgabe für sechs Monate.",
+              "translations": {
+                "fr": {
+                  "prompt": "Pour combien de temps faut-il rendre la carte ?",
+                  "options": [
+                    "Un an",
+                    "Six mois",
+                    "Trois mois"
+                  ],
+                  "why": "L’aide exige de rendre la carte pour six mois."
+                },
+                "en": {
+                  "prompt": "For how long must the parking pass be surrendered?",
+                  "options": [
+                    "One year",
+                    "Six months",
+                    "Three months"
+                  ],
+                  "why": "The subsidy requires surrender for six months."
+                },
+                "ar": {
+                  "prompt": "لأي مدة تسلم بطاقة الموقف؟",
+                  "options": [
+                    "سنة",
+                    "ستة أشهر",
+                    "ثلاثة أشهر"
+                  ],
+                  "why": "يتطلب الدعم تسليم البطاقة لستة أشهر."
+                }
+              }
+            },
+            {
+              "id": "telc-b2-m03-lesen-extra-2",
+              "prompt": "Ist die Teilnahme verpflichtend?",
+              "options": [
+                "Nein, sie ist freiwillig",
+                "Ja, für alle",
+                "Nur im Herbst"
+              ],
+              "answer": 0,
+              "why": "Der Text nennt die Teilnahme ausdrücklich freiwillig.",
+              "evidence": "Der Text nennt die Teilnahme ausdrücklich freiwillig.",
+              "translations": {
+                "fr": {
+                  "prompt": "La participation est-elle obligatoire ?",
+                  "options": [
+                    "Non, elle est volontaire",
+                    "Oui, pour tous",
+                    "Seulement en automne"
+                  ],
+                  "why": "Le texte précise que la participation est volontaire."
+                },
+                "en": {
+                  "prompt": "Is participation compulsory?",
+                  "options": [
+                    "No, it is voluntary",
+                    "Yes, for everyone",
+                    "Only in autumn"
+                  ],
+                  "why": "The text explicitly calls participation voluntary."
+                },
+                "ar": {
+                  "prompt": "هل المشاركة إلزامية؟",
+                  "options": [
+                    "لا، هي طوعية",
+                    "نعم للجميع",
+                    "في الخريف فقط"
+                  ],
+                  "why": "ينص النص على أن المشاركة طوعية."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "Une entreprise de Salzbourg teste depuis avril les trajets sans voiture. Les salariés reçoivent une aide pour leur abonnement mensuel s’ils rendent leur carte de stationnement pour six mois. Ceux qui habitent hors du réseau peuvent covoiturer. La participation est volontaire. Une enquête anonyme aura lieu à l’automne."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "A Salzburg company has trialled car-free commutes since April. Employees receive a monthly ticket subsidy if they give up their parking pass for six months. Those outside the transit network can join a car pool. Participation is voluntary. An anonymous survey will assess experiences in autumn."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تجرب شركة في سالزبورغ منذ أبريل التنقل دون سيارة. يحصل الموظفون على دعم للاشتراك الشهري إذا سلموا بطاقة الموقف لستة أشهر. يمكن لمن يسكن خارج شبكة النقل المشاركة في سيارة مشتركة. المشاركة طوعية. تقيم التجربة باستطلاع مجهول في الخريف."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Ein Betrieb in Salzburg erprobt seit April einen autofreien Arbeitsweg. Beschäftigte erhalten für das Monatsticket einen Zuschuss, wenn sie ihr Parkticket für sechs Monate abgeben. Wer außerhalb des Verkehrsnetzes wohnt, kann an einer Fahrgemeinschaft teilnehmen. Die Teilnahme ist freiwillig. Im Herbst werden die Erfahrungen in einer anonymen Befragung ausgewertet."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M03",
+      "skill": "hoeren",
+      "minutes": 20,
+      "parts": [
+        {
+          "title": "Teil 3 · Selektives Hören",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m03-hoeren-1-1",
+              "prompt": "Wer schickt den Link?",
+              "options": [
+                "Mira",
+                "Jonas",
+                "Die Kundin"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Qui envoie le lien ?",
+                  "options": [
+                    "Mira",
+                    "Jonas",
+                    "La cliente"
+                  ],
+                  "why": "Jonas dit qu’il enverra le lien aujourd’hui."
+                },
+                "en": {
+                  "prompt": "Who sends the link?",
+                  "options": [
+                    "Mira",
+                    "Jonas",
+                    "The client"
+                  ],
+                  "why": "Jonas says he will send the link today."
+                },
+                "ar": {
+                  "prompt": "من يرسل الرابط؟",
+                  "options": [
+                    "ميرا",
+                    "يوناس",
+                    "العميلة"
+                  ],
+                  "why": "يقول يوناس إنه سيرسل الرابط اليوم."
+                }
+              },
+              "answer": 1,
+              "why": "Jonas sagt, dass er den Link heute schickt.",
+              "evidence": "Jonas sagt, dass er den Link heute schickt."
+            },
+            {
+              "id": "telc-b2-m03-hoeren-1-2",
+              "prompt": "Wann spricht Mira mit der Kundin?",
+              "options": [
+                "Um neun",
+                "Um zehn",
+                "Um elf"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand Mira parle-t-elle à la cliente ?",
+                  "options": [
+                    "À 9 h",
+                    "À 10 h",
+                    "À 11 h"
+                  ],
+                  "why": "Mira assure la visioconférence à 11 h."
+                },
+                "en": {
+                  "prompt": "When does Mira speak to the client?",
+                  "options": [
+                    "At nine",
+                    "At ten",
+                    "At eleven"
+                  ],
+                  "why": "Mira handles the video call at eleven."
+                },
+                "ar": {
+                  "prompt": "متى تتحدث ميرا مع العميلة؟",
+                  "options": [
+                    "التاسعة",
+                    "العاشرة",
+                    "الحادية عشرة"
+                  ],
+                  "why": "تتولى ميرا مكالمة الفيديو في الحادية عشرة."
+                }
+              },
+              "answer": 2,
+              "why": "Mira übernimmt das Videogespräch um elf.",
+              "evidence": "Mira übernimmt das Videogespräch um elf."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Mira: Können wir die Besprechung am Freitag digital machen? Ich bin vormittags in Graz.\nJonas: Um zehn Uhr geht es bei mir, aber die Kundin kommt erst um elf.\nMira: Dann besprechen wir intern um zehn die Zahlen. Das Gespräch mit der Kundin übernehme ich um elf per Video.\nJonas: Gut, ich schicke ihr heute noch den Link.",
+          "audio_translations": {
+            "fr": "Mira : pouvons-nous faire la réunion de vendredi en ligne ? Je suis à Graz le matin.\nJonas : 10 h me convient, mais la cliente arrive à 11 h.\nMira : discutons des chiffres à 10 h en interne. Je parlerai à la cliente en vidéo à 11 h.\nJonas : je lui envoie le lien aujourd’hui.",
+            "en": "Mira: Can we hold Friday’s meeting online? I will be in Graz in the morning.\nJonas: Ten works for me, but the client comes at eleven.\nMira: Then we can review the figures internally at ten. I will meet the client by video at eleven.\nJonas: I will send her the link today.",
+            "ar": "ميرا: هل نعقد اجتماع الجمعة عبر الإنترنت؟ سأكون في غراتس صباحا.\nيوناس: العاشرة تناسبني لكن العميلة تأتي في الحادية عشرة.\nميرا: نناقش الأرقام داخليا في العاشرة وأتحدث مع العميلة بالفيديو في الحادية عشرة.\nيوناس: سأرسل لها الرابط اليوم."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M03",
+      "skill": "schreiben",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Schriftlicher Ausdruck · E-Mail",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m03-schreiben-1-1",
+              "prompt": "Schreiben Sie eine halbformelle E-Mail an die Projektleitung. Erklären Sie Ihr Anliegen, nennen Sie einen konkreten Vorschlag und bitten Sie um Rückmeldung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Écrivez un courriel semi-formel à la direction du projet. Expliquez votre demande, faites une proposition concrète et demandez une réponse.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a semi-formal email to the project lead. Explain your request, make a concrete suggestion and ask for a reply.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب رسالة شبه رسمية لمسؤول المشروع. اشرح طلبك وقدم اقتراحا محددا واطلب الرد.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M03",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 3 · Gemeinsam planen",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m03-sprechen-1-1",
+              "prompt": "Planen Sie zu zweit einen autofreien Aktionstag im Betrieb. Einigen Sie sich auf Termin, Information, Kosten und Angebote für Menschen ohne gute Verbindung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez à deux une journée sans voiture au travail. Décidez du moment, de la communication, des coûts et des solutions pour les personnes mal desservies.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Plan a car-free day at work with a partner. Agree on timing, communication, costs and options for people with poor transport links.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "خططا معا ليوم دون سيارات في العمل. اتفقا على الموعد والإعلام والتكاليف وحلول لمن لا تتوفر لهم مواصلات جيدة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    },
+    "sprachbausteine": {
+      "title": "sprachbausteine · B2 · M03",
+      "skill": "sprachbausteine",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 1 · Grammatik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Wenn die Verbindung ausfiele, ___ wir einen anderen Termin vereinbaren.",
+              "options": [
+                "würden",
+                "werden",
+                "sind"
+              ],
+              "answer": 0,
+              "why": "Würden bildet hier mit vereinbaren den Konjunktiv II.",
+              "evidence": "Würden bildet hier mit vereinbaren den Konjunktiv II.",
+              "translations": {
+                "fr": {
+                  "prompt": "Si la connexion était interrompue, nous ___ fixer un autre rendez-vous.",
+                  "options": [
+                    "würden",
+                    "werden",
+                    "sind"
+                  ],
+                  "why": "Würden forme ici le conditionnel avec vereinbaren."
+                },
+                "en": {
+                  "prompt": "If the connection failed, we ___ arrange another appointment.",
+                  "options": [
+                    "würden",
+                    "werden",
+                    "sind"
+                  ],
+                  "why": "Würden forms the hypothetical with vereinbaren."
+                },
+                "ar": {
+                  "prompt": "إذا انقطع الاتصال، ___ أن نحدد موعدا آخر.",
+                  "options": [
+                    "würden",
+                    "werden",
+                    "sind"
+                  ],
+                  "why": "يشكل würden هنا صيغة الافتراض مع vereinbaren."
+                }
+              },
+              "id": "telc-b2-m03-sprachbausteine-1-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "Une entreprise de Salzbourg teste depuis avril les trajets sans voiture. Les salariés reçoivent une aide pour leur abonnement mensuel s’ils rendent leur carte de stationnement pour six mois. Ceux qui habitent hors du réseau peuvent covoiturer. La participation est volontaire. Une enquête anonyme aura lieu à l’automne."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "A Salzburg company has trialled car-free commutes since April. Employees receive a monthly ticket subsidy if they give up their parking pass for six months. Those outside the transit network can join a car pool. Participation is voluntary. An anonymous survey will assess experiences in autumn."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تجرب شركة في سالزبورغ منذ أبريل التنقل دون سيارة. يحصل الموظفون على دعم للاشتراك الشهري إذا سلموا بطاقة الموقف لستة أشهر. يمكن لمن يسكن خارج شبكة النقل المشاركة في سيارة مشتركة. المشاركة طوعية. تقيم التجربة باستطلاع مجهول في الخريف."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Projektmitteilung",
+              "body": "Ein Betrieb in Salzburg erprobt seit April einen autofreien Arbeitsweg. Beschäftigte erhalten für das Monatsticket einen Zuschuss, wenn sie ihr Parkticket für sechs Monate abgeben. Wer außerhalb des Verkehrsnetzes wohnt, kann an einer Fahrgemeinschaft teilnehmen. Die Teilnahme ist freiwillig. Im Herbst werden die Erfahrungen in einer anonymen Befragung ausgewertet."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Lexik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Die Firma zahlt einen ___ zur Monatskarte.",
+              "options": [
+                "Zuschuss",
+                "Abschied",
+                "Vorsprung"
+              ],
+              "answer": 0,
+              "why": "Ein Zuschuss ist eine finanzielle Unterstützung.",
+              "evidence": "Ein Zuschuss ist eine finanzielle Unterstützung.",
+              "translations": {
+                "fr": {
+                  "prompt": "L’entreprise verse une ___ pour la carte mensuelle.",
+                  "options": [
+                    "Zuschuss",
+                    "Abschied",
+                    "Vorsprung"
+                  ],
+                  "why": "Un Zuschuss est une aide financière."
+                },
+                "en": {
+                  "prompt": "The company pays a ___ towards the monthly pass.",
+                  "options": [
+                    "Zuschuss",
+                    "Abschied",
+                    "Vorsprung"
+                  ],
+                  "why": "A Zuschuss is a financial contribution."
+                },
+                "ar": {
+                  "prompt": "تدفع الشركة ___ للبطاقة الشهرية.",
+                  "options": [
+                    "Zuschuss",
+                    "Abschied",
+                    "Vorsprung"
+                  ],
+                  "why": "تعني Zuschuss دعما ماليا."
+                }
+              },
+              "id": "telc-b2-m03-sprachbausteine-2-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة."
+            }
+          }
+        }
+      ]
+    }
+  }
+}

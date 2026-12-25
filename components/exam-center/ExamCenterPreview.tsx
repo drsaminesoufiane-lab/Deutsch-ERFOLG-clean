@@ -33,7 +33,7 @@ const words={
  feedback:['Explication','Erklärung','Explanation','التفسير'], words:['mots','Wörter','words','كلمة'],
  answer:['Votre réponse en allemand','Ihre Antwort auf Deutsch','Your answer in German','إجابتك بالألمانية'],
  oral:['Préparation orale','Mündliche Vorbereitung','Speaking preparation','التحضير الشفهي'],
- demo:['Démonstration B2 partielle · M01, sans audio','Teilweise B2-Vorschau · M01, ohne Audio','Partial B2 preview · M01, no audio','معاينة B2 جزئية · M01 دون صوت'],
+ demo:['Démonstration B2 partielle · sans audio','Teilweise B2-Vorschau · ohne Audio','Partial B2 preview · no audio','معاينة B2 جزئية · دون صوت'],
  noAudio:['Audio non disponible dans cet aperçu. Le chronomètre reste arrêté.','Audio nicht verfügbar. Die Zeit bleibt angehalten.','Audio unavailable. The timer is paused.','الصوت غير متاح. المؤقت متوقف.'],
  reset:['Nouvelle session','Neue Sitzung','New session','جلسة جديدة'],
 } satisfies Record<string,string[]>
@@ -177,7 +177,7 @@ export default function ExamCenterPreview(){
     {loadError&&<p role="alert">Aperçu indisponible.</p>}
     {!session?<><div className={s.hero}><div className={s.kicker}><ShieldCheck size={15}/> DE EXAM CENTER · LOCAL</div><h1>{t('title')}</h1><p>{t('subtitle')}</p></div>
      <section className={s.config}><label>Certification<select value={provider} onChange={e=>changeProvider(e.target.value as Provider)}>{providers.map(p=><option value={p} key={p}>{providerNames[p]}</option>)}</select></label>
-      <label>Modelltest<select value={model} onChange={e=>setModel(Number(e.target.value))}>{Array.from({length:level==='b2'?1:10},(_,i)=><option key={i} value={i+1}>M{String(i+1).padStart(2,'0')}</option>)}</select></label>
+      <label>Modelltest<select value={model} onChange={e=>setModel(Number(e.target.value))}>{Array.from({length:10},(_,i)=><option key={i} value={i+1}>M{String(i+1).padStart(2,'0')}</option>)}</select></label>
       <label>Level<select value={level} onChange={e=>{setLevel(e.target.value as Level);setModel(1)}}><option value="b1">B1</option><option value="b2">B2</option></select></label>
       <label>Mode<select value={mode} onChange={e=>setMode(e.target.value as Mode)}><option value="practice">{t('practice')}</option><option value="exam">{t('exam')}</option></select></label>
      </section>

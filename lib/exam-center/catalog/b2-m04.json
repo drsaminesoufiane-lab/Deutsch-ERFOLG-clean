@@ -1,0 +1,1899 @@
+{
+  "goethe": {
+    "lesen": {
+      "title": "lesen · B2 · M04",
+      "skill": "lesen",
+      "minutes": 65,
+      "parts": [
+        {
+          "title": "Teil 3 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m04-lesen-1-1",
+              "prompt": "Welche Anträge sind zunächst online möglich?",
+              "options": [
+                "Alle Neubauten",
+                "Nur Abrisse",
+                "Kleinere Umbauten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quelles demandes sont possibles en ligne au départ ?",
+                  "options": [
+                    "Toutes les constructions",
+                    "Seulement les démolitions",
+                    "Petits travaux"
+                  ],
+                  "why": "Seuls les petits travaux sont ouverts."
+                },
+                "en": {
+                  "prompt": "Which applications are initially online?",
+                  "options": [
+                    "All new buildings",
+                    "Demolitions only",
+                    "Minor alterations"
+                  ],
+                  "why": "Only minor alterations are initially enabled."
+                },
+                "ar": {
+                  "prompt": "ما الطلبات المتاحة إلكترونيا أولا؟",
+                  "options": [
+                    "كل المباني الجديدة",
+                    "الهدم فقط",
+                    "تعديلات صغيرة"
+                  ],
+                  "why": "تتاح أولا التعديلات الصغيرة فقط."
+                }
+              },
+              "answer": 2,
+              "why": "Zunächst sind nur kleinere Umbauten freigegeben.",
+              "evidence": "Zunächst sind nur kleinere Umbauten freigegeben."
+            },
+            {
+              "id": "goethe-b2-m04-lesen-1-2",
+              "prompt": "Was bleibt unverändert?",
+              "options": [
+                "Der Zugang zum Portal",
+                "Die Bearbeitungsfrist",
+                "Der Starttermin"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que reste-t-il inchangé ?",
+                  "options": [
+                    "L’accès au portail",
+                    "Le délai de traitement",
+                    "La date de lancement"
+                  ],
+                  "why": "Le texte précise que le délai ne change pas."
+                },
+                "en": {
+                  "prompt": "What remains unchanged?",
+                  "options": [
+                    "Portal access",
+                    "Processing time",
+                    "Launch date"
+                  ],
+                  "why": "The text explicitly says the time is unchanged."
+                },
+                "ar": {
+                  "prompt": "ما الذي لا يتغير؟",
+                  "options": [
+                    "الوصول للبوابة",
+                    "مدة المعالجة",
+                    "موعد الإطلاق"
+                  ],
+                  "why": "ينص النص على ثبات مدة المعالجة."
+                }
+              },
+              "answer": 1,
+              "why": "Der Text sagt ausdrücklich, dass sich die Frist nicht ändert.",
+              "evidence": "Der Text sagt ausdrücklich, dass sich die Frist nicht ändert."
+            },
+            {
+              "id": "goethe-b2-m04-lesen-1-3",
+              "prompt": "Wie können Menschen ohne Internet einen Antrag stellen?",
+              "options": [
+                "An einem Terminal im Bürgerbüro",
+                "Nur über einen Anwalt",
+                "Gar nicht mehr"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Comment déposer sans Internet ?",
+                  "options": [
+                    "Sur un terminal municipal",
+                    "Uniquement par un avocat",
+                    "Ce n’est plus possible"
+                  ],
+                  "why": "Le bureau municipal fournit un terminal."
+                },
+                "en": {
+                  "prompt": "How can people without internet apply?",
+                  "options": [
+                    "At a municipal terminal",
+                    "Only through a lawyer",
+                    "They cannot"
+                  ],
+                  "why": "The municipal office provides a terminal."
+                },
+                "ar": {
+                  "prompt": "كيف يقدم من لا يملك الإنترنت طلبا؟",
+                  "options": [
+                    "عبر جهاز في مكتب البلدية",
+                    "عبر محام فقط",
+                    "لا يمكنهم"
+                  ],
+                  "why": "يوفر المكتب جهازا."
+                }
+              },
+              "answer": 0,
+              "why": "Das Bürgerbüro stellt ein Terminal bereit.",
+              "evidence": "Das Bürgerbüro stellt ein Terminal bereit."
+            },
+            {
+              "id": "goethe-b2-m04-lesen-extra-1",
+              "prompt": "Wann will die Gemeinde Rückmeldungen auswerten?",
+              "options": [
+                "Nach einer Woche",
+                "Vor dem Start",
+                "Nach sechs Monaten"
+              ],
+              "answer": 2,
+              "why": "Die Auswertung ist nach sechs Monaten geplant.",
+              "evidence": "Die Auswertung ist nach sechs Monaten geplant.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quand la commune analysera-t-elle les retours ?",
+                  "options": [
+                    "Après une semaine",
+                    "Avant le lancement",
+                    "Après six mois"
+                  ],
+                  "why": "L’analyse est prévue après six mois."
+                },
+                "en": {
+                  "prompt": "When will the town review feedback?",
+                  "options": [
+                    "After one week",
+                    "Before launch",
+                    "After six months"
+                  ],
+                  "why": "The review is planned after six months."
+                },
+                "ar": {
+                  "prompt": "متى تراجع البلدية الآراء؟",
+                  "options": [
+                    "بعد أسبوع",
+                    "قبل الإطلاق",
+                    "بعد ستة أشهر"
+                  ],
+                  "why": "تخطط المراجعة بعد ستة أشهر."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m04-lesen-extra-2",
+              "prompt": "Wo bleibt Beratung möglich?",
+              "options": [
+                "Nur im Bürgerbus",
+                "Im Rathaus",
+                "Nur per Video"
+              ],
+              "answer": 1,
+              "why": "Die persönliche Beratung im Rathaus bleibt.",
+              "evidence": "Die persönliche Beratung im Rathaus bleibt.",
+              "translations": {
+                "fr": {
+                  "prompt": "Où le conseil reste-t-il possible ?",
+                  "options": [
+                    "Nur im Bürgerbus",
+                    "À la mairie",
+                    "Seulement en vidéo"
+                  ],
+                  "why": "Le conseil en personne est maintenu à la mairie."
+                },
+                "en": {
+                  "prompt": "Where is advice still available?",
+                  "options": [
+                    "Only on the municipal bus",
+                    "At town hall",
+                    "Only by video"
+                  ],
+                  "why": "In-person advice remains at town hall."
+                },
+                "ar": {
+                  "prompt": "أين تبقى الاستشارة متاحة؟",
+                  "options": [
+                    "في حافلة البلدية فقط",
+                    "في البلدية",
+                    "بالفيديو فقط"
+                  ],
+                  "why": "تبقى الاستشارة الحضورية في البلدية."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "La commune de Falkenried lance en mars un portail pour les demandes de travaux. Le conseil au guichet est maintenu. Seuls les petits travaux peuvent être déposés en ligne au départ. Le délai de traitement ne change pas. Un terminal est disponible au bureau municipal pour les personnes sans Internet. Les retours seront analysés après six mois."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "In March Falkenried launches an online portal for building applications. In-person advice remains available. Initially only applications for minor alterations can be submitted online. Processing times do not change. People without internet can use a terminal at the municipal office. Feedback will be reviewed after six months."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تطلق بلدية فالكنريد في مارس بوابة لطلبات البناء. تبقى الاستشارة الحضورية متاحة. في البداية تقبل إلكترونيا طلبات التعديلات الصغيرة فقط. لا تتغير مدة المعالجة. يمكن لمن لا يملك الإنترنت استخدام جهاز في مكتب البلدية. تراجع الملاحظات بعد ستة أشهر."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Die Gemeinde Falkenried führt im März ein Online-Portal für Bauanträge ein. Die persönliche Beratung im Rathaus bleibt erhalten. Zunächst können nur Anträge für kleinere Umbauten digital eingereicht werden. Die Bearbeitungsfrist ändert sich dadurch nicht. Wer keinen Internetzugang hat, kann an einem Terminal im Bürgerbüro einen Antrag stellen. Nach sechs Monaten will die Gemeinde die Rückmeldungen auswerten."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M04",
+      "skill": "hoeren",
+      "minutes": 40,
+      "parts": [
+        {
+          "title": "Teil 1 · Kurztext",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m04-hoeren-1-1",
+              "prompt": "Das Rathaus bietet weiterhin persönliche Beratung an.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le conseil au guichet continue.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le conseil reste possible."
+                },
+                "en": {
+                  "prompt": "In-person advice remains available.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Personal advice remains possible."
+                },
+                "ar": {
+                  "prompt": "تستمر الاستشارة الحضورية.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تبقى الاستشارة متاحة."
+                }
+              },
+              "answer": 0,
+              "why": "Persönliche Beratung bleibt möglich.",
+              "evidence": "Persönliche Beratung bleibt möglich."
+            },
+            {
+              "id": "goethe-b2-m04-hoeren-1-2",
+              "prompt": "Online erhält man sofort den endgültigen Bescheid.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La décision finale arrive immédiatement en ligne.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Seul l’accusé de réception est immédiat."
+                },
+                "en": {
+                  "prompt": "The final decision arrives immediately online.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "Only the receipt is immediate."
+                },
+                "ar": {
+                  "prompt": "يصل القرار النهائي فورا عبر الإنترنت.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "يصل تأكيد الاستلام فقط فورا."
+                }
+              },
+              "answer": 0,
+              "why": "Sofort kommt nur die Eingangsbestätigung.",
+              "evidence": "Sofort kommt nur die Eingangsbestätigung."
+            },
+            {
+              "id": "goethe-b2-m04-hoeren-1-3",
+              "prompt": "Die Bearbeitung dauert etwa vier Wochen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le traitement dure environ quatre semaines.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Il indique environ quatre semaines."
+                },
+                "en": {
+                  "prompt": "Processing takes about four weeks.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The employee says about four weeks."
+                },
+                "ar": {
+                  "prompt": "تستغرق المعالجة نحو أربعة أسابيع.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "يذكر الموظف نحو أربعة أسابيع."
+                }
+              },
+              "answer": 0,
+              "why": "Der Mitarbeiter nennt etwa vier Wochen.",
+              "evidence": "Der Mitarbeiter nennt etwa vier Wochen."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Moderatorin: Was ändert sich durch das neue Portal?\nMitarbeiter: Ab Montag können Sie kleinere Bauanträge online stellen. Wir beraten Sie weiterhin persönlich. Wer seinen Antrag digital abschickt, erhält sofort eine Eingangsbestätigung, aber keinen früheren Bescheid. Die Bearbeitung dauert wie bisher etwa vier Wochen.",
+          "audio_translations": {
+            "fr": "Animatrice : que change le portail ?\nEmployé : dès lundi les petites demandes se déposent en ligne. Le conseil reste disponible. Un accusé de réception est immédiat, mais la décision n’est pas plus rapide. Le traitement prend toujours environ quatre semaines.",
+            "en": "Host: What changes with the portal?\nEmployee: From Monday minor applications can be submitted online. Personal advice remains. Online applicants receive an immediate receipt, not an earlier decision. Processing still takes about four weeks.",
+            "ar": "المذيعة: ما الذي تغير؟\nالموظف: من الاثنين تقدم الطلبات الصغيرة إلكترونيا. تبقى الاستشارة حضورية أيضا. يحصل مقدم الطلب على تأكيد فوري لا قرار أسرع. تستغرق المعالجة نحو أربعة أسابيع كالعادة."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M04",
+      "skill": "schreiben",
+      "minutes": 75,
+      "parts": [
+        {
+          "title": "Teil 1 · Forumsbeitrag",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m04-schreiben-1-1",
+              "prompt": "Schreiben Sie einen Forumsbeitrag zur Frage, ob Behördenleistungen vollständig digital werden sollten. Begründen Sie Ihre Meinung, nennen Sie ein Beispiel und schlagen Sie eine Lösung für Menschen ohne Internet vor.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un message de forum sur la dématérialisation complète des services publics. Justifiez votre avis, donnez un exemple et proposez une solution pour les personnes sans Internet.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a forum post on whether public services should become fully digital. Justify your view, give an example and suggest a solution for people without internet.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب مشاركة في منتدى حول رقمنة الخدمات العامة بالكامل. علل رأيك وقدم مثالا وحلا لمن لا يملك الإنترنت.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Nachricht",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m04-schreiben-2-1",
+              "prompt": "Sie haben einen Bauantrag online gestellt. Schreiben Sie an das Bürgerbüro: Bitten Sie um Bestätigung, nennen Sie die Vorgangsnummer und fragen Sie nach dem weiteren Ablauf.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous avez déposé une demande en ligne. Écrivez au bureau municipal : demandez confirmation, indiquez le numéro et renseignez-vous sur la suite.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You filed an online building application. Email the municipal office: request confirmation, give the reference and ask about next steps.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "قدمت طلب بناء إلكترونيا. اكتب للمكتب البلدي طالبا تأكيدا واذكر رقم المعاملة واسأل عن الخطوات التالية.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M04",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 1 · Vortrag",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m04-sprechen-1-1",
+              "prompt": "Halten Sie einen kurzen Vortrag über digitale Behördendienste. Vergleichen Sie Online-Anträge mit persönlicher Beratung und bewerten Sie beide Möglichkeiten.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Présentez les services publics numériques. Comparez les demandes en ligne et le conseil en personne et évaluez les deux.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Give a short talk on digital public services. Compare online applications with personal advice and evaluate both.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "قدم عرضا قصيرا عن الخدمات البلدية الرقمية. قارن الطلبات الإلكترونية بالاستشارة الحضورية وقيّم الخيارين.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m04-sprechen-2-1",
+              "prompt": "Diskutieren Sie, ob persönliche Beratung bei Behörden weiterhin angeboten werden muss. Reagieren Sie auf den Einwand, sie sei zu teuer.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez du maintien du conseil en personne dans les administrations. Répondez à l’objection du coût.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss whether public offices should retain in-person advice. Respond to the objection that it costs too much.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش ضرورة استمرار الاستشارة الحضورية في الإدارات ورد على اعتراض ارتفاع التكلفة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oesd": {
+    "lesen": {
+      "title": "lesen · B2 · M04",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Textverständnis",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m04-lesen-1-1",
+              "prompt": "Welche Anträge sind zunächst online möglich?",
+              "options": [
+                "Nur Abrisse",
+                "Kleinere Umbauten",
+                "Alle Neubauten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quelles demandes sont possibles en ligne au départ ?",
+                  "options": [
+                    "Seulement les démolitions",
+                    "Petits travaux",
+                    "Toutes les constructions"
+                  ],
+                  "why": "Seuls les petits travaux sont ouverts."
+                },
+                "en": {
+                  "prompt": "Which applications are initially online?",
+                  "options": [
+                    "Demolitions only",
+                    "Minor alterations",
+                    "All new buildings"
+                  ],
+                  "why": "Only minor alterations are initially enabled."
+                },
+                "ar": {
+                  "prompt": "ما الطلبات المتاحة إلكترونيا أولا؟",
+                  "options": [
+                    "الهدم فقط",
+                    "تعديلات صغيرة",
+                    "كل المباني الجديدة"
+                  ],
+                  "why": "تتاح أولا التعديلات الصغيرة فقط."
+                }
+              },
+              "answer": 1,
+              "why": "Zunächst sind nur kleinere Umbauten freigegeben.",
+              "evidence": "Zunächst sind nur kleinere Umbauten freigegeben."
+            },
+            {
+              "id": "oesd-b2-m04-lesen-1-2",
+              "prompt": "Was bleibt unverändert?",
+              "options": [
+                "Die Bearbeitungsfrist",
+                "Der Starttermin",
+                "Der Zugang zum Portal"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que reste-t-il inchangé ?",
+                  "options": [
+                    "Le délai de traitement",
+                    "La date de lancement",
+                    "L’accès au portail"
+                  ],
+                  "why": "Le texte précise que le délai ne change pas."
+                },
+                "en": {
+                  "prompt": "What remains unchanged?",
+                  "options": [
+                    "Processing time",
+                    "Launch date",
+                    "Portal access"
+                  ],
+                  "why": "The text explicitly says the time is unchanged."
+                },
+                "ar": {
+                  "prompt": "ما الذي لا يتغير؟",
+                  "options": [
+                    "مدة المعالجة",
+                    "موعد الإطلاق",
+                    "الوصول للبوابة"
+                  ],
+                  "why": "ينص النص على ثبات مدة المعالجة."
+                }
+              },
+              "answer": 0,
+              "why": "Der Text sagt ausdrücklich, dass sich die Frist nicht ändert.",
+              "evidence": "Der Text sagt ausdrücklich, dass sich die Frist nicht ändert."
+            },
+            {
+              "id": "oesd-b2-m04-lesen-1-3",
+              "prompt": "Wie können Menschen ohne Internet einen Antrag stellen?",
+              "options": [
+                "Nur über einen Anwalt",
+                "Gar nicht mehr",
+                "An einem Terminal im Bürgerbüro"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Comment déposer sans Internet ?",
+                  "options": [
+                    "Uniquement par un avocat",
+                    "Ce n’est plus possible",
+                    "Sur un terminal municipal"
+                  ],
+                  "why": "Le bureau municipal fournit un terminal."
+                },
+                "en": {
+                  "prompt": "How can people without internet apply?",
+                  "options": [
+                    "Only through a lawyer",
+                    "They cannot",
+                    "At a municipal terminal"
+                  ],
+                  "why": "The municipal office provides a terminal."
+                },
+                "ar": {
+                  "prompt": "كيف يقدم من لا يملك الإنترنت طلبا؟",
+                  "options": [
+                    "عبر محام فقط",
+                    "لا يمكنهم",
+                    "عبر جهاز في مكتب البلدية"
+                  ],
+                  "why": "يوفر المكتب جهازا."
+                }
+              },
+              "answer": 2,
+              "why": "Das Bürgerbüro stellt ein Terminal bereit.",
+              "evidence": "Das Bürgerbüro stellt ein Terminal bereit."
+            },
+            {
+              "id": "oesd-b2-m04-lesen-extra-1",
+              "prompt": "Wann will die Gemeinde Rückmeldungen auswerten?",
+              "options": [
+                "Vor dem Start",
+                "Nach sechs Monaten",
+                "Nach einer Woche"
+              ],
+              "answer": 1,
+              "why": "Die Auswertung ist nach sechs Monaten geplant.",
+              "evidence": "Die Auswertung ist nach sechs Monaten geplant.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quand la commune analysera-t-elle les retours ?",
+                  "options": [
+                    "Avant le lancement",
+                    "Après six mois",
+                    "Après une semaine"
+                  ],
+                  "why": "L’analyse est prévue après six mois."
+                },
+                "en": {
+                  "prompt": "When will the town review feedback?",
+                  "options": [
+                    "Before launch",
+                    "After six months",
+                    "After one week"
+                  ],
+                  "why": "The review is planned after six months."
+                },
+                "ar": {
+                  "prompt": "متى تراجع البلدية الآراء؟",
+                  "options": [
+                    "قبل الإطلاق",
+                    "بعد ستة أشهر",
+                    "بعد أسبوع"
+                  ],
+                  "why": "تخطط المراجعة بعد ستة أشهر."
+                }
+              }
+            },
+            {
+              "id": "oesd-b2-m04-lesen-extra-2",
+              "prompt": "Wo bleibt Beratung möglich?",
+              "options": [
+                "Im Rathaus",
+                "Nur per Video",
+                "Nur im Bürgerbus"
+              ],
+              "answer": 0,
+              "why": "Die persönliche Beratung im Rathaus bleibt.",
+              "evidence": "Die persönliche Beratung im Rathaus bleibt.",
+              "translations": {
+                "fr": {
+                  "prompt": "Où le conseil reste-t-il possible ?",
+                  "options": [
+                    "À la mairie",
+                    "Seulement en vidéo",
+                    "Nur im Bürgerbus"
+                  ],
+                  "why": "Le conseil en personne est maintenu à la mairie."
+                },
+                "en": {
+                  "prompt": "Where is advice still available?",
+                  "options": [
+                    "At town hall",
+                    "Only by video",
+                    "Only on the municipal bus"
+                  ],
+                  "why": "In-person advice remains at town hall."
+                },
+                "ar": {
+                  "prompt": "أين تبقى الاستشارة متاحة؟",
+                  "options": [
+                    "في البلدية",
+                    "بالفيديو فقط",
+                    "في حافلة البلدية فقط"
+                  ],
+                  "why": "تبقى الاستشارة الحضورية في البلدية."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "La commune de Falkenried lance en mars un portail pour les demandes de travaux. Le conseil au guichet est maintenu. Seuls les petits travaux peuvent être déposés en ligne au départ. Le délai de traitement ne change pas. Un terminal est disponible au bureau municipal pour les personnes sans Internet. Les retours seront analysés après six mois."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "In March Falkenried launches an online portal for building applications. In-person advice remains available. Initially only applications for minor alterations can be submitted online. Processing times do not change. People without internet can use a terminal at the municipal office. Feedback will be reviewed after six months."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تطلق بلدية فالكنريد في مارس بوابة لطلبات البناء. تبقى الاستشارة الحضورية متاحة. في البداية تقبل إلكترونيا طلبات التعديلات الصغيرة فقط. لا تتغير مدة المعالجة. يمكن لمن لا يملك الإنترنت استخدام جهاز في مكتب البلدية. تراجع الملاحظات بعد ستة أشهر."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Die Gemeinde Falkenried führt im März ein Online-Portal für Bauanträge ein. Die persönliche Beratung im Rathaus bleibt erhalten. Zunächst können nur Anträge für kleinere Umbauten digital eingereicht werden. Die Bearbeitungsfrist ändert sich dadurch nicht. Wer keinen Internetzugang hat, kann an einem Terminal im Bürgerbüro einen Antrag stellen. Nach sechs Monaten will die Gemeinde die Rückmeldungen auswerten."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M04",
+      "skill": "hoeren",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Radiosendung",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m04-hoeren-1-1",
+              "prompt": "Das Rathaus bietet weiterhin persönliche Beratung an.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le conseil au guichet continue.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Le conseil reste possible."
+                },
+                "en": {
+                  "prompt": "In-person advice remains available.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "Personal advice remains possible."
+                },
+                "ar": {
+                  "prompt": "تستمر الاستشارة الحضورية.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "تبقى الاستشارة متاحة."
+                }
+              },
+              "answer": 1,
+              "why": "Persönliche Beratung bleibt möglich.",
+              "evidence": "Persönliche Beratung bleibt möglich."
+            },
+            {
+              "id": "oesd-b2-m04-hoeren-1-2",
+              "prompt": "Online erhält man sofort den endgültigen Bescheid.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La décision finale arrive immédiatement en ligne.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Seul l’accusé de réception est immédiat."
+                },
+                "en": {
+                  "prompt": "The final decision arrives immediately online.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Only the receipt is immediate."
+                },
+                "ar": {
+                  "prompt": "يصل القرار النهائي فورا عبر الإنترنت.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "يصل تأكيد الاستلام فقط فورا."
+                }
+              },
+              "answer": 1,
+              "why": "Sofort kommt nur die Eingangsbestätigung.",
+              "evidence": "Sofort kommt nur die Eingangsbestätigung."
+            },
+            {
+              "id": "oesd-b2-m04-hoeren-1-3",
+              "prompt": "Die Bearbeitung dauert etwa vier Wochen.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le traitement dure environ quatre semaines.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Il indique environ quatre semaines."
+                },
+                "en": {
+                  "prompt": "Processing takes about four weeks.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "The employee says about four weeks."
+                },
+                "ar": {
+                  "prompt": "تستغرق المعالجة نحو أربعة أسابيع.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "يذكر الموظف نحو أربعة أسابيع."
+                }
+              },
+              "answer": 1,
+              "why": "Der Mitarbeiter nennt etwa vier Wochen.",
+              "evidence": "Der Mitarbeiter nennt etwa vier Wochen."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Moderatorin: Was ändert sich durch das neue Portal?\nMitarbeiter: Ab Montag können Sie kleinere Bauanträge online stellen. Wir beraten Sie weiterhin persönlich. Wer seinen Antrag digital abschickt, erhält sofort eine Eingangsbestätigung, aber keinen früheren Bescheid. Die Bearbeitung dauert wie bisher etwa vier Wochen.",
+          "audio_translations": {
+            "fr": "Animatrice : que change le portail ?\nEmployé : dès lundi les petites demandes se déposent en ligne. Le conseil reste disponible. Un accusé de réception est immédiat, mais la décision n’est pas plus rapide. Le traitement prend toujours environ quatre semaines.",
+            "en": "Host: What changes with the portal?\nEmployee: From Monday minor applications can be submitted online. Personal advice remains. Online applicants receive an immediate receipt, not an earlier decision. Processing still takes about four weeks.",
+            "ar": "المذيعة: ما الذي تغير؟\nالموظف: من الاثنين تقدم الطلبات الصغيرة إلكترونيا. تبقى الاستشارة حضورية أيضا. يحصل مقدم الطلب على تأكيد فوري لا قرار أسرع. تستغرق المعالجة نحو أربعة أسابيع كالعادة."
+          },
+          "audio_exam": {
+            "listen_count": 2,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M04",
+      "skill": "schreiben",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Formelles E-Mail",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m04-schreiben-1-1",
+              "prompt": "Sie haben einen Bauantrag online gestellt. Schreiben Sie an das Bürgerbüro: Bitten Sie um Bestätigung, nennen Sie die Vorgangsnummer und fragen Sie nach dem weiteren Ablauf.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous avez déposé une demande en ligne. Écrivez au bureau municipal : demandez confirmation, indiquez le numéro et renseignez-vous sur la suite.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You filed an online building application. Email the municipal office: request confirmation, give the reference and ask about next steps.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "قدمت طلب بناء إلكترونيا. اكتب للمكتب البلدي طالبا تأكيدا واذكر رقم المعاملة واسأل عن الخطوات التالية.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Stellungnahme",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m04-schreiben-2-1",
+              "prompt": "Schreiben Sie einen Forumsbeitrag zur Frage, ob Behördenleistungen vollständig digital werden sollten. Begründen Sie Ihre Meinung, nennen Sie ein Beispiel und schlagen Sie eine Lösung für Menschen ohne Internet vor.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un message de forum sur la dématérialisation complète des services publics. Justifiez votre avis, donnez un exemple et proposez une solution pour les personnes sans Internet.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a forum post on whether public services should become fully digital. Justify your view, give an example and suggest a solution for people without internet.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب مشاركة في منتدى حول رقمنة الخدمات العامة بالكامل. علل رأيك وقدم مثالا وحلا لمن لا يملك الإنترنت.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M04",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Informationsgespräch",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m04-sprechen-1-1",
+              "prompt": "Sie haben einen Bauantrag online gestellt. Schreiben Sie an das Bürgerbüro: Bitten Sie um Bestätigung, nennen Sie die Vorgangsnummer und fragen Sie nach dem weiteren Ablauf.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous avez déposé une demande en ligne. Écrivez au bureau municipal : demandez confirmation, indiquez le numéro et renseignez-vous sur la suite.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You filed an online building application. Email the municipal office: request confirmation, give the reference and ask about next steps.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "قدمت طلب بناء إلكترونيا. اكتب للمكتب البلدي طالبا تأكيدا واذكر رقم المعاملة واسأل عن الخطوات التالية.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Bildbesprechung",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m04-sprechen-2-1",
+              "prompt": "Beschreiben Sie eine typische Szene zum Thema Digitale Bürgerservices. Erläutern Sie mögliche Ursachen und Folgen.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Décrivez une scène typique sur Services municipaux numériques. Expliquez les causes et conséquences possibles.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Describe a typical scene about Digital public services. Explain possible causes and consequences.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "صف مشهدا نموذجيا حول الخدمات البلدية الرقمية واشرح الأسباب والنتائج المحتملة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 3 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m04-sprechen-3-1",
+              "prompt": "Diskutieren Sie, ob persönliche Beratung bei Behörden weiterhin angeboten werden muss. Reagieren Sie auf den Einwand, sie sei zu teuer.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez du maintien du conseil en personne dans les administrations. Répondez à l’objection du coût.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss whether public offices should retain in-person advice. Respond to the objection that it costs too much.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش ضرورة استمرار الاستشارة الحضورية في الإدارات ورد على اعتراض ارتفاع التكلفة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "telc": {
+    "lesen": {
+      "title": "lesen · B2 · M04",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 2 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m04-lesen-1-1",
+              "prompt": "Welche Anträge sind zunächst online möglich?",
+              "options": [
+                "Kleinere Umbauten",
+                "Alle Neubauten",
+                "Nur Abrisse"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quelles demandes sont possibles en ligne au départ ?",
+                  "options": [
+                    "Petits travaux",
+                    "Toutes les constructions",
+                    "Seulement les démolitions"
+                  ],
+                  "why": "Seuls les petits travaux sont ouverts."
+                },
+                "en": {
+                  "prompt": "Which applications are initially online?",
+                  "options": [
+                    "Minor alterations",
+                    "All new buildings",
+                    "Demolitions only"
+                  ],
+                  "why": "Only minor alterations are initially enabled."
+                },
+                "ar": {
+                  "prompt": "ما الطلبات المتاحة إلكترونيا أولا؟",
+                  "options": [
+                    "تعديلات صغيرة",
+                    "كل المباني الجديدة",
+                    "الهدم فقط"
+                  ],
+                  "why": "تتاح أولا التعديلات الصغيرة فقط."
+                }
+              },
+              "answer": 0,
+              "why": "Zunächst sind nur kleinere Umbauten freigegeben.",
+              "evidence": "Zunächst sind nur kleinere Umbauten freigegeben."
+            },
+            {
+              "id": "telc-b2-m04-lesen-1-2",
+              "prompt": "Was bleibt unverändert?",
+              "options": [
+                "Der Starttermin",
+                "Der Zugang zum Portal",
+                "Die Bearbeitungsfrist"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que reste-t-il inchangé ?",
+                  "options": [
+                    "La date de lancement",
+                    "L’accès au portail",
+                    "Le délai de traitement"
+                  ],
+                  "why": "Le texte précise que le délai ne change pas."
+                },
+                "en": {
+                  "prompt": "What remains unchanged?",
+                  "options": [
+                    "Launch date",
+                    "Portal access",
+                    "Processing time"
+                  ],
+                  "why": "The text explicitly says the time is unchanged."
+                },
+                "ar": {
+                  "prompt": "ما الذي لا يتغير؟",
+                  "options": [
+                    "موعد الإطلاق",
+                    "الوصول للبوابة",
+                    "مدة المعالجة"
+                  ],
+                  "why": "ينص النص على ثبات مدة المعالجة."
+                }
+              },
+              "answer": 2,
+              "why": "Der Text sagt ausdrücklich, dass sich die Frist nicht ändert.",
+              "evidence": "Der Text sagt ausdrücklich, dass sich die Frist nicht ändert."
+            },
+            {
+              "id": "telc-b2-m04-lesen-1-3",
+              "prompt": "Wie können Menschen ohne Internet einen Antrag stellen?",
+              "options": [
+                "Gar nicht mehr",
+                "An einem Terminal im Bürgerbüro",
+                "Nur über einen Anwalt"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Comment déposer sans Internet ?",
+                  "options": [
+                    "Ce n’est plus possible",
+                    "Sur un terminal municipal",
+                    "Uniquement par un avocat"
+                  ],
+                  "why": "Le bureau municipal fournit un terminal."
+                },
+                "en": {
+                  "prompt": "How can people without internet apply?",
+                  "options": [
+                    "They cannot",
+                    "At a municipal terminal",
+                    "Only through a lawyer"
+                  ],
+                  "why": "The municipal office provides a terminal."
+                },
+                "ar": {
+                  "prompt": "كيف يقدم من لا يملك الإنترنت طلبا؟",
+                  "options": [
+                    "لا يمكنهم",
+                    "عبر جهاز في مكتب البلدية",
+                    "عبر محام فقط"
+                  ],
+                  "why": "يوفر المكتب جهازا."
+                }
+              },
+              "answer": 1,
+              "why": "Das Bürgerbüro stellt ein Terminal bereit.",
+              "evidence": "Das Bürgerbüro stellt ein Terminal bereit."
+            },
+            {
+              "id": "telc-b2-m04-lesen-extra-1",
+              "prompt": "Wann will die Gemeinde Rückmeldungen auswerten?",
+              "options": [
+                "Nach sechs Monaten",
+                "Nach einer Woche",
+                "Vor dem Start"
+              ],
+              "answer": 0,
+              "why": "Die Auswertung ist nach sechs Monaten geplant.",
+              "evidence": "Die Auswertung ist nach sechs Monaten geplant.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quand la commune analysera-t-elle les retours ?",
+                  "options": [
+                    "Après six mois",
+                    "Après une semaine",
+                    "Avant le lancement"
+                  ],
+                  "why": "L’analyse est prévue après six mois."
+                },
+                "en": {
+                  "prompt": "When will the town review feedback?",
+                  "options": [
+                    "After six months",
+                    "After one week",
+                    "Before launch"
+                  ],
+                  "why": "The review is planned after six months."
+                },
+                "ar": {
+                  "prompt": "متى تراجع البلدية الآراء؟",
+                  "options": [
+                    "بعد ستة أشهر",
+                    "بعد أسبوع",
+                    "قبل الإطلاق"
+                  ],
+                  "why": "تخطط المراجعة بعد ستة أشهر."
+                }
+              }
+            },
+            {
+              "id": "telc-b2-m04-lesen-extra-2",
+              "prompt": "Wo bleibt Beratung möglich?",
+              "options": [
+                "Nur per Video",
+                "Nur im Bürgerbus",
+                "Im Rathaus"
+              ],
+              "answer": 2,
+              "why": "Die persönliche Beratung im Rathaus bleibt.",
+              "evidence": "Die persönliche Beratung im Rathaus bleibt.",
+              "translations": {
+                "fr": {
+                  "prompt": "Où le conseil reste-t-il possible ?",
+                  "options": [
+                    "Seulement en vidéo",
+                    "Nur im Bürgerbus",
+                    "À la mairie"
+                  ],
+                  "why": "Le conseil en personne est maintenu à la mairie."
+                },
+                "en": {
+                  "prompt": "Where is advice still available?",
+                  "options": [
+                    "Only by video",
+                    "Only on the municipal bus",
+                    "At town hall"
+                  ],
+                  "why": "In-person advice remains at town hall."
+                },
+                "ar": {
+                  "prompt": "أين تبقى الاستشارة متاحة؟",
+                  "options": [
+                    "بالفيديو فقط",
+                    "في حافلة البلدية فقط",
+                    "في البلدية"
+                  ],
+                  "why": "تبقى الاستشارة الحضورية في البلدية."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "La commune de Falkenried lance en mars un portail pour les demandes de travaux. Le conseil au guichet est maintenu. Seuls les petits travaux peuvent être déposés en ligne au départ. Le délai de traitement ne change pas. Un terminal est disponible au bureau municipal pour les personnes sans Internet. Les retours seront analysés après six mois."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "In March Falkenried launches an online portal for building applications. In-person advice remains available. Initially only applications for minor alterations can be submitted online. Processing times do not change. People without internet can use a terminal at the municipal office. Feedback will be reviewed after six months."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تطلق بلدية فالكنريد في مارس بوابة لطلبات البناء. تبقى الاستشارة الحضورية متاحة. في البداية تقبل إلكترونيا طلبات التعديلات الصغيرة فقط. لا تتغير مدة المعالجة. يمكن لمن لا يملك الإنترنت استخدام جهاز في مكتب البلدية. تراجع الملاحظات بعد ستة أشهر."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Die Gemeinde Falkenried führt im März ein Online-Portal für Bauanträge ein. Die persönliche Beratung im Rathaus bleibt erhalten. Zunächst können nur Anträge für kleinere Umbauten digital eingereicht werden. Die Bearbeitungsfrist ändert sich dadurch nicht. Wer keinen Internetzugang hat, kann an einem Terminal im Bürgerbüro einen Antrag stellen. Nach sechs Monaten will die Gemeinde die Rückmeldungen auswerten."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M04",
+      "skill": "hoeren",
+      "minutes": 20,
+      "parts": [
+        {
+          "title": "Teil 3 · Selektives Hören",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m04-hoeren-1-1",
+              "prompt": "Das Rathaus bietet weiterhin persönliche Beratung an.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le conseil au guichet continue.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le conseil reste possible."
+                },
+                "en": {
+                  "prompt": "In-person advice remains available.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Personal advice remains possible."
+                },
+                "ar": {
+                  "prompt": "تستمر الاستشارة الحضورية.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تبقى الاستشارة متاحة."
+                }
+              },
+              "answer": 0,
+              "why": "Persönliche Beratung bleibt möglich.",
+              "evidence": "Persönliche Beratung bleibt möglich."
+            },
+            {
+              "id": "telc-b2-m04-hoeren-1-2",
+              "prompt": "Online erhält man sofort den endgültigen Bescheid.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La décision finale arrive immédiatement en ligne.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Seul l’accusé de réception est immédiat."
+                },
+                "en": {
+                  "prompt": "The final decision arrives immediately online.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "Only the receipt is immediate."
+                },
+                "ar": {
+                  "prompt": "يصل القرار النهائي فورا عبر الإنترنت.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "يصل تأكيد الاستلام فقط فورا."
+                }
+              },
+              "answer": 0,
+              "why": "Sofort kommt nur die Eingangsbestätigung.",
+              "evidence": "Sofort kommt nur die Eingangsbestätigung."
+            },
+            {
+              "id": "telc-b2-m04-hoeren-1-3",
+              "prompt": "Die Bearbeitung dauert etwa vier Wochen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le traitement dure environ quatre semaines.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Il indique environ quatre semaines."
+                },
+                "en": {
+                  "prompt": "Processing takes about four weeks.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The employee says about four weeks."
+                },
+                "ar": {
+                  "prompt": "تستغرق المعالجة نحو أربعة أسابيع.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "يذكر الموظف نحو أربعة أسابيع."
+                }
+              },
+              "answer": 0,
+              "why": "Der Mitarbeiter nennt etwa vier Wochen.",
+              "evidence": "Der Mitarbeiter nennt etwa vier Wochen."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Moderatorin: Was ändert sich durch das neue Portal?\nMitarbeiter: Ab Montag können Sie kleinere Bauanträge online stellen. Wir beraten Sie weiterhin persönlich. Wer seinen Antrag digital abschickt, erhält sofort eine Eingangsbestätigung, aber keinen früheren Bescheid. Die Bearbeitung dauert wie bisher etwa vier Wochen.",
+          "audio_translations": {
+            "fr": "Animatrice : que change le portail ?\nEmployé : dès lundi les petites demandes se déposent en ligne. Le conseil reste disponible. Un accusé de réception est immédiat, mais la décision n’est pas plus rapide. Le traitement prend toujours environ quatre semaines.",
+            "en": "Host: What changes with the portal?\nEmployee: From Monday minor applications can be submitted online. Personal advice remains. Online applicants receive an immediate receipt, not an earlier decision. Processing still takes about four weeks.",
+            "ar": "المذيعة: ما الذي تغير؟\nالموظف: من الاثنين تقدم الطلبات الصغيرة إلكترونيا. تبقى الاستشارة حضورية أيضا. يحصل مقدم الطلب على تأكيد فوري لا قرار أسرع. تستغرق المعالجة نحو أربعة أسابيع كالعادة."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M04",
+      "skill": "schreiben",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Schriftlicher Ausdruck · E-Mail",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m04-schreiben-1-1",
+              "prompt": "Schreiben Sie eine halbformelle E-Mail an die zuständige Stelle. Beziehen Sie sich auf das Thema „Digitale Bürgerservices“. Erklären Sie Ihr Anliegen, machen Sie einen konkreten Vorschlag und bitten Sie um Rückmeldung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Écrivez un courriel semi-formel au service concerné sur « Services municipaux numériques ». Expliquez votre demande, proposez une solution et demandez une réponse.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a semi-formal email to the relevant office about “Digital public services”. Explain your request, make a concrete suggestion and ask for a reply.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب رسالة شبه رسمية للجهة المعنية حول «الخدمات البلدية الرقمية». اشرح طلبك وقدم اقتراحا محددا واطلب الرد.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M04",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 1 · Erfahrungen",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m04-sprechen-1-1",
+              "prompt": "Halten Sie einen kurzen Vortrag über digitale Behördendienste. Vergleichen Sie Online-Anträge mit persönlicher Beratung und bewerten Sie beide Möglichkeiten.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Présentez les services publics numériques. Comparez les demandes en ligne et le conseil en personne et évaluez les deux.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Give a short talk on digital public services. Compare online applications with personal advice and evaluate both.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "قدم عرضا قصيرا عن الخدمات البلدية الرقمية. قارن الطلبات الإلكترونية بالاستشارة الحضورية وقيّم الخيارين.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m04-sprechen-2-1",
+              "prompt": "Diskutieren Sie, ob persönliche Beratung bei Behörden weiterhin angeboten werden muss. Reagieren Sie auf den Einwand, sie sei zu teuer.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez du maintien du conseil en personne dans les administrations. Répondez à l’objection du coût.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss whether public offices should retain in-person advice. Respond to the objection that it costs too much.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش ضرورة استمرار الاستشارة الحضورية في الإدارات ورد على اعتراض ارتفاع التكلفة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 3 · Gemeinsam planen",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m04-sprechen-3-1",
+              "prompt": "Planen Sie mit Ihrem Partner eine Informationsveranstaltung zum Thema „Digitale Bürgerservices“. Einigen Sie sich auf Termin, Ort, Kosten und Aufgaben.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez à deux une réunion d’information sur « Services municipaux numériques ». Décidez de la date, du lieu, des coûts et des tâches.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Plan an information event together on “Digital public services”. Agree on time, venue, costs and responsibilities.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "خططا معا لفعالية معلومات حول «الخدمات البلدية الرقمية». اتفقا على الموعد والمكان والتكاليف والمهام.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    },
+    "sprachbausteine": {
+      "title": "sprachbausteine · B2 · M04",
+      "skill": "sprachbausteine",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 1 · Grammatik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Die Unterlagen müssen bis Freitag ___ werden.",
+              "options": [
+                "einreichen",
+                "reichten ein",
+                "eingereicht"
+              ],
+              "answer": 2,
+              "why": "Das Passiv mit Modalverb braucht Partizip II und werden.",
+              "evidence": "Das Passiv mit Modalverb braucht Partizip II und werden.",
+              "translations": {
+                "fr": {
+                  "prompt": "Les documents doivent être ___ avant vendredi.",
+                  "options": [
+                    "einreichen",
+                    "reichten ein",
+                    "eingereicht"
+                  ],
+                  "why": "Le passif avec un modal exige le participe et werden."
+                },
+                "en": {
+                  "prompt": "The documents must be ___ by Friday.",
+                  "options": [
+                    "einreichen",
+                    "reichten ein",
+                    "eingereicht"
+                  ],
+                  "why": "Modal passive uses the past participle and werden."
+                },
+                "ar": {
+                  "prompt": "يجب أن ___ المستندات بحلول الجمعة.",
+                  "options": [
+                    "einreichen",
+                    "reichten ein",
+                    "eingereicht"
+                  ],
+                  "why": "يتطلب المبني للمجهول مع الفعل الناقص اسم المفعول وwerden."
+                }
+              },
+              "id": "telc-b2-m04-sprachbausteine-1-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Lexik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Nach Eingang des Antrags erhalten Sie eine ___.",
+              "options": [
+                "Verspätung",
+                "Kündigung",
+                "Bestätigung"
+              ],
+              "answer": 2,
+              "why": "Eine Bestätigung bescheinigt den Eingang.",
+              "evidence": "Eine Bestätigung bescheinigt den Eingang.",
+              "translations": {
+                "fr": {
+                  "prompt": "Après réception de la demande, vous obtenez une ___.",
+                  "options": [
+                    "Verspätung",
+                    "Kündigung",
+                    "Bestätigung"
+                  ],
+                  "why": "Une confirmation atteste la réception."
+                },
+                "en": {
+                  "prompt": "After submitting the application you receive a ___.",
+                  "options": [
+                    "Verspätung",
+                    "Kündigung",
+                    "Bestätigung"
+                  ],
+                  "why": "A confirmation acknowledges receipt."
+                },
+                "ar": {
+                  "prompt": "بعد استلام الطلب تحصل على ___.",
+                  "options": [
+                    "Verspätung",
+                    "Kündigung",
+                    "Bestätigung"
+                  ],
+                  "why": "يؤكد الإشعار استلام الطلب."
+                }
+              },
+              "id": "telc-b2-m04-sprachbausteine-2-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة."
+            }
+          }
+        }
+      ]
+    }
+  }
+}

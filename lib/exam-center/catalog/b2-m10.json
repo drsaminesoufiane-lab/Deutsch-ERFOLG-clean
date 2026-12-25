@@ -1,0 +1,1899 @@
+{
+  "goethe": {
+    "lesen": {
+      "title": "lesen · B2 · M10",
+      "skill": "lesen",
+      "minutes": 65,
+      "parts": [
+        {
+          "title": "Teil 3 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m10-lesen-1-1",
+              "prompt": "Bis wann wird reserviert?",
+              "options": [
+                "Bis zwölf Uhr",
+                "Bis zum Vorabend",
+                "Bis zehn Uhr"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Avant quelle heure réserve-t-on ?",
+                  "options": [
+                    "Avant midi",
+                    "La veille",
+                    "Avant 10 h"
+                  ],
+                  "why": "Le délai se termine à 10 h."
+                },
+                "en": {
+                  "prompt": "By when must one book?",
+                  "options": [
+                    "By noon",
+                    "The night before",
+                    "By 10 am"
+                  ],
+                  "why": "The deadline is 10 am."
+                },
+                "ar": {
+                  "prompt": "حتى متى يحجز الغداء؟",
+                  "options": [
+                    "قبل الظهر",
+                    "مساء اليوم السابق",
+                    "قبل العاشرة"
+                  ],
+                  "why": "تنتهي المهلة في العاشرة."
+                }
+              },
+              "answer": 2,
+              "why": "Die Frist endet um zehn Uhr.",
+              "evidence": "Die Frist endet um zehn Uhr."
+            },
+            {
+              "id": "goethe-b2-m10-lesen-1-2",
+              "prompt": "Was erhält man ohne Reservierung?",
+              "options": [
+                "Nur Getränke",
+                "Ein kleines Tagesangebot",
+                "Gar kein Essen"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que reste-t-il sans réservation ?",
+                  "options": [
+                    "Seulement des boissons",
+                    "Une petite offre du jour",
+                    "Aucun repas"
+                  ],
+                  "why": "Une petite offre du jour reste disponible."
+                },
+                "en": {
+                  "prompt": "What is available without booking?",
+                  "options": [
+                    "Only drinks",
+                    "A small daily selection",
+                    "No food"
+                  ],
+                  "why": "A small daily selection remains available."
+                },
+                "ar": {
+                  "prompt": "ماذا يتاح دون حجز؟",
+                  "options": [
+                    "المشروبات فقط",
+                    "قائمة يومية صغيرة",
+                    "لا طعام"
+                  ],
+                  "why": "تبقى قائمة يومية صغيرة."
+                }
+              },
+              "answer": 1,
+              "why": "Es gibt weiterhin ein kleines Tagesangebot.",
+              "evidence": "Es gibt weiterhin ein kleines Tagesangebot."
+            },
+            {
+              "id": "goethe-b2-m10-lesen-1-3",
+              "prompt": "Was geschieht nach acht Wochen?",
+              "options": [
+                "Eine Mitarbeiterbefragung",
+                "Eine Preiserhöhung",
+                "Die Kantine schließt"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que se passe-t-il après huit semaines ?",
+                  "options": [
+                    "Une enquête auprès du personnel",
+                    "Une hausse des prix",
+                    "La cantine ferme"
+                  ],
+                  "why": "Le personnel sera interrogé."
+                },
+                "en": {
+                  "prompt": "What happens after eight weeks?",
+                  "options": [
+                    "A staff survey",
+                    "A price rise",
+                    "The canteen closes"
+                  ],
+                  "why": "Staff will be surveyed."
+                },
+                "ar": {
+                  "prompt": "ماذا يحدث بعد ثمانية أسابيع؟",
+                  "options": [
+                    "استطلاع الموظفين",
+                    "زيادة الأسعار",
+                    "إغلاق المقصف"
+                  ],
+                  "why": "يستطلع الموظفون."
+                }
+              },
+              "answer": 0,
+              "why": "Die Mitarbeitenden werden befragt.",
+              "evidence": "Die Mitarbeitenden werden befragt."
+            },
+            {
+              "id": "goethe-b2-m10-lesen-extra-1",
+              "prompt": "Ab welchem Monat läuft der Versuch?",
+              "options": [
+                "Ab Juni",
+                "Ab Januar",
+                "Ab August"
+              ],
+              "answer": 2,
+              "why": "Der Versuch beginnt im August.",
+              "evidence": "Der Versuch beginnt im August.",
+              "translations": {
+                "fr": {
+                  "prompt": "À partir de quel mois commence l’essai ?",
+                  "options": [
+                    "En juin",
+                    "En janvier",
+                    "En août"
+                  ],
+                  "why": "L’essai commence en août."
+                },
+                "en": {
+                  "prompt": "When does the trial begin?",
+                  "options": [
+                    "In June",
+                    "In January",
+                    "In August"
+                  ],
+                  "why": "The trial starts in August."
+                },
+                "ar": {
+                  "prompt": "متى تبدأ التجربة؟",
+                  "options": [
+                    "في يونيو",
+                    "في يناير",
+                    "في أغسطس"
+                  ],
+                  "why": "تبدأ التجربة في أغسطس."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m10-lesen-extra-2",
+              "prompt": "Was möchte die Leitung reduzieren?",
+              "options": [
+                "Die Öffnungstage",
+                "Lebensmittelabfälle",
+                "Die Zahl der Mitarbeitenden"
+              ],
+              "answer": 1,
+              "why": "Die Leitung will Lebensmittelabfälle reduzieren.",
+              "evidence": "Die Leitung will Lebensmittelabfälle reduzieren.",
+              "translations": {
+                "fr": {
+                  "prompt": "Que veut réduire la direction ?",
+                  "options": [
+                    "Les jours d’ouverture",
+                    "Les déchets alimentaires",
+                    "Le nombre de salariés"
+                  ],
+                  "why": "La direction veut réduire les déchets alimentaires."
+                },
+                "en": {
+                  "prompt": "What does management want to reduce?",
+                  "options": [
+                    "Opening days",
+                    "Food waste",
+                    "Staff numbers"
+                  ],
+                  "why": "Management wants to reduce food waste."
+                },
+                "ar": {
+                  "prompt": "ماذا تريد الإدارة تقليله؟",
+                  "options": [
+                    "أيام العمل",
+                    "هدر الطعام",
+                    "عدد الموظفين"
+                  ],
+                  "why": "تريد الإدارة تقليل هدر الطعام."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "La cantine de Morgenrot teste dès août un système de réservation. Les salariés réservent avant 10 h sur l’intranet. Sans réservation, une petite offre du jour reste disponible. La direction veut mieux planifier et réduire les déchets. Le prix du plat principal ne change pas. Une enquête suivra après huit semaines."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "Morgenrot’s canteen trials a booking system from August. Staff reserve lunch on the intranet by 10 am. Without a booking a small daily selection remains available. Management aims to plan better and reduce food waste. The main dish price stays the same. Staff will be surveyed after eight weeks."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تجرب مقصف شركة مورغنروت نظام حجز منذ أغسطس. يحجز الموظفون الغداء عبر الشبكة الداخلية قبل العاشرة. تبقى قائمة صغيرة دون حجز. تهدف الإدارة لتحسين التخطيط وتقليل الهدر. لا يتغير سعر الطبق الرئيسي. يستطلع الموظفون بعد ثمانية أسابيع."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Die Kantine der Firma Morgenrot testet ab August ein neues Buchungssystem. Beschäftigte reservieren ihr Mittagessen bis zehn Uhr über das Intranet. Ohne Reservierung gibt es weiterhin ein kleines Tagesangebot. Die Leitung will dadurch besser planen und Lebensmittelabfälle reduzieren. Der Preis für das Hauptgericht bleibt unverändert. Nach acht Wochen werden die Mitarbeitenden befragt."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M10",
+      "skill": "hoeren",
+      "minutes": 40,
+      "parts": [
+        {
+          "title": "Teil 1 · Kurztext",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m10-hoeren-1-1",
+              "prompt": "Die Buchung ist bis zehn Uhr möglich.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La réservation est possible jusqu’à 10 h.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "L’annonce indique 10 h."
+                },
+                "en": {
+                  "prompt": "Booking is possible until 10 am.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The announcement says 10 am."
+                },
+                "ar": {
+                  "prompt": "الحجز ممكن حتى العاشرة.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "يذكر الإعلان العاشرة."
+                }
+              },
+              "answer": 0,
+              "why": "Die Durchsage nennt zehn Uhr.",
+              "evidence": "Die Durchsage nennt zehn Uhr."
+            },
+            {
+              "id": "goethe-b2-m10-hoeren-1-2",
+              "prompt": "Ohne Buchung gibt es kein Essen.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Sans réservation, aucun repas.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Un petit choix reste disponible."
+                },
+                "en": {
+                  "prompt": "Without a booking there is no food.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "A small selection remains available."
+                },
+                "ar": {
+                  "prompt": "لا طعام دون حجز.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "يبقى خيار صغير متاحا."
+                }
+              },
+              "answer": 0,
+              "why": "Eine kleine Auswahl bleibt verfügbar.",
+              "evidence": "Eine kleine Auswahl bleibt verfügbar."
+            },
+            {
+              "id": "goethe-b2-m10-hoeren-1-3",
+              "prompt": "Das Hauptgericht wird teurer.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le plat principal devient plus cher.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le prix ne change pas."
+                },
+                "en": {
+                  "prompt": "The main dish becomes more expensive.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The price does not change."
+                },
+                "ar": {
+                  "prompt": "يرتفع سعر الطبق الرئيسي.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "لا يتغير السعر."
+                }
+              },
+              "answer": 1,
+              "why": "Der Preis ändert sich nicht.",
+              "evidence": "Der Preis ändert sich nicht."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Durchsage: Ab August können Sie Ihr Mittagessen bis zehn Uhr im Intranet reservieren. Ohne Buchung bieten wir weiterhin eine kleine Auswahl an. Die Preise für das Hauptgericht ändern sich nicht. Nach acht Wochen möchten wir Ihre Meinung hören.",
+          "audio_translations": {
+            "fr": "Annonce : dès août, réservez votre repas sur l’intranet avant 10 h. Sans réservation, un petit choix reste disponible. Le prix du plat principal ne change pas. Après huit semaines, nous demanderons votre avis.",
+            "en": "Announcement: From August reserve lunch on the intranet by 10 am. Without a booking there will still be a small selection. Main dish prices remain unchanged. After eight weeks we will ask for your views.",
+            "ar": "إعلان: من أغسطس احجز غداءك عبر الشبكة الداخلية قبل العاشرة. يبقى خيار صغير دون حجز. لا يتغير سعر الطبق الرئيسي. بعد ثمانية أسابيع نطلب رأيكم."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M10",
+      "skill": "schreiben",
+      "minutes": 75,
+      "parts": [
+        {
+          "title": "Teil 1 · Forumsbeitrag",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m10-schreiben-1-1",
+              "prompt": "Schreiben Sie einen Forumsbeitrag über digitale Essensbestellungen am Arbeitsplatz. Begründen Sie Ihre Meinung, nennen Sie einen Nachteil und schlagen Sie eine Alternative vor.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un message de forum sur les commandes numériques au travail. Justifiez votre avis, citez un inconvénient et proposez une alternative.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a forum post on digital meal ordering at work. Justify your view, name a drawback and suggest an alternative.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب مشاركة عن طلب الطعام رقميا في العمل. علل رأيك واذكر عيبا واقترح بديلا.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Nachricht",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m10-schreiben-2-1",
+              "prompt": "Sie leiten ein Team. Schreiben Sie der Kantine, weil Ihre Gruppe am Freitag später zu Mittag isst. Fragen Sie nach einer Reservierungsmöglichkeit.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous dirigez une équipe qui déjeunera plus tard vendredi. Écrivez à la cantine et demandez une possibilité de réservation.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You lead a team that will eat late on Friday. Write to the canteen and ask about reserving meals.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "تقود فريقا سيتغدى متأخرا الجمعة. اكتب للمقصف واسأل عن إمكانية الحجز.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M10",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 1 · Vortrag",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m10-sprechen-1-1",
+              "prompt": "Diskutieren Sie die Aussage: Kantinen sollten täglich ein vegetarisches Hauptgericht anbieten. Begründen Sie Ihren Standpunkt und reagieren Sie auf Einwände.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de cette idée : les cantines devraient proposer chaque jour un plat végétarien. Justifiez votre position et répondez aux objections.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss whether canteens should offer a vegetarian main dish daily. Justify your position and respond to objections.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش فكرة تقديم طبق نباتي رئيسي يوميا في المقاصف. علل موقفك ورد على الاعتراضات.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m10-sprechen-2-1",
+              "prompt": "Diskutieren Sie, ob Mittagessen am Arbeitsplatz vorbestellt werden sollte. Gehen Sie auf Planbarkeit und spontane Entscheidungen ein.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de la réservation des repas au travail en considérant la planification et les choix spontanés.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss advance lunch ordering at work, including planning and spontaneous choices.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش الحجز المسبق للغداء في العمل مع مراعاة التخطيط والقرارات العفوية.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oesd": {
+    "lesen": {
+      "title": "lesen · B2 · M10",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Textverständnis",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m10-lesen-1-1",
+              "prompt": "Bis wann wird reserviert?",
+              "options": [
+                "Bis zum Vorabend",
+                "Bis zehn Uhr",
+                "Bis zwölf Uhr"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Avant quelle heure réserve-t-on ?",
+                  "options": [
+                    "La veille",
+                    "Avant 10 h",
+                    "Avant midi"
+                  ],
+                  "why": "Le délai se termine à 10 h."
+                },
+                "en": {
+                  "prompt": "By when must one book?",
+                  "options": [
+                    "The night before",
+                    "By 10 am",
+                    "By noon"
+                  ],
+                  "why": "The deadline is 10 am."
+                },
+                "ar": {
+                  "prompt": "حتى متى يحجز الغداء؟",
+                  "options": [
+                    "مساء اليوم السابق",
+                    "قبل العاشرة",
+                    "قبل الظهر"
+                  ],
+                  "why": "تنتهي المهلة في العاشرة."
+                }
+              },
+              "answer": 1,
+              "why": "Die Frist endet um zehn Uhr.",
+              "evidence": "Die Frist endet um zehn Uhr."
+            },
+            {
+              "id": "oesd-b2-m10-lesen-1-2",
+              "prompt": "Was erhält man ohne Reservierung?",
+              "options": [
+                "Ein kleines Tagesangebot",
+                "Gar kein Essen",
+                "Nur Getränke"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que reste-t-il sans réservation ?",
+                  "options": [
+                    "Une petite offre du jour",
+                    "Aucun repas",
+                    "Seulement des boissons"
+                  ],
+                  "why": "Une petite offre du jour reste disponible."
+                },
+                "en": {
+                  "prompt": "What is available without booking?",
+                  "options": [
+                    "A small daily selection",
+                    "No food",
+                    "Only drinks"
+                  ],
+                  "why": "A small daily selection remains available."
+                },
+                "ar": {
+                  "prompt": "ماذا يتاح دون حجز؟",
+                  "options": [
+                    "قائمة يومية صغيرة",
+                    "لا طعام",
+                    "المشروبات فقط"
+                  ],
+                  "why": "تبقى قائمة يومية صغيرة."
+                }
+              },
+              "answer": 0,
+              "why": "Es gibt weiterhin ein kleines Tagesangebot.",
+              "evidence": "Es gibt weiterhin ein kleines Tagesangebot."
+            },
+            {
+              "id": "oesd-b2-m10-lesen-1-3",
+              "prompt": "Was geschieht nach acht Wochen?",
+              "options": [
+                "Eine Preiserhöhung",
+                "Die Kantine schließt",
+                "Eine Mitarbeiterbefragung"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que se passe-t-il après huit semaines ?",
+                  "options": [
+                    "Une hausse des prix",
+                    "La cantine ferme",
+                    "Une enquête auprès du personnel"
+                  ],
+                  "why": "Le personnel sera interrogé."
+                },
+                "en": {
+                  "prompt": "What happens after eight weeks?",
+                  "options": [
+                    "A price rise",
+                    "The canteen closes",
+                    "A staff survey"
+                  ],
+                  "why": "Staff will be surveyed."
+                },
+                "ar": {
+                  "prompt": "ماذا يحدث بعد ثمانية أسابيع؟",
+                  "options": [
+                    "زيادة الأسعار",
+                    "إغلاق المقصف",
+                    "استطلاع الموظفين"
+                  ],
+                  "why": "يستطلع الموظفون."
+                }
+              },
+              "answer": 2,
+              "why": "Die Mitarbeitenden werden befragt.",
+              "evidence": "Die Mitarbeitenden werden befragt."
+            },
+            {
+              "id": "oesd-b2-m10-lesen-extra-1",
+              "prompt": "Ab welchem Monat läuft der Versuch?",
+              "options": [
+                "Ab Januar",
+                "Ab August",
+                "Ab Juni"
+              ],
+              "answer": 1,
+              "why": "Der Versuch beginnt im August.",
+              "evidence": "Der Versuch beginnt im August.",
+              "translations": {
+                "fr": {
+                  "prompt": "À partir de quel mois commence l’essai ?",
+                  "options": [
+                    "En janvier",
+                    "En août",
+                    "En juin"
+                  ],
+                  "why": "L’essai commence en août."
+                },
+                "en": {
+                  "prompt": "When does the trial begin?",
+                  "options": [
+                    "In January",
+                    "In August",
+                    "In June"
+                  ],
+                  "why": "The trial starts in August."
+                },
+                "ar": {
+                  "prompt": "متى تبدأ التجربة؟",
+                  "options": [
+                    "في يناير",
+                    "في أغسطس",
+                    "في يونيو"
+                  ],
+                  "why": "تبدأ التجربة في أغسطس."
+                }
+              }
+            },
+            {
+              "id": "oesd-b2-m10-lesen-extra-2",
+              "prompt": "Was möchte die Leitung reduzieren?",
+              "options": [
+                "Lebensmittelabfälle",
+                "Die Zahl der Mitarbeitenden",
+                "Die Öffnungstage"
+              ],
+              "answer": 0,
+              "why": "Die Leitung will Lebensmittelabfälle reduzieren.",
+              "evidence": "Die Leitung will Lebensmittelabfälle reduzieren.",
+              "translations": {
+                "fr": {
+                  "prompt": "Que veut réduire la direction ?",
+                  "options": [
+                    "Les déchets alimentaires",
+                    "Le nombre de salariés",
+                    "Les jours d’ouverture"
+                  ],
+                  "why": "La direction veut réduire les déchets alimentaires."
+                },
+                "en": {
+                  "prompt": "What does management want to reduce?",
+                  "options": [
+                    "Food waste",
+                    "Staff numbers",
+                    "Opening days"
+                  ],
+                  "why": "Management wants to reduce food waste."
+                },
+                "ar": {
+                  "prompt": "ماذا تريد الإدارة تقليله؟",
+                  "options": [
+                    "هدر الطعام",
+                    "عدد الموظفين",
+                    "أيام العمل"
+                  ],
+                  "why": "تريد الإدارة تقليل هدر الطعام."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "La cantine de Morgenrot teste dès août un système de réservation. Les salariés réservent avant 10 h sur l’intranet. Sans réservation, une petite offre du jour reste disponible. La direction veut mieux planifier et réduire les déchets. Le prix du plat principal ne change pas. Une enquête suivra après huit semaines."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "Morgenrot’s canteen trials a booking system from August. Staff reserve lunch on the intranet by 10 am. Without a booking a small daily selection remains available. Management aims to plan better and reduce food waste. The main dish price stays the same. Staff will be surveyed after eight weeks."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تجرب مقصف شركة مورغنروت نظام حجز منذ أغسطس. يحجز الموظفون الغداء عبر الشبكة الداخلية قبل العاشرة. تبقى قائمة صغيرة دون حجز. تهدف الإدارة لتحسين التخطيط وتقليل الهدر. لا يتغير سعر الطبق الرئيسي. يستطلع الموظفون بعد ثمانية أسابيع."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Die Kantine der Firma Morgenrot testet ab August ein neues Buchungssystem. Beschäftigte reservieren ihr Mittagessen bis zehn Uhr über das Intranet. Ohne Reservierung gibt es weiterhin ein kleines Tagesangebot. Die Leitung will dadurch besser planen und Lebensmittelabfälle reduzieren. Der Preis für das Hauptgericht bleibt unverändert. Nach acht Wochen werden die Mitarbeitenden befragt."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M10",
+      "skill": "hoeren",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Radiosendung",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m10-hoeren-1-1",
+              "prompt": "Die Buchung ist bis zehn Uhr möglich.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La réservation est possible jusqu’à 10 h.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "L’annonce indique 10 h."
+                },
+                "en": {
+                  "prompt": "Booking is possible until 10 am.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "The announcement says 10 am."
+                },
+                "ar": {
+                  "prompt": "الحجز ممكن حتى العاشرة.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "يذكر الإعلان العاشرة."
+                }
+              },
+              "answer": 1,
+              "why": "Die Durchsage nennt zehn Uhr.",
+              "evidence": "Die Durchsage nennt zehn Uhr."
+            },
+            {
+              "id": "oesd-b2-m10-hoeren-1-2",
+              "prompt": "Ohne Buchung gibt es kein Essen.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Sans réservation, aucun repas.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Un petit choix reste disponible."
+                },
+                "en": {
+                  "prompt": "Without a booking there is no food.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "A small selection remains available."
+                },
+                "ar": {
+                  "prompt": "لا طعام دون حجز.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "يبقى خيار صغير متاحا."
+                }
+              },
+              "answer": 1,
+              "why": "Eine kleine Auswahl bleibt verfügbar.",
+              "evidence": "Eine kleine Auswahl bleibt verfügbar."
+            },
+            {
+              "id": "oesd-b2-m10-hoeren-1-3",
+              "prompt": "Das Hauptgericht wird teurer.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le plat principal devient plus cher.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Le prix ne change pas."
+                },
+                "en": {
+                  "prompt": "The main dish becomes more expensive.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "The price does not change."
+                },
+                "ar": {
+                  "prompt": "يرتفع سعر الطبق الرئيسي.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "لا يتغير السعر."
+                }
+              },
+              "answer": 0,
+              "why": "Der Preis ändert sich nicht.",
+              "evidence": "Der Preis ändert sich nicht."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Durchsage: Ab August können Sie Ihr Mittagessen bis zehn Uhr im Intranet reservieren. Ohne Buchung bieten wir weiterhin eine kleine Auswahl an. Die Preise für das Hauptgericht ändern sich nicht. Nach acht Wochen möchten wir Ihre Meinung hören.",
+          "audio_translations": {
+            "fr": "Annonce : dès août, réservez votre repas sur l’intranet avant 10 h. Sans réservation, un petit choix reste disponible. Le prix du plat principal ne change pas. Après huit semaines, nous demanderons votre avis.",
+            "en": "Announcement: From August reserve lunch on the intranet by 10 am. Without a booking there will still be a small selection. Main dish prices remain unchanged. After eight weeks we will ask for your views.",
+            "ar": "إعلان: من أغسطس احجز غداءك عبر الشبكة الداخلية قبل العاشرة. يبقى خيار صغير دون حجز. لا يتغير سعر الطبق الرئيسي. بعد ثمانية أسابيع نطلب رأيكم."
+          },
+          "audio_exam": {
+            "listen_count": 2,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M10",
+      "skill": "schreiben",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Formelles E-Mail",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m10-schreiben-1-1",
+              "prompt": "Sie leiten ein Team. Schreiben Sie der Kantine, weil Ihre Gruppe am Freitag später zu Mittag isst. Fragen Sie nach einer Reservierungsmöglichkeit.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous dirigez une équipe qui déjeunera plus tard vendredi. Écrivez à la cantine et demandez une possibilité de réservation.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You lead a team that will eat late on Friday. Write to the canteen and ask about reserving meals.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "تقود فريقا سيتغدى متأخرا الجمعة. اكتب للمقصف واسأل عن إمكانية الحجز.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Stellungnahme",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m10-schreiben-2-1",
+              "prompt": "Schreiben Sie einen Forumsbeitrag über digitale Essensbestellungen am Arbeitsplatz. Begründen Sie Ihre Meinung, nennen Sie einen Nachteil und schlagen Sie eine Alternative vor.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un message de forum sur les commandes numériques au travail. Justifiez votre avis, citez un inconvénient et proposez une alternative.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a forum post on digital meal ordering at work. Justify your view, name a drawback and suggest an alternative.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب مشاركة عن طلب الطعام رقميا في العمل. علل رأيك واذكر عيبا واقترح بديلا.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M10",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Informationsgespräch",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m10-sprechen-1-1",
+              "prompt": "Sie leiten ein Team. Schreiben Sie der Kantine, weil Ihre Gruppe am Freitag später zu Mittag isst. Fragen Sie nach einer Reservierungsmöglichkeit.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous dirigez une équipe qui déjeunera plus tard vendredi. Écrivez à la cantine et demandez une possibilité de réservation.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You lead a team that will eat late on Friday. Write to the canteen and ask about reserving meals.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "تقود فريقا سيتغدى متأخرا الجمعة. اكتب للمقصف واسأل عن إمكانية الحجز.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Bildbesprechung",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m10-sprechen-2-1",
+              "prompt": "Beschreiben Sie eine typische Szene zum Thema Betriebliche Mittagspause. Erläutern Sie mögliche Ursachen und Folgen.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Décrivez une scène typique sur Pause déjeuner au travail. Expliquez les causes et conséquences possibles.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Describe a typical scene about Workplace lunch breaks. Explain possible causes and consequences.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "صف مشهدا نموذجيا حول استراحة الغداء في العمل واشرح الأسباب والنتائج المحتملة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 3 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m10-sprechen-3-1",
+              "prompt": "Diskutieren Sie, ob Mittagessen am Arbeitsplatz vorbestellt werden sollte. Gehen Sie auf Planbarkeit und spontane Entscheidungen ein.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de la réservation des repas au travail en considérant la planification et les choix spontanés.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss advance lunch ordering at work, including planning and spontaneous choices.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش الحجز المسبق للغداء في العمل مع مراعاة التخطيط والقرارات العفوية.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "telc": {
+    "lesen": {
+      "title": "lesen · B2 · M10",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 2 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m10-lesen-1-1",
+              "prompt": "Bis wann wird reserviert?",
+              "options": [
+                "Bis zehn Uhr",
+                "Bis zwölf Uhr",
+                "Bis zum Vorabend"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Avant quelle heure réserve-t-on ?",
+                  "options": [
+                    "Avant 10 h",
+                    "Avant midi",
+                    "La veille"
+                  ],
+                  "why": "Le délai se termine à 10 h."
+                },
+                "en": {
+                  "prompt": "By when must one book?",
+                  "options": [
+                    "By 10 am",
+                    "By noon",
+                    "The night before"
+                  ],
+                  "why": "The deadline is 10 am."
+                },
+                "ar": {
+                  "prompt": "حتى متى يحجز الغداء؟",
+                  "options": [
+                    "قبل العاشرة",
+                    "قبل الظهر",
+                    "مساء اليوم السابق"
+                  ],
+                  "why": "تنتهي المهلة في العاشرة."
+                }
+              },
+              "answer": 0,
+              "why": "Die Frist endet um zehn Uhr.",
+              "evidence": "Die Frist endet um zehn Uhr."
+            },
+            {
+              "id": "telc-b2-m10-lesen-1-2",
+              "prompt": "Was erhält man ohne Reservierung?",
+              "options": [
+                "Gar kein Essen",
+                "Nur Getränke",
+                "Ein kleines Tagesangebot"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que reste-t-il sans réservation ?",
+                  "options": [
+                    "Aucun repas",
+                    "Seulement des boissons",
+                    "Une petite offre du jour"
+                  ],
+                  "why": "Une petite offre du jour reste disponible."
+                },
+                "en": {
+                  "prompt": "What is available without booking?",
+                  "options": [
+                    "No food",
+                    "Only drinks",
+                    "A small daily selection"
+                  ],
+                  "why": "A small daily selection remains available."
+                },
+                "ar": {
+                  "prompt": "ماذا يتاح دون حجز؟",
+                  "options": [
+                    "لا طعام",
+                    "المشروبات فقط",
+                    "قائمة يومية صغيرة"
+                  ],
+                  "why": "تبقى قائمة يومية صغيرة."
+                }
+              },
+              "answer": 2,
+              "why": "Es gibt weiterhin ein kleines Tagesangebot.",
+              "evidence": "Es gibt weiterhin ein kleines Tagesangebot."
+            },
+            {
+              "id": "telc-b2-m10-lesen-1-3",
+              "prompt": "Was geschieht nach acht Wochen?",
+              "options": [
+                "Die Kantine schließt",
+                "Eine Mitarbeiterbefragung",
+                "Eine Preiserhöhung"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que se passe-t-il après huit semaines ?",
+                  "options": [
+                    "La cantine ferme",
+                    "Une enquête auprès du personnel",
+                    "Une hausse des prix"
+                  ],
+                  "why": "Le personnel sera interrogé."
+                },
+                "en": {
+                  "prompt": "What happens after eight weeks?",
+                  "options": [
+                    "The canteen closes",
+                    "A staff survey",
+                    "A price rise"
+                  ],
+                  "why": "Staff will be surveyed."
+                },
+                "ar": {
+                  "prompt": "ماذا يحدث بعد ثمانية أسابيع؟",
+                  "options": [
+                    "إغلاق المقصف",
+                    "استطلاع الموظفين",
+                    "زيادة الأسعار"
+                  ],
+                  "why": "يستطلع الموظفون."
+                }
+              },
+              "answer": 1,
+              "why": "Die Mitarbeitenden werden befragt.",
+              "evidence": "Die Mitarbeitenden werden befragt."
+            },
+            {
+              "id": "telc-b2-m10-lesen-extra-1",
+              "prompt": "Ab welchem Monat läuft der Versuch?",
+              "options": [
+                "Ab August",
+                "Ab Juni",
+                "Ab Januar"
+              ],
+              "answer": 0,
+              "why": "Der Versuch beginnt im August.",
+              "evidence": "Der Versuch beginnt im August.",
+              "translations": {
+                "fr": {
+                  "prompt": "À partir de quel mois commence l’essai ?",
+                  "options": [
+                    "En août",
+                    "En juin",
+                    "En janvier"
+                  ],
+                  "why": "L’essai commence en août."
+                },
+                "en": {
+                  "prompt": "When does the trial begin?",
+                  "options": [
+                    "In August",
+                    "In June",
+                    "In January"
+                  ],
+                  "why": "The trial starts in August."
+                },
+                "ar": {
+                  "prompt": "متى تبدأ التجربة؟",
+                  "options": [
+                    "في أغسطس",
+                    "في يونيو",
+                    "في يناير"
+                  ],
+                  "why": "تبدأ التجربة في أغسطس."
+                }
+              }
+            },
+            {
+              "id": "telc-b2-m10-lesen-extra-2",
+              "prompt": "Was möchte die Leitung reduzieren?",
+              "options": [
+                "Die Zahl der Mitarbeitenden",
+                "Die Öffnungstage",
+                "Lebensmittelabfälle"
+              ],
+              "answer": 2,
+              "why": "Die Leitung will Lebensmittelabfälle reduzieren.",
+              "evidence": "Die Leitung will Lebensmittelabfälle reduzieren.",
+              "translations": {
+                "fr": {
+                  "prompt": "Que veut réduire la direction ?",
+                  "options": [
+                    "Le nombre de salariés",
+                    "Les jours d’ouverture",
+                    "Les déchets alimentaires"
+                  ],
+                  "why": "La direction veut réduire les déchets alimentaires."
+                },
+                "en": {
+                  "prompt": "What does management want to reduce?",
+                  "options": [
+                    "Staff numbers",
+                    "Opening days",
+                    "Food waste"
+                  ],
+                  "why": "Management wants to reduce food waste."
+                },
+                "ar": {
+                  "prompt": "ماذا تريد الإدارة تقليله؟",
+                  "options": [
+                    "عدد الموظفين",
+                    "أيام العمل",
+                    "هدر الطعام"
+                  ],
+                  "why": "تريد الإدارة تقليل هدر الطعام."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "La cantine de Morgenrot teste dès août un système de réservation. Les salariés réservent avant 10 h sur l’intranet. Sans réservation, une petite offre du jour reste disponible. La direction veut mieux planifier et réduire les déchets. Le prix du plat principal ne change pas. Une enquête suivra après huit semaines."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "Morgenrot’s canteen trials a booking system from August. Staff reserve lunch on the intranet by 10 am. Without a booking a small daily selection remains available. Management aims to plan better and reduce food waste. The main dish price stays the same. Staff will be surveyed after eight weeks."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تجرب مقصف شركة مورغنروت نظام حجز منذ أغسطس. يحجز الموظفون الغداء عبر الشبكة الداخلية قبل العاشرة. تبقى قائمة صغيرة دون حجز. تهدف الإدارة لتحسين التخطيط وتقليل الهدر. لا يتغير سعر الطبق الرئيسي. يستطلع الموظفون بعد ثمانية أسابيع."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Die Kantine der Firma Morgenrot testet ab August ein neues Buchungssystem. Beschäftigte reservieren ihr Mittagessen bis zehn Uhr über das Intranet. Ohne Reservierung gibt es weiterhin ein kleines Tagesangebot. Die Leitung will dadurch besser planen und Lebensmittelabfälle reduzieren. Der Preis für das Hauptgericht bleibt unverändert. Nach acht Wochen werden die Mitarbeitenden befragt."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M10",
+      "skill": "hoeren",
+      "minutes": 20,
+      "parts": [
+        {
+          "title": "Teil 3 · Selektives Hören",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m10-hoeren-1-1",
+              "prompt": "Die Buchung ist bis zehn Uhr möglich.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La réservation est possible jusqu’à 10 h.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "L’annonce indique 10 h."
+                },
+                "en": {
+                  "prompt": "Booking is possible until 10 am.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The announcement says 10 am."
+                },
+                "ar": {
+                  "prompt": "الحجز ممكن حتى العاشرة.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "يذكر الإعلان العاشرة."
+                }
+              },
+              "answer": 0,
+              "why": "Die Durchsage nennt zehn Uhr.",
+              "evidence": "Die Durchsage nennt zehn Uhr."
+            },
+            {
+              "id": "telc-b2-m10-hoeren-1-2",
+              "prompt": "Ohne Buchung gibt es kein Essen.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Sans réservation, aucun repas.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Un petit choix reste disponible."
+                },
+                "en": {
+                  "prompt": "Without a booking there is no food.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "A small selection remains available."
+                },
+                "ar": {
+                  "prompt": "لا طعام دون حجز.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "يبقى خيار صغير متاحا."
+                }
+              },
+              "answer": 0,
+              "why": "Eine kleine Auswahl bleibt verfügbar.",
+              "evidence": "Eine kleine Auswahl bleibt verfügbar."
+            },
+            {
+              "id": "telc-b2-m10-hoeren-1-3",
+              "prompt": "Das Hauptgericht wird teurer.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le plat principal devient plus cher.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le prix ne change pas."
+                },
+                "en": {
+                  "prompt": "The main dish becomes more expensive.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The price does not change."
+                },
+                "ar": {
+                  "prompt": "يرتفع سعر الطبق الرئيسي.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "لا يتغير السعر."
+                }
+              },
+              "answer": 1,
+              "why": "Der Preis ändert sich nicht.",
+              "evidence": "Der Preis ändert sich nicht."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Durchsage: Ab August können Sie Ihr Mittagessen bis zehn Uhr im Intranet reservieren. Ohne Buchung bieten wir weiterhin eine kleine Auswahl an. Die Preise für das Hauptgericht ändern sich nicht. Nach acht Wochen möchten wir Ihre Meinung hören.",
+          "audio_translations": {
+            "fr": "Annonce : dès août, réservez votre repas sur l’intranet avant 10 h. Sans réservation, un petit choix reste disponible. Le prix du plat principal ne change pas. Après huit semaines, nous demanderons votre avis.",
+            "en": "Announcement: From August reserve lunch on the intranet by 10 am. Without a booking there will still be a small selection. Main dish prices remain unchanged. After eight weeks we will ask for your views.",
+            "ar": "إعلان: من أغسطس احجز غداءك عبر الشبكة الداخلية قبل العاشرة. يبقى خيار صغير دون حجز. لا يتغير سعر الطبق الرئيسي. بعد ثمانية أسابيع نطلب رأيكم."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M10",
+      "skill": "schreiben",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Schriftlicher Ausdruck · E-Mail",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m10-schreiben-1-1",
+              "prompt": "Schreiben Sie eine halbformelle E-Mail an die zuständige Stelle. Beziehen Sie sich auf das Thema „Betriebliche Mittagspause“. Erklären Sie Ihr Anliegen, machen Sie einen konkreten Vorschlag und bitten Sie um Rückmeldung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Écrivez un courriel semi-formel au service concerné sur « Pause déjeuner au travail ». Expliquez votre demande, proposez une solution et demandez une réponse.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a semi-formal email to the relevant office about “Workplace lunch breaks”. Explain your request, make a concrete suggestion and ask for a reply.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب رسالة شبه رسمية للجهة المعنية حول «استراحة الغداء في العمل». اشرح طلبك وقدم اقتراحا محددا واطلب الرد.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M10",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 1 · Erfahrungen",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m10-sprechen-1-1",
+              "prompt": "Diskutieren Sie die Aussage: Kantinen sollten täglich ein vegetarisches Hauptgericht anbieten. Begründen Sie Ihren Standpunkt und reagieren Sie auf Einwände.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de cette idée : les cantines devraient proposer chaque jour un plat végétarien. Justifiez votre position et répondez aux objections.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss whether canteens should offer a vegetarian main dish daily. Justify your position and respond to objections.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش فكرة تقديم طبق نباتي رئيسي يوميا في المقاصف. علل موقفك ورد على الاعتراضات.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m10-sprechen-2-1",
+              "prompt": "Diskutieren Sie, ob Mittagessen am Arbeitsplatz vorbestellt werden sollte. Gehen Sie auf Planbarkeit und spontane Entscheidungen ein.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de la réservation des repas au travail en considérant la planification et les choix spontanés.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss advance lunch ordering at work, including planning and spontaneous choices.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش الحجز المسبق للغداء في العمل مع مراعاة التخطيط والقرارات العفوية.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 3 · Gemeinsam planen",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m10-sprechen-3-1",
+              "prompt": "Planen Sie mit Ihrem Partner eine Informationsveranstaltung zum Thema „Betriebliche Mittagspause“. Einigen Sie sich auf Termin, Ort, Kosten und Aufgaben.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez à deux une réunion d’information sur « Pause déjeuner au travail ». Décidez de la date, du lieu, des coûts et des tâches.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Plan an information event together on “Workplace lunch breaks”. Agree on time, venue, costs and responsibilities.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "خططا معا لفعالية معلومات حول «استراحة الغداء في العمل». اتفقا على الموعد والمكان والتكاليف والمهام.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    },
+    "sprachbausteine": {
+      "title": "sprachbausteine · B2 · M10",
+      "skill": "sprachbausteine",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 1 · Grammatik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Die Leitung bat uns, die Zahlen noch einmal ___.",
+              "options": [
+                "prüfen zu",
+                "geprüft",
+                "zu prüfen"
+              ],
+              "answer": 2,
+              "why": "Nach bitten folgt hier der Infinitiv mit zu.",
+              "evidence": "Nach bitten folgt hier der Infinitiv mit zu.",
+              "translations": {
+                "fr": {
+                  "prompt": "La direction nous a demandé de ___ les chiffres.",
+                  "options": [
+                    "prüfen zu",
+                    "geprüft",
+                    "zu prüfen"
+                  ],
+                  "why": "Après bitten, on emploie ici l’infinitif avec zu."
+                },
+                "en": {
+                  "prompt": "Management asked us to ___ the figures again.",
+                  "options": [
+                    "prüfen zu",
+                    "geprüft",
+                    "zu prüfen"
+                  ],
+                  "why": "Bitten is followed here by the zu infinitive."
+                },
+                "ar": {
+                  "prompt": "طلبت منا الإدارة أن ___ الأرقام مجددا.",
+                  "options": [
+                    "prüfen zu",
+                    "geprüft",
+                    "zu prüfen"
+                  ],
+                  "why": "يأتي هنا المصدر مع zu بعد bitten."
+                }
+              },
+              "id": "telc-b2-m10-sprachbausteine-1-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Lexik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Die Kantine will Lebensmittelabfälle ___.",
+              "options": [
+                "übersetzen",
+                "eröffnen",
+                "reduzieren"
+              ],
+              "answer": 2,
+              "why": "Reduzieren bedeutet verringern.",
+              "evidence": "Reduzieren bedeutet verringern.",
+              "translations": {
+                "fr": {
+                  "prompt": "La cantine veut ___ les déchets alimentaires.",
+                  "options": [
+                    "übersetzen",
+                    "eröffnen",
+                    "reduzieren"
+                  ],
+                  "why": "Reduzieren signifie diminuer."
+                },
+                "en": {
+                  "prompt": "The canteen wants to ___ food waste.",
+                  "options": [
+                    "übersetzen",
+                    "eröffnen",
+                    "reduzieren"
+                  ],
+                  "why": "Reduzieren means reduce."
+                },
+                "ar": {
+                  "prompt": "تريد المقصف ___ هدر الطعام.",
+                  "options": [
+                    "übersetzen",
+                    "eröffnen",
+                    "reduzieren"
+                  ],
+                  "why": "تعني reduzieren التقليل."
+                }
+              },
+              "id": "telc-b2-m10-sprachbausteine-2-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة."
+            }
+          }
+        }
+      ]
+    }
+  }
+}

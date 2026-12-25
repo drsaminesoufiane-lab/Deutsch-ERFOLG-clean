@@ -3,8 +3,9 @@ import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import {skillOrder,duration} from '../../lib/exam-center/engine.ts'
 import {withoutSolutions} from '../../lib/exam-center/preview-sanitize.ts'
-const catalog=JSON.parse(readFileSync(new URL('../../lib/exam-center/catalog/b2-m01.json',import.meta.url),'utf8'))
+const catalogs=Array.from({length:10},(_,i)=>JSON.parse(readFileSync(new URL('../../lib/exam-center/catalog/b2-m'+String(i+1).padStart(2,'0')+'.json',import.meta.url),'utf8')))
 test('B2 demonstrations cover each certification and skill with unique IDs and translations',()=>{
+ for(const catalog of catalogs){
  const ids=new Set()
  for(const provider of ['goethe','oesd','telc']){
   assert.deepEqual(Object.keys(catalog[provider]).sort(),skillOrder(provider).sort())
@@ -22,11 +23,13 @@ test('B2 demonstrations cover each certification and skill with unique IDs and t
    }
   }
  }
+ }
 })
 test('B2 exam payload strips answers and audio scripts',()=>{
+ for(const catalog of catalogs){
  const clean=withoutSolutions(catalog)
  for(const modules of Object.values(clean))for(const c of Object.values(modules))for(const p of c.parts){
   assert.equal(p.audio_transcript,undefined)
   for(const q of p.questions){assert.equal(q.answer,undefined);assert.equal(q.why,undefined)}
- }
+ } }
 })

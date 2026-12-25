@@ -1,0 +1,1625 @@
+{
+  "goethe": {
+    "lesen": {
+      "title": "lesen · B2 · M02",
+      "skill": "lesen",
+      "minutes": 65,
+      "parts": [
+        {
+          "title": "Teil 3 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m02-lesen-1-1",
+              "prompt": "Warum wurde das Angebot eingeführt?",
+              "options": [
+                "Nach einer Befragung von Berufstätigen",
+                "Wegen einer Baustelle",
+                "Auf Wunsch der Schulen"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Pourquoi cette offre ?",
+                  "options": [
+                    "Après une enquête auprès des actifs",
+                    "À cause de travaux",
+                    "À la demande des écoles"
+                  ],
+                  "why": "L’enquête auprès des actifs a lancé le projet."
+                },
+                "en": {
+                  "prompt": "Why was the offer introduced?",
+                  "options": [
+                    "After a survey of working people",
+                    "Because of construction",
+                    "At schools’ request"
+                  ],
+                  "why": "The survey of working people prompted the project."
+                },
+                "ar": {
+                  "prompt": "لماذا قدمت هذه الخدمة؟",
+                  "options": [
+                    "بعد استطلاع للعاملين",
+                    "بسبب أعمال البناء",
+                    "بطلب من المدارس"
+                  ],
+                  "why": "كان استطلاع العاملين وراء المشروع."
+                }
+              },
+              "answer": 0,
+              "why": "Die Befragung von Berufstätigen gab den Anstoß.",
+              "evidence": "Die Befragung von Berufstätigen gab den Anstoß."
+            },
+            {
+              "id": "goethe-b2-m02-lesen-1-2",
+              "prompt": "Wann prüft die Leitung die Besucherzahlen?",
+              "options": [
+                "Nach einer Woche",
+                "Nach drei Monaten",
+                "Erst im nächsten Jahr"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand la direction examine-t-elle la fréquentation ?",
+                  "options": [
+                    "Après une semaine",
+                    "Après trois mois",
+                    "Seulement l’an prochain"
+                  ],
+                  "why": "La vérification a lieu après trois mois."
+                },
+                "en": {
+                  "prompt": "When will management review visitor numbers?",
+                  "options": [
+                    "After a week",
+                    "After three months",
+                    "Only next year"
+                  ],
+                  "why": "The review takes place after three months."
+                },
+                "ar": {
+                  "prompt": "متى تراجع الإدارة أعداد الزوار؟",
+                  "options": [
+                    "بعد أسبوع",
+                    "بعد ثلاثة أشهر",
+                    "فقط العام القادم"
+                  ],
+                  "why": "تجري المراجعة بعد ثلاثة أشهر."
+                }
+              },
+              "answer": 1,
+              "why": "Die Prüfung erfolgt nach drei Monaten.",
+              "evidence": "Die Prüfung erfolgt nach drei Monaten."
+            },
+            {
+              "id": "goethe-b2-m02-lesen-1-3",
+              "prompt": "Was ist außerhalb der Öffnungszeiten möglich?",
+              "options": [
+                "Neue Ausweise beantragen",
+                "Bücher zurückgeben",
+                "Beratung erhalten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que peut-on faire hors horaires ?",
+                  "options": [
+                    "Demander une carte",
+                    "Rendre des livres",
+                    "Recevoir des conseils"
+                  ],
+                  "why": "La boîte de retour reste utilisable lorsque la bibliothèque est fermée."
+                },
+                "en": {
+                  "prompt": "What is possible outside opening hours?",
+                  "options": [
+                    "Apply for a card",
+                    "Return books",
+                    "Get advice"
+                  ],
+                  "why": "The drop box remains available when the library is closed."
+                },
+                "ar": {
+                  "prompt": "ما الممكن خارج ساعات الدوام؟",
+                  "options": [
+                    "طلب بطاقة جديدة",
+                    "إرجاع الكتب",
+                    "الحصول على استشارة"
+                  ],
+                  "why": "يبقى صندوق الإرجاع متاحا عند إغلاق المكتبة."
+                }
+              },
+              "answer": 1,
+              "why": "Die Rückgabebox bleibt bei geschlossener Bibliothek nutzbar.",
+              "evidence": "Die Rückgabebox bleibt bei geschlossener Bibliothek nutzbar."
+            },
+            {
+              "id": "goethe-b2-m02-lesen-extra-1",
+              "prompt": "An welchem Wochentag gelten die längeren Öffnungszeiten?",
+              "options": [
+                "Am Samstag",
+                "Am Donnerstag",
+                "Am Dienstag"
+              ],
+              "answer": 1,
+              "why": "Die Bibliothek verlängert im September donnerstags die Öffnungszeit.",
+              "evidence": "Die Bibliothek verlängert im September donnerstags die Öffnungszeit.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quel jour les horaires sont-ils prolongés ?",
+                  "options": [
+                    "Le samedi",
+                    "Le jeudi",
+                    "Le mardi"
+                  ],
+                  "why": "La bibliothèque prolonge les horaires le jeudi en septembre."
+                },
+                "en": {
+                  "prompt": "On which weekday are opening hours extended?",
+                  "options": [
+                    "On Saturday",
+                    "On Thursday",
+                    "On Tuesday"
+                  ],
+                  "why": "The library extends Thursday hours in September."
+                },
+                "ar": {
+                  "prompt": "في أي يوم تمدد ساعات العمل؟",
+                  "options": [
+                    "السبت",
+                    "الخميس",
+                    "الثلاثاء"
+                  ],
+                  "why": "تمدد المكتبة ساعات الخميس في سبتمبر."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m02-lesen-extra-2",
+              "prompt": "Wer übernimmt die zusätzliche Stunde?",
+              "options": [
+                "Zwei Freiwillige",
+                "Ein Sicherheitsdienst",
+                "Schülerinnen und Schüler"
+              ],
+              "answer": 0,
+              "why": "Zwei Mitarbeitende arbeiten freiwillig in der zusätzlichen Stunde.",
+              "evidence": "Zwei Mitarbeitende arbeiten freiwillig in der zusätzlichen Stunde.",
+              "translations": {
+                "fr": {
+                  "prompt": "Qui assure l’heure supplémentaire ?",
+                  "options": [
+                    "Deux volontaires",
+                    "Un service de sécurité",
+                    "Des élèves"
+                  ],
+                  "why": "Deux employés volontaires assurent l’heure supplémentaire."
+                },
+                "en": {
+                  "prompt": "Who covers the extra hour?",
+                  "options": [
+                    "Two volunteers",
+                    "A security team",
+                    "School pupils"
+                  ],
+                  "why": "Two staff members volunteer for the extra hour."
+                },
+                "ar": {
+                  "prompt": "من يتولى الساعة الإضافية؟",
+                  "options": [
+                    "متطوعان",
+                    "فريق أمن",
+                    "تلاميذ"
+                  ],
+                  "why": "يتطوع موظفان للساعة الإضافية."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "La bibliothèque prolonge à titre d’essai les jeudis de septembre jusqu’à 21 h. L’idée vient d’une enquête auprès des actifs. Deux volontaires assurent l’heure supplémentaire. Après trois mois, la direction examinera la fréquentation. La boîte de retour reste accessible hors des horaires."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "In September the city library will trial Thursday opening until 9 pm. The idea followed a survey of working people. Two volunteers cover the extra hour. After three months management will review visitor numbers. Books can still be returned at the drop box while the library is closed."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تمد المكتبة دوام الخميس حتى التاسعة مساء كتجربة في سبتمبر بعد استطلاع للعاملين. يتولى موظفان متطوعان الساعة الإضافية. بعد ثلاثة أشهر تراجع الإدارة أعداد الزوار. يمكن إرجاع الكتب عبر صندوق الإرجاع خارج الدوام."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Die Stadtbibliothek verlängert im September probeweise die Öffnungszeiten am Donnerstag bis 21 Uhr. Das Angebot entstand nach einer Befragung von Berufstätigen. Für die zusätzliche Stunde werden zwei Mitarbeitende auf freiwilliger Basis eingesetzt. Nach drei Monaten prüft die Leitung die Besucherzahlen. Bücher können weiterhin an der Rückgabebox abgegeben werden, auch wenn die Bibliothek geschlossen ist."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M02",
+      "skill": "hoeren",
+      "minutes": 40,
+      "parts": [
+        {
+          "title": "Teil 2 · Gespräch",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m02-hoeren-1-1",
+              "prompt": "Die erste Fahrt am Mittwoch beginnt um elf Uhr.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le premier départ mercredi est à 11 h.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le ferry ne circule qu’à partir de 11 h."
+                },
+                "en": {
+                  "prompt": "The first Wednesday sailing is at 11.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The ferry starts at 11."
+                },
+                "ar": {
+                  "prompt": "تبدأ أول رحلة الأربعاء الساعة 11.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تبدأ العبارة الساعة الحادية عشرة."
+                }
+              },
+              "answer": 0,
+              "why": "Die Fähre fährt erst ab elf Uhr.",
+              "evidence": "Die Fähre fährt erst ab elf Uhr."
+            },
+            {
+              "id": "goethe-b2-m02-hoeren-1-2",
+              "prompt": "Der Ersatzbus kostet mit Fahrkarte extra.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le bus de remplacement est payant en supplément.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le billet est valable sans supplément."
+                },
+                "en": {
+                  "prompt": "The replacement bus costs extra with a ticket.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The ticket is valid at no extra charge."
+                },
+                "ar": {
+                  "prompt": "تتطلب الحافلة البديلة رسوما إضافية مع التذكرة.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "التذكرة صالحة دون رسوم إضافية."
+                }
+              },
+              "answer": 1,
+              "why": "Die Fahrkarte gilt ohne Aufpreis.",
+              "evidence": "Die Fahrkarte gilt ohne Aufpreis."
+            },
+            {
+              "id": "goethe-b2-m02-hoeren-1-3",
+              "prompt": "Wann gilt wieder der normale Fahrplan?",
+              "options": [
+                "Mittwochabend",
+                "Donnerstag",
+                "Freitag"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand reprend l’horaire normal ?",
+                  "options": [
+                    "Mercredi soir",
+                    "Jeudi",
+                    "Vendredi"
+                  ],
+                  "why": "Le jeudi, l’horaire normal reprend."
+                },
+                "en": {
+                  "prompt": "When does the normal timetable resume?",
+                  "options": [
+                    "Wednesday evening",
+                    "Thursday",
+                    "Friday"
+                  ],
+                  "why": "Normal service resumes Thursday."
+                },
+                "ar": {
+                  "prompt": "متى يعود الجدول المعتاد؟",
+                  "options": [
+                    "مساء الأربعاء",
+                    "الخميس",
+                    "الجمعة"
+                  ],
+                  "why": "يعود الجدول المعتاد يوم الخميس."
+                }
+              },
+              "answer": 1,
+              "why": "Am Donnerstag gilt wieder der normale Fahrplan.",
+              "evidence": "Am Donnerstag gilt wieder der normale Fahrplan."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Ansage: Wegen einer technischen Prüfung fährt die Fähre am Mittwoch erst ab elf Uhr. Die erste Fahrt um neun Uhr entfällt. Fahrkarten gelten ohne Aufpreis im Ersatzbus vom Bahnhof. Der Bus hält direkt am Anleger. Am Donnerstag gilt wieder der normale Fahrplan.",
+          "audio_translations": {
+            "fr": "Annonce : en raison d’un contrôle technique, le ferry ne partira que de 11 h mercredi. Le départ de 9 h est annulé. Les billets sont valables sans supplément dans le bus de remplacement depuis la gare. Il s’arrête à l’embarcadère. Jeudi, horaires habituels.",
+            "en": "Announcement: Due to a technical inspection the ferry starts at 11 on Wednesday. The 9 o’clock sailing is cancelled. Tickets are valid at no extra charge on the replacement bus from the station. It stops at the ferry terminal. Normal service resumes Thursday.",
+            "ar": "إعلان: بسبب فحص فني تبدأ العبارة الأربعاء الساعة الحادية عشرة. تلغى رحلة التاسعة. تصح التذاكر دون رسوم إضافية في الحافلة البديلة من المحطة، وتتوقف عند المرسى. يعود الجدول المعتاد الخميس."
+          },
+          "audio_exam": {
+            "listen_count": 2,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M02",
+      "skill": "schreiben",
+      "minutes": 75,
+      "parts": [
+        {
+          "title": "Teil 1 · Stellungnahme",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m02-schreiben-1-1",
+              "prompt": "Schreiben Sie an die Leitung der Bibliothek. Begründen Sie, warum längere Öffnungszeiten hilfreich sind, schlagen Sie einen weiteren Abend vor und fragen Sie nach den Bedingungen für einen Gruppenraum.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Écrivez à la direction de la bibliothèque. Expliquez l’intérêt des horaires prolongés, proposez un autre soir et demandez les conditions d’accès à une salle de groupe.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write to the library management. Explain why longer opening hours help, suggest another evening and ask about conditions for using a group room.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب إلى إدارة المكتبة. علل فائدة تمديد الدوام واقترح مساء آخر واسأل عن شروط استخدام قاعة جماعية.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M02",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m02-sprechen-1-1",
+              "prompt": "Diskutieren Sie, ob Bibliotheken am Wochenende länger öffnen sollten. Vergleichen Sie den Nutzen für Lernende mit den Personalkosten und suchen Sie eine Lösung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de l’ouverture prolongée des bibliothèques le week-end. Comparez les avantages pour les étudiants et les frais de personnel, puis cherchez une solution.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss longer weekend library hours. Weigh the benefit to learners against staffing costs and seek a solution.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش تمديد دوام المكتبات في عطلة الأسبوع. قارن فائدة ذلك للمتعلمين بتكاليف الموظفين وابحث عن حل.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oesd": {
+    "lesen": {
+      "title": "lesen · B2 · M02",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Textverständnis",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m02-lesen-1-1",
+              "prompt": "Warum wurde das Angebot eingeführt?",
+              "options": [
+                "Nach einer Befragung von Berufstätigen",
+                "Wegen einer Baustelle",
+                "Auf Wunsch der Schulen"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Pourquoi cette offre ?",
+                  "options": [
+                    "Après une enquête auprès des actifs",
+                    "À cause de travaux",
+                    "À la demande des écoles"
+                  ],
+                  "why": "L’enquête auprès des actifs a lancé le projet."
+                },
+                "en": {
+                  "prompt": "Why was the offer introduced?",
+                  "options": [
+                    "After a survey of working people",
+                    "Because of construction",
+                    "At schools’ request"
+                  ],
+                  "why": "The survey of working people prompted the project."
+                },
+                "ar": {
+                  "prompt": "لماذا قدمت هذه الخدمة؟",
+                  "options": [
+                    "بعد استطلاع للعاملين",
+                    "بسبب أعمال البناء",
+                    "بطلب من المدارس"
+                  ],
+                  "why": "كان استطلاع العاملين وراء المشروع."
+                }
+              },
+              "answer": 0,
+              "why": "Die Befragung von Berufstätigen gab den Anstoß.",
+              "evidence": "Die Befragung von Berufstätigen gab den Anstoß."
+            },
+            {
+              "id": "oesd-b2-m02-lesen-1-2",
+              "prompt": "Wann prüft die Leitung die Besucherzahlen?",
+              "options": [
+                "Nach einer Woche",
+                "Nach drei Monaten",
+                "Erst im nächsten Jahr"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand la direction examine-t-elle la fréquentation ?",
+                  "options": [
+                    "Après une semaine",
+                    "Après trois mois",
+                    "Seulement l’an prochain"
+                  ],
+                  "why": "La vérification a lieu après trois mois."
+                },
+                "en": {
+                  "prompt": "When will management review visitor numbers?",
+                  "options": [
+                    "After a week",
+                    "After three months",
+                    "Only next year"
+                  ],
+                  "why": "The review takes place after three months."
+                },
+                "ar": {
+                  "prompt": "متى تراجع الإدارة أعداد الزوار؟",
+                  "options": [
+                    "بعد أسبوع",
+                    "بعد ثلاثة أشهر",
+                    "فقط العام القادم"
+                  ],
+                  "why": "تجري المراجعة بعد ثلاثة أشهر."
+                }
+              },
+              "answer": 1,
+              "why": "Die Prüfung erfolgt nach drei Monaten.",
+              "evidence": "Die Prüfung erfolgt nach drei Monaten."
+            },
+            {
+              "id": "oesd-b2-m02-lesen-1-3",
+              "prompt": "Was ist außerhalb der Öffnungszeiten möglich?",
+              "options": [
+                "Neue Ausweise beantragen",
+                "Bücher zurückgeben",
+                "Beratung erhalten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que peut-on faire hors horaires ?",
+                  "options": [
+                    "Demander une carte",
+                    "Rendre des livres",
+                    "Recevoir des conseils"
+                  ],
+                  "why": "La boîte de retour reste utilisable lorsque la bibliothèque est fermée."
+                },
+                "en": {
+                  "prompt": "What is possible outside opening hours?",
+                  "options": [
+                    "Apply for a card",
+                    "Return books",
+                    "Get advice"
+                  ],
+                  "why": "The drop box remains available when the library is closed."
+                },
+                "ar": {
+                  "prompt": "ما الممكن خارج ساعات الدوام؟",
+                  "options": [
+                    "طلب بطاقة جديدة",
+                    "إرجاع الكتب",
+                    "الحصول على استشارة"
+                  ],
+                  "why": "يبقى صندوق الإرجاع متاحا عند إغلاق المكتبة."
+                }
+              },
+              "answer": 1,
+              "why": "Die Rückgabebox bleibt bei geschlossener Bibliothek nutzbar.",
+              "evidence": "Die Rückgabebox bleibt bei geschlossener Bibliothek nutzbar."
+            },
+            {
+              "id": "oesd-b2-m02-lesen-extra-1",
+              "prompt": "An welchem Wochentag gelten die längeren Öffnungszeiten?",
+              "options": [
+                "Am Donnerstag",
+                "Am Dienstag",
+                "Am Samstag"
+              ],
+              "answer": 0,
+              "why": "Die Bibliothek verlängert im September donnerstags die Öffnungszeit.",
+              "evidence": "Die Bibliothek verlängert im September donnerstags die Öffnungszeit.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quel jour les horaires sont-ils prolongés ?",
+                  "options": [
+                    "Le jeudi",
+                    "Le mardi",
+                    "Le samedi"
+                  ],
+                  "why": "La bibliothèque prolonge les horaires le jeudi en septembre."
+                },
+                "en": {
+                  "prompt": "On which weekday are opening hours extended?",
+                  "options": [
+                    "On Thursday",
+                    "On Tuesday",
+                    "On Saturday"
+                  ],
+                  "why": "The library extends Thursday hours in September."
+                },
+                "ar": {
+                  "prompt": "في أي يوم تمدد ساعات العمل؟",
+                  "options": [
+                    "الخميس",
+                    "الثلاثاء",
+                    "السبت"
+                  ],
+                  "why": "تمدد المكتبة ساعات الخميس في سبتمبر."
+                }
+              }
+            },
+            {
+              "id": "oesd-b2-m02-lesen-extra-2",
+              "prompt": "Wer übernimmt die zusätzliche Stunde?",
+              "options": [
+                "Ein Sicherheitsdienst",
+                "Schülerinnen und Schüler",
+                "Zwei Freiwillige"
+              ],
+              "answer": 2,
+              "why": "Zwei Mitarbeitende arbeiten freiwillig in der zusätzlichen Stunde.",
+              "evidence": "Zwei Mitarbeitende arbeiten freiwillig in der zusätzlichen Stunde.",
+              "translations": {
+                "fr": {
+                  "prompt": "Qui assure l’heure supplémentaire ?",
+                  "options": [
+                    "Un service de sécurité",
+                    "Des élèves",
+                    "Deux volontaires"
+                  ],
+                  "why": "Deux employés volontaires assurent l’heure supplémentaire."
+                },
+                "en": {
+                  "prompt": "Who covers the extra hour?",
+                  "options": [
+                    "A security team",
+                    "School pupils",
+                    "Two volunteers"
+                  ],
+                  "why": "Two staff members volunteer for the extra hour."
+                },
+                "ar": {
+                  "prompt": "من يتولى الساعة الإضافية؟",
+                  "options": [
+                    "فريق أمن",
+                    "تلاميذ",
+                    "متطوعان"
+                  ],
+                  "why": "يتطوع موظفان للساعة الإضافية."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "La bibliothèque prolonge à titre d’essai les jeudis de septembre jusqu’à 21 h. L’idée vient d’une enquête auprès des actifs. Deux volontaires assurent l’heure supplémentaire. Après trois mois, la direction examinera la fréquentation. La boîte de retour reste accessible hors des horaires."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "In September the city library will trial Thursday opening until 9 pm. The idea followed a survey of working people. Two volunteers cover the extra hour. After three months management will review visitor numbers. Books can still be returned at the drop box while the library is closed."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تمد المكتبة دوام الخميس حتى التاسعة مساء كتجربة في سبتمبر بعد استطلاع للعاملين. يتولى موظفان متطوعان الساعة الإضافية. بعد ثلاثة أشهر تراجع الإدارة أعداد الزوار. يمكن إرجاع الكتب عبر صندوق الإرجاع خارج الدوام."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Die Stadtbibliothek verlängert im September probeweise die Öffnungszeiten am Donnerstag bis 21 Uhr. Das Angebot entstand nach einer Befragung von Berufstätigen. Für die zusätzliche Stunde werden zwei Mitarbeitende auf freiwilliger Basis eingesetzt. Nach drei Monaten prüft die Leitung die Besucherzahlen. Bücher können weiterhin an der Rückgabebox abgegeben werden, auch wenn die Bibliothek geschlossen ist."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M02",
+      "skill": "hoeren",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Aufgabe 2 · Gespräch",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m02-hoeren-1-1",
+              "prompt": "Die erste Fahrt am Mittwoch beginnt um elf Uhr.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le premier départ mercredi est à 11 h.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le ferry ne circule qu’à partir de 11 h."
+                },
+                "en": {
+                  "prompt": "The first Wednesday sailing is at 11.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The ferry starts at 11."
+                },
+                "ar": {
+                  "prompt": "تبدأ أول رحلة الأربعاء الساعة 11.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تبدأ العبارة الساعة الحادية عشرة."
+                }
+              },
+              "answer": 0,
+              "why": "Die Fähre fährt erst ab elf Uhr.",
+              "evidence": "Die Fähre fährt erst ab elf Uhr."
+            },
+            {
+              "id": "oesd-b2-m02-hoeren-1-2",
+              "prompt": "Der Ersatzbus kostet mit Fahrkarte extra.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le bus de remplacement est payant en supplément.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le billet est valable sans supplément."
+                },
+                "en": {
+                  "prompt": "The replacement bus costs extra with a ticket.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The ticket is valid at no extra charge."
+                },
+                "ar": {
+                  "prompt": "تتطلب الحافلة البديلة رسوما إضافية مع التذكرة.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "التذكرة صالحة دون رسوم إضافية."
+                }
+              },
+              "answer": 1,
+              "why": "Die Fahrkarte gilt ohne Aufpreis.",
+              "evidence": "Die Fahrkarte gilt ohne Aufpreis."
+            },
+            {
+              "id": "oesd-b2-m02-hoeren-1-3",
+              "prompt": "Wann gilt wieder der normale Fahrplan?",
+              "options": [
+                "Mittwochabend",
+                "Donnerstag",
+                "Freitag"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand reprend l’horaire normal ?",
+                  "options": [
+                    "Mercredi soir",
+                    "Jeudi",
+                    "Vendredi"
+                  ],
+                  "why": "Le jeudi, l’horaire normal reprend."
+                },
+                "en": {
+                  "prompt": "When does the normal timetable resume?",
+                  "options": [
+                    "Wednesday evening",
+                    "Thursday",
+                    "Friday"
+                  ],
+                  "why": "Normal service resumes Thursday."
+                },
+                "ar": {
+                  "prompt": "متى يعود الجدول المعتاد؟",
+                  "options": [
+                    "مساء الأربعاء",
+                    "الخميس",
+                    "الجمعة"
+                  ],
+                  "why": "يعود الجدول المعتاد يوم الخميس."
+                }
+              },
+              "answer": 1,
+              "why": "Am Donnerstag gilt wieder der normale Fahrplan.",
+              "evidence": "Am Donnerstag gilt wieder der normale Fahrplan."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Ansage: Wegen einer technischen Prüfung fährt die Fähre am Mittwoch erst ab elf Uhr. Die erste Fahrt um neun Uhr entfällt. Fahrkarten gelten ohne Aufpreis im Ersatzbus vom Bahnhof. Der Bus hält direkt am Anleger. Am Donnerstag gilt wieder der normale Fahrplan.",
+          "audio_translations": {
+            "fr": "Annonce : en raison d’un contrôle technique, le ferry ne partira que de 11 h mercredi. Le départ de 9 h est annulé. Les billets sont valables sans supplément dans le bus de remplacement depuis la gare. Il s’arrête à l’embarcadère. Jeudi, horaires habituels.",
+            "en": "Announcement: Due to a technical inspection the ferry starts at 11 on Wednesday. The 9 o’clock sailing is cancelled. Tickets are valid at no extra charge on the replacement bus from the station. It stops at the ferry terminal. Normal service resumes Thursday.",
+            "ar": "إعلان: بسبب فحص فني تبدأ العبارة الأربعاء الساعة الحادية عشرة. تلغى رحلة التاسعة. تصح التذاكر دون رسوم إضافية في الحافلة البديلة من المحطة، وتتوقف عند المرسى. يعود الجدول المعتاد الخميس."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M02",
+      "skill": "schreiben",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 2 · Stellungnahme",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m02-schreiben-1-1",
+              "prompt": "Schreiben Sie an die Leitung der Bibliothek. Begründen Sie, warum längere Öffnungszeiten hilfreich sind, schlagen Sie einen weiteren Abend vor und fragen Sie nach den Bedingungen für einen Gruppenraum.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Écrivez à la direction de la bibliothèque. Expliquez l’intérêt des horaires prolongés, proposez un autre soir et demandez les conditions d’accès à une salle de groupe.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write to the library management. Explain why longer opening hours help, suggest another evening and ask about conditions for using a group room.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب إلى إدارة المكتبة. علل فائدة تمديد الدوام واقترح مساء آخر واسأل عن شروط استخدام قاعة جماعية.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M02",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Aufgabe 3 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m02-sprechen-1-1",
+              "prompt": "Diskutieren Sie, ob Bibliotheken am Wochenende länger öffnen sollten. Vergleichen Sie den Nutzen für Lernende mit den Personalkosten und suchen Sie eine Lösung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de l’ouverture prolongée des bibliothèques le week-end. Comparez les avantages pour les étudiants et les frais de personnel, puis cherchez une solution.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss longer weekend library hours. Weigh the benefit to learners against staffing costs and seek a solution.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش تمديد دوام المكتبات في عطلة الأسبوع. قارن فائدة ذلك للمتعلمين بتكاليف الموظفين وابحث عن حل.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "telc": {
+    "lesen": {
+      "title": "lesen · B2 · M02",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 2 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m02-lesen-1-1",
+              "prompt": "Warum wurde das Angebot eingeführt?",
+              "options": [
+                "Nach einer Befragung von Berufstätigen",
+                "Wegen einer Baustelle",
+                "Auf Wunsch der Schulen"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Pourquoi cette offre ?",
+                  "options": [
+                    "Après une enquête auprès des actifs",
+                    "À cause de travaux",
+                    "À la demande des écoles"
+                  ],
+                  "why": "L’enquête auprès des actifs a lancé le projet."
+                },
+                "en": {
+                  "prompt": "Why was the offer introduced?",
+                  "options": [
+                    "After a survey of working people",
+                    "Because of construction",
+                    "At schools’ request"
+                  ],
+                  "why": "The survey of working people prompted the project."
+                },
+                "ar": {
+                  "prompt": "لماذا قدمت هذه الخدمة؟",
+                  "options": [
+                    "بعد استطلاع للعاملين",
+                    "بسبب أعمال البناء",
+                    "بطلب من المدارس"
+                  ],
+                  "why": "كان استطلاع العاملين وراء المشروع."
+                }
+              },
+              "answer": 0,
+              "why": "Die Befragung von Berufstätigen gab den Anstoß.",
+              "evidence": "Die Befragung von Berufstätigen gab den Anstoß."
+            },
+            {
+              "id": "telc-b2-m02-lesen-1-2",
+              "prompt": "Wann prüft die Leitung die Besucherzahlen?",
+              "options": [
+                "Nach einer Woche",
+                "Nach drei Monaten",
+                "Erst im nächsten Jahr"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand la direction examine-t-elle la fréquentation ?",
+                  "options": [
+                    "Après une semaine",
+                    "Après trois mois",
+                    "Seulement l’an prochain"
+                  ],
+                  "why": "La vérification a lieu après trois mois."
+                },
+                "en": {
+                  "prompt": "When will management review visitor numbers?",
+                  "options": [
+                    "After a week",
+                    "After three months",
+                    "Only next year"
+                  ],
+                  "why": "The review takes place after three months."
+                },
+                "ar": {
+                  "prompt": "متى تراجع الإدارة أعداد الزوار؟",
+                  "options": [
+                    "بعد أسبوع",
+                    "بعد ثلاثة أشهر",
+                    "فقط العام القادم"
+                  ],
+                  "why": "تجري المراجعة بعد ثلاثة أشهر."
+                }
+              },
+              "answer": 1,
+              "why": "Die Prüfung erfolgt nach drei Monaten.",
+              "evidence": "Die Prüfung erfolgt nach drei Monaten."
+            },
+            {
+              "id": "telc-b2-m02-lesen-1-3",
+              "prompt": "Was ist außerhalb der Öffnungszeiten möglich?",
+              "options": [
+                "Neue Ausweise beantragen",
+                "Bücher zurückgeben",
+                "Beratung erhalten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que peut-on faire hors horaires ?",
+                  "options": [
+                    "Demander une carte",
+                    "Rendre des livres",
+                    "Recevoir des conseils"
+                  ],
+                  "why": "La boîte de retour reste utilisable lorsque la bibliothèque est fermée."
+                },
+                "en": {
+                  "prompt": "What is possible outside opening hours?",
+                  "options": [
+                    "Apply for a card",
+                    "Return books",
+                    "Get advice"
+                  ],
+                  "why": "The drop box remains available when the library is closed."
+                },
+                "ar": {
+                  "prompt": "ما الممكن خارج ساعات الدوام؟",
+                  "options": [
+                    "طلب بطاقة جديدة",
+                    "إرجاع الكتب",
+                    "الحصول على استشارة"
+                  ],
+                  "why": "يبقى صندوق الإرجاع متاحا عند إغلاق المكتبة."
+                }
+              },
+              "answer": 1,
+              "why": "Die Rückgabebox bleibt bei geschlossener Bibliothek nutzbar.",
+              "evidence": "Die Rückgabebox bleibt bei geschlossener Bibliothek nutzbar."
+            },
+            {
+              "id": "telc-b2-m02-lesen-extra-1",
+              "prompt": "An welchem Wochentag gelten die längeren Öffnungszeiten?",
+              "options": [
+                "Am Dienstag",
+                "Am Samstag",
+                "Am Donnerstag"
+              ],
+              "answer": 2,
+              "why": "Die Bibliothek verlängert im September donnerstags die Öffnungszeit.",
+              "evidence": "Die Bibliothek verlängert im September donnerstags die Öffnungszeit.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quel jour les horaires sont-ils prolongés ?",
+                  "options": [
+                    "Le mardi",
+                    "Le samedi",
+                    "Le jeudi"
+                  ],
+                  "why": "La bibliothèque prolonge les horaires le jeudi en septembre."
+                },
+                "en": {
+                  "prompt": "On which weekday are opening hours extended?",
+                  "options": [
+                    "On Tuesday",
+                    "On Saturday",
+                    "On Thursday"
+                  ],
+                  "why": "The library extends Thursday hours in September."
+                },
+                "ar": {
+                  "prompt": "في أي يوم تمدد ساعات العمل؟",
+                  "options": [
+                    "الثلاثاء",
+                    "السبت",
+                    "الخميس"
+                  ],
+                  "why": "تمدد المكتبة ساعات الخميس في سبتمبر."
+                }
+              }
+            },
+            {
+              "id": "telc-b2-m02-lesen-extra-2",
+              "prompt": "Wer übernimmt die zusätzliche Stunde?",
+              "options": [
+                "Schülerinnen und Schüler",
+                "Zwei Freiwillige",
+                "Ein Sicherheitsdienst"
+              ],
+              "answer": 1,
+              "why": "Zwei Mitarbeitende arbeiten freiwillig in der zusätzlichen Stunde.",
+              "evidence": "Zwei Mitarbeitende arbeiten freiwillig in der zusätzlichen Stunde.",
+              "translations": {
+                "fr": {
+                  "prompt": "Qui assure l’heure supplémentaire ?",
+                  "options": [
+                    "Des élèves",
+                    "Deux volontaires",
+                    "Un service de sécurité"
+                  ],
+                  "why": "Deux employés volontaires assurent l’heure supplémentaire."
+                },
+                "en": {
+                  "prompt": "Who covers the extra hour?",
+                  "options": [
+                    "School pupils",
+                    "Two volunteers",
+                    "A security team"
+                  ],
+                  "why": "Two staff members volunteer for the extra hour."
+                },
+                "ar": {
+                  "prompt": "من يتولى الساعة الإضافية؟",
+                  "options": [
+                    "تلاميذ",
+                    "متطوعان",
+                    "فريق أمن"
+                  ],
+                  "why": "يتطوع موظفان للساعة الإضافية."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "La bibliothèque prolonge à titre d’essai les jeudis de septembre jusqu’à 21 h. L’idée vient d’une enquête auprès des actifs. Deux volontaires assurent l’heure supplémentaire. Après trois mois, la direction examinera la fréquentation. La boîte de retour reste accessible hors des horaires."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "In September the city library will trial Thursday opening until 9 pm. The idea followed a survey of working people. Two volunteers cover the extra hour. After three months management will review visitor numbers. Books can still be returned at the drop box while the library is closed."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تمد المكتبة دوام الخميس حتى التاسعة مساء كتجربة في سبتمبر بعد استطلاع للعاملين. يتولى موظفان متطوعان الساعة الإضافية. بعد ثلاثة أشهر تراجع الإدارة أعداد الزوار. يمكن إرجاع الكتب عبر صندوق الإرجاع خارج الدوام."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Die Stadtbibliothek verlängert im September probeweise die Öffnungszeiten am Donnerstag bis 21 Uhr. Das Angebot entstand nach einer Befragung von Berufstätigen. Für die zusätzliche Stunde werden zwei Mitarbeitende auf freiwilliger Basis eingesetzt. Nach drei Monaten prüft die Leitung die Besucherzahlen. Bücher können weiterhin an der Rückgabebox abgegeben werden, auch wenn die Bibliothek geschlossen ist."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M02",
+      "skill": "hoeren",
+      "minutes": 20,
+      "parts": [
+        {
+          "title": "Teil 3 · Selektives Hören",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m02-hoeren-1-1",
+              "prompt": "Die erste Fahrt am Mittwoch beginnt um elf Uhr.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le premier départ mercredi est à 11 h.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le ferry ne circule qu’à partir de 11 h."
+                },
+                "en": {
+                  "prompt": "The first Wednesday sailing is at 11.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The ferry starts at 11."
+                },
+                "ar": {
+                  "prompt": "تبدأ أول رحلة الأربعاء الساعة 11.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تبدأ العبارة الساعة الحادية عشرة."
+                }
+              },
+              "answer": 0,
+              "why": "Die Fähre fährt erst ab elf Uhr.",
+              "evidence": "Die Fähre fährt erst ab elf Uhr."
+            },
+            {
+              "id": "telc-b2-m02-hoeren-1-2",
+              "prompt": "Der Ersatzbus kostet mit Fahrkarte extra.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le bus de remplacement est payant en supplément.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le billet est valable sans supplément."
+                },
+                "en": {
+                  "prompt": "The replacement bus costs extra with a ticket.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The ticket is valid at no extra charge."
+                },
+                "ar": {
+                  "prompt": "تتطلب الحافلة البديلة رسوما إضافية مع التذكرة.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "التذكرة صالحة دون رسوم إضافية."
+                }
+              },
+              "answer": 1,
+              "why": "Die Fahrkarte gilt ohne Aufpreis.",
+              "evidence": "Die Fahrkarte gilt ohne Aufpreis."
+            },
+            {
+              "id": "telc-b2-m02-hoeren-1-3",
+              "prompt": "Wann gilt wieder der normale Fahrplan?",
+              "options": [
+                "Mittwochabend",
+                "Donnerstag",
+                "Freitag"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand reprend l’horaire normal ?",
+                  "options": [
+                    "Mercredi soir",
+                    "Jeudi",
+                    "Vendredi"
+                  ],
+                  "why": "Le jeudi, l’horaire normal reprend."
+                },
+                "en": {
+                  "prompt": "When does the normal timetable resume?",
+                  "options": [
+                    "Wednesday evening",
+                    "Thursday",
+                    "Friday"
+                  ],
+                  "why": "Normal service resumes Thursday."
+                },
+                "ar": {
+                  "prompt": "متى يعود الجدول المعتاد؟",
+                  "options": [
+                    "مساء الأربعاء",
+                    "الخميس",
+                    "الجمعة"
+                  ],
+                  "why": "يعود الجدول المعتاد يوم الخميس."
+                }
+              },
+              "answer": 1,
+              "why": "Am Donnerstag gilt wieder der normale Fahrplan.",
+              "evidence": "Am Donnerstag gilt wieder der normale Fahrplan."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Ansage: Wegen einer technischen Prüfung fährt die Fähre am Mittwoch erst ab elf Uhr. Die erste Fahrt um neun Uhr entfällt. Fahrkarten gelten ohne Aufpreis im Ersatzbus vom Bahnhof. Der Bus hält direkt am Anleger. Am Donnerstag gilt wieder der normale Fahrplan.",
+          "audio_translations": {
+            "fr": "Annonce : en raison d’un contrôle technique, le ferry ne partira que de 11 h mercredi. Le départ de 9 h est annulé. Les billets sont valables sans supplément dans le bus de remplacement depuis la gare. Il s’arrête à l’embarcadère. Jeudi, horaires habituels.",
+            "en": "Announcement: Due to a technical inspection the ferry starts at 11 on Wednesday. The 9 o’clock sailing is cancelled. Tickets are valid at no extra charge on the replacement bus from the station. It stops at the ferry terminal. Normal service resumes Thursday.",
+            "ar": "إعلان: بسبب فحص فني تبدأ العبارة الأربعاء الساعة الحادية عشرة. تلغى رحلة التاسعة. تصح التذاكر دون رسوم إضافية في الحافلة البديلة من المحطة، وتتوقف عند المرسى. يعود الجدول المعتاد الخميس."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M02",
+      "skill": "schreiben",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Schriftlicher Ausdruck · E-Mail",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m02-schreiben-1-1",
+              "prompt": "Schreiben Sie eine halbformelle E-Mail an die Projektleitung. Erklären Sie Ihr Anliegen, nennen Sie einen konkreten Vorschlag und bitten Sie um Rückmeldung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Écrivez un courriel semi-formel à la direction du projet. Expliquez votre demande, faites une proposition concrète et demandez une réponse.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a semi-formal email to the project lead. Explain your request, make a concrete suggestion and ask for a reply.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب رسالة شبه رسمية لمسؤول المشروع. اشرح طلبك وقدم اقتراحا محددا واطلب الرد.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M02",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 3 · Gemeinsam planen",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m02-sprechen-1-1",
+              "prompt": "Diskutieren Sie, ob Bibliotheken am Wochenende länger öffnen sollten. Vergleichen Sie den Nutzen für Lernende mit den Personalkosten und suchen Sie eine Lösung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de l’ouverture prolongée des bibliothèques le week-end. Comparez les avantages pour les étudiants et les frais de personnel, puis cherchez une solution.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss longer weekend library hours. Weigh the benefit to learners against staffing costs and seek a solution.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش تمديد دوام المكتبات في عطلة الأسبوع. قارن فائدة ذلك للمتعلمين بتكاليف الموظفين وابحث عن حل.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    },
+    "sprachbausteine": {
+      "title": "sprachbausteine · B2 · M02",
+      "skill": "sprachbausteine",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 1 · Grammatik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Die Leitung hofft, dass die Zahlen bis Freitag ___ sind.",
+              "options": [
+                "wären",
+                "fertig",
+                "werden"
+              ],
+              "answer": 1,
+              "why": "Nach dass steht das finite Verb sind am Ende.",
+              "evidence": "Nach dass steht das finite Verb sind am Ende.",
+              "translations": {
+                "fr": {
+                  "prompt": "La direction espère que les chiffres seront ___ avant vendredi.",
+                  "options": [
+                    "wären",
+                    "fertig",
+                    "werden"
+                  ],
+                  "why": "Le verbe conjugué sind termine la subordonnée."
+                },
+                "en": {
+                  "prompt": "Management hopes the figures will be ___ by Friday.",
+                  "options": [
+                    "wären",
+                    "fertig",
+                    "werden"
+                  ],
+                  "why": "The finite verb sind ends the clause."
+                },
+                "ar": {
+                  "prompt": "تأمل الإدارة أن تكون الأرقام ___ بحلول الجمعة.",
+                  "options": [
+                    "wären",
+                    "fertig",
+                    "werden"
+                  ],
+                  "why": "يأتي الفعل المصرف sind في نهاية الجملة."
+                }
+              },
+              "id": "telc-b2-m02-sprachbausteine-1-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "La bibliothèque prolonge à titre d’essai les jeudis de septembre jusqu’à 21 h. L’idée vient d’une enquête auprès des actifs. Deux volontaires assurent l’heure supplémentaire. Après trois mois, la direction examinera la fréquentation. La boîte de retour reste accessible hors des horaires."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "In September the city library will trial Thursday opening until 9 pm. The idea followed a survey of working people. Two volunteers cover the extra hour. After three months management will review visitor numbers. Books can still be returned at the drop box while the library is closed."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "تمد المكتبة دوام الخميس حتى التاسعة مساء كتجربة في سبتمبر بعد استطلاع للعاملين. يتولى موظفان متطوعان الساعة الإضافية. بعد ثلاثة أشهر تراجع الإدارة أعداد الزوار. يمكن إرجاع الكتب عبر صندوق الإرجاع خارج الدوام."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Projektmitteilung",
+              "body": "Die Stadtbibliothek verlängert im September probeweise die Öffnungszeiten am Donnerstag bis 21 Uhr. Das Angebot entstand nach einer Befragung von Berufstätigen. Für die zusätzliche Stunde werden zwei Mitarbeitende auf freiwilliger Basis eingesetzt. Nach drei Monaten prüft die Leitung die Besucherzahlen. Bücher können weiterhin an der Rückgabebox abgegeben werden, auch wenn die Bibliothek geschlossen ist."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Lexik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Die Bibliothek stellt die längeren Öffnungszeiten auf den ___ .",
+              "options": [
+                "Bücherregalen",
+                "Internetseiten",
+                "Schreibtischen"
+              ],
+              "answer": 1,
+              "why": "Öffnungszeiten stehen üblicherweise auf Internetseiten.",
+              "evidence": "Öffnungszeiten stehen üblicherweise auf Internetseiten.",
+              "translations": {
+                "fr": {
+                  "prompt": "La bibliothèque publie les horaires sur son ___.",
+                  "options": [
+                    "Bücherregalen",
+                    "Internetseiten",
+                    "Schreibtischen"
+                  ],
+                  "why": "Les horaires figurent sur les pages web."
+                },
+                "en": {
+                  "prompt": "The library posts the hours on its ___.",
+                  "options": [
+                    "Bücherregalen",
+                    "Internetseiten",
+                    "Schreibtischen"
+                  ],
+                  "why": "Opening hours are usually on web pages."
+                },
+                "ar": {
+                  "prompt": "تنشر المكتبة الساعات على موقعها ___.",
+                  "options": [
+                    "Bücherregalen",
+                    "Internetseiten",
+                    "Schreibtischen"
+                  ],
+                  "why": "تنشر ساعات العمل عادة على صفحات الويب."
+                }
+              },
+              "id": "telc-b2-m02-sprachbausteine-2-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة."
+            }
+          }
+        }
+      ]
+    }
+  }
+}
