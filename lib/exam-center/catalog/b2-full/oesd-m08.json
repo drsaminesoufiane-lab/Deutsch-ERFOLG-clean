@@ -1,0 +1,2680 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Reportage",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-1",
+            "prompt": "Abholung",
+            "options": [
+              "Ersatzteile kommen aus dem Zentrallager.",
+              "Nach der Prüfung wird das Rad freigegeben.",
+              "Defekte Räder werden nachts abgeholt."
+            ],
+            "answer": 2,
+            "why": "Beleg: Defekte Räder werden nachts abgeholt.",
+            "evidence": "Defekte Räder werden nachts abgeholt.",
+            "translations": {
+              "fr": {
+                "prompt": "collecte",
+                "options": [
+                  "Les pièces viennent du dépôt central.",
+                  "Le vélo est libéré après contrôle.",
+                  "Les vélos cassés sont retirés la nuit."
+                ],
+                "why": "Passage justificatif : Les vélos cassés sont retirés la nuit."
+              },
+              "en": {
+                "prompt": "collection",
+                "options": [
+                  "Parts come from the central depot.",
+                  "The bike is released after inspection.",
+                  "Broken bikes are collected at night."
+                ],
+                "why": "Evidence: Broken bikes are collected at night."
+              },
+              "ar": {
+                "prompt": "الجمع",
+                "options": [
+                  "تأتي القطع من المستودع المركزي.",
+                  "تعاد الدراجة بعد الفحص.",
+                  "تجمع الدراجات المعطلة ليلا."
+                ],
+                "why": "الدليل: تجمع الدراجات المعطلة ليلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-2",
+            "prompt": "erste Prüfung",
+            "options": [
+              "Schäden werden anonymisiert ausgewertet.",
+              "Die Reparatur dauert meist zwei Tage.",
+              "Die Werkstatt prüft Bremsen zuerst."
+            ],
+            "answer": 2,
+            "why": "Beleg: Die Werkstatt prüft Bremsen zuerst.",
+            "evidence": "Die Werkstatt prüft Bremsen zuerst.",
+            "translations": {
+              "fr": {
+                "prompt": "premier contrôle",
+                "options": [
+                  "Les dégâts sont analysés sans noms.",
+                  "La réparation prend souvent deux jours.",
+                  "L’atelier vérifie d’abord les freins."
+                ],
+                "why": "Passage justificatif : L’atelier vérifie d’abord les freins."
+              },
+              "en": {
+                "prompt": "first check",
+                "options": [
+                  "Damage is analysed anonymously.",
+                  "Repairs usually take two days.",
+                  "The workshop checks brakes first."
+                ],
+                "why": "Evidence: The workshop checks brakes first."
+              },
+              "ar": {
+                "prompt": "الفحص الأول",
+                "options": [
+                  "تحلل الأضرار دون أسماء.",
+                  "يستغرق الإصلاح يومين عادة.",
+                  "تفحص الورشة المكابح أولا."
+                ],
+                "why": "الدليل: تفحص الورشة المكابح أولا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-3",
+            "prompt": "Ersatzteile",
+            "options": [
+              "Nach der Prüfung wird das Rad freigegeben.",
+              "Ersatzteile kommen aus dem Zentrallager.",
+              "Defekte Räder werden nachts abgeholt."
+            ],
+            "answer": 1,
+            "why": "Beleg: Ersatzteile kommen aus dem Zentrallager.",
+            "evidence": "Ersatzteile kommen aus dem Zentrallager.",
+            "translations": {
+              "fr": {
+                "prompt": "pièces",
+                "options": [
+                  "Le vélo est libéré après contrôle.",
+                  "Les pièces viennent du dépôt central.",
+                  "Les vélos cassés sont retirés la nuit."
+                ],
+                "why": "Passage justificatif : Les pièces viennent du dépôt central."
+              },
+              "en": {
+                "prompt": "spare parts",
+                "options": [
+                  "The bike is released after inspection.",
+                  "Parts come from the central depot.",
+                  "Broken bikes are collected at night."
+                ],
+                "why": "Evidence: Parts come from the central depot."
+              },
+              "ar": {
+                "prompt": "قطع الغيار",
+                "options": [
+                  "تعاد الدراجة بعد الفحص.",
+                  "تأتي القطع من المستودع المركزي.",
+                  "تجمع الدراجات المعطلة ليلا."
+                ],
+                "why": "الدليل: تأتي القطع من المستودع المركزي."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-4",
+            "prompt": "Reparaturdauer",
+            "options": [
+              "Die Werkstatt prüft Bremsen zuerst.",
+              "Die Reparatur dauert meist zwei Tage.",
+              "Schäden werden anonymisiert ausgewertet."
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Reparatur dauert meist zwei Tage.",
+            "evidence": "Die Reparatur dauert meist zwei Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "durée réparation",
+                "options": [
+                  "L’atelier vérifie d’abord les freins.",
+                  "La réparation prend souvent deux jours.",
+                  "Les dégâts sont analysés sans noms."
+                ],
+                "why": "Passage justificatif : La réparation prend souvent deux jours."
+              },
+              "en": {
+                "prompt": "repair duration",
+                "options": [
+                  "The workshop checks brakes first.",
+                  "Repairs usually take two days.",
+                  "Damage is analysed anonymously."
+                ],
+                "why": "Evidence: Repairs usually take two days."
+              },
+              "ar": {
+                "prompt": "مدة الإصلاح",
+                "options": [
+                  "تفحص الورشة المكابح أولا.",
+                  "يستغرق الإصلاح يومين عادة.",
+                  "تحلل الأضرار دون أسماء."
+                ],
+                "why": "الدليل: يستغرق الإصلاح يومين عادة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-5",
+            "prompt": "Freigabe",
+            "options": [
+              "Defekte Räder werden nachts abgeholt.",
+              "Ersatzteile kommen aus dem Zentrallager.",
+              "Nach der Prüfung wird das Rad freigegeben."
+            ],
+            "answer": 2,
+            "why": "Beleg: Nach der Prüfung wird das Rad freigegeben.",
+            "evidence": "Nach der Prüfung wird das Rad freigegeben.",
+            "translations": {
+              "fr": {
+                "prompt": "remise en service",
+                "options": [
+                  "Les vélos cassés sont retirés la nuit.",
+                  "Les pièces viennent du dépôt central.",
+                  "Le vélo est libéré après contrôle."
+                ],
+                "why": "Passage justificatif : Le vélo est libéré après contrôle."
+              },
+              "en": {
+                "prompt": "release",
+                "options": [
+                  "Broken bikes are collected at night.",
+                  "Parts come from the central depot.",
+                  "The bike is released after inspection."
+                ],
+                "why": "Evidence: The bike is released after inspection."
+              },
+              "ar": {
+                "prompt": "إعادة الخدمة",
+                "options": [
+                  "تجمع الدراجات المعطلة ليلا.",
+                  "تأتي القطع من المستودع المركزي.",
+                  "تعاد الدراجة بعد الفحص."
+                ],
+                "why": "الدليل: تعاد الدراجة بعد الفحص."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le reportage et choisissez A, B ou C.",
+            "titles": [
+              "Réparation des vélos partagés"
+            ],
+            "texts": [
+              "Le loueur a créé un atelier pour les vélos endommagés. Il veut réduire les pannes et améliorer la sécurité. Les vélos cassés sont retirés la nuit. L’atelier vérifie d’abord les freins. Les pièces viennent du dépôt central. La réparation prend souvent deux jours. Le vélo est libéré après contrôle. Les dégâts sont analysés sans noms."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Shared bicycle repairs"
+            ],
+            "texts": [
+              "The rental operator opened a repair workshop to resolve faults faster and improve safety. Broken bikes are collected at night. The workshop checks brakes first. Parts come from the central depot. Repairs usually take two days. The bike is released after inspection. Damage is analysed anonymously."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "إصلاح الدراجات المشتركة"
+            ],
+            "texts": [
+              "أنشأ مشغل التأجير ورشة للدراجات التالفة لتسريع الإصلاح وتحسين السلامة. تجمع الدراجات المعطلة ليلا. تفحص الورشة المكابح أولا. تأتي القطع من المستودع المركزي. يستغرق الإصلاح يومين عادة. تعاد الدراجة بعد الفحص. تحلل الأضرار دون أسماء."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Reparatur von Leihfahrrädern",
+            "body": "Der Verleih hat eine eigene Werkstatt für beschädigte Räder eingerichtet. Die Verantwortlichen wollen Ausfälle schneller beheben und die Sicherheit verbessern. Defekte Räder werden nachts abgeholt. Die Werkstatt prüft Bremsen zuerst. Ersatzteile kommen aus dem Zentrallager. Die Reparatur dauert meist zwei Tage. Nach der Prüfung wird das Rad freigegeben. Schäden werden anonymisiert ausgewertet."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 2 · Überschriften",
+        "instruction": "Ordnen Sie den fünf Texten die passenden Überschriften zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-6",
+            "prompt": "Text 1",
+            "options": [
+              "Schadensdaten",
+              "Abholung",
+              "Reparaturdauer",
+              "Die Freigabe braucht eine zweite Prüfung.",
+              "Freigabe",
+              "Ersatzteile",
+              "Die Abholung erfolgt nur an Stationen.",
+              "erste Prüfung",
+              "Defekte können per App gemeldet werden.",
+              "Räder ohne Bremsen bleiben gesperrt."
+            ],
+            "answer": 1,
+            "why": "Beleg: Defekte Räder werden nachts abgeholt.",
+            "evidence": "Defekte Räder werden nachts abgeholt.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "données dégâts",
+                  "collecte",
+                  "durée réparation",
+                  "La remise en service exige un second contrôle.",
+                  "remise en service",
+                  "pièces",
+                  "Le retrait se fait aux stations.",
+                  "premier contrôle",
+                  "Les pannes se signalent dans l’application.",
+                  "Les vélos sans freins restent bloqués."
+                ],
+                "why": "Passage justificatif : Les vélos cassés sont retirés la nuit."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "damage data",
+                  "collection",
+                  "repair duration",
+                  "Release needs a second check.",
+                  "release",
+                  "spare parts",
+                  "Collection is only at stations.",
+                  "first check",
+                  "Faults can be reported in the app.",
+                  "Bikes without brakes remain blocked."
+                ],
+                "why": "Evidence: Broken bikes are collected at night."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "بيانات الضرر",
+                  "الجمع",
+                  "مدة الإصلاح",
+                  "تتطلب الإعادة فحصا ثانيا.",
+                  "إعادة الخدمة",
+                  "قطع الغيار",
+                  "يكون الجمع من المحطات فقط.",
+                  "الفحص الأول",
+                  "يمكن الإبلاغ عبر التطبيق.",
+                  "تبقى الدراجات دون مكابح محجوبة."
+                ],
+                "why": "الدليل: تجمع الدراجات المعطلة ليلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-7",
+            "prompt": "Text 2",
+            "options": [
+              "Ersatzteile",
+              "Reparaturdauer",
+              "Schadensdaten",
+              "Die Freigabe braucht eine zweite Prüfung.",
+              "erste Prüfung",
+              "Defekte können per App gemeldet werden.",
+              "Räder ohne Bremsen bleiben gesperrt.",
+              "Die Abholung erfolgt nur an Stationen.",
+              "Abholung",
+              "Freigabe"
+            ],
+            "answer": 4,
+            "why": "Beleg: Die Werkstatt prüft Bremsen zuerst.",
+            "evidence": "Die Werkstatt prüft Bremsen zuerst.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "pièces",
+                  "durée réparation",
+                  "données dégâts",
+                  "La remise en service exige un second contrôle.",
+                  "premier contrôle",
+                  "Les pannes se signalent dans l’application.",
+                  "Les vélos sans freins restent bloqués.",
+                  "Le retrait se fait aux stations.",
+                  "collecte",
+                  "remise en service"
+                ],
+                "why": "Passage justificatif : L’atelier vérifie d’abord les freins."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "spare parts",
+                  "repair duration",
+                  "damage data",
+                  "Release needs a second check.",
+                  "first check",
+                  "Faults can be reported in the app.",
+                  "Bikes without brakes remain blocked.",
+                  "Collection is only at stations.",
+                  "collection",
+                  "release"
+                ],
+                "why": "Evidence: The workshop checks brakes first."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "قطع الغيار",
+                  "مدة الإصلاح",
+                  "بيانات الضرر",
+                  "تتطلب الإعادة فحصا ثانيا.",
+                  "الفحص الأول",
+                  "يمكن الإبلاغ عبر التطبيق.",
+                  "تبقى الدراجات دون مكابح محجوبة.",
+                  "يكون الجمع من المحطات فقط.",
+                  "الجمع",
+                  "إعادة الخدمة"
+                ],
+                "why": "الدليل: تفحص الورشة المكابح أولا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-8",
+            "prompt": "Text 3",
+            "options": [
+              "Abholung",
+              "Die Freigabe braucht eine zweite Prüfung.",
+              "Freigabe",
+              "Ersatzteile",
+              "Defekte können per App gemeldet werden.",
+              "Räder ohne Bremsen bleiben gesperrt.",
+              "erste Prüfung",
+              "Die Abholung erfolgt nur an Stationen.",
+              "Schadensdaten",
+              "Reparaturdauer"
+            ],
+            "answer": 3,
+            "why": "Beleg: Ersatzteile kommen aus dem Zentrallager.",
+            "evidence": "Ersatzteile kommen aus dem Zentrallager.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "collecte",
+                  "La remise en service exige un second contrôle.",
+                  "remise en service",
+                  "pièces",
+                  "Les pannes se signalent dans l’application.",
+                  "Les vélos sans freins restent bloqués.",
+                  "premier contrôle",
+                  "Le retrait se fait aux stations.",
+                  "données dégâts",
+                  "durée réparation"
+                ],
+                "why": "Passage justificatif : Les pièces viennent du dépôt central."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "collection",
+                  "Release needs a second check.",
+                  "release",
+                  "spare parts",
+                  "Faults can be reported in the app.",
+                  "Bikes without brakes remain blocked.",
+                  "first check",
+                  "Collection is only at stations.",
+                  "damage data",
+                  "repair duration"
+                ],
+                "why": "Evidence: Parts come from the central depot."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "الجمع",
+                  "تتطلب الإعادة فحصا ثانيا.",
+                  "إعادة الخدمة",
+                  "قطع الغيار",
+                  "يمكن الإبلاغ عبر التطبيق.",
+                  "تبقى الدراجات دون مكابح محجوبة.",
+                  "الفحص الأول",
+                  "يكون الجمع من المحطات فقط.",
+                  "بيانات الضرر",
+                  "مدة الإصلاح"
+                ],
+                "why": "الدليل: تأتي القطع من المستودع المركزي."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-9",
+            "prompt": "Text 4",
+            "options": [
+              "Abholung",
+              "Reparaturdauer",
+              "erste Prüfung",
+              "Freigabe",
+              "Die Freigabe braucht eine zweite Prüfung.",
+              "Räder ohne Bremsen bleiben gesperrt.",
+              "Defekte können per App gemeldet werden.",
+              "Schadensdaten",
+              "Die Abholung erfolgt nur an Stationen.",
+              "Ersatzteile"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Reparatur dauert meist zwei Tage.",
+            "evidence": "Die Reparatur dauert meist zwei Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "collecte",
+                  "durée réparation",
+                  "premier contrôle",
+                  "remise en service",
+                  "La remise en service exige un second contrôle.",
+                  "Les vélos sans freins restent bloqués.",
+                  "Les pannes se signalent dans l’application.",
+                  "données dégâts",
+                  "Le retrait se fait aux stations.",
+                  "pièces"
+                ],
+                "why": "Passage justificatif : La réparation prend souvent deux jours."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "collection",
+                  "repair duration",
+                  "first check",
+                  "release",
+                  "Release needs a second check.",
+                  "Bikes without brakes remain blocked.",
+                  "Faults can be reported in the app.",
+                  "damage data",
+                  "Collection is only at stations.",
+                  "spare parts"
+                ],
+                "why": "Evidence: Repairs usually take two days."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "الجمع",
+                  "مدة الإصلاح",
+                  "الفحص الأول",
+                  "إعادة الخدمة",
+                  "تتطلب الإعادة فحصا ثانيا.",
+                  "تبقى الدراجات دون مكابح محجوبة.",
+                  "يمكن الإبلاغ عبر التطبيق.",
+                  "بيانات الضرر",
+                  "يكون الجمع من المحطات فقط.",
+                  "قطع الغيار"
+                ],
+                "why": "الدليل: يستغرق الإصلاح يومين عادة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-10",
+            "prompt": "Text 5",
+            "options": [
+              "Schadensdaten",
+              "Freigabe",
+              "Reparaturdauer",
+              "Räder ohne Bremsen bleiben gesperrt.",
+              "Defekte können per App gemeldet werden.",
+              "Die Abholung erfolgt nur an Stationen.",
+              "erste Prüfung",
+              "Die Freigabe braucht eine zweite Prüfung.",
+              "Abholung",
+              "Ersatzteile"
+            ],
+            "answer": 1,
+            "why": "Beleg: Nach der Prüfung wird das Rad freigegeben.",
+            "evidence": "Nach der Prüfung wird das Rad freigegeben.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "données dégâts",
+                  "remise en service",
+                  "durée réparation",
+                  "Les vélos sans freins restent bloqués.",
+                  "Les pannes se signalent dans l’application.",
+                  "Le retrait se fait aux stations.",
+                  "premier contrôle",
+                  "La remise en service exige un second contrôle.",
+                  "collecte",
+                  "pièces"
+                ],
+                "why": "Passage justificatif : Le vélo est libéré après contrôle."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "damage data",
+                  "release",
+                  "repair duration",
+                  "Bikes without brakes remain blocked.",
+                  "Faults can be reported in the app.",
+                  "Collection is only at stations.",
+                  "first check",
+                  "Release needs a second check.",
+                  "collection",
+                  "spare parts"
+                ],
+                "why": "Evidence: The bike is released after inspection."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "بيانات الضرر",
+                  "إعادة الخدمة",
+                  "مدة الإصلاح",
+                  "تبقى الدراجات دون مكابح محجوبة.",
+                  "يمكن الإبلاغ عبر التطبيق.",
+                  "يكون الجمع من المحطات فقط.",
+                  "الفحص الأول",
+                  "تتطلب الإعادة فحصا ثانيا.",
+                  "الجمع",
+                  "قطع الغيار"
+                ],
+                "why": "الدليل: تعاد الدراجة بعد الفحص."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les cinq textes aux titres. Cinq restent inutilisés.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Les vélos cassés sont retirés la nuit.",
+              "L’atelier vérifie d’abord les freins.",
+              "Les pièces viennent du dépôt central.",
+              "La réparation prend souvent deux jours.",
+              "Le vélo est libéré après contrôle."
+            ]
+          },
+          "en": {
+            "instruction": "Match five texts to headings. Five remain unused.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Broken bikes are collected at night.",
+              "The workshop checks brakes first.",
+              "Parts come from the central depot.",
+              "Repairs usually take two days.",
+              "The bike is released after inspection."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق النصوص الخمسة بالعناوين وتبقى خمسة.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "تجمع الدراجات المعطلة ليلا.",
+              "تفحص الورشة المكابح أولا.",
+              "تأتي القطع من المستودع المركزي.",
+              "يستغرق الإصلاح يومين عادة.",
+              "تعاد الدراجة بعد الفحص."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "1",
+            "body": "Defekte Räder werden nachts abgeholt."
+          },
+          {
+            "title": "2",
+            "body": "Die Werkstatt prüft Bremsen zuerst."
+          },
+          {
+            "title": "3",
+            "body": "Ersatzteile kommen aus dem Zentrallager."
+          },
+          {
+            "title": "4",
+            "body": "Die Reparatur dauert meist zwei Tage."
+          },
+          {
+            "title": "5",
+            "body": "Nach der Prüfung wird das Rad freigegeben."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 3 · Wortteile",
+        "instruction": "Ergänzen Sie die fehlenden Buchstaben (höchstens drei).",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-11",
+            "prompt": "Ergänzen Sie das Zeilenende 1.",
+            "options": [],
+            "answer": "ih",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Verleih“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 1.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Verleih »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 1.",
+                "options": [],
+                "why": "The word at the end of the line is “Verleih”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 1.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Verleih»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-12",
+            "prompt": "Ergänzen Sie das Zeilenende 2.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „beschädigte“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 2.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « beschädigte »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 2.",
+                "options": [],
+                "why": "The word at the end of the line is “beschädigte”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 2.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «beschädigte»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-13",
+            "prompt": "Ergänzen Sie das Zeilenende 3.",
+            "options": [],
+            "answer": "et",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „eingerichtet“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 3.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « eingerichtet »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 3.",
+                "options": [],
+                "why": "The word at the end of the line is “eingerichtet”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 3.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «eingerichtet»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-14",
+            "prompt": "Ergänzen Sie das Zeilenende 4.",
+            "options": [],
+            "answer": "le",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Ausfälle“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 4.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Ausfälle »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 4.",
+                "options": [],
+                "why": "The word at the end of the line is “Ausfälle”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 4.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Ausfälle»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-15",
+            "prompt": "Ergänzen Sie das Zeilenende 5.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „beheben“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 5.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « beheben »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 5.",
+                "options": [],
+                "why": "The word at the end of the line is “beheben”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 5.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «beheben»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-16",
+            "prompt": "Ergänzen Sie das Zeilenende 6.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Defekte“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 6.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Defekte »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 6.",
+                "options": [],
+                "why": "The word at the end of the line is “Defekte”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 6.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Defekte»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-17",
+            "prompt": "Ergänzen Sie das Zeilenende 7.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 7.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 7.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 7.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-18",
+            "prompt": "Ergänzen Sie das Zeilenende 8.",
+            "options": [],
+            "answer": "tt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Werkstatt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 8.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Werkstatt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 8.",
+                "options": [],
+                "why": "The word at the end of the line is “Werkstatt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 8.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Werkstatt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-19",
+            "prompt": "Ergänzen Sie das Zeilenende 9.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Bremsen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 9.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Bremsen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 9.",
+                "options": [],
+                "why": "The word at the end of the line is “Bremsen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 9.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Bremsen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-20",
+            "prompt": "Ergänzen Sie das Zeilenende 10.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „kommen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 10.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « kommen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 10.",
+                "options": [],
+                "why": "The word at the end of the line is “kommen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 10.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «kommen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-21",
+            "prompt": "Ergänzen Sie das Zeilenende 11.",
+            "options": [],
+            "answer": "ur",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Reparatur“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 11.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Reparatur »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 11.",
+                "options": [],
+                "why": "The word at the end of the line is “Reparatur”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 11.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Reparatur»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-22",
+            "prompt": "Ergänzen Sie das Zeilenende 12.",
+            "options": [],
+            "answer": "ng",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Prüfung“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 12.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Prüfung »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 12.",
+                "options": [],
+                "why": "The word at the end of the line is “Prüfung”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 12.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Prüfung»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-23",
+            "prompt": "Ergänzen Sie das Zeilenende 13.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Schäden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 13.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Schäden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 13.",
+                "options": [],
+                "why": "The word at the end of the line is “Schäden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 13.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Schäden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-24",
+            "prompt": "Ergänzen Sie das Zeilenende 14.",
+            "options": [],
+            "answer": "et",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „ausgewertet“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 14.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « ausgewertet »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 14.",
+                "options": [],
+                "why": "The word at the end of the line is “ausgewertet”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 14.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «ausgewertet»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-25",
+            "prompt": "Ergänzen Sie das Zeilenende 15.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Bremsen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 15.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Bremsen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 15.",
+                "options": [],
+                "why": "The word at the end of the line is “Bremsen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 15.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Bremsen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-26",
+            "prompt": "Ergänzen Sie das Zeilenende 16.",
+            "options": [],
+            "answer": "ng",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Abholung“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 16.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Abholung »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 16.",
+                "options": [],
+                "why": "The word at the end of the line is “Abholung”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 16.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Abholung»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-27",
+            "prompt": "Ergänzen Sie das Zeilenende 17.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Stationen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 17.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Stationen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 17.",
+                "options": [],
+                "why": "The word at the end of the line is “Stationen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 17.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Stationen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-28",
+            "prompt": "Ergänzen Sie das Zeilenende 18.",
+            "options": [],
+            "answer": "et",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „gemeldet“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 18.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « gemeldet »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 18.",
+                "options": [],
+                "why": "The word at the end of the line is “gemeldet”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 18.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «gemeldet»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-29",
+            "prompt": "Ergänzen Sie das Zeilenende 19.",
+            "options": [],
+            "answer": "be",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Freigabe“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 19.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Freigabe »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 19.",
+                "options": [],
+                "why": "The word at the end of the line is “Freigabe”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 19.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Freigabe»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-30",
+            "prompt": "Ergänzen Sie das Zeilenende 20.",
+            "options": [],
+            "answer": "ng",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Prüfung“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 20.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Prüfung »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 20.",
+                "options": [],
+                "why": "The word at the end of the line is “Prüfung”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 20.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Prüfung»."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les lettres manquantes (trois au maximum).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Le loueur a créé un atelier pour les vélos endommagés. Il veut réduire les pannes et améliorer la sécurité. Les vélos cassés sont retirés la nuit. L’atelier vérifie d’abord les freins. Les pièces viennent du dépôt central. La réparation prend souvent deux jours. Le vélo est libéré après contrôle. Les dégâts sont analysés sans noms. Les vélos sans freins restent bloqués. Le retrait se fait aux stations. Les pannes se signalent dans l’application. La remise en service exige un second contrôle."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the missing letters (up to three).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "The rental operator opened a repair workshop to resolve faults faster and improve safety. Broken bikes are collected at night. The workshop checks brakes first. Parts come from the central depot. Repairs usually take two days. The bike is released after inspection. Damage is analysed anonymously. Bikes without brakes remain blocked. Collection is only at stations. Faults can be reported in the app. Release needs a second check."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الحروف الناقصة بحد أقصى ثلاثة.",
+            "titles": [
+              "مقال"
+            ],
+            "texts": [
+              "أنشأ مشغل التأجير ورشة للدراجات التالفة لتسريع الإصلاح وتحسين السلامة. تجمع الدراجات المعطلة ليلا. تفحص الورشة المكابح أولا. تأتي القطع من المستودع المركزي. يستغرق الإصلاح يومين عادة. تعاد الدراجة بعد الفحص. تحلل الأضرار دون أسماء. تبقى الدراجات دون مكابح محجوبة. يكون الجمع من المحطات فقط. يمكن الإبلاغ عبر التطبيق. تتطلب الإعادة فحصا ثانيا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Zeitungsartikel",
+            "body": "Der Verle\nhat eine eigene Werkstatt für beschädig\nRäder eingericht.\nDie Verantwortlichen wollen Ausfäl\nschneller beheb\nund die Sicherheit verbessern. Defek\nRäder werde\nnachts abgeholt. Die Werksta\nprüft Brems\nzuerst. Ersatzteile komme\naus dem Zentrallager. Die Reparat\ndauert meist zwei Tage. Nach der Prüfu\nwird das Rad freigegeben. Schäd\nwerden anonymisiert ausgewert.\nRäder ohne Brems\nbleiben gesperrt. Die Abholu\nerfolgt nur an Station.\nDefekte können per App gemeld\nwerden. Die Freiga\nbraucht eine zweite Prüfu."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 4 · Werbebrief",
+        "instruction": "Ergänzen Sie jede Lücke mit einem Wort.",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-31",
+            "prompt": "Ergänzen Sie Lücke 1 im Werbebrief.",
+            "options": [],
+            "answer": "immer",
+            "response_type": "gap",
+            "why": "Im Brief passt „immer“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 1 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « immer » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 1 in the letter.",
+                "options": [],
+                "why": "In this letter “immer” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 1 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «immer» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m08-32",
+            "prompt": "Ergänzen Sie Lücke 2 im Werbebrief.",
+            "options": [],
+            "answer": "aus",
+            "response_type": "gap",
+            "why": "Im Brief passt „aus“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 2 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « aus » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 2 in the letter.",
+                "options": [],
+                "why": "In this letter “aus” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 2 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «aus» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m08-33",
+            "prompt": "Ergänzen Sie Lücke 3 im Werbebrief.",
+            "options": [],
+            "answer": "nach",
+            "response_type": "gap",
+            "why": "Im Brief passt „nach“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 3 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « nach » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 3 in the letter.",
+                "options": [],
+                "why": "In this letter “nach” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 3 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «nach» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m08-34",
+            "prompt": "Ergänzen Sie Lücke 4 im Werbebrief.",
+            "options": [],
+            "answer": "anonymisiert",
+            "response_type": "gap",
+            "why": "Im Brief passt „anonymisiert“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 4 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « anonymisiert » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 4 in the letter.",
+                "options": [],
+                "why": "In this letter “anonymisiert” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 4 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «anonymisiert» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m08-35",
+            "prompt": "Ergänzen Sie Lücke 5 im Werbebrief.",
+            "options": [],
+            "answer": "bis",
+            "response_type": "gap",
+            "why": "Im Brief passt „bis“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 5 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « bis » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 5 in the letter.",
+                "options": [],
+                "why": "In this letter “bis” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 5 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «bis» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m08-36",
+            "prompt": "Ergänzen Sie Lücke 6 im Werbebrief.",
+            "options": [],
+            "answer": "an",
+            "response_type": "gap",
+            "why": "Im Brief passt „an“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 6 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « an » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 6 in the letter.",
+                "options": [],
+                "why": "In this letter “an” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 6 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «an» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m08-37",
+            "prompt": "Ergänzen Sie Lücke 7 im Werbebrief.",
+            "options": [],
+            "answer": "in",
+            "response_type": "gap",
+            "why": "Im Brief passt „in“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 7 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « in » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 7 in the letter.",
+                "options": [],
+                "why": "In this letter “in” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 7 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «in» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m08-38",
+            "prompt": "Ergänzen Sie Lücke 8 im Werbebrief.",
+            "options": [],
+            "answer": "für",
+            "response_type": "gap",
+            "why": "Im Brief passt „für“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 8 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « für » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 8 in the letter.",
+                "options": [],
+                "why": "In this letter “für” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 8 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «für» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m08-39",
+            "prompt": "Ergänzen Sie Lücke 9 im Werbebrief.",
+            "options": [],
+            "answer": "an",
+            "response_type": "gap",
+            "why": "Im Brief passt „an“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 9 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « an » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 9 in the letter.",
+                "options": [],
+                "why": "In this letter “an” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 9 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «an» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m08-40",
+            "prompt": "Ergänzen Sie Lücke 10 im Werbebrief.",
+            "options": [],
+            "answer": "mit",
+            "response_type": "gap",
+            "why": "Im Brief passt „mit“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 10 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « mit » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 10 in the letter.",
+                "options": [],
+                "why": "In this letter “mit” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 10 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «mit» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez chaque lacune par un mot.",
+            "titles": [
+              "Lettre publicitaire"
+            ],
+            "texts": [
+              "Les vélos sont retirés la nuit. Les freins sont contrôlés en premier. Les pièces viennent du dépôt central. Réparation en deux jours généralement. Un second contrôle précède la remise en service. Signalez les pannes par application."
+            ]
+          },
+          "en": {
+            "instruction": "Fill each gap with one word.",
+            "titles": [
+              "Advertising letter"
+            ],
+            "texts": [
+              "Bikes are collected at night. Brakes are checked first. Parts come from the central depot. Repairs usually take two days. A second check precedes release. Report faults in the app."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل كل فراغ بكلمة واحدة.",
+            "titles": [
+              "رسالة إعلانية"
+            ],
+            "texts": [
+              "تجمع الدراجات ليلا. تفحص المكابح أولا. تأتي القطع من المستودع المركزي. يستغرق الإصلاح يومين عادة. يسبق التشغيل فحص ثان. أبلغوا عن الأعطال بالتطبيق."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Werbebrief",
+            "body": "Sehr geehrte Nutzer, defekte Räder werden ___ (1) nachts abgeholt. Die Werkstatt prüft zuerst die Bremsen und bestellt Teile ___ (2) Zentrallager. Die Reparatur dauert meist zwei Tage. Erst ___ (3) der Prüfung wird das Rad freigegeben. Schäden werden ohne Namen ___ (4). Räder ohne Bremsen bleiben gesperrt, ___ (5) sie repariert sind. Die Abholung erfolgt nur ___ (6) Stationen. Defekte melden Sie ___ (7) der App. Die Freigabe braucht eine zweite Prüfung. Danke ___ (8) Ihre Mithilfe. Fragen richten Sie ___ (9) den Service. Wir wünschen Ihnen eine gute Fahrt ___ (10) dem Rad."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Radiosendung",
+        "instruction": "Hören Sie zweimal und entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-41",
+            "prompt": "Defekte Räder werden nachts abgeholt.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Defekte Räder werden nachts abgeholt.",
+            "evidence": "Defekte Räder werden nachts abgeholt.",
+            "translations": {
+              "fr": {
+                "prompt": "Les vélos cassés sont retirés la nuit.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les vélos cassés sont retirés la nuit."
+              },
+              "en": {
+                "prompt": "Broken bikes are collected at night.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Broken bikes are collected at night."
+              },
+              "ar": {
+                "prompt": "تجمع الدراجات المعطلة ليلا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تجمع الدراجات المعطلة ليلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-42",
+            "prompt": "Die Werkstatt prüft zuerst die Beleuchtung.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Werkstatt prüft Bremsen zuerst.",
+            "evidence": "Die Werkstatt prüft Bremsen zuerst.",
+            "translations": {
+              "fr": {
+                "prompt": "L’atelier vérifie d’abord l’éclairage.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : L’atelier vérifie d’abord les freins."
+              },
+              "en": {
+                "prompt": "The workshop checks lights first.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The workshop checks brakes first."
+              },
+              "ar": {
+                "prompt": "تفحص الورشة الإضاءة أولا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تفحص الورشة المكابح أولا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-43",
+            "prompt": "Ersatzteile kommen aus dem Zentrallager.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ersatzteile kommen aus dem Zentrallager.",
+            "evidence": "Ersatzteile kommen aus dem Zentrallager.",
+            "translations": {
+              "fr": {
+                "prompt": "Les pièces viennent du dépôt central.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les pièces viennent du dépôt central."
+              },
+              "en": {
+                "prompt": "Parts come from the central depot.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Parts come from the central depot."
+              },
+              "ar": {
+                "prompt": "تأتي القطع من المستودع المركزي.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تأتي القطع من المستودع المركزي."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-44",
+            "prompt": "Die Reparatur dauert meistens eine Woche.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Reparatur dauert meist zwei Tage.",
+            "evidence": "Die Reparatur dauert meist zwei Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "La réparation dure généralement une semaine.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La réparation prend souvent deux jours."
+              },
+              "en": {
+                "prompt": "Repairs usually take a week.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Repairs usually take two days."
+              },
+              "ar": {
+                "prompt": "يستغرق الإصلاح عادة أسبوعا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يستغرق الإصلاح يومين عادة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-45",
+            "prompt": "Nach der Prüfung wird das Rad freigegeben.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Nach der Prüfung wird das Rad freigegeben.",
+            "evidence": "Nach der Prüfung wird das Rad freigegeben.",
+            "translations": {
+              "fr": {
+                "prompt": "Le vélo est libéré après contrôle.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le vélo est libéré après contrôle."
+              },
+              "en": {
+                "prompt": "The bike is released after inspection.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The bike is released after inspection."
+              },
+              "ar": {
+                "prompt": "تعاد الدراجة بعد الفحص.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تعاد الدراجة بعد الفحص."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-46",
+            "prompt": "Die Schadensdaten bleiben personenbezogen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Schäden werden anonymisiert ausgewertet.",
+            "evidence": "Schäden werden anonymisiert ausgewertet.",
+            "translations": {
+              "fr": {
+                "prompt": "Les données restent nominatives.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les dégâts sont analysés sans noms."
+              },
+              "en": {
+                "prompt": "Damage data retain personal identifiers.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Damage is analysed anonymously."
+              },
+              "ar": {
+                "prompt": "تبقى بيانات الأضرار شخصية.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تحلل الأضرار دون أسماء."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-47",
+            "prompt": "Zu Beginn stellte das Team den Plan vor. Defekte Räder werden nachts abgeholt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Zu Beginn stellte das Team den Plan vor. Defekte Räder werden nachts abgeholt.",
+            "evidence": "Zu Beginn stellte das Team den Plan vor. Defekte Räder werden nachts abgeholt.",
+            "translations": {
+              "fr": {
+                "prompt": "Au début, l’équipe présente le plan. Les vélos cassés sont retirés la nuit.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Au début, l’équipe présente le plan. Les vélos cassés sont retirés la nuit."
+              },
+              "en": {
+                "prompt": "First the team presented the plan. Broken bikes are collected at night.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: First the team presented the plan. Broken bikes are collected at night."
+              },
+              "ar": {
+                "prompt": "قدم الفريق الخطة أولا. تجمع الدراجات المعطلة ليلا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: قدم الفريق الخطة أولا. تجمع الدراجات المعطلة ليلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-48",
+            "prompt": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Werkstatt prüft Bremsen zuerst.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Werkstatt prüft Bremsen zuerst.",
+            "evidence": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Werkstatt prüft Bremsen zuerst.",
+            "translations": {
+              "fr": {
+                "prompt": "Ensuite, on a vérifié le fonctionnement. L’atelier vérifie d’abord les freins.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Ensuite, on a vérifié le fonctionnement. L’atelier vérifie d’abord les freins."
+              },
+              "en": {
+                "prompt": "Next the process was checked. The workshop checks brakes first.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Next the process was checked. The workshop checks brakes first."
+              },
+              "ar": {
+                "prompt": "ثم فحص الفريق سير العمل. تفحص الورشة المكابح أولا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثم فحص الفريق سير العمل. تفحص الورشة المكابح أولا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-49",
+            "prompt": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "evidence": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "translations": {
+              "fr": {
+                "prompt": "Une fiche a été préparée pour tous.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Une fiche a été préparée pour tous."
+              },
+              "en": {
+                "prompt": "A sheet was prepared so everyone had the same information.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A sheet was prepared so everyone had the same information."
+              },
+              "ar": {
+                "prompt": "أعدت ورقة ليحصل الجميع على المعلومات نفسها.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: أعدت ورقة ليحصل الجميع على المعلومات نفسها."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-50",
+            "prompt": "Anschließend wurde die Durchführung vorbereitet. Ersatzteile kommen aus dem Zentrallager.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Anschließend wurde die Durchführung vorbereitet. Ersatzteile kommen aus dem Zentrallager.",
+            "evidence": "Anschließend wurde die Durchführung vorbereitet. Ersatzteile kommen aus dem Zentrallager.",
+            "translations": {
+              "fr": {
+                "prompt": "Puis la mise en œuvre a été préparée. Les pièces viennent du dépôt central.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Puis la mise en œuvre a été préparée. Les pièces viennent du dépôt central."
+              },
+              "en": {
+                "prompt": "Implementation was then prepared. Parts come from the central depot.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Implementation was then prepared. Parts come from the central depot."
+              },
+              "ar": {
+                "prompt": "ثم أعد التنفيذ. تأتي القطع من المستودع المركزي.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ثم أعد التنفيذ. تأتي القطع من المستودع المركزي."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez deux fois et choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen twice and choose true or false."
+          },
+          "ar": {
+            "instruction": "استمع مرتين واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Der Verleih hat eine eigene Werkstatt für beschädigte Räder eingerichtet. Die Verantwortlichen wollen Ausfälle schneller beheben und die Sicherheit verbessern.\nDefekte Räder werden nachts abgeholt.\nDie Werkstatt prüft Bremsen zuerst.\nErsatzteile kommen aus dem Zentrallager.\nDie Reparatur dauert meist zwei Tage.\nNach der Prüfung wird das Rad freigegeben.\nSchäden werden anonymisiert ausgewertet.\nZu Beginn stellte das Team den Plan vor. Defekte Räder werden nachts abgeholt.\nIm nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Werkstatt prüft Bremsen zuerst.\nDamit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.\nAnschließend wurde die Durchführung vorbereitet. Ersatzteile kommen aus dem Zentrallager.",
+        "audio_translations": {
+          "fr": "Le loueur a créé un atelier pour les vélos endommagés. Il veut réduire les pannes et améliorer la sécurité.\nLes vélos cassés sont retirés la nuit.\nL’atelier vérifie d’abord les freins.\nLes pièces viennent du dépôt central.\nLa réparation prend souvent deux jours.\nLe vélo est libéré après contrôle.\nLes dégâts sont analysés sans noms.\nAu début, l’équipe présente le plan. Les vélos cassés sont retirés la nuit.\nEnsuite, on a vérifié le fonctionnement. L’atelier vérifie d’abord les freins.\nUne fiche a été préparée pour tous.\nPuis la mise en œuvre a été préparée. Les pièces viennent du dépôt central.",
+          "en": "The rental operator opened a repair workshop to resolve faults faster and improve safety.\nBroken bikes are collected at night.\nThe workshop checks brakes first.\nParts come from the central depot.\nRepairs usually take two days.\nThe bike is released after inspection.\nDamage is analysed anonymously.\nFirst the team presented the plan. Broken bikes are collected at night.\nNext the process was checked. The workshop checks brakes first.\nA sheet was prepared so everyone had the same information.\nImplementation was then prepared. Parts come from the central depot.",
+          "ar": "أنشأ مشغل التأجير ورشة للدراجات التالفة لتسريع الإصلاح وتحسين السلامة.\nتجمع الدراجات المعطلة ليلا.\nتفحص الورشة المكابح أولا.\nتأتي القطع من المستودع المركزي.\nيستغرق الإصلاح يومين عادة.\nتعاد الدراجة بعد الفحص.\nتحلل الأضرار دون أسماء.\nقدم الفريق الخطة أولا. تجمع الدراجات المعطلة ليلا.\nثم فحص الفريق سير العمل. تفحص الورشة المكابح أولا.\nأعدت ورقة ليحصل الجميع على المعلومات نفسها.\nثم أعد التنفيذ. تأتي القطع من المستودع المركزي."
+        },
+        "audio_exam": {
+          "listen_count": 2,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Vergleichsgespräch",
+        "instruction": "Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-51",
+            "prompt": "Welche Angabe gilt für Angebot C bei Beginn?",
+            "options": [
+              "8 Uhr",
+              "10 Uhr",
+              "9 Uhr"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Beginn? B: A: 10 Uhr, B: 8 Uhr, C: 9 Uhr.",
+            "evidence": "A: Was gilt bei Beginn? B: A: 10 Uhr, B: 8 Uhr, C: 9 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : début ?",
+                "options": [
+                  "8 Uhr",
+                  "10 Uhr",
+                  "9 Uhr"
+                ],
+                "why": "Passage justificatif : A : Pour début ? B : A : 10 Uhr, B : 8 Uhr, C : 9 Uhr."
+              },
+              "en": {
+                "prompt": "What is start for offer C?",
+                "options": [
+                  "8 Uhr",
+                  "10 Uhr",
+                  "9 Uhr"
+                ],
+                "why": "Evidence: A: What about start? B: A: 10 Uhr, B: 8 Uhr, C: 9 Uhr."
+              },
+              "ar": {
+                "prompt": "ما قيمة البداية للعرض C؟",
+                "options": [
+                  "8 Uhr",
+                  "10 Uhr",
+                  "9 Uhr"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 10 Uhr، ب 8 Uhr، ج 9 Uhr."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-52",
+            "prompt": "Welche Angabe gilt für Angebot A bei Preis?",
+            "options": [
+              "15 Euro",
+              "25 Euro",
+              "35 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.",
+            "evidence": "A: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : prix ?",
+                "options": [
+                  "15 Euro",
+                  "25 Euro",
+                  "35 Euro"
+                ],
+                "why": "Passage justificatif : A : Pour prix ? B : A : 15 Euro, B : 25 Euro, C : 35 Euro."
+              },
+              "en": {
+                "prompt": "What is price for offer A?",
+                "options": [
+                  "15 Euro",
+                  "25 Euro",
+                  "35 Euro"
+                ],
+                "why": "Evidence: A: What about price? B: A: 15 Euro, B: 25 Euro, C: 35 Euro."
+              },
+              "ar": {
+                "prompt": "ما قيمة السعر للعرض A؟",
+                "options": [
+                  "15 Euro",
+                  "25 Euro",
+                  "35 Euro"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 15 Euro، ب 25 Euro، ج 35 Euro."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-53",
+            "prompt": "Welche Angabe gilt für Angebot B bei Umfang?",
+            "options": [
+              "3 Tage",
+              "1 Tag",
+              "2 Tage"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Umfang? B: A: 2 Tage, B: 3 Tage, C: 1 Tag.",
+            "evidence": "A: Was gilt bei Umfang? B: A: 2 Tage, B: 3 Tage, C: 1 Tag.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : quantité ?",
+                "options": [
+                  "3 Tage",
+                  "1 Tag",
+                  "2 Tage"
+                ],
+                "why": "Passage justificatif : A : Pour quantité ? B : A : 2 Tage, B : 3 Tage, C : 1 Tag."
+              },
+              "en": {
+                "prompt": "What is quantity for offer B?",
+                "options": [
+                  "3 Tage",
+                  "1 Tag",
+                  "2 Tage"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 2 Tage, B: 3 Tage, C: 1 Tag."
+              },
+              "ar": {
+                "prompt": "ما قيمة الكمية للعرض B؟",
+                "options": [
+                  "3 Tage",
+                  "1 Tag",
+                  "2 Tage"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 2 Tage، ب 3 Tage، ج 1 Tag."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-54",
+            "prompt": "Welche Angabe gilt für Angebot C bei Dauer?",
+            "options": [
+              "20 Minuten",
+              "50 Minuten",
+              "30 Minuten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Dauer? B: A: 50 Minuten, B: 20 Minuten, C: 30 Minuten.",
+            "evidence": "A: Was gilt bei Dauer? B: A: 50 Minuten, B: 20 Minuten, C: 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : durée ?",
+                "options": [
+                  "20 Minuten",
+                  "50 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "Passage justificatif : A : Pour durée ? B : A : 50 Minuten, B : 20 Minuten, C : 30 Minuten."
+              },
+              "en": {
+                "prompt": "What is duration for offer C?",
+                "options": [
+                  "20 Minuten",
+                  "50 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 50 Minuten, B: 20 Minuten, C: 30 Minuten."
+              },
+              "ar": {
+                "prompt": "ما قيمة المدة للعرض C؟",
+                "options": [
+                  "20 Minuten",
+                  "50 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 50 Minuten، ب 20 Minuten، ج 30 Minuten."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-55",
+            "prompt": "Welche Angabe gilt für Angebot A bei Zusatzangabe?",
+            "options": [
+              "8 Stationen",
+              "6 Stationen",
+              "4 Stationen"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 4 Stationen, B: 6 Stationen, C: 8 Stationen.",
+            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 4 Stationen, B: 6 Stationen, C: 8 Stationen.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : précision ?",
+                "options": [
+                  "8 Stationen",
+                  "6 Stationen",
+                  "4 Stationen"
+                ],
+                "why": "Passage justificatif : A : Pour précision ? B : A : 4 Stationen, B : 6 Stationen, C : 8 Stationen."
+              },
+              "en": {
+                "prompt": "What is additional detail for offer A?",
+                "options": [
+                  "8 Stationen",
+                  "6 Stationen",
+                  "4 Stationen"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 4 Stationen, B: 6 Stationen, C: 8 Stationen."
+              },
+              "ar": {
+                "prompt": "ما قيمة تفصيل إضافي للعرض A؟",
+                "options": [
+                  "8 Stationen",
+                  "6 Stationen",
+                  "4 Stationen"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 4 Stationen، ب 6 Stationen، ج 8 Stationen."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-56",
+            "prompt": "Welche Angebote enthalten Ersatzteile?",
+            "options": [
+              "B",
+              "ABC",
+              "C",
+              "AC",
+              "BC",
+              "AB",
+              "A"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Und Ersatzteile? B: Das bieten A, C an.",
+            "evidence": "A: Und Ersatzteile? B: Das bieten A, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent pièces ?",
+                "options": [
+                  "B",
+                  "ABC",
+                  "C",
+                  "AC",
+                  "BC",
+                  "AB",
+                  "A"
+                ],
+                "why": "Passage justificatif : A : Et pièces ? B : Offres A, C."
+              },
+              "en": {
+                "prompt": "Which offers include spare parts?",
+                "options": [
+                  "B",
+                  "ABC",
+                  "C",
+                  "AC",
+                  "BC",
+                  "AB",
+                  "A"
+                ],
+                "why": "Evidence: A: And spare parts? B: Offers A, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل قطع غيار؟",
+                "options": [
+                  "B",
+                  "ABC",
+                  "C",
+                  "AC",
+                  "BC",
+                  "AB",
+                  "A"
+                ],
+                "why": "الدليل: أ: وماذا عن قطع غيار؟ ب: العروض A, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-57",
+            "prompt": "Welche Angebote enthalten Abholservice?",
+            "options": [
+              "ABC",
+              "AC",
+              "BC",
+              "A",
+              "AB",
+              "C",
+              "B"
+            ],
+            "answer": 6,
+            "why": "Beleg: A: Und Abholservice? B: Das bieten B an.",
+            "evidence": "A: Und Abholservice? B: Das bieten B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent collecte ?",
+                "options": [
+                  "ABC",
+                  "AC",
+                  "BC",
+                  "A",
+                  "AB",
+                  "C",
+                  "B"
+                ],
+                "why": "Passage justificatif : A : Et collecte ? B : Offres B."
+              },
+              "en": {
+                "prompt": "Which offers include collection service?",
+                "options": [
+                  "ABC",
+                  "AC",
+                  "BC",
+                  "A",
+                  "AB",
+                  "C",
+                  "B"
+                ],
+                "why": "Evidence: A: And collection service? B: Offers B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل خدمة جمع؟",
+                "options": [
+                  "ABC",
+                  "AC",
+                  "BC",
+                  "A",
+                  "AB",
+                  "C",
+                  "B"
+                ],
+                "why": "الدليل: أ: وماذا عن خدمة جمع؟ ب: العروض B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-58",
+            "prompt": "Welche Angebote enthalten Reparaturbericht?",
+            "options": [
+              "B",
+              "C",
+              "ABC",
+              "A",
+              "AC",
+              "BC",
+              "AB"
+            ],
+            "answer": 5,
+            "why": "Beleg: A: Und Reparaturbericht? B: Das bieten B, C an.",
+            "evidence": "A: Und Reparaturbericht? B: Das bieten B, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent rapport réparation ?",
+                "options": [
+                  "B",
+                  "C",
+                  "ABC",
+                  "A",
+                  "AC",
+                  "BC",
+                  "AB"
+                ],
+                "why": "Passage justificatif : A : Et rapport réparation ? B : Offres B, C."
+              },
+              "en": {
+                "prompt": "Which offers include repair report?",
+                "options": [
+                  "B",
+                  "C",
+                  "ABC",
+                  "A",
+                  "AC",
+                  "BC",
+                  "AB"
+                ],
+                "why": "Evidence: A: And repair report? B: Offers B, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل تقرير إصلاح؟",
+                "options": [
+                  "B",
+                  "C",
+                  "ABC",
+                  "A",
+                  "AC",
+                  "BC",
+                  "AB"
+                ],
+                "why": "الدليل: أ: وماذا عن تقرير إصلاح؟ ب: العروض B, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-59",
+            "prompt": "Welche Angebote enthalten Notdienst?",
+            "options": [
+              "BC",
+              "C",
+              "AC",
+              "A",
+              "AB",
+              "B",
+              "ABC"
+            ],
+            "answer": 4,
+            "why": "Beleg: A: Und Notdienst? B: Das bieten A, B an.",
+            "evidence": "A: Und Notdienst? B: Das bieten A, B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent service urgence ?",
+                "options": [
+                  "BC",
+                  "C",
+                  "AC",
+                  "A",
+                  "AB",
+                  "B",
+                  "ABC"
+                ],
+                "why": "Passage justificatif : A : Et service urgence ? B : Offres A, B."
+              },
+              "en": {
+                "prompt": "Which offers include emergency service?",
+                "options": [
+                  "BC",
+                  "C",
+                  "AC",
+                  "A",
+                  "AB",
+                  "B",
+                  "ABC"
+                ],
+                "why": "Evidence: A: And emergency service? B: Offers A, B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل طوارئ؟",
+                "options": [
+                  "BC",
+                  "C",
+                  "AC",
+                  "A",
+                  "AB",
+                  "B",
+                  "ABC"
+                ],
+                "why": "الدليل: أ: وماذا عن طوارئ؟ ب: العروض A, B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m08-60",
+            "prompt": "Welche Angebote enthalten App-Meldung?",
+            "options": [
+              "BC",
+              "AC",
+              "A",
+              "B",
+              "ABC",
+              "C",
+              "AB"
+            ],
+            "answer": 5,
+            "why": "Beleg: A: Und App-Meldung? B: Das bieten C an.",
+            "evidence": "A: Und App-Meldung? B: Das bieten C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent signalement par application ?",
+                "options": [
+                  "BC",
+                  "AC",
+                  "A",
+                  "B",
+                  "ABC",
+                  "C",
+                  "AB"
+                ],
+                "why": "Passage justificatif : A : Et signalement par application ? B : Offres C."
+              },
+              "en": {
+                "prompt": "Which offers include app reporting?",
+                "options": [
+                  "BC",
+                  "AC",
+                  "A",
+                  "B",
+                  "ABC",
+                  "C",
+                  "AB"
+                ],
+                "why": "Evidence: A: And app reporting? B: Offers C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل بلاغ بالتطبيق؟",
+                "options": [
+                  "BC",
+                  "AC",
+                  "A",
+                  "B",
+                  "ABC",
+                  "C",
+                  "AB"
+                ],
+                "why": "الدليل: أ: وماذا عن بلاغ بالتطبيق؟ ب: العروض C."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes."
+          },
+          "en": {
+            "instruction": "Listen once and compare the three offers. Select the matching information."
+          },
+          "ar": {
+            "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
+          }
+        },
+        "audio_transcript": "A: Wir vergleichen heute drei Fahrradwerkstätten. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 10 Uhr, B: 8 Uhr, C: 9 Uhr.\nA: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.\nA: Was gilt bei Umfang? B: A: 2 Tage, B: 3 Tage, C: 1 Tag.\nA: Was gilt bei Dauer? B: A: 50 Minuten, B: 20 Minuten, C: 30 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 4 Stationen, B: 6 Stationen, C: 8 Stationen.\nA: Und Ersatzteile? B: Das bieten A, C an.\nA: Und Abholservice? B: Das bieten B an.\nA: Und Reparaturbericht? B: Das bieten B, C an.\nA: Und Notdienst? B: Das bieten A, B an.\nA: Und App-Meldung? B: Das bieten C an.",
+        "audio_translations": {
+          "fr": "A : Comparons trois ateliers vélo. B : Regardons les détails.\nA : Pour début ? B : A : 10 Uhr, B : 8 Uhr, C : 9 Uhr.\nA : Pour prix ? B : A : 15 Euro, B : 25 Euro, C : 35 Euro.\nA : Pour quantité ? B : A : 2 Tage, B : 3 Tage, C : 1 Tag.\nA : Pour durée ? B : A : 50 Minuten, B : 20 Minuten, C : 30 Minuten.\nA : Pour précision ? B : A : 4 Stationen, B : 6 Stationen, C : 8 Stationen.\nA : Et pièces ? B : Offres A, C.\nA : Et collecte ? B : Offres B.\nA : Et rapport réparation ? B : Offres B, C.\nA : Et service urgence ? B : Offres A, B.\nA : Et signalement par application ? B : Offres C.",
+          "en": "A: Let us compare three bicycle workshops. B: Let us check the details.\nA: What about start? B: A: 10 Uhr, B: 8 Uhr, C: 9 Uhr.\nA: What about price? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.\nA: What about quantity? B: A: 2 Tage, B: 3 Tage, C: 1 Tag.\nA: What about duration? B: A: 50 Minuten, B: 20 Minuten, C: 30 Minuten.\nA: What about additional detail? B: A: 4 Stationen, B: 6 Stationen, C: 8 Stationen.\nA: And spare parts? B: Offers A, C.\nA: And collection service? B: Offers B.\nA: And repair report? B: Offers B, C.\nA: And emergency service? B: Offers A, B.\nA: And app reporting? B: Offers C.",
+          "ar": "أ: نقارن اليوم ثلاث ورش دراجات. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 10 Uhr، ب 8 Uhr، ج 9 Uhr.\nأ: ماذا عن السعر؟ ب: أ 15 Euro، ب 25 Euro، ج 35 Euro.\nأ: ماذا عن الكمية؟ ب: أ 2 Tage، ب 3 Tage، ج 1 Tag.\nأ: ماذا عن المدة؟ ب: أ 50 Minuten، ب 20 Minuten، ج 30 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 4 Stationen، ب 6 Stationen، ج 8 Stationen.\nأ: وماذا عن قطع غيار؟ ب: العروض A, C.\nأ: وماذا عن خدمة جمع؟ ب: العروض B.\nأ: وماذا عن تقرير إصلاح؟ ب: العروض B, C.\nأ: وماذا عن طوارئ؟ ب: العروض A, B.\nأ: وماذا عن بلاغ بالتطبيق؟ ب: العروض C."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-62",
+            "prompt": "Ein Lieferwagen blockierte den Radweg vor Ihrem Geschäft. Schreiben Sie an die Verkehrsverwaltung.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Une camionnette bloque la piste cyclable. Écrivez au service des transports.\nDécrivez la situation, justifiez votre demande et demandez une réponse.",
+                "options": []
+              },
+              "en": {
+                "prompt": "A van blocked the cycle lane by your shop. Write to transport officials.\nDescribe the situation, explain your request and ask for a reply.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "أغلقت شاحنة مسار الدراجات قرب متجرك. اكتب لإدارة النقل.\nصف الوضع وعلل طلبك واطلب ردا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-63",
+            "prompt": "Brauchen öffentliche Lernräume längere Öffnungszeiten?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il prolonger les horaires des lieux d’étude ?\nRédigez un avis avec des exemples et une conclusion.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should study spaces open longer?\nWrite an opinion with examples and a conclusion.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تمدد ساعات فتح أماكن الدراسة؟\nاكتب رأيا مع أمثلة وخلاصة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Informationsgespräch",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-64",
+            "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollte Lieferverkehr in Wohnstraßen beschränkt werden?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous rencontrez une personne en voyage. Parlez de votre destination et conseillez-vous sur le thème :\nFaut-il limiter les livraisons dans les rues résidentielles ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "You meet someone while travelling. Discuss your destination and advise each other on:\nShould deliveries be restricted on residential streets?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تلتقي شخصا أثناء السفر. تحدثا عن الوجهة وتبادلا النصائح حول:\nهل تقيد التوصيلات في الأحياء؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Bildbesprechung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-61",
+            "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollte Lieferverkehr in Wohnstraßen beschränkt werden?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Décrivez et interprétez l’image. Formulez des hypothèses et justifiez votre avis.\nFaut-il limiter les livraisons dans les rues résidentielles ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "Describe and interpret the picture. Make assumptions and justify your view.\nShould deliveries be restricted on residential streets?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "صف الصورة وفسرها وقدم تخميناتك وعلل رأيك.\nهل تقيد التوصيلات في الأحياء؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        },
+        "texts": [
+          {
+            "title": "Bild",
+            "body": ""
+          }
+        ],
+        "image": "/exam-center/b2/oesd-scenes/m08.svg"
+      },
+      {
+        "title": "Aufgabe 3 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m08-65",
+            "prompt": "Sollte Lieferverkehr in Wohnstraßen beschränkt werden?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il limiter les livraisons dans les rues résidentielles ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should deliveries be restricted on residential streets?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تقيد التوصيلات في الأحياء؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

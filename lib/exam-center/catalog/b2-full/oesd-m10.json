@@ -1,0 +1,2680 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Reportage",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-1",
+            "prompt": "Programmdauer",
+            "options": [
+              "Die Lehrkräfte vermitteln passende Partner.",
+              "Am Ende gibt es ein Beratungsgespräch.",
+              "Das Programm läuft zwölf Wochen."
+            ],
+            "answer": 2,
+            "why": "Beleg: Das Programm läuft zwölf Wochen.",
+            "evidence": "Das Programm läuft zwölf Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "durée programme",
+                "options": [
+                  "Les enseignants forment les binômes.",
+                  "Un entretien clôt le programme.",
+                  "Le programme dure douze semaines."
+                ],
+                "why": "Passage justificatif : Le programme dure douze semaines."
+              },
+              "en": {
+                "prompt": "programme length",
+                "options": [
+                  "Teachers match partners.",
+                  "A consultation concludes it.",
+                  "The programme lasts twelve weeks."
+                ],
+                "why": "Evidence: The programme lasts twelve weeks."
+              },
+              "ar": {
+                "prompt": "مدة البرنامج",
+                "options": [
+                  "يطابق المعلمون الشركاء.",
+                  "تختتمه جلسة استشارة.",
+                  "يستمر البرنامج اثني عشر أسبوعا."
+                ],
+                "why": "الدليل: يستمر البرنامج اثني عشر أسبوعا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-2",
+            "prompt": "Treffen",
+            "options": [
+              "Tandems treffen sich jeden Donnerstag.",
+              "Die Teilnahme ist freiwillig.",
+              "Fehlzeiten werden nur intern erfasst."
+            ],
+            "answer": 0,
+            "why": "Beleg: Tandems treffen sich jeden Donnerstag.",
+            "evidence": "Tandems treffen sich jeden Donnerstag.",
+            "translations": {
+              "fr": {
+                "prompt": "rencontres",
+                "options": [
+                  "Les binômes se voient le jeudi.",
+                  "La participation est volontaire.",
+                  "Les absences restent internes."
+                ],
+                "why": "Passage justificatif : Les binômes se voient le jeudi."
+              },
+              "en": {
+                "prompt": "meetings",
+                "options": [
+                  "Pairs meet every Thursday.",
+                  "Participation is voluntary.",
+                  "Absences are recorded internally only."
+                ],
+                "why": "Evidence: Pairs meet every Thursday."
+              },
+              "ar": {
+                "prompt": "اللقاءات",
+                "options": [
+                  "يلتقي الثنائي الخميس.",
+                  "المشاركة طوعية.",
+                  "يسجل الغياب داخليا فقط."
+                ],
+                "why": "الدليل: يلتقي الثنائي الخميس."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-3",
+            "prompt": "Partnerwahl",
+            "options": [
+              "Am Ende gibt es ein Beratungsgespräch.",
+              "Die Lehrkräfte vermitteln passende Partner.",
+              "Das Programm läuft zwölf Wochen."
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Lehrkräfte vermitteln passende Partner.",
+            "evidence": "Die Lehrkräfte vermitteln passende Partner.",
+            "translations": {
+              "fr": {
+                "prompt": "choix des partenaires",
+                "options": [
+                  "Un entretien clôt le programme.",
+                  "Les enseignants forment les binômes.",
+                  "Le programme dure douze semaines."
+                ],
+                "why": "Passage justificatif : Les enseignants forment les binômes."
+              },
+              "en": {
+                "prompt": "matching",
+                "options": [
+                  "A consultation concludes it.",
+                  "Teachers match partners.",
+                  "The programme lasts twelve weeks."
+                ],
+                "why": "Evidence: Teachers match partners."
+              },
+              "ar": {
+                "prompt": "اختيار الشركاء",
+                "options": [
+                  "تختتمه جلسة استشارة.",
+                  "يطابق المعلمون الشركاء.",
+                  "يستمر البرنامج اثني عشر أسبوعا."
+                ],
+                "why": "الدليل: يطابق المعلمون الشركاء."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-4",
+            "prompt": "Fehlzeiten",
+            "options": [
+              "Die Teilnahme ist freiwillig.",
+              "Fehlzeiten werden nur intern erfasst.",
+              "Tandems treffen sich jeden Donnerstag."
+            ],
+            "answer": 1,
+            "why": "Beleg: Fehlzeiten werden nur intern erfasst.",
+            "evidence": "Fehlzeiten werden nur intern erfasst.",
+            "translations": {
+              "fr": {
+                "prompt": "absences",
+                "options": [
+                  "La participation est volontaire.",
+                  "Les absences restent internes.",
+                  "Les binômes se voient le jeudi."
+                ],
+                "why": "Passage justificatif : Les absences restent internes."
+              },
+              "en": {
+                "prompt": "absences",
+                "options": [
+                  "Participation is voluntary.",
+                  "Absences are recorded internally only.",
+                  "Pairs meet every Thursday."
+                ],
+                "why": "Evidence: Absences are recorded internally only."
+              },
+              "ar": {
+                "prompt": "الغياب",
+                "options": [
+                  "المشاركة طوعية.",
+                  "يسجل الغياب داخليا فقط.",
+                  "يلتقي الثنائي الخميس."
+                ],
+                "why": "الدليل: يسجل الغياب داخليا فقط."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-5",
+            "prompt": "Abschlussgespräch",
+            "options": [
+              "Das Programm läuft zwölf Wochen.",
+              "Die Lehrkräfte vermitteln passende Partner.",
+              "Am Ende gibt es ein Beratungsgespräch."
+            ],
+            "answer": 2,
+            "why": "Beleg: Am Ende gibt es ein Beratungsgespräch.",
+            "evidence": "Am Ende gibt es ein Beratungsgespräch.",
+            "translations": {
+              "fr": {
+                "prompt": "entretien final",
+                "options": [
+                  "Le programme dure douze semaines.",
+                  "Les enseignants forment les binômes.",
+                  "Un entretien clôt le programme."
+                ],
+                "why": "Passage justificatif : Un entretien clôt le programme."
+              },
+              "en": {
+                "prompt": "final talk",
+                "options": [
+                  "The programme lasts twelve weeks.",
+                  "Teachers match partners.",
+                  "A consultation concludes it."
+                ],
+                "why": "Evidence: A consultation concludes it."
+              },
+              "ar": {
+                "prompt": "المقابلة الختامية",
+                "options": [
+                  "يستمر البرنامج اثني عشر أسبوعا.",
+                  "يطابق المعلمون الشركاء.",
+                  "تختتمه جلسة استشارة."
+                ],
+                "why": "الدليل: تختتمه جلسة استشارة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le reportage et choisissez A, B ou C.",
+            "titles": [
+              "Mentorat en école professionnelle"
+            ],
+            "texts": [
+              "Des écoles professionnelles testent un mentorat volontaire. La direction examine la compatibilité avec les cours. Le programme dure douze semaines. Les binômes se voient le jeudi. Les enseignants forment les binômes. Les absences restent internes. Un entretien clôt le programme. La participation est volontaire."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Vocational mentoring"
+            ],
+            "texts": [
+              "Vocational schools are trialling voluntary mentoring. Leaders are checking how regular meetings fit around classes. The programme lasts twelve weeks. Pairs meet every Thursday. Teachers match partners. Absences are recorded internally only. A consultation concludes it. Participation is voluntary."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "الإرشاد في المدارس المهنية"
+            ],
+            "texts": [
+              "تجرب مدارس مهنية إرشادا طوعيا. تفحص الإدارة توافق اللقاءات المنتظمة مع الدروس. يستمر البرنامج اثني عشر أسبوعا. يلتقي الثنائي الخميس. يطابق المعلمون الشركاء. يسجل الغياب داخليا فقط. تختتمه جلسة استشارة. المشاركة طوعية."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Lernpatenschaften in Berufsschulen",
+            "body": "Berufsschulen erproben ein freiwilliges Mentoring. Die Leitung prüft, wie sich regelmäßige Treffen mit dem Unterricht vereinbaren lassen. Das Programm läuft zwölf Wochen. Tandems treffen sich jeden Donnerstag. Die Lehrkräfte vermitteln passende Partner. Fehlzeiten werden nur intern erfasst. Am Ende gibt es ein Beratungsgespräch. Die Teilnahme ist freiwillig."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 2 · Überschriften",
+        "instruction": "Ordnen Sie den fünf Texten die passenden Überschriften zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-6",
+            "prompt": "Text 1",
+            "options": [
+              "Partnerwahl",
+              "Bescheinigungen nennen keine Noten.",
+              "Programmdauer",
+              "Ein Wechsel erfordert ein Gespräch.",
+              "Abschlussgespräch",
+              "Termine können bis Mittwoch verschoben werden.",
+              "Fehlzeiten",
+              "Materialien dürfen nur intern geteilt werden.",
+              "Freiwilligkeit",
+              "Treffen"
+            ],
+            "answer": 2,
+            "why": "Beleg: Das Programm läuft zwölf Wochen.",
+            "evidence": "Das Programm läuft zwölf Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "choix des partenaires",
+                  "Les attestations ne donnent pas de notes.",
+                  "durée programme",
+                  "Un changement exige un entretien.",
+                  "entretien final",
+                  "Les rendez-vous sont modifiables jusqu’au mercredi.",
+                  "absences",
+                  "Les documents restent internes.",
+                  "volontariat",
+                  "rencontres"
+                ],
+                "why": "Passage justificatif : Le programme dure douze semaines."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "matching",
+                  "Certificates contain no grades.",
+                  "programme length",
+                  "Changing partners requires a meeting.",
+                  "final talk",
+                  "Meetings can be moved by Wednesday.",
+                  "absences",
+                  "Materials may only be shared internally.",
+                  "voluntary status",
+                  "meetings"
+                ],
+                "why": "Evidence: The programme lasts twelve weeks."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "اختيار الشركاء",
+                  "لا تتضمن الشهادات درجات.",
+                  "مدة البرنامج",
+                  "يتطلب التغيير مقابلة.",
+                  "المقابلة الختامية",
+                  "يمكن نقل الموعد حتى الأربعاء.",
+                  "الغياب",
+                  "تتداول المواد داخليا فقط.",
+                  "الطوعية",
+                  "اللقاءات"
+                ],
+                "why": "الدليل: يستمر البرنامج اثني عشر أسبوعا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-7",
+            "prompt": "Text 2",
+            "options": [
+              "Fehlzeiten",
+              "Abschlussgespräch",
+              "Programmdauer",
+              "Ein Wechsel erfordert ein Gespräch.",
+              "Bescheinigungen nennen keine Noten.",
+              "Termine können bis Mittwoch verschoben werden.",
+              "Partnerwahl",
+              "Treffen",
+              "Materialien dürfen nur intern geteilt werden.",
+              "Freiwilligkeit"
+            ],
+            "answer": 7,
+            "why": "Beleg: Tandems treffen sich jeden Donnerstag.",
+            "evidence": "Tandems treffen sich jeden Donnerstag.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "absences",
+                  "entretien final",
+                  "durée programme",
+                  "Un changement exige un entretien.",
+                  "Les attestations ne donnent pas de notes.",
+                  "Les rendez-vous sont modifiables jusqu’au mercredi.",
+                  "choix des partenaires",
+                  "rencontres",
+                  "Les documents restent internes.",
+                  "volontariat"
+                ],
+                "why": "Passage justificatif : Les binômes se voient le jeudi."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "absences",
+                  "final talk",
+                  "programme length",
+                  "Changing partners requires a meeting.",
+                  "Certificates contain no grades.",
+                  "Meetings can be moved by Wednesday.",
+                  "matching",
+                  "meetings",
+                  "Materials may only be shared internally.",
+                  "voluntary status"
+                ],
+                "why": "Evidence: Pairs meet every Thursday."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "الغياب",
+                  "المقابلة الختامية",
+                  "مدة البرنامج",
+                  "يتطلب التغيير مقابلة.",
+                  "لا تتضمن الشهادات درجات.",
+                  "يمكن نقل الموعد حتى الأربعاء.",
+                  "اختيار الشركاء",
+                  "اللقاءات",
+                  "تتداول المواد داخليا فقط.",
+                  "الطوعية"
+                ],
+                "why": "الدليل: يلتقي الثنائي الخميس."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-8",
+            "prompt": "Text 3",
+            "options": [
+              "Bescheinigungen nennen keine Noten.",
+              "Ein Wechsel erfordert ein Gespräch.",
+              "Freiwilligkeit",
+              "Termine können bis Mittwoch verschoben werden.",
+              "Programmdauer",
+              "Treffen",
+              "Partnerwahl",
+              "Materialien dürfen nur intern geteilt werden.",
+              "Fehlzeiten",
+              "Abschlussgespräch"
+            ],
+            "answer": 6,
+            "why": "Beleg: Die Lehrkräfte vermitteln passende Partner.",
+            "evidence": "Die Lehrkräfte vermitteln passende Partner.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "Les attestations ne donnent pas de notes.",
+                  "Un changement exige un entretien.",
+                  "volontariat",
+                  "Les rendez-vous sont modifiables jusqu’au mercredi.",
+                  "durée programme",
+                  "rencontres",
+                  "choix des partenaires",
+                  "Les documents restent internes.",
+                  "absences",
+                  "entretien final"
+                ],
+                "why": "Passage justificatif : Les enseignants forment les binômes."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "Certificates contain no grades.",
+                  "Changing partners requires a meeting.",
+                  "voluntary status",
+                  "Meetings can be moved by Wednesday.",
+                  "programme length",
+                  "meetings",
+                  "matching",
+                  "Materials may only be shared internally.",
+                  "absences",
+                  "final talk"
+                ],
+                "why": "Evidence: Teachers match partners."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "لا تتضمن الشهادات درجات.",
+                  "يتطلب التغيير مقابلة.",
+                  "الطوعية",
+                  "يمكن نقل الموعد حتى الأربعاء.",
+                  "مدة البرنامج",
+                  "اللقاءات",
+                  "اختيار الشركاء",
+                  "تتداول المواد داخليا فقط.",
+                  "الغياب",
+                  "المقابلة الختامية"
+                ],
+                "why": "الدليل: يطابق المعلمون الشركاء."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-9",
+            "prompt": "Text 4",
+            "options": [
+              "Ein Wechsel erfordert ein Gespräch.",
+              "Abschlussgespräch",
+              "Fehlzeiten",
+              "Materialien dürfen nur intern geteilt werden.",
+              "Programmdauer",
+              "Termine können bis Mittwoch verschoben werden.",
+              "Bescheinigungen nennen keine Noten.",
+              "Freiwilligkeit",
+              "Treffen",
+              "Partnerwahl"
+            ],
+            "answer": 2,
+            "why": "Beleg: Fehlzeiten werden nur intern erfasst.",
+            "evidence": "Fehlzeiten werden nur intern erfasst.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "Un changement exige un entretien.",
+                  "entretien final",
+                  "absences",
+                  "Les documents restent internes.",
+                  "durée programme",
+                  "Les rendez-vous sont modifiables jusqu’au mercredi.",
+                  "Les attestations ne donnent pas de notes.",
+                  "volontariat",
+                  "rencontres",
+                  "choix des partenaires"
+                ],
+                "why": "Passage justificatif : Les absences restent internes."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "Changing partners requires a meeting.",
+                  "final talk",
+                  "absences",
+                  "Materials may only be shared internally.",
+                  "programme length",
+                  "Meetings can be moved by Wednesday.",
+                  "Certificates contain no grades.",
+                  "voluntary status",
+                  "meetings",
+                  "matching"
+                ],
+                "why": "Evidence: Absences are recorded internally only."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "يتطلب التغيير مقابلة.",
+                  "المقابلة الختامية",
+                  "الغياب",
+                  "تتداول المواد داخليا فقط.",
+                  "مدة البرنامج",
+                  "يمكن نقل الموعد حتى الأربعاء.",
+                  "لا تتضمن الشهادات درجات.",
+                  "الطوعية",
+                  "اللقاءات",
+                  "اختيار الشركاء"
+                ],
+                "why": "الدليل: يسجل الغياب داخليا فقط."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-10",
+            "prompt": "Text 5",
+            "options": [
+              "Programmdauer",
+              "Termine können bis Mittwoch verschoben werden.",
+              "Bescheinigungen nennen keine Noten.",
+              "Freiwilligkeit",
+              "Ein Wechsel erfordert ein Gespräch.",
+              "Abschlussgespräch",
+              "Materialien dürfen nur intern geteilt werden.",
+              "Partnerwahl",
+              "Treffen",
+              "Fehlzeiten"
+            ],
+            "answer": 5,
+            "why": "Beleg: Am Ende gibt es ein Beratungsgespräch.",
+            "evidence": "Am Ende gibt es ein Beratungsgespräch.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "durée programme",
+                  "Les rendez-vous sont modifiables jusqu’au mercredi.",
+                  "Les attestations ne donnent pas de notes.",
+                  "volontariat",
+                  "Un changement exige un entretien.",
+                  "entretien final",
+                  "Les documents restent internes.",
+                  "choix des partenaires",
+                  "rencontres",
+                  "absences"
+                ],
+                "why": "Passage justificatif : Un entretien clôt le programme."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "programme length",
+                  "Meetings can be moved by Wednesday.",
+                  "Certificates contain no grades.",
+                  "voluntary status",
+                  "Changing partners requires a meeting.",
+                  "final talk",
+                  "Materials may only be shared internally.",
+                  "matching",
+                  "meetings",
+                  "absences"
+                ],
+                "why": "Evidence: A consultation concludes it."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "مدة البرنامج",
+                  "يمكن نقل الموعد حتى الأربعاء.",
+                  "لا تتضمن الشهادات درجات.",
+                  "الطوعية",
+                  "يتطلب التغيير مقابلة.",
+                  "المقابلة الختامية",
+                  "تتداول المواد داخليا فقط.",
+                  "اختيار الشركاء",
+                  "اللقاءات",
+                  "الغياب"
+                ],
+                "why": "الدليل: تختتمه جلسة استشارة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les cinq textes aux titres. Cinq restent inutilisés.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Le programme dure douze semaines.",
+              "Les binômes se voient le jeudi.",
+              "Les enseignants forment les binômes.",
+              "Les absences restent internes.",
+              "Un entretien clôt le programme."
+            ]
+          },
+          "en": {
+            "instruction": "Match five texts to headings. Five remain unused.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "The programme lasts twelve weeks.",
+              "Pairs meet every Thursday.",
+              "Teachers match partners.",
+              "Absences are recorded internally only.",
+              "A consultation concludes it."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق النصوص الخمسة بالعناوين وتبقى خمسة.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "يستمر البرنامج اثني عشر أسبوعا.",
+              "يلتقي الثنائي الخميس.",
+              "يطابق المعلمون الشركاء.",
+              "يسجل الغياب داخليا فقط.",
+              "تختتمه جلسة استشارة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "1",
+            "body": "Das Programm läuft zwölf Wochen."
+          },
+          {
+            "title": "2",
+            "body": "Tandems treffen sich jeden Donnerstag."
+          },
+          {
+            "title": "3",
+            "body": "Die Lehrkräfte vermitteln passende Partner."
+          },
+          {
+            "title": "4",
+            "body": "Fehlzeiten werden nur intern erfasst."
+          },
+          {
+            "title": "5",
+            "body": "Am Ende gibt es ein Beratungsgespräch."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 3 · Wortteile",
+        "instruction": "Ergänzen Sie die fehlenden Buchstaben (höchstens drei).",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-11",
+            "prompt": "Ergänzen Sie das Zeilenende 1.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Berufsschulen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 1.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Berufsschulen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 1.",
+                "options": [],
+                "why": "The word at the end of the line is “Berufsschulen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 1.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Berufsschulen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-12",
+            "prompt": "Ergänzen Sie das Zeilenende 2.",
+            "options": [],
+            "answer": "es",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „freiwilliges“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 2.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « freiwilliges »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 2.",
+                "options": [],
+                "why": "The word at the end of the line is “freiwilliges”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 2.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «freiwilliges»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-13",
+            "prompt": "Ergänzen Sie das Zeilenende 3.",
+            "options": [],
+            "answer": "t",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „prüft“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 3.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « prüft »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 3.",
+                "options": [],
+                "why": "The word at the end of the line is “prüft”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 3.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «prüft»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-14",
+            "prompt": "Ergänzen Sie das Zeilenende 4.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Treffen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 4.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Treffen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 4.",
+                "options": [],
+                "why": "The word at the end of the line is “Treffen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 4.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Treffen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-15",
+            "prompt": "Ergänzen Sie das Zeilenende 5.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „lassen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 5.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « lassen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 5.",
+                "options": [],
+                "why": "The word at the end of the line is “lassen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 5.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «lassen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-16",
+            "prompt": "Ergänzen Sie das Zeilenende 6.",
+            "options": [],
+            "answer": "t",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „läuft“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 6.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « läuft »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 6.",
+                "options": [],
+                "why": "The word at the end of the line is “läuft”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 6.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «läuft»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-17",
+            "prompt": "Ergänzen Sie das Zeilenende 7.",
+            "options": [],
+            "answer": "ms",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Tandems“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 7.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Tandems »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 7.",
+                "options": [],
+                "why": "The word at the end of the line is “Tandems”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 7.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Tandems»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-18",
+            "prompt": "Ergänzen Sie das Zeilenende 8.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „jeden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 8.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « jeden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 8.",
+                "options": [],
+                "why": "The word at the end of the line is “jeden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 8.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «jeden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-19",
+            "prompt": "Ergänzen Sie das Zeilenende 9.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Lehrkräfte“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 9.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Lehrkräfte »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 9.",
+                "options": [],
+                "why": "The word at the end of the line is “Lehrkräfte”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 9.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Lehrkräfte»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-20",
+            "prompt": "Ergänzen Sie das Zeilenende 10.",
+            "options": [],
+            "answer": "er",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Partner“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 10.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Partner »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 10.",
+                "options": [],
+                "why": "The word at the end of the line is “Partner”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 10.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Partner»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-21",
+            "prompt": "Ergänzen Sie das Zeilenende 11.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 11.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 11.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 11.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-22",
+            "prompt": "Ergänzen Sie das Zeilenende 12.",
+            "options": [],
+            "answer": "ch",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Beratungsgespräch“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 12.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Beratungsgespräch »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 12.",
+                "options": [],
+                "why": "The word at the end of the line is “Beratungsgespräch”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 12.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Beratungsgespräch»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-23",
+            "prompt": "Ergänzen Sie das Zeilenende 13.",
+            "options": [],
+            "answer": "ig",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „freiwillig“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 13.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « freiwillig »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 13.",
+                "options": [],
+                "why": "The word at the end of the line is “freiwillig”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 13.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «freiwillig»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-24",
+            "prompt": "Ergänzen Sie das Zeilenende 14.",
+            "options": [],
+            "answer": "rt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „erfordert“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 14.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « erfordert »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 14.",
+                "options": [],
+                "why": "The word at the end of the line is “erfordert”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 14.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «erfordert»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-25",
+            "prompt": "Ergänzen Sie das Zeilenende 15.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „dürfen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 15.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « dürfen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 15.",
+                "options": [],
+                "why": "The word at the end of the line is “dürfen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 15.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «dürfen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-26",
+            "prompt": "Ergänzen Sie das Zeilenende 16.",
+            "options": [],
+            "answer": "lt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „geteilt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 16.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « geteilt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 16.",
+                "options": [],
+                "why": "The word at the end of the line is “geteilt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 16.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «geteilt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-27",
+            "prompt": "Ergänzen Sie das Zeilenende 17.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „können“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 17.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « können »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 17.",
+                "options": [],
+                "why": "The word at the end of the line is “können”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 17.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «können»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-28",
+            "prompt": "Ergänzen Sie das Zeilenende 18.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „verschoben“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 18.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « verschoben »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 18.",
+                "options": [],
+                "why": "The word at the end of the line is “verschoben”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 18.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «verschoben»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-29",
+            "prompt": "Ergänzen Sie das Zeilenende 19.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „nennen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 19.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « nennen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 19.",
+                "options": [],
+                "why": "The word at the end of the line is “nennen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 19.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «nennen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-30",
+            "prompt": "Ergänzen Sie das Zeilenende 20.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Noten“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 20.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Noten »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 20.",
+                "options": [],
+                "why": "The word at the end of the line is “Noten”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 20.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Noten»."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les lettres manquantes (trois au maximum).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Des écoles professionnelles testent un mentorat volontaire. La direction examine la compatibilité avec les cours. Le programme dure douze semaines. Les binômes se voient le jeudi. Les enseignants forment les binômes. Les absences restent internes. Un entretien clôt le programme. La participation est volontaire. Un changement exige un entretien. Les documents restent internes. Les rendez-vous sont modifiables jusqu’au mercredi. Les attestations ne donnent pas de notes."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the missing letters (up to three).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Vocational schools are trialling voluntary mentoring. Leaders are checking how regular meetings fit around classes. The programme lasts twelve weeks. Pairs meet every Thursday. Teachers match partners. Absences are recorded internally only. A consultation concludes it. Participation is voluntary. Changing partners requires a meeting. Materials may only be shared internally. Meetings can be moved by Wednesday. Certificates contain no grades."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الحروف الناقصة بحد أقصى ثلاثة.",
+            "titles": [
+              "مقال"
+            ],
+            "texts": [
+              "تجرب مدارس مهنية إرشادا طوعيا. تفحص الإدارة توافق اللقاءات المنتظمة مع الدروس. يستمر البرنامج اثني عشر أسبوعا. يلتقي الثنائي الخميس. يطابق المعلمون الشركاء. يسجل الغياب داخليا فقط. تختتمه جلسة استشارة. المشاركة طوعية. يتطلب التغيير مقابلة. تتداول المواد داخليا فقط. يمكن نقل الموعد حتى الأربعاء. لا تتضمن الشهادات درجات."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Zeitungsartikel",
+            "body": "Berufsschul\nerproben ein freiwillig\nMentoring. Die Leitung prüf,\nwie sich regelmäßige Treff\nmit dem Unterricht vereinbaren lasse.\nDas Programm läuf\nzwölf Wochen. Tande\ntreffen sich jede\nDonnerstag. Die Lehrkräf\nvermitteln passende Partn.\nFehlzeiten werde\nnur intern erfasst. Am Ende gibt es ein Beratungsgesprä.\nDie Teilnahme ist freiwill.\nEin Wechsel erforde\nein Gespräch. Materialien dürfe\nnur intern getei\nwerden. Termine könne\nbis Mittwoch verschob\nwerden. Bescheinigungen nenne\nkeine Note."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 4 · Werbebrief",
+        "instruction": "Ergänzen Sie jede Lücke mit einem Wort.",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-31",
+            "prompt": "Ergänzen Sie Lücke 1 im Werbebrief.",
+            "options": [],
+            "answer": "am",
+            "response_type": "gap",
+            "why": "Im Brief passt „am“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 1 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « am » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 1 in the letter.",
+                "options": [],
+                "why": "In this letter “am” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 1 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «am» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m10-32",
+            "prompt": "Ergänzen Sie Lücke 2 im Werbebrief.",
+            "options": [],
+            "answer": "nach",
+            "response_type": "gap",
+            "why": "Im Brief passt „nach“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 2 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « nach » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 2 in the letter.",
+                "options": [],
+                "why": "In this letter “nach” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 2 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «nach» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m10-33",
+            "prompt": "Ergänzen Sie Lücke 3 im Werbebrief.",
+            "options": [],
+            "answer": "im",
+            "response_type": "gap",
+            "why": "Im Brief passt „im“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 3 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « im » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 3 in the letter.",
+                "options": [],
+                "why": "In this letter “im” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 3 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «im» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m10-34",
+            "prompt": "Ergänzen Sie Lücke 4 im Werbebrief.",
+            "options": [],
+            "answer": "statt",
+            "response_type": "gap",
+            "why": "Im Brief passt „statt“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 4 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « statt » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 4 in the letter.",
+                "options": [],
+                "why": "In this letter “statt” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 4 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «statt» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m10-35",
+            "prompt": "Ergänzen Sie Lücke 5 im Werbebrief.",
+            "options": [],
+            "answer": "weil",
+            "response_type": "gap",
+            "why": "Im Brief passt „weil“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 5 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « weil » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 5 in the letter.",
+                "options": [],
+                "why": "In this letter “weil” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 5 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «weil» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m10-36",
+            "prompt": "Ergänzen Sie Lücke 6 im Werbebrief.",
+            "options": [],
+            "answer": "werden",
+            "response_type": "gap",
+            "why": "Im Brief passt „werden“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 6 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « werden » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 6 in the letter.",
+                "options": [],
+                "why": "In this letter “werden” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 6 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «werden» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m10-37",
+            "prompt": "Ergänzen Sie Lücke 7 im Werbebrief.",
+            "options": [],
+            "answer": "verschieben",
+            "response_type": "gap",
+            "why": "Im Brief passt „verschieben“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 7 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « verschieben » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 7 in the letter.",
+                "options": [],
+                "why": "In this letter “verschieben” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 7 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «verschieben» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m10-38",
+            "prompt": "Ergänzen Sie Lücke 8 im Werbebrief.",
+            "options": [],
+            "answer": "an",
+            "response_type": "gap",
+            "why": "Im Brief passt „an“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 8 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « an » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 8 in the letter.",
+                "options": [],
+                "why": "In this letter “an” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 8 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «an» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m10-39",
+            "prompt": "Ergänzen Sie Lücke 9 im Werbebrief.",
+            "options": [],
+            "answer": "für",
+            "response_type": "gap",
+            "why": "Im Brief passt „für“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 9 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « für » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 9 in the letter.",
+                "options": [],
+                "why": "In this letter “für” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 9 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «für» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m10-40",
+            "prompt": "Ergänzen Sie Lücke 10 im Werbebrief.",
+            "options": [],
+            "answer": "beim",
+            "response_type": "gap",
+            "why": "Im Brief passt „beim“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 10 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « beim » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 10 in the letter.",
+                "options": [],
+                "why": "In this letter “beim” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 10 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «beim» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez chaque lacune par un mot.",
+            "titles": [
+              "Lettre publicitaire"
+            ],
+            "texts": [
+              "Programme de douze semaines. Les binômes se réunissent jeudi. Les enseignants les forment. Les absences restent internes. Un entretien conclut le programme. Participation volontaire. Un changement exige un entretien. Les documents restent internes. Reports jusqu’au mercredi."
+            ]
+          },
+          "en": {
+            "instruction": "Fill each gap with one word.",
+            "titles": [
+              "Advertising letter"
+            ],
+            "texts": [
+              "The programme lasts twelve weeks. Pairs meet Thursdays. Teachers match partners. Absences stay internal. A consultation ends the programme. Participation is voluntary. Changing partners requires a meeting. Materials stay internal. Meetings can be moved by Wednesday."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل كل فراغ بكلمة واحدة.",
+            "titles": [
+              "رسالة إعلانية"
+            ],
+            "texts": [
+              "يستمر البرنامج اثني عشر أسبوعا. يلتقي الثنائي الخميس ويختاره المعلمون. الغياب داخلي. تختتمه مقابلة. المشاركة طوعية. يتطلب التغيير مقابلة. المواد داخلية. يمكن تغيير الموعد حتى الأربعاء."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Werbebrief",
+            "body": "Liebe Lernende, das Programm dauert zwölf Wochen. Ihre Tandems treffen sich ___ (1) Donnerstag. Die Lehrkräfte vermitteln die Partner ___ (2) der Anmeldung. Fehlzeiten bleiben ___ (3) internen System. Am Ende findet ein Gespräch ___ (4). Die Teilnahme ist freiwillig, ___ (5) niemand zur Teilnahme verpflichtet ist. Für einen Wechsel brauchen Sie ein Gespräch. Materialien dürfen nur intern geteilt ___ (6). Termine können Sie bis Mittwoch ___ (7). Die Bescheinigung enthält keine Noten. Bei Fragen wenden Sie sich ___ (8) Ihre Lehrkraft. Wir danken Ihnen ___ (9) Ihr Interesse und wünschen viel Spaß ___ (10) Lernen."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Radiosendung",
+        "instruction": "Hören Sie zweimal und entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-41",
+            "prompt": "Das Programm läuft zwölf Wochen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Das Programm läuft zwölf Wochen.",
+            "evidence": "Das Programm läuft zwölf Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Le programme dure douze semaines.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le programme dure douze semaines."
+              },
+              "en": {
+                "prompt": "The programme lasts twelve weeks.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The programme lasts twelve weeks."
+              },
+              "ar": {
+                "prompt": "يستمر البرنامج اثني عشر أسبوعا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يستمر البرنامج اثني عشر أسبوعا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-42",
+            "prompt": "Tandems treffen sich jeden Dienstag.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Tandems treffen sich jeden Donnerstag.",
+            "evidence": "Tandems treffen sich jeden Donnerstag.",
+            "translations": {
+              "fr": {
+                "prompt": "Les tandems se retrouvent le mardi.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les binômes se voient le jeudi."
+              },
+              "en": {
+                "prompt": "Tandems meet on Tuesdays.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Pairs meet every Thursday."
+              },
+              "ar": {
+                "prompt": "تلتقي الثنائيات الثلاثاء.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يلتقي الثنائي الخميس."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-43",
+            "prompt": "Die Lehrkräfte vermitteln passende Partner.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Lehrkräfte vermitteln passende Partner.",
+            "evidence": "Die Lehrkräfte vermitteln passende Partner.",
+            "translations": {
+              "fr": {
+                "prompt": "Les enseignants forment les binômes.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les enseignants forment les binômes."
+              },
+              "en": {
+                "prompt": "Teachers match partners.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Teachers match partners."
+              },
+              "ar": {
+                "prompt": "يطابق المعلمون الشركاء.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يطابق المعلمون الشركاء."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-44",
+            "prompt": "Fehlzeiten werden öffentlich ausgehängt.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Fehlzeiten werden nur intern erfasst.",
+            "evidence": "Fehlzeiten werden nur intern erfasst.",
+            "translations": {
+              "fr": {
+                "prompt": "Les absences sont affichées publiquement.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les absences restent internes."
+              },
+              "en": {
+                "prompt": "Absences are posted publicly.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Absences are recorded internally only."
+              },
+              "ar": {
+                "prompt": "يعلن الغياب للجميع.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يسجل الغياب داخليا فقط."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-45",
+            "prompt": "Am Ende gibt es ein Beratungsgespräch.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Am Ende gibt es ein Beratungsgespräch.",
+            "evidence": "Am Ende gibt es ein Beratungsgespräch.",
+            "translations": {
+              "fr": {
+                "prompt": "Un entretien clôt le programme.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Un entretien clôt le programme."
+              },
+              "en": {
+                "prompt": "A consultation concludes it.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: A consultation concludes it."
+              },
+              "ar": {
+                "prompt": "تختتمه جلسة استشارة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تختتمه جلسة استشارة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-46",
+            "prompt": "Die Teilnahme ist verpflichtend.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Teilnahme ist freiwillig.",
+            "evidence": "Die Teilnahme ist freiwillig.",
+            "translations": {
+              "fr": {
+                "prompt": "La participation est obligatoire.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La participation est volontaire."
+              },
+              "en": {
+                "prompt": "Participation is compulsory.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Participation is voluntary."
+              },
+              "ar": {
+                "prompt": "المشاركة إلزامية.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: المشاركة طوعية."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-47",
+            "prompt": "Zu Beginn stellte das Team den Plan vor. Das Programm läuft zwölf Wochen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Zu Beginn stellte das Team den Plan vor. Das Programm läuft zwölf Wochen.",
+            "evidence": "Zu Beginn stellte das Team den Plan vor. Das Programm läuft zwölf Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Au début, l’équipe présente le plan. Le programme dure douze semaines.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Au début, l’équipe présente le plan. Le programme dure douze semaines."
+              },
+              "en": {
+                "prompt": "First the team presented the plan. The programme lasts twelve weeks.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: First the team presented the plan. The programme lasts twelve weeks."
+              },
+              "ar": {
+                "prompt": "قدم الفريق الخطة أولا. يستمر البرنامج اثني عشر أسبوعا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: قدم الفريق الخطة أولا. يستمر البرنامج اثني عشر أسبوعا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-48",
+            "prompt": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Tandems treffen sich jeden Donnerstag.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Tandems treffen sich jeden Donnerstag.",
+            "evidence": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Tandems treffen sich jeden Donnerstag.",
+            "translations": {
+              "fr": {
+                "prompt": "Ensuite, on a vérifié le fonctionnement. Les binômes se voient le jeudi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Ensuite, on a vérifié le fonctionnement. Les binômes se voient le jeudi."
+              },
+              "en": {
+                "prompt": "Next the process was checked. Pairs meet every Thursday.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Next the process was checked. Pairs meet every Thursday."
+              },
+              "ar": {
+                "prompt": "ثم فحص الفريق سير العمل. يلتقي الثنائي الخميس.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ثم فحص الفريق سير العمل. يلتقي الثنائي الخميس."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-49",
+            "prompt": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "evidence": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "translations": {
+              "fr": {
+                "prompt": "Une fiche a été préparée pour tous.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Une fiche a été préparée pour tous."
+              },
+              "en": {
+                "prompt": "A sheet was prepared so everyone had the same information.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A sheet was prepared so everyone had the same information."
+              },
+              "ar": {
+                "prompt": "أعدت ورقة ليحصل الجميع على المعلومات نفسها.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: أعدت ورقة ليحصل الجميع على المعلومات نفسها."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-50",
+            "prompt": "Anschließend wurde die Durchführung vorbereitet. Die Lehrkräfte vermitteln passende Partner.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Anschließend wurde die Durchführung vorbereitet. Die Lehrkräfte vermitteln passende Partner.",
+            "evidence": "Anschließend wurde die Durchführung vorbereitet. Die Lehrkräfte vermitteln passende Partner.",
+            "translations": {
+              "fr": {
+                "prompt": "Puis la mise en œuvre a été préparée. Les enseignants forment les binômes.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Puis la mise en œuvre a été préparée. Les enseignants forment les binômes."
+              },
+              "en": {
+                "prompt": "Implementation was then prepared. Teachers match partners.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Implementation was then prepared. Teachers match partners."
+              },
+              "ar": {
+                "prompt": "ثم أعد التنفيذ. يطابق المعلمون الشركاء.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ثم أعد التنفيذ. يطابق المعلمون الشركاء."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez deux fois et choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen twice and choose true or false."
+          },
+          "ar": {
+            "instruction": "استمع مرتين واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Berufsschulen erproben ein freiwilliges Mentoring. Die Leitung prüft, wie sich regelmäßige Treffen mit dem Unterricht vereinbaren lassen.\nDas Programm läuft zwölf Wochen.\nTandems treffen sich jeden Donnerstag.\nDie Lehrkräfte vermitteln passende Partner.\nFehlzeiten werden nur intern erfasst.\nAm Ende gibt es ein Beratungsgespräch.\nDie Teilnahme ist freiwillig.\nZu Beginn stellte das Team den Plan vor. Das Programm läuft zwölf Wochen.\nIm nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Tandems treffen sich jeden Donnerstag.\nDamit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.\nAnschließend wurde die Durchführung vorbereitet. Die Lehrkräfte vermitteln passende Partner.",
+        "audio_translations": {
+          "fr": "Des écoles professionnelles testent un mentorat volontaire. La direction examine la compatibilité avec les cours.\nLe programme dure douze semaines.\nLes binômes se voient le jeudi.\nLes enseignants forment les binômes.\nLes absences restent internes.\nUn entretien clôt le programme.\nLa participation est volontaire.\nAu début, l’équipe présente le plan. Le programme dure douze semaines.\nEnsuite, on a vérifié le fonctionnement. Les binômes se voient le jeudi.\nUne fiche a été préparée pour tous.\nPuis la mise en œuvre a été préparée. Les enseignants forment les binômes.",
+          "en": "Vocational schools are trialling voluntary mentoring. Leaders are checking how regular meetings fit around classes.\nThe programme lasts twelve weeks.\nPairs meet every Thursday.\nTeachers match partners.\nAbsences are recorded internally only.\nA consultation concludes it.\nParticipation is voluntary.\nFirst the team presented the plan. The programme lasts twelve weeks.\nNext the process was checked. Pairs meet every Thursday.\nA sheet was prepared so everyone had the same information.\nImplementation was then prepared. Teachers match partners.",
+          "ar": "تجرب مدارس مهنية إرشادا طوعيا. تفحص الإدارة توافق اللقاءات المنتظمة مع الدروس.\nيستمر البرنامج اثني عشر أسبوعا.\nيلتقي الثنائي الخميس.\nيطابق المعلمون الشركاء.\nيسجل الغياب داخليا فقط.\nتختتمه جلسة استشارة.\nالمشاركة طوعية.\nقدم الفريق الخطة أولا. يستمر البرنامج اثني عشر أسبوعا.\nثم فحص الفريق سير العمل. يلتقي الثنائي الخميس.\nأعدت ورقة ليحصل الجميع على المعلومات نفسها.\nثم أعد التنفيذ. يطابق المعلمون الشركاء."
+        },
+        "audio_exam": {
+          "listen_count": 2,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Vergleichsgespräch",
+        "instruction": "Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-51",
+            "prompt": "Welche Angabe gilt für Angebot B bei Beginn?",
+            "options": [
+              "Montag",
+              "Donnerstag",
+              "Freitag"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Beginn? B: A: Donnerstag, B: Freitag, C: Montag.",
+            "evidence": "A: Was gilt bei Beginn? B: A: Donnerstag, B: Freitag, C: Montag.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : début ?",
+                "options": [
+                  "Montag",
+                  "Donnerstag",
+                  "Freitag"
+                ],
+                "why": "Passage justificatif : A : Pour début ? B : A : Donnerstag, B : Freitag, C : Montag."
+              },
+              "en": {
+                "prompt": "What is start for offer B?",
+                "options": [
+                  "Montag",
+                  "Donnerstag",
+                  "Freitag"
+                ],
+                "why": "Evidence: A: What about start? B: A: Donnerstag, B: Freitag, C: Montag."
+              },
+              "ar": {
+                "prompt": "ما قيمة البداية للعرض B؟",
+                "options": [
+                  "Montag",
+                  "Donnerstag",
+                  "Freitag"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ Donnerstag، ب Freitag، ج Montag."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-52",
+            "prompt": "Welche Angabe gilt für Angebot C bei Preis?",
+            "options": [
+              "60 Euro",
+              "40 Euro",
+              "20 Euro"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Preis? B: A: 60 Euro, B: 20 Euro, C: 40 Euro.",
+            "evidence": "A: Was gilt bei Preis? B: A: 60 Euro, B: 20 Euro, C: 40 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : prix ?",
+                "options": [
+                  "60 Euro",
+                  "40 Euro",
+                  "20 Euro"
+                ],
+                "why": "Passage justificatif : A : Pour prix ? B : A : 60 Euro, B : 20 Euro, C : 40 Euro."
+              },
+              "en": {
+                "prompt": "What is price for offer C?",
+                "options": [
+                  "60 Euro",
+                  "40 Euro",
+                  "20 Euro"
+                ],
+                "why": "Evidence: A: What about price? B: A: 60 Euro, B: 20 Euro, C: 40 Euro."
+              },
+              "ar": {
+                "prompt": "ما قيمة السعر للعرض C؟",
+                "options": [
+                  "60 Euro",
+                  "40 Euro",
+                  "20 Euro"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 60 Euro، ب 20 Euro، ج 40 Euro."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-53",
+            "prompt": "Welche Angabe gilt für Angebot A bei Umfang?",
+            "options": [
+              "12 Wochen",
+              "8 Wochen",
+              "4 Wochen"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Umfang? B: A: 4 Wochen, B: 8 Wochen, C: 12 Wochen.",
+            "evidence": "A: Was gilt bei Umfang? B: A: 4 Wochen, B: 8 Wochen, C: 12 Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : quantité ?",
+                "options": [
+                  "12 Wochen",
+                  "8 Wochen",
+                  "4 Wochen"
+                ],
+                "why": "Passage justificatif : A : Pour quantité ? B : A : 4 Wochen, B : 8 Wochen, C : 12 Wochen."
+              },
+              "en": {
+                "prompt": "What is quantity for offer A?",
+                "options": [
+                  "12 Wochen",
+                  "8 Wochen",
+                  "4 Wochen"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 4 Wochen, B: 8 Wochen, C: 12 Wochen."
+              },
+              "ar": {
+                "prompt": "ما قيمة الكمية للعرض A؟",
+                "options": [
+                  "12 Wochen",
+                  "8 Wochen",
+                  "4 Wochen"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 4 Wochen، ب 8 Wochen، ج 12 Wochen."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-54",
+            "prompt": "Welche Angabe gilt für Angebot B bei Dauer?",
+            "options": [
+              "60 Minuten",
+              "45 Minuten",
+              "30 Minuten"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Dauer? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.",
+            "evidence": "A: Was gilt bei Dauer? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : durée ?",
+                "options": [
+                  "60 Minuten",
+                  "45 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "Passage justificatif : A : Pour durée ? B : A : 45 Minuten, B : 60 Minuten, C : 30 Minuten."
+              },
+              "en": {
+                "prompt": "What is duration for offer B?",
+                "options": [
+                  "60 Minuten",
+                  "45 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten."
+              },
+              "ar": {
+                "prompt": "ما قيمة المدة للعرض B؟",
+                "options": [
+                  "60 Minuten",
+                  "45 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 45 Minuten، ب 60 Minuten، ج 30 Minuten."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-55",
+            "prompt": "Welche Angabe gilt für Angebot C bei Zusatzangabe?",
+            "options": [
+              "6 Personen",
+              "12 Personen",
+              "9 Personen"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 12 Personen, B: 6 Personen, C: 9 Personen.",
+            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 12 Personen, B: 6 Personen, C: 9 Personen.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : précision ?",
+                "options": [
+                  "6 Personen",
+                  "12 Personen",
+                  "9 Personen"
+                ],
+                "why": "Passage justificatif : A : Pour précision ? B : A : 12 Personen, B : 6 Personen, C : 9 Personen."
+              },
+              "en": {
+                "prompt": "What is additional detail for offer C?",
+                "options": [
+                  "6 Personen",
+                  "12 Personen",
+                  "9 Personen"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 12 Personen, B: 6 Personen, C: 9 Personen."
+              },
+              "ar": {
+                "prompt": "ما قيمة تفصيل إضافي للعرض C؟",
+                "options": [
+                  "6 Personen",
+                  "12 Personen",
+                  "9 Personen"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 12 Personen، ب 6 Personen، ج 9 Personen."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-56",
+            "prompt": "Welche Angebote enthalten Partnervermittlung?",
+            "options": [
+              "AC",
+              "ABC",
+              "B",
+              "C",
+              "BC",
+              "A",
+              "AB"
+            ],
+            "answer": 4,
+            "why": "Beleg: A: Und Partnervermittlung? B: Das bieten B, C an.",
+            "evidence": "A: Und Partnervermittlung? B: Das bieten B, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent mise en relation ?",
+                "options": [
+                  "AC",
+                  "ABC",
+                  "B",
+                  "C",
+                  "BC",
+                  "A",
+                  "AB"
+                ],
+                "why": "Passage justificatif : A : Et mise en relation ? B : Offres B, C."
+              },
+              "en": {
+                "prompt": "Which offers include partner matching?",
+                "options": [
+                  "AC",
+                  "ABC",
+                  "B",
+                  "C",
+                  "BC",
+                  "A",
+                  "AB"
+                ],
+                "why": "Evidence: A: And partner matching? B: Offers B, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل توفيق الشركاء؟",
+                "options": [
+                  "AC",
+                  "ABC",
+                  "B",
+                  "C",
+                  "BC",
+                  "A",
+                  "AB"
+                ],
+                "why": "الدليل: أ: وماذا عن توفيق الشركاء؟ ب: العروض B, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-57",
+            "prompt": "Welche Angebote enthalten Lernmaterial?",
+            "options": [
+              "A",
+              "BC",
+              "AB",
+              "AC",
+              "ABC",
+              "B",
+              "C"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Und Lernmaterial? B: Das bieten A, B an.",
+            "evidence": "A: Und Lernmaterial? B: Das bieten A, B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent supports ?",
+                "options": [
+                  "A",
+                  "BC",
+                  "AB",
+                  "AC",
+                  "ABC",
+                  "B",
+                  "C"
+                ],
+                "why": "Passage justificatif : A : Et supports ? B : Offres A, B."
+              },
+              "en": {
+                "prompt": "Which offers include materials?",
+                "options": [
+                  "A",
+                  "BC",
+                  "AB",
+                  "AC",
+                  "ABC",
+                  "B",
+                  "C"
+                ],
+                "why": "Evidence: A: And materials? B: Offers A, B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل مواد تعليمية؟",
+                "options": [
+                  "A",
+                  "BC",
+                  "AB",
+                  "AC",
+                  "ABC",
+                  "B",
+                  "C"
+                ],
+                "why": "الدليل: أ: وماذا عن مواد تعليمية؟ ب: العروض A, B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-58",
+            "prompt": "Welche Angebote enthalten Beratung?",
+            "options": [
+              "C",
+              "ABC",
+              "B",
+              "BC",
+              "AC",
+              "A",
+              "AB"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Und Beratung? B: Das bieten C an.",
+            "evidence": "A: Und Beratung? B: Das bieten C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent conseil ?",
+                "options": [
+                  "C",
+                  "ABC",
+                  "B",
+                  "BC",
+                  "AC",
+                  "A",
+                  "AB"
+                ],
+                "why": "Passage justificatif : A : Et conseil ? B : Offres C."
+              },
+              "en": {
+                "prompt": "Which offers include advice?",
+                "options": [
+                  "C",
+                  "ABC",
+                  "B",
+                  "BC",
+                  "AC",
+                  "A",
+                  "AB"
+                ],
+                "why": "Evidence: A: And advice? B: Offers C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل استشارة؟",
+                "options": [
+                  "C",
+                  "ABC",
+                  "B",
+                  "BC",
+                  "AC",
+                  "A",
+                  "AB"
+                ],
+                "why": "الدليل: أ: وماذا عن استشارة؟ ب: العروض C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-59",
+            "prompt": "Welche Angebote enthalten Bescheinigung?",
+            "options": [
+              "AB",
+              "A",
+              "AC",
+              "ABC",
+              "C",
+              "B",
+              "BC"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Und Bescheinigung? B: Das bieten A, C an.",
+            "evidence": "A: Und Bescheinigung? B: Das bieten A, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent attestation ?",
+                "options": [
+                  "AB",
+                  "A",
+                  "AC",
+                  "ABC",
+                  "C",
+                  "B",
+                  "BC"
+                ],
+                "why": "Passage justificatif : A : Et attestation ? B : Offres A, C."
+              },
+              "en": {
+                "prompt": "Which offers include certificate?",
+                "options": [
+                  "AB",
+                  "A",
+                  "AC",
+                  "ABC",
+                  "C",
+                  "B",
+                  "BC"
+                ],
+                "why": "Evidence: A: And certificate? B: Offers A, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل شهادة؟",
+                "options": [
+                  "AB",
+                  "A",
+                  "AC",
+                  "ABC",
+                  "C",
+                  "B",
+                  "BC"
+                ],
+                "why": "الدليل: أ: وماذا عن شهادة؟ ب: العروض A, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m10-60",
+            "prompt": "Welche Angebote enthalten Onlinezugang?",
+            "options": [
+              "BC",
+              "B",
+              "C",
+              "ABC",
+              "AC",
+              "AB",
+              "A"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Und Onlinezugang? B: Das bieten B an.",
+            "evidence": "A: Und Onlinezugang? B: Das bieten B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent accès en ligne ?",
+                "options": [
+                  "BC",
+                  "B",
+                  "C",
+                  "ABC",
+                  "AC",
+                  "AB",
+                  "A"
+                ],
+                "why": "Passage justificatif : A : Et accès en ligne ? B : Offres B."
+              },
+              "en": {
+                "prompt": "Which offers include online access?",
+                "options": [
+                  "BC",
+                  "B",
+                  "C",
+                  "ABC",
+                  "AC",
+                  "AB",
+                  "A"
+                ],
+                "why": "Evidence: A: And online access? B: Offers B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل وصول إلكتروني؟",
+                "options": [
+                  "BC",
+                  "B",
+                  "C",
+                  "ABC",
+                  "AC",
+                  "AB",
+                  "A"
+                ],
+                "why": "الدليل: أ: وماذا عن وصول إلكتروني؟ ب: العروض B."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes."
+          },
+          "en": {
+            "instruction": "Listen once and compare the three offers. Select the matching information."
+          },
+          "ar": {
+            "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
+          }
+        },
+        "audio_transcript": "A: Wir vergleichen heute drei Lernprogramme. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: Donnerstag, B: Freitag, C: Montag.\nA: Was gilt bei Preis? B: A: 60 Euro, B: 20 Euro, C: 40 Euro.\nA: Was gilt bei Umfang? B: A: 4 Wochen, B: 8 Wochen, C: 12 Wochen.\nA: Was gilt bei Dauer? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 12 Personen, B: 6 Personen, C: 9 Personen.\nA: Und Partnervermittlung? B: Das bieten B, C an.\nA: Und Lernmaterial? B: Das bieten A, B an.\nA: Und Beratung? B: Das bieten C an.\nA: Und Bescheinigung? B: Das bieten A, C an.\nA: Und Onlinezugang? B: Das bieten B an.",
+        "audio_translations": {
+          "fr": "A : Comparons trois programmes d’étude. B : Regardons les détails.\nA : Pour début ? B : A : Donnerstag, B : Freitag, C : Montag.\nA : Pour prix ? B : A : 60 Euro, B : 20 Euro, C : 40 Euro.\nA : Pour quantité ? B : A : 4 Wochen, B : 8 Wochen, C : 12 Wochen.\nA : Pour durée ? B : A : 45 Minuten, B : 60 Minuten, C : 30 Minuten.\nA : Pour précision ? B : A : 12 Personen, B : 6 Personen, C : 9 Personen.\nA : Et mise en relation ? B : Offres B, C.\nA : Et supports ? B : Offres A, B.\nA : Et conseil ? B : Offres C.\nA : Et attestation ? B : Offres A, C.\nA : Et accès en ligne ? B : Offres B.",
+          "en": "A: Let us compare three learning programmes. B: Let us check the details.\nA: What about start? B: A: Donnerstag, B: Freitag, C: Montag.\nA: What about price? B: A: 60 Euro, B: 20 Euro, C: 40 Euro.\nA: What about quantity? B: A: 4 Wochen, B: 8 Wochen, C: 12 Wochen.\nA: What about duration? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.\nA: What about additional detail? B: A: 12 Personen, B: 6 Personen, C: 9 Personen.\nA: And partner matching? B: Offers B, C.\nA: And materials? B: Offers A, B.\nA: And advice? B: Offers C.\nA: And certificate? B: Offers A, C.\nA: And online access? B: Offers B.",
+          "ar": "أ: نقارن اليوم ثلاثة برامج تعلم. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ Donnerstag، ب Freitag، ج Montag.\nأ: ماذا عن السعر؟ ب: أ 60 Euro، ب 20 Euro، ج 40 Euro.\nأ: ماذا عن الكمية؟ ب: أ 4 Wochen، ب 8 Wochen، ج 12 Wochen.\nأ: ماذا عن المدة؟ ب: أ 45 Minuten، ب 60 Minuten، ج 30 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 12 Personen، ب 6 Personen، ج 9 Personen.\nأ: وماذا عن توفيق الشركاء؟ ب: العروض B, C.\nأ: وماذا عن مواد تعليمية؟ ب: العروض A, B.\nأ: وماذا عن استشارة؟ ب: العروض C.\nأ: وماذا عن شهادة؟ ب: العروض A, C.\nأ: وماذا عن وصول إلكتروني؟ ب: العروض B."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-62",
+            "prompt": "Die Schulung wurde in Ihre Arbeitszeit verlegt. Schreiben Sie an die Schichtleitung.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "La formation a été déplacée pendant votre service. Écrivez au responsable.\nDécrivez la situation, justifiez votre demande et demandez une réponse.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Training was moved into your shift. Write to the supervisor.\nDescribe the situation, explain your request and ask for a reply.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "نقل التدريب إلى وقت مناوبتك. اكتب للمشرف.\nصف الوضع وعلل طلبك واطلب ردا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-63",
+            "prompt": "Sollten Schichtkräfte gemeinsam oder getrennt lernen?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il former ensemble les équipes postées ?\nRédigez un avis avec des exemples et une conclusion.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should shift workers train together?\nWrite an opinion with examples and a conclusion.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يتدرب موظفو المناوبات معا؟\nاكتب رأيا مع أمثلة وخلاصة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Informationsgespräch",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-64",
+            "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollte Weiterbildung während der Arbeitszeit stattfinden?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous rencontrez une personne en voyage. Parlez de votre destination et conseillez-vous sur le thème :\nFaut-il se former pendant le travail ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "You meet someone while travelling. Discuss your destination and advise each other on:\nShould training take place during work hours?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تلتقي شخصا أثناء السفر. تحدثا عن الوجهة وتبادلا النصائح حول:\nهل يتم التدريب أثناء العمل؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Bildbesprechung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-61",
+            "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollte Weiterbildung während der Arbeitszeit stattfinden?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Décrivez et interprétez l’image. Formulez des hypothèses et justifiez votre avis.\nFaut-il se former pendant le travail ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "Describe and interpret the picture. Make assumptions and justify your view.\nShould training take place during work hours?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "صف الصورة وفسرها وقدم تخميناتك وعلل رأيك.\nهل يتم التدريب أثناء العمل؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        },
+        "texts": [
+          {
+            "title": "Bild",
+            "body": ""
+          }
+        ],
+        "image": "/exam-center/b2/oesd-scenes/m10.svg"
+      },
+      {
+        "title": "Aufgabe 3 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m10-65",
+            "prompt": "Sollte Weiterbildung während der Arbeitszeit stattfinden?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il se former pendant le travail ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should training take place during work hours?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يتم التدريب أثناء العمل؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

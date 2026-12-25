@@ -1,7 +1,7 @@
 {
   "lesen": {
-    "title": "Lesen",
-    "skill": "Lesen",
+    "title": "lesen",
+    "skill": "lesen",
     "minutes": 65,
     "parts": [
       {
@@ -190,7 +190,7 @@
           },
           {
             "id": "goethe-b2-m10-5",
-            "prompt": "Wer braucht Unterstützung bei: Aufzeichnung vor der Schicht",
+            "prompt": "Video vor Dienst",
             "options": [
               "Person D",
               "Person A",
@@ -198,134 +198,134 @@
               "Person C"
             ],
             "answer": 1,
-            "why": "Ich arbeite nachts. Eine aufgezeichnete Einführung kann ich vor meiner Schicht ansehen.",
-            "evidence": "Ich arbeite nachts. Eine aufgezeichnete Einführung kann ich vor meiner Schicht ansehen.",
+            "why": "Vor dem Nachtdienst schaue ich mir die Einführung als Video an.",
+            "evidence": "Vor dem Nachtdienst schaue ich mir die Einführung als Video an.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Vidéo avant le service",
+                "prompt": "vidéo avant service",
                 "options": [
                   "Personne D",
                   "Personne A",
                   "Personne B",
                   "Personne C"
                 ],
-                "why": "Je travaille de nuit. Je peux voir une introduction enregistrée avant mon service."
+                "why": "Avant la nuit je regarde l’introduction en vidéo."
               },
               "en": {
-                "prompt": "Who needs support for: Recording before shift",
+                "prompt": "video before duty",
                 "options": [
                   "Person D",
                   "Person A",
                   "Person B",
                   "Person C"
                 ],
-                "why": "I work nights. I can watch a recorded introduction before my shift."
+                "why": "Before night duty I watch the introductory video."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في تسجيل قبل المناوبة",
+                "prompt": "فيديو قبل المناوبة",
                 "options": [
                   "الشخص D",
                   "الشخص A",
                   "الشخص B",
                   "الشخص C"
                 ],
-                "why": "أعمل ليلا. أستطيع مشاهدة مقدمة مسجلة قبل المناوبة."
+                "why": "أشاهد المقدمة المسجلة قبل المناوبة الليلية."
               }
             }
           },
           {
             "id": "goethe-b2-m10-6",
-            "prompt": "Wer braucht Unterstützung bei: Freistellung im Voraus",
+            "prompt": "Geräte für Praxis",
             "options": [
               "Person B",
               "Person D",
               "Person A",
               "Person C"
             ],
-            "answer": 3,
-            "why": "Ich plane Dienste. Die Freistellung muss mindestens zwei Wochen vorher feststehen.",
-            "evidence": "Ich plane Dienste. Die Freistellung muss mindestens zwei Wochen vorher feststehen.",
+            "answer": 0,
+            "why": "Ohne Geräte kann ich keine praktische Übung anleiten.",
+            "evidence": "Ohne Geräte kann ich keine praktische Übung anleiten.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Absence fixée à l’avance",
+                "prompt": "matériel pratique",
                 "options": [
                   "Personne B",
                   "Personne D",
                   "Personne A",
                   "Personne C"
                 ],
-                "why": "Je planifie les services. L’absence doit être fixée deux semaines avant."
+                "why": "Sans appareils je ne peux pas diriger la pratique."
               },
               "en": {
-                "prompt": "Who needs support for: Release time in advance",
+                "prompt": "practical equipment",
                 "options": [
                   "Person B",
                   "Person D",
                   "Person A",
                   "Person C"
                 ],
-                "why": "I plan shifts. Release time must be fixed two weeks ahead."
+                "why": "I cannot lead practical work without equipment."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في إعفاء مسبق",
+                "prompt": "أجهزة عملية",
                 "options": [
                   "الشخص B",
                   "الشخص D",
                   "الشخص A",
                   "الشخص C"
                 ],
-                "why": "أخطط المناوبات. يجب تحديد الإعفاء قبل أسبوعين."
+                "why": "لا أقود التمرين العملي دون أجهزة."
               }
             }
           },
           {
             "id": "goethe-b2-m10-7",
-            "prompt": "Wer braucht Unterstützung bei: Geräte vor Ort",
+            "prompt": "Dienstplanfrist",
             "options": [
               "Person D",
               "Person A",
               "Person C",
               "Person B"
             ],
-            "answer": 3,
-            "why": "Ich leite Übungen. Für praktische Aufgaben müssen die Geräte vor Ort stehen.",
-            "evidence": "Ich leite Übungen. Für praktische Aufgaben müssen die Geräte vor Ort stehen.",
+            "answer": 2,
+            "why": "Meine Dienstpläne müssen zwei Wochen vor der Freistellung stehen.",
+            "evidence": "Meine Dienstpläne müssen zwei Wochen vor der Freistellung stehen.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Matériel sur place",
+                "prompt": "délai planning",
                 "options": [
                   "Personne D",
                   "Personne A",
                   "Personne C",
                   "Personne B"
                 ],
-                "why": "Je dirige les exercices. Les appareils doivent être sur place pour la pratique."
+                "why": "Mon planning doit être fixé deux semaines avant l’absence."
               },
               "en": {
-                "prompt": "Who needs support for: Equipment on site",
+                "prompt": "rota deadline",
                 "options": [
                   "Person D",
                   "Person A",
                   "Person C",
                   "Person B"
                 ],
-                "why": "I lead exercises. Practical tasks require equipment on site."
+                "why": "My rota must be ready two weeks before release."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في أجهزة في الموقع",
+                "prompt": "مهلة الجدول",
                 "options": [
                   "الشخص D",
                   "الشخص A",
                   "الشخص C",
                   "الشخص B"
                 ],
-                "why": "أقود التمارين. تتطلب المهام العملية وجود الأجهزة."
+                "why": "يجب تثبيت الجدول قبل الإعفاء بأسبوعين."
               }
             }
           },
           {
             "id": "goethe-b2-m10-8",
-            "prompt": "Wer braucht Unterstützung bei: gleiche Chancen für Teilzeit",
+            "prompt": "Teilzeitplätze",
             "options": [
               "Person D",
               "Person A",
@@ -333,83 +333,83 @@
               "Person B"
             ],
             "answer": 0,
-            "why": "Ich vertrete die Belegschaft. Teilzeitkräfte sollen dieselben Chancen auf einen Platz haben.",
-            "evidence": "Ich vertrete die Belegschaft. Teilzeitkräfte sollen dieselben Chancen auf einen Platz haben.",
+            "why": "Auch Beschäftigte mit halber Stelle sollen einen Platz erhalten können.",
+            "evidence": "Auch Beschäftigte mit halber Stelle sollen einen Platz erhalten können.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Égalité pour temps partiels",
+                "prompt": "places temps partiel",
                 "options": [
                   "Personne D",
                   "Personne A",
                   "Personne C",
                   "Personne B"
                 ],
-                "why": "Je représente le personnel. Les temps partiels doivent avoir les mêmes chances."
+                "why": "Les temps partiels doivent aussi pouvoir obtenir une place."
               },
               "en": {
-                "prompt": "Who needs support for: Equal chances for part-timers",
+                "prompt": "part-time places",
                 "options": [
                   "Person D",
                   "Person A",
                   "Person C",
                   "Person B"
                 ],
-                "why": "I represent staff. Part-time workers should have equal chances of a place."
+                "why": "Part-time workers must also be able to get a place."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في فرص متساوية للدوام الجزئي",
+                "prompt": "أماكن الدوام الجزئي",
                 "options": [
                   "الشخص D",
                   "الشخص A",
                   "الشخص C",
                   "الشخص B"
                 ],
-                "why": "أمثل العاملين. ينبغي أن تتساوى فرص العاملين جزئيا."
+                "why": "يجب أن تتاح أماكن للعاملين جزئيا أيضا."
               }
             }
           },
           {
             "id": "goethe-b2-m10-9",
-            "prompt": "Wer braucht Unterstützung bei: Freistellung im Voraus",
+            "prompt": "Aufzeichnung",
             "options": [
               "Person D",
               "Person C",
               "Person B",
               "Person A"
             ],
-            "answer": 1,
-            "why": "Ich plane Dienste. Die Freistellung muss mindestens zwei Wochen vorher feststehen.",
-            "evidence": "Ich plane Dienste. Die Freistellung muss mindestens zwei Wochen vorher feststehen.",
+            "answer": 3,
+            "why": "Eine Aufzeichnung hilft mir, wenn ich vor der Schicht wenig Zeit habe.",
+            "evidence": "Eine Aufzeichnung hilft mir, wenn ich vor der Schicht wenig Zeit habe.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Absence fixée à l’avance",
+                "prompt": "enregistrement",
                 "options": [
                   "Personne D",
                   "Personne C",
                   "Personne B",
                   "Personne A"
                 ],
-                "why": "Je planifie les services. L’absence doit être fixée deux semaines avant."
+                "why": "Une vidéo m’aide si j’ai peu de temps avant le service."
               },
               "en": {
-                "prompt": "Who needs support for: Release time in advance",
+                "prompt": "recording",
                 "options": [
                   "Person D",
                   "Person C",
                   "Person B",
                   "Person A"
                 ],
-                "why": "I plan shifts. Release time must be fixed two weeks ahead."
+                "why": "A recording helps when I have little time before a shift."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في إعفاء مسبق",
+                "prompt": "تسجيل",
                 "options": [
                   "الشخص D",
                   "الشخص C",
                   "الشخص B",
                   "الشخص A"
                 ],
-                "why": "أخطط المناوبات. يجب تحديد الإعفاء قبل أسبوعين."
+                "why": "يفيدني التسجيل إذا ضاق الوقت قبل المناوبة."
               }
             }
           }
@@ -418,10 +418,10 @@
           "fr": {
             "instruction": "Associez les affirmations aux personnes A–D. Une personne peut être choisie plusieurs fois.",
             "texts": [
-              "Je travaille de nuit. Je peux voir une introduction enregistrée avant mon service.",
-              "Je dirige les exercices. Les appareils doivent être sur place pour la pratique.",
-              "Je planifie les services. L’absence doit être fixée deux semaines avant.",
-              "Je représente le personnel. Les temps partiels doivent avoir les mêmes chances."
+              "Je travaille de nuit. Je peux voir une introduction enregistrée avant mon service. Avant la nuit je regarde l’introduction en vidéo. Une vidéo m’aide si j’ai peu de temps avant le service.",
+              "Je dirige les exercices. Les appareils doivent être sur place pour la pratique. Sans appareils je ne peux pas diriger la pratique.",
+              "Je planifie les services. L’absence doit être fixée deux semaines avant. Mon planning doit être fixé deux semaines avant l’absence.",
+              "Je représente le personnel. Les temps partiels doivent avoir les mêmes chances. Les temps partiels doivent aussi pouvoir obtenir une place."
             ],
             "titles": [
               "Personne A",
@@ -433,10 +433,10 @@
           "en": {
             "instruction": "Match statements to people A–D. People may be used more than once.",
             "texts": [
-              "I work nights. I can watch a recorded introduction before my shift.",
-              "I lead exercises. Practical tasks require equipment on site.",
-              "I plan shifts. Release time must be fixed two weeks ahead.",
-              "I represent staff. Part-time workers should have equal chances of a place."
+              "I work nights. I can watch a recorded introduction before my shift. Before night duty I watch the introductory video. A recording helps when I have little time before a shift.",
+              "I lead exercises. Practical tasks require equipment on site. I cannot lead practical work without equipment.",
+              "I plan shifts. Release time must be fixed two weeks ahead. My rota must be ready two weeks before release.",
+              "I represent staff. Part-time workers should have equal chances of a place. Part-time workers must also be able to get a place."
             ],
             "titles": [
               "Person A",
@@ -448,10 +448,10 @@
           "ar": {
             "instruction": "طابق العبارات مع الأشخاص A–D ويمكن تكرار الشخص.",
             "texts": [
-              "أعمل ليلا. أستطيع مشاهدة مقدمة مسجلة قبل المناوبة.",
-              "أقود التمارين. تتطلب المهام العملية وجود الأجهزة.",
-              "أخطط المناوبات. يجب تحديد الإعفاء قبل أسبوعين.",
-              "أمثل العاملين. ينبغي أن تتساوى فرص العاملين جزئيا."
+              "أعمل ليلا. أستطيع مشاهدة مقدمة مسجلة قبل المناوبة. أشاهد المقدمة المسجلة قبل المناوبة الليلية. يفيدني التسجيل إذا ضاق الوقت قبل المناوبة.",
+              "أقود التمارين. تتطلب المهام العملية وجود الأجهزة. لا أقود التمرين العملي دون أجهزة.",
+              "أخطط المناوبات. يجب تحديد الإعفاء قبل أسبوعين. يجب تثبيت الجدول قبل الإعفاء بأسبوعين.",
+              "أمثل العاملين. ينبغي أن تتساوى فرص العاملين جزئيا. يجب أن تتاح أماكن للعاملين جزئيا أيضا."
             ],
             "titles": [
               "الشخص A",
@@ -464,19 +464,19 @@
         "texts": [
           {
             "title": "Person A",
-            "body": "Ich arbeite nachts. Eine aufgezeichnete Einführung kann ich vor meiner Schicht ansehen."
+            "body": "Ich arbeite nachts. Eine aufgezeichnete Einführung kann ich vor meiner Schicht ansehen. Vor dem Nachtdienst schaue ich mir die Einführung als Video an. Eine Aufzeichnung hilft mir, wenn ich vor der Schicht wenig Zeit habe."
           },
           {
             "title": "Person B",
-            "body": "Ich leite Übungen. Für praktische Aufgaben müssen die Geräte vor Ort stehen."
+            "body": "Ich leite Übungen. Für praktische Aufgaben müssen die Geräte vor Ort stehen. Ohne Geräte kann ich keine praktische Übung anleiten."
           },
           {
             "title": "Person C",
-            "body": "Ich plane Dienste. Die Freistellung muss mindestens zwei Wochen vorher feststehen."
+            "body": "Ich plane Dienste. Die Freistellung muss mindestens zwei Wochen vorher feststehen. Meine Dienstpläne müssen zwei Wochen vor der Freistellung stehen."
           },
           {
             "title": "Person D",
-            "body": "Ich vertrete die Belegschaft. Teilzeitkräfte sollen dieselben Chancen auf einen Platz haben."
+            "body": "Ich vertrete die Belegschaft. Teilzeitkräfte sollen dieselben Chancen auf einen Platz haben. Auch Beschäftigte mit halber Stelle sollen einen Platz erhalten können."
           }
         ]
       },
@@ -488,28 +488,28 @@
             "id": "goethe-b2-m10-10",
             "prompt": "Lücke 10",
             "options": [
-              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
-              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
-              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
               "Der Betrieb bot dafür zwei Termine an.",
-              "Für eine Umbuchung ist die Teamleitung zu informieren.",
+              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
               "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
+              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
+              "Für eine Umbuchung ist die Teamleitung zu informieren.",
+              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
               "Schutzkleidung ist zur Praxis mitzubringen.",
               "Daraufhin wurde ein Kurs in vier Einheiten geteilt."
             ],
-            "answer": 1,
+            "answer": 5,
             "why": "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
             "evidence": "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 10",
                 "options": [
-                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.",
-                  "La plupart voulaient des séances courtes.",
-                  "La participation a été comptée comme temps de travail.",
                   "L’entreprise a proposé deux créneaux.",
-                  "Pour changer de créneau informer le responsable.",
+                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.",
                   "La séance pratique exigeait une présence sur place.",
+                  "La participation a été comptée comme temps de travail.",
+                  "Pour changer de créneau informer le responsable.",
+                  "La plupart voulaient des séances courtes.",
                   "Apporter les protections à la pratique.",
                   "Le cours a donc été divisé en quatre séances."
                 ],
@@ -518,12 +518,12 @@
               "en": {
                 "prompt": "Gap 10",
                 "options": [
-                  "Many night workers still missed the first round.",
-                  "Most wanted short sessions rather than whole days.",
-                  "Attendance counted as working time.",
                   "The firm offered two slots for it.",
-                  "Notify the team lead to rebook.",
+                  "Many night workers still missed the first round.",
                   "The practical session still required attendance on site.",
+                  "Attendance counted as working time.",
+                  "Notify the team lead to rebook.",
+                  "Most wanted short sessions rather than whole days.",
                   "Bring protective clothing to practice.",
                   "The course was therefore split into four sessions."
                 ],
@@ -532,12 +532,12 @@
               "ar": {
                 "prompt": "الفراغ 10",
                 "options": [
-                  "غاب كثير من العاملين ليلا عن الدورة الأولى.",
-                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
-                  "حسب الحضور ضمن وقت العمل.",
                   "عرضت الشركة موعدين لذلك.",
-                  "أبلغ قائد الفريق لتغيير الموعد.",
+                  "غاب كثير من العاملين ليلا عن الدورة الأولى.",
                   "لكن الحصة العملية تطلبت الحضور.",
+                  "حسب الحضور ضمن وقت العمل.",
+                  "أبلغ قائد الفريق لتغيير الموعد.",
+                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
                   "أحضر ملابس الوقاية للتمرين.",
                   "لذلك قسم التدريب إلى أربع حصص."
                 ],
@@ -549,58 +549,58 @@
             "id": "goethe-b2-m10-11",
             "prompt": "Lücke 11",
             "options": [
-              "Der Betrieb bot dafür zwei Termine an.",
-              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
-              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
-              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
               "Die Teilnahme wurde als Arbeitszeit angerechnet.",
               "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
-              "Für eine Umbuchung ist die Teamleitung zu informieren.",
-              "Schutzkleidung ist zur Praxis mitzubringen."
+              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
+              "Schutzkleidung ist zur Praxis mitzubringen.",
+              "Der Betrieb bot dafür zwei Termine an.",
+              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
+              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
+              "Für eine Umbuchung ist die Teamleitung zu informieren."
             ],
-            "answer": 5,
+            "answer": 1,
             "why": "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
             "evidence": "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 11",
                 "options": [
-                  "L’entreprise a proposé deux créneaux.",
-                  "La plupart voulaient des séances courtes.",
-                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.",
-                  "La séance pratique exigeait une présence sur place.",
                   "La participation a été comptée comme temps de travail.",
                   "Le cours a donc été divisé en quatre séances.",
-                  "Pour changer de créneau informer le responsable.",
-                  "Apporter les protections à la pratique."
+                  "La plupart voulaient des séances courtes.",
+                  "Apporter les protections à la pratique.",
+                  "L’entreprise a proposé deux créneaux.",
+                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.",
+                  "La séance pratique exigeait une présence sur place.",
+                  "Pour changer de créneau informer le responsable."
                 ],
                 "why": "Le cours a donc été divisé en quatre séances."
               },
               "en": {
                 "prompt": "Gap 11",
                 "options": [
-                  "The firm offered two slots for it.",
-                  "Most wanted short sessions rather than whole days.",
-                  "Many night workers still missed the first round.",
-                  "The practical session still required attendance on site.",
                   "Attendance counted as working time.",
                   "The course was therefore split into four sessions.",
-                  "Notify the team lead to rebook.",
-                  "Bring protective clothing to practice."
+                  "Most wanted short sessions rather than whole days.",
+                  "Bring protective clothing to practice.",
+                  "The firm offered two slots for it.",
+                  "Many night workers still missed the first round.",
+                  "The practical session still required attendance on site.",
+                  "Notify the team lead to rebook."
                 ],
                 "why": "The course was therefore split into four sessions."
               },
               "ar": {
                 "prompt": "الفراغ 11",
                 "options": [
-                  "عرضت الشركة موعدين لذلك.",
-                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
-                  "غاب كثير من العاملين ليلا عن الدورة الأولى.",
-                  "لكن الحصة العملية تطلبت الحضور.",
                   "حسب الحضور ضمن وقت العمل.",
                   "لذلك قسم التدريب إلى أربع حصص.",
-                  "أبلغ قائد الفريق لتغيير الموعد.",
-                  "أحضر ملابس الوقاية للتمرين."
+                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
+                  "أحضر ملابس الوقاية للتمرين.",
+                  "عرضت الشركة موعدين لذلك.",
+                  "غاب كثير من العاملين ليلا عن الدورة الأولى.",
+                  "لكن الحصة العملية تطلبت الحضور.",
+                  "أبلغ قائد الفريق لتغيير الموعد."
                 ],
                 "why": "لذلك قسم التدريب إلى أربع حصص."
               }
@@ -610,58 +610,58 @@
             "id": "goethe-b2-m10-12",
             "prompt": "Lücke 12",
             "options": [
-              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
-              "Schutzkleidung ist zur Praxis mitzubringen.",
-              "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
-              "Für eine Umbuchung ist die Teamleitung zu informieren.",
-              "Der Betrieb bot dafür zwei Termine an.",
-              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
               "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
-              "Die Teilnahme wurde als Arbeitszeit angerechnet."
+              "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
+              "Schutzkleidung ist zur Praxis mitzubringen.",
+              "Der Betrieb bot dafür zwei Termine an.",
+              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
+              "Für eine Umbuchung ist die Teamleitung zu informieren.",
+              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
+              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein."
             ],
-            "answer": 0,
+            "answer": 7,
             "why": "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
             "evidence": "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 12",
                 "options": [
-                  "La séance pratique exigeait une présence sur place.",
-                  "Apporter les protections à la pratique.",
-                  "Le cours a donc été divisé en quatre séances.",
-                  "Pour changer de créneau informer le responsable.",
-                  "L’entreprise a proposé deux créneaux.",
-                  "La plupart voulaient des séances courtes.",
                   "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.",
-                  "La participation a été comptée comme temps de travail."
+                  "Le cours a donc été divisé en quatre séances.",
+                  "Apporter les protections à la pratique.",
+                  "L’entreprise a proposé deux créneaux.",
+                  "La participation a été comptée comme temps de travail.",
+                  "Pour changer de créneau informer le responsable.",
+                  "La plupart voulaient des séances courtes.",
+                  "La séance pratique exigeait une présence sur place."
                 ],
                 "why": "La séance pratique exigeait une présence sur place."
               },
               "en": {
                 "prompt": "Gap 12",
                 "options": [
-                  "The practical session still required attendance on site.",
-                  "Bring protective clothing to practice.",
-                  "The course was therefore split into four sessions.",
-                  "Notify the team lead to rebook.",
-                  "The firm offered two slots for it.",
-                  "Most wanted short sessions rather than whole days.",
                   "Many night workers still missed the first round.",
-                  "Attendance counted as working time."
+                  "The course was therefore split into four sessions.",
+                  "Bring protective clothing to practice.",
+                  "The firm offered two slots for it.",
+                  "Attendance counted as working time.",
+                  "Notify the team lead to rebook.",
+                  "Most wanted short sessions rather than whole days.",
+                  "The practical session still required attendance on site."
                 ],
                 "why": "The practical session still required attendance on site."
               },
               "ar": {
                 "prompt": "الفراغ 12",
                 "options": [
-                  "لكن الحصة العملية تطلبت الحضور.",
-                  "أحضر ملابس الوقاية للتمرين.",
-                  "لذلك قسم التدريب إلى أربع حصص.",
-                  "أبلغ قائد الفريق لتغيير الموعد.",
-                  "عرضت الشركة موعدين لذلك.",
-                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
                   "غاب كثير من العاملين ليلا عن الدورة الأولى.",
-                  "حسب الحضور ضمن وقت العمل."
+                  "لذلك قسم التدريب إلى أربع حصص.",
+                  "أحضر ملابس الوقاية للتمرين.",
+                  "عرضت الشركة موعدين لذلك.",
+                  "حسب الحضور ضمن وقت العمل.",
+                  "أبلغ قائد الفريق لتغيير الموعد.",
+                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
+                  "لكن الحصة العملية تطلبت الحضور."
                 ],
                 "why": "لكن الحصة العملية تطلبت الحضور."
               }
@@ -671,14 +671,14 @@
             "id": "goethe-b2-m10-13",
             "prompt": "Lücke 13",
             "options": [
-              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
-              "Schutzkleidung ist zur Praxis mitzubringen.",
+              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
               "Für eine Umbuchung ist die Teamleitung zu informieren.",
+              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
               "Der Betrieb bot dafür zwei Termine an.",
               "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
-              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
               "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
-              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte."
+              "Schutzkleidung ist zur Praxis mitzubringen.",
+              "Die meisten wünschten kurze Einheiten statt ganzer Tage."
             ],
             "answer": 3,
             "why": "Der Betrieb bot dafür zwei Termine an.",
@@ -687,42 +687,42 @@
               "fr": {
                 "prompt": "Lacune 13",
                 "options": [
-                  "La plupart voulaient des séances courtes.",
-                  "Apporter les protections à la pratique.",
+                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.",
                   "Pour changer de créneau informer le responsable.",
+                  "La participation a été comptée comme temps de travail.",
                   "L’entreprise a proposé deux créneaux.",
                   "La séance pratique exigeait une présence sur place.",
-                  "La participation a été comptée comme temps de travail.",
                   "Le cours a donc été divisé en quatre séances.",
-                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore."
+                  "Apporter les protections à la pratique.",
+                  "La plupart voulaient des séances courtes."
                 ],
                 "why": "L’entreprise a proposé deux créneaux."
               },
               "en": {
                 "prompt": "Gap 13",
                 "options": [
-                  "Most wanted short sessions rather than whole days.",
-                  "Bring protective clothing to practice.",
+                  "Many night workers still missed the first round.",
                   "Notify the team lead to rebook.",
+                  "Attendance counted as working time.",
                   "The firm offered two slots for it.",
                   "The practical session still required attendance on site.",
-                  "Attendance counted as working time.",
                   "The course was therefore split into four sessions.",
-                  "Many night workers still missed the first round."
+                  "Bring protective clothing to practice.",
+                  "Most wanted short sessions rather than whole days."
                 ],
                 "why": "The firm offered two slots for it."
               },
               "ar": {
                 "prompt": "الفراغ 13",
                 "options": [
-                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
-                  "أحضر ملابس الوقاية للتمرين.",
+                  "غاب كثير من العاملين ليلا عن الدورة الأولى.",
                   "أبلغ قائد الفريق لتغيير الموعد.",
+                  "حسب الحضور ضمن وقت العمل.",
                   "عرضت الشركة موعدين لذلك.",
                   "لكن الحصة العملية تطلبت الحضور.",
-                  "حسب الحضور ضمن وقت العمل.",
                   "لذلك قسم التدريب إلى أربع حصص.",
-                  "غاب كثير من العاملين ليلا عن الدورة الأولى."
+                  "أحضر ملابس الوقاية للتمرين.",
+                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة."
                 ],
                 "why": "عرضت الشركة موعدين لذلك."
               }
@@ -732,58 +732,58 @@
             "id": "goethe-b2-m10-14",
             "prompt": "Lücke 14",
             "options": [
-              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
-              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
-              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
-              "Der Betrieb bot dafür zwei Termine an.",
-              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
               "Schutzkleidung ist zur Praxis mitzubringen.",
               "Für eine Umbuchung ist die Teamleitung zu informieren.",
-              "Daraufhin wurde ein Kurs in vier Einheiten geteilt."
+              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
+              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
+              "Der Betrieb bot dafür zwei Termine an.",
+              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
+              "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
+              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein."
             ],
-            "answer": 1,
+            "answer": 3,
             "why": "Die Teilnahme wurde als Arbeitszeit angerechnet.",
             "evidence": "Die Teilnahme wurde als Arbeitszeit angerechnet.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 14",
                 "options": [
-                  "La plupart voulaient des séances courtes.",
-                  "La participation a été comptée comme temps de travail.",
-                  "La séance pratique exigeait une présence sur place.",
-                  "L’entreprise a proposé deux créneaux.",
-                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.",
                   "Apporter les protections à la pratique.",
                   "Pour changer de créneau informer le responsable.",
-                  "Le cours a donc été divisé en quatre séances."
+                  "La plupart voulaient des séances courtes.",
+                  "La participation a été comptée comme temps de travail.",
+                  "L’entreprise a proposé deux créneaux.",
+                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.",
+                  "Le cours a donc été divisé en quatre séances.",
+                  "La séance pratique exigeait une présence sur place."
                 ],
                 "why": "La participation a été comptée comme temps de travail."
               },
               "en": {
                 "prompt": "Gap 14",
                 "options": [
-                  "Most wanted short sessions rather than whole days.",
-                  "Attendance counted as working time.",
-                  "The practical session still required attendance on site.",
-                  "The firm offered two slots for it.",
-                  "Many night workers still missed the first round.",
                   "Bring protective clothing to practice.",
                   "Notify the team lead to rebook.",
-                  "The course was therefore split into four sessions."
+                  "Most wanted short sessions rather than whole days.",
+                  "Attendance counted as working time.",
+                  "The firm offered two slots for it.",
+                  "Many night workers still missed the first round.",
+                  "The course was therefore split into four sessions.",
+                  "The practical session still required attendance on site."
                 ],
                 "why": "Attendance counted as working time."
               },
               "ar": {
                 "prompt": "الفراغ 14",
                 "options": [
-                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
-                  "حسب الحضور ضمن وقت العمل.",
-                  "لكن الحصة العملية تطلبت الحضور.",
-                  "عرضت الشركة موعدين لذلك.",
-                  "غاب كثير من العاملين ليلا عن الدورة الأولى.",
                   "أحضر ملابس الوقاية للتمرين.",
                   "أبلغ قائد الفريق لتغيير الموعد.",
-                  "لذلك قسم التدريب إلى أربع حصص."
+                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
+                  "حسب الحضور ضمن وقت العمل.",
+                  "عرضت الشركة موعدين لذلك.",
+                  "غاب كثير من العاملين ليلا عن الدورة الأولى.",
+                  "لذلك قسم التدريب إلى أربع حصص.",
+                  "لكن الحصة العملية تطلبت الحضور."
                 ],
                 "why": "حسب الحضور ضمن وقت العمل."
               }
@@ -793,13 +793,13 @@
             "id": "goethe-b2-m10-15",
             "prompt": "Lücke 15",
             "options": [
-              "Für eine Umbuchung ist die Teamleitung zu informieren.",
-              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
-              "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
-              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
-              "Der Betrieb bot dafür zwei Termine an.",
-              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
               "Schutzkleidung ist zur Praxis mitzubringen.",
+              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
+              "Der Betrieb bot dafür zwei Termine an.",
+              "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
+              "Für eine Umbuchung ist die Teamleitung zu informieren.",
+              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
+              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
               "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte."
             ],
             "answer": 7,
@@ -809,13 +809,13 @@
               "fr": {
                 "prompt": "Lacune 15",
                 "options": [
-                  "Pour changer de créneau informer le responsable.",
-                  "La participation a été comptée comme temps de travail.",
-                  "Le cours a donc été divisé en quatre séances.",
-                  "La séance pratique exigeait une présence sur place.",
-                  "L’entreprise a proposé deux créneaux.",
-                  "La plupart voulaient des séances courtes.",
                   "Apporter les protections à la pratique.",
+                  "La participation a été comptée comme temps de travail.",
+                  "L’entreprise a proposé deux créneaux.",
+                  "Le cours a donc été divisé en quatre séances.",
+                  "Pour changer de créneau informer le responsable.",
+                  "La séance pratique exigeait une présence sur place.",
+                  "La plupart voulaient des séances courtes.",
                   "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore."
                 ],
                 "why": "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore."
@@ -823,13 +823,13 @@
               "en": {
                 "prompt": "Gap 15",
                 "options": [
-                  "Notify the team lead to rebook.",
-                  "Attendance counted as working time.",
-                  "The course was therefore split into four sessions.",
-                  "The practical session still required attendance on site.",
-                  "The firm offered two slots for it.",
-                  "Most wanted short sessions rather than whole days.",
                   "Bring protective clothing to practice.",
+                  "Attendance counted as working time.",
+                  "The firm offered two slots for it.",
+                  "The course was therefore split into four sessions.",
+                  "Notify the team lead to rebook.",
+                  "The practical session still required attendance on site.",
+                  "Most wanted short sessions rather than whole days.",
                   "Many night workers still missed the first round."
                 ],
                 "why": "Many night workers still missed the first round."
@@ -837,13 +837,13 @@
               "ar": {
                 "prompt": "الفراغ 15",
                 "options": [
-                  "أبلغ قائد الفريق لتغيير الموعد.",
-                  "حسب الحضور ضمن وقت العمل.",
-                  "لذلك قسم التدريب إلى أربع حصص.",
-                  "لكن الحصة العملية تطلبت الحضور.",
-                  "عرضت الشركة موعدين لذلك.",
-                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
                   "أحضر ملابس الوقاية للتمرين.",
+                  "حسب الحضور ضمن وقت العمل.",
+                  "عرضت الشركة موعدين لذلك.",
+                  "لذلك قسم التدريب إلى أربع حصص.",
+                  "أبلغ قائد الفريق لتغيير الموعد.",
+                  "لكن الحصة العملية تطلبت الحضور.",
+                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
                   "غاب كثير من العاملين ليلا عن الدورة الأولى."
                 ],
                 "why": "غاب كثير من العاملين ليلا عن الدورة الأولى."
@@ -855,7 +855,7 @@
           "fr": {
             "instruction": "Quels passages complètent le texte ? Deux restent inutilisés.",
             "texts": [
-              "L’entreprise a d’abord interrogé toutes les équipes. [10] [11] [12] [13] [14] [15] Un créneau du soir sera testé en juin."
+              "L’entreprise a d’abord interrogé toutes les équipes. [10] Une journée entière était difficile à organiser. [11] Les retours favorisaient un autre format. [12] Tous les contenus ne convenaient pas au travail autonome. [13] La participation ne devait pas empiéter sur le temps libre. [14] Un groupe restait difficile à atteindre. [15] Un créneau du soir sera testé en juin."
             ],
             "titles": [
               "Formation en horaires décalés"
@@ -864,7 +864,7 @@
           "en": {
             "instruction": "Which sentences fill the gaps? Two remain unused.",
             "texts": [
-              "The firm first asked all shifts about training needs. [10] [11] [12] [13] [14] [15] An extra evening slot will be trialled in June."
+              "The firm first asked all shifts about training needs. [10] A full training day was hard to fit around shifts. [11] Feedback favoured a different format. [12] Not all content suited self-study. [13] Attendance should not consume private time. [14] One group remained hard to reach. [15] An extra evening slot will be trialled in June."
             ],
             "titles": [
               "Training for shift workers"
@@ -873,7 +873,7 @@
           "ar": {
             "instruction": "أي الجمل تكمل الفراغات؟ تبقى جملتان.",
             "texts": [
-              "سألت الشركة كل المناوبات أولا عن التدريب. [10] [11] [12] [13] [14] [15] يجرب موعد مسائي إضافي في يونيو."
+              "سألت الشركة كل المناوبات أولا عن التدريب. [10] صعب تنسيق يوم تدريب كامل مع المناوبات. [11] أيدت الردود صيغة أخرى. [12] لم تصلح كل المحتويات للتعلم الذاتي. [13] ينبغي ألا تستهلك المشاركة الوقت الشخصي. [14] بقي الوصول لإحدى المجموعات صعبا. [15] يجرب موعد مسائي إضافي في يونيو."
             ],
             "titles": [
               "التدريب بنظام المناوبات"
@@ -883,7 +883,7 @@
         "texts": [
           {
             "title": "Weiterbildung im Schichtdienst",
-            "body": "Der Betrieb fragte zuerst alle Schichten nach ihrem Schulungsbedarf. [10] [11] [12] [13] [14] [15] Im Juni wird ein zusätzlicher Abendtermin erprobt."
+            "body": "Der Betrieb fragte zuerst alle Schichten nach ihrem Schulungsbedarf. [10] Ein ganzer Schulungstag ließ sich schwer mit den Schichten verbinden. [11] Die Rückmeldungen sprachen für ein anderes Format. [12] Nicht alle Inhalte eigneten sich jedoch für Selbstlernen. [13] Die Teilnahme sollte keinen privaten Zeitaufwand verursachen. [14] Trotz der Anpassungen blieb eine Gruppe schwer erreichbar. [15] Im Juni wird ein zusätzlicher Abendtermin erprobt."
           }
         ]
       },
@@ -895,38 +895,38 @@
             "id": "goethe-b2-m10-16",
             "prompt": "Anmeldefrist",
             "options": [
-              "Aufzeichnungen ersetzen keine praktische Prüfung.",
+              "Die Anmeldung endet zehn Tage vor Kursbeginn.",
               "Die Geräte werden vor jeder Übung geprüft.",
-              "Die Anmeldung endet zehn Tage vor Kursbeginn."
+              "Aufzeichnungen ersetzen keine praktische Prüfung."
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Die Anmeldung endet zehn Tage vor Kursbeginn.",
             "evidence": "Die Anmeldung endet zehn Tage vor Kursbeginn.",
             "translations": {
               "fr": {
                 "prompt": "délai inscription",
                 "options": [
-                  "Les vidéos ne remplacent pas l’épreuve pratique.",
+                  "Les inscriptions se terminent dix jours avant le cours.",
                   "Le matériel est vérifié avant chaque exercice.",
-                  "Les inscriptions se terminent dix jours avant le cours."
+                  "Les vidéos ne remplacent pas l’épreuve pratique."
                 ],
                 "why": "Les inscriptions se terminent dix jours avant le cours."
               },
               "en": {
                 "prompt": "registration deadline",
                 "options": [
-                  "Recordings do not replace the practical test.",
+                  "Registration closes ten days before the course.",
                   "Equipment is checked before each exercise.",
-                  "Registration closes ten days before the course."
+                  "Recordings do not replace the practical test."
                 ],
                 "why": "Registration closes ten days before the course."
               },
               "ar": {
                 "prompt": "مهلة التسجيل",
                 "options": [
-                  "لا تحل التسجيلات محل الاختبار العملي.",
+                  "ينتهي التسجيل قبل الدورة بعشرة أيام.",
                   "تفحص الأجهزة قبل كل تمرين.",
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام."
+                  "لا تحل التسجيلات محل الاختبار العملي."
                 ],
                 "why": "ينتهي التسجيل قبل الدورة بعشرة أيام."
               }
@@ -936,9 +936,9 @@
             "id": "goethe-b2-m10-17",
             "prompt": "Bescheinigung",
             "options": [
-              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
+              "Kursänderungen werden per Dienstmail angekündigt.",
               "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Kursänderungen werden per Dienstmail angekündigt."
+              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren."
             ],
             "answer": 1,
             "why": "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
@@ -947,27 +947,27 @@
               "fr": {
                 "prompt": "attestation",
                 "options": [
-                  "Les temps partiels ne paient pas de frais supplémentaires.",
+                  "Les changements sont annoncés par courriel professionnel.",
                   "L’attestation exige les quatre séances.",
-                  "Les changements sont annoncés par courriel professionnel."
+                  "Les temps partiels ne paient pas de frais supplémentaires."
                 ],
                 "why": "L’attestation exige les quatre séances."
               },
               "en": {
                 "prompt": "certificate",
                 "options": [
-                  "Part-time staff pay no extra course fees.",
+                  "Course changes are announced by work email.",
                   "A certificate requires all four sessions.",
-                  "Course changes are announced by work email."
+                  "Part-time staff pay no extra course fees."
                 ],
                 "why": "A certificate requires all four sessions."
               },
               "ar": {
                 "prompt": "شهادة",
                 "options": [
-                  "لا يدفع العاملون جزئيا رسوما إضافية.",
+                  "تعلن التغييرات بالبريد المهني.",
                   "تتطلب الشهادة الحصص الأربع.",
-                  "تعلن التغييرات بالبريد المهني."
+                  "لا يدفع العاملون جزئيا رسوما إضافية."
                 ],
                 "why": "تتطلب الشهادة الحصص الأربع."
               }
@@ -977,38 +977,38 @@
             "id": "goethe-b2-m10-18",
             "prompt": "Praxisprüfung",
             "options": [
-              "Die Geräte werden vor jeder Übung geprüft.",
+              "Aufzeichnungen ersetzen keine praktische Prüfung.",
               "Die Anmeldung endet zehn Tage vor Kursbeginn.",
-              "Aufzeichnungen ersetzen keine praktische Prüfung."
+              "Die Geräte werden vor jeder Übung geprüft."
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Aufzeichnungen ersetzen keine praktische Prüfung.",
             "evidence": "Aufzeichnungen ersetzen keine praktische Prüfung.",
             "translations": {
               "fr": {
                 "prompt": "épreuve pratique",
                 "options": [
-                  "Le matériel est vérifié avant chaque exercice.",
+                  "Les vidéos ne remplacent pas l’épreuve pratique.",
                   "Les inscriptions se terminent dix jours avant le cours.",
-                  "Les vidéos ne remplacent pas l’épreuve pratique."
+                  "Le matériel est vérifié avant chaque exercice."
                 ],
                 "why": "Les vidéos ne remplacent pas l’épreuve pratique."
               },
               "en": {
                 "prompt": "practical test",
                 "options": [
-                  "Equipment is checked before each exercise.",
+                  "Recordings do not replace the practical test.",
                   "Registration closes ten days before the course.",
-                  "Recordings do not replace the practical test."
+                  "Equipment is checked before each exercise."
                 ],
                 "why": "Recordings do not replace the practical test."
               },
               "ar": {
                 "prompt": "اختبار عملي",
                 "options": [
-                  "تفحص الأجهزة قبل كل تمرين.",
+                  "لا تحل التسجيلات محل الاختبار العملي.",
                   "ينتهي التسجيل قبل الدورة بعشرة أيام.",
-                  "لا تحل التسجيلات محل الاختبار العملي."
+                  "تفحص الأجهزة قبل كل تمرين."
                 ],
                 "why": "لا تحل التسجيلات محل الاختبار العملي."
               }
@@ -1019,8 +1019,8 @@
             "prompt": "Teilzeitkosten",
             "options": [
               "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Kursänderungen werden per Dienstmail angekündigt."
+              "Kursänderungen werden per Dienstmail angekündigt.",
+              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus."
             ],
             "answer": 0,
             "why": "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
@@ -1030,8 +1030,8 @@
                 "prompt": "frais temps partiel",
                 "options": [
                   "Les temps partiels ne paient pas de frais supplémentaires.",
-                  "L’attestation exige les quatre séances.",
-                  "Les changements sont annoncés par courriel professionnel."
+                  "Les changements sont annoncés par courriel professionnel.",
+                  "L’attestation exige les quatre séances."
                 ],
                 "why": "Les temps partiels ne paient pas de frais supplémentaires."
               },
@@ -1039,8 +1039,8 @@
                 "prompt": "part-time costs",
                 "options": [
                   "Part-time staff pay no extra course fees.",
-                  "A certificate requires all four sessions.",
-                  "Course changes are announced by work email."
+                  "Course changes are announced by work email.",
+                  "A certificate requires all four sessions."
                 ],
                 "why": "Part-time staff pay no extra course fees."
               },
@@ -1048,8 +1048,8 @@
                 "prompt": "تكاليف الدوام الجزئي",
                 "options": [
                   "لا يدفع العاملون جزئيا رسوما إضافية.",
-                  "تتطلب الشهادة الحصص الأربع.",
-                  "تعلن التغييرات بالبريد المهني."
+                  "تعلن التغييرات بالبريد المهني.",
+                  "تتطلب الشهادة الحصص الأربع."
                 ],
                 "why": "لا يدفع العاملون جزئيا رسوما إضافية."
               }
@@ -1059,38 +1059,38 @@
             "id": "goethe-b2-m10-20",
             "prompt": "Geräteprüfung",
             "options": [
+              "Die Anmeldung endet zehn Tage vor Kursbeginn.",
               "Aufzeichnungen ersetzen keine praktische Prüfung.",
-              "Die Geräte werden vor jeder Übung geprüft.",
-              "Die Anmeldung endet zehn Tage vor Kursbeginn."
+              "Die Geräte werden vor jeder Übung geprüft."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Die Geräte werden vor jeder Übung geprüft.",
             "evidence": "Die Geräte werden vor jeder Übung geprüft.",
             "translations": {
               "fr": {
                 "prompt": "contrôle matériel",
                 "options": [
+                  "Les inscriptions se terminent dix jours avant le cours.",
                   "Les vidéos ne remplacent pas l’épreuve pratique.",
-                  "Le matériel est vérifié avant chaque exercice.",
-                  "Les inscriptions se terminent dix jours avant le cours."
+                  "Le matériel est vérifié avant chaque exercice."
                 ],
                 "why": "Le matériel est vérifié avant chaque exercice."
               },
               "en": {
                 "prompt": "equipment checks",
                 "options": [
+                  "Registration closes ten days before the course.",
                   "Recordings do not replace the practical test.",
-                  "Equipment is checked before each exercise.",
-                  "Registration closes ten days before the course."
+                  "Equipment is checked before each exercise."
                 ],
                 "why": "Equipment is checked before each exercise."
               },
               "ar": {
                 "prompt": "فحص الأجهزة",
                 "options": [
+                  "ينتهي التسجيل قبل الدورة بعشرة أيام.",
                   "لا تحل التسجيلات محل الاختبار العملي.",
-                  "تفحص الأجهزة قبل كل تمرين.",
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام."
+                  "تفحص الأجهزة قبل كل تمرين."
                 ],
                 "why": "تفحص الأجهزة قبل كل تمرين."
               }
@@ -1100,38 +1100,38 @@
             "id": "goethe-b2-m10-21",
             "prompt": "Kursänderungen",
             "options": [
-              "Kursänderungen werden per Dienstmail angekündigt.",
+              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
               "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus."
+              "Kursänderungen werden per Dienstmail angekündigt."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Kursänderungen werden per Dienstmail angekündigt.",
             "evidence": "Kursänderungen werden per Dienstmail angekündigt.",
             "translations": {
               "fr": {
                 "prompt": "changements cours",
                 "options": [
-                  "Les changements sont annoncés par courriel professionnel.",
+                  "L’attestation exige les quatre séances.",
                   "Les temps partiels ne paient pas de frais supplémentaires.",
-                  "L’attestation exige les quatre séances."
+                  "Les changements sont annoncés par courriel professionnel."
                 ],
                 "why": "Les changements sont annoncés par courriel professionnel."
               },
               "en": {
                 "prompt": "course changes",
                 "options": [
-                  "Course changes are announced by work email.",
+                  "A certificate requires all four sessions.",
                   "Part-time staff pay no extra course fees.",
-                  "A certificate requires all four sessions."
+                  "Course changes are announced by work email."
                 ],
                 "why": "Course changes are announced by work email."
               },
               "ar": {
                 "prompt": "تغييرات الدورة",
                 "options": [
-                  "تعلن التغييرات بالبريد المهني.",
+                  "تتطلب الشهادة الحصص الأربع.",
                   "لا يدفع العاملون جزئيا رسوما إضافية.",
-                  "تتطلب الشهادة الحصص الأربع."
+                  "تعلن التغييرات بالبريد المهني."
                 ],
                 "why": "تعلن التغييرات بالبريد المهني."
               }
@@ -1142,7 +1142,7 @@
           "fr": {
             "instruction": "Quelle proposition répond à la question selon le rapport ?",
             "texts": [
-              "Les inscriptions se terminent dix jours avant le cours. L’attestation exige les quatre séances. Les vidéos ne remplacent pas l’épreuve pratique. Les temps partiels ne paient pas de frais supplémentaires. Le matériel est vérifié avant chaque exercice. Les changements sont annoncés par courriel professionnel."
+              "Une entreprise propose une formation aux salariés en horaires variables. Les séances pratiques sont prévues tôt. Les inscriptions se terminent dix jours avant le cours. L’attestation exige les quatre séances. Les vidéos ne remplacent pas l’épreuve pratique. Les temps partiels ne paient pas de frais supplémentaires. Le matériel est vérifié avant chaque exercice. Les changements sont annoncés par courriel professionnel."
             ],
             "titles": [
               "Formation en horaires décalés"
@@ -1151,7 +1151,7 @@
           "en": {
             "instruction": "Which statement answers the question according to the report?",
             "texts": [
-              "Registration closes ten days before the course. A certificate requires all four sessions. Recordings do not replace the practical test. Part-time staff pay no extra course fees. Equipment is checked before each exercise. Course changes are announced by work email."
+              "A business offers training to shift workers. Practical sessions were planned early so everyone can attend. Registration closes ten days before the course. A certificate requires all four sessions. Recordings do not replace the practical test. Part-time staff pay no extra course fees. Equipment is checked before each exercise. Course changes are announced by work email."
             ],
             "titles": [
               "Training for shift workers"
@@ -1160,7 +1160,7 @@
           "ar": {
             "instruction": "أي عبارة تجيب عن السؤال وفق التقرير؟",
             "texts": [
-              "ينتهي التسجيل قبل الدورة بعشرة أيام. تتطلب الشهادة الحصص الأربع. لا تحل التسجيلات محل الاختبار العملي. لا يدفع العاملون جزئيا رسوما إضافية. تفحص الأجهزة قبل كل تمرين. تعلن التغييرات بالبريد المهني."
+              "تقدم شركة تدريبا لموظفي المناوبات. خططت الجلسات العملية مبكرا ليتمكن الجميع من الحضور. ينتهي التسجيل قبل الدورة بعشرة أيام. تتطلب الشهادة الحصص الأربع. لا تحل التسجيلات محل الاختبار العملي. لا يدفع العاملون جزئيا رسوما إضافية. تفحص الأجهزة قبل كل تمرين. تعلن التغييرات بالبريد المهني."
             ],
             "titles": [
               "التدريب بنظام المناوبات"
@@ -1170,7 +1170,7 @@
         "texts": [
           {
             "title": "Weiterbildung im Schichtdienst",
-            "body": "Die Anmeldung endet zehn Tage vor Kursbeginn. Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus. Aufzeichnungen ersetzen keine praktische Prüfung. Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren. Die Geräte werden vor jeder Übung geprüft. Kursänderungen werden per Dienstmail angekündigt."
+            "body": "Ein Betrieb bietet Weiterbildung für Beschäftigte mit wechselnden Arbeitszeiten an. Damit alle teilnehmen können, wurden die praktischen Termine früh geplant. Die Anmeldung endet zehn Tage vor Kursbeginn. Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus. Aufzeichnungen ersetzen keine praktische Prüfung. Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren. Die Geräte werden vor jeder Übung geprüft. Kursänderungen werden per Dienstmail angekündigt."
           }
         ]
       },
@@ -1182,13 +1182,13 @@
             "id": "goethe-b2-m10-22",
             "prompt": "kurze Einheiten",
             "options": [
-              "b",
-              "c",
-              "a",
               "d",
-              "e",
+              "b",
+              "a",
+              "c",
               "f",
-              "g"
+              "g",
+              "e"
             ],
             "answer": 2,
             "why": "Kurze Einheiten lassen sich besser in Schichten einbauen.",
@@ -1197,39 +1197,39 @@
               "fr": {
                 "prompt": "séances courtes",
                 "options": [
-                  "b",
-                  "c",
-                  "a",
                   "d",
-                  "e",
+                  "b",
+                  "a",
+                  "c",
                   "f",
-                  "g"
+                  "g",
+                  "e"
                 ],
                 "why": "Les séances courtes conviennent mieux aux équipes."
               },
               "en": {
                 "prompt": "short sessions",
                 "options": [
-                  "b",
-                  "c",
-                  "a",
                   "d",
-                  "e",
+                  "b",
+                  "a",
+                  "c",
                   "f",
-                  "g"
+                  "g",
+                  "e"
                 ],
                 "why": "Short sessions fit shifts better."
               },
               "ar": {
                 "prompt": "حصص قصيرة",
                 "options": [
-                  "b",
-                  "c",
-                  "a",
                   "d",
-                  "e",
+                  "b",
+                  "a",
+                  "c",
                   "f",
-                  "g"
+                  "g",
+                  "e"
                 ],
                 "why": "الحصص القصيرة أنسب للمناوبات."
               }
@@ -1239,54 +1239,54 @@
             "id": "goethe-b2-m10-23",
             "prompt": "Betreuung",
             "options": [
-              "d",
               "b",
-              "c",
-              "g",
               "e",
-              "f",
-              "a"
+              "a",
+              "d",
+              "g",
+              "c",
+              "f"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Praktische Übungen brauchen persönliche Betreuung.",
             "evidence": "Praktische Übungen brauchen persönliche Betreuung.",
             "translations": {
               "fr": {
                 "prompt": "encadrement",
                 "options": [
-                  "d",
                   "b",
-                  "c",
-                  "g",
                   "e",
-                  "f",
-                  "a"
+                  "a",
+                  "d",
+                  "g",
+                  "c",
+                  "f"
                 ],
                 "why": "Les exercices pratiques nécessitent un encadrement."
               },
               "en": {
                 "prompt": "supervision",
                 "options": [
-                  "d",
                   "b",
-                  "c",
-                  "g",
                   "e",
-                  "f",
-                  "a"
+                  "a",
+                  "d",
+                  "g",
+                  "c",
+                  "f"
                 ],
                 "why": "Practical work needs personal supervision."
               },
               "ar": {
                 "prompt": "إشراف",
                 "options": [
-                  "d",
                   "b",
-                  "c",
-                  "g",
                   "e",
-                  "f",
-                  "a"
+                  "a",
+                  "d",
+                  "g",
+                  "c",
+                  "f"
                 ],
                 "why": "تحتاج التمارين العملية إلى إشراف."
               }
@@ -1296,54 +1296,54 @@
             "id": "goethe-b2-m10-24",
             "prompt": "bezahlte Zeit",
             "options": [
-              "f",
-              "a",
-              "g",
-              "e",
               "c",
+              "b",
+              "g",
+              "f",
               "d",
-              "b"
+              "e",
+              "a"
             ],
-            "answer": 4,
+            "answer": 0,
             "why": "Die Kurszeit sollte vollständig bezahlt werden.",
             "evidence": "Die Kurszeit sollte vollständig bezahlt werden.",
             "translations": {
               "fr": {
                 "prompt": "temps payé",
                 "options": [
-                  "f",
-                  "a",
-                  "g",
-                  "e",
                   "c",
+                  "b",
+                  "g",
+                  "f",
                   "d",
-                  "b"
+                  "e",
+                  "a"
                 ],
                 "why": "Le temps de formation devrait être payé."
               },
               "en": {
                 "prompt": "paid time",
                 "options": [
-                  "f",
-                  "a",
-                  "g",
-                  "e",
                   "c",
+                  "b",
+                  "g",
+                  "f",
                   "d",
-                  "b"
+                  "e",
+                  "a"
                 ],
                 "why": "All training time should be paid."
               },
               "ar": {
                 "prompt": "وقت مدفوع",
                 "options": [
-                  "f",
-                  "a",
-                  "g",
-                  "e",
                   "c",
+                  "b",
+                  "g",
+                  "f",
                   "d",
-                  "b"
+                  "e",
+                  "a"
                 ],
                 "why": "ينبغي دفع وقت التدريب كاملا."
               }
@@ -1353,54 +1353,54 @@
             "id": "goethe-b2-m10-25",
             "prompt": "Nachttermine",
             "options": [
-              "c",
-              "f",
-              "g",
-              "d",
-              "e",
               "a",
-              "b"
+              "g",
+              "e",
+              "b",
+              "f",
+              "c",
+              "d"
             ],
-            "answer": 3,
+            "answer": 6,
             "why": "Auch Nachtkräfte müssen Termine mitgestalten können.",
             "evidence": "Auch Nachtkräfte müssen Termine mitgestalten können.",
             "translations": {
               "fr": {
                 "prompt": "créneaux de nuit",
                 "options": [
-                  "c",
-                  "f",
-                  "g",
-                  "d",
-                  "e",
                   "a",
-                  "b"
+                  "g",
+                  "e",
+                  "b",
+                  "f",
+                  "c",
+                  "d"
                 ],
                 "why": "Les équipes de nuit doivent pouvoir choisir les horaires."
               },
               "en": {
                 "prompt": "night slots",
                 "options": [
-                  "c",
-                  "f",
-                  "g",
-                  "d",
-                  "e",
                   "a",
-                  "b"
+                  "g",
+                  "e",
+                  "b",
+                  "f",
+                  "c",
+                  "d"
                 ],
                 "why": "Night staff must also help choose times."
               },
               "ar": {
                 "prompt": "مواعيد ليلية",
                 "options": [
-                  "c",
-                  "f",
-                  "g",
-                  "d",
-                  "e",
                   "a",
-                  "b"
+                  "g",
+                  "e",
+                  "b",
+                  "f",
+                  "c",
+                  "d"
                 ],
                 "why": "يجب أن يشارك العاملون ليلا في اختيار المواعيد."
               }
@@ -1410,54 +1410,54 @@
             "id": "goethe-b2-m10-26",
             "prompt": "Rückfragen",
             "options": [
-              "e",
-              "a",
-              "b",
-              "g",
-              "d",
               "c",
-              "f"
+              "d",
+              "g",
+              "f",
+              "b",
+              "e",
+              "a"
             ],
-            "answer": 0,
+            "answer": 5,
             "why": "Ein Video ist nützlich, ersetzt aber keine Rückfrage.",
             "evidence": "Ein Video ist nützlich, ersetzt aber keine Rückfrage.",
             "translations": {
               "fr": {
                 "prompt": "questions",
                 "options": [
-                  "e",
-                  "a",
-                  "b",
-                  "g",
-                  "d",
                   "c",
-                  "f"
+                  "d",
+                  "g",
+                  "f",
+                  "b",
+                  "e",
+                  "a"
                 ],
                 "why": "Une vidéo aide sans remplacer les questions."
               },
               "en": {
                 "prompt": "questions",
                 "options": [
-                  "e",
-                  "a",
-                  "b",
-                  "g",
-                  "d",
                   "c",
-                  "f"
+                  "d",
+                  "g",
+                  "f",
+                  "b",
+                  "e",
+                  "a"
                 ],
                 "why": "Video helps but cannot replace questions."
               },
               "ar": {
                 "prompt": "أسئلة",
                 "options": [
-                  "e",
-                  "a",
-                  "b",
-                  "g",
-                  "d",
                   "c",
-                  "f"
+                  "d",
+                  "g",
+                  "f",
+                  "b",
+                  "e",
+                  "a"
                 ],
                 "why": "الفيديو مفيد لكنه لا يعوض الأسئلة."
               }
@@ -1468,14 +1468,14 @@
             "prompt": "konkrete Fähigkeiten",
             "options": [
               "b",
-              "f",
+              "e",
+              "d",
               "c",
               "a",
-              "d",
-              "e",
+              "f",
               "g"
             ],
-            "answer": 1,
+            "answer": 5,
             "why": "Die Bescheinigung sollte konkrete Fähigkeiten nennen.",
             "evidence": "Die Bescheinigung sollte konkrete Fähigkeiten nennen.",
             "translations": {
@@ -1483,11 +1483,11 @@
                 "prompt": "compétences précises",
                 "options": [
                   "b",
-                  "f",
+                  "e",
+                  "d",
                   "c",
                   "a",
-                  "d",
-                  "e",
+                  "f",
                   "g"
                 ],
                 "why": "L’attestation devrait préciser les compétences."
@@ -1496,11 +1496,11 @@
                 "prompt": "specific skills",
                 "options": [
                   "b",
-                  "f",
+                  "e",
+                  "d",
                   "c",
                   "a",
-                  "d",
-                  "e",
+                  "f",
                   "g"
                 ],
                 "why": "Certificates should name specific skills."
@@ -1509,11 +1509,11 @@
                 "prompt": "مهارات محددة",
                 "options": [
                   "b",
-                  "f",
+                  "e",
+                  "d",
                   "c",
                   "a",
-                  "d",
-                  "e",
+                  "f",
                   "g"
                 ],
                 "why": "ينبغي أن تحدد الشهادة المهارات."
@@ -1619,48 +1619,64 @@
       },
       {
         "title": "Teil 5 · Regelungen",
-        "instruction": "Welche Regel passt zur Situation? Eine Regel bleibt übrig.",
+        "instruction": "Welche Überschrift passt zum Absatz? Fünf Überschriften bleiben übrig.",
         "questions": [
           {
             "id": "goethe-b2-m10-28",
             "prompt": "Für eine Umbuchung ist die Teamleitung zu informieren.",
             "options": [
-              "c",
-              "d",
-              "a",
-              "b"
+              "kurze Einheiten",
+              "Praxisprüfung",
+              "Schutzkleidung",
+              "Umbuchung",
+              "interne Weitergabe",
+              "Bescheinigung",
+              "Teilzeitkosten",
+              "Anmeldefrist"
             ],
-            "answer": 2,
+            "answer": 3,
             "why": "Für eine Umbuchung ist die Teamleitung zu informieren.",
             "evidence": "Für eine Umbuchung ist die Teamleitung zu informieren.",
             "translations": {
               "fr": {
                 "prompt": "Pour changer de créneau informer le responsable.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "séances courtes",
+                  "épreuve pratique",
+                  "vêtements protection",
+                  "changement créneau",
+                  "partage interne",
+                  "attestation",
+                  "frais temps partiel",
+                  "délai inscription"
                 ],
                 "why": "Pour changer de créneau informer le responsable."
               },
               "en": {
                 "prompt": "Notify the team lead to rebook.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "short sessions",
+                  "practical test",
+                  "protective clothing",
+                  "rebooking",
+                  "internal sharing",
+                  "certificate",
+                  "part-time costs",
+                  "registration deadline"
                 ],
                 "why": "Notify the team lead to rebook."
               },
               "ar": {
                 "prompt": "أبلغ قائد الفريق لتغيير الموعد.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "حصص قصيرة",
+                  "اختبار عملي",
+                  "ملابس الوقاية",
+                  "تغيير الموعد",
+                  "تداول داخلي",
+                  "شهادة",
+                  "تكاليف الدوام الجزئي",
+                  "مهلة التسجيل"
                 ],
                 "why": "أبلغ قائد الفريق لتغيير الموعد."
               }
@@ -1670,42 +1686,58 @@
             "id": "goethe-b2-m10-29",
             "prompt": "Schutzkleidung ist zur Praxis mitzubringen.",
             "options": [
-              "d",
-              "b",
-              "c",
-              "a"
+              "Bescheinigung",
+              "Teilzeitkosten",
+              "Praxisprüfung",
+              "kurze Einheiten",
+              "Umbuchung",
+              "Anmeldefrist",
+              "Schutzkleidung",
+              "interne Weitergabe"
             ],
-            "answer": 1,
+            "answer": 6,
             "why": "Schutzkleidung ist zur Praxis mitzubringen.",
             "evidence": "Schutzkleidung ist zur Praxis mitzubringen.",
             "translations": {
               "fr": {
                 "prompt": "Apporter les protections à la pratique.",
                 "options": [
-                  "d",
-                  "b",
-                  "c",
-                  "a"
+                  "attestation",
+                  "frais temps partiel",
+                  "épreuve pratique",
+                  "séances courtes",
+                  "changement créneau",
+                  "délai inscription",
+                  "vêtements protection",
+                  "partage interne"
                 ],
                 "why": "Apporter les protections à la pratique."
               },
               "en": {
                 "prompt": "Bring protective clothing to practice.",
                 "options": [
-                  "d",
-                  "b",
-                  "c",
-                  "a"
+                  "certificate",
+                  "part-time costs",
+                  "practical test",
+                  "short sessions",
+                  "rebooking",
+                  "registration deadline",
+                  "protective clothing",
+                  "internal sharing"
                 ],
                 "why": "Bring protective clothing to practice."
               },
               "ar": {
                 "prompt": "أحضر ملابس الوقاية للتمرين.",
                 "options": [
-                  "d",
-                  "b",
-                  "c",
-                  "a"
+                  "شهادة",
+                  "تكاليف الدوام الجزئي",
+                  "اختبار عملي",
+                  "حصص قصيرة",
+                  "تغيير الموعد",
+                  "مهلة التسجيل",
+                  "ملابس الوقاية",
+                  "تداول داخلي"
                 ],
                 "why": "أحضر ملابس الوقاية للتمرين."
               }
@@ -1715,10 +1747,14 @@
             "id": "goethe-b2-m10-30",
             "prompt": "Die Unterlagen dürfen intern weitergegeben werden.",
             "options": [
-              "a",
-              "c",
-              "d",
-              "b"
+              "Schutzkleidung",
+              "interne Weitergabe",
+              "Teilzeitkosten",
+              "Anmeldefrist",
+              "Praxisprüfung",
+              "Bescheinigung",
+              "kurze Einheiten",
+              "Umbuchung"
             ],
             "answer": 1,
             "why": "Die Unterlagen dürfen intern weitergegeben werden.",
@@ -1727,30 +1763,42 @@
               "fr": {
                 "prompt": "Les documents peuvent circuler en interne.",
                 "options": [
-                  "a",
-                  "c",
-                  "d",
-                  "b"
+                  "vêtements protection",
+                  "partage interne",
+                  "frais temps partiel",
+                  "délai inscription",
+                  "épreuve pratique",
+                  "attestation",
+                  "séances courtes",
+                  "changement créneau"
                 ],
                 "why": "Les documents peuvent circuler en interne."
               },
               "en": {
                 "prompt": "Materials may be shared internally.",
                 "options": [
-                  "a",
-                  "c",
-                  "d",
-                  "b"
+                  "protective clothing",
+                  "internal sharing",
+                  "part-time costs",
+                  "registration deadline",
+                  "practical test",
+                  "certificate",
+                  "short sessions",
+                  "rebooking"
                 ],
                 "why": "Materials may be shared internally."
               },
               "ar": {
                 "prompt": "يجوز تداول المواد داخليا.",
                 "options": [
-                  "a",
-                  "c",
-                  "d",
-                  "b"
+                  "ملابس الوقاية",
+                  "تداول داخلي",
+                  "تكاليف الدوام الجزئي",
+                  "مهلة التسجيل",
+                  "اختبار عملي",
+                  "شهادة",
+                  "حصص قصيرة",
+                  "تغيير الموعد"
                 ],
                 "why": "يجوز تداول المواد داخليا."
               }
@@ -1759,75 +1807,45 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Quelle règle correspond à la situation ? Une règle reste inutilisée.",
+            "instruction": "Quel titre correspond au paragraphe ? Cinq titres restent inutilisés.",
             "texts": [
-              "Pour changer de créneau informer le responsable.",
-              "Apporter les protections à la pratique.",
-              "Les documents peuvent circuler en interne.",
-              "Une reprise est proposée sous trois mois."
+              "a. frais temps partiel\nb. changement créneau\nc. délai inscription\nd. vêtements protection\ne. partage interne\nf. épreuve pratique\ng. séances courtes\nh. attestation"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Sommaire"
             ]
           },
           "en": {
-            "instruction": "Which rule applies to the situation? One rule remains unused.",
+            "instruction": "Which heading fits the paragraph? Five headings remain unused.",
             "texts": [
-              "Notify the team lead to rebook.",
-              "Bring protective clothing to practice.",
-              "Materials may be shared internally.",
-              "A repeat is offered within three months."
+              "a. part-time costs\nb. rebooking\nc. registration deadline\nd. protective clothing\ne. internal sharing\nf. practical test\ng. short sessions\nh. certificate"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Contents"
             ]
           },
           "ar": {
-            "instruction": "أي قاعدة تناسب الموقف؟ تبقى قاعدة واحدة.",
+            "instruction": "أي عنوان يناسب الفقرة؟ تبقى خمسة عناوين دون استخدام.",
             "texts": [
-              "أبلغ قائد الفريق لتغيير الموعد.",
-              "أحضر ملابس الوقاية للتمرين.",
-              "يجوز تداول المواد داخليا.",
-              "تعرض إعادة خلال ثلاثة أشهر."
+              "a. تكاليف الدوام الجزئي\nb. تغيير الموعد\nc. مهلة التسجيل\nd. ملابس الوقاية\ne. تداول داخلي\nf. اختبار عملي\ng. حصص قصيرة\nh. شهادة"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "الفهرس"
             ]
           }
         },
         "texts": [
           {
-            "title": "a",
-            "body": "Für eine Umbuchung ist die Teamleitung zu informieren."
-          },
-          {
-            "title": "b",
-            "body": "Schutzkleidung ist zur Praxis mitzubringen."
-          },
-          {
-            "title": "c",
-            "body": "Die Unterlagen dürfen intern weitergegeben werden."
-          },
-          {
-            "title": "d",
-            "body": "Eine Wiederholung wird binnen drei Monaten angeboten."
+            "title": "Inhaltsverzeichnis",
+            "body": "a. Teilzeitkosten\nb. Umbuchung\nc. Anmeldefrist\nd. Schutzkleidung\ne. interne Weitergabe\nf. Praxisprüfung\ng. kurze Einheiten\nh. Bescheinigung"
           }
         ]
       }
     ]
   },
   "hoeren": {
-    "title": "Hören",
-    "skill": "Hören",
+    "title": "hoeren",
+    "skill": "hoeren",
     "minutes": 40,
     "parts": [
       {
@@ -1836,83 +1854,79 @@
         "questions": [
           {
             "id": "goethe-b2-m10-31",
-            "prompt": "Anmeldefrist",
+            "prompt": "Als Termin war Donnerstag vorgesehen.",
             "options": [
-              "Aufzeichnungen ersetzen keine praktische Prüfung.",
-              "Die Anmeldung endet zehn Tage vor Kursbeginn.",
-              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 1,
-            "why": "Die Anmeldung endet zehn Tage vor Kursbeginn.",
-            "evidence": "Die Anmeldung endet zehn Tage vor Kursbeginn.",
+            "answer": 0,
+            "why": "Hinweis für alle: Kursanmeldung ist für Donnerstag vorgesehen. Es gilt: zehn Tage vor Beginn.",
+            "evidence": "Hinweis für alle: Kursanmeldung ist für Donnerstag vorgesehen. Es gilt: zehn Tage vor Beginn.",
             "translations": {
               "fr": {
-                "prompt": "délai inscription",
+                "prompt": "Le créneau prévu est jeudi.",
                 "options": [
-                  "Les vidéos ne remplacent pas l’épreuve pratique.",
-                  "Les inscriptions se terminent dix jours avant le cours.",
-                  "Les temps partiels ne paient pas de frais supplémentaires."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Les inscriptions se terminent dix jours avant le cours."
+                "why": "Avis : Inscription au cours est prévu pour jeudi. Condition : Dix jours avant."
               },
               "en": {
-                "prompt": "registration deadline",
+                "prompt": "The scheduled time is Thursday.",
                 "options": [
-                  "Recordings do not replace the practical test.",
-                  "Registration closes ten days before the course.",
-                  "Part-time staff pay no extra course fees."
+                  "True",
+                  "False"
                 ],
-                "why": "Registration closes ten days before the course."
+                "why": "Notice: Course registration is scheduled for Thursday. Condition: Ten days before."
               },
               "ar": {
-                "prompt": "مهلة التسجيل",
+                "prompt": "الموعد المحدد هو الخميس.",
                 "options": [
-                  "لا تحل التسجيلات محل الاختبار العملي.",
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام.",
-                  "لا يدفع العاملون جزئيا رسوما إضافية."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "ينتهي التسجيل قبل الدورة بعشرة أيام."
+                "why": "تنبيه: تسجيل الدورة في الخميس. الشرط: قبل البداية بعشرة أيام."
               }
             }
           },
           {
             "id": "goethe-b2-m10-32",
-            "prompt": "Bescheinigung",
+            "prompt": "Welcher Termin gilt für Kursanmeldung?",
             "options": [
-              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Aufzeichnungen ersetzen keine praktische Prüfung."
+              "9 Uhr",
+              "Freitag",
+              "Donnerstag"
             ],
-            "answer": 1,
-            "why": "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-            "evidence": "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
+            "answer": 2,
+            "why": "Hinweis für alle: Kursanmeldung ist für Donnerstag vorgesehen. Es gilt: zehn Tage vor Beginn.",
+            "evidence": "Hinweis für alle: Kursanmeldung ist für Donnerstag vorgesehen. Es gilt: zehn Tage vor Beginn.",
             "translations": {
               "fr": {
-                "prompt": "attestation",
+                "prompt": "Quel créneau vaut pour Inscription au cours ?",
                 "options": [
-                  "Les temps partiels ne paient pas de frais supplémentaires.",
-                  "L’attestation exige les quatre séances.",
-                  "Les vidéos ne remplacent pas l’épreuve pratique."
+                  "9 h",
+                  "vendredi",
+                  "jeudi"
                 ],
-                "why": "L’attestation exige les quatre séances."
+                "why": "Avis : Inscription au cours est prévu pour jeudi. Condition : Dix jours avant."
               },
               "en": {
-                "prompt": "certificate",
+                "prompt": "When is Course registration?",
                 "options": [
-                  "Part-time staff pay no extra course fees.",
-                  "A certificate requires all four sessions.",
-                  "Recordings do not replace the practical test."
+                  "9 am",
+                  "Friday",
+                  "Thursday"
                 ],
-                "why": "A certificate requires all four sessions."
+                "why": "Notice: Course registration is scheduled for Thursday. Condition: Ten days before."
               },
               "ar": {
-                "prompt": "شهادة",
+                "prompt": "متى موعد تسجيل الدورة؟",
                 "options": [
-                  "لا يدفع العاملون جزئيا رسوما إضافية.",
-                  "تتطلب الشهادة الحصص الأربع.",
-                  "لا تحل التسجيلات محل الاختبار العملي."
+                  "التاسعة صباحا",
+                  "الجمعة",
+                  "الخميس"
                 ],
-                "why": "تتطلب الشهادة الحصص الأربع."
+                "why": "تنبيه: تسجيل الدورة في الخميس. الشرط: قبل البداية بعشرة أيام."
               }
             }
           }
@@ -1928,11 +1942,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Anmeldung endet zehn Tage vor Kursbeginn. Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
+        "audio_transcript": "Hinweis für alle: Kursanmeldung ist für Donnerstag vorgesehen. Es gilt: zehn Tage vor Beginn.",
         "audio_translations": {
-          "fr": "Les inscriptions se terminent dix jours avant le cours. L’attestation exige les quatre séances.",
-          "en": "Registration closes ten days before the course. A certificate requires all four sessions.",
-          "ar": "ينتهي التسجيل قبل الدورة بعشرة أيام. تتطلب الشهادة الحصص الأربع."
+          "fr": "Avis : Inscription au cours est prévu pour jeudi. Condition : Dix jours avant.",
+          "en": "Notice: Course registration is scheduled for Thursday. Condition: Ten days before.",
+          "ar": "تنبيه: تسجيل الدورة في الخميس. الشرط: قبل البداية بعشرة أيام."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -1945,83 +1959,79 @@
         "questions": [
           {
             "id": "goethe-b2-m10-33",
-            "prompt": "Bescheinigung",
+            "prompt": "Als Termin war 10 Uhr vorgesehen.",
             "options": [
-              "Die Anmeldung endet zehn Tage vor Kursbeginn.",
-              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 2,
-            "why": "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-            "evidence": "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
+            "answer": 0,
+            "why": "Hinweis für alle: Praxisprüfung ist für 9 Uhr vorgesehen. Es gilt: vor Ort erforderlich.",
+            "evidence": "Hinweis für alle: Praxisprüfung ist für 9 Uhr vorgesehen. Es gilt: vor Ort erforderlich.",
             "translations": {
               "fr": {
-                "prompt": "attestation",
+                "prompt": "Le créneau prévu est 10 h.",
                 "options": [
-                  "Les inscriptions se terminent dix jours avant le cours.",
-                  "Les temps partiels ne paient pas de frais supplémentaires.",
-                  "L’attestation exige les quatre séances."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "L’attestation exige les quatre séances."
+                "why": "Avis : Épreuve pratique est prévu pour 9 h. Condition : Présence requise."
               },
               "en": {
-                "prompt": "certificate",
+                "prompt": "The scheduled time is 10 am.",
                 "options": [
-                  "Registration closes ten days before the course.",
-                  "Part-time staff pay no extra course fees.",
-                  "A certificate requires all four sessions."
+                  "False",
+                  "True"
                 ],
-                "why": "A certificate requires all four sessions."
+                "why": "Notice: Practical test is scheduled for 9 am. Condition: In person required."
               },
               "ar": {
-                "prompt": "شهادة",
+                "prompt": "الموعد المحدد هو العاشرة صباحا.",
                 "options": [
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام.",
-                  "لا يدفع العاملون جزئيا رسوما إضافية.",
-                  "تتطلب الشهادة الحصص الأربع."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تتطلب الشهادة الحصص الأربع."
+                "why": "تنبيه: اختبار عملي في التاسعة صباحا. الشرط: يلزم الحضور."
               }
             }
           },
           {
             "id": "goethe-b2-m10-34",
-            "prompt": "Praxisprüfung",
+            "prompt": "Welcher Termin gilt für Praxisprüfung?",
             "options": [
-              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
-              "Aufzeichnungen ersetzen keine praktische Prüfung.",
-              "Die Anmeldung endet zehn Tage vor Kursbeginn."
+              "Donnerstag",
+              "10 Uhr",
+              "9 Uhr"
             ],
-            "answer": 1,
-            "why": "Aufzeichnungen ersetzen keine praktische Prüfung.",
-            "evidence": "Aufzeichnungen ersetzen keine praktische Prüfung.",
+            "answer": 2,
+            "why": "Hinweis für alle: Praxisprüfung ist für 9 Uhr vorgesehen. Es gilt: vor Ort erforderlich.",
+            "evidence": "Hinweis für alle: Praxisprüfung ist für 9 Uhr vorgesehen. Es gilt: vor Ort erforderlich.",
             "translations": {
               "fr": {
-                "prompt": "épreuve pratique",
+                "prompt": "Quel créneau vaut pour Épreuve pratique ?",
                 "options": [
-                  "Les temps partiels ne paient pas de frais supplémentaires.",
-                  "Les vidéos ne remplacent pas l’épreuve pratique.",
-                  "Les inscriptions se terminent dix jours avant le cours."
+                  "jeudi",
+                  "10 h",
+                  "9 h"
                 ],
-                "why": "Les vidéos ne remplacent pas l’épreuve pratique."
+                "why": "Avis : Épreuve pratique est prévu pour 9 h. Condition : Présence requise."
               },
               "en": {
-                "prompt": "practical test",
+                "prompt": "When is Practical test?",
                 "options": [
-                  "Part-time staff pay no extra course fees.",
-                  "Recordings do not replace the practical test.",
-                  "Registration closes ten days before the course."
+                  "Thursday",
+                  "10 am",
+                  "9 am"
                 ],
-                "why": "Recordings do not replace the practical test."
+                "why": "Notice: Practical test is scheduled for 9 am. Condition: In person required."
               },
               "ar": {
-                "prompt": "اختبار عملي",
+                "prompt": "متى موعد اختبار عملي؟",
                 "options": [
-                  "لا يدفع العاملون جزئيا رسوما إضافية.",
-                  "لا تحل التسجيلات محل الاختبار العملي.",
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام."
+                  "الخميس",
+                  "العاشرة صباحا",
+                  "التاسعة صباحا"
                 ],
-                "why": "لا تحل التسجيلات محل الاختبار العملي."
+                "why": "تنبيه: اختبار عملي في التاسعة صباحا. الشرط: يلزم الحضور."
               }
             }
           }
@@ -2037,11 +2047,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus. Aufzeichnungen ersetzen keine praktische Prüfung.",
+        "audio_transcript": "Hinweis für alle: Praxisprüfung ist für 9 Uhr vorgesehen. Es gilt: vor Ort erforderlich.",
         "audio_translations": {
-          "fr": "L’attestation exige les quatre séances. Les vidéos ne remplacent pas l’épreuve pratique.",
-          "en": "A certificate requires all four sessions. Recordings do not replace the practical test.",
-          "ar": "تتطلب الشهادة الحصص الأربع. لا تحل التسجيلات محل الاختبار العملي."
+          "fr": "Avis : Épreuve pratique est prévu pour 9 h. Condition : Présence requise.",
+          "en": "Notice: Practical test is scheduled for 9 am. Condition: In person required.",
+          "ar": "تنبيه: اختبار عملي في التاسعة صباحا. الشرط: يلزم الحضور."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2054,83 +2064,79 @@
         "questions": [
           {
             "id": "goethe-b2-m10-35",
-            "prompt": "Praxisprüfung",
+            "prompt": "Als Termin war Montag vorgesehen.",
             "options": [
-              "Aufzeichnungen ersetzen keine praktische Prüfung.",
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Die Anmeldung endet zehn Tage vor Kursbeginn."
+              "Richtig",
+              "Falsch"
             ],
             "answer": 0,
-            "why": "Aufzeichnungen ersetzen keine praktische Prüfung.",
-            "evidence": "Aufzeichnungen ersetzen keine praktische Prüfung.",
+            "why": "Hinweis für alle: Geräteausgabe ist für Montag vorgesehen. Es gilt: nach Prüfung der Geräte.",
+            "evidence": "Hinweis für alle: Geräteausgabe ist für Montag vorgesehen. Es gilt: nach Prüfung der Geräte.",
             "translations": {
               "fr": {
-                "prompt": "épreuve pratique",
+                "prompt": "Le créneau prévu est lundi.",
                 "options": [
-                  "Les vidéos ne remplacent pas l’épreuve pratique.",
-                  "L’attestation exige les quatre séances.",
-                  "Les inscriptions se terminent dix jours avant le cours."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Les vidéos ne remplacent pas l’épreuve pratique."
+                "why": "Avis : Remise du matériel est prévu pour lundi. Condition : Après vérification."
               },
               "en": {
-                "prompt": "practical test",
+                "prompt": "The scheduled time is Monday.",
                 "options": [
-                  "Recordings do not replace the practical test.",
-                  "A certificate requires all four sessions.",
-                  "Registration closes ten days before the course."
+                  "True",
+                  "False"
                 ],
-                "why": "Recordings do not replace the practical test."
+                "why": "Notice: Equipment pickup is scheduled for Monday. Condition: After checks."
               },
               "ar": {
-                "prompt": "اختبار عملي",
+                "prompt": "الموعد المحدد هو الاثنين.",
                 "options": [
-                  "لا تحل التسجيلات محل الاختبار العملي.",
-                  "تتطلب الشهادة الحصص الأربع.",
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "لا تحل التسجيلات محل الاختبار العملي."
+                "why": "تنبيه: استلام الأجهزة في الاثنين. الشرط: بعد الفحص."
               }
             }
           },
           {
             "id": "goethe-b2-m10-36",
-            "prompt": "Teilzeitkosten",
+            "prompt": "Welcher Termin gilt für Geräteausgabe?",
             "options": [
-              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Die Anmeldung endet zehn Tage vor Kursbeginn."
+              "Montag",
+              "Dienstag",
+              "Donnerstag"
             ],
             "answer": 0,
-            "why": "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
-            "evidence": "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
+            "why": "Hinweis für alle: Geräteausgabe ist für Montag vorgesehen. Es gilt: nach Prüfung der Geräte.",
+            "evidence": "Hinweis für alle: Geräteausgabe ist für Montag vorgesehen. Es gilt: nach Prüfung der Geräte.",
             "translations": {
               "fr": {
-                "prompt": "frais temps partiel",
+                "prompt": "Quel créneau vaut pour Remise du matériel ?",
                 "options": [
-                  "Les temps partiels ne paient pas de frais supplémentaires.",
-                  "L’attestation exige les quatre séances.",
-                  "Les inscriptions se terminent dix jours avant le cours."
+                  "lundi",
+                  "mardi",
+                  "jeudi"
                 ],
-                "why": "Les temps partiels ne paient pas de frais supplémentaires."
+                "why": "Avis : Remise du matériel est prévu pour lundi. Condition : Après vérification."
               },
               "en": {
-                "prompt": "part-time costs",
+                "prompt": "When is Equipment pickup?",
                 "options": [
-                  "Part-time staff pay no extra course fees.",
-                  "A certificate requires all four sessions.",
-                  "Registration closes ten days before the course."
+                  "Monday",
+                  "Tuesday",
+                  "Thursday"
                 ],
-                "why": "Part-time staff pay no extra course fees."
+                "why": "Notice: Equipment pickup is scheduled for Monday. Condition: After checks."
               },
               "ar": {
-                "prompt": "تكاليف الدوام الجزئي",
+                "prompt": "متى موعد استلام الأجهزة؟",
                 "options": [
-                  "لا يدفع العاملون جزئيا رسوما إضافية.",
-                  "تتطلب الشهادة الحصص الأربع.",
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام."
+                  "الاثنين",
+                  "الثلاثاء",
+                  "الخميس"
                 ],
-                "why": "لا يدفع العاملون جزئيا رسوما إضافية."
+                "why": "تنبيه: استلام الأجهزة في الاثنين. الشرط: بعد الفحص."
               }
             }
           }
@@ -2146,11 +2152,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Aufzeichnungen ersetzen keine praktische Prüfung. Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
+        "audio_transcript": "Hinweis für alle: Geräteausgabe ist für Montag vorgesehen. Es gilt: nach Prüfung der Geräte.",
         "audio_translations": {
-          "fr": "Les vidéos ne remplacent pas l’épreuve pratique. Les temps partiels ne paient pas de frais supplémentaires.",
-          "en": "Recordings do not replace the practical test. Part-time staff pay no extra course fees.",
-          "ar": "لا تحل التسجيلات محل الاختبار العملي. لا يدفع العاملون جزئيا رسوما إضافية."
+          "fr": "Avis : Remise du matériel est prévu pour lundi. Condition : Après vérification.",
+          "en": "Notice: Equipment pickup is scheduled for Monday. Condition: After checks.",
+          "ar": "تنبيه: استلام الأجهزة في الاثنين. الشرط: بعد الفحص."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2163,83 +2169,79 @@
         "questions": [
           {
             "id": "goethe-b2-m10-37",
-            "prompt": "Teilzeitkosten",
+            "prompt": "Als Termin war 16 Uhr vorgesehen.",
             "options": [
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
-              "Die Anmeldung endet zehn Tage vor Kursbeginn."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 1,
-            "why": "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
-            "evidence": "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
+            "answer": 0,
+            "why": "Hinweis für alle: Teilzeitberatung ist für 15 Uhr vorgesehen. Es gilt: keine Zusatzgebühr.",
+            "evidence": "Hinweis für alle: Teilzeitberatung ist für 15 Uhr vorgesehen. Es gilt: keine Zusatzgebühr.",
             "translations": {
               "fr": {
-                "prompt": "frais temps partiel",
+                "prompt": "Le créneau prévu est 16 h.",
                 "options": [
-                  "L’attestation exige les quatre séances.",
-                  "Les temps partiels ne paient pas de frais supplémentaires.",
-                  "Les inscriptions se terminent dix jours avant le cours."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les temps partiels ne paient pas de frais supplémentaires."
+                "why": "Avis : Conseil temps partiel est prévu pour 15 h. Condition : Sans supplément."
               },
               "en": {
-                "prompt": "part-time costs",
+                "prompt": "The scheduled time is 4 pm.",
                 "options": [
-                  "A certificate requires all four sessions.",
-                  "Part-time staff pay no extra course fees.",
-                  "Registration closes ten days before the course."
+                  "False",
+                  "True"
                 ],
-                "why": "Part-time staff pay no extra course fees."
+                "why": "Notice: Part-time advice is scheduled for 3 pm. Condition: No extra fee."
               },
               "ar": {
-                "prompt": "تكاليف الدوام الجزئي",
+                "prompt": "الموعد المحدد هو الرابعة مساء.",
                 "options": [
-                  "تتطلب الشهادة الحصص الأربع.",
-                  "لا يدفع العاملون جزئيا رسوما إضافية.",
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "لا يدفع العاملون جزئيا رسوما إضافية."
+                "why": "تنبيه: استشارة الدوام الجزئي في الثالثة مساء. الشرط: دون رسوم إضافية."
               }
             }
           },
           {
             "id": "goethe-b2-m10-38",
-            "prompt": "Geräteprüfung",
+            "prompt": "Welcher Termin gilt für Teilzeitberatung?",
             "options": [
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Die Geräte werden vor jeder Übung geprüft.",
-              "Die Anmeldung endet zehn Tage vor Kursbeginn."
+              "16 Uhr",
+              "15 Uhr",
+              "Donnerstag"
             ],
             "answer": 1,
-            "why": "Die Geräte werden vor jeder Übung geprüft.",
-            "evidence": "Die Geräte werden vor jeder Übung geprüft.",
+            "why": "Hinweis für alle: Teilzeitberatung ist für 15 Uhr vorgesehen. Es gilt: keine Zusatzgebühr.",
+            "evidence": "Hinweis für alle: Teilzeitberatung ist für 15 Uhr vorgesehen. Es gilt: keine Zusatzgebühr.",
             "translations": {
               "fr": {
-                "prompt": "contrôle matériel",
+                "prompt": "Quel créneau vaut pour Conseil temps partiel ?",
                 "options": [
-                  "L’attestation exige les quatre séances.",
-                  "Le matériel est vérifié avant chaque exercice.",
-                  "Les inscriptions se terminent dix jours avant le cours."
+                  "16 h",
+                  "15 h",
+                  "jeudi"
                 ],
-                "why": "Le matériel est vérifié avant chaque exercice."
+                "why": "Avis : Conseil temps partiel est prévu pour 15 h. Condition : Sans supplément."
               },
               "en": {
-                "prompt": "equipment checks",
+                "prompt": "When is Part-time advice?",
                 "options": [
-                  "A certificate requires all four sessions.",
-                  "Equipment is checked before each exercise.",
-                  "Registration closes ten days before the course."
+                  "4 pm",
+                  "3 pm",
+                  "Thursday"
                 ],
-                "why": "Equipment is checked before each exercise."
+                "why": "Notice: Part-time advice is scheduled for 3 pm. Condition: No extra fee."
               },
               "ar": {
-                "prompt": "فحص الأجهزة",
+                "prompt": "متى موعد استشارة الدوام الجزئي؟",
                 "options": [
-                  "تتطلب الشهادة الحصص الأربع.",
-                  "تفحص الأجهزة قبل كل تمرين.",
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام."
+                  "الرابعة مساء",
+                  "الثالثة مساء",
+                  "الخميس"
                 ],
-                "why": "تفحص الأجهزة قبل كل تمرين."
+                "why": "تنبيه: استشارة الدوام الجزئي في الثالثة مساء. الشرط: دون رسوم إضافية."
               }
             }
           }
@@ -2255,11 +2257,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren. Die Geräte werden vor jeder Übung geprüft.",
+        "audio_transcript": "Hinweis für alle: Teilzeitberatung ist für 15 Uhr vorgesehen. Es gilt: keine Zusatzgebühr.",
         "audio_translations": {
-          "fr": "Les temps partiels ne paient pas de frais supplémentaires. Le matériel est vérifié avant chaque exercice.",
-          "en": "Part-time staff pay no extra course fees. Equipment is checked before each exercise.",
-          "ar": "لا يدفع العاملون جزئيا رسوما إضافية. تفحص الأجهزة قبل كل تمرين."
+          "fr": "Avis : Conseil temps partiel est prévu pour 15 h. Condition : Sans supplément.",
+          "en": "Notice: Part-time advice is scheduled for 3 pm. Condition: No extra fee.",
+          "ar": "تنبيه: استشارة الدوام الجزئي في الثالثة مساء. الشرط: دون رسوم إضافية."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2272,83 +2274,79 @@
         "questions": [
           {
             "id": "goethe-b2-m10-39",
-            "prompt": "Geräteprüfung",
+            "prompt": "Als Termin war Freitag vorgesehen.",
             "options": [
-              "Die Anmeldung endet zehn Tage vor Kursbeginn.",
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Die Geräte werden vor jeder Übung geprüft."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 2,
-            "why": "Die Geräte werden vor jeder Übung geprüft.",
-            "evidence": "Die Geräte werden vor jeder Übung geprüft.",
+            "answer": 1,
+            "why": "Hinweis für alle: Kursänderungen ist für Freitag vorgesehen. Es gilt: per Dienstmail.",
+            "evidence": "Hinweis für alle: Kursänderungen ist für Freitag vorgesehen. Es gilt: per Dienstmail.",
             "translations": {
               "fr": {
-                "prompt": "contrôle matériel",
+                "prompt": "Le créneau prévu est vendredi.",
                 "options": [
-                  "Les inscriptions se terminent dix jours avant le cours.",
-                  "L’attestation exige les quatre séances.",
-                  "Le matériel est vérifié avant chaque exercice."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Le matériel est vérifié avant chaque exercice."
+                "why": "Avis : Modifications du cours est prévu pour vendredi. Condition : Par courriel professionnel."
               },
               "en": {
-                "prompt": "equipment checks",
+                "prompt": "The scheduled time is Friday.",
                 "options": [
-                  "Registration closes ten days before the course.",
-                  "A certificate requires all four sessions.",
-                  "Equipment is checked before each exercise."
+                  "False",
+                  "True"
                 ],
-                "why": "Equipment is checked before each exercise."
+                "why": "Notice: Course changes is scheduled for Friday. Condition: By work email."
               },
               "ar": {
-                "prompt": "فحص الأجهزة",
+                "prompt": "الموعد المحدد هو الجمعة.",
                 "options": [
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام.",
-                  "تتطلب الشهادة الحصص الأربع.",
-                  "تفحص الأجهزة قبل كل تمرين."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تفحص الأجهزة قبل كل تمرين."
+                "why": "تنبيه: تغييرات الدورة في الجمعة. الشرط: بالبريد المهني."
               }
             }
           },
           {
             "id": "goethe-b2-m10-40",
-            "prompt": "Kursänderungen",
+            "prompt": "Welcher Termin gilt für Kursänderungen?",
             "options": [
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Die Anmeldung endet zehn Tage vor Kursbeginn.",
-              "Kursänderungen werden per Dienstmail angekündigt."
+              "Freitag",
+              "Samstag",
+              "Donnerstag"
             ],
-            "answer": 2,
-            "why": "Kursänderungen werden per Dienstmail angekündigt.",
-            "evidence": "Kursänderungen werden per Dienstmail angekündigt.",
+            "answer": 0,
+            "why": "Hinweis für alle: Kursänderungen ist für Freitag vorgesehen. Es gilt: per Dienstmail.",
+            "evidence": "Hinweis für alle: Kursänderungen ist für Freitag vorgesehen. Es gilt: per Dienstmail.",
             "translations": {
               "fr": {
-                "prompt": "changements cours",
+                "prompt": "Quel créneau vaut pour Modifications du cours ?",
                 "options": [
-                  "L’attestation exige les quatre séances.",
-                  "Les inscriptions se terminent dix jours avant le cours.",
-                  "Les changements sont annoncés par courriel professionnel."
+                  "vendredi",
+                  "samedi",
+                  "jeudi"
                 ],
-                "why": "Les changements sont annoncés par courriel professionnel."
+                "why": "Avis : Modifications du cours est prévu pour vendredi. Condition : Par courriel professionnel."
               },
               "en": {
-                "prompt": "course changes",
+                "prompt": "When is Course changes?",
                 "options": [
-                  "A certificate requires all four sessions.",
-                  "Registration closes ten days before the course.",
-                  "Course changes are announced by work email."
+                  "Friday",
+                  "Saturday",
+                  "Thursday"
                 ],
-                "why": "Course changes are announced by work email."
+                "why": "Notice: Course changes is scheduled for Friday. Condition: By work email."
               },
               "ar": {
-                "prompt": "تغييرات الدورة",
+                "prompt": "متى موعد تغييرات الدورة؟",
                 "options": [
-                  "تتطلب الشهادة الحصص الأربع.",
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام.",
-                  "تعلن التغييرات بالبريد المهني."
+                  "الجمعة",
+                  "السبت",
+                  "الخميس"
                 ],
-                "why": "تعلن التغييرات بالبريد المهني."
+                "why": "تنبيه: تغييرات الدورة في الجمعة. الشرط: بالبريد المهني."
               }
             }
           }
@@ -2364,11 +2362,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Geräte werden vor jeder Übung geprüft. Kursänderungen werden per Dienstmail angekündigt.",
+        "audio_transcript": "Hinweis für alle: Kursänderungen ist für Freitag vorgesehen. Es gilt: per Dienstmail.",
         "audio_translations": {
-          "fr": "Le matériel est vérifié avant chaque exercice. Les changements sont annoncés par courriel professionnel.",
-          "en": "Equipment is checked before each exercise. Course changes are announced by work email.",
-          "ar": "تفحص الأجهزة قبل كل تمرين. تعلن التغييرات بالبريد المهني."
+          "fr": "Avis : Modifications du cours est prévu pour vendredi. Condition : Par courriel professionnel.",
+          "en": "Notice: Course changes is scheduled for Friday. Condition: By work email.",
+          "ar": "تنبيه: تغييرات الدورة في الجمعة. الشرط: بالبريد المهني."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2383,38 +2381,38 @@
             "id": "goethe-b2-m10-41",
             "prompt": "Anmeldefrist",
             "options": [
-              "Die Geräte werden vor jeder Übung geprüft.",
+              "Die Anmeldung endet zehn Tage vor Kursbeginn.",
               "Aufzeichnungen ersetzen keine praktische Prüfung.",
-              "Die Anmeldung endet zehn Tage vor Kursbeginn."
+              "Die Anmeldung endet fünf Tage vor Kursbeginn."
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Die Anmeldung endet zehn Tage vor Kursbeginn.",
             "evidence": "Die Anmeldung endet zehn Tage vor Kursbeginn.",
             "translations": {
               "fr": {
                 "prompt": "délai inscription",
                 "options": [
-                  "Le matériel est vérifié avant chaque exercice.",
+                  "Les inscriptions se terminent dix jours avant le cours.",
                   "Les vidéos ne remplacent pas l’épreuve pratique.",
-                  "Les inscriptions se terminent dix jours avant le cours."
+                  "Les inscriptions finissent cinq jours avant."
                 ],
                 "why": "Les inscriptions se terminent dix jours avant le cours."
               },
               "en": {
                 "prompt": "registration deadline",
                 "options": [
-                  "Equipment is checked before each exercise.",
+                  "Registration closes ten days before the course.",
                   "Recordings do not replace the practical test.",
-                  "Registration closes ten days before the course."
+                  "Registration closes five days before the course."
                 ],
                 "why": "Registration closes ten days before the course."
               },
               "ar": {
                 "prompt": "مهلة التسجيل",
                 "options": [
-                  "تفحص الأجهزة قبل كل تمرين.",
+                  "ينتهي التسجيل قبل الدورة بعشرة أيام.",
                   "لا تحل التسجيلات محل الاختبار العملي.",
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام."
+                  "ينتهي التسجيل قبل الدورة بخمسة أيام."
                 ],
                 "why": "ينتهي التسجيل قبل الدورة بعشرة أيام."
               }
@@ -2424,38 +2422,38 @@
             "id": "goethe-b2-m10-42",
             "prompt": "Bescheinigung",
             "options": [
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
               "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
-              "Kursänderungen werden per Dienstmail angekündigt."
+              "Für die Bescheinigung reichen drei Einheiten.",
+              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
             "evidence": "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
             "translations": {
               "fr": {
                 "prompt": "attestation",
                 "options": [
-                  "L’attestation exige les quatre séances.",
                   "Les temps partiels ne paient pas de frais supplémentaires.",
-                  "Les changements sont annoncés par courriel professionnel."
+                  "Trois séances suffisent pour l’attestation.",
+                  "L’attestation exige les quatre séances."
                 ],
                 "why": "L’attestation exige les quatre séances."
               },
               "en": {
                 "prompt": "certificate",
                 "options": [
-                  "A certificate requires all four sessions.",
                   "Part-time staff pay no extra course fees.",
-                  "Course changes are announced by work email."
+                  "Three sessions suffice for a certificate.",
+                  "A certificate requires all four sessions."
                 ],
                 "why": "A certificate requires all four sessions."
               },
               "ar": {
                 "prompt": "شهادة",
                 "options": [
-                  "تتطلب الشهادة الحصص الأربع.",
                   "لا يدفع العاملون جزئيا رسوما إضافية.",
-                  "تعلن التغييرات بالبريد المهني."
+                  "تكفي ثلاث حصص للشهادة.",
+                  "تتطلب الشهادة الحصص الأربع."
                 ],
                 "why": "تتطلب الشهادة الحصص الأربع."
               }
@@ -2465,8 +2463,8 @@
             "id": "goethe-b2-m10-43",
             "prompt": "Praxisprüfung",
             "options": [
-              "Die Anmeldung endet zehn Tage vor Kursbeginn.",
               "Die Geräte werden vor jeder Übung geprüft.",
+              "Aufzeichnungen ersetzen die praktische Prüfung.",
               "Aufzeichnungen ersetzen keine praktische Prüfung."
             ],
             "answer": 2,
@@ -2476,8 +2474,8 @@
               "fr": {
                 "prompt": "épreuve pratique",
                 "options": [
-                  "Les inscriptions se terminent dix jours avant le cours.",
                   "Le matériel est vérifié avant chaque exercice.",
+                  "Les enregistrements remplacent l’épreuve pratique.",
                   "Les vidéos ne remplacent pas l’épreuve pratique."
                 ],
                 "why": "Les vidéos ne remplacent pas l’épreuve pratique."
@@ -2485,8 +2483,8 @@
               "en": {
                 "prompt": "practical test",
                 "options": [
-                  "Registration closes ten days before the course.",
                   "Equipment is checked before each exercise.",
+                  "Recordings replace the practical test.",
                   "Recordings do not replace the practical test."
                 ],
                 "why": "Recordings do not replace the practical test."
@@ -2494,8 +2492,8 @@
               "ar": {
                 "prompt": "اختبار عملي",
                 "options": [
-                  "ينتهي التسجيل قبل الدورة بعشرة أيام.",
                   "تفحص الأجهزة قبل كل تمرين.",
+                  "تحل التسجيلات محل الاختبار العملي.",
                   "لا تحل التسجيلات محل الاختبار العملي."
                 ],
                 "why": "لا تحل التسجيلات محل الاختبار العملي."
@@ -2506,38 +2504,38 @@
             "id": "goethe-b2-m10-44",
             "prompt": "Teilzeitkosten",
             "options": [
-              "Kursänderungen werden per Dienstmail angekündigt.",
-              "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren."
+              "Teilzeitkräfte zahlen höhere Kursgebühren.",
+              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
+              "Kursänderungen werden per Dienstmail angekündigt."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
             "evidence": "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.",
             "translations": {
               "fr": {
                 "prompt": "frais temps partiel",
                 "options": [
-                  "Les changements sont annoncés par courriel professionnel.",
-                  "L’attestation exige les quatre séances.",
-                  "Les temps partiels ne paient pas de frais supplémentaires."
+                  "Les salariés à temps partiel paient davantage.",
+                  "Les temps partiels ne paient pas de frais supplémentaires.",
+                  "Les changements sont annoncés par courriel professionnel."
                 ],
                 "why": "Les temps partiels ne paient pas de frais supplémentaires."
               },
               "en": {
                 "prompt": "part-time costs",
                 "options": [
-                  "Course changes are announced by work email.",
-                  "A certificate requires all four sessions.",
-                  "Part-time staff pay no extra course fees."
+                  "Part-time staff pay higher fees.",
+                  "Part-time staff pay no extra course fees.",
+                  "Course changes are announced by work email."
                 ],
                 "why": "Part-time staff pay no extra course fees."
               },
               "ar": {
                 "prompt": "تكاليف الدوام الجزئي",
                 "options": [
-                  "تعلن التغييرات بالبريد المهني.",
-                  "تتطلب الشهادة الحصص الأربع.",
-                  "لا يدفع العاملون جزئيا رسوما إضافية."
+                  "يدفع موظفو الدوام الجزئي رسوما أعلى.",
+                  "لا يدفع العاملون جزئيا رسوما إضافية.",
+                  "تعلن التغييرات بالبريد المهني."
                 ],
                 "why": "لا يدفع العاملون جزئيا رسوما إضافية."
               }
@@ -2547,19 +2545,19 @@
             "id": "goethe-b2-m10-45",
             "prompt": "Geräteprüfung",
             "options": [
+              "Die Geräte werden nur am ersten Tag geprüft.",
               "Die Geräte werden vor jeder Übung geprüft.",
-              "Aufzeichnungen ersetzen keine praktische Prüfung.",
               "Die Anmeldung endet zehn Tage vor Kursbeginn."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Die Geräte werden vor jeder Übung geprüft.",
             "evidence": "Die Geräte werden vor jeder Übung geprüft.",
             "translations": {
               "fr": {
                 "prompt": "contrôle matériel",
                 "options": [
+                  "Les appareils sont vérifiés le premier jour seulement.",
                   "Le matériel est vérifié avant chaque exercice.",
-                  "Les vidéos ne remplacent pas l’épreuve pratique.",
                   "Les inscriptions se terminent dix jours avant le cours."
                 ],
                 "why": "Le matériel est vérifié avant chaque exercice."
@@ -2567,8 +2565,8 @@
               "en": {
                 "prompt": "equipment checks",
                 "options": [
+                  "Equipment is checked only on day one.",
                   "Equipment is checked before each exercise.",
-                  "Recordings do not replace the practical test.",
                   "Registration closes ten days before the course."
                 ],
                 "why": "Equipment is checked before each exercise."
@@ -2576,8 +2574,8 @@
               "ar": {
                 "prompt": "فحص الأجهزة",
                 "options": [
+                  "تفحص الأجهزة في اليوم الأول فقط.",
                   "تفحص الأجهزة قبل كل تمرين.",
-                  "لا تحل التسجيلات محل الاختبار العملي.",
                   "ينتهي التسجيل قبل الدورة بعشرة أيام."
                 ],
                 "why": "تفحص الأجهزة قبل كل تمرين."
@@ -2588,38 +2586,38 @@
             "id": "goethe-b2-m10-46",
             "prompt": "Kursänderungen",
             "options": [
-              "Kursänderungen werden per Dienstmail angekündigt.",
               "Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.",
-              "Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren."
+              "Kursänderungen werden telefonisch angekündigt.",
+              "Kursänderungen werden per Dienstmail angekündigt."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Kursänderungen werden per Dienstmail angekündigt.",
             "evidence": "Kursänderungen werden per Dienstmail angekündigt.",
             "translations": {
               "fr": {
                 "prompt": "changements cours",
                 "options": [
-                  "Les changements sont annoncés par courriel professionnel.",
                   "L’attestation exige les quatre séances.",
-                  "Les temps partiels ne paient pas de frais supplémentaires."
+                  "Les changements sont annoncés par téléphone.",
+                  "Les changements sont annoncés par courriel professionnel."
                 ],
                 "why": "Les changements sont annoncés par courriel professionnel."
               },
               "en": {
                 "prompt": "course changes",
                 "options": [
-                  "Course changes are announced by work email.",
                   "A certificate requires all four sessions.",
-                  "Part-time staff pay no extra course fees."
+                  "Changes are announced by phone.",
+                  "Course changes are announced by work email."
                 ],
                 "why": "Course changes are announced by work email."
               },
               "ar": {
                 "prompt": "تغييرات الدورة",
                 "options": [
-                  "تعلن التغييرات بالبريد المهني.",
                   "تتطلب الشهادة الحصص الأربع.",
-                  "لا يدفع العاملون جزئيا رسوما إضافية."
+                  "تعلن التغييرات هاتفيا.",
+                  "تعلن التغييرات بالبريد المهني."
                 ],
                 "why": "تعلن التغييرات بالبريد المهني."
               }
@@ -2637,11 +2635,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Der Betrieb fragte zuerst alle Schichten nach ihrem Schulungsbedarf.\nDie meisten wünschten kurze Einheiten statt ganzer Tage.\nDaraufhin wurde ein Kurs in vier Einheiten geteilt.\nFür die praktische Einheit mussten die Teams jedoch vor Ort sein.\nDer Betrieb bot dafür zwei Termine an.\nDie Teilnahme wurde als Arbeitszeit angerechnet.\nNach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.\nIm Juni wird ein zusätzlicher Abendtermin erprobt.\nDie Anmeldung endet zehn Tage vor Kursbeginn.\nEine Teilnahmebescheinigung setzt alle vier Einheiten voraus.\nAufzeichnungen ersetzen keine praktische Prüfung.\nTeilzeitkräfte zahlen keine zusätzlichen Kursgebühren.\nDie Geräte werden vor jeder Übung geprüft.\nKursänderungen werden per Dienstmail angekündigt.",
+        "audio_transcript": "A: Anmeldefrist\nB: Die Anmeldung endet zehn Tage vor Kursbeginn.\nA: Bescheinigung\nB: Eine Teilnahmebescheinigung setzt alle vier Einheiten voraus.\nA: Praxisprüfung\nB: Aufzeichnungen ersetzen keine praktische Prüfung.\nA: Teilzeitkosten\nB: Teilzeitkräfte zahlen keine zusätzlichen Kursgebühren.\nA: Geräteprüfung\nB: Die Geräte werden vor jeder Übung geprüft.\nA: Kursänderungen\nB: Kursänderungen werden per Dienstmail angekündigt.",
         "audio_translations": {
-          "fr": "L’entreprise a d’abord interrogé toutes les équipes.\nLa plupart voulaient des séances courtes.\nLe cours a donc été divisé en quatre séances.\nLa séance pratique exigeait une présence sur place.\nL’entreprise a proposé deux créneaux.\nLa participation a été comptée comme temps de travail.\nAprès le premier cycle beaucoup de travailleurs de nuit manquaient encore.\nUn créneau du soir sera testé en juin.\nLes inscriptions se terminent dix jours avant le cours.\nL’attestation exige les quatre séances.\nLes vidéos ne remplacent pas l’épreuve pratique.\nLes temps partiels ne paient pas de frais supplémentaires.\nLe matériel est vérifié avant chaque exercice.\nLes changements sont annoncés par courriel professionnel.",
-          "en": "The firm first asked all shifts about training needs.\nMost wanted short sessions rather than whole days.\nThe course was therefore split into four sessions.\nThe practical session still required attendance on site.\nThe firm offered two slots for it.\nAttendance counted as working time.\nMany night workers still missed the first round.\nAn extra evening slot will be trialled in June.\nRegistration closes ten days before the course.\nA certificate requires all four sessions.\nRecordings do not replace the practical test.\nPart-time staff pay no extra course fees.\nEquipment is checked before each exercise.\nCourse changes are announced by work email.",
-          "ar": "سألت الشركة كل المناوبات أولا عن التدريب.\nأراد معظمهم حصصا قصيرة بدل أيام كاملة.\nلذلك قسم التدريب إلى أربع حصص.\nلكن الحصة العملية تطلبت الحضور.\nعرضت الشركة موعدين لذلك.\nحسب الحضور ضمن وقت العمل.\nغاب كثير من العاملين ليلا عن الدورة الأولى.\nيجرب موعد مسائي إضافي في يونيو.\nينتهي التسجيل قبل الدورة بعشرة أيام.\nتتطلب الشهادة الحصص الأربع.\nلا تحل التسجيلات محل الاختبار العملي.\nلا يدفع العاملون جزئيا رسوما إضافية.\nتفحص الأجهزة قبل كل تمرين.\nتعلن التغييرات بالبريد المهني."
+          "fr": "A: délai inscription\nB: Les inscriptions se terminent dix jours avant le cours.\nA: attestation\nB: L’attestation exige les quatre séances.\nA: épreuve pratique\nB: Les vidéos ne remplacent pas l’épreuve pratique.\nA: frais temps partiel\nB: Les temps partiels ne paient pas de frais supplémentaires.\nA: contrôle matériel\nB: Le matériel est vérifié avant chaque exercice.\nA: changements cours\nB: Les changements sont annoncés par courriel professionnel.",
+          "en": "A: registration deadline\nB: Registration closes ten days before the course.\nA: certificate\nB: A certificate requires all four sessions.\nA: practical test\nB: Recordings do not replace the practical test.\nA: part-time costs\nB: Part-time staff pay no extra course fees.\nA: equipment checks\nB: Equipment is checked before each exercise.\nA: course changes\nB: Course changes are announced by work email.",
+          "ar": "A: مهلة التسجيل\nB: ينتهي التسجيل قبل الدورة بعشرة أيام.\nA: شهادة\nB: تتطلب الشهادة الحصص الأربع.\nA: اختبار عملي\nB: لا تحل التسجيلات محل الاختبار العملي.\nA: تكاليف الدوام الجزئي\nB: لا يدفع العاملون جزئيا رسوما إضافية.\nA: فحص الأجهزة\nB: تفحص الأجهزة قبل كل تمرين.\nA: تغييرات الدورة\nB: تعلن التغييرات بالبريد المهني."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -2656,8 +2654,8 @@
             "id": "goethe-b2-m10-47",
             "prompt": "kurze Einheiten",
             "options": [
-              "Person B",
               "Person C",
+              "Person B",
               "Person A"
             ],
             "answer": 2,
@@ -2667,8 +2665,8 @@
               "fr": {
                 "prompt": "séances courtes",
                 "options": [
-                  "Personne B",
                   "Personne C",
+                  "Personne B",
                   "Personne A"
                 ],
                 "why": "Les séances courtes conviennent mieux aux équipes."
@@ -2676,8 +2674,8 @@
               "en": {
                 "prompt": "short sessions",
                 "options": [
-                  "Person B",
                   "Person C",
+                  "Person B",
                   "Person A"
                 ],
                 "why": "Short sessions fit shifts better."
@@ -2685,8 +2683,8 @@
               "ar": {
                 "prompt": "حصص قصيرة",
                 "options": [
-                  "الشخص B",
                   "الشخص C",
+                  "الشخص B",
                   "الشخص A"
                 ],
                 "why": "الحصص القصيرة أنسب للمناوبات."
@@ -2697,9 +2695,9 @@
             "id": "goethe-b2-m10-48",
             "prompt": "Betreuung",
             "options": [
-              "Person C",
+              "Person A",
               "Person B",
-              "Person A"
+              "Person C"
             ],
             "answer": 1,
             "why": "Praktische Übungen brauchen persönliche Betreuung.",
@@ -2708,27 +2706,27 @@
               "fr": {
                 "prompt": "encadrement",
                 "options": [
-                  "Personne C",
+                  "Personne A",
                   "Personne B",
-                  "Personne A"
+                  "Personne C"
                 ],
                 "why": "Les exercices pratiques nécessitent un encadrement."
               },
               "en": {
                 "prompt": "supervision",
                 "options": [
-                  "Person C",
+                  "Person A",
                   "Person B",
-                  "Person A"
+                  "Person C"
                 ],
                 "why": "Practical work needs personal supervision."
               },
               "ar": {
                 "prompt": "إشراف",
                 "options": [
-                  "الشخص C",
+                  "الشخص A",
                   "الشخص B",
-                  "الشخص A"
+                  "الشخص C"
                 ],
                 "why": "تحتاج التمارين العملية إلى إشراف."
               }
@@ -2738,19 +2736,19 @@
             "id": "goethe-b2-m10-49",
             "prompt": "bezahlte Zeit",
             "options": [
-              "Person A",
               "Person C",
+              "Person A",
               "Person B"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Die Kurszeit sollte vollständig bezahlt werden.",
             "evidence": "Die Kurszeit sollte vollständig bezahlt werden.",
             "translations": {
               "fr": {
                 "prompt": "temps payé",
                 "options": [
-                  "Personne A",
                   "Personne C",
+                  "Personne A",
                   "Personne B"
                 ],
                 "why": "Le temps de formation devrait être payé."
@@ -2758,8 +2756,8 @@
               "en": {
                 "prompt": "paid time",
                 "options": [
-                  "Person A",
                   "Person C",
+                  "Person A",
                   "Person B"
                 ],
                 "why": "All training time should be paid."
@@ -2767,8 +2765,8 @@
               "ar": {
                 "prompt": "وقت مدفوع",
                 "options": [
-                  "الشخص A",
                   "الشخص C",
+                  "الشخص A",
                   "الشخص B"
                 ],
                 "why": "ينبغي دفع وقت التدريب كاملا."
@@ -2779,8 +2777,8 @@
             "id": "goethe-b2-m10-50",
             "prompt": "Nachttermine",
             "options": [
-              "Person C",
               "Person B",
+              "Person C",
               "Person A"
             ],
             "answer": 2,
@@ -2790,8 +2788,8 @@
               "fr": {
                 "prompt": "créneaux de nuit",
                 "options": [
-                  "Personne C",
                   "Personne B",
+                  "Personne C",
                   "Personne A"
                 ],
                 "why": "Les équipes de nuit doivent pouvoir choisir les horaires."
@@ -2799,8 +2797,8 @@
               "en": {
                 "prompt": "night slots",
                 "options": [
-                  "Person C",
                   "Person B",
+                  "Person C",
                   "Person A"
                 ],
                 "why": "Night staff must also help choose times."
@@ -2808,8 +2806,8 @@
               "ar": {
                 "prompt": "مواعيد ليلية",
                 "options": [
-                  "الشخص C",
                   "الشخص B",
+                  "الشخص C",
                   "الشخص A"
                 ],
                 "why": "يجب أن يشارك العاملون ليلا في اختيار المواعيد."
@@ -2820,9 +2818,9 @@
             "id": "goethe-b2-m10-51",
             "prompt": "Rückfragen",
             "options": [
-              "Person C",
+              "Person A",
               "Person B",
-              "Person A"
+              "Person C"
             ],
             "answer": 1,
             "why": "Ein Video ist nützlich, ersetzt aber keine Rückfrage.",
@@ -2831,27 +2829,27 @@
               "fr": {
                 "prompt": "questions",
                 "options": [
-                  "Personne C",
+                  "Personne A",
                   "Personne B",
-                  "Personne A"
+                  "Personne C"
                 ],
                 "why": "Une vidéo aide sans remplacer les questions."
               },
               "en": {
                 "prompt": "questions",
                 "options": [
-                  "Person C",
+                  "Person A",
                   "Person B",
-                  "Person A"
+                  "Person C"
                 ],
                 "why": "Video helps but cannot replace questions."
               },
               "ar": {
                 "prompt": "أسئلة",
                 "options": [
-                  "الشخص C",
+                  "الشخص A",
                   "الشخص B",
-                  "الشخص A"
+                  "الشخص C"
                 ],
                 "why": "الفيديو مفيد لكنه لا يعوض الأسئلة."
               }
@@ -2861,38 +2859,38 @@
             "id": "goethe-b2-m10-52",
             "prompt": "konkrete Fähigkeiten",
             "options": [
+              "Person C",
               "Person B",
-              "Person A",
-              "Person C"
+              "Person A"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Die Bescheinigung sollte konkrete Fähigkeiten nennen.",
             "evidence": "Die Bescheinigung sollte konkrete Fähigkeiten nennen.",
             "translations": {
               "fr": {
                 "prompt": "compétences précises",
                 "options": [
+                  "Personne C",
                   "Personne B",
-                  "Personne A",
-                  "Personne C"
+                  "Personne A"
                 ],
                 "why": "L’attestation devrait préciser les compétences."
               },
               "en": {
                 "prompt": "specific skills",
                 "options": [
+                  "Person C",
                   "Person B",
-                  "Person A",
-                  "Person C"
+                  "Person A"
                 ],
                 "why": "Certificates should name specific skills."
               },
               "ar": {
                 "prompt": "مهارات محددة",
                 "options": [
+                  "الشخص C",
                   "الشخص B",
-                  "الشخص A",
-                  "الشخص C"
+                  "الشخص A"
                 ],
                 "why": "ينبغي أن تحدد الشهادة المهارات."
               }
@@ -2927,40 +2925,40 @@
         "questions": [
           {
             "id": "goethe-b2-m10-53",
-            "prompt": "Was wird in Abschnitt 1 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 1 im Mittelpunkt?",
             "options": [
-              "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
-              "Der Betrieb fragte zuerst alle Schichten nach ihrem Schulungsbedarf.",
-              "Der Betrieb bot dafür zwei Termine an."
+              "vier Kursteile",
+              "Bedarf der Schichten",
+              "zwei Termine"
             ],
             "answer": 1,
             "why": "Der Betrieb fragte zuerst alle Schichten nach ihrem Schulungsbedarf.",
             "evidence": "Der Betrieb fragte zuerst alle Schichten nach ihrem Schulungsbedarf.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 1 ?",
+                "prompt": "Quel aspect est central dans la section 1 ?",
                 "options": [
-                  "Le cours a donc été divisé en quatre séances.",
-                  "L’entreprise a d’abord interrogé toutes les équipes.",
-                  "L’entreprise a proposé deux créneaux."
+                  "quatre parties",
+                  "besoins des équipes",
+                  "deux créneaux"
                 ],
                 "why": "L’entreprise a d’abord interrogé toutes les équipes."
               },
               "en": {
-                "prompt": "What does section 1 explain?",
+                "prompt": "Which aspect is central in section 1?",
                 "options": [
-                  "The course was therefore split into four sessions.",
-                  "The firm first asked all shifts about training needs.",
-                  "The firm offered two slots for it."
+                  "four units",
+                  "shift needs",
+                  "two dates"
                 ],
                 "why": "The firm first asked all shifts about training needs."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 1؟",
+                "prompt": "ما الجانب الأساسي في القسم 1؟",
                 "options": [
-                  "لذلك قسم التدريب إلى أربع حصص.",
-                  "سألت الشركة كل المناوبات أولا عن التدريب.",
-                  "عرضت الشركة موعدين لذلك."
+                  "أربع وحدات",
+                  "احتياجات المناوبات",
+                  "موعدان"
                 ],
                 "why": "سألت الشركة كل المناوبات أولا عن التدريب."
               }
@@ -2968,40 +2966,40 @@
           },
           {
             "id": "goethe-b2-m10-54",
-            "prompt": "Was wird in Abschnitt 2 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 2 im Mittelpunkt?",
             "options": [
-              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
-              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
-              "Die meisten wünschten kurze Einheiten statt ganzer Tage."
+              "Präsenz für Praxis",
+              "Anrechnung als Arbeitszeit",
+              "kurze Einheiten"
             ],
             "answer": 2,
             "why": "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
             "evidence": "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 2 ?",
+                "prompt": "Quel aspect est central dans la section 2 ?",
                 "options": [
-                  "La participation a été comptée comme temps de travail.",
-                  "La séance pratique exigeait une présence sur place.",
-                  "La plupart voulaient des séances courtes."
+                  "présence pratique",
+                  "temps de travail reconnu",
+                  "séances courtes"
                 ],
                 "why": "La plupart voulaient des séances courtes."
               },
               "en": {
-                "prompt": "What does section 2 explain?",
+                "prompt": "Which aspect is central in section 2?",
                 "options": [
-                  "Attendance counted as working time.",
-                  "The practical session still required attendance on site.",
-                  "Most wanted short sessions rather than whole days."
+                  "in-person practice",
+                  "paid work time",
+                  "short sessions"
                 ],
                 "why": "Most wanted short sessions rather than whole days."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 2؟",
+                "prompt": "ما الجانب الأساسي في القسم 2؟",
                 "options": [
-                  "حسب الحضور ضمن وقت العمل.",
-                  "لكن الحصة العملية تطلبت الحضور.",
-                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة."
+                  "تدريب حضوري",
+                  "احتساب وقت العمل",
+                  "جلسات قصيرة"
                 ],
                 "why": "أراد معظمهم حصصا قصيرة بدل أيام كاملة."
               }
@@ -3009,40 +3007,40 @@
           },
           {
             "id": "goethe-b2-m10-55",
-            "prompt": "Was wird in Abschnitt 3 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 3 im Mittelpunkt?",
             "options": [
-              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
-              "Der Betrieb bot dafür zwei Termine an.",
-              "Daraufhin wurde ein Kurs in vier Einheiten geteilt."
+              "fehlende Nachtkräfte",
+              "vier Kursteile",
+              "zwei Termine"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
             "evidence": "Daraufhin wurde ein Kurs in vier Einheiten geteilt.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 3 ?",
+                "prompt": "Quel aspect est central dans la section 3 ?",
                 "options": [
-                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.",
-                  "L’entreprise a proposé deux créneaux.",
-                  "Le cours a donc été divisé en quatre séances."
+                  "absence des équipes de nuit",
+                  "quatre parties",
+                  "deux créneaux"
                 ],
                 "why": "Le cours a donc été divisé en quatre séances."
               },
               "en": {
-                "prompt": "What does section 3 explain?",
+                "prompt": "Which aspect is central in section 3?",
                 "options": [
-                  "Many night workers still missed the first round.",
-                  "The firm offered two slots for it.",
-                  "The course was therefore split into four sessions."
+                  "missing night staff",
+                  "four units",
+                  "two dates"
                 ],
                 "why": "The course was therefore split into four sessions."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 3؟",
+                "prompt": "ما الجانب الأساسي في القسم 3؟",
                 "options": [
-                  "غاب كثير من العاملين ليلا عن الدورة الأولى.",
-                  "عرضت الشركة موعدين لذلك.",
-                  "لذلك قسم التدريب إلى أربع حصص."
+                  "غياب موظفي الليل",
+                  "أربع وحدات",
+                  "موعدان"
                 ],
                 "why": "لذلك قسم التدريب إلى أربع حصص."
               }
@@ -3050,40 +3048,40 @@
           },
           {
             "id": "goethe-b2-m10-56",
-            "prompt": "Was wird in Abschnitt 4 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 4 im Mittelpunkt?",
             "options": [
-              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
-              "Die Teilnahme wurde als Arbeitszeit angerechnet.",
-              "Im Juni wird ein zusätzlicher Abendtermin erprobt."
+              "zusätzlicher Abendtermin",
+              "Anrechnung als Arbeitszeit",
+              "Präsenz für Praxis"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
             "evidence": "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 4 ?",
+                "prompt": "Quel aspect est central dans la section 4 ?",
                 "options": [
-                  "La séance pratique exigeait une présence sur place.",
-                  "La participation a été comptée comme temps de travail.",
-                  "Un créneau du soir sera testé en juin."
+                  "nouveau créneau du soir",
+                  "temps de travail reconnu",
+                  "présence pratique"
                 ],
                 "why": "La séance pratique exigeait une présence sur place."
               },
               "en": {
-                "prompt": "What does section 4 explain?",
+                "prompt": "Which aspect is central in section 4?",
                 "options": [
-                  "The practical session still required attendance on site.",
-                  "Attendance counted as working time.",
-                  "An extra evening slot will be trialled in June."
+                  "extra evening session",
+                  "paid work time",
+                  "in-person practice"
                 ],
                 "why": "The practical session still required attendance on site."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 4؟",
+                "prompt": "ما الجانب الأساسي في القسم 4؟",
                 "options": [
-                  "لكن الحصة العملية تطلبت الحضور.",
-                  "حسب الحضور ضمن وقت العمل.",
-                  "يجرب موعد مسائي إضافي في يونيو."
+                  "موعد مسائي إضافي",
+                  "احتساب وقت العمل",
+                  "تدريب حضوري"
                 ],
                 "why": "لكن الحصة العملية تطلبت الحضور."
               }
@@ -3091,40 +3089,40 @@
           },
           {
             "id": "goethe-b2-m10-57",
-            "prompt": "Was wird in Abschnitt 5 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 5 im Mittelpunkt?",
             "options": [
-              "Der Betrieb fragte zuerst alle Schichten nach ihrem Schulungsbedarf.",
-              "Der Betrieb bot dafür zwei Termine an.",
-              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte."
+              "zwei Termine",
+              "Bedarf der Schichten",
+              "fehlende Nachtkräfte"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Der Betrieb bot dafür zwei Termine an.",
             "evidence": "Der Betrieb bot dafür zwei Termine an.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 5 ?",
+                "prompt": "Quel aspect est central dans la section 5 ?",
                 "options": [
-                  "L’entreprise a d’abord interrogé toutes les équipes.",
-                  "L’entreprise a proposé deux créneaux.",
-                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore."
+                  "deux créneaux",
+                  "besoins des équipes",
+                  "absence des équipes de nuit"
                 ],
                 "why": "L’entreprise a proposé deux créneaux."
               },
               "en": {
-                "prompt": "What does section 5 explain?",
+                "prompt": "Which aspect is central in section 5?",
                 "options": [
-                  "The firm first asked all shifts about training needs.",
-                  "The firm offered two slots for it.",
-                  "Many night workers still missed the first round."
+                  "two dates",
+                  "shift needs",
+                  "missing night staff"
                 ],
                 "why": "The firm offered two slots for it."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 5؟",
+                "prompt": "ما الجانب الأساسي في القسم 5؟",
                 "options": [
-                  "سألت الشركة كل المناوبات أولا عن التدريب.",
-                  "عرضت الشركة موعدين لذلك.",
-                  "غاب كثير من العاملين ليلا عن الدورة الأولى."
+                  "موعدان",
+                  "احتياجات المناوبات",
+                  "غياب موظفي الليل"
                 ],
                 "why": "عرضت الشركة موعدين لذلك."
               }
@@ -3132,40 +3130,40 @@
           },
           {
             "id": "goethe-b2-m10-58",
-            "prompt": "Was wird in Abschnitt 6 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 6 im Mittelpunkt?",
             "options": [
-              "Im Juni wird ein zusätzlicher Abendtermin erprobt.",
-              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
-              "Die Teilnahme wurde als Arbeitszeit angerechnet."
+              "zusätzlicher Abendtermin",
+              "Anrechnung als Arbeitszeit",
+              "kurze Einheiten"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Die Teilnahme wurde als Arbeitszeit angerechnet.",
             "evidence": "Die Teilnahme wurde als Arbeitszeit angerechnet.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 6 ?",
+                "prompt": "Quel aspect est central dans la section 6 ?",
                 "options": [
-                  "Un créneau du soir sera testé en juin.",
-                  "La plupart voulaient des séances courtes.",
-                  "La participation a été comptée comme temps de travail."
+                  "nouveau créneau du soir",
+                  "temps de travail reconnu",
+                  "séances courtes"
                 ],
                 "why": "La participation a été comptée comme temps de travail."
               },
               "en": {
-                "prompt": "What does section 6 explain?",
+                "prompt": "Which aspect is central in section 6?",
                 "options": [
-                  "An extra evening slot will be trialled in June.",
-                  "Most wanted short sessions rather than whole days.",
-                  "Attendance counted as working time."
+                  "extra evening session",
+                  "paid work time",
+                  "short sessions"
                 ],
                 "why": "Attendance counted as working time."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 6؟",
+                "prompt": "ما الجانب الأساسي في القسم 6؟",
                 "options": [
-                  "يجرب موعد مسائي إضافي في يونيو.",
-                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
-                  "حسب الحضور ضمن وقت العمل."
+                  "موعد مسائي إضافي",
+                  "احتساب وقت العمل",
+                  "جلسات قصيرة"
                 ],
                 "why": "حسب الحضور ضمن وقت العمل."
               }
@@ -3173,40 +3171,40 @@
           },
           {
             "id": "goethe-b2-m10-59",
-            "prompt": "Was wird in Abschnitt 7 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 7 im Mittelpunkt?",
             "options": [
-              "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
-              "Der Betrieb fragte zuerst alle Schichten nach ihrem Schulungsbedarf.",
-              "Daraufhin wurde ein Kurs in vier Einheiten geteilt."
+              "vier Kursteile",
+              "Bedarf der Schichten",
+              "fehlende Nachtkräfte"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
             "evidence": "Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 7 ?",
+                "prompt": "Quel aspect est central dans la section 7 ?",
                 "options": [
-                  "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.",
-                  "L’entreprise a d’abord interrogé toutes les équipes.",
-                  "Le cours a donc été divisé en quatre séances."
+                  "quatre parties",
+                  "besoins des équipes",
+                  "absence des équipes de nuit"
                 ],
                 "why": "Après le premier cycle beaucoup de travailleurs de nuit manquaient encore."
               },
               "en": {
-                "prompt": "What does section 7 explain?",
+                "prompt": "Which aspect is central in section 7?",
                 "options": [
-                  "Many night workers still missed the first round.",
-                  "The firm first asked all shifts about training needs.",
-                  "The course was therefore split into four sessions."
+                  "four units",
+                  "shift needs",
+                  "missing night staff"
                 ],
                 "why": "Many night workers still missed the first round."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 7؟",
+                "prompt": "ما الجانب الأساسي في القسم 7؟",
                 "options": [
-                  "غاب كثير من العاملين ليلا عن الدورة الأولى.",
-                  "سألت الشركة كل المناوبات أولا عن التدريب.",
-                  "لذلك قسم التدريب إلى أربع حصص."
+                  "أربع وحدات",
+                  "احتياجات المناوبات",
+                  "غياب موظفي الليل"
                 ],
                 "why": "غاب كثير من العاملين ليلا عن الدورة الأولى."
               }
@@ -3214,40 +3212,40 @@
           },
           {
             "id": "goethe-b2-m10-60",
-            "prompt": "Was wird in Abschnitt 8 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 8 im Mittelpunkt?",
             "options": [
-              "Für die praktische Einheit mussten die Teams jedoch vor Ort sein.",
-              "Die meisten wünschten kurze Einheiten statt ganzer Tage.",
-              "Im Juni wird ein zusätzlicher Abendtermin erprobt."
+              "kurze Einheiten",
+              "Präsenz für Praxis",
+              "zusätzlicher Abendtermin"
             ],
             "answer": 2,
             "why": "Im Juni wird ein zusätzlicher Abendtermin erprobt.",
             "evidence": "Im Juni wird ein zusätzlicher Abendtermin erprobt.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 8 ?",
+                "prompt": "Quel aspect est central dans la section 8 ?",
                 "options": [
-                  "La séance pratique exigeait une présence sur place.",
-                  "La plupart voulaient des séances courtes.",
-                  "Un créneau du soir sera testé en juin."
+                  "séances courtes",
+                  "présence pratique",
+                  "nouveau créneau du soir"
                 ],
                 "why": "Un créneau du soir sera testé en juin."
               },
               "en": {
-                "prompt": "What does section 8 explain?",
+                "prompt": "Which aspect is central in section 8?",
                 "options": [
-                  "The practical session still required attendance on site.",
-                  "Most wanted short sessions rather than whole days.",
-                  "An extra evening slot will be trialled in June."
+                  "short sessions",
+                  "in-person practice",
+                  "extra evening session"
                 ],
                 "why": "An extra evening slot will be trialled in June."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 8؟",
+                "prompt": "ما الجانب الأساسي في القسم 8؟",
                 "options": [
-                  "لكن الحصة العملية تطلبت الحضور.",
-                  "أراد معظمهم حصصا قصيرة بدل أيام كاملة.",
-                  "يجرب موعد مسائي إضافي في يونيو."
+                  "جلسات قصيرة",
+                  "تدريب حضوري",
+                  "موعد مسائي إضافي"
                 ],
                 "why": "يجرب موعد مسائي إضافي في يونيو."
               }
@@ -3265,11 +3263,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Abschnitt 1: Der Betrieb fragte zuerst alle Schichten nach ihrem Schulungsbedarf.\nAbschnitt 2: Die meisten wünschten kurze Einheiten statt ganzer Tage.\nAbschnitt 3: Daraufhin wurde ein Kurs in vier Einheiten geteilt.\nAbschnitt 4: Für die praktische Einheit mussten die Teams jedoch vor Ort sein.\nAbschnitt 5: Der Betrieb bot dafür zwei Termine an.\nAbschnitt 6: Die Teilnahme wurde als Arbeitszeit angerechnet.\nAbschnitt 7: Nach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.\nAbschnitt 8: Im Juni wird ein zusätzlicher Abendtermin erprobt.",
+        "audio_transcript": "Der Betrieb fragte zuerst alle Schichten nach ihrem Schulungsbedarf.\nDie meisten wünschten kurze Einheiten statt ganzer Tage.\nDaraufhin wurde ein Kurs in vier Einheiten geteilt.\nFür die praktische Einheit mussten die Teams jedoch vor Ort sein.\nDer Betrieb bot dafür zwei Termine an.\nDie Teilnahme wurde als Arbeitszeit angerechnet.\nNach dem ersten Durchlauf fehlten dennoch viele Nachtkräfte.\nIm Juni wird ein zusätzlicher Abendtermin erprobt.",
         "audio_translations": {
-          "fr": "Section 1: L’entreprise a d’abord interrogé toutes les équipes.\nSection 2: La plupart voulaient des séances courtes.\nSection 3: Le cours a donc été divisé en quatre séances.\nSection 4: La séance pratique exigeait une présence sur place.\nSection 5: L’entreprise a proposé deux créneaux.\nSection 6: La participation a été comptée comme temps de travail.\nSection 7: Après le premier cycle beaucoup de travailleurs de nuit manquaient encore.\nSection 8: Un créneau du soir sera testé en juin.",
-          "en": "Section 1: The firm first asked all shifts about training needs.\nSection 2: Most wanted short sessions rather than whole days.\nSection 3: The course was therefore split into four sessions.\nSection 4: The practical session still required attendance on site.\nSection 5: The firm offered two slots for it.\nSection 6: Attendance counted as working time.\nSection 7: Many night workers still missed the first round.\nSection 8: An extra evening slot will be trialled in June.",
-          "ar": "القسم 1: سألت الشركة كل المناوبات أولا عن التدريب.\nالقسم 2: أراد معظمهم حصصا قصيرة بدل أيام كاملة.\nالقسم 3: لذلك قسم التدريب إلى أربع حصص.\nالقسم 4: لكن الحصة العملية تطلبت الحضور.\nالقسم 5: عرضت الشركة موعدين لذلك.\nالقسم 6: حسب الحضور ضمن وقت العمل.\nالقسم 7: غاب كثير من العاملين ليلا عن الدورة الأولى.\nالقسم 8: يجرب موعد مسائي إضافي في يونيو."
+          "fr": "L’entreprise a d’abord interrogé toutes les équipes.\nLa plupart voulaient des séances courtes.\nLe cours a donc été divisé en quatre séances.\nLa séance pratique exigeait une présence sur place.\nL’entreprise a proposé deux créneaux.\nLa participation a été comptée comme temps de travail.\nAprès le premier cycle beaucoup de travailleurs de nuit manquaient encore.\nUn créneau du soir sera testé en juin.",
+          "en": "The firm first asked all shifts about training needs.\nMost wanted short sessions rather than whole days.\nThe course was therefore split into four sessions.\nThe practical session still required attendance on site.\nThe firm offered two slots for it.\nAttendance counted as working time.\nMany night workers still missed the first round.\nAn extra evening slot will be trialled in June.",
+          "ar": "سألت الشركة كل المناوبات أولا عن التدريب.\nأراد معظمهم حصصا قصيرة بدل أيام كاملة.\nلذلك قسم التدريب إلى أربع حصص.\nلكن الحصة العملية تطلبت الحضور.\nعرضت الشركة موعدين لذلك.\nحسب الحضور ضمن وقت العمل.\nغاب كثير من العاملين ليلا عن الدورة الأولى.\nيجرب موعد مسائي إضافي في يونيو."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -3279,8 +3277,8 @@
     ]
   },
   "schreiben": {
-    "title": "Schreiben",
-    "skill": "Schreiben",
+    "title": "schreiben",
+    "skill": "schreiben",
     "minutes": 75,
     "parts": [
       {
@@ -3372,8 +3370,8 @@
     ]
   },
   "sprechen": {
-    "title": "Sprechen",
-    "skill": "Sprechen",
+    "title": "sprechen",
+    "skill": "sprechen",
     "minutes": 15,
     "parts": [
       {
@@ -3382,7 +3380,7 @@
         "questions": [
           {
             "id": "goethe-b2-m10-speak-0",
-            "prompt": "Wie kann man Lernen und Schichtarbeit verbinden?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.",
+            "prompt": "Wie kann man Lernen und Schichtarbeit verbinden?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.\n\nOder Thema B\nWählen Sie eines der beiden Themen für Ihre Präsentation.\nSind kurze Fortbildungen am Arbeitsplatz effektiv?\n• Begründen Sie Ihre Meinung.\n• Beschreiben Sie ein Beispiel.\n• Nennen Sie Grenzen.\n• Schlagen Sie eine Ergänzung vor.",
             "options": [],
             "response_type": "audio",
             "rubric": [
@@ -3393,15 +3391,15 @@
             ],
             "translations": {
               "fr": {
-                "prompt": "Comment associer études et travail posté ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.",
+                "prompt": "Comment associer études et travail posté ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.\n\nOu sujet B\nChoisissez un des deux sujets.\nLes formations courtes sont-elles efficaces ?\n• Justifiez votre avis.\n• Décrivez un exemple.\n• Indiquez les limites.\n• Proposez un complément.",
                 "options": []
               },
               "en": {
-                "prompt": "How can learning fit shift work?\nDescribe several options, explain advantages and disadvantages and evaluate them.",
+                "prompt": "How can learning fit shift work?\nDescribe several options, explain advantages and disadvantages and evaluate them.\n\nOr topic B\nChoose one of the two presentation topics.\nAre short workplace courses effective?\n• Justify your opinion.\n• Describe an example.\n• Name limitations.\n• Suggest a supplement.",
                 "options": []
               },
               "ar": {
-                "prompt": "كيف يجمع التعلم والمناوبات؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.",
+                "prompt": "كيف يجمع التعلم والمناوبات؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.\n\nأو الموضوع ب\nاختر أحد الموضوعين للعرض.\nهل التدريب القصير فعال؟\n• علل رأيك.\n• صف مثالا.\n• اذكر الحدود.\n• اقترح إضافة.",
                 "options": []
               }
             }

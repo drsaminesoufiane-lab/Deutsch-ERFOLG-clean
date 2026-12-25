@@ -1,0 +1,2680 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Reportage",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-1",
+            "prompt": "Routenstart",
+            "options": [
+              "Kühlware bleibt in versiegelten Boxen.",
+              "Die letzte Apotheke schließt um Mitternacht.",
+              "Die Route startet um zweiundzwanzig Uhr."
+            ],
+            "answer": 2,
+            "why": "Beleg: Die Route startet um zweiundzwanzig Uhr.",
+            "evidence": "Die Route startet um zweiundzwanzig Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "départ tournée",
+                "options": [
+                  "Les produits froids restent en boîtes scellées.",
+                  "La dernière pharmacie ferme à minuit.",
+                  "La tournée commence à vingt-deux heures."
+                ],
+                "why": "Passage justificatif : La tournée commence à vingt-deux heures."
+              },
+              "en": {
+                "prompt": "route start",
+                "options": [
+                  "Chilled goods stay in sealed boxes.",
+                  "The last pharmacy closes at midnight.",
+                  "The route starts at ten pm."
+                ],
+                "why": "Evidence: The route starts at ten pm."
+              },
+              "ar": {
+                "prompt": "بدء المسار",
+                "options": [
+                  "تبقى البضائع المبردة في صناديق مختومة.",
+                  "تغلق الصيدلية الأخيرة منتصف الليل.",
+                  "يبدأ المسار العاشرة ليلا."
+                ],
+                "why": "الدليل: يبدأ المسار العاشرة ليلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-2",
+            "prompt": "Fahrerzahl",
+            "options": [
+              "Die Temperatur wird bei Übergabe notiert.",
+              "Zwei Fahrer teilen sich die Strecke.",
+              "Bei Schnee wird ein Ersatzfahrzeug eingesetzt."
+            ],
+            "answer": 1,
+            "why": "Beleg: Zwei Fahrer teilen sich die Strecke.",
+            "evidence": "Zwei Fahrer teilen sich die Strecke.",
+            "translations": {
+              "fr": {
+                "prompt": "nombre de chauffeurs",
+                "options": [
+                  "La température est notée à la remise.",
+                  "Deux chauffeurs se partagent le trajet.",
+                  "En cas de neige un véhicule de secours est utilisé."
+                ],
+                "why": "Passage justificatif : Deux chauffeurs se partagent le trajet."
+              },
+              "en": {
+                "prompt": "driver count",
+                "options": [
+                  "Temperature is noted at handover.",
+                  "Two drivers share the route.",
+                  "A backup vehicle is used in snow."
+                ],
+                "why": "Evidence: Two drivers share the route."
+              },
+              "ar": {
+                "prompt": "عدد السائقين",
+                "options": [
+                  "تسجل الحرارة عند التسليم.",
+                  "يتقاسم سائقان المسار.",
+                  "تستخدم سيارة بديلة عند الثلج."
+                ],
+                "why": "الدليل: يتقاسم سائقان المسار."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-3",
+            "prompt": "Kühlboxen",
+            "options": [
+              "Kühlware bleibt in versiegelten Boxen.",
+              "Die Route startet um zweiundzwanzig Uhr.",
+              "Die letzte Apotheke schließt um Mitternacht."
+            ],
+            "answer": 0,
+            "why": "Beleg: Kühlware bleibt in versiegelten Boxen.",
+            "evidence": "Kühlware bleibt in versiegelten Boxen.",
+            "translations": {
+              "fr": {
+                "prompt": "boîtes froides",
+                "options": [
+                  "Les produits froids restent en boîtes scellées.",
+                  "La tournée commence à vingt-deux heures.",
+                  "La dernière pharmacie ferme à minuit."
+                ],
+                "why": "Passage justificatif : Les produits froids restent en boîtes scellées."
+              },
+              "en": {
+                "prompt": "cold boxes",
+                "options": [
+                  "Chilled goods stay in sealed boxes.",
+                  "The route starts at ten pm.",
+                  "The last pharmacy closes at midnight."
+                ],
+                "why": "Evidence: Chilled goods stay in sealed boxes."
+              },
+              "ar": {
+                "prompt": "صناديق التبريد",
+                "options": [
+                  "تبقى البضائع المبردة في صناديق مختومة.",
+                  "يبدأ المسار العاشرة ليلا.",
+                  "تغلق الصيدلية الأخيرة منتصف الليل."
+                ],
+                "why": "الدليل: تبقى البضائع المبردة في صناديق مختومة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-4",
+            "prompt": "Temperaturprotokoll",
+            "options": [
+              "Die Temperatur wird bei Übergabe notiert.",
+              "Zwei Fahrer teilen sich die Strecke.",
+              "Bei Schnee wird ein Ersatzfahrzeug eingesetzt."
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Temperatur wird bei Übergabe notiert.",
+            "evidence": "Die Temperatur wird bei Übergabe notiert.",
+            "translations": {
+              "fr": {
+                "prompt": "relevé température",
+                "options": [
+                  "La température est notée à la remise.",
+                  "Deux chauffeurs se partagent le trajet.",
+                  "En cas de neige un véhicule de secours est utilisé."
+                ],
+                "why": "Passage justificatif : La température est notée à la remise."
+              },
+              "en": {
+                "prompt": "temperature log",
+                "options": [
+                  "Temperature is noted at handover.",
+                  "Two drivers share the route.",
+                  "A backup vehicle is used in snow."
+                ],
+                "why": "Evidence: Temperature is noted at handover."
+              },
+              "ar": {
+                "prompt": "سجل الحرارة",
+                "options": [
+                  "تسجل الحرارة عند التسليم.",
+                  "يتقاسم سائقان المسار.",
+                  "تستخدم سيارة بديلة عند الثلج."
+                ],
+                "why": "الدليل: تسجل الحرارة عند التسليم."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-5",
+            "prompt": "Ladenschluss",
+            "options": [
+              "Die letzte Apotheke schließt um Mitternacht.",
+              "Die Route startet um zweiundzwanzig Uhr.",
+              "Kühlware bleibt in versiegelten Boxen."
+            ],
+            "answer": 0,
+            "why": "Beleg: Die letzte Apotheke schließt um Mitternacht.",
+            "evidence": "Die letzte Apotheke schließt um Mitternacht.",
+            "translations": {
+              "fr": {
+                "prompt": "fermeture",
+                "options": [
+                  "La dernière pharmacie ferme à minuit.",
+                  "La tournée commence à vingt-deux heures.",
+                  "Les produits froids restent en boîtes scellées."
+                ],
+                "why": "Passage justificatif : La dernière pharmacie ferme à minuit."
+              },
+              "en": {
+                "prompt": "closing time",
+                "options": [
+                  "The last pharmacy closes at midnight.",
+                  "The route starts at ten pm.",
+                  "Chilled goods stay in sealed boxes."
+                ],
+                "why": "Evidence: The last pharmacy closes at midnight."
+              },
+              "ar": {
+                "prompt": "الإغلاق",
+                "options": [
+                  "تغلق الصيدلية الأخيرة منتصف الليل.",
+                  "يبدأ المسار العاشرة ليلا.",
+                  "تبقى البضائع المبردة في صناديق مختومة."
+                ],
+                "why": "الدليل: تغلق الصيدلية الأخيرة منتصف الليل."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le reportage et choisissez A, B ou C.",
+            "titles": [
+              "Livraisons nocturnes aux pharmacies"
+            ],
+            "texts": [
+              "Un logisticien a réorganisé les livraisons nocturnes aux pharmacies. Le froid continu compte autant que la ponctualité. La tournée commence à vingt-deux heures. Deux chauffeurs se partagent le trajet. Les produits froids restent en boîtes scellées. La température est notée à la remise. La dernière pharmacie ferme à minuit. En cas de neige un véhicule de secours est utilisé."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Night pharmacy deliveries"
+            ],
+            "texts": [
+              "A logistics firm reorganised night deliveries to pharmacies. Continuous cooling matters as much as punctuality. The route starts at ten pm. Two drivers share the route. Chilled goods stay in sealed boxes. Temperature is noted at handover. The last pharmacy closes at midnight. A backup vehicle is used in snow."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "التوصيل الليلي للصيدليات"
+            ],
+            "texts": [
+              "أعادت شركة تنظيم التوصيل الليلي للصيدليات. التبريد المستمر مهم مثل الالتزام بالوقت. يبدأ المسار العاشرة ليلا. يتقاسم سائقان المسار. تبقى البضائع المبردة في صناديق مختومة. تسجل الحرارة عند التسليم. تغلق الصيدلية الأخيرة منتصف الليل. تستخدم سيارة بديلة عند الثلج."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Nachtzustellung für Apotheken",
+            "body": "Ein Logistikbetrieb hat die nächtliche Versorgung mehrerer Apotheken neu organisiert. Neben pünktlicher Lieferung steht die lückenlose Kühlung im Mittelpunkt. Die Route startet um zweiundzwanzig Uhr. Zwei Fahrer teilen sich die Strecke. Kühlware bleibt in versiegelten Boxen. Die Temperatur wird bei Übergabe notiert. Die letzte Apotheke schließt um Mitternacht. Bei Schnee wird ein Ersatzfahrzeug eingesetzt."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 2 · Überschriften",
+        "instruction": "Ordnen Sie den fünf Texten die passenden Überschriften zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-6",
+            "prompt": "Text 1",
+            "options": [
+              "Ladenschluss",
+              "Boxen dürfen nicht unbeaufsichtigt bleiben.",
+              "Die Route wird bei Ausfällen neu geplant.",
+              "Kühlboxen",
+              "Fahrzeiten werden wöchentlich geprüft.",
+              "Temperaturprotokoll",
+              "Ersatzfahrzeug",
+              "Fahrerzahl",
+              "Empfang wird mit Unterschrift bestätigt.",
+              "Routenstart"
+            ],
+            "answer": 9,
+            "why": "Beleg: Die Route startet um zweiundzwanzig Uhr.",
+            "evidence": "Die Route startet um zweiundzwanzig Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "fermeture",
+                  "Les boîtes ne doivent pas rester sans surveillance.",
+                  "La tournée est revue en cas de panne.",
+                  "boîtes froides",
+                  "Les trajets sont vérifiés chaque semaine.",
+                  "relevé température",
+                  "véhicule de secours",
+                  "nombre de chauffeurs",
+                  "La réception est signée.",
+                  "départ tournée"
+                ],
+                "why": "Passage justificatif : La tournée commence à vingt-deux heures."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "closing time",
+                  "Boxes must not be left unattended.",
+                  "The route is replanned after failures.",
+                  "cold boxes",
+                  "Travel times are reviewed weekly.",
+                  "temperature log",
+                  "backup vehicle",
+                  "driver count",
+                  "Receipt is signed.",
+                  "route start"
+                ],
+                "why": "Evidence: The route starts at ten pm."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "الإغلاق",
+                  "لا تترك الصناديق دون مراقبة.",
+                  "يعاد تخطيط المسار عند الأعطال.",
+                  "صناديق التبريد",
+                  "تراجع أوقات السير أسبوعيا.",
+                  "سجل الحرارة",
+                  "سيارة بديلة",
+                  "عدد السائقين",
+                  "يؤكد الاستلام بالتوقيع.",
+                  "بدء المسار"
+                ],
+                "why": "الدليل: يبدأ المسار العاشرة ليلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-7",
+            "prompt": "Text 2",
+            "options": [
+              "Fahrzeiten werden wöchentlich geprüft.",
+              "Die Route wird bei Ausfällen neu geplant.",
+              "Empfang wird mit Unterschrift bestätigt.",
+              "Ladenschluss",
+              "Routenstart",
+              "Boxen dürfen nicht unbeaufsichtigt bleiben.",
+              "Temperaturprotokoll",
+              "Fahrerzahl",
+              "Ersatzfahrzeug",
+              "Kühlboxen"
+            ],
+            "answer": 7,
+            "why": "Beleg: Zwei Fahrer teilen sich die Strecke.",
+            "evidence": "Zwei Fahrer teilen sich die Strecke.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "Les trajets sont vérifiés chaque semaine.",
+                  "La tournée est revue en cas de panne.",
+                  "La réception est signée.",
+                  "fermeture",
+                  "départ tournée",
+                  "Les boîtes ne doivent pas rester sans surveillance.",
+                  "relevé température",
+                  "nombre de chauffeurs",
+                  "véhicule de secours",
+                  "boîtes froides"
+                ],
+                "why": "Passage justificatif : Deux chauffeurs se partagent le trajet."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "Travel times are reviewed weekly.",
+                  "The route is replanned after failures.",
+                  "Receipt is signed.",
+                  "closing time",
+                  "route start",
+                  "Boxes must not be left unattended.",
+                  "temperature log",
+                  "driver count",
+                  "backup vehicle",
+                  "cold boxes"
+                ],
+                "why": "Evidence: Two drivers share the route."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "تراجع أوقات السير أسبوعيا.",
+                  "يعاد تخطيط المسار عند الأعطال.",
+                  "يؤكد الاستلام بالتوقيع.",
+                  "الإغلاق",
+                  "بدء المسار",
+                  "لا تترك الصناديق دون مراقبة.",
+                  "سجل الحرارة",
+                  "عدد السائقين",
+                  "سيارة بديلة",
+                  "صناديق التبريد"
+                ],
+                "why": "الدليل: يتقاسم سائقان المسار."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-8",
+            "prompt": "Text 3",
+            "options": [
+              "Fahrzeiten werden wöchentlich geprüft.",
+              "Routenstart",
+              "Empfang wird mit Unterschrift bestätigt.",
+              "Die Route wird bei Ausfällen neu geplant.",
+              "Boxen dürfen nicht unbeaufsichtigt bleiben.",
+              "Ersatzfahrzeug",
+              "Kühlboxen",
+              "Fahrerzahl",
+              "Ladenschluss",
+              "Temperaturprotokoll"
+            ],
+            "answer": 6,
+            "why": "Beleg: Kühlware bleibt in versiegelten Boxen.",
+            "evidence": "Kühlware bleibt in versiegelten Boxen.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "Les trajets sont vérifiés chaque semaine.",
+                  "départ tournée",
+                  "La réception est signée.",
+                  "La tournée est revue en cas de panne.",
+                  "Les boîtes ne doivent pas rester sans surveillance.",
+                  "véhicule de secours",
+                  "boîtes froides",
+                  "nombre de chauffeurs",
+                  "fermeture",
+                  "relevé température"
+                ],
+                "why": "Passage justificatif : Les produits froids restent en boîtes scellées."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "Travel times are reviewed weekly.",
+                  "route start",
+                  "Receipt is signed.",
+                  "The route is replanned after failures.",
+                  "Boxes must not be left unattended.",
+                  "backup vehicle",
+                  "cold boxes",
+                  "driver count",
+                  "closing time",
+                  "temperature log"
+                ],
+                "why": "Evidence: Chilled goods stay in sealed boxes."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "تراجع أوقات السير أسبوعيا.",
+                  "بدء المسار",
+                  "يؤكد الاستلام بالتوقيع.",
+                  "يعاد تخطيط المسار عند الأعطال.",
+                  "لا تترك الصناديق دون مراقبة.",
+                  "سيارة بديلة",
+                  "صناديق التبريد",
+                  "عدد السائقين",
+                  "الإغلاق",
+                  "سجل الحرارة"
+                ],
+                "why": "الدليل: تبقى البضائع المبردة في صناديق مختومة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-9",
+            "prompt": "Text 4",
+            "options": [
+              "Boxen dürfen nicht unbeaufsichtigt bleiben.",
+              "Die Route wird bei Ausfällen neu geplant.",
+              "Ladenschluss",
+              "Fahrerzahl",
+              "Kühlboxen",
+              "Empfang wird mit Unterschrift bestätigt.",
+              "Ersatzfahrzeug",
+              "Routenstart",
+              "Temperaturprotokoll",
+              "Fahrzeiten werden wöchentlich geprüft."
+            ],
+            "answer": 8,
+            "why": "Beleg: Die Temperatur wird bei Übergabe notiert.",
+            "evidence": "Die Temperatur wird bei Übergabe notiert.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "Les boîtes ne doivent pas rester sans surveillance.",
+                  "La tournée est revue en cas de panne.",
+                  "fermeture",
+                  "nombre de chauffeurs",
+                  "boîtes froides",
+                  "La réception est signée.",
+                  "véhicule de secours",
+                  "départ tournée",
+                  "relevé température",
+                  "Les trajets sont vérifiés chaque semaine."
+                ],
+                "why": "Passage justificatif : La température est notée à la remise."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "Boxes must not be left unattended.",
+                  "The route is replanned after failures.",
+                  "closing time",
+                  "driver count",
+                  "cold boxes",
+                  "Receipt is signed.",
+                  "backup vehicle",
+                  "route start",
+                  "temperature log",
+                  "Travel times are reviewed weekly."
+                ],
+                "why": "Evidence: Temperature is noted at handover."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "لا تترك الصناديق دون مراقبة.",
+                  "يعاد تخطيط المسار عند الأعطال.",
+                  "الإغلاق",
+                  "عدد السائقين",
+                  "صناديق التبريد",
+                  "يؤكد الاستلام بالتوقيع.",
+                  "سيارة بديلة",
+                  "بدء المسار",
+                  "سجل الحرارة",
+                  "تراجع أوقات السير أسبوعيا."
+                ],
+                "why": "الدليل: تسجل الحرارة عند التسليم."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-10",
+            "prompt": "Text 5",
+            "options": [
+              "Empfang wird mit Unterschrift bestätigt.",
+              "Kühlboxen",
+              "Fahrerzahl",
+              "Routenstart",
+              "Ersatzfahrzeug",
+              "Fahrzeiten werden wöchentlich geprüft.",
+              "Temperaturprotokoll",
+              "Boxen dürfen nicht unbeaufsichtigt bleiben.",
+              "Die Route wird bei Ausfällen neu geplant.",
+              "Ladenschluss"
+            ],
+            "answer": 9,
+            "why": "Beleg: Die letzte Apotheke schließt um Mitternacht.",
+            "evidence": "Die letzte Apotheke schließt um Mitternacht.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "La réception est signée.",
+                  "boîtes froides",
+                  "nombre de chauffeurs",
+                  "départ tournée",
+                  "véhicule de secours",
+                  "Les trajets sont vérifiés chaque semaine.",
+                  "relevé température",
+                  "Les boîtes ne doivent pas rester sans surveillance.",
+                  "La tournée est revue en cas de panne.",
+                  "fermeture"
+                ],
+                "why": "Passage justificatif : La dernière pharmacie ferme à minuit."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "Receipt is signed.",
+                  "cold boxes",
+                  "driver count",
+                  "route start",
+                  "backup vehicle",
+                  "Travel times are reviewed weekly.",
+                  "temperature log",
+                  "Boxes must not be left unattended.",
+                  "The route is replanned after failures.",
+                  "closing time"
+                ],
+                "why": "Evidence: The last pharmacy closes at midnight."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "يؤكد الاستلام بالتوقيع.",
+                  "صناديق التبريد",
+                  "عدد السائقين",
+                  "بدء المسار",
+                  "سيارة بديلة",
+                  "تراجع أوقات السير أسبوعيا.",
+                  "سجل الحرارة",
+                  "لا تترك الصناديق دون مراقبة.",
+                  "يعاد تخطيط المسار عند الأعطال.",
+                  "الإغلاق"
+                ],
+                "why": "الدليل: تغلق الصيدلية الأخيرة منتصف الليل."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les cinq textes aux titres. Cinq restent inutilisés.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "La tournée commence à vingt-deux heures.",
+              "Deux chauffeurs se partagent le trajet.",
+              "Les produits froids restent en boîtes scellées.",
+              "La température est notée à la remise.",
+              "La dernière pharmacie ferme à minuit."
+            ]
+          },
+          "en": {
+            "instruction": "Match five texts to headings. Five remain unused.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "The route starts at ten pm.",
+              "Two drivers share the route.",
+              "Chilled goods stay in sealed boxes.",
+              "Temperature is noted at handover.",
+              "The last pharmacy closes at midnight."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق النصوص الخمسة بالعناوين وتبقى خمسة.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "يبدأ المسار العاشرة ليلا.",
+              "يتقاسم سائقان المسار.",
+              "تبقى البضائع المبردة في صناديق مختومة.",
+              "تسجل الحرارة عند التسليم.",
+              "تغلق الصيدلية الأخيرة منتصف الليل."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "1",
+            "body": "Die Route startet um zweiundzwanzig Uhr."
+          },
+          {
+            "title": "2",
+            "body": "Zwei Fahrer teilen sich die Strecke."
+          },
+          {
+            "title": "3",
+            "body": "Kühlware bleibt in versiegelten Boxen."
+          },
+          {
+            "title": "4",
+            "body": "Die Temperatur wird bei Übergabe notiert."
+          },
+          {
+            "title": "5",
+            "body": "Die letzte Apotheke schließt um Mitternacht."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 3 · Wortteile",
+        "instruction": "Ergänzen Sie die fehlenden Buchstaben (höchstens drei).",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-11",
+            "prompt": "Ergänzen Sie das Zeilenende 1.",
+            "options": [],
+            "answer": "eb",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Logistikbetrieb“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 1.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Logistikbetrieb »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 1.",
+                "options": [],
+                "why": "The word at the end of the line is “Logistikbetrieb”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 1.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Logistikbetrieb»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-12",
+            "prompt": "Ergänzen Sie das Zeilenende 2.",
+            "options": [],
+            "answer": "ng",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Versorgung“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 2.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Versorgung »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 2.",
+                "options": [],
+                "why": "The word at the end of the line is “Versorgung”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 2.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Versorgung»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-13",
+            "prompt": "Ergänzen Sie das Zeilenende 3.",
+            "options": [],
+            "answer": "rt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „organisiert“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 3.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « organisiert »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 3.",
+                "options": [],
+                "why": "The word at the end of the line is “organisiert”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 3.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «organisiert»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-14",
+            "prompt": "Ergänzen Sie das Zeilenende 4.",
+            "options": [],
+            "answer": "er",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „pünktlicher“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 4.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « pünktlicher »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 4.",
+                "options": [],
+                "why": "The word at the end of the line is “pünktlicher”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 4.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «pünktlicher»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-15",
+            "prompt": "Ergänzen Sie das Zeilenende 5.",
+            "options": [],
+            "answer": "se",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „lückenlose“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 5.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « lückenlose »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 5.",
+                "options": [],
+                "why": "The word at the end of the line is “lückenlose”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 5.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «lückenlose»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-16",
+            "prompt": "Ergänzen Sie das Zeilenende 6.",
+            "options": [],
+            "answer": "kt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Mittelpunkt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 6.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Mittelpunkt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 6.",
+                "options": [],
+                "why": "The word at the end of the line is “Mittelpunkt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 6.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Mittelpunkt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-17",
+            "prompt": "Ergänzen Sie das Zeilenende 7.",
+            "options": [],
+            "answer": "ig",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „zweiundzwanzig“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 7.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « zweiundzwanzig »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 7.",
+                "options": [],
+                "why": "The word at the end of the line is “zweiundzwanzig”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 7.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «zweiundzwanzig»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-18",
+            "prompt": "Ergänzen Sie das Zeilenende 8.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „teilen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 8.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « teilen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 8.",
+                "options": [],
+                "why": "The word at the end of the line is “teilen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 8.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «teilen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-19",
+            "prompt": "Ergänzen Sie das Zeilenende 9.",
+            "options": [],
+            "answer": "t",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „bleibt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 9.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « bleibt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 9.",
+                "options": [],
+                "why": "The word at the end of the line is “bleibt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 9.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «bleibt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-20",
+            "prompt": "Ergänzen Sie das Zeilenende 10.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Boxen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 10.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Boxen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 10.",
+                "options": [],
+                "why": "The word at the end of the line is “Boxen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 10.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Boxen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-21",
+            "prompt": "Ergänzen Sie das Zeilenende 11.",
+            "options": [],
+            "answer": "rt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „notiert“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 11.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « notiert »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 11.",
+                "options": [],
+                "why": "The word at the end of the line is “notiert”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 11.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «notiert»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-22",
+            "prompt": "Ergänzen Sie das Zeilenende 12.",
+            "options": [],
+            "answer": "ke",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Apotheke“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 12.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Apotheke »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 12.",
+                "options": [],
+                "why": "The word at the end of the line is “Apotheke”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 12.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Apotheke»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-23",
+            "prompt": "Ergänzen Sie das Zeilenende 13.",
+            "options": [],
+            "answer": "e",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Schnee“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 13.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Schnee »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 13.",
+                "options": [],
+                "why": "The word at the end of the line is “Schnee”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 13.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Schnee»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-24",
+            "prompt": "Ergänzen Sie das Zeilenende 14.",
+            "options": [],
+            "answer": "zt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „eingesetzt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 14.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « eingesetzt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 14.",
+                "options": [],
+                "why": "The word at the end of the line is “eingesetzt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 14.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «eingesetzt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-25",
+            "prompt": "Ergänzen Sie das Zeilenende 15.",
+            "options": [],
+            "answer": "gt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „bestätigt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 15.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « bestätigt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 15.",
+                "options": [],
+                "why": "The word at the end of the line is “bestätigt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 15.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «bestätigt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-26",
+            "prompt": "Ergänzen Sie das Zeilenende 16.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „dürfen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 16.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « dürfen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 16.",
+                "options": [],
+                "why": "The word at the end of the line is “dürfen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 16.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «dürfen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-27",
+            "prompt": "Ergänzen Sie das Zeilenende 17.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „bleiben“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 17.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « bleiben »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 17.",
+                "options": [],
+                "why": "The word at the end of the line is “bleiben”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 17.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «bleiben»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-28",
+            "prompt": "Ergänzen Sie das Zeilenende 18.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Ausfällen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 18.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Ausfällen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 18.",
+                "options": [],
+                "why": "The word at the end of the line is “Ausfällen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 18.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Ausfällen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-29",
+            "prompt": "Ergänzen Sie das Zeilenende 19.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 19.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 19.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 19.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-30",
+            "prompt": "Ergänzen Sie das Zeilenende 20.",
+            "options": [],
+            "answer": "ft",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „geprüft“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 20.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « geprüft »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 20.",
+                "options": [],
+                "why": "The word at the end of the line is “geprüft”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 20.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «geprüft»."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les lettres manquantes (trois au maximum).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Un logisticien a réorganisé les livraisons nocturnes aux pharmacies. Le froid continu compte autant que la ponctualité. La tournée commence à vingt-deux heures. Deux chauffeurs se partagent le trajet. Les produits froids restent en boîtes scellées. La température est notée à la remise. La dernière pharmacie ferme à minuit. En cas de neige un véhicule de secours est utilisé. La réception est signée. Les boîtes ne doivent pas rester sans surveillance. La tournée est revue en cas de panne. Les trajets sont vérifiés chaque semaine."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the missing letters (up to three).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "A logistics firm reorganised night deliveries to pharmacies. Continuous cooling matters as much as punctuality. The route starts at ten pm. Two drivers share the route. Chilled goods stay in sealed boxes. Temperature is noted at handover. The last pharmacy closes at midnight. A backup vehicle is used in snow. Receipt is signed. Boxes must not be left unattended. The route is replanned after failures. Travel times are reviewed weekly."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الحروف الناقصة بحد أقصى ثلاثة.",
+            "titles": [
+              "مقال"
+            ],
+            "texts": [
+              "أعادت شركة تنظيم التوصيل الليلي للصيدليات. التبريد المستمر مهم مثل الالتزام بالوقت. يبدأ المسار العاشرة ليلا. يتقاسم سائقان المسار. تبقى البضائع المبردة في صناديق مختومة. تسجل الحرارة عند التسليم. تغلق الصيدلية الأخيرة منتصف الليل. تستخدم سيارة بديلة عند الثلج. يؤكد الاستلام بالتوقيع. لا تترك الصناديق دون مراقبة. يعاد تخطيط المسار عند الأعطال. تراجع أوقات السير أسبوعيا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Zeitungsartikel",
+            "body": "Ein Logistikbetri\nhat die nächtliche Versorgu\nmehrerer Apotheken neu organisie.\nNeben pünktlich\nLieferung steht die lückenlo\nKühlung im Mittelpun.\nDie Route startet um zweiundzwanz\nUhr. Zwei Fahrer teile\nsich die Strecke. Kühlware bleib\nin versiegelten Boxe.\nDie Temperatur wird bei Übergabe notie.\nDie letzte Apothe\nschließt um Mitternacht. Bei Schne\nwird ein Ersatzfahrzeug eingeset.\nEmpfang wird mit Unterschrift bestäti.\nBoxen dürfe\nnicht unbeaufsichtigt bleib.\nDie Route wird bei Ausfäll\nneu geplant. Fahrzeiten werde\nwöchentlich geprü."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 4 · Werbebrief",
+        "instruction": "Ergänzen Sie jede Lücke mit einem Wort.",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-31",
+            "prompt": "Ergänzen Sie Lücke 1 im Werbebrief.",
+            "options": [],
+            "answer": "um",
+            "response_type": "gap",
+            "why": "Im Brief passt „um“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 1 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « um » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 1 in the letter.",
+                "options": [],
+                "why": "In this letter “um” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 1 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «um» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m06-32",
+            "prompt": "Ergänzen Sie Lücke 2 im Werbebrief.",
+            "options": [],
+            "answer": "die",
+            "response_type": "gap",
+            "why": "Im Brief passt „die“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 2 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « die » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 2 in the letter.",
+                "options": [],
+                "why": "In this letter “die” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 2 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «die» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m06-33",
+            "prompt": "Ergänzen Sie Lücke 3 im Werbebrief.",
+            "options": [],
+            "answer": "erneut",
+            "response_type": "gap",
+            "why": "Im Brief passt „erneut“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 3 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « erneut » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 3 in the letter.",
+                "options": [],
+                "why": "In this letter “erneut” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 3 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «erneut» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m06-34",
+            "prompt": "Ergänzen Sie Lücke 4 im Werbebrief.",
+            "options": [],
+            "answer": "ohne",
+            "response_type": "gap",
+            "why": "Im Brief passt „ohne“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 4 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « ohne » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 4 in the letter.",
+                "options": [],
+                "why": "In this letter “ohne” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 4 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «ohne» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m06-35",
+            "prompt": "Ergänzen Sie Lücke 5 im Werbebrief.",
+            "options": [],
+            "answer": "zum",
+            "response_type": "gap",
+            "why": "Im Brief passt „zum“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 5 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « zum » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 5 in the letter.",
+                "options": [],
+                "why": "In this letter “zum” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 5 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «zum» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m06-36",
+            "prompt": "Ergänzen Sie Lücke 6 im Werbebrief.",
+            "options": [],
+            "answer": "um",
+            "response_type": "gap",
+            "why": "Im Brief passt „um“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 6 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « um » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 6 in the letter.",
+                "options": [],
+                "why": "In this letter “um” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 6 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «um» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m06-37",
+            "prompt": "Ergänzen Sie Lücke 7 im Werbebrief.",
+            "options": [],
+            "answer": "schriftlich",
+            "response_type": "gap",
+            "why": "Im Brief passt „schriftlich“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 7 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « schriftlich » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 7 in the letter.",
+                "options": [],
+                "why": "In this letter “schriftlich” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 7 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «schriftlich» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m06-38",
+            "prompt": "Ergänzen Sie Lücke 8 im Werbebrief.",
+            "options": [],
+            "answer": "pro",
+            "response_type": "gap",
+            "why": "Im Brief passt „pro“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 8 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « pro » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 8 in the letter.",
+                "options": [],
+                "why": "In this letter “pro” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 8 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «pro» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m06-39",
+            "prompt": "Ergänzen Sie Lücke 9 im Werbebrief.",
+            "options": [],
+            "answer": "damit",
+            "response_type": "gap",
+            "why": "Im Brief passt „damit“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 9 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « damit » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 9 in the letter.",
+                "options": [],
+                "why": "In this letter “damit” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 9 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «damit» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m06-40",
+            "prompt": "Ergänzen Sie Lücke 10 im Werbebrief.",
+            "options": [],
+            "answer": "für",
+            "response_type": "gap",
+            "why": "Im Brief passt „für“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 10 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « für » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 10 in the letter.",
+                "options": [],
+                "why": "In this letter “für” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 10 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «für» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez chaque lacune par un mot.",
+            "titles": [
+              "Lettre publicitaire"
+            ],
+            "texts": [
+              "Départ à vingt-deux heures. Deux chauffeurs se partagent le trajet. La température est notée à la remise. Les boîtes restent surveillées. En cas de neige un véhicule de secours est utilisé. La dernière pharmacie ferme à minuit. Les trajets sont vérifiés chaque semaine."
+            ]
+          },
+          "en": {
+            "instruction": "Fill each gap with one word.",
+            "titles": [
+              "Advertising letter"
+            ],
+            "texts": [
+              "The route starts at ten pm. Two drivers share it. Temperature is recorded on handover. Boxes must remain supervised. A backup vehicle is used in snow. The last pharmacy closes at midnight. Routes are reviewed weekly."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل كل فراغ بكلمة واحدة.",
+            "titles": [
+              "رسالة إعلانية"
+            ],
+            "texts": [
+              "يبدأ المسار العاشرة ليلا ويتقاسمه سائقان. تسجل الحرارة عند التسليم. تبقى الصناديق تحت المراقبة. تستخدم سيارة بديلة عند الثلج. تغلق آخر صيدلية منتصف الليل. تراجع المسارات أسبوعيا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Werbebrief",
+            "body": "Sehr geehrte Apotheken, die Route startet ___ (1) zweiundzwanzig Uhr. Zwei Fahrer teilen sich ___ (2) Strecke. Die Temperatur wird bei der Übergabe ___ (3) notiert. Boxen dürfen nicht ___ (4) Aufsicht bleiben. Bei Schnee kommt ein Ersatzfahrzeug ___ (5) Einsatz. Die letzte Apotheke schließt ___ (6) Mitternacht. Der Empfang wird mit einer Unterschrift ___ (7) bestätigt. Fahrzeiten werden einmal ___ (8) Woche geprüft. Bei einem Ausfall planen wir die Route neu, ___ (9) Lieferungen ankommen. Vielen Dank ___ (10) Ihr Verständnis."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Radiosendung",
+        "instruction": "Hören Sie zweimal und entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-41",
+            "prompt": "Die Route startet um zweiundzwanzig Uhr.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Route startet um zweiundzwanzig Uhr.",
+            "evidence": "Die Route startet um zweiundzwanzig Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "La tournée commence à vingt-deux heures.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La tournée commence à vingt-deux heures."
+              },
+              "en": {
+                "prompt": "The route starts at ten pm.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The route starts at ten pm."
+              },
+              "ar": {
+                "prompt": "يبدأ المسار العاشرة ليلا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يبدأ المسار العاشرة ليلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-42",
+            "prompt": "Ein Fahrer übernimmt allein die Strecke.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Zwei Fahrer teilen sich die Strecke.",
+            "evidence": "Zwei Fahrer teilen sich die Strecke.",
+            "translations": {
+              "fr": {
+                "prompt": "Un seul chauffeur fait le trajet.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Deux chauffeurs se partagent le trajet."
+              },
+              "en": {
+                "prompt": "One driver covers the route alone.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Two drivers share the route."
+              },
+              "ar": {
+                "prompt": "يقوم سائق واحد بالمسار كله.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يتقاسم سائقان المسار."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-43",
+            "prompt": "Kühlware bleibt in versiegelten Boxen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Kühlware bleibt in versiegelten Boxen.",
+            "evidence": "Kühlware bleibt in versiegelten Boxen.",
+            "translations": {
+              "fr": {
+                "prompt": "Les produits froids restent en boîtes scellées.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les produits froids restent en boîtes scellées."
+              },
+              "en": {
+                "prompt": "Chilled goods stay in sealed boxes.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Chilled goods stay in sealed boxes."
+              },
+              "ar": {
+                "prompt": "تبقى البضائع المبردة في صناديق مختومة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تبقى البضائع المبردة في صناديق مختومة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-44",
+            "prompt": "Die Temperatur wird nur beim Start notiert.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Temperatur wird bei Übergabe notiert.",
+            "evidence": "Die Temperatur wird bei Übergabe notiert.",
+            "translations": {
+              "fr": {
+                "prompt": "La température est notée seulement au départ.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La température est notée à la remise."
+              },
+              "en": {
+                "prompt": "Temperature is noted only at departure.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Temperature is noted at handover."
+              },
+              "ar": {
+                "prompt": "تسجل الحرارة عند الانطلاق فقط.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تسجل الحرارة عند التسليم."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-45",
+            "prompt": "Die letzte Apotheke schließt um Mitternacht.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die letzte Apotheke schließt um Mitternacht.",
+            "evidence": "Die letzte Apotheke schließt um Mitternacht.",
+            "translations": {
+              "fr": {
+                "prompt": "La dernière pharmacie ferme à minuit.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La dernière pharmacie ferme à minuit."
+              },
+              "en": {
+                "prompt": "The last pharmacy closes at midnight.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The last pharmacy closes at midnight."
+              },
+              "ar": {
+                "prompt": "تغلق الصيدلية الأخيرة منتصف الليل.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تغلق الصيدلية الأخيرة منتصف الليل."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-46",
+            "prompt": "Bei Schnee fällt die Zustellung aus.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Bei Schnee wird ein Ersatzfahrzeug eingesetzt.",
+            "evidence": "Bei Schnee wird ein Ersatzfahrzeug eingesetzt.",
+            "translations": {
+              "fr": {
+                "prompt": "En cas de neige, la livraison est annulée.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : En cas de neige un véhicule de secours est utilisé."
+              },
+              "en": {
+                "prompt": "Delivery is cancelled in snow.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A backup vehicle is used in snow."
+              },
+              "ar": {
+                "prompt": "يلغى التسليم عند الثلج.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تستخدم سيارة بديلة عند الثلج."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-47",
+            "prompt": "Zu Beginn stellte das Team den Plan vor. Die Route startet um zweiundzwanzig Uhr.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Zu Beginn stellte das Team den Plan vor. Die Route startet um zweiundzwanzig Uhr.",
+            "evidence": "Zu Beginn stellte das Team den Plan vor. Die Route startet um zweiundzwanzig Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Au début, l’équipe présente le plan. La tournée commence à vingt-deux heures.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Au début, l’équipe présente le plan. La tournée commence à vingt-deux heures."
+              },
+              "en": {
+                "prompt": "First the team presented the plan. The route starts at ten pm.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: First the team presented the plan. The route starts at ten pm."
+              },
+              "ar": {
+                "prompt": "قدم الفريق الخطة أولا. يبدأ المسار العاشرة ليلا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: قدم الفريق الخطة أولا. يبدأ المسار العاشرة ليلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-48",
+            "prompt": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Zwei Fahrer teilen sich die Strecke.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Zwei Fahrer teilen sich die Strecke.",
+            "evidence": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Zwei Fahrer teilen sich die Strecke.",
+            "translations": {
+              "fr": {
+                "prompt": "Ensuite, on a vérifié le fonctionnement. Deux chauffeurs se partagent le trajet.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Ensuite, on a vérifié le fonctionnement. Deux chauffeurs se partagent le trajet."
+              },
+              "en": {
+                "prompt": "Next the process was checked. Two drivers share the route.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Next the process was checked. Two drivers share the route."
+              },
+              "ar": {
+                "prompt": "ثم فحص الفريق سير العمل. يتقاسم سائقان المسار.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثم فحص الفريق سير العمل. يتقاسم سائقان المسار."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-49",
+            "prompt": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "evidence": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "translations": {
+              "fr": {
+                "prompt": "Une fiche a été préparée pour tous.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Une fiche a été préparée pour tous."
+              },
+              "en": {
+                "prompt": "A sheet was prepared so everyone had the same information.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A sheet was prepared so everyone had the same information."
+              },
+              "ar": {
+                "prompt": "أعدت ورقة ليحصل الجميع على المعلومات نفسها.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: أعدت ورقة ليحصل الجميع على المعلومات نفسها."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-50",
+            "prompt": "Anschließend wurde die Durchführung vorbereitet. Kühlware bleibt in versiegelten Boxen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Anschließend wurde die Durchführung vorbereitet. Kühlware bleibt in versiegelten Boxen.",
+            "evidence": "Anschließend wurde die Durchführung vorbereitet. Kühlware bleibt in versiegelten Boxen.",
+            "translations": {
+              "fr": {
+                "prompt": "Puis la mise en œuvre a été préparée. Les produits froids restent en boîtes scellées.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Puis la mise en œuvre a été préparée. Les produits froids restent en boîtes scellées."
+              },
+              "en": {
+                "prompt": "Implementation was then prepared. Chilled goods stay in sealed boxes.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Implementation was then prepared. Chilled goods stay in sealed boxes."
+              },
+              "ar": {
+                "prompt": "ثم أعد التنفيذ. تبقى البضائع المبردة في صناديق مختومة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ثم أعد التنفيذ. تبقى البضائع المبردة في صناديق مختومة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez deux fois et choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen twice and choose true or false."
+          },
+          "ar": {
+            "instruction": "استمع مرتين واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Ein Logistikbetrieb hat die nächtliche Versorgung mehrerer Apotheken neu organisiert. Neben pünktlicher Lieferung steht die lückenlose Kühlung im Mittelpunkt.\nDie Route startet um zweiundzwanzig Uhr.\nZwei Fahrer teilen sich die Strecke.\nKühlware bleibt in versiegelten Boxen.\nDie Temperatur wird bei Übergabe notiert.\nDie letzte Apotheke schließt um Mitternacht.\nBei Schnee wird ein Ersatzfahrzeug eingesetzt.\nZu Beginn stellte das Team den Plan vor. Die Route startet um zweiundzwanzig Uhr.\nIm nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Zwei Fahrer teilen sich die Strecke.\nDamit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.\nAnschließend wurde die Durchführung vorbereitet. Kühlware bleibt in versiegelten Boxen.",
+        "audio_translations": {
+          "fr": "Un logisticien a réorganisé les livraisons nocturnes aux pharmacies. Le froid continu compte autant que la ponctualité.\nLa tournée commence à vingt-deux heures.\nDeux chauffeurs se partagent le trajet.\nLes produits froids restent en boîtes scellées.\nLa température est notée à la remise.\nLa dernière pharmacie ferme à minuit.\nEn cas de neige un véhicule de secours est utilisé.\nAu début, l’équipe présente le plan. La tournée commence à vingt-deux heures.\nEnsuite, on a vérifié le fonctionnement. Deux chauffeurs se partagent le trajet.\nUne fiche a été préparée pour tous.\nPuis la mise en œuvre a été préparée. Les produits froids restent en boîtes scellées.",
+          "en": "A logistics firm reorganised night deliveries to pharmacies. Continuous cooling matters as much as punctuality.\nThe route starts at ten pm.\nTwo drivers share the route.\nChilled goods stay in sealed boxes.\nTemperature is noted at handover.\nThe last pharmacy closes at midnight.\nA backup vehicle is used in snow.\nFirst the team presented the plan. The route starts at ten pm.\nNext the process was checked. Two drivers share the route.\nA sheet was prepared so everyone had the same information.\nImplementation was then prepared. Chilled goods stay in sealed boxes.",
+          "ar": "أعادت شركة تنظيم التوصيل الليلي للصيدليات. التبريد المستمر مهم مثل الالتزام بالوقت.\nيبدأ المسار العاشرة ليلا.\nيتقاسم سائقان المسار.\nتبقى البضائع المبردة في صناديق مختومة.\nتسجل الحرارة عند التسليم.\nتغلق الصيدلية الأخيرة منتصف الليل.\nتستخدم سيارة بديلة عند الثلج.\nقدم الفريق الخطة أولا. يبدأ المسار العاشرة ليلا.\nثم فحص الفريق سير العمل. يتقاسم سائقان المسار.\nأعدت ورقة ليحصل الجميع على المعلومات نفسها.\nثم أعد التنفيذ. تبقى البضائع المبردة في صناديق مختومة."
+        },
+        "audio_exam": {
+          "listen_count": 2,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Vergleichsgespräch",
+        "instruction": "Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-51",
+            "prompt": "Welche Angabe gilt für Angebot A bei Beginn?",
+            "options": [
+              "21 Uhr",
+              "20 Uhr",
+              "22 Uhr"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Beginn? B: A: 20 Uhr, B: 21 Uhr, C: 22 Uhr.",
+            "evidence": "A: Was gilt bei Beginn? B: A: 20 Uhr, B: 21 Uhr, C: 22 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : début ?",
+                "options": [
+                  "21 Uhr",
+                  "20 Uhr",
+                  "22 Uhr"
+                ],
+                "why": "Passage justificatif : A : Pour début ? B : A : 20 Uhr, B : 21 Uhr, C : 22 Uhr."
+              },
+              "en": {
+                "prompt": "What is start for offer A?",
+                "options": [
+                  "21 Uhr",
+                  "20 Uhr",
+                  "22 Uhr"
+                ],
+                "why": "Evidence: A: What about start? B: A: 20 Uhr, B: 21 Uhr, C: 22 Uhr."
+              },
+              "ar": {
+                "prompt": "ما قيمة البداية للعرض A؟",
+                "options": [
+                  "21 Uhr",
+                  "20 Uhr",
+                  "22 Uhr"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 20 Uhr، ب 21 Uhr، ج 22 Uhr."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-52",
+            "prompt": "Welche Angabe gilt für Angebot B bei Preis?",
+            "options": [
+              "24 Euro",
+              "18 Euro",
+              "12 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Preis? B: A: 18 Euro, B: 24 Euro, C: 12 Euro.",
+            "evidence": "A: Was gilt bei Preis? B: A: 18 Euro, B: 24 Euro, C: 12 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : prix ?",
+                "options": [
+                  "24 Euro",
+                  "18 Euro",
+                  "12 Euro"
+                ],
+                "why": "Passage justificatif : A : Pour prix ? B : A : 18 Euro, B : 24 Euro, C : 12 Euro."
+              },
+              "en": {
+                "prompt": "What is price for offer B?",
+                "options": [
+                  "24 Euro",
+                  "18 Euro",
+                  "12 Euro"
+                ],
+                "why": "Evidence: A: What about price? B: A: 18 Euro, B: 24 Euro, C: 12 Euro."
+              },
+              "ar": {
+                "prompt": "ما قيمة السعر للعرض B؟",
+                "options": [
+                  "24 Euro",
+                  "18 Euro",
+                  "12 Euro"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 18 Euro، ب 24 Euro، ج 12 Euro."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-53",
+            "prompt": "Welche Angabe gilt für Angebot C bei Umfang?",
+            "options": [
+              "3 Stopps",
+              "5 Stopps",
+              "7 Stopps"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Umfang? B: A: 7 Stopps, B: 3 Stopps, C: 5 Stopps.",
+            "evidence": "A: Was gilt bei Umfang? B: A: 7 Stopps, B: 3 Stopps, C: 5 Stopps.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : quantité ?",
+                "options": [
+                  "3 Stopps",
+                  "5 Stopps",
+                  "7 Stopps"
+                ],
+                "why": "Passage justificatif : A : Pour quantité ? B : A : 7 Stopps, B : 3 Stopps, C : 5 Stopps."
+              },
+              "en": {
+                "prompt": "What is quantity for offer C?",
+                "options": [
+                  "3 Stopps",
+                  "5 Stopps",
+                  "7 Stopps"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 7 Stopps, B: 3 Stopps, C: 5 Stopps."
+              },
+              "ar": {
+                "prompt": "ما قيمة الكمية للعرض C؟",
+                "options": [
+                  "3 Stopps",
+                  "5 Stopps",
+                  "7 Stopps"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 7 Stopps، ب 3 Stopps، ج 5 Stopps."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-54",
+            "prompt": "Welche Angabe gilt für Angebot A bei Dauer?",
+            "options": [
+              "30 Minuten",
+              "45 Minuten",
+              "60 Minuten"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Dauer? B: A: 30 Minuten, B: 45 Minuten, C: 60 Minuten.",
+            "evidence": "A: Was gilt bei Dauer? B: A: 30 Minuten, B: 45 Minuten, C: 60 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : durée ?",
+                "options": [
+                  "30 Minuten",
+                  "45 Minuten",
+                  "60 Minuten"
+                ],
+                "why": "Passage justificatif : A : Pour durée ? B : A : 30 Minuten, B : 45 Minuten, C : 60 Minuten."
+              },
+              "en": {
+                "prompt": "What is duration for offer A?",
+                "options": [
+                  "30 Minuten",
+                  "45 Minuten",
+                  "60 Minuten"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 30 Minuten, B: 45 Minuten, C: 60 Minuten."
+              },
+              "ar": {
+                "prompt": "ما قيمة المدة للعرض A؟",
+                "options": [
+                  "30 Minuten",
+                  "45 Minuten",
+                  "60 Minuten"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 30 Minuten، ب 45 Minuten، ج 60 Minuten."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-55",
+            "prompt": "Welche Angabe gilt für Angebot B bei Zusatzangabe?",
+            "options": [
+              "2 Fahrer",
+              "3 Fahrer",
+              "4 Fahrer"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 3 Fahrer, B: 4 Fahrer, C: 2 Fahrer.",
+            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 3 Fahrer, B: 4 Fahrer, C: 2 Fahrer.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : précision ?",
+                "options": [
+                  "2 Fahrer",
+                  "3 Fahrer",
+                  "4 Fahrer"
+                ],
+                "why": "Passage justificatif : A : Pour précision ? B : A : 3 Fahrer, B : 4 Fahrer, C : 2 Fahrer."
+              },
+              "en": {
+                "prompt": "What is additional detail for offer B?",
+                "options": [
+                  "2 Fahrer",
+                  "3 Fahrer",
+                  "4 Fahrer"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 3 Fahrer, B: 4 Fahrer, C: 2 Fahrer."
+              },
+              "ar": {
+                "prompt": "ما قيمة تفصيل إضافي للعرض B؟",
+                "options": [
+                  "2 Fahrer",
+                  "3 Fahrer",
+                  "4 Fahrer"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 3 Fahrer، ب 4 Fahrer، ج 2 Fahrer."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-56",
+            "prompt": "Welche Angebote enthalten Kühlboxen?",
+            "options": [
+              "A",
+              "AC",
+              "ABC",
+              "C",
+              "AB",
+              "BC",
+              "B"
+            ],
+            "answer": 4,
+            "why": "Beleg: A: Und Kühlboxen? B: Das bieten A, B an.",
+            "evidence": "A: Und Kühlboxen? B: Das bieten A, B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent caisses froides ?",
+                "options": [
+                  "A",
+                  "AC",
+                  "ABC",
+                  "C",
+                  "AB",
+                  "BC",
+                  "B"
+                ],
+                "why": "Passage justificatif : A : Et caisses froides ? B : Offres A, B."
+              },
+              "en": {
+                "prompt": "Which offers include cool boxes?",
+                "options": [
+                  "A",
+                  "AC",
+                  "ABC",
+                  "C",
+                  "AB",
+                  "BC",
+                  "B"
+                ],
+                "why": "Evidence: A: And cool boxes? B: Offers A, B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل صناديق تبريد؟",
+                "options": [
+                  "A",
+                  "AC",
+                  "ABC",
+                  "C",
+                  "AB",
+                  "BC",
+                  "B"
+                ],
+                "why": "الدليل: أ: وماذا عن صناديق تبريد؟ ب: العروض A, B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-57",
+            "prompt": "Welche Angebote enthalten Ersatzwagen?",
+            "options": [
+              "C",
+              "AC",
+              "BC",
+              "AB",
+              "B",
+              "A",
+              "ABC"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Und Ersatzwagen? B: Das bieten C an.",
+            "evidence": "A: Und Ersatzwagen? B: Das bieten C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent véhicule de secours ?",
+                "options": [
+                  "C",
+                  "AC",
+                  "BC",
+                  "AB",
+                  "B",
+                  "A",
+                  "ABC"
+                ],
+                "why": "Passage justificatif : A : Et véhicule de secours ? B : Offres C."
+              },
+              "en": {
+                "prompt": "Which offers include backup van?",
+                "options": [
+                  "C",
+                  "AC",
+                  "BC",
+                  "AB",
+                  "B",
+                  "A",
+                  "ABC"
+                ],
+                "why": "Evidence: A: And backup van? B: Offers C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل سيارة بديلة؟",
+                "options": [
+                  "C",
+                  "AC",
+                  "BC",
+                  "AB",
+                  "B",
+                  "A",
+                  "ABC"
+                ],
+                "why": "الدليل: أ: وماذا عن سيارة بديلة؟ ب: العروض C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-58",
+            "prompt": "Welche Angebote enthalten digitale Quittung?",
+            "options": [
+              "ABC",
+              "C",
+              "BC",
+              "AB",
+              "A",
+              "B",
+              "AC"
+            ],
+            "answer": 6,
+            "why": "Beleg: A: Und digitale Quittung? B: Das bieten A, C an.",
+            "evidence": "A: Und digitale Quittung? B: Das bieten A, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent reçu numérique ?",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "AB",
+                  "A",
+                  "B",
+                  "AC"
+                ],
+                "why": "Passage justificatif : A : Et reçu numérique ? B : Offres A, C."
+              },
+              "en": {
+                "prompt": "Which offers include digital receipt?",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "AB",
+                  "A",
+                  "B",
+                  "AC"
+                ],
+                "why": "Evidence: A: And digital receipt? B: Offers A, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل إيصال رقمي؟",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "AB",
+                  "A",
+                  "B",
+                  "AC"
+                ],
+                "why": "الدليل: أ: وماذا عن إيصال رقمي؟ ب: العروض A, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-59",
+            "prompt": "Welche Angebote enthalten Live-Tracking?",
+            "options": [
+              "AC",
+              "AB",
+              "BC",
+              "B",
+              "C",
+              "A",
+              "ABC"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Und Live-Tracking? B: Das bieten B an.",
+            "evidence": "A: Und Live-Tracking? B: Das bieten B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent suivi en direct ?",
+                "options": [
+                  "AC",
+                  "AB",
+                  "BC",
+                  "B",
+                  "C",
+                  "A",
+                  "ABC"
+                ],
+                "why": "Passage justificatif : A : Et suivi en direct ? B : Offres B."
+              },
+              "en": {
+                "prompt": "Which offers include live tracking?",
+                "options": [
+                  "AC",
+                  "AB",
+                  "BC",
+                  "B",
+                  "C",
+                  "A",
+                  "ABC"
+                ],
+                "why": "Evidence: A: And live tracking? B: Offers B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل تتبع مباشر؟",
+                "options": [
+                  "AC",
+                  "AB",
+                  "BC",
+                  "B",
+                  "C",
+                  "A",
+                  "ABC"
+                ],
+                "why": "الدليل: أ: وماذا عن تتبع مباشر؟ ب: العروض B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m06-60",
+            "prompt": "Welche Angebote enthalten Wochenenddienst?",
+            "options": [
+              "AC",
+              "AB",
+              "BC",
+              "ABC",
+              "A",
+              "C",
+              "B"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Und Wochenenddienst? B: Das bieten B, C an.",
+            "evidence": "A: Und Wochenenddienst? B: Das bieten B, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent service le week-end ?",
+                "options": [
+                  "AC",
+                  "AB",
+                  "BC",
+                  "ABC",
+                  "A",
+                  "C",
+                  "B"
+                ],
+                "why": "Passage justificatif : A : Et service le week-end ? B : Offres B, C."
+              },
+              "en": {
+                "prompt": "Which offers include weekend service?",
+                "options": [
+                  "AC",
+                  "AB",
+                  "BC",
+                  "ABC",
+                  "A",
+                  "C",
+                  "B"
+                ],
+                "why": "Evidence: A: And weekend service? B: Offers B, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل خدمة العطلة؟",
+                "options": [
+                  "AC",
+                  "AB",
+                  "BC",
+                  "ABC",
+                  "A",
+                  "C",
+                  "B"
+                ],
+                "why": "الدليل: أ: وماذا عن خدمة العطلة؟ ب: العروض B, C."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes."
+          },
+          "en": {
+            "instruction": "Listen once and compare the three offers. Select the matching information."
+          },
+          "ar": {
+            "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
+          }
+        },
+        "audio_transcript": "A: Wir vergleichen heute drei Lieferdienste. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 20 Uhr, B: 21 Uhr, C: 22 Uhr.\nA: Was gilt bei Preis? B: A: 18 Euro, B: 24 Euro, C: 12 Euro.\nA: Was gilt bei Umfang? B: A: 7 Stopps, B: 3 Stopps, C: 5 Stopps.\nA: Was gilt bei Dauer? B: A: 30 Minuten, B: 45 Minuten, C: 60 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 3 Fahrer, B: 4 Fahrer, C: 2 Fahrer.\nA: Und Kühlboxen? B: Das bieten A, B an.\nA: Und Ersatzwagen? B: Das bieten C an.\nA: Und digitale Quittung? B: Das bieten A, C an.\nA: Und Live-Tracking? B: Das bieten B an.\nA: Und Wochenenddienst? B: Das bieten B, C an.",
+        "audio_translations": {
+          "fr": "A : Comparons trois services de livraison. B : Regardons les détails.\nA : Pour début ? B : A : 20 Uhr, B : 21 Uhr, C : 22 Uhr.\nA : Pour prix ? B : A : 18 Euro, B : 24 Euro, C : 12 Euro.\nA : Pour quantité ? B : A : 7 Stopps, B : 3 Stopps, C : 5 Stopps.\nA : Pour durée ? B : A : 30 Minuten, B : 45 Minuten, C : 60 Minuten.\nA : Pour précision ? B : A : 3 Fahrer, B : 4 Fahrer, C : 2 Fahrer.\nA : Et caisses froides ? B : Offres A, B.\nA : Et véhicule de secours ? B : Offres C.\nA : Et reçu numérique ? B : Offres A, C.\nA : Et suivi en direct ? B : Offres B.\nA : Et service le week-end ? B : Offres B, C.",
+          "en": "A: Let us compare three delivery services. B: Let us check the details.\nA: What about start? B: A: 20 Uhr, B: 21 Uhr, C: 22 Uhr.\nA: What about price? B: A: 18 Euro, B: 24 Euro, C: 12 Euro.\nA: What about quantity? B: A: 7 Stopps, B: 3 Stopps, C: 5 Stopps.\nA: What about duration? B: A: 30 Minuten, B: 45 Minuten, C: 60 Minuten.\nA: What about additional detail? B: A: 3 Fahrer, B: 4 Fahrer, C: 2 Fahrer.\nA: And cool boxes? B: Offers A, B.\nA: And backup van? B: Offers C.\nA: And digital receipt? B: Offers A, C.\nA: And live tracking? B: Offers B.\nA: And weekend service? B: Offers B, C.",
+          "ar": "أ: نقارن اليوم ثلاث خدمات توصيل. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 20 Uhr، ب 21 Uhr، ج 22 Uhr.\nأ: ماذا عن السعر؟ ب: أ 18 Euro، ب 24 Euro، ج 12 Euro.\nأ: ماذا عن الكمية؟ ب: أ 7 Stopps، ب 3 Stopps، ج 5 Stopps.\nأ: ماذا عن المدة؟ ب: أ 30 Minuten، ب 45 Minuten، ج 60 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 3 Fahrer، ب 4 Fahrer، ج 2 Fahrer.\nأ: وماذا عن صناديق تبريد؟ ب: العروض A, B.\nأ: وماذا عن سيارة بديلة؟ ب: العروض C.\nأ: وماذا عن إيصال رقمي؟ ب: العروض A, C.\nأ: وماذا عن تتبع مباشر؟ ب: العروض B.\nأ: وماذا عن خدمة العطلة؟ ب: العروض B, C."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-62",
+            "prompt": "Ihr Ersatzbus hielt am falschen Eingang. Schreiben Sie an das Reisebüro.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Le bus de remplacement s’est arrêté à la mauvaise entrée. Écrivez à l’agence.\nDécrivez la situation, justifiez votre demande et demandez une réponse.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Your replacement bus stopped at the wrong entrance. Write to the agency.\nDescribe the situation, explain your request and ask for a reply.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "توقفت الحافلة البديلة عند المدخل الخطأ. اكتب للوكالة.\nصف الوضع وعلل طلبك واطلب ردا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-63",
+            "prompt": "Sollten Behörden nur noch digitale Termine anbieten?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il proposer uniquement des rendez-vous numériques ?\nRédigez un avis avec des exemples et une conclusion.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should offices only offer digital appointments?\nWrite an opinion with examples and a conclusion.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تعتمد المكاتب المواعيد الرقمية فقط؟\nاكتب رأيا مع أمثلة وخلاصة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Informationsgespräch",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-64",
+            "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten Reisende bei Ausfällen sofort Ersatz bekommen?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous rencontrez une personne en voyage. Parlez de votre destination et conseillez-vous sur le thème :\nFaut-il un remplacement immédiat ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "You meet someone while travelling. Discuss your destination and advise each other on:\nShould travellers get immediate replacements?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تلتقي شخصا أثناء السفر. تحدثا عن الوجهة وتبادلا النصائح حول:\nهل يحصل المسافرون على بديل فوري؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Bildbesprechung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-61",
+            "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten Reisende bei Ausfällen sofort Ersatz bekommen?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Décrivez et interprétez l’image. Formulez des hypothèses et justifiez votre avis.\nFaut-il un remplacement immédiat ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "Describe and interpret the picture. Make assumptions and justify your view.\nShould travellers get immediate replacements?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "صف الصورة وفسرها وقدم تخميناتك وعلل رأيك.\nهل يحصل المسافرون على بديل فوري؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        },
+        "texts": [
+          {
+            "title": "Bild",
+            "body": ""
+          }
+        ],
+        "image": "/exam-center/b2/oesd-scenes/m06.svg"
+      },
+      {
+        "title": "Aufgabe 3 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m06-65",
+            "prompt": "Sollten Reisende bei Ausfällen sofort Ersatz bekommen?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il un remplacement immédiat ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should travellers get immediate replacements?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يحصل المسافرون على بديل فوري؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

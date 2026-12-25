@@ -1,7 +1,7 @@
 {
   "lesen": {
-    "title": "Lesen",
-    "skill": "Lesen",
+    "title": "lesen",
+    "skill": "lesen",
     "minutes": 65,
     "parts": [
       {
@@ -190,7 +190,7 @@
           },
           {
             "id": "goethe-b2-m06-5",
-            "prompt": "Wer braucht Unterstützung bei: sichere Anschlüsse",
+            "prompt": "sichere Anschlüsse",
             "options": [
               "Person A",
               "Person D",
@@ -198,134 +198,134 @@
               "Person C"
             ],
             "answer": 0,
-            "why": "Ich fahre früh zur Arbeit. Ein Anschluss mit nur drei Minuten Umsteigezeit ist mir zu unsicher.",
-            "evidence": "Ich fahre früh zur Arbeit. Ein Anschluss mit nur drei Minuten Umsteigezeit ist mir zu unsicher.",
+            "why": "Drei Minuten reichen bei einem verspäteten Zug kaum zum Umsteigen.",
+            "evidence": "Drei Minuten reichen bei einem verspäteten Zug kaum zum Umsteigen.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Correspondances fiables",
+                "prompt": "correspondances fiables",
                 "options": [
                   "Personne A",
                   "Personne D",
                   "Personne B",
                   "Personne C"
                 ],
-                "why": "Je pars tôt travailler. Une correspondance de trois minutes est trop risquée."
+                "why": "Trois minutes suffisent rarement si le train est en retard."
               },
               "en": {
-                "prompt": "Who needs support for: Reliable connections",
+                "prompt": "reliable connections",
                 "options": [
                   "Person A",
                   "Person D",
                   "Person B",
                   "Person C"
                 ],
-                "why": "I commute early. A three-minute connection is too risky."
+                "why": "Three minutes hardly suffice if the train is late."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في وصلات موثوقة",
+                "prompt": "وصلات موثوقة",
                 "options": [
                   "الشخص A",
                   "الشخص D",
                   "الشخص B",
                   "الشخص C"
                 ],
-                "why": "أذهب للعمل مبكرا. تبديل بثلاث دقائق غير مضمون."
+                "why": "ثلاث دقائق لا تكفي عند التأخير."
               }
             }
           },
           {
             "id": "goethe-b2-m06-6",
-            "prompt": "Wer braucht Unterstützung bei: funktionierender Aufzug",
+            "prompt": "Wochenenddaten",
             "options": [
               "Person C",
               "Person B",
               "Person D",
               "Person A"
             ],
-            "answer": 0,
-            "why": "Ich nutze einen Rollstuhl. Ein funktionierender Aufzug ist für mich entscheidend.",
-            "evidence": "Ich nutze einen Rollstuhl. Ein funktionierender Aufzug ist für mich entscheidend.",
+            "answer": 1,
+            "why": "Die Wochenendnachfrage fehlt in meiner bisherigen Tabelle.",
+            "evidence": "Die Wochenendnachfrage fehlt in meiner bisherigen Tabelle.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Ascenseur fonctionnel",
+                "prompt": "données du week-end",
                 "options": [
                   "Personne C",
                   "Personne B",
                   "Personne D",
                   "Personne A"
                 ],
-                "why": "J’utilise un fauteuil roulant. Un ascenseur fonctionnel est essentiel."
+                "why": "La demande du week-end manque dans mon tableau."
               },
               "en": {
-                "prompt": "Who needs support for: Working lift",
+                "prompt": "weekend data",
                 "options": [
                   "Person C",
                   "Person B",
                   "Person D",
                   "Person A"
                 ],
-                "why": "I use a wheelchair. A working lift is essential."
+                "why": "My table lacks weekend demand."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في مصعد يعمل",
+                "prompt": "بيانات العطلة",
                 "options": [
                   "الشخص C",
                   "الشخص B",
                   "الشخص D",
                   "الشخص A"
                 ],
-                "why": "أستخدم كرسيا متحركا. المصعد العامل ضروري."
+                "why": "ينقص جدولي طلب عطلة الأسبوع."
               }
             }
           },
           {
             "id": "goethe-b2-m06-7",
-            "prompt": "Wer braucht Unterstützung bei: Wochenendzahlen",
+            "prompt": "Zugang zum Bahnsteig",
             "options": [
               "Person A",
               "Person C",
               "Person B",
               "Person D"
             ],
-            "answer": 2,
-            "why": "Ich plane Fahrpläne und brauche Zahlen für die Wochenenden statt nur für Werktage.",
-            "evidence": "Ich plane Fahrpläne und brauche Zahlen für die Wochenenden statt nur für Werktage.",
+            "answer": 1,
+            "why": "Ohne Aufzug komme ich nicht allein zum Bahnsteig.",
+            "evidence": "Ohne Aufzug komme ich nicht allein zum Bahnsteig.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Chiffres du week-end",
+                "prompt": "accès au quai",
                 "options": [
                   "Personne A",
                   "Personne C",
                   "Personne B",
                   "Personne D"
                 ],
-                "why": "Je planifie les horaires et ai besoin des chiffres du week-end aussi."
+                "why": "Sans ascenseur je ne rejoins pas seul le quai."
               },
               "en": {
-                "prompt": "Who needs support for: Weekend figures",
+                "prompt": "platform access",
                 "options": [
                   "Person A",
                   "Person C",
                   "Person B",
                   "Person D"
                 ],
-                "why": "I plan timetables and need weekend figures too."
+                "why": "Without the lift I cannot reach the platform alone."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في أرقام عطلة الأسبوع",
+                "prompt": "الوصول للرصيف",
                 "options": [
                   "الشخص A",
                   "الشخص C",
                   "الشخص B",
                   "الشخص D"
                 ],
-                "why": "أخطط الجداول وأحتاج أرقام عطلة الأسبوع أيضا."
+                "why": "دون المصعد لا أصل للرصيف وحدي."
               }
             }
           },
           {
             "id": "goethe-b2-m06-8",
-            "prompt": "Wer braucht Unterstützung bei: telefonfreie Ruhe",
+            "prompt": "telefonfreie Fahrt",
             "options": [
               "Person D",
               "Person B",
@@ -333,83 +333,83 @@
               "Person C"
             ],
             "answer": 0,
-            "why": "Ich arbeite unterwegs. Im Ruheabteil möchte ich lesen, telefonieren kann ich danach.",
-            "evidence": "Ich arbeite unterwegs. Im Ruheabteil möchte ich lesen, telefonieren kann ich danach.",
+            "why": "Telefonate erledige ich erst nach dem ruhigen Teil der Fahrt.",
+            "evidence": "Telefonate erledige ich erst nach dem ruhigen Teil der Fahrt.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Calme sans appels",
+                "prompt": "trajet sans appels",
                 "options": [
                   "Personne D",
                   "Personne B",
                   "Personne A",
                   "Personne C"
                 ],
-                "why": "Je travaille en route. Je veux lire en voiture calme et téléphoner ensuite."
+                "why": "Je téléphone après la partie calme du trajet."
               },
               "en": {
-                "prompt": "Who needs support for: No calls in quiet zone",
+                "prompt": "call-free trip",
                 "options": [
                   "Person D",
                   "Person B",
                   "Person A",
                   "Person C"
                 ],
-                "why": "I work on the train. I want to read in the quiet carriage and can call later."
+                "why": "I make calls after the quiet part of the journey."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في هدوء دون مكالمات",
+                "prompt": "رحلة دون مكالمات",
                 "options": [
                   "الشخص D",
                   "الشخص B",
                   "الشخص A",
                   "الشخص C"
                 ],
-                "why": "أعمل أثناء الرحلة. أريد القراءة في العربة الهادئة وأتصل لاحقا."
+                "why": "أجري المكالمات بعد الجزء الهادئ من الرحلة."
               }
             }
           },
           {
             "id": "goethe-b2-m06-9",
-            "prompt": "Wer braucht Unterstützung bei: funktionierender Aufzug",
+            "prompt": "Zuverlässigkeit",
             "options": [
               "Person D",
               "Person A",
               "Person B",
               "Person C"
             ],
-            "answer": 3,
-            "why": "Ich nutze einen Rollstuhl. Ein funktionierender Aufzug ist für mich entscheidend.",
-            "evidence": "Ich nutze einen Rollstuhl. Ein funktionierender Aufzug ist für mich entscheidend.",
+            "answer": 1,
+            "why": "Ein zuverlässiger Anschluss ist mir wichtiger als ein besonders kurzer Aufenthalt.",
+            "evidence": "Ein zuverlässiger Anschluss ist mir wichtiger als ein besonders kurzer Aufenthalt.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Ascenseur fonctionnel",
+                "prompt": "fiabilité",
                 "options": [
                   "Personne D",
                   "Personne A",
                   "Personne B",
                   "Personne C"
                 ],
-                "why": "J’utilise un fauteuil roulant. Un ascenseur fonctionnel est essentiel."
+                "why": "Une correspondance fiable prime sur une attente courte."
               },
               "en": {
-                "prompt": "Who needs support for: Working lift",
+                "prompt": "reliability",
                 "options": [
                   "Person D",
                   "Person A",
                   "Person B",
                   "Person C"
                 ],
-                "why": "I use a wheelchair. A working lift is essential."
+                "why": "A reliable connection matters more than a very short wait."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في مصعد يعمل",
+                "prompt": "موثوقية",
                 "options": [
                   "الشخص D",
                   "الشخص A",
                   "الشخص B",
                   "الشخص C"
                 ],
-                "why": "أستخدم كرسيا متحركا. المصعد العامل ضروري."
+                "why": "الوصل الموثوق أهم عندي من الانتظار القصير."
               }
             }
           }
@@ -418,10 +418,10 @@
           "fr": {
             "instruction": "Associez les affirmations aux personnes A–D. Une personne peut être choisie plusieurs fois.",
             "texts": [
-              "Je pars tôt travailler. Une correspondance de trois minutes est trop risquée.",
-              "Je planifie les horaires et ai besoin des chiffres du week-end aussi.",
-              "J’utilise un fauteuil roulant. Un ascenseur fonctionnel est essentiel.",
-              "Je travaille en route. Je veux lire en voiture calme et téléphoner ensuite."
+              "Je pars tôt travailler. Une correspondance de trois minutes est trop risquée. Trois minutes suffisent rarement si le train est en retard. Une correspondance fiable prime sur une attente courte.",
+              "Je planifie les horaires et ai besoin des chiffres du week-end aussi. La demande du week-end manque dans mon tableau.",
+              "J’utilise un fauteuil roulant. Un ascenseur fonctionnel est essentiel. Sans ascenseur je ne rejoins pas seul le quai.",
+              "Je travaille en route. Je veux lire en voiture calme et téléphoner ensuite. Je téléphone après la partie calme du trajet."
             ],
             "titles": [
               "Personne A",
@@ -433,10 +433,10 @@
           "en": {
             "instruction": "Match statements to people A–D. People may be used more than once.",
             "texts": [
-              "I commute early. A three-minute connection is too risky.",
-              "I plan timetables and need weekend figures too.",
-              "I use a wheelchair. A working lift is essential.",
-              "I work on the train. I want to read in the quiet carriage and can call later."
+              "I commute early. A three-minute connection is too risky. Three minutes hardly suffice if the train is late. A reliable connection matters more than a very short wait.",
+              "I plan timetables and need weekend figures too. My table lacks weekend demand.",
+              "I use a wheelchair. A working lift is essential. Without the lift I cannot reach the platform alone.",
+              "I work on the train. I want to read in the quiet carriage and can call later. I make calls after the quiet part of the journey."
             ],
             "titles": [
               "Person A",
@@ -448,10 +448,10 @@
           "ar": {
             "instruction": "طابق العبارات مع الأشخاص A–D ويمكن تكرار الشخص.",
             "texts": [
-              "أذهب للعمل مبكرا. تبديل بثلاث دقائق غير مضمون.",
-              "أخطط الجداول وأحتاج أرقام عطلة الأسبوع أيضا.",
-              "أستخدم كرسيا متحركا. المصعد العامل ضروري.",
-              "أعمل أثناء الرحلة. أريد القراءة في العربة الهادئة وأتصل لاحقا."
+              "أذهب للعمل مبكرا. تبديل بثلاث دقائق غير مضمون. ثلاث دقائق لا تكفي عند التأخير. الوصل الموثوق أهم عندي من الانتظار القصير.",
+              "أخطط الجداول وأحتاج أرقام عطلة الأسبوع أيضا. ينقص جدولي طلب عطلة الأسبوع.",
+              "أستخدم كرسيا متحركا. المصعد العامل ضروري. دون المصعد لا أصل للرصيف وحدي.",
+              "أعمل أثناء الرحلة. أريد القراءة في العربة الهادئة وأتصل لاحقا. أجري المكالمات بعد الجزء الهادئ من الرحلة."
             ],
             "titles": [
               "الشخص A",
@@ -464,19 +464,19 @@
         "texts": [
           {
             "title": "Person A",
-            "body": "Ich fahre früh zur Arbeit. Ein Anschluss mit nur drei Minuten Umsteigezeit ist mir zu unsicher."
+            "body": "Ich fahre früh zur Arbeit. Ein Anschluss mit nur drei Minuten Umsteigezeit ist mir zu unsicher. Drei Minuten reichen bei einem verspäteten Zug kaum zum Umsteigen. Ein zuverlässiger Anschluss ist mir wichtiger als ein besonders kurzer Aufenthalt."
           },
           {
             "title": "Person B",
-            "body": "Ich plane Fahrpläne und brauche Zahlen für die Wochenenden statt nur für Werktage."
+            "body": "Ich plane Fahrpläne und brauche Zahlen für die Wochenenden statt nur für Werktage. Die Wochenendnachfrage fehlt in meiner bisherigen Tabelle."
           },
           {
             "title": "Person C",
-            "body": "Ich nutze einen Rollstuhl. Ein funktionierender Aufzug ist für mich entscheidend."
+            "body": "Ich nutze einen Rollstuhl. Ein funktionierender Aufzug ist für mich entscheidend. Ohne Aufzug komme ich nicht allein zum Bahnsteig."
           },
           {
             "title": "Person D",
-            "body": "Ich arbeite unterwegs. Im Ruheabteil möchte ich lesen, telefonieren kann ich danach."
+            "body": "Ich arbeite unterwegs. Im Ruheabteil möchte ich lesen, telefonieren kann ich danach. Telefonate erledige ich erst nach dem ruhigen Teil der Fahrt."
           }
         ]
       },
@@ -488,58 +488,58 @@
             "id": "goethe-b2-m06-10",
             "prompt": "Lücke 10",
             "options": [
-              "Gruppen melden sich spätestens drei Werktage vorher an.",
-              "Dafür musste der Zug am Startbahnhof früher abfahren.",
-              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
-              "Fahrradkarten werden nur bei freiem Platz anerkannt.",
-              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
               "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
               "Die neue Abfahrt gilt zunächst nur werktags.",
-              "An Wochenenden blieb der alte Fahrplan bestehen."
+              "Fahrradkarten werden nur bei freiem Platz anerkannt.",
+              "An Wochenenden blieb der alte Fahrplan bestehen.",
+              "Gruppen melden sich spätestens drei Werktage vorher an.",
+              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
+              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
+              "Dafür musste der Zug am Startbahnhof früher abfahren."
             ],
-            "answer": 2,
+            "answer": 6,
             "why": "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
             "evidence": "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 10",
                 "options": [
-                  "Les groupes s’inscrivent trois jours ouvrés avant.",
-                  "Le train a dû partir plus tôt du terminus initial.",
-                  "Les voyageurs manquaient souvent la correspondance au nœud.",
-                  "Les billets vélo dépendent des places disponibles.",
-                  "Après six semaines, les correspondances manquées ont diminué.",
                   "La correspondance a donc été prolongée de cinq minutes.",
                   "Le nouvel horaire ne vaut d’abord qu’en semaine.",
-                  "Le week-end, l’ancien horaire est resté en vigueur."
+                  "Les billets vélo dépendent des places disponibles.",
+                  "Le week-end, l’ancien horaire est resté en vigueur.",
+                  "Les groupes s’inscrivent trois jours ouvrés avant.",
+                  "Après six semaines, les correspondances manquées ont diminué.",
+                  "Les voyageurs manquaient souvent la correspondance au nœud.",
+                  "Le train a dû partir plus tôt du terminus initial."
                 ],
                 "why": "Les voyageurs manquaient souvent la correspondance au nœud."
               },
               "en": {
                 "prompt": "Gap 10",
                 "options": [
-                  "Groups register at least three working days ahead.",
-                  "The train had to leave its origin earlier.",
-                  "Passengers often missed the connection at the hub.",
-                  "Bike tickets are accepted subject to space.",
-                  "After six weeks missed connections fell.",
                   "Planners therefore extended transfer time by five minutes.",
                   "The new departure initially applies only on weekdays.",
-                  "At weekends the old timetable remained."
+                  "Bike tickets are accepted subject to space.",
+                  "At weekends the old timetable remained.",
+                  "Groups register at least three working days ahead.",
+                  "After six weeks missed connections fell.",
+                  "Passengers often missed the connection at the hub.",
+                  "The train had to leave its origin earlier."
                 ],
                 "why": "Passengers often missed the connection at the hub."
               },
               "ar": {
                 "prompt": "الفراغ 10",
                 "options": [
-                  "تسجل المجموعات قبل ثلاثة أيام عمل.",
-                  "لذلك اضطر القطار للمغادرة أبكر.",
-                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
-                  "تقبل تذاكر الدراجات حسب الأماكن المتاحة.",
-                  "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
                   "لذلك زادت مهلة التبديل خمس دقائق.",
                   "يسري الموعد الجديد أولا في أيام العمل فقط.",
-                  "بقي الجدول القديم في عطلة الأسبوع."
+                  "تقبل تذاكر الدراجات حسب الأماكن المتاحة.",
+                  "بقي الجدول القديم في عطلة الأسبوع.",
+                  "تسجل المجموعات قبل ثلاثة أيام عمل.",
+                  "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
+                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
+                  "لذلك اضطر القطار للمغادرة أبكر."
                 ],
                 "why": "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية."
               }
@@ -549,58 +549,58 @@
             "id": "goethe-b2-m06-11",
             "prompt": "Lücke 11",
             "options": [
-              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
-              "Gruppen melden sich spätestens drei Werktage vorher an.",
-              "Die neue Abfahrt gilt zunächst nur werktags.",
               "Fahrradkarten werden nur bei freiem Platz anerkannt.",
-              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
-              "An Wochenenden blieb der alte Fahrplan bestehen.",
               "Dafür musste der Zug am Startbahnhof früher abfahren.",
-              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten."
+              "Die neue Abfahrt gilt zunächst nur werktags.",
+              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
+              "An Wochenenden blieb der alte Fahrplan bestehen.",
+              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
+              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
+              "Gruppen melden sich spätestens drei Werktage vorher an."
             ],
-            "answer": 7,
+            "answer": 5,
             "why": "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
             "evidence": "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 11",
                 "options": [
-                  "Après six semaines, les correspondances manquées ont diminué.",
-                  "Les groupes s’inscrivent trois jours ouvrés avant.",
-                  "Le nouvel horaire ne vaut d’abord qu’en semaine.",
                   "Les billets vélo dépendent des places disponibles.",
-                  "Les voyageurs manquaient souvent la correspondance au nœud.",
-                  "Le week-end, l’ancien horaire est resté en vigueur.",
                   "Le train a dû partir plus tôt du terminus initial.",
-                  "La correspondance a donc été prolongée de cinq minutes."
+                  "Le nouvel horaire ne vaut d’abord qu’en semaine.",
+                  "Après six semaines, les correspondances manquées ont diminué.",
+                  "Le week-end, l’ancien horaire est resté en vigueur.",
+                  "La correspondance a donc été prolongée de cinq minutes.",
+                  "Les voyageurs manquaient souvent la correspondance au nœud.",
+                  "Les groupes s’inscrivent trois jours ouvrés avant."
                 ],
                 "why": "La correspondance a donc été prolongée de cinq minutes."
               },
               "en": {
                 "prompt": "Gap 11",
                 "options": [
-                  "After six weeks missed connections fell.",
-                  "Groups register at least three working days ahead.",
-                  "The new departure initially applies only on weekdays.",
                   "Bike tickets are accepted subject to space.",
-                  "Passengers often missed the connection at the hub.",
-                  "At weekends the old timetable remained.",
                   "The train had to leave its origin earlier.",
-                  "Planners therefore extended transfer time by five minutes."
+                  "The new departure initially applies only on weekdays.",
+                  "After six weeks missed connections fell.",
+                  "At weekends the old timetable remained.",
+                  "Planners therefore extended transfer time by five minutes.",
+                  "Passengers often missed the connection at the hub.",
+                  "Groups register at least three working days ahead."
                 ],
                 "why": "Planners therefore extended transfer time by five minutes."
               },
               "ar": {
                 "prompt": "الفراغ 11",
                 "options": [
-                  "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
-                  "تسجل المجموعات قبل ثلاثة أيام عمل.",
-                  "يسري الموعد الجديد أولا في أيام العمل فقط.",
                   "تقبل تذاكر الدراجات حسب الأماكن المتاحة.",
-                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
-                  "بقي الجدول القديم في عطلة الأسبوع.",
                   "لذلك اضطر القطار للمغادرة أبكر.",
-                  "لذلك زادت مهلة التبديل خمس دقائق."
+                  "يسري الموعد الجديد أولا في أيام العمل فقط.",
+                  "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
+                  "بقي الجدول القديم في عطلة الأسبوع.",
+                  "لذلك زادت مهلة التبديل خمس دقائق.",
+                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
+                  "تسجل المجموعات قبل ثلاثة أيام عمل."
                 ],
                 "why": "لذلك زادت مهلة التبديل خمس دقائق."
               }
@@ -610,58 +610,58 @@
             "id": "goethe-b2-m06-12",
             "prompt": "Lücke 12",
             "options": [
-              "Die neue Abfahrt gilt zunächst nur werktags.",
-              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
+              "Dafür musste der Zug am Startbahnhof früher abfahren.",
               "Gruppen melden sich spätestens drei Werktage vorher an.",
+              "Die neue Abfahrt gilt zunächst nur werktags.",
               "An Wochenenden blieb der alte Fahrplan bestehen.",
+              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
               "Fahrradkarten werden nur bei freiem Platz anerkannt.",
               "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
-              "Dafür musste der Zug am Startbahnhof früher abfahren.",
-              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt."
+              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten."
             ],
-            "answer": 6,
+            "answer": 0,
             "why": "Dafür musste der Zug am Startbahnhof früher abfahren.",
             "evidence": "Dafür musste der Zug am Startbahnhof früher abfahren.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 12",
                 "options": [
-                  "Le nouvel horaire ne vaut d’abord qu’en semaine.",
-                  "La correspondance a donc été prolongée de cinq minutes.",
+                  "Le train a dû partir plus tôt du terminus initial.",
                   "Les groupes s’inscrivent trois jours ouvrés avant.",
+                  "Le nouvel horaire ne vaut d’abord qu’en semaine.",
                   "Le week-end, l’ancien horaire est resté en vigueur.",
+                  "Les voyageurs manquaient souvent la correspondance au nœud.",
                   "Les billets vélo dépendent des places disponibles.",
                   "Après six semaines, les correspondances manquées ont diminué.",
-                  "Le train a dû partir plus tôt du terminus initial.",
-                  "Les voyageurs manquaient souvent la correspondance au nœud."
+                  "La correspondance a donc été prolongée de cinq minutes."
                 ],
                 "why": "Le train a dû partir plus tôt du terminus initial."
               },
               "en": {
                 "prompt": "Gap 12",
                 "options": [
-                  "The new departure initially applies only on weekdays.",
-                  "Planners therefore extended transfer time by five minutes.",
+                  "The train had to leave its origin earlier.",
                   "Groups register at least three working days ahead.",
+                  "The new departure initially applies only on weekdays.",
                   "At weekends the old timetable remained.",
+                  "Passengers often missed the connection at the hub.",
                   "Bike tickets are accepted subject to space.",
                   "After six weeks missed connections fell.",
-                  "The train had to leave its origin earlier.",
-                  "Passengers often missed the connection at the hub."
+                  "Planners therefore extended transfer time by five minutes."
                 ],
                 "why": "The train had to leave its origin earlier."
               },
               "ar": {
                 "prompt": "الفراغ 12",
                 "options": [
-                  "يسري الموعد الجديد أولا في أيام العمل فقط.",
-                  "لذلك زادت مهلة التبديل خمس دقائق.",
+                  "لذلك اضطر القطار للمغادرة أبكر.",
                   "تسجل المجموعات قبل ثلاثة أيام عمل.",
+                  "يسري الموعد الجديد أولا في أيام العمل فقط.",
                   "بقي الجدول القديم في عطلة الأسبوع.",
+                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
                   "تقبل تذاكر الدراجات حسب الأماكن المتاحة.",
                   "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
-                  "لذلك اضطر القطار للمغادرة أبكر.",
-                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية."
+                  "لذلك زادت مهلة التبديل خمس دقائق."
                 ],
                 "why": "لذلك اضطر القطار للمغادرة أبكر."
               }
@@ -671,58 +671,58 @@
             "id": "goethe-b2-m06-13",
             "prompt": "Lücke 13",
             "options": [
-              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
+              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
               "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
-              "Gruppen melden sich spätestens drei Werktage vorher an.",
               "Fahrradkarten werden nur bei freiem Platz anerkannt.",
-              "Dafür musste der Zug am Startbahnhof früher abfahren.",
               "Die neue Abfahrt gilt zunächst nur werktags.",
+              "Dafür musste der Zug am Startbahnhof früher abfahren.",
               "An Wochenenden blieb der alte Fahrplan bestehen.",
-              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse."
+              "Gruppen melden sich spätestens drei Werktage vorher an.",
+              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten."
             ],
-            "answer": 5,
+            "answer": 3,
             "why": "Die neue Abfahrt gilt zunächst nur werktags.",
             "evidence": "Die neue Abfahrt gilt zunächst nur werktags.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 13",
                 "options": [
-                  "La correspondance a donc été prolongée de cinq minutes.",
+                  "Après six semaines, les correspondances manquées ont diminué.",
                   "Les voyageurs manquaient souvent la correspondance au nœud.",
-                  "Les groupes s’inscrivent trois jours ouvrés avant.",
                   "Les billets vélo dépendent des places disponibles.",
-                  "Le train a dû partir plus tôt du terminus initial.",
                   "Le nouvel horaire ne vaut d’abord qu’en semaine.",
+                  "Le train a dû partir plus tôt du terminus initial.",
                   "Le week-end, l’ancien horaire est resté en vigueur.",
-                  "Après six semaines, les correspondances manquées ont diminué."
+                  "Les groupes s’inscrivent trois jours ouvrés avant.",
+                  "La correspondance a donc été prolongée de cinq minutes."
                 ],
                 "why": "Le nouvel horaire ne vaut d’abord qu’en semaine."
               },
               "en": {
                 "prompt": "Gap 13",
                 "options": [
-                  "Planners therefore extended transfer time by five minutes.",
+                  "After six weeks missed connections fell.",
                   "Passengers often missed the connection at the hub.",
-                  "Groups register at least three working days ahead.",
                   "Bike tickets are accepted subject to space.",
-                  "The train had to leave its origin earlier.",
                   "The new departure initially applies only on weekdays.",
+                  "The train had to leave its origin earlier.",
                   "At weekends the old timetable remained.",
-                  "After six weeks missed connections fell."
+                  "Groups register at least three working days ahead.",
+                  "Planners therefore extended transfer time by five minutes."
                 ],
                 "why": "The new departure initially applies only on weekdays."
               },
               "ar": {
                 "prompt": "الفراغ 13",
                 "options": [
-                  "لذلك زادت مهلة التبديل خمس دقائق.",
+                  "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
                   "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
-                  "تسجل المجموعات قبل ثلاثة أيام عمل.",
                   "تقبل تذاكر الدراجات حسب الأماكن المتاحة.",
-                  "لذلك اضطر القطار للمغادرة أبكر.",
                   "يسري الموعد الجديد أولا في أيام العمل فقط.",
+                  "لذلك اضطر القطار للمغادرة أبكر.",
                   "بقي الجدول القديم في عطلة الأسبوع.",
-                  "انخفضت الوصلات الفائتة بعد ستة أسابيع."
+                  "تسجل المجموعات قبل ثلاثة أيام عمل.",
+                  "لذلك زادت مهلة التبديل خمس دقائق."
                 ],
                 "why": "يسري الموعد الجديد أولا في أيام العمل فقط."
               }
@@ -733,13 +733,13 @@
             "prompt": "Lücke 14",
             "options": [
               "An Wochenenden blieb der alte Fahrplan bestehen.",
+              "Gruppen melden sich spätestens drei Werktage vorher an.",
+              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
+              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
+              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
               "Dafür musste der Zug am Startbahnhof früher abfahren.",
               "Die neue Abfahrt gilt zunächst nur werktags.",
-              "Gruppen melden sich spätestens drei Werktage vorher an.",
-              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
-              "Fahrradkarten werden nur bei freiem Platz anerkannt.",
-              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
-              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse."
+              "Fahrradkarten werden nur bei freiem Platz anerkannt."
             ],
             "answer": 0,
             "why": "An Wochenenden blieb der alte Fahrplan bestehen.",
@@ -749,13 +749,13 @@
                 "prompt": "Lacune 14",
                 "options": [
                   "Le week-end, l’ancien horaire est resté en vigueur.",
+                  "Les groupes s’inscrivent trois jours ouvrés avant.",
+                  "Après six semaines, les correspondances manquées ont diminué.",
+                  "Les voyageurs manquaient souvent la correspondance au nœud.",
+                  "La correspondance a donc été prolongée de cinq minutes.",
                   "Le train a dû partir plus tôt du terminus initial.",
                   "Le nouvel horaire ne vaut d’abord qu’en semaine.",
-                  "Les groupes s’inscrivent trois jours ouvrés avant.",
-                  "La correspondance a donc été prolongée de cinq minutes.",
-                  "Les billets vélo dépendent des places disponibles.",
-                  "Les voyageurs manquaient souvent la correspondance au nœud.",
-                  "Après six semaines, les correspondances manquées ont diminué."
+                  "Les billets vélo dépendent des places disponibles."
                 ],
                 "why": "Le week-end, l’ancien horaire est resté en vigueur."
               },
@@ -763,13 +763,13 @@
                 "prompt": "Gap 14",
                 "options": [
                   "At weekends the old timetable remained.",
+                  "Groups register at least three working days ahead.",
+                  "After six weeks missed connections fell.",
+                  "Passengers often missed the connection at the hub.",
+                  "Planners therefore extended transfer time by five minutes.",
                   "The train had to leave its origin earlier.",
                   "The new departure initially applies only on weekdays.",
-                  "Groups register at least three working days ahead.",
-                  "Planners therefore extended transfer time by five minutes.",
-                  "Bike tickets are accepted subject to space.",
-                  "Passengers often missed the connection at the hub.",
-                  "After six weeks missed connections fell."
+                  "Bike tickets are accepted subject to space."
                 ],
                 "why": "At weekends the old timetable remained."
               },
@@ -777,13 +777,13 @@
                 "prompt": "الفراغ 14",
                 "options": [
                   "بقي الجدول القديم في عطلة الأسبوع.",
+                  "تسجل المجموعات قبل ثلاثة أيام عمل.",
+                  "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
+                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
+                  "لذلك زادت مهلة التبديل خمس دقائق.",
                   "لذلك اضطر القطار للمغادرة أبكر.",
                   "يسري الموعد الجديد أولا في أيام العمل فقط.",
-                  "تسجل المجموعات قبل ثلاثة أيام عمل.",
-                  "لذلك زادت مهلة التبديل خمس دقائق.",
-                  "تقبل تذاكر الدراجات حسب الأماكن المتاحة.",
-                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
-                  "انخفضت الوصلات الفائتة بعد ستة أسابيع."
+                  "تقبل تذاكر الدراجات حسب الأماكن المتاحة."
                 ],
                 "why": "بقي الجدول القديم في عطلة الأسبوع."
               }
@@ -793,58 +793,58 @@
             "id": "goethe-b2-m06-15",
             "prompt": "Lücke 15",
             "options": [
+              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
+              "Gruppen melden sich spätestens drei Werktage vorher an.",
               "Fahrradkarten werden nur bei freiem Platz anerkannt.",
-              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
               "An Wochenenden blieb der alte Fahrplan bestehen.",
               "Dafür musste der Zug am Startbahnhof früher abfahren.",
-              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
-              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
-              "Gruppen melden sich spätestens drei Werktage vorher an.",
-              "Die neue Abfahrt gilt zunächst nur werktags."
+              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
+              "Die neue Abfahrt gilt zunächst nur werktags.",
+              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten."
             ],
-            "answer": 4,
+            "answer": 0,
             "why": "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
             "evidence": "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 15",
                 "options": [
+                  "Après six semaines, les correspondances manquées ont diminué.",
+                  "Les groupes s’inscrivent trois jours ouvrés avant.",
                   "Les billets vélo dépendent des places disponibles.",
-                  "Les voyageurs manquaient souvent la correspondance au nœud.",
                   "Le week-end, l’ancien horaire est resté en vigueur.",
                   "Le train a dû partir plus tôt du terminus initial.",
-                  "Après six semaines, les correspondances manquées ont diminué.",
-                  "La correspondance a donc été prolongée de cinq minutes.",
-                  "Les groupes s’inscrivent trois jours ouvrés avant.",
-                  "Le nouvel horaire ne vaut d’abord qu’en semaine."
+                  "Les voyageurs manquaient souvent la correspondance au nœud.",
+                  "Le nouvel horaire ne vaut d’abord qu’en semaine.",
+                  "La correspondance a donc été prolongée de cinq minutes."
                 ],
                 "why": "Après six semaines, les correspondances manquées ont diminué."
               },
               "en": {
                 "prompt": "Gap 15",
                 "options": [
+                  "After six weeks missed connections fell.",
+                  "Groups register at least three working days ahead.",
                   "Bike tickets are accepted subject to space.",
-                  "Passengers often missed the connection at the hub.",
                   "At weekends the old timetable remained.",
                   "The train had to leave its origin earlier.",
-                  "After six weeks missed connections fell.",
-                  "Planners therefore extended transfer time by five minutes.",
-                  "Groups register at least three working days ahead.",
-                  "The new departure initially applies only on weekdays."
+                  "Passengers often missed the connection at the hub.",
+                  "The new departure initially applies only on weekdays.",
+                  "Planners therefore extended transfer time by five minutes."
                 ],
                 "why": "After six weeks missed connections fell."
               },
               "ar": {
                 "prompt": "الفراغ 15",
                 "options": [
+                  "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
+                  "تسجل المجموعات قبل ثلاثة أيام عمل.",
                   "تقبل تذاكر الدراجات حسب الأماكن المتاحة.",
-                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
                   "بقي الجدول القديم في عطلة الأسبوع.",
                   "لذلك اضطر القطار للمغادرة أبكر.",
-                  "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
-                  "لذلك زادت مهلة التبديل خمس دقائق.",
-                  "تسجل المجموعات قبل ثلاثة أيام عمل.",
-                  "يسري الموعد الجديد أولا في أيام العمل فقط."
+                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
+                  "يسري الموعد الجديد أولا في أيام العمل فقط.",
+                  "لذلك زادت مهلة التبديل خمس دقائق."
                 ],
                 "why": "انخفضت الوصلات الفائتة بعد ستة أسابيع."
               }
@@ -855,7 +855,7 @@
           "fr": {
             "instruction": "Quels passages complètent le texte ? Deux restent inutilisés.",
             "texts": [
-              "Le rail a d’abord étudié les retards sur la ligne secondaire. [10] [11] [12] [13] [14] [15] Le rail décidera en décembre de la maintenir."
+              "Le rail a d’abord étudié les retards sur la ligne secondaire. [10] Tous les retards n’étaient pas décisifs. [11] Les horaires devaient être coordonnés. [12] L’ajustement concernait aussi le départ à l’autre bout. [13] Une exception concernait le week-end. [14] Le premier bilan est encourageant mais provisoire. [15] Le rail décidera en décembre de la maintenir."
             ],
             "titles": [
               "Trajets en trains régionaux"
@@ -864,7 +864,7 @@
           "en": {
             "instruction": "Which sentences fill the gaps? Two remain unused.",
             "texts": [
-              "The railway first examined delays on the branch line. [10] [11] [12] [13] [14] [15] The railway will decide in December whether to keep it."
+              "The railway first examined delays on the branch line. [10] Not every delay was decisive. [11] Timetables needed coordination. [12] The change also affected departure at the other end. [13] Weekend travellers had an exception. [14] The first results are encouraging but provisional. [15] The railway will decide in December whether to keep it."
             ],
             "titles": [
               "Commuting by regional train"
@@ -873,7 +873,7 @@
           "ar": {
             "instruction": "أي الجمل تكمل الفراغات؟ تبقى جملتان.",
             "texts": [
-              "درست الشركة أولا التأخيرات على الخط الفرعي. [10] [11] [12] [13] [14] [15] تقرر الشركة في ديسمبر إن كانت ستبقي التغيير."
+              "درست الشركة أولا التأخيرات على الخط الفرعي. [10] لم يكن كل تأخير حاسما. [11] كان يجب تنسيق الجداول. [12] شمل التعديل الانطلاق من الطرف الآخر. [13] كان للمسافرين في العطلة استثناء. [14] النتائج الأولى مشجعة لكنها مؤقتة. [15] تقرر الشركة في ديسمبر إن كانت ستبقي التغيير."
             ],
             "titles": [
               "التنقل بالقطارات الإقليمية"
@@ -883,7 +883,7 @@
         "texts": [
           {
             "title": "Pendeln mit Regionalzügen",
-            "body": "Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke. [10] [11] [12] [13] [14] [15] Ob die Änderung bleibt, entscheidet die Bahn im Dezember."
+            "body": "Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke. [10] Nicht jede Verspätung war dafür ausschlaggebend. [11] Die Fahrpläne mussten aufeinander abgestimmt werden. [12] Die Anpassung betraf auch die Abfahrt am anderen Ende. [13] Für Wochenendreisende gab es eine Ausnahme. [14] Die erste Bilanz ist ermutigend, aber noch vorläufig. [15] Ob die Änderung bleibt, entscheidet die Bahn im Dezember."
           }
         ]
       },
@@ -895,19 +895,19 @@
             "id": "goethe-b2-m06-16",
             "prompt": "Fahrradmitnahme",
             "options": [
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
               "Tickets gelten auch im Ersatzbus.",
+              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
               "Bei Ausfall des Aufzugs hilft das Servicepersonal."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
             "evidence": "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
             "translations": {
               "fr": {
                 "prompt": "transport vélo",
                 "options": [
-                  "Les vélos sont admis hors heures de pointe.",
                   "Les billets sont valables dans le bus de remplacement.",
+                  "Les vélos sont admis hors heures de pointe.",
                   "En cas de panne d’ascenseur le personnel aide."
                 ],
                 "why": "Les vélos sont admis hors heures de pointe."
@@ -915,8 +915,8 @@
               "en": {
                 "prompt": "bike carriage",
                 "options": [
-                  "Bikes may be carried outside peak hours.",
                   "Tickets also cover replacement buses.",
+                  "Bikes may be carried outside peak hours.",
                   "Service staff assist if the lift fails."
                 ],
                 "why": "Bikes may be carried outside peak hours."
@@ -924,8 +924,8 @@
               "ar": {
                 "prompt": "نقل الدراجة",
                 "options": [
-                  "تقبل الدراجات خارج أوقات الذروة.",
                   "تصلح التذاكر في حافلة البديل.",
+                  "تقبل الدراجات خارج أوقات الذروة.",
                   "يساعد الموظفون عند تعطل المصعد."
                 ],
                 "why": "تقبل الدراجات خارج أوقات الذروة."
@@ -936,38 +936,38 @@
             "id": "goethe-b2-m06-17",
             "prompt": "Gruppengröße",
             "options": [
-              "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
               "Im Ruheabteil sind Telefonate nicht gestattet.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig."
+              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
+              "Erstattungsanträge sind binnen sieben Tagen einzureichen."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
             "evidence": "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
             "translations": {
               "fr": {
                 "prompt": "taille groupe",
                 "options": [
-                  "Les remboursements sont demandés sous sept jours.",
                   "Les appels sont interdits en voiture calme.",
-                  "Les groupes dès dix personnes doivent s’inscrire."
+                  "Les groupes dès dix personnes doivent s’inscrire.",
+                  "Les remboursements sont demandés sous sept jours."
                 ],
                 "why": "Les groupes dès dix personnes doivent s’inscrire."
               },
               "en": {
                 "prompt": "group size",
                 "options": [
-                  "Refund claims must be filed within seven days.",
                   "Calls are not permitted in the quiet carriage.",
-                  "Groups of ten or more must register."
+                  "Groups of ten or more must register.",
+                  "Refund claims must be filed within seven days."
                 ],
                 "why": "Groups of ten or more must register."
               },
               "ar": {
                 "prompt": "حجم المجموعة",
                 "options": [
-                  "تقدم طلبات الاسترداد خلال سبعة أيام.",
                   "تمنع المكالمات في العربة الهادئة.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص."
+                  "يلزم تسجيل المجموعات من عشرة أشخاص.",
+                  "تقدم طلبات الاسترداد خلال سبعة أيام."
                 ],
                 "why": "يلزم تسجيل المجموعات من عشرة أشخاص."
               }
@@ -977,38 +977,38 @@
             "id": "goethe-b2-m06-18",
             "prompt": "Aufzugshilfe",
             "options": [
-              "Tickets gelten auch im Ersatzbus.",
               "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden."
+              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
+              "Tickets gelten auch im Ersatzbus."
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
             "evidence": "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
             "translations": {
               "fr": {
                 "prompt": "aide ascenseur",
                 "options": [
-                  "Les billets sont valables dans le bus de remplacement.",
                   "En cas de panne d’ascenseur le personnel aide.",
-                  "Les vélos sont admis hors heures de pointe."
+                  "Les vélos sont admis hors heures de pointe.",
+                  "Les billets sont valables dans le bus de remplacement."
                 ],
                 "why": "En cas de panne d’ascenseur le personnel aide."
               },
               "en": {
                 "prompt": "lift help",
                 "options": [
-                  "Tickets also cover replacement buses.",
                   "Service staff assist if the lift fails.",
-                  "Bikes may be carried outside peak hours."
+                  "Bikes may be carried outside peak hours.",
+                  "Tickets also cover replacement buses."
                 ],
                 "why": "Service staff assist if the lift fails."
               },
               "ar": {
                 "prompt": "مساعدة المصعد",
                 "options": [
-                  "تصلح التذاكر في حافلة البديل.",
                   "يساعد الموظفون عند تعطل المصعد.",
-                  "تقبل الدراجات خارج أوقات الذروة."
+                  "تقبل الدراجات خارج أوقات الذروة.",
+                  "تصلح التذاكر في حافلة البديل."
                 ],
                 "why": "يساعد الموظفون عند تعطل المصعد."
               }
@@ -1018,38 +1018,38 @@
             "id": "goethe-b2-m06-19",
             "prompt": "Telefonverbot",
             "options": [
+              "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
               "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
-              "Im Ruheabteil sind Telefonate nicht gestattet.",
-              "Erstattungsanträge sind binnen sieben Tagen einzureichen."
+              "Im Ruheabteil sind Telefonate nicht gestattet."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Im Ruheabteil sind Telefonate nicht gestattet.",
             "evidence": "Im Ruheabteil sind Telefonate nicht gestattet.",
             "translations": {
               "fr": {
                 "prompt": "appels interdits",
                 "options": [
+                  "Les remboursements sont demandés sous sept jours.",
                   "Les groupes dès dix personnes doivent s’inscrire.",
-                  "Les appels sont interdits en voiture calme.",
-                  "Les remboursements sont demandés sous sept jours."
+                  "Les appels sont interdits en voiture calme."
                 ],
                 "why": "Les appels sont interdits en voiture calme."
               },
               "en": {
                 "prompt": "call ban",
                 "options": [
+                  "Refund claims must be filed within seven days.",
                   "Groups of ten or more must register.",
-                  "Calls are not permitted in the quiet carriage.",
-                  "Refund claims must be filed within seven days."
+                  "Calls are not permitted in the quiet carriage."
                 ],
                 "why": "Calls are not permitted in the quiet carriage."
               },
               "ar": {
                 "prompt": "منع الاتصال",
                 "options": [
+                  "تقدم طلبات الاسترداد خلال سبعة أيام.",
                   "يلزم تسجيل المجموعات من عشرة أشخاص.",
-                  "تمنع المكالمات في العربة الهادئة.",
-                  "تقدم طلبات الاسترداد خلال سبعة أيام."
+                  "تمنع المكالمات في العربة الهادئة."
                 ],
                 "why": "تمنع المكالمات في العربة الهادئة."
               }
@@ -1060,10 +1060,10 @@
             "prompt": "Ersatzverkehr",
             "options": [
               "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Tickets gelten auch im Ersatzbus.",
-              "Bei Ausfall des Aufzugs hilft das Servicepersonal."
+              "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
+              "Tickets gelten auch im Ersatzbus."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Tickets gelten auch im Ersatzbus.",
             "evidence": "Tickets gelten auch im Ersatzbus.",
             "translations": {
@@ -1071,8 +1071,8 @@
                 "prompt": "transport remplacement",
                 "options": [
                   "Les vélos sont admis hors heures de pointe.",
-                  "Les billets sont valables dans le bus de remplacement.",
-                  "En cas de panne d’ascenseur le personnel aide."
+                  "En cas de panne d’ascenseur le personnel aide.",
+                  "Les billets sont valables dans le bus de remplacement."
                 ],
                 "why": "Les billets sont valables dans le bus de remplacement."
               },
@@ -1080,8 +1080,8 @@
                 "prompt": "replacement service",
                 "options": [
                   "Bikes may be carried outside peak hours.",
-                  "Tickets also cover replacement buses.",
-                  "Service staff assist if the lift fails."
+                  "Service staff assist if the lift fails.",
+                  "Tickets also cover replacement buses."
                 ],
                 "why": "Tickets also cover replacement buses."
               },
@@ -1089,8 +1089,8 @@
                 "prompt": "نقل بديل",
                 "options": [
                   "تقبل الدراجات خارج أوقات الذروة.",
-                  "تصلح التذاكر في حافلة البديل.",
-                  "يساعد الموظفون عند تعطل المصعد."
+                  "يساعد الموظفون عند تعطل المصعد.",
+                  "تصلح التذاكر في حافلة البديل."
                 ],
                 "why": "تصلح التذاكر في حافلة البديل."
               }
@@ -1100,38 +1100,38 @@
             "id": "goethe-b2-m06-21",
             "prompt": "Erstattungsfrist",
             "options": [
+              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
               "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
-              "Im Ruheabteil sind Telefonate nicht gestattet.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig."
+              "Im Ruheabteil sind Telefonate nicht gestattet."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
             "evidence": "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
             "translations": {
               "fr": {
                 "prompt": "délai remboursement",
                 "options": [
+                  "Les groupes dès dix personnes doivent s’inscrire.",
                   "Les remboursements sont demandés sous sept jours.",
-                  "Les appels sont interdits en voiture calme.",
-                  "Les groupes dès dix personnes doivent s’inscrire."
+                  "Les appels sont interdits en voiture calme."
                 ],
                 "why": "Les remboursements sont demandés sous sept jours."
               },
               "en": {
                 "prompt": "refund deadline",
                 "options": [
+                  "Groups of ten or more must register.",
                   "Refund claims must be filed within seven days.",
-                  "Calls are not permitted in the quiet carriage.",
-                  "Groups of ten or more must register."
+                  "Calls are not permitted in the quiet carriage."
                 ],
                 "why": "Refund claims must be filed within seven days."
               },
               "ar": {
                 "prompt": "مهلة الاسترداد",
                 "options": [
+                  "يلزم تسجيل المجموعات من عشرة أشخاص.",
                   "تقدم طلبات الاسترداد خلال سبعة أيام.",
-                  "تمنع المكالمات في العربة الهادئة.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص."
+                  "تمنع المكالمات في العربة الهادئة."
                 ],
                 "why": "تقدم طلبات الاسترداد خلال سبعة أيام."
               }
@@ -1142,7 +1142,7 @@
           "fr": {
             "instruction": "Quelle proposition répond à la question selon le rapport ?",
             "texts": [
-              "Les vélos sont admis hors heures de pointe. Les groupes dès dix personnes doivent s’inscrire. En cas de panne d’ascenseur le personnel aide. Les appels sont interdits en voiture calme. Les billets sont valables dans le bus de remplacement. Les remboursements sont demandés sous sept jours."
+              "Des travaux obligent les voyageurs à revoir leur trajet. Le réseau a publié des règles provisoires. Les vélos sont admis hors heures de pointe. Les groupes dès dix personnes doivent s’inscrire. En cas de panne d’ascenseur le personnel aide. Les appels sont interdits en voiture calme. Les billets sont valables dans le bus de remplacement. Les remboursements sont demandés sous sept jours."
             ],
             "titles": [
               "Trajets en trains régionaux"
@@ -1151,7 +1151,7 @@
           "en": {
             "instruction": "Which statement answers the question according to the report?",
             "texts": [
-              "Bikes may be carried outside peak hours. Groups of ten or more must register. Service staff assist if the lift fails. Calls are not permitted in the quiet carriage. Tickets also cover replacement buses. Refund claims must be filed within seven days."
+              "Construction forces travellers to replan routes. The transport network published temporary rules. Bikes may be carried outside peak hours. Groups of ten or more must register. Service staff assist if the lift fails. Calls are not permitted in the quiet carriage. Tickets also cover replacement buses. Refund claims must be filed within seven days."
             ],
             "titles": [
               "Commuting by regional train"
@@ -1160,7 +1160,7 @@
           "ar": {
             "instruction": "أي عبارة تجيب عن السؤال وفق التقرير؟",
             "texts": [
-              "تقبل الدراجات خارج أوقات الذروة. يلزم تسجيل المجموعات من عشرة أشخاص. يساعد الموظفون عند تعطل المصعد. تمنع المكالمات في العربة الهادئة. تصلح التذاكر في حافلة البديل. تقدم طلبات الاسترداد خلال سبعة أيام."
+              "تجبر الأشغال المسافرين على إعادة تخطيط الطريق. نشر اتحاد النقل قواعد مؤقتة. تقبل الدراجات خارج أوقات الذروة. يلزم تسجيل المجموعات من عشرة أشخاص. يساعد الموظفون عند تعطل المصعد. تمنع المكالمات في العربة الهادئة. تصلح التذاكر في حافلة البديل. تقدم طلبات الاسترداد خلال سبعة أيام."
             ],
             "titles": [
               "التنقل بالقطارات الإقليمية"
@@ -1170,7 +1170,7 @@
         "texts": [
           {
             "title": "Pendeln mit Regionalzügen",
-            "body": "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden. Für Gruppen ab zehn Personen ist eine Anmeldung nötig. Bei Ausfall des Aufzugs hilft das Servicepersonal. Im Ruheabteil sind Telefonate nicht gestattet. Tickets gelten auch im Ersatzbus. Erstattungsanträge sind binnen sieben Tagen einzureichen."
+            "body": "Wegen Bauarbeiten müssen Reisende ihre Route neu planen. Der Verkehrsverbund hat für die Übergangszeit besondere Regeln veröffentlicht. Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden. Für Gruppen ab zehn Personen ist eine Anmeldung nötig. Bei Ausfall des Aufzugs hilft das Servicepersonal. Im Ruheabteil sind Telefonate nicht gestattet. Tickets gelten auch im Ersatzbus. Erstattungsanträge sind binnen sieben Tagen einzureichen."
           }
         ]
       },
@@ -1182,12 +1182,12 @@
             "id": "goethe-b2-m06-22",
             "prompt": "Anschlüsse",
             "options": [
-              "d",
               "e",
+              "b",
+              "d",
+              "g",
               "c",
               "f",
-              "g",
-              "b",
               "a"
             ],
             "answer": 6,
@@ -1197,12 +1197,12 @@
               "fr": {
                 "prompt": "correspondances",
                 "options": [
-                  "d",
                   "e",
+                  "b",
+                  "d",
+                  "g",
                   "c",
                   "f",
-                  "g",
-                  "b",
                   "a"
                 ],
                 "why": "La fréquence compte plus qu’un abonnement bon marché."
@@ -1210,12 +1210,12 @@
               "en": {
                 "prompt": "connections",
                 "options": [
-                  "d",
                   "e",
+                  "b",
+                  "d",
+                  "g",
                   "c",
                   "f",
-                  "g",
-                  "b",
                   "a"
                 ],
                 "why": "Frequent services matter more than cheap monthly tickets."
@@ -1223,12 +1223,12 @@
               "ar": {
                 "prompt": "وصلات",
                 "options": [
-                  "d",
                   "e",
+                  "b",
+                  "d",
+                  "g",
                   "c",
                   "f",
-                  "g",
-                  "b",
                   "a"
                 ],
                 "why": "تواتر الرحلات أهم من اشتراك رخيص."
@@ -1239,54 +1239,54 @@
             "id": "goethe-b2-m06-23",
             "prompt": "Wartezeit",
             "options": [
-              "e",
               "b",
-              "d",
-              "g",
               "c",
+              "a",
               "f",
-              "a"
+              "d",
+              "e",
+              "g"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Anschlüsse sollten bei kleinen Verspätungen warten.",
             "evidence": "Anschlüsse sollten bei kleinen Verspätungen warten.",
             "translations": {
               "fr": {
                 "prompt": "attente",
                 "options": [
-                  "e",
                   "b",
-                  "d",
-                  "g",
                   "c",
+                  "a",
                   "f",
-                  "a"
+                  "d",
+                  "e",
+                  "g"
                 ],
                 "why": "Les correspondances devraient attendre en cas de petit retard."
               },
               "en": {
                 "prompt": "waiting",
                 "options": [
-                  "e",
                   "b",
-                  "d",
-                  "g",
                   "c",
+                  "a",
                   "f",
-                  "a"
+                  "d",
+                  "e",
+                  "g"
                 ],
                 "why": "Connections should wait for minor delays."
               },
               "ar": {
                 "prompt": "انتظار",
                 "options": [
-                  "e",
                   "b",
-                  "d",
-                  "g",
                   "c",
+                  "a",
                   "f",
-                  "a"
+                  "d",
+                  "e",
+                  "g"
                 ],
                 "why": "ينبغي انتظار التأخيرات الصغيرة."
               }
@@ -1296,54 +1296,54 @@
             "id": "goethe-b2-m06-24",
             "prompt": "Barrierefreiheit",
             "options": [
-              "b",
-              "c",
-              "a",
-              "f",
               "d",
-              "e",
-              "g"
+              "f",
+              "c",
+              "b",
+              "a",
+              "g",
+              "e"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Barrierefreiheit muss schon bei der Planung berücksichtigt werden.",
             "evidence": "Barrierefreiheit muss schon bei der Planung berücksichtigt werden.",
             "translations": {
               "fr": {
                 "prompt": "accessibilité",
                 "options": [
-                  "b",
-                  "c",
-                  "a",
-                  "f",
                   "d",
-                  "e",
-                  "g"
+                  "f",
+                  "c",
+                  "b",
+                  "a",
+                  "g",
+                  "e"
                 ],
                 "why": "L’accessibilité doit être prévue dès la conception."
               },
               "en": {
                 "prompt": "accessibility",
                 "options": [
-                  "b",
-                  "c",
-                  "a",
-                  "f",
                   "d",
-                  "e",
-                  "g"
+                  "f",
+                  "c",
+                  "b",
+                  "a",
+                  "g",
+                  "e"
                 ],
                 "why": "Accessibility must be planned from the start."
               },
               "ar": {
                 "prompt": "سهولة الوصول",
                 "options": [
-                  "b",
-                  "c",
-                  "a",
-                  "f",
                   "d",
-                  "e",
-                  "g"
+                  "f",
+                  "c",
+                  "b",
+                  "a",
+                  "g",
+                  "e"
                 ],
                 "why": "يجب مراعاة سهولة الوصول منذ التخطيط."
               }
@@ -1355,11 +1355,11 @@
             "options": [
               "d",
               "f",
+              "e",
               "c",
-              "b",
-              "a",
               "g",
-              "e"
+              "a",
+              "b"
             ],
             "answer": 0,
             "why": "Für längere Strecken bevorzuge ich einen Sitzplatz mit Tisch.",
@@ -1370,11 +1370,11 @@
                 "options": [
                   "d",
                   "f",
+                  "e",
                   "c",
-                  "b",
-                  "a",
                   "g",
-                  "e"
+                  "a",
+                  "b"
                 ],
                 "why": "Sur les longs trajets je préfère une table."
               },
@@ -1383,11 +1383,11 @@
                 "options": [
                   "d",
                   "f",
+                  "e",
                   "c",
-                  "b",
-                  "a",
                   "g",
-                  "e"
+                  "a",
+                  "b"
                 ],
                 "why": "I prefer a table seat on longer journeys."
               },
@@ -1396,11 +1396,11 @@
                 "options": [
                   "d",
                   "f",
+                  "e",
                   "c",
-                  "b",
-                  "a",
                   "g",
-                  "e"
+                  "a",
+                  "b"
                 ],
                 "why": "أفضل مقعدا بطاولة للرحلات الطويلة."
               }
@@ -1411,11 +1411,11 @@
             "prompt": "Ansagen",
             "options": [
               "d",
-              "f",
-              "e",
               "c",
-              "g",
+              "e",
               "a",
+              "f",
+              "g",
               "b"
             ],
             "answer": 2,
@@ -1426,11 +1426,11 @@
                 "prompt": "annonces",
                 "options": [
                   "d",
-                  "f",
-                  "e",
                   "c",
-                  "g",
+                  "e",
                   "a",
+                  "f",
+                  "g",
                   "b"
                 ],
                 "why": "Une application ne remplace pas une annonce claire."
@@ -1439,11 +1439,11 @@
                 "prompt": "announcements",
                 "options": [
                   "d",
-                  "f",
-                  "e",
                   "c",
-                  "g",
+                  "e",
                   "a",
+                  "f",
+                  "g",
                   "b"
                 ],
                 "why": "An app cannot replace a clear platform announcement."
@@ -1452,11 +1452,11 @@
                 "prompt": "إعلانات",
                 "options": [
                   "d",
-                  "f",
-                  "e",
                   "c",
-                  "g",
+                  "e",
                   "a",
+                  "f",
+                  "g",
                   "b"
                 ],
                 "why": "لا يحل التطبيق محل إعلان واضح."
@@ -1467,54 +1467,54 @@
             "id": "goethe-b2-m06-27",
             "prompt": "Wochenendverkehr",
             "options": [
-              "d",
-              "c",
-              "e",
               "a",
-              "f",
+              "d",
+              "b",
+              "c",
               "g",
-              "b"
+              "e",
+              "f"
             ],
-            "answer": 4,
+            "answer": 6,
             "why": "Wochenendpendler dürfen bei der Planung nicht fehlen.",
             "evidence": "Wochenendpendler dürfen bei der Planung nicht fehlen.",
             "translations": {
               "fr": {
                 "prompt": "trafic week-end",
                 "options": [
-                  "d",
-                  "c",
-                  "e",
                   "a",
-                  "f",
+                  "d",
+                  "b",
+                  "c",
                   "g",
-                  "b"
+                  "e",
+                  "f"
                 ],
                 "why": "Il faut inclure les voyageurs du week-end."
               },
               "en": {
                 "prompt": "weekend travel",
                 "options": [
-                  "d",
-                  "c",
-                  "e",
                   "a",
-                  "f",
+                  "d",
+                  "b",
+                  "c",
                   "g",
-                  "b"
+                  "e",
+                  "f"
                 ],
                 "why": "Weekend commuters must be included in planning."
               },
               "ar": {
                 "prompt": "رحلات العطلة",
                 "options": [
-                  "d",
-                  "c",
-                  "e",
                   "a",
-                  "f",
+                  "d",
+                  "b",
+                  "c",
                   "g",
-                  "b"
+                  "e",
+                  "f"
                 ],
                 "why": "يجب عدم إغفال مسافري عطلة الأسبوع."
               }
@@ -1619,16 +1619,20 @@
       },
       {
         "title": "Teil 5 · Regelungen",
-        "instruction": "Welche Regel passt zur Situation? Eine Regel bleibt übrig.",
+        "instruction": "Welche Überschrift passt zum Absatz? Fünf Überschriften bleiben übrig.",
         "questions": [
           {
             "id": "goethe-b2-m06-28",
             "prompt": "Gruppen melden sich spätestens drei Werktage vorher an.",
             "options": [
-              "a",
-              "d",
-              "b",
-              "c"
+              "Gruppenanmeldung",
+              "Anschlüsse",
+              "Telefonverbot",
+              "Aufzugshilfe",
+              "Gruppengröße",
+              "Erstattungsbeleg",
+              "Fahrradkarte",
+              "Fahrradmitnahme"
             ],
             "answer": 0,
             "why": "Gruppen melden sich spätestens drei Werktage vorher an.",
@@ -1637,30 +1641,42 @@
               "fr": {
                 "prompt": "Les groupes s’inscrivent trois jours ouvrés avant.",
                 "options": [
-                  "a",
-                  "d",
-                  "b",
-                  "c"
+                  "inscription groupe",
+                  "correspondances",
+                  "appels interdits",
+                  "aide ascenseur",
+                  "taille groupe",
+                  "justificatif remboursement",
+                  "billet vélo",
+                  "transport vélo"
                 ],
                 "why": "Les groupes s’inscrivent trois jours ouvrés avant."
               },
               "en": {
                 "prompt": "Groups register at least three working days ahead.",
                 "options": [
-                  "a",
-                  "d",
-                  "b",
-                  "c"
+                  "group booking",
+                  "connections",
+                  "call ban",
+                  "lift help",
+                  "group size",
+                  "refund receipt",
+                  "bike ticket",
+                  "bike carriage"
                 ],
                 "why": "Groups register at least three working days ahead."
               },
               "ar": {
                 "prompt": "تسجل المجموعات قبل ثلاثة أيام عمل.",
                 "options": [
-                  "a",
-                  "d",
-                  "b",
-                  "c"
+                  "تسجيل جماعي",
+                  "وصلات",
+                  "منع الاتصال",
+                  "مساعدة المصعد",
+                  "حجم المجموعة",
+                  "إيصال الاسترداد",
+                  "تذكرة الدراجة",
+                  "نقل الدراجة"
                 ],
                 "why": "تسجل المجموعات قبل ثلاثة أيام عمل."
               }
@@ -1670,42 +1686,58 @@
             "id": "goethe-b2-m06-29",
             "prompt": "Fahrradkarten werden nur bei freiem Platz anerkannt.",
             "options": [
-              "d",
-              "c",
-              "b",
-              "a"
+              "Fahrradmitnahme",
+              "Gruppenanmeldung",
+              "Gruppengröße",
+              "Aufzugshilfe",
+              "Anschlüsse",
+              "Erstattungsbeleg",
+              "Fahrradkarte",
+              "Telefonverbot"
             ],
-            "answer": 2,
+            "answer": 6,
             "why": "Fahrradkarten werden nur bei freiem Platz anerkannt.",
             "evidence": "Fahrradkarten werden nur bei freiem Platz anerkannt.",
             "translations": {
               "fr": {
                 "prompt": "Les billets vélo dépendent des places disponibles.",
                 "options": [
-                  "d",
-                  "c",
-                  "b",
-                  "a"
+                  "transport vélo",
+                  "inscription groupe",
+                  "taille groupe",
+                  "aide ascenseur",
+                  "correspondances",
+                  "justificatif remboursement",
+                  "billet vélo",
+                  "appels interdits"
                 ],
                 "why": "Les billets vélo dépendent des places disponibles."
               },
               "en": {
                 "prompt": "Bike tickets are accepted subject to space.",
                 "options": [
-                  "d",
-                  "c",
-                  "b",
-                  "a"
+                  "bike carriage",
+                  "group booking",
+                  "group size",
+                  "lift help",
+                  "connections",
+                  "refund receipt",
+                  "bike ticket",
+                  "call ban"
                 ],
                 "why": "Bike tickets are accepted subject to space."
               },
               "ar": {
                 "prompt": "تقبل تذاكر الدراجات حسب الأماكن المتاحة.",
                 "options": [
-                  "d",
-                  "c",
-                  "b",
-                  "a"
+                  "نقل الدراجة",
+                  "تسجيل جماعي",
+                  "حجم المجموعة",
+                  "مساعدة المصعد",
+                  "وصلات",
+                  "إيصال الاسترداد",
+                  "تذكرة الدراجة",
+                  "منع الاتصال"
                 ],
                 "why": "تقبل تذاكر الدراجات حسب الأماكن المتاحة."
               }
@@ -1715,42 +1747,58 @@
             "id": "goethe-b2-m06-30",
             "prompt": "Für Erstattungen ist ein Beleg nötig.",
             "options": [
-              "d",
-              "b",
-              "c",
-              "a"
+              "Gruppenanmeldung",
+              "Erstattungsbeleg",
+              "Gruppengröße",
+              "Anschlüsse",
+              "Fahrradmitnahme",
+              "Aufzugshilfe",
+              "Telefonverbot",
+              "Fahrradkarte"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Für Erstattungen ist ein Beleg nötig.",
             "evidence": "Für Erstattungen ist ein Beleg nötig.",
             "translations": {
               "fr": {
                 "prompt": "Un justificatif est requis pour le remboursement.",
                 "options": [
-                  "d",
-                  "b",
-                  "c",
-                  "a"
+                  "inscription groupe",
+                  "justificatif remboursement",
+                  "taille groupe",
+                  "correspondances",
+                  "transport vélo",
+                  "aide ascenseur",
+                  "appels interdits",
+                  "billet vélo"
                 ],
                 "why": "Un justificatif est requis pour le remboursement."
               },
               "en": {
                 "prompt": "Refunds require a receipt.",
                 "options": [
-                  "d",
-                  "b",
-                  "c",
-                  "a"
+                  "group booking",
+                  "refund receipt",
+                  "group size",
+                  "connections",
+                  "bike carriage",
+                  "lift help",
+                  "call ban",
+                  "bike ticket"
                 ],
                 "why": "Refunds require a receipt."
               },
               "ar": {
                 "prompt": "يلزم إيصال للاسترداد.",
                 "options": [
-                  "d",
-                  "b",
-                  "c",
-                  "a"
+                  "تسجيل جماعي",
+                  "إيصال الاسترداد",
+                  "حجم المجموعة",
+                  "وصلات",
+                  "نقل الدراجة",
+                  "مساعدة المصعد",
+                  "منع الاتصال",
+                  "تذكرة الدراجة"
                 ],
                 "why": "يلزم إيصال للاسترداد."
               }
@@ -1759,75 +1807,45 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Quelle règle correspond à la situation ? Une règle reste inutilisée.",
+            "instruction": "Quel titre correspond au paragraphe ? Cinq titres restent inutilisés.",
             "texts": [
-              "Les groupes s’inscrivent trois jours ouvrés avant.",
-              "Les billets vélo dépendent des places disponibles.",
-              "Un justificatif est requis pour le remboursement.",
-              "Le bus de remplacement s’arrête devant l’entrée principale."
+              "a. appels interdits\nb. billet vélo\nc. aide ascenseur\nd. correspondances\ne. justificatif remboursement\nf. taille groupe\ng. transport vélo\nh. inscription groupe"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Sommaire"
             ]
           },
           "en": {
-            "instruction": "Which rule applies to the situation? One rule remains unused.",
+            "instruction": "Which heading fits the paragraph? Five headings remain unused.",
             "texts": [
-              "Groups register at least three working days ahead.",
-              "Bike tickets are accepted subject to space.",
-              "Refunds require a receipt.",
-              "The replacement bus stops at the main entrance."
+              "a. call ban\nb. bike ticket\nc. lift help\nd. connections\ne. refund receipt\nf. group size\ng. bike carriage\nh. group booking"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Contents"
             ]
           },
           "ar": {
-            "instruction": "أي قاعدة تناسب الموقف؟ تبقى قاعدة واحدة.",
+            "instruction": "أي عنوان يناسب الفقرة؟ تبقى خمسة عناوين دون استخدام.",
             "texts": [
-              "تسجل المجموعات قبل ثلاثة أيام عمل.",
-              "تقبل تذاكر الدراجات حسب الأماكن المتاحة.",
-              "يلزم إيصال للاسترداد.",
-              "تقف الحافلة البديلة أمام المدخل الرئيسي."
+              "a. منع الاتصال\nb. تذكرة الدراجة\nc. مساعدة المصعد\nd. وصلات\ne. إيصال الاسترداد\nf. حجم المجموعة\ng. نقل الدراجة\nh. تسجيل جماعي"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "الفهرس"
             ]
           }
         },
         "texts": [
           {
-            "title": "a",
-            "body": "Gruppen melden sich spätestens drei Werktage vorher an."
-          },
-          {
-            "title": "b",
-            "body": "Fahrradkarten werden nur bei freiem Platz anerkannt."
-          },
-          {
-            "title": "c",
-            "body": "Für Erstattungen ist ein Beleg nötig."
-          },
-          {
-            "title": "d",
-            "body": "Der Ersatzbus hält vor dem Haupteingang."
+            "title": "Inhaltsverzeichnis",
+            "body": "a. Telefonverbot\nb. Fahrradkarte\nc. Aufzugshilfe\nd. Anschlüsse\ne. Erstattungsbeleg\nf. Gruppengröße\ng. Fahrradmitnahme\nh. Gruppenanmeldung"
           }
         ]
       }
     ]
   },
   "hoeren": {
-    "title": "Hören",
-    "skill": "Hören",
+    "title": "hoeren",
+    "skill": "hoeren",
     "minutes": 40,
     "parts": [
       {
@@ -1836,83 +1854,79 @@
         "questions": [
           {
             "id": "goethe-b2-m06-31",
-            "prompt": "Fahrradmitnahme",
+            "prompt": "Als Termin war ab 10 Uhr vorgesehen.",
             "options": [
-              "Im Ruheabteil sind Telefonate nicht gestattet.",
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Bei Ausfall des Aufzugs hilft das Servicepersonal."
+              "Falsch",
+              "Richtig"
             ],
             "answer": 1,
-            "why": "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-            "evidence": "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
+            "why": "Hinweis für alle: Radmitnahme ist für ab 10 Uhr vorgesehen. Es gilt: nicht zur Hauptverkehrszeit.",
+            "evidence": "Hinweis für alle: Radmitnahme ist für ab 10 Uhr vorgesehen. Es gilt: nicht zur Hauptverkehrszeit.",
             "translations": {
               "fr": {
-                "prompt": "transport vélo",
+                "prompt": "Le créneau prévu est dès 10 h.",
                 "options": [
-                  "Les appels sont interdits en voiture calme.",
-                  "Les vélos sont admis hors heures de pointe.",
-                  "En cas de panne d’ascenseur le personnel aide."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les vélos sont admis hors heures de pointe."
+                "why": "Avis : Transport de vélos est prévu pour dès 10 h. Condition : Hors pointe."
               },
               "en": {
-                "prompt": "bike carriage",
+                "prompt": "The scheduled time is from 10 am.",
                 "options": [
-                  "Calls are not permitted in the quiet carriage.",
-                  "Bikes may be carried outside peak hours.",
-                  "Service staff assist if the lift fails."
+                  "False",
+                  "True"
                 ],
-                "why": "Bikes may be carried outside peak hours."
+                "why": "Notice: Bike carriage is scheduled for from 10 am. Condition: Off-peak only."
               },
               "ar": {
-                "prompt": "نقل الدراجة",
+                "prompt": "الموعد المحدد هو من العاشرة صباحا.",
                 "options": [
-                  "تمنع المكالمات في العربة الهادئة.",
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "يساعد الموظفون عند تعطل المصعد."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تقبل الدراجات خارج أوقات الذروة."
+                "why": "تنبيه: نقل الدراجات في من العاشرة صباحا. الشرط: خارج الذروة فقط."
               }
             }
           },
           {
             "id": "goethe-b2-m06-32",
-            "prompt": "Gruppengröße",
+            "prompt": "Welcher Termin gilt für Radmitnahme?",
             "options": [
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
-              "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
-              "Im Ruheabteil sind Telefonate nicht gestattet."
+              "ab 9 Uhr",
+              "Freitag",
+              "ab 10 Uhr"
             ],
-            "answer": 0,
-            "why": "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
-            "evidence": "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
+            "answer": 2,
+            "why": "Hinweis für alle: Radmitnahme ist für ab 10 Uhr vorgesehen. Es gilt: nicht zur Hauptverkehrszeit.",
+            "evidence": "Hinweis für alle: Radmitnahme ist für ab 10 Uhr vorgesehen. Es gilt: nicht zur Hauptverkehrszeit.",
             "translations": {
               "fr": {
-                "prompt": "taille groupe",
+                "prompt": "Quel créneau vaut pour Transport de vélos ?",
                 "options": [
-                  "Les groupes dès dix personnes doivent s’inscrire.",
-                  "En cas de panne d’ascenseur le personnel aide.",
-                  "Les appels sont interdits en voiture calme."
+                  "dès 9 h",
+                  "vendredi",
+                  "dès 10 h"
                 ],
-                "why": "Les groupes dès dix personnes doivent s’inscrire."
+                "why": "Avis : Transport de vélos est prévu pour dès 10 h. Condition : Hors pointe."
               },
               "en": {
-                "prompt": "group size",
+                "prompt": "When is Bike carriage?",
                 "options": [
-                  "Groups of ten or more must register.",
-                  "Service staff assist if the lift fails.",
-                  "Calls are not permitted in the quiet carriage."
+                  "from 9 am",
+                  "Friday",
+                  "from 10 am"
                 ],
-                "why": "Groups of ten or more must register."
+                "why": "Notice: Bike carriage is scheduled for from 10 am. Condition: Off-peak only."
               },
               "ar": {
-                "prompt": "حجم المجموعة",
+                "prompt": "متى موعد نقل الدراجات؟",
                 "options": [
-                  "يلزم تسجيل المجموعات من عشرة أشخاص.",
-                  "يساعد الموظفون عند تعطل المصعد.",
-                  "تمنع المكالمات في العربة الهادئة."
+                  "من التاسعة صباحا",
+                  "الجمعة",
+                  "من العاشرة صباحا"
                 ],
-                "why": "يلزم تسجيل المجموعات من عشرة أشخاص."
+                "why": "تنبيه: نقل الدراجات في من العاشرة صباحا. الشرط: خارج الذروة فقط."
               }
             }
           }
@@ -1928,11 +1942,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden. Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
+        "audio_transcript": "Hinweis für alle: Radmitnahme ist für ab 10 Uhr vorgesehen. Es gilt: nicht zur Hauptverkehrszeit.",
         "audio_translations": {
-          "fr": "Les vélos sont admis hors heures de pointe. Les groupes dès dix personnes doivent s’inscrire.",
-          "en": "Bikes may be carried outside peak hours. Groups of ten or more must register.",
-          "ar": "تقبل الدراجات خارج أوقات الذروة. يلزم تسجيل المجموعات من عشرة أشخاص."
+          "fr": "Avis : Transport de vélos est prévu pour dès 10 h. Condition : Hors pointe.",
+          "en": "Notice: Bike carriage is scheduled for from 10 am. Condition: Off-peak only.",
+          "ar": "تنبيه: نقل الدراجات في من العاشرة صباحا. الشرط: خارج الذروة فقط."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -1945,83 +1959,79 @@
         "questions": [
           {
             "id": "goethe-b2-m06-33",
-            "prompt": "Gruppengröße",
+            "prompt": "Als Termin war Samstag vorgesehen.",
             "options": [
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Im Ruheabteil sind Telefonate nicht gestattet.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 2,
-            "why": "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
-            "evidence": "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
+            "answer": 1,
+            "why": "Hinweis für alle: Gruppenfahrt ist für Freitag vorgesehen. Es gilt: ab zehn Personen anmelden.",
+            "evidence": "Hinweis für alle: Gruppenfahrt ist für Freitag vorgesehen. Es gilt: ab zehn Personen anmelden.",
             "translations": {
               "fr": {
-                "prompt": "taille groupe",
+                "prompt": "Le créneau prévu est samedi.",
                 "options": [
-                  "Les vélos sont admis hors heures de pointe.",
-                  "Les appels sont interdits en voiture calme.",
-                  "Les groupes dès dix personnes doivent s’inscrire."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Les groupes dès dix personnes doivent s’inscrire."
+                "why": "Avis : Voyage en groupe est prévu pour vendredi. Condition : Inscription dès dix personnes."
               },
               "en": {
-                "prompt": "group size",
+                "prompt": "The scheduled time is Saturday.",
                 "options": [
-                  "Bikes may be carried outside peak hours.",
-                  "Calls are not permitted in the quiet carriage.",
-                  "Groups of ten or more must register."
+                  "True",
+                  "False"
                 ],
-                "why": "Groups of ten or more must register."
+                "why": "Notice: Group journey is scheduled for Friday. Condition: Register from ten people."
               },
               "ar": {
-                "prompt": "حجم المجموعة",
+                "prompt": "الموعد المحدد هو السبت.",
                 "options": [
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "تمنع المكالمات في العربة الهادئة.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "يلزم تسجيل المجموعات من عشرة أشخاص."
+                "why": "تنبيه: رحلة جماعية في الجمعة. الشرط: التسجيل من عشرة أشخاص."
               }
             }
           },
           {
             "id": "goethe-b2-m06-34",
-            "prompt": "Aufzugshilfe",
+            "prompt": "Welcher Termin gilt für Gruppenfahrt?",
             "options": [
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Im Ruheabteil sind Telefonate nicht gestattet.",
-              "Bei Ausfall des Aufzugs hilft das Servicepersonal."
+              "Freitag",
+              "Samstag",
+              "ab 10 Uhr"
             ],
-            "answer": 2,
-            "why": "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
-            "evidence": "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
+            "answer": 0,
+            "why": "Hinweis für alle: Gruppenfahrt ist für Freitag vorgesehen. Es gilt: ab zehn Personen anmelden.",
+            "evidence": "Hinweis für alle: Gruppenfahrt ist für Freitag vorgesehen. Es gilt: ab zehn Personen anmelden.",
             "translations": {
               "fr": {
-                "prompt": "aide ascenseur",
+                "prompt": "Quel créneau vaut pour Voyage en groupe ?",
                 "options": [
-                  "Les vélos sont admis hors heures de pointe.",
-                  "Les appels sont interdits en voiture calme.",
-                  "En cas de panne d’ascenseur le personnel aide."
+                  "vendredi",
+                  "samedi",
+                  "dès 10 h"
                 ],
-                "why": "En cas de panne d’ascenseur le personnel aide."
+                "why": "Avis : Voyage en groupe est prévu pour vendredi. Condition : Inscription dès dix personnes."
               },
               "en": {
-                "prompt": "lift help",
+                "prompt": "When is Group journey?",
                 "options": [
-                  "Bikes may be carried outside peak hours.",
-                  "Calls are not permitted in the quiet carriage.",
-                  "Service staff assist if the lift fails."
+                  "Friday",
+                  "Saturday",
+                  "from 10 am"
                 ],
-                "why": "Service staff assist if the lift fails."
+                "why": "Notice: Group journey is scheduled for Friday. Condition: Register from ten people."
               },
               "ar": {
-                "prompt": "مساعدة المصعد",
+                "prompt": "متى موعد رحلة جماعية؟",
                 "options": [
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "تمنع المكالمات في العربة الهادئة.",
-                  "يساعد الموظفون عند تعطل المصعد."
+                  "الجمعة",
+                  "السبت",
+                  "من العاشرة صباحا"
                 ],
-                "why": "يساعد الموظفون عند تعطل المصعد."
+                "why": "تنبيه: رحلة جماعية في الجمعة. الشرط: التسجيل من عشرة أشخاص."
               }
             }
           }
@@ -2037,11 +2047,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Für Gruppen ab zehn Personen ist eine Anmeldung nötig. Bei Ausfall des Aufzugs hilft das Servicepersonal.",
+        "audio_transcript": "Hinweis für alle: Gruppenfahrt ist für Freitag vorgesehen. Es gilt: ab zehn Personen anmelden.",
         "audio_translations": {
-          "fr": "Les groupes dès dix personnes doivent s’inscrire. En cas de panne d’ascenseur le personnel aide.",
-          "en": "Groups of ten or more must register. Service staff assist if the lift fails.",
-          "ar": "يلزم تسجيل المجموعات من عشرة أشخاص. يساعد الموظفون عند تعطل المصعد."
+          "fr": "Avis : Voyage en groupe est prévu pour vendredi. Condition : Inscription dès dix personnes.",
+          "en": "Notice: Group journey is scheduled for Friday. Condition: Register from ten people.",
+          "ar": "تنبيه: رحلة جماعية في الجمعة. الشرط: التسجيل من عشرة أشخاص."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2054,83 +2064,79 @@
         "questions": [
           {
             "id": "goethe-b2-m06-35",
-            "prompt": "Aufzugshilfe",
+            "prompt": "Als Termin war 8 Uhr vorgesehen.",
             "options": [
-              "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig."
+              "Richtig",
+              "Falsch"
             ],
             "answer": 0,
-            "why": "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
-            "evidence": "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
+            "why": "Hinweis für alle: Aufzugservice ist für 8 Uhr vorgesehen. Es gilt: am Bahnsteig anfragen.",
+            "evidence": "Hinweis für alle: Aufzugservice ist für 8 Uhr vorgesehen. Es gilt: am Bahnsteig anfragen.",
             "translations": {
               "fr": {
-                "prompt": "aide ascenseur",
+                "prompt": "Le créneau prévu est 8 h.",
                 "options": [
-                  "En cas de panne d’ascenseur le personnel aide.",
-                  "Les vélos sont admis hors heures de pointe.",
-                  "Les groupes dès dix personnes doivent s’inscrire."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "En cas de panne d’ascenseur le personnel aide."
+                "why": "Avis : Service ascenseur est prévu pour 8 h. Condition : Demander sur le quai."
               },
               "en": {
-                "prompt": "lift help",
+                "prompt": "The scheduled time is 8 am.",
                 "options": [
-                  "Service staff assist if the lift fails.",
-                  "Bikes may be carried outside peak hours.",
-                  "Groups of ten or more must register."
+                  "True",
+                  "False"
                 ],
-                "why": "Service staff assist if the lift fails."
+                "why": "Notice: Lift assistance is scheduled for 8 am. Condition: Ask on the platform."
               },
               "ar": {
-                "prompt": "مساعدة المصعد",
+                "prompt": "الموعد المحدد هو الثامنة صباحا.",
                 "options": [
-                  "يساعد الموظفون عند تعطل المصعد.",
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "يساعد الموظفون عند تعطل المصعد."
+                "why": "تنبيه: مساعدة المصعد في الثامنة صباحا. الشرط: اسأل على الرصيف."
               }
             }
           },
           {
             "id": "goethe-b2-m06-36",
-            "prompt": "Telefonverbot",
+            "prompt": "Welcher Termin gilt für Aufzugservice?",
             "options": [
-              "Im Ruheabteil sind Telefonate nicht gestattet.",
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig."
+              "ab 10 Uhr",
+              "9 Uhr",
+              "8 Uhr"
             ],
-            "answer": 0,
-            "why": "Im Ruheabteil sind Telefonate nicht gestattet.",
-            "evidence": "Im Ruheabteil sind Telefonate nicht gestattet.",
+            "answer": 2,
+            "why": "Hinweis für alle: Aufzugservice ist für 8 Uhr vorgesehen. Es gilt: am Bahnsteig anfragen.",
+            "evidence": "Hinweis für alle: Aufzugservice ist für 8 Uhr vorgesehen. Es gilt: am Bahnsteig anfragen.",
             "translations": {
               "fr": {
-                "prompt": "appels interdits",
+                "prompt": "Quel créneau vaut pour Service ascenseur ?",
                 "options": [
-                  "Les appels sont interdits en voiture calme.",
-                  "Les vélos sont admis hors heures de pointe.",
-                  "Les groupes dès dix personnes doivent s’inscrire."
+                  "dès 10 h",
+                  "9 h",
+                  "8 h"
                 ],
-                "why": "Les appels sont interdits en voiture calme."
+                "why": "Avis : Service ascenseur est prévu pour 8 h. Condition : Demander sur le quai."
               },
               "en": {
-                "prompt": "call ban",
+                "prompt": "When is Lift assistance?",
                 "options": [
-                  "Calls are not permitted in the quiet carriage.",
-                  "Bikes may be carried outside peak hours.",
-                  "Groups of ten or more must register."
+                  "from 10 am",
+                  "9 am",
+                  "8 am"
                 ],
-                "why": "Calls are not permitted in the quiet carriage."
+                "why": "Notice: Lift assistance is scheduled for 8 am. Condition: Ask on the platform."
               },
               "ar": {
-                "prompt": "منع الاتصال",
+                "prompt": "متى موعد مساعدة المصعد؟",
                 "options": [
-                  "تمنع المكالمات في العربة الهادئة.",
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص."
+                  "من العاشرة صباحا",
+                  "التاسعة صباحا",
+                  "الثامنة صباحا"
                 ],
-                "why": "تمنع المكالمات في العربة الهادئة."
+                "why": "تنبيه: مساعدة المصعد في الثامنة صباحا. الشرط: اسأل على الرصيف."
               }
             }
           }
@@ -2146,11 +2152,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Bei Ausfall des Aufzugs hilft das Servicepersonal. Im Ruheabteil sind Telefonate nicht gestattet.",
+        "audio_transcript": "Hinweis für alle: Aufzugservice ist für 8 Uhr vorgesehen. Es gilt: am Bahnsteig anfragen.",
         "audio_translations": {
-          "fr": "En cas de panne d’ascenseur le personnel aide. Les appels sont interdits en voiture calme.",
-          "en": "Service staff assist if the lift fails. Calls are not permitted in the quiet carriage.",
-          "ar": "يساعد الموظفون عند تعطل المصعد. تمنع المكالمات في العربة الهادئة."
+          "fr": "Avis : Service ascenseur est prévu pour 8 h. Condition : Demander sur le quai.",
+          "en": "Notice: Lift assistance is scheduled for 8 am. Condition: Ask on the platform.",
+          "ar": "تنبيه: مساعدة المصعد في الثامنة صباحا. الشرط: اسأل على الرصيف."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2163,83 +2169,79 @@
         "questions": [
           {
             "id": "goethe-b2-m06-37",
-            "prompt": "Telefonverbot",
+            "prompt": "Als Termin war 21 Uhr vorgesehen.",
             "options": [
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Im Ruheabteil sind Telefonate nicht gestattet.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 1,
-            "why": "Im Ruheabteil sind Telefonate nicht gestattet.",
-            "evidence": "Im Ruheabteil sind Telefonate nicht gestattet.",
+            "answer": 0,
+            "why": "Hinweis für alle: Ersatzbus ist für 20 Uhr vorgesehen. Es gilt: Fahrkarten gelten weiter.",
+            "evidence": "Hinweis für alle: Ersatzbus ist für 20 Uhr vorgesehen. Es gilt: Fahrkarten gelten weiter.",
             "translations": {
               "fr": {
-                "prompt": "appels interdits",
+                "prompt": "Le créneau prévu est 21 h.",
                 "options": [
-                  "Les vélos sont admis hors heures de pointe.",
-                  "Les appels sont interdits en voiture calme.",
-                  "Les groupes dès dix personnes doivent s’inscrire."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les appels sont interdits en voiture calme."
+                "why": "Avis : Bus de remplacement est prévu pour 20 h. Condition : Billets toujours valables."
               },
               "en": {
-                "prompt": "call ban",
+                "prompt": "The scheduled time is 9 pm.",
                 "options": [
-                  "Bikes may be carried outside peak hours.",
-                  "Calls are not permitted in the quiet carriage.",
-                  "Groups of ten or more must register."
+                  "False",
+                  "True"
                 ],
-                "why": "Calls are not permitted in the quiet carriage."
+                "why": "Notice: Replacement bus is scheduled for 8 pm. Condition: Tickets remain valid."
               },
               "ar": {
-                "prompt": "منع الاتصال",
+                "prompt": "الموعد المحدد هو التاسعة مساء.",
                 "options": [
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "تمنع المكالمات في العربة الهادئة.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تمنع المكالمات في العربة الهادئة."
+                "why": "تنبيه: الحافلة البديلة في الثامنة مساء. الشرط: التذاكر سارية."
               }
             }
           },
           {
             "id": "goethe-b2-m06-38",
-            "prompt": "Ersatzverkehr",
+            "prompt": "Welcher Termin gilt für Ersatzbus?",
             "options": [
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Tickets gelten auch im Ersatzbus.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig."
+              "21 Uhr",
+              "ab 10 Uhr",
+              "20 Uhr"
             ],
-            "answer": 1,
-            "why": "Tickets gelten auch im Ersatzbus.",
-            "evidence": "Tickets gelten auch im Ersatzbus.",
+            "answer": 2,
+            "why": "Hinweis für alle: Ersatzbus ist für 20 Uhr vorgesehen. Es gilt: Fahrkarten gelten weiter.",
+            "evidence": "Hinweis für alle: Ersatzbus ist für 20 Uhr vorgesehen. Es gilt: Fahrkarten gelten weiter.",
             "translations": {
               "fr": {
-                "prompt": "transport remplacement",
+                "prompt": "Quel créneau vaut pour Bus de remplacement ?",
                 "options": [
-                  "Les vélos sont admis hors heures de pointe.",
-                  "Les billets sont valables dans le bus de remplacement.",
-                  "Les groupes dès dix personnes doivent s’inscrire."
+                  "21 h",
+                  "dès 10 h",
+                  "20 h"
                 ],
-                "why": "Les billets sont valables dans le bus de remplacement."
+                "why": "Avis : Bus de remplacement est prévu pour 20 h. Condition : Billets toujours valables."
               },
               "en": {
-                "prompt": "replacement service",
+                "prompt": "When is Replacement bus?",
                 "options": [
-                  "Bikes may be carried outside peak hours.",
-                  "Tickets also cover replacement buses.",
-                  "Groups of ten or more must register."
+                  "9 pm",
+                  "from 10 am",
+                  "8 pm"
                 ],
-                "why": "Tickets also cover replacement buses."
+                "why": "Notice: Replacement bus is scheduled for 8 pm. Condition: Tickets remain valid."
               },
               "ar": {
-                "prompt": "نقل بديل",
+                "prompt": "متى موعد الحافلة البديلة؟",
                 "options": [
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "تصلح التذاكر في حافلة البديل.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص."
+                  "التاسعة مساء",
+                  "من العاشرة صباحا",
+                  "الثامنة مساء"
                 ],
-                "why": "تصلح التذاكر في حافلة البديل."
+                "why": "تنبيه: الحافلة البديلة في الثامنة مساء. الشرط: التذاكر سارية."
               }
             }
           }
@@ -2255,11 +2257,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Im Ruheabteil sind Telefonate nicht gestattet. Tickets gelten auch im Ersatzbus.",
+        "audio_transcript": "Hinweis für alle: Ersatzbus ist für 20 Uhr vorgesehen. Es gilt: Fahrkarten gelten weiter.",
         "audio_translations": {
-          "fr": "Les appels sont interdits en voiture calme. Les billets sont valables dans le bus de remplacement.",
-          "en": "Calls are not permitted in the quiet carriage. Tickets also cover replacement buses.",
-          "ar": "تمنع المكالمات في العربة الهادئة. تصلح التذاكر في حافلة البديل."
+          "fr": "Avis : Bus de remplacement est prévu pour 20 h. Condition : Billets toujours valables.",
+          "en": "Notice: Replacement bus is scheduled for 8 pm. Condition: Tickets remain valid.",
+          "ar": "تنبيه: الحافلة البديلة في الثامنة مساء. الشرط: التذاكر سارية."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2272,83 +2274,79 @@
         "questions": [
           {
             "id": "goethe-b2-m06-39",
-            "prompt": "Ersatzverkehr",
+            "prompt": "Als Termin war Mittwoch vorgesehen.",
             "options": [
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Tickets gelten auch im Ersatzbus."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 2,
-            "why": "Tickets gelten auch im Ersatzbus.",
-            "evidence": "Tickets gelten auch im Ersatzbus.",
+            "answer": 1,
+            "why": "Hinweis für alle: Erstattungsberatung ist für Mittwoch vorgesehen. Es gilt: Antrag binnen sieben Tagen.",
+            "evidence": "Hinweis für alle: Erstattungsberatung ist für Mittwoch vorgesehen. Es gilt: Antrag binnen sieben Tagen.",
             "translations": {
               "fr": {
-                "prompt": "transport remplacement",
+                "prompt": "Le créneau prévu est mercredi.",
                 "options": [
-                  "Les groupes dès dix personnes doivent s’inscrire.",
-                  "Les vélos sont admis hors heures de pointe.",
-                  "Les billets sont valables dans le bus de remplacement."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les billets sont valables dans le bus de remplacement."
+                "why": "Avis : Conseil remboursement est prévu pour mercredi. Condition : Demande sous sept jours."
               },
               "en": {
-                "prompt": "replacement service",
+                "prompt": "The scheduled time is Wednesday.",
                 "options": [
-                  "Groups of ten or more must register.",
-                  "Bikes may be carried outside peak hours.",
-                  "Tickets also cover replacement buses."
+                  "False",
+                  "True"
                 ],
-                "why": "Tickets also cover replacement buses."
+                "why": "Notice: Refund advice is scheduled for Wednesday. Condition: Claim within seven days."
               },
               "ar": {
-                "prompt": "نقل بديل",
+                "prompt": "الموعد المحدد هو الأربعاء.",
                 "options": [
-                  "يلزم تسجيل المجموعات من عشرة أشخاص.",
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "تصلح التذاكر في حافلة البديل."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تصلح التذاكر في حافلة البديل."
+                "why": "تنبيه: استشارة التعويض في الأربعاء. الشرط: الطلب خلال سبعة أيام."
               }
             }
           },
           {
             "id": "goethe-b2-m06-40",
-            "prompt": "Erstattungsfrist",
+            "prompt": "Welcher Termin gilt für Erstattungsberatung?",
             "options": [
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig."
+              "ab 10 Uhr",
+              "Donnerstag",
+              "Mittwoch"
             ],
-            "answer": 1,
-            "why": "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
-            "evidence": "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
+            "answer": 2,
+            "why": "Hinweis für alle: Erstattungsberatung ist für Mittwoch vorgesehen. Es gilt: Antrag binnen sieben Tagen.",
+            "evidence": "Hinweis für alle: Erstattungsberatung ist für Mittwoch vorgesehen. Es gilt: Antrag binnen sieben Tagen.",
             "translations": {
               "fr": {
-                "prompt": "délai remboursement",
+                "prompt": "Quel créneau vaut pour Conseil remboursement ?",
                 "options": [
-                  "Les vélos sont admis hors heures de pointe.",
-                  "Les remboursements sont demandés sous sept jours.",
-                  "Les groupes dès dix personnes doivent s’inscrire."
+                  "dès 10 h",
+                  "jeudi",
+                  "mercredi"
                 ],
-                "why": "Les remboursements sont demandés sous sept jours."
+                "why": "Avis : Conseil remboursement est prévu pour mercredi. Condition : Demande sous sept jours."
               },
               "en": {
-                "prompt": "refund deadline",
+                "prompt": "When is Refund advice?",
                 "options": [
-                  "Bikes may be carried outside peak hours.",
-                  "Refund claims must be filed within seven days.",
-                  "Groups of ten or more must register."
+                  "from 10 am",
+                  "Thursday",
+                  "Wednesday"
                 ],
-                "why": "Refund claims must be filed within seven days."
+                "why": "Notice: Refund advice is scheduled for Wednesday. Condition: Claim within seven days."
               },
               "ar": {
-                "prompt": "مهلة الاسترداد",
+                "prompt": "متى موعد استشارة التعويض؟",
                 "options": [
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "تقدم طلبات الاسترداد خلال سبعة أيام.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص."
+                  "من العاشرة صباحا",
+                  "الخميس",
+                  "الأربعاء"
                 ],
-                "why": "تقدم طلبات الاسترداد خلال سبعة أيام."
+                "why": "تنبيه: استشارة التعويض في الأربعاء. الشرط: الطلب خلال سبعة أيام."
               }
             }
           }
@@ -2364,11 +2362,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Tickets gelten auch im Ersatzbus. Erstattungsanträge sind binnen sieben Tagen einzureichen.",
+        "audio_transcript": "Hinweis für alle: Erstattungsberatung ist für Mittwoch vorgesehen. Es gilt: Antrag binnen sieben Tagen.",
         "audio_translations": {
-          "fr": "Les billets sont valables dans le bus de remplacement. Les remboursements sont demandés sous sept jours.",
-          "en": "Tickets also cover replacement buses. Refund claims must be filed within seven days.",
-          "ar": "تصلح التذاكر في حافلة البديل. تقدم طلبات الاسترداد خلال سبعة أيام."
+          "fr": "Avis : Conseil remboursement est prévu pour mercredi. Condition : Demande sous sept jours.",
+          "en": "Notice: Refund advice is scheduled for Wednesday. Condition: Claim within seven days.",
+          "ar": "تنبيه: استشارة التعويض في الأربعاء. الشرط: الطلب خلال سبعة أيام."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2383,9 +2381,9 @@
             "id": "goethe-b2-m06-41",
             "prompt": "Fahrradmitnahme",
             "options": [
-              "Tickets gelten auch im Ersatzbus.",
+              "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
               "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Bei Ausfall des Aufzugs hilft das Servicepersonal."
+              "Fahrräder sind nur während der Hauptverkehrszeit erlaubt."
             ],
             "answer": 1,
             "why": "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
@@ -2394,27 +2392,27 @@
               "fr": {
                 "prompt": "transport vélo",
                 "options": [
-                  "Les billets sont valables dans le bus de remplacement.",
+                  "En cas de panne d’ascenseur le personnel aide.",
                   "Les vélos sont admis hors heures de pointe.",
-                  "En cas de panne d’ascenseur le personnel aide."
+                  "Les vélos sont admis uniquement aux heures de pointe."
                 ],
                 "why": "Les vélos sont admis hors heures de pointe."
               },
               "en": {
                 "prompt": "bike carriage",
                 "options": [
-                  "Tickets also cover replacement buses.",
+                  "Service staff assist if the lift fails.",
                   "Bikes may be carried outside peak hours.",
-                  "Service staff assist if the lift fails."
+                  "Bikes are allowed only at peak times."
                 ],
                 "why": "Bikes may be carried outside peak hours."
               },
               "ar": {
                 "prompt": "نقل الدراجة",
                 "options": [
-                  "تصلح التذاكر في حافلة البديل.",
+                  "يساعد الموظفون عند تعطل المصعد.",
                   "تقبل الدراجات خارج أوقات الذروة.",
-                  "يساعد الموظفون عند تعطل المصعد."
+                  "تسمح الدراجات في وقت الذروة فقط."
                 ],
                 "why": "تقبل الدراجات خارج أوقات الذروة."
               }
@@ -2425,10 +2423,10 @@
             "prompt": "Gruppengröße",
             "options": [
               "Im Ruheabteil sind Telefonate nicht gestattet.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
-              "Erstattungsanträge sind binnen sieben Tagen einzureichen."
+              "Gruppen brauchen erst ab zwanzig Personen eine Anmeldung.",
+              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
             "evidence": "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
             "translations": {
@@ -2436,8 +2434,8 @@
                 "prompt": "taille groupe",
                 "options": [
                   "Les appels sont interdits en voiture calme.",
-                  "Les groupes dès dix personnes doivent s’inscrire.",
-                  "Les remboursements sont demandés sous sept jours."
+                  "Seuls les groupes de vingt doivent s’inscrire.",
+                  "Les groupes dès dix personnes doivent s’inscrire."
                 ],
                 "why": "Les groupes dès dix personnes doivent s’inscrire."
               },
@@ -2445,8 +2443,8 @@
                 "prompt": "group size",
                 "options": [
                   "Calls are not permitted in the quiet carriage.",
-                  "Groups of ten or more must register.",
-                  "Refund claims must be filed within seven days."
+                  "Only groups of twenty need to register.",
+                  "Groups of ten or more must register."
                 ],
                 "why": "Groups of ten or more must register."
               },
@@ -2454,8 +2452,8 @@
                 "prompt": "حجم المجموعة",
                 "options": [
                   "تمنع المكالمات في العربة الهادئة.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص.",
-                  "تقدم طلبات الاسترداد خلال سبعة أيام."
+                  "تسجل المجموعات من عشرين شخصا فقط.",
+                  "يلزم تسجيل المجموعات من عشرة أشخاص."
                 ],
                 "why": "يلزم تسجيل المجموعات من عشرة أشخاص."
               }
@@ -2465,38 +2463,38 @@
             "id": "goethe-b2-m06-43",
             "prompt": "Aufzugshilfe",
             "options": [
-              "Tickets gelten auch im Ersatzbus.",
-              "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Bei Ausfall des Aufzugs hilft das Servicepersonal."
+              "Bei Aufzugsausfall gibt es keine Hilfe vom Personal.",
+              "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
+              "Tickets gelten auch im Ersatzbus."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
             "evidence": "Bei Ausfall des Aufzugs hilft das Servicepersonal.",
             "translations": {
               "fr": {
                 "prompt": "aide ascenseur",
                 "options": [
-                  "Les billets sont valables dans le bus de remplacement.",
-                  "Les vélos sont admis hors heures de pointe.",
-                  "En cas de panne d’ascenseur le personnel aide."
+                  "Le personnel n’aide pas en cas de panne.",
+                  "En cas de panne d’ascenseur le personnel aide.",
+                  "Les billets sont valables dans le bus de remplacement."
                 ],
                 "why": "En cas de panne d’ascenseur le personnel aide."
               },
               "en": {
                 "prompt": "lift help",
                 "options": [
-                  "Tickets also cover replacement buses.",
-                  "Bikes may be carried outside peak hours.",
-                  "Service staff assist if the lift fails."
+                  "Staff cannot help when the lift fails.",
+                  "Service staff assist if the lift fails.",
+                  "Tickets also cover replacement buses."
                 ],
                 "why": "Service staff assist if the lift fails."
               },
               "ar": {
                 "prompt": "مساعدة المصعد",
                 "options": [
-                  "تصلح التذاكر في حافلة البديل.",
-                  "تقبل الدراجات خارج أوقات الذروة.",
-                  "يساعد الموظفون عند تعطل المصعد."
+                  "لا يساعد الموظفون عند تعطل المصعد.",
+                  "يساعد الموظفون عند تعطل المصعد.",
+                  "تصلح التذاكر في حافلة البديل."
                 ],
                 "why": "يساعد الموظفون عند تعطل المصعد."
               }
@@ -2506,38 +2504,38 @@
             "id": "goethe-b2-m06-44",
             "prompt": "Telefonverbot",
             "options": [
+              "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
               "Im Ruheabteil sind Telefonate nicht gestattet.",
-              "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
-              "Erstattungsanträge sind binnen sieben Tagen einzureichen."
+              "Im Ruheabteil sind Telefonate erlaubt."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Im Ruheabteil sind Telefonate nicht gestattet.",
             "evidence": "Im Ruheabteil sind Telefonate nicht gestattet.",
             "translations": {
               "fr": {
                 "prompt": "appels interdits",
                 "options": [
+                  "Les remboursements sont demandés sous sept jours.",
                   "Les appels sont interdits en voiture calme.",
-                  "Les groupes dès dix personnes doivent s’inscrire.",
-                  "Les remboursements sont demandés sous sept jours."
+                  "Les appels sont permis en voiture calme."
                 ],
                 "why": "Les appels sont interdits en voiture calme."
               },
               "en": {
                 "prompt": "call ban",
                 "options": [
+                  "Refund claims must be filed within seven days.",
                   "Calls are not permitted in the quiet carriage.",
-                  "Groups of ten or more must register.",
-                  "Refund claims must be filed within seven days."
+                  "Calls are permitted in the quiet carriage."
                 ],
                 "why": "Calls are not permitted in the quiet carriage."
               },
               "ar": {
                 "prompt": "منع الاتصال",
                 "options": [
+                  "تقدم طلبات الاسترداد خلال سبعة أيام.",
                   "تمنع المكالمات في العربة الهادئة.",
-                  "يلزم تسجيل المجموعات من عشرة أشخاص.",
-                  "تقدم طلبات الاسترداد خلال سبعة أيام."
+                  "يسمح بالمكالمات في العربة الهادئة."
                 ],
                 "why": "تمنع المكالمات في العربة الهادئة."
               }
@@ -2547,38 +2545,38 @@
             "id": "goethe-b2-m06-45",
             "prompt": "Ersatzverkehr",
             "options": [
-              "Tickets gelten auch im Ersatzbus.",
               "Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.",
-              "Bei Ausfall des Aufzugs hilft das Servicepersonal."
+              "Tickets gelten im Ersatzbus nicht.",
+              "Tickets gelten auch im Ersatzbus."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Tickets gelten auch im Ersatzbus.",
             "evidence": "Tickets gelten auch im Ersatzbus.",
             "translations": {
               "fr": {
                 "prompt": "transport remplacement",
                 "options": [
-                  "Les billets sont valables dans le bus de remplacement.",
                   "Les vélos sont admis hors heures de pointe.",
-                  "En cas de panne d’ascenseur le personnel aide."
+                  "Les billets ne sont pas valables dans le bus.",
+                  "Les billets sont valables dans le bus de remplacement."
                 ],
                 "why": "Les billets sont valables dans le bus de remplacement."
               },
               "en": {
                 "prompt": "replacement service",
                 "options": [
-                  "Tickets also cover replacement buses.",
                   "Bikes may be carried outside peak hours.",
-                  "Service staff assist if the lift fails."
+                  "Tickets are invalid on replacement buses.",
+                  "Tickets also cover replacement buses."
                 ],
                 "why": "Tickets also cover replacement buses."
               },
               "ar": {
                 "prompt": "نقل بديل",
                 "options": [
-                  "تصلح التذاكر في حافلة البديل.",
                   "تقبل الدراجات خارج أوقات الذروة.",
-                  "يساعد الموظفون عند تعطل المصعد."
+                  "لا تسري التذاكر في الحافلة البديلة.",
+                  "تصلح التذاكر في حافلة البديل."
                 ],
                 "why": "تصلح التذاكر في حافلة البديل."
               }
@@ -2588,38 +2586,38 @@
             "id": "goethe-b2-m06-46",
             "prompt": "Erstattungsfrist",
             "options": [
-              "Im Ruheabteil sind Telefonate nicht gestattet.",
               "Für Gruppen ab zehn Personen ist eine Anmeldung nötig.",
-              "Erstattungsanträge sind binnen sieben Tagen einzureichen."
+              "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
+              "Erstattungsanträge müssen binnen drei Tagen eingehen."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
             "evidence": "Erstattungsanträge sind binnen sieben Tagen einzureichen.",
             "translations": {
               "fr": {
                 "prompt": "délai remboursement",
                 "options": [
-                  "Les appels sont interdits en voiture calme.",
                   "Les groupes dès dix personnes doivent s’inscrire.",
-                  "Les remboursements sont demandés sous sept jours."
+                  "Les remboursements sont demandés sous sept jours.",
+                  "Le délai de remboursement est de trois jours."
                 ],
                 "why": "Les remboursements sont demandés sous sept jours."
               },
               "en": {
                 "prompt": "refund deadline",
                 "options": [
-                  "Calls are not permitted in the quiet carriage.",
                   "Groups of ten or more must register.",
-                  "Refund claims must be filed within seven days."
+                  "Refund claims must be filed within seven days.",
+                  "Refund claims must arrive within three days."
                 ],
                 "why": "Refund claims must be filed within seven days."
               },
               "ar": {
                 "prompt": "مهلة الاسترداد",
                 "options": [
-                  "تمنع المكالمات في العربة الهادئة.",
                   "يلزم تسجيل المجموعات من عشرة أشخاص.",
-                  "تقدم طلبات الاسترداد خلال سبعة أيام."
+                  "تقدم طلبات الاسترداد خلال سبعة أيام.",
+                  "مهلة طلب التعويض ثلاثة أيام."
                 ],
                 "why": "تقدم طلبات الاسترداد خلال سبعة أيام."
               }
@@ -2637,11 +2635,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke.\nBesonders häufig verpassten Reisende den Anschluss am Knotenpunkt.\nDie Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.\nDafür musste der Zug am Startbahnhof früher abfahren.\nDie neue Abfahrt gilt zunächst nur werktags.\nAn Wochenenden blieb der alte Fahrplan bestehen.\nNach sechs Wochen sank die Zahl verpasster Anschlüsse.\nOb die Änderung bleibt, entscheidet die Bahn im Dezember.\nFahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.\nFür Gruppen ab zehn Personen ist eine Anmeldung nötig.\nBei Ausfall des Aufzugs hilft das Servicepersonal.\nIm Ruheabteil sind Telefonate nicht gestattet.\nTickets gelten auch im Ersatzbus.\nErstattungsanträge sind binnen sieben Tagen einzureichen.",
+        "audio_transcript": "A: Fahrradmitnahme\nB: Fahrräder dürfen außerhalb der Hauptverkehrszeit mitgenommen werden.\nA: Gruppengröße\nB: Für Gruppen ab zehn Personen ist eine Anmeldung nötig.\nA: Aufzugshilfe\nB: Bei Ausfall des Aufzugs hilft das Servicepersonal.\nA: Telefonverbot\nB: Im Ruheabteil sind Telefonate nicht gestattet.\nA: Ersatzverkehr\nB: Tickets gelten auch im Ersatzbus.\nA: Erstattungsfrist\nB: Erstattungsanträge sind binnen sieben Tagen einzureichen.",
         "audio_translations": {
-          "fr": "Le rail a d’abord étudié les retards sur la ligne secondaire.\nLes voyageurs manquaient souvent la correspondance au nœud.\nLa correspondance a donc été prolongée de cinq minutes.\nLe train a dû partir plus tôt du terminus initial.\nLe nouvel horaire ne vaut d’abord qu’en semaine.\nLe week-end, l’ancien horaire est resté en vigueur.\nAprès six semaines, les correspondances manquées ont diminué.\nLe rail décidera en décembre de la maintenir.\nLes vélos sont admis hors heures de pointe.\nLes groupes dès dix personnes doivent s’inscrire.\nEn cas de panne d’ascenseur le personnel aide.\nLes appels sont interdits en voiture calme.\nLes billets sont valables dans le bus de remplacement.\nLes remboursements sont demandés sous sept jours.",
-          "en": "The railway first examined delays on the branch line.\nPassengers often missed the connection at the hub.\nPlanners therefore extended transfer time by five minutes.\nThe train had to leave its origin earlier.\nThe new departure initially applies only on weekdays.\nAt weekends the old timetable remained.\nAfter six weeks missed connections fell.\nThe railway will decide in December whether to keep it.\nBikes may be carried outside peak hours.\nGroups of ten or more must register.\nService staff assist if the lift fails.\nCalls are not permitted in the quiet carriage.\nTickets also cover replacement buses.\nRefund claims must be filed within seven days.",
-          "ar": "درست الشركة أولا التأخيرات على الخط الفرعي.\nكثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.\nلذلك زادت مهلة التبديل خمس دقائق.\nلذلك اضطر القطار للمغادرة أبكر.\nيسري الموعد الجديد أولا في أيام العمل فقط.\nبقي الجدول القديم في عطلة الأسبوع.\nانخفضت الوصلات الفائتة بعد ستة أسابيع.\nتقرر الشركة في ديسمبر إن كانت ستبقي التغيير.\nتقبل الدراجات خارج أوقات الذروة.\nيلزم تسجيل المجموعات من عشرة أشخاص.\nيساعد الموظفون عند تعطل المصعد.\nتمنع المكالمات في العربة الهادئة.\nتصلح التذاكر في حافلة البديل.\nتقدم طلبات الاسترداد خلال سبعة أيام."
+          "fr": "A: transport vélo\nB: Les vélos sont admis hors heures de pointe.\nA: taille groupe\nB: Les groupes dès dix personnes doivent s’inscrire.\nA: aide ascenseur\nB: En cas de panne d’ascenseur le personnel aide.\nA: appels interdits\nB: Les appels sont interdits en voiture calme.\nA: transport remplacement\nB: Les billets sont valables dans le bus de remplacement.\nA: délai remboursement\nB: Les remboursements sont demandés sous sept jours.",
+          "en": "A: bike carriage\nB: Bikes may be carried outside peak hours.\nA: group size\nB: Groups of ten or more must register.\nA: lift help\nB: Service staff assist if the lift fails.\nA: call ban\nB: Calls are not permitted in the quiet carriage.\nA: replacement service\nB: Tickets also cover replacement buses.\nA: refund deadline\nB: Refund claims must be filed within seven days.",
+          "ar": "A: نقل الدراجة\nB: تقبل الدراجات خارج أوقات الذروة.\nA: حجم المجموعة\nB: يلزم تسجيل المجموعات من عشرة أشخاص.\nA: مساعدة المصعد\nB: يساعد الموظفون عند تعطل المصعد.\nA: منع الاتصال\nB: تمنع المكالمات في العربة الهادئة.\nA: نقل بديل\nB: تصلح التذاكر في حافلة البديل.\nA: مهلة الاسترداد\nB: تقدم طلبات الاسترداد خلال سبعة أيام."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -2656,8 +2654,8 @@
             "id": "goethe-b2-m06-47",
             "prompt": "Anschlüsse",
             "options": [
-              "Person B",
               "Person C",
+              "Person B",
               "Person A"
             ],
             "answer": 2,
@@ -2667,8 +2665,8 @@
               "fr": {
                 "prompt": "correspondances",
                 "options": [
-                  "Personne B",
                   "Personne C",
+                  "Personne B",
                   "Personne A"
                 ],
                 "why": "La fréquence compte plus qu’un abonnement bon marché."
@@ -2676,8 +2674,8 @@
               "en": {
                 "prompt": "connections",
                 "options": [
-                  "Person B",
                   "Person C",
+                  "Person B",
                   "Person A"
                 ],
                 "why": "Frequent services matter more than cheap monthly tickets."
@@ -2685,8 +2683,8 @@
               "ar": {
                 "prompt": "وصلات",
                 "options": [
-                  "الشخص B",
                   "الشخص C",
+                  "الشخص B",
                   "الشخص A"
                 ],
                 "why": "تواتر الرحلات أهم من اشتراك رخيص."
@@ -2697,38 +2695,38 @@
             "id": "goethe-b2-m06-48",
             "prompt": "Wartezeit",
             "options": [
-              "Person B",
+              "Person C",
               "Person A",
-              "Person C"
+              "Person B"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Anschlüsse sollten bei kleinen Verspätungen warten.",
             "evidence": "Anschlüsse sollten bei kleinen Verspätungen warten.",
             "translations": {
               "fr": {
                 "prompt": "attente",
                 "options": [
-                  "Personne B",
+                  "Personne C",
                   "Personne A",
-                  "Personne C"
+                  "Personne B"
                 ],
                 "why": "Les correspondances devraient attendre en cas de petit retard."
               },
               "en": {
                 "prompt": "waiting",
                 "options": [
-                  "Person B",
+                  "Person C",
                   "Person A",
-                  "Person C"
+                  "Person B"
                 ],
                 "why": "Connections should wait for minor delays."
               },
               "ar": {
                 "prompt": "انتظار",
                 "options": [
-                  "الشخص B",
+                  "الشخص C",
                   "الشخص A",
-                  "الشخص C"
+                  "الشخص B"
                 ],
                 "why": "ينبغي انتظار التأخيرات الصغيرة."
               }
@@ -2738,19 +2736,19 @@
             "id": "goethe-b2-m06-49",
             "prompt": "Barrierefreiheit",
             "options": [
-              "Person B",
               "Person C",
+              "Person B",
               "Person A"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Barrierefreiheit muss schon bei der Planung berücksichtigt werden.",
             "evidence": "Barrierefreiheit muss schon bei der Planung berücksichtigt werden.",
             "translations": {
               "fr": {
                 "prompt": "accessibilité",
                 "options": [
-                  "Personne B",
                   "Personne C",
+                  "Personne B",
                   "Personne A"
                 ],
                 "why": "L’accessibilité doit être prévue dès la conception."
@@ -2758,8 +2756,8 @@
               "en": {
                 "prompt": "accessibility",
                 "options": [
-                  "Person B",
                   "Person C",
+                  "Person B",
                   "Person A"
                 ],
                 "why": "Accessibility must be planned from the start."
@@ -2767,8 +2765,8 @@
               "ar": {
                 "prompt": "سهولة الوصول",
                 "options": [
-                  "الشخص B",
                   "الشخص C",
+                  "الشخص B",
                   "الشخص A"
                 ],
                 "why": "يجب مراعاة سهولة الوصول منذ التخطيط."
@@ -2779,38 +2777,38 @@
             "id": "goethe-b2-m06-50",
             "prompt": "Tischplatz",
             "options": [
+              "Person B",
               "Person A",
-              "Person C",
-              "Person B"
+              "Person C"
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Für längere Strecken bevorzuge ich einen Sitzplatz mit Tisch.",
             "evidence": "Für längere Strecken bevorzuge ich einen Sitzplatz mit Tisch.",
             "translations": {
               "fr": {
                 "prompt": "place avec table",
                 "options": [
+                  "Personne B",
                   "Personne A",
-                  "Personne C",
-                  "Personne B"
+                  "Personne C"
                 ],
                 "why": "Sur les longs trajets je préfère une table."
               },
               "en": {
                 "prompt": "table seat",
                 "options": [
+                  "Person B",
                   "Person A",
-                  "Person C",
-                  "Person B"
+                  "Person C"
                 ],
                 "why": "I prefer a table seat on longer journeys."
               },
               "ar": {
                 "prompt": "مقعد بطاولة",
                 "options": [
+                  "الشخص B",
                   "الشخص A",
-                  "الشخص C",
-                  "الشخص B"
+                  "الشخص C"
                 ],
                 "why": "أفضل مقعدا بطاولة للرحلات الطويلة."
               }
@@ -2820,19 +2818,19 @@
             "id": "goethe-b2-m06-51",
             "prompt": "Ansagen",
             "options": [
-              "Person B",
               "Person A",
+              "Person B",
               "Person C"
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Eine App ersetzt keine verständliche Ansage am Bahnsteig.",
             "evidence": "Eine App ersetzt keine verständliche Ansage am Bahnsteig.",
             "translations": {
               "fr": {
                 "prompt": "annonces",
                 "options": [
-                  "Personne B",
                   "Personne A",
+                  "Personne B",
                   "Personne C"
                 ],
                 "why": "Une application ne remplace pas une annonce claire."
@@ -2840,8 +2838,8 @@
               "en": {
                 "prompt": "announcements",
                 "options": [
-                  "Person B",
                   "Person A",
+                  "Person B",
                   "Person C"
                 ],
                 "why": "An app cannot replace a clear platform announcement."
@@ -2849,8 +2847,8 @@
               "ar": {
                 "prompt": "إعلانات",
                 "options": [
-                  "الشخص B",
                   "الشخص A",
+                  "الشخص B",
                   "الشخص C"
                 ],
                 "why": "لا يحل التطبيق محل إعلان واضح."
@@ -2862,8 +2860,8 @@
             "prompt": "Wochenendverkehr",
             "options": [
               "Person C",
-              "Person B",
-              "Person A"
+              "Person A",
+              "Person B"
             ],
             "answer": 0,
             "why": "Wochenendpendler dürfen bei der Planung nicht fehlen.",
@@ -2873,8 +2871,8 @@
                 "prompt": "trafic week-end",
                 "options": [
                   "Personne C",
-                  "Personne B",
-                  "Personne A"
+                  "Personne A",
+                  "Personne B"
                 ],
                 "why": "Il faut inclure les voyageurs du week-end."
               },
@@ -2882,8 +2880,8 @@
                 "prompt": "weekend travel",
                 "options": [
                   "Person C",
-                  "Person B",
-                  "Person A"
+                  "Person A",
+                  "Person B"
                 ],
                 "why": "Weekend commuters must be included in planning."
               },
@@ -2891,8 +2889,8 @@
                 "prompt": "رحلات العطلة",
                 "options": [
                   "الشخص C",
-                  "الشخص B",
-                  "الشخص A"
+                  "الشخص A",
+                  "الشخص B"
                 ],
                 "why": "يجب عدم إغفال مسافري عطلة الأسبوع."
               }
@@ -2927,40 +2925,40 @@
         "questions": [
           {
             "id": "goethe-b2-m06-53",
-            "prompt": "Was wird in Abschnitt 1 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 1 im Mittelpunkt?",
             "options": [
-              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
-              "Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke.",
-              "Die neue Abfahrt gilt zunächst nur werktags."
+              "Verspätungsanalyse",
+              "Werktagsregel",
+              "längere Umsteigezeit"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke.",
             "evidence": "Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 1 ?",
+                "prompt": "Quel aspect est central dans la section 1 ?",
                 "options": [
-                  "La correspondance a donc été prolongée de cinq minutes.",
-                  "Le rail a d’abord étudié les retards sur la ligne secondaire.",
-                  "Le nouvel horaire ne vaut d’abord qu’en semaine."
+                  "analyse des retards",
+                  "règle en semaine",
+                  "correspondance prolongée"
                 ],
                 "why": "Le rail a d’abord étudié les retards sur la ligne secondaire."
               },
               "en": {
-                "prompt": "What does section 1 explain?",
+                "prompt": "Which aspect is central in section 1?",
                 "options": [
-                  "Planners therefore extended transfer time by five minutes.",
-                  "The railway first examined delays on the branch line.",
-                  "The new departure initially applies only on weekdays."
+                  "delay analysis",
+                  "weekday rule",
+                  "longer transfer time"
                 ],
                 "why": "The railway first examined delays on the branch line."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 1؟",
+                "prompt": "ما الجانب الأساسي في القسم 1؟",
                 "options": [
-                  "لذلك زادت مهلة التبديل خمس دقائق.",
-                  "درست الشركة أولا التأخيرات على الخط الفرعي.",
-                  "يسري الموعد الجديد أولا في أيام العمل فقط."
+                  "تحليل التأخير",
+                  "قاعدة أيام العمل",
+                  "وقت تبديل أطول"
                 ],
                 "why": "درست الشركة أولا التأخيرات على الخط الفرعي."
               }
@@ -2968,40 +2966,40 @@
           },
           {
             "id": "goethe-b2-m06-54",
-            "prompt": "Was wird in Abschnitt 2 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 2 im Mittelpunkt?",
             "options": [
-              "An Wochenenden blieb der alte Fahrplan bestehen.",
-              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
-              "Dafür musste der Zug am Startbahnhof früher abfahren."
+              "Wochenendausnahme",
+              "verpasste Anschlüsse",
+              "frühere Abfahrt"
             ],
             "answer": 1,
             "why": "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
             "evidence": "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 2 ?",
+                "prompt": "Quel aspect est central dans la section 2 ?",
                 "options": [
-                  "Le week-end, l’ancien horaire est resté en vigueur.",
-                  "Les voyageurs manquaient souvent la correspondance au nœud.",
-                  "Le train a dû partir plus tôt du terminus initial."
+                  "exception du week-end",
+                  "correspondances manquées",
+                  "départ avancé"
                 ],
                 "why": "Les voyageurs manquaient souvent la correspondance au nœud."
               },
               "en": {
-                "prompt": "What does section 2 explain?",
+                "prompt": "Which aspect is central in section 2?",
                 "options": [
-                  "At weekends the old timetable remained.",
-                  "Passengers often missed the connection at the hub.",
-                  "The train had to leave its origin earlier."
+                  "weekend exception",
+                  "missed connections",
+                  "earlier departure"
                 ],
                 "why": "Passengers often missed the connection at the hub."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 2؟",
+                "prompt": "ما الجانب الأساسي في القسم 2؟",
                 "options": [
-                  "بقي الجدول القديم في عطلة الأسبوع.",
-                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
-                  "لذلك اضطر القطار للمغادرة أبكر."
+                  "استثناء العطلة",
+                  "وصلات فائتة",
+                  "انطلاق أبكر"
                 ],
                 "why": "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية."
               }
@@ -3009,40 +3007,40 @@
           },
           {
             "id": "goethe-b2-m06-55",
-            "prompt": "Was wird in Abschnitt 3 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 3 im Mittelpunkt?",
             "options": [
-              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
-              "Die neue Abfahrt gilt zunächst nur werktags.",
-              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten."
+              "längere Umsteigezeit",
+              "Werktagsregel",
+              "erste Bilanz"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
             "evidence": "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 3 ?",
+                "prompt": "Quel aspect est central dans la section 3 ?",
                 "options": [
-                  "Après six semaines, les correspondances manquées ont diminué.",
-                  "Le nouvel horaire ne vaut d’abord qu’en semaine.",
-                  "La correspondance a donc été prolongée de cinq minutes."
+                  "correspondance prolongée",
+                  "règle en semaine",
+                  "premier bilan"
                 ],
                 "why": "La correspondance a donc été prolongée de cinq minutes."
               },
               "en": {
-                "prompt": "What does section 3 explain?",
+                "prompt": "Which aspect is central in section 3?",
                 "options": [
-                  "After six weeks missed connections fell.",
-                  "The new departure initially applies only on weekdays.",
-                  "Planners therefore extended transfer time by five minutes."
+                  "longer transfer time",
+                  "weekday rule",
+                  "first results"
                 ],
                 "why": "Planners therefore extended transfer time by five minutes."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 3؟",
+                "prompt": "ما الجانب الأساسي في القسم 3؟",
                 "options": [
-                  "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
-                  "يسري الموعد الجديد أولا في أيام العمل فقط.",
-                  "لذلك زادت مهلة التبديل خمس دقائق."
+                  "وقت تبديل أطول",
+                  "قاعدة أيام العمل",
+                  "نتائج أولية"
                 ],
                 "why": "لذلك زادت مهلة التبديل خمس دقائق."
               }
@@ -3050,40 +3048,40 @@
           },
           {
             "id": "goethe-b2-m06-56",
-            "prompt": "Was wird in Abschnitt 4 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 4 im Mittelpunkt?",
             "options": [
-              "Ob die Änderung bleibt, entscheidet die Bahn im Dezember.",
-              "Dafür musste der Zug am Startbahnhof früher abfahren.",
-              "An Wochenenden blieb der alte Fahrplan bestehen."
+              "Wochenendausnahme",
+              "frühere Abfahrt",
+              "Entscheidung im Dezember"
             ],
             "answer": 1,
             "why": "Dafür musste der Zug am Startbahnhof früher abfahren.",
             "evidence": "Dafür musste der Zug am Startbahnhof früher abfahren.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 4 ?",
+                "prompt": "Quel aspect est central dans la section 4 ?",
                 "options": [
-                  "Le rail décidera en décembre de la maintenir.",
-                  "Le train a dû partir plus tôt du terminus initial.",
-                  "Le week-end, l’ancien horaire est resté en vigueur."
+                  "exception du week-end",
+                  "départ avancé",
+                  "décision en décembre"
                 ],
                 "why": "Le train a dû partir plus tôt du terminus initial."
               },
               "en": {
-                "prompt": "What does section 4 explain?",
+                "prompt": "Which aspect is central in section 4?",
                 "options": [
-                  "The railway will decide in December whether to keep it.",
-                  "The train had to leave its origin earlier.",
-                  "At weekends the old timetable remained."
+                  "weekend exception",
+                  "earlier departure",
+                  "December decision"
                 ],
                 "why": "The train had to leave its origin earlier."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 4؟",
+                "prompt": "ما الجانب الأساسي في القسم 4؟",
                 "options": [
-                  "تقرر الشركة في ديسمبر إن كانت ستبقي التغيير.",
-                  "لذلك اضطر القطار للمغادرة أبكر.",
-                  "بقي الجدول القديم في عطلة الأسبوع."
+                  "استثناء العطلة",
+                  "انطلاق أبكر",
+                  "قرار ديسمبر"
                 ],
                 "why": "لذلك اضطر القطار للمغادرة أبكر."
               }
@@ -3091,40 +3089,40 @@
           },
           {
             "id": "goethe-b2-m06-57",
-            "prompt": "Was wird in Abschnitt 5 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 5 im Mittelpunkt?",
             "options": [
-              "Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke.",
-              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
-              "Die neue Abfahrt gilt zunächst nur werktags."
+              "Verspätungsanalyse",
+              "erste Bilanz",
+              "Werktagsregel"
             ],
             "answer": 2,
             "why": "Die neue Abfahrt gilt zunächst nur werktags.",
             "evidence": "Die neue Abfahrt gilt zunächst nur werktags.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 5 ?",
+                "prompt": "Quel aspect est central dans la section 5 ?",
                 "options": [
-                  "Le rail a d’abord étudié les retards sur la ligne secondaire.",
-                  "Après six semaines, les correspondances manquées ont diminué.",
-                  "Le nouvel horaire ne vaut d’abord qu’en semaine."
+                  "analyse des retards",
+                  "premier bilan",
+                  "règle en semaine"
                 ],
                 "why": "Le nouvel horaire ne vaut d’abord qu’en semaine."
               },
               "en": {
-                "prompt": "What does section 5 explain?",
+                "prompt": "Which aspect is central in section 5?",
                 "options": [
-                  "The railway first examined delays on the branch line.",
-                  "After six weeks missed connections fell.",
-                  "The new departure initially applies only on weekdays."
+                  "delay analysis",
+                  "first results",
+                  "weekday rule"
                 ],
                 "why": "The new departure initially applies only on weekdays."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 5؟",
+                "prompt": "ما الجانب الأساسي في القسم 5؟",
                 "options": [
-                  "درست الشركة أولا التأخيرات على الخط الفرعي.",
-                  "انخفضت الوصلات الفائتة بعد ستة أسابيع.",
-                  "يسري الموعد الجديد أولا في أيام العمل فقط."
+                  "تحليل التأخير",
+                  "نتائج أولية",
+                  "قاعدة أيام العمل"
                 ],
                 "why": "يسري الموعد الجديد أولا في أيام العمل فقط."
               }
@@ -3132,40 +3130,40 @@
           },
           {
             "id": "goethe-b2-m06-58",
-            "prompt": "Was wird in Abschnitt 6 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 6 im Mittelpunkt?",
             "options": [
-              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
-              "An Wochenenden blieb der alte Fahrplan bestehen.",
-              "Ob die Änderung bleibt, entscheidet die Bahn im Dezember."
+              "verpasste Anschlüsse",
+              "Wochenendausnahme",
+              "Entscheidung im Dezember"
             ],
             "answer": 1,
             "why": "An Wochenenden blieb der alte Fahrplan bestehen.",
             "evidence": "An Wochenenden blieb der alte Fahrplan bestehen.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 6 ?",
+                "prompt": "Quel aspect est central dans la section 6 ?",
                 "options": [
-                  "Les voyageurs manquaient souvent la correspondance au nœud.",
-                  "Le week-end, l’ancien horaire est resté en vigueur.",
-                  "Le rail décidera en décembre de la maintenir."
+                  "correspondances manquées",
+                  "exception du week-end",
+                  "décision en décembre"
                 ],
                 "why": "Le week-end, l’ancien horaire est resté en vigueur."
               },
               "en": {
-                "prompt": "What does section 6 explain?",
+                "prompt": "Which aspect is central in section 6?",
                 "options": [
-                  "Passengers often missed the connection at the hub.",
-                  "At weekends the old timetable remained.",
-                  "The railway will decide in December whether to keep it."
+                  "missed connections",
+                  "weekend exception",
+                  "December decision"
                 ],
                 "why": "At weekends the old timetable remained."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 6؟",
+                "prompt": "ما الجانب الأساسي في القسم 6؟",
                 "options": [
-                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
-                  "بقي الجدول القديم في عطلة الأسبوع.",
-                  "تقرر الشركة في ديسمبر إن كانت ستبقي التغيير."
+                  "وصلات فائتة",
+                  "استثناء العطلة",
+                  "قرار ديسمبر"
                 ],
                 "why": "بقي الجدول القديم في عطلة الأسبوع."
               }
@@ -3173,40 +3171,40 @@
           },
           {
             "id": "goethe-b2-m06-59",
-            "prompt": "Was wird in Abschnitt 7 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 7 im Mittelpunkt?",
             "options": [
-              "Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.",
-              "Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke.",
-              "Nach sechs Wochen sank die Zahl verpasster Anschlüsse."
+              "längere Umsteigezeit",
+              "Verspätungsanalyse",
+              "erste Bilanz"
             ],
             "answer": 2,
             "why": "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
             "evidence": "Nach sechs Wochen sank die Zahl verpasster Anschlüsse.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 7 ?",
+                "prompt": "Quel aspect est central dans la section 7 ?",
                 "options": [
-                  "La correspondance a donc été prolongée de cinq minutes.",
-                  "Le rail a d’abord étudié les retards sur la ligne secondaire.",
-                  "Après six semaines, les correspondances manquées ont diminué."
+                  "correspondance prolongée",
+                  "analyse des retards",
+                  "premier bilan"
                 ],
                 "why": "Après six semaines, les correspondances manquées ont diminué."
               },
               "en": {
-                "prompt": "What does section 7 explain?",
+                "prompt": "Which aspect is central in section 7?",
                 "options": [
-                  "Planners therefore extended transfer time by five minutes.",
-                  "The railway first examined delays on the branch line.",
-                  "After six weeks missed connections fell."
+                  "longer transfer time",
+                  "delay analysis",
+                  "first results"
                 ],
                 "why": "After six weeks missed connections fell."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 7؟",
+                "prompt": "ما الجانب الأساسي في القسم 7؟",
                 "options": [
-                  "لذلك زادت مهلة التبديل خمس دقائق.",
-                  "درست الشركة أولا التأخيرات على الخط الفرعي.",
-                  "انخفضت الوصلات الفائتة بعد ستة أسابيع."
+                  "وقت تبديل أطول",
+                  "تحليل التأخير",
+                  "نتائج أولية"
                 ],
                 "why": "انخفضت الوصلات الفائتة بعد ستة أسابيع."
               }
@@ -3214,40 +3212,40 @@
           },
           {
             "id": "goethe-b2-m06-60",
-            "prompt": "Was wird in Abschnitt 8 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 8 im Mittelpunkt?",
             "options": [
-              "Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.",
-              "Ob die Änderung bleibt, entscheidet die Bahn im Dezember.",
-              "Dafür musste der Zug am Startbahnhof früher abfahren."
+              "verpasste Anschlüsse",
+              "Entscheidung im Dezember",
+              "frühere Abfahrt"
             ],
             "answer": 1,
             "why": "Ob die Änderung bleibt, entscheidet die Bahn im Dezember.",
             "evidence": "Ob die Änderung bleibt, entscheidet die Bahn im Dezember.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 8 ?",
+                "prompt": "Quel aspect est central dans la section 8 ?",
                 "options": [
-                  "Les voyageurs manquaient souvent la correspondance au nœud.",
-                  "Le rail décidera en décembre de la maintenir.",
-                  "Le train a dû partir plus tôt du terminus initial."
+                  "correspondances manquées",
+                  "décision en décembre",
+                  "départ avancé"
                 ],
                 "why": "Le rail décidera en décembre de la maintenir."
               },
               "en": {
-                "prompt": "What does section 8 explain?",
+                "prompt": "Which aspect is central in section 8?",
                 "options": [
-                  "Passengers often missed the connection at the hub.",
-                  "The railway will decide in December whether to keep it.",
-                  "The train had to leave its origin earlier."
+                  "missed connections",
+                  "December decision",
+                  "earlier departure"
                 ],
                 "why": "The railway will decide in December whether to keep it."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 8؟",
+                "prompt": "ما الجانب الأساسي في القسم 8؟",
                 "options": [
-                  "كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.",
-                  "تقرر الشركة في ديسمبر إن كانت ستبقي التغيير.",
-                  "لذلك اضطر القطار للمغادرة أبكر."
+                  "وصلات فائتة",
+                  "قرار ديسمبر",
+                  "انطلاق أبكر"
                 ],
                 "why": "تقرر الشركة في ديسمبر إن كانت ستبقي التغيير."
               }
@@ -3265,11 +3263,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Abschnitt 1: Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke.\nAbschnitt 2: Besonders häufig verpassten Reisende den Anschluss am Knotenpunkt.\nAbschnitt 3: Die Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.\nAbschnitt 4: Dafür musste der Zug am Startbahnhof früher abfahren.\nAbschnitt 5: Die neue Abfahrt gilt zunächst nur werktags.\nAbschnitt 6: An Wochenenden blieb der alte Fahrplan bestehen.\nAbschnitt 7: Nach sechs Wochen sank die Zahl verpasster Anschlüsse.\nAbschnitt 8: Ob die Änderung bleibt, entscheidet die Bahn im Dezember.",
+        "audio_transcript": "Die Bahn untersuchte zunächst die Verspätungen auf der Nebenstrecke.\nBesonders häufig verpassten Reisende den Anschluss am Knotenpunkt.\nDie Planung verlängerte deshalb die Umsteigezeit um fünf Minuten.\nDafür musste der Zug am Startbahnhof früher abfahren.\nDie neue Abfahrt gilt zunächst nur werktags.\nAn Wochenenden blieb der alte Fahrplan bestehen.\nNach sechs Wochen sank die Zahl verpasster Anschlüsse.\nOb die Änderung bleibt, entscheidet die Bahn im Dezember.",
         "audio_translations": {
-          "fr": "Section 1: Le rail a d’abord étudié les retards sur la ligne secondaire.\nSection 2: Les voyageurs manquaient souvent la correspondance au nœud.\nSection 3: La correspondance a donc été prolongée de cinq minutes.\nSection 4: Le train a dû partir plus tôt du terminus initial.\nSection 5: Le nouvel horaire ne vaut d’abord qu’en semaine.\nSection 6: Le week-end, l’ancien horaire est resté en vigueur.\nSection 7: Après six semaines, les correspondances manquées ont diminué.\nSection 8: Le rail décidera en décembre de la maintenir.",
-          "en": "Section 1: The railway first examined delays on the branch line.\nSection 2: Passengers often missed the connection at the hub.\nSection 3: Planners therefore extended transfer time by five minutes.\nSection 4: The train had to leave its origin earlier.\nSection 5: The new departure initially applies only on weekdays.\nSection 6: At weekends the old timetable remained.\nSection 7: After six weeks missed connections fell.\nSection 8: The railway will decide in December whether to keep it.",
-          "ar": "القسم 1: درست الشركة أولا التأخيرات على الخط الفرعي.\nالقسم 2: كثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.\nالقسم 3: لذلك زادت مهلة التبديل خمس دقائق.\nالقسم 4: لذلك اضطر القطار للمغادرة أبكر.\nالقسم 5: يسري الموعد الجديد أولا في أيام العمل فقط.\nالقسم 6: بقي الجدول القديم في عطلة الأسبوع.\nالقسم 7: انخفضت الوصلات الفائتة بعد ستة أسابيع.\nالقسم 8: تقرر الشركة في ديسمبر إن كانت ستبقي التغيير."
+          "fr": "Le rail a d’abord étudié les retards sur la ligne secondaire.\nLes voyageurs manquaient souvent la correspondance au nœud.\nLa correspondance a donc été prolongée de cinq minutes.\nLe train a dû partir plus tôt du terminus initial.\nLe nouvel horaire ne vaut d’abord qu’en semaine.\nLe week-end, l’ancien horaire est resté en vigueur.\nAprès six semaines, les correspondances manquées ont diminué.\nLe rail décidera en décembre de la maintenir.",
+          "en": "The railway first examined delays on the branch line.\nPassengers often missed the connection at the hub.\nPlanners therefore extended transfer time by five minutes.\nThe train had to leave its origin earlier.\nThe new departure initially applies only on weekdays.\nAt weekends the old timetable remained.\nAfter six weeks missed connections fell.\nThe railway will decide in December whether to keep it.",
+          "ar": "درست الشركة أولا التأخيرات على الخط الفرعي.\nكثيرا ما فاتت المسافرين الوصلة في المحطة المحورية.\nلذلك زادت مهلة التبديل خمس دقائق.\nلذلك اضطر القطار للمغادرة أبكر.\nيسري الموعد الجديد أولا في أيام العمل فقط.\nبقي الجدول القديم في عطلة الأسبوع.\nانخفضت الوصلات الفائتة بعد ستة أسابيع.\nتقرر الشركة في ديسمبر إن كانت ستبقي التغيير."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -3279,8 +3277,8 @@
     ]
   },
   "schreiben": {
-    "title": "Schreiben",
-    "skill": "Schreiben",
+    "title": "schreiben",
+    "skill": "schreiben",
     "minutes": 75,
     "parts": [
       {
@@ -3372,8 +3370,8 @@
     ]
   },
   "sprechen": {
-    "title": "Sprechen",
-    "skill": "Sprechen",
+    "title": "sprechen",
+    "skill": "sprechen",
     "minutes": 15,
     "parts": [
       {
@@ -3382,7 +3380,7 @@
         "questions": [
           {
             "id": "goethe-b2-m06-speak-0",
-            "prompt": "Wie kann man Bahnreisen barrierefrei gestalten?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.",
+            "prompt": "Wie kann man Bahnreisen barrierefrei gestalten?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.\n\nOder Thema B\nWählen Sie eines der beiden Themen für Ihre Präsentation.\nSoll der Nahverkehr häufiger fahren oder billiger werden?\n• Formulieren Sie Ihre Position.\n• Nennen Sie Gründe.\n• Beschreiben Sie eine andere Lösung.\n• Vergleichen Sie die Folgen.",
             "options": [],
             "response_type": "audio",
             "rubric": [
@@ -3393,15 +3391,15 @@
             ],
             "translations": {
               "fr": {
-                "prompt": "Comment rendre le rail accessible ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.",
+                "prompt": "Comment rendre le rail accessible ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.\n\nOu sujet B\nChoisissez un des deux sujets.\nFaut-il plus de trains ou des billets moins chers ?\n• Formulez votre position.\n• Donnez des raisons.\n• Décrivez une autre solution.\n• Comparez les conséquences.",
                 "options": []
               },
               "en": {
-                "prompt": "How can rail travel be accessible?\nDescribe several options, explain advantages and disadvantages and evaluate them.",
+                "prompt": "How can rail travel be accessible?\nDescribe several options, explain advantages and disadvantages and evaluate them.\n\nOr topic B\nChoose one of the two presentation topics.\nMore frequent or cheaper public transport?\n• State your position.\n• Give reasons.\n• Describe another solution.\n• Compare the effects.",
                 "options": []
               },
               "ar": {
-                "prompt": "كيف نجعل السفر بالقطار ميسرا؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.",
+                "prompt": "كيف نجعل السفر بالقطار ميسرا؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.\n\nأو الموضوع ب\nاختر أحد الموضوعين للعرض.\nهل الأفضل زيادة الرحلات أم خفض الأسعار؟\n• حدد موقفك.\n• اذكر الأسباب.\n• صف حلا آخر.\n• قارن النتائج.",
                 "options": []
               }
             }

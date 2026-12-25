@@ -1,7 +1,7 @@
 {
   "lesen": {
-    "title": "Lesen",
-    "skill": "Lesen",
+    "title": "lesen",
+    "skill": "lesen",
     "minutes": 65,
     "parts": [
       {
@@ -190,7 +190,7 @@
           },
           {
             "id": "goethe-b2-m08-5",
-            "prompt": "Wer braucht Unterstützung bei: Ladeplatz am Laden",
+            "prompt": "Ladeplatz",
             "options": [
               "Person D",
               "Person C",
@@ -198,134 +198,134 @@
               "Person A"
             ],
             "answer": 3,
-            "why": "Ich liefere Blumen aus. Ein Ladeplatz direkt am Laden spart mir viel Zeit.",
-            "evidence": "Ich liefere Blumen aus. Ein Ladeplatz direkt am Laden spart mir viel Zeit.",
+            "why": "Bei Blumen brauche ich einen Ladeplatz direkt vor dem Geschäft.",
+            "evidence": "Bei Blumen brauche ich einen Ladeplatz direkt vor dem Geschäft.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Aire devant la boutique",
+                "prompt": "aire de livraison",
                 "options": [
                   "Personne D",
                   "Personne C",
                   "Personne B",
                   "Personne A"
                 ],
-                "why": "Je livre des fleurs. Une aire devant la boutique me fait gagner du temps."
+                "why": "Pour les fleurs il me faut une aire devant la boutique."
               },
               "en": {
-                "prompt": "Who needs support for: Bay by shop",
+                "prompt": "loading bay",
                 "options": [
                   "Person D",
                   "Person C",
                   "Person B",
                   "Person A"
                 ],
-                "why": "I deliver flowers. A loading bay at the shop saves time."
+                "why": "For flowers I need a bay outside the shop."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في منطقة قرب المتجر",
+                "prompt": "منطقة تحميل",
                 "options": [
                   "الشخص D",
                   "الشخص C",
                   "الشخص B",
                   "الشخص A"
                 ],
-                "why": "أوصل الزهور. توفر منطقة تحميل قرب المتجر الوقت."
+                "why": "للزهور أحتاج مكان تحميل أمام المتجر."
               }
             }
           },
           {
             "id": "goethe-b2-m08-6",
-            "prompt": "Wer braucht Unterstützung bei: flexible Buchungen",
+            "prompt": "Motorenlärm",
             "options": [
               "Person C",
               "Person D",
               "Person A",
               "Person B"
             ],
-            "answer": 0,
-            "why": "Ich plane Touren. Eine digitale Buchung hilft nur, wenn kurzfristige Änderungen möglich sind.",
-            "evidence": "Ich plane Touren. Eine digitale Buchung hilft nur, wenn kurzfristige Änderungen möglich sind.",
+            "answer": 3,
+            "why": "Ein startender Motor um sechs weckt mich in der Wohnung.",
+            "evidence": "Ein startender Motor um sechs weckt mich in der Wohnung.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Réservations flexibles",
+                "prompt": "bruit des moteurs",
                 "options": [
                   "Personne C",
                   "Personne D",
                   "Personne A",
                   "Personne B"
                 ],
-                "why": "Je planifie les tournées. La réservation numérique aide si les changements rapides sont possibles."
+                "why": "Un moteur à six heures me réveille."
               },
               "en": {
-                "prompt": "Who needs support for: Flexible bookings",
+                "prompt": "engine noise",
                 "options": [
                   "Person C",
                   "Person D",
                   "Person A",
                   "Person B"
                 ],
-                "why": "I plan routes. Digital booking helps only if last-minute changes are possible."
+                "why": "An engine starting at six wakes me."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في حجوزات مرنة",
+                "prompt": "ضجيج المحركات",
                 "options": [
                   "الشخص C",
                   "الشخص D",
                   "الشخص A",
                   "الشخص B"
                 ],
-                "why": "أخطط الجولات. يفيد الحجز الرقمي إذا أمكن التعديل السريع."
+                "why": "يوقظني محرك يبدأ في السادسة."
               }
             }
           },
           {
             "id": "goethe-b2-m08-7",
-            "prompt": "Wer braucht Unterstützung bei: keine Motoren vor sieben",
+            "prompt": "Umbuchung",
             "options": [
               "Person A",
               "Person D",
               "Person C",
               "Person B"
             ],
-            "answer": 3,
-            "why": "Ich wohne an der Lieferzone. Vor sieben Uhr möchte ich keinen Motor hören.",
-            "evidence": "Ich wohne an der Lieferzone. Vor sieben Uhr möchte ich keinen Motor hören.",
+            "answer": 2,
+            "why": "Wenn eine Tour sich ändert, muss ich den Slot sofort umbuchen können.",
+            "evidence": "Wenn eine Tour sich ändert, muss ich den Slot sofort umbuchen können.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Pas de moteurs avant sept heures",
+                "prompt": "modification",
                 "options": [
                   "Personne A",
                   "Personne D",
                   "Personne C",
                   "Personne B"
                 ],
-                "why": "J’habite près de la zone. Je ne veux pas entendre de moteur avant sept heures."
+                "why": "Si la tournée change, je dois modifier le créneau aussitôt."
               },
               "en": {
-                "prompt": "Who needs support for: No engines before seven",
+                "prompt": "rebooking",
                 "options": [
                   "Person A",
                   "Person D",
                   "Person C",
                   "Person B"
                 ],
-                "why": "I live by the delivery zone. I want no engines before seven."
+                "why": "If a route changes I must rebook immediately."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في لا محركات قبل السابعة",
+                "prompt": "تغيير الحجز",
                 "options": [
                   "الشخص A",
                   "الشخص D",
                   "الشخص C",
                   "الشخص B"
                 ],
-                "why": "أسكن قرب منطقة التوصيل. لا أريد سماع المحركات قبل السابعة."
+                "why": "إذا تغير المسار يجب تغيير الحجز فورا."
               }
             }
           },
           {
             "id": "goethe-b2-m08-8",
-            "prompt": "Wer braucht Unterstützung bei: freie Radwege",
+            "prompt": "Radwegsicherheit",
             "options": [
               "Person A",
               "Person B",
@@ -333,83 +333,83 @@
               "Person C"
             ],
             "answer": 2,
-            "why": "Ich kontrolliere den Radweg. Falsch abgestellte Transporter gefährden dort täglich Menschen.",
-            "evidence": "Ich kontrolliere den Radweg. Falsch abgestellte Transporter gefährden dort täglich Menschen.",
+            "why": "Auf dem Radweg stehen oft Lieferwagen im Weg.",
+            "evidence": "Auf dem Radweg stehen oft Lieferwagen im Weg.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Pistes dégagées",
+                "prompt": "sécurité cyclable",
                 "options": [
                   "Personne A",
                   "Personne B",
                   "Personne D",
                   "Personne C"
                 ],
-                "why": "Je surveille la piste cyclable. Les camionnettes mal garées y mettent des gens en danger chaque jour."
+                "why": "Des camionnettes bloquent souvent la piste cyclable."
               },
               "en": {
-                "prompt": "Who needs support for: Clear cycle lanes",
+                "prompt": "cycle safety",
                 "options": [
                   "Person A",
                   "Person B",
                   "Person D",
                   "Person C"
                 ],
-                "why": "I inspect the cycle lane. Illegally parked vans endanger people daily."
+                "why": "Vans often block the cycle lane."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في مسارات خالية",
+                "prompt": "سلامة الدراجات",
                 "options": [
                   "الشخص A",
                   "الشخص B",
                   "الشخص D",
                   "الشخص C"
                 ],
-                "why": "أراقب مسار الدراجات. تهدد الشاحنات المتوقفة خطأ الناس يوميا."
+                "why": "تسد الشاحنات مسار الدراجات كثيرا."
               }
             }
           },
           {
             "id": "goethe-b2-m08-9",
-            "prompt": "Wer braucht Unterstützung bei: flexible Buchungen",
+            "prompt": "empfindliche Blumen",
             "options": [
               "Person B",
               "Person C",
               "Person D",
               "Person A"
             ],
-            "answer": 1,
-            "why": "Ich plane Touren. Eine digitale Buchung hilft nur, wenn kurzfristige Änderungen möglich sind.",
-            "evidence": "Ich plane Touren. Eine digitale Buchung hilft nur, wenn kurzfristige Änderungen möglich sind.",
+            "answer": 3,
+            "why": "Für empfindliche Blumen ist ein langer Weg vom Wagen problematisch.",
+            "evidence": "Für empfindliche Blumen ist ein langer Weg vom Wagen problematisch.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Réservations flexibles",
+                "prompt": "fleurs fragiles",
                 "options": [
                   "Personne B",
                   "Personne C",
                   "Personne D",
                   "Personne A"
                 ],
-                "why": "Je planifie les tournées. La réservation numérique aide si les changements rapides sont possibles."
+                "why": "Un long trajet depuis le véhicule abîme les fleurs fragiles."
               },
               "en": {
-                "prompt": "Who needs support for: Flexible bookings",
+                "prompt": "fragile flowers",
                 "options": [
                   "Person B",
                   "Person C",
                   "Person D",
                   "Person A"
                 ],
-                "why": "I plan routes. Digital booking helps only if last-minute changes are possible."
+                "why": "A long walk from the van is bad for delicate flowers."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في حجوزات مرنة",
+                "prompt": "زهور حساسة",
                 "options": [
                   "الشخص B",
                   "الشخص C",
                   "الشخص D",
                   "الشخص A"
                 ],
-                "why": "أخطط الجولات. يفيد الحجز الرقمي إذا أمكن التعديل السريع."
+                "why": "المسافة الطويلة من المركبة تضر الزهور الحساسة."
               }
             }
           }
@@ -418,10 +418,10 @@
           "fr": {
             "instruction": "Associez les affirmations aux personnes A–D. Une personne peut être choisie plusieurs fois.",
             "texts": [
-              "Je livre des fleurs. Une aire devant la boutique me fait gagner du temps.",
-              "J’habite près de la zone. Je ne veux pas entendre de moteur avant sept heures.",
-              "Je planifie les tournées. La réservation numérique aide si les changements rapides sont possibles.",
-              "Je surveille la piste cyclable. Les camionnettes mal garées y mettent des gens en danger chaque jour."
+              "Je livre des fleurs. Une aire devant la boutique me fait gagner du temps. Pour les fleurs il me faut une aire devant la boutique. Un long trajet depuis le véhicule abîme les fleurs fragiles.",
+              "J’habite près de la zone. Je ne veux pas entendre de moteur avant sept heures. Un moteur à six heures me réveille.",
+              "Je planifie les tournées. La réservation numérique aide si les changements rapides sont possibles. Si la tournée change, je dois modifier le créneau aussitôt.",
+              "Je surveille la piste cyclable. Les camionnettes mal garées y mettent des gens en danger chaque jour. Des camionnettes bloquent souvent la piste cyclable."
             ],
             "titles": [
               "Personne A",
@@ -433,10 +433,10 @@
           "en": {
             "instruction": "Match statements to people A–D. People may be used more than once.",
             "texts": [
-              "I deliver flowers. A loading bay at the shop saves time.",
-              "I live by the delivery zone. I want no engines before seven.",
-              "I plan routes. Digital booking helps only if last-minute changes are possible.",
-              "I inspect the cycle lane. Illegally parked vans endanger people daily."
+              "I deliver flowers. A loading bay at the shop saves time. For flowers I need a bay outside the shop. A long walk from the van is bad for delicate flowers.",
+              "I live by the delivery zone. I want no engines before seven. An engine starting at six wakes me.",
+              "I plan routes. Digital booking helps only if last-minute changes are possible. If a route changes I must rebook immediately.",
+              "I inspect the cycle lane. Illegally parked vans endanger people daily. Vans often block the cycle lane."
             ],
             "titles": [
               "Person A",
@@ -448,10 +448,10 @@
           "ar": {
             "instruction": "طابق العبارات مع الأشخاص A–D ويمكن تكرار الشخص.",
             "texts": [
-              "أوصل الزهور. توفر منطقة تحميل قرب المتجر الوقت.",
-              "أسكن قرب منطقة التوصيل. لا أريد سماع المحركات قبل السابعة.",
-              "أخطط الجولات. يفيد الحجز الرقمي إذا أمكن التعديل السريع.",
-              "أراقب مسار الدراجات. تهدد الشاحنات المتوقفة خطأ الناس يوميا."
+              "أوصل الزهور. توفر منطقة تحميل قرب المتجر الوقت. للزهور أحتاج مكان تحميل أمام المتجر. المسافة الطويلة من المركبة تضر الزهور الحساسة.",
+              "أسكن قرب منطقة التوصيل. لا أريد سماع المحركات قبل السابعة. يوقظني محرك يبدأ في السادسة.",
+              "أخطط الجولات. يفيد الحجز الرقمي إذا أمكن التعديل السريع. إذا تغير المسار يجب تغيير الحجز فورا.",
+              "أراقب مسار الدراجات. تهدد الشاحنات المتوقفة خطأ الناس يوميا. تسد الشاحنات مسار الدراجات كثيرا."
             ],
             "titles": [
               "الشخص A",
@@ -464,19 +464,19 @@
         "texts": [
           {
             "title": "Person A",
-            "body": "Ich liefere Blumen aus. Ein Ladeplatz direkt am Laden spart mir viel Zeit."
+            "body": "Ich liefere Blumen aus. Ein Ladeplatz direkt am Laden spart mir viel Zeit. Bei Blumen brauche ich einen Ladeplatz direkt vor dem Geschäft. Für empfindliche Blumen ist ein langer Weg vom Wagen problematisch."
           },
           {
             "title": "Person B",
-            "body": "Ich wohne an der Lieferzone. Vor sieben Uhr möchte ich keinen Motor hören."
+            "body": "Ich wohne an der Lieferzone. Vor sieben Uhr möchte ich keinen Motor hören. Ein startender Motor um sechs weckt mich in der Wohnung."
           },
           {
             "title": "Person C",
-            "body": "Ich plane Touren. Eine digitale Buchung hilft nur, wenn kurzfristige Änderungen möglich sind."
+            "body": "Ich plane Touren. Eine digitale Buchung hilft nur, wenn kurzfristige Änderungen möglich sind. Wenn eine Tour sich ändert, muss ich den Slot sofort umbuchen können."
           },
           {
             "title": "Person D",
-            "body": "Ich kontrolliere den Radweg. Falsch abgestellte Transporter gefährden dort täglich Menschen."
+            "body": "Ich kontrolliere den Radweg. Falsch abgestellte Transporter gefährden dort täglich Menschen. Auf dem Radweg stehen oft Lieferwagen im Weg."
           }
         ]
       },
@@ -488,58 +488,58 @@
             "id": "goethe-b2-m08-10",
             "prompt": "Lücke 10",
             "options": [
-              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
-              "Die Zahl der Falschparker ging zurück.",
-              "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
-              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
               "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
               "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
               "Zwischen elf und zwölf war die Nachfrage am höchsten.",
-              "Die Zonen waren morgens häufig von Privatwagen belegt."
+              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
+              "Die Zonen waren morgens häufig von Privatwagen belegt.",
+              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
+              "Die Zahl der Falschparker ging zurück.",
+              "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt."
             ],
-            "answer": 7,
+            "answer": 4,
             "why": "Die Zonen waren morgens häufig von Privatwagen belegt.",
             "evidence": "Die Zonen waren morgens häufig von Privatwagen belegt.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 10",
                 "options": [
-                  "Certains livreurs ont pourtant signalé des attentes plus longues.",
-                  "Le nombre de stationnements interdits a baissé.",
-                  "Le service a alors renforcé les contrôles pendant deux semaines.",
-                  "Le permis spécial exige la plaque.",
                   "Une zone réservée inutilisée est libérée après dix minutes.",
                   "La ville a donc étudié l’occupation selon l’heure.",
                   "La demande culminait entre onze et midi.",
-                  "Le matin elles étaient souvent occupées par des voitures privées."
+                  "Le permis spécial exige la plaque.",
+                  "Le matin elles étaient souvent occupées par des voitures privées.",
+                  "Certains livreurs ont pourtant signalé des attentes plus longues.",
+                  "Le nombre de stationnements interdits a baissé.",
+                  "Le service a alors renforcé les contrôles pendant deux semaines."
                 ],
                 "why": "Le matin elles étaient souvent occupées par des voitures privées."
               },
               "en": {
                 "prompt": "Gap 10",
                 "options": [
-                  "Some delivery firms still reported longer waits.",
-                  "Illegal parking fell.",
-                  "Enforcement increased for two weeks in response.",
-                  "A special permit requires the registration number.",
                   "Unused reserved zones must be released after ten minutes.",
                   "The city therefore checked occupancy at different times.",
                   "Demand peaked between eleven and noon.",
-                  "Private cars often occupied them in the morning."
+                  "A special permit requires the registration number.",
+                  "Private cars often occupied them in the morning.",
+                  "Some delivery firms still reported longer waits.",
+                  "Illegal parking fell.",
+                  "Enforcement increased for two weeks in response."
                 ],
                 "why": "Private cars often occupied them in the morning."
               },
               "ar": {
                 "prompt": "الفراغ 10",
                 "options": [
-                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
-                  "انخفض الوقوف المخالف.",
-                  "لذلك كثفت الرقابة أسبوعين.",
-                  "يتطلب التصريح رقم المركبة.",
                   "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
                   "لذلك درست المدينة الإشغال حسب الوقت.",
                   "بلغ الطلب ذروته بين الحادية عشرة والظهر.",
-                  "شغلتها سيارات خاصة كثيرا صباحا."
+                  "يتطلب التصريح رقم المركبة.",
+                  "شغلتها سيارات خاصة كثيرا صباحا.",
+                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
+                  "انخفض الوقوف المخالف.",
+                  "لذلك كثفت الرقابة أسبوعين."
                 ],
                 "why": "شغلتها سيارات خاصة كثيرا صباحا."
               }
@@ -549,58 +549,58 @@
             "id": "goethe-b2-m08-11",
             "prompt": "Lücke 11",
             "options": [
-              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
               "Zwischen elf und zwölf war die Nachfrage am höchsten.",
-              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
-              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
-              "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
               "Die Zonen waren morgens häufig von Privatwagen belegt.",
+              "Die Zahl der Falschparker ging zurück.",
+              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
               "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
-              "Die Zahl der Falschparker ging zurück."
+              "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
+              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
+              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben."
             ],
-            "answer": 6,
+            "answer": 4,
             "why": "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
             "evidence": "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 11",
                 "options": [
-                  "La ville a donc étudié l’occupation selon l’heure.",
                   "La demande culminait entre onze et midi.",
-                  "Le permis spécial exige la plaque.",
-                  "Certains livreurs ont pourtant signalé des attentes plus longues.",
-                  "Une zone réservée inutilisée est libérée après dix minutes.",
                   "Le matin elles étaient souvent occupées par des voitures privées.",
+                  "Le nombre de stationnements interdits a baissé.",
+                  "Certains livreurs ont pourtant signalé des attentes plus longues.",
                   "Le service a alors renforcé les contrôles pendant deux semaines.",
-                  "Le nombre de stationnements interdits a baissé."
+                  "Une zone réservée inutilisée est libérée après dix minutes.",
+                  "La ville a donc étudié l’occupation selon l’heure.",
+                  "Le permis spécial exige la plaque."
                 ],
                 "why": "Le service a alors renforcé les contrôles pendant deux semaines."
               },
               "en": {
                 "prompt": "Gap 11",
                 "options": [
-                  "The city therefore checked occupancy at different times.",
                   "Demand peaked between eleven and noon.",
-                  "A special permit requires the registration number.",
-                  "Some delivery firms still reported longer waits.",
-                  "Unused reserved zones must be released after ten minutes.",
                   "Private cars often occupied them in the morning.",
+                  "Illegal parking fell.",
+                  "Some delivery firms still reported longer waits.",
                   "Enforcement increased for two weeks in response.",
-                  "Illegal parking fell."
+                  "Unused reserved zones must be released after ten minutes.",
+                  "The city therefore checked occupancy at different times.",
+                  "A special permit requires the registration number."
                 ],
                 "why": "Enforcement increased for two weeks in response."
               },
               "ar": {
                 "prompt": "الفراغ 11",
                 "options": [
-                  "لذلك درست المدينة الإشغال حسب الوقت.",
                   "بلغ الطلب ذروته بين الحادية عشرة والظهر.",
-                  "يتطلب التصريح رقم المركبة.",
-                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
-                  "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
                   "شغلتها سيارات خاصة كثيرا صباحا.",
+                  "انخفض الوقوف المخالف.",
+                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
                   "لذلك كثفت الرقابة أسبوعين.",
-                  "انخفض الوقوف المخالف."
+                  "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
+                  "لذلك درست المدينة الإشغال حسب الوقت.",
+                  "يتطلب التصريح رقم المركبة."
                 ],
                 "why": "لذلك كثفت الرقابة أسبوعين."
               }
@@ -610,58 +610,58 @@
             "id": "goethe-b2-m08-12",
             "prompt": "Lücke 12",
             "options": [
-              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
+              "Zwischen elf und zwölf war die Nachfrage am höchsten.",
+              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
               "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
               "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
-              "Die Zonen waren morgens häufig von Privatwagen belegt.",
-              "Die Zahl der Falschparker ging zurück.",
+              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
               "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
-              "Zwischen elf und zwölf war die Nachfrage am höchsten.",
-              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten."
+              "Die Zonen waren morgens häufig von Privatwagen belegt.",
+              "Die Zahl der Falschparker ging zurück."
             ],
-            "answer": 4,
+            "answer": 7,
             "why": "Die Zahl der Falschparker ging zurück.",
             "evidence": "Die Zahl der Falschparker ging zurück.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 12",
                 "options": [
-                  "Le permis spécial exige la plaque.",
+                  "La demande culminait entre onze et midi.",
+                  "Certains livreurs ont pourtant signalé des attentes plus longues.",
                   "Une zone réservée inutilisée est libérée après dix minutes.",
                   "Le service a alors renforcé les contrôles pendant deux semaines.",
-                  "Le matin elles étaient souvent occupées par des voitures privées.",
-                  "Le nombre de stationnements interdits a baissé.",
+                  "Le permis spécial exige la plaque.",
                   "La ville a donc étudié l’occupation selon l’heure.",
-                  "La demande culminait entre onze et midi.",
-                  "Certains livreurs ont pourtant signalé des attentes plus longues."
+                  "Le matin elles étaient souvent occupées par des voitures privées.",
+                  "Le nombre de stationnements interdits a baissé."
                 ],
                 "why": "Le nombre de stationnements interdits a baissé."
               },
               "en": {
                 "prompt": "Gap 12",
                 "options": [
-                  "A special permit requires the registration number.",
+                  "Demand peaked between eleven and noon.",
+                  "Some delivery firms still reported longer waits.",
                   "Unused reserved zones must be released after ten minutes.",
                   "Enforcement increased for two weeks in response.",
-                  "Private cars often occupied them in the morning.",
-                  "Illegal parking fell.",
+                  "A special permit requires the registration number.",
                   "The city therefore checked occupancy at different times.",
-                  "Demand peaked between eleven and noon.",
-                  "Some delivery firms still reported longer waits."
+                  "Private cars often occupied them in the morning.",
+                  "Illegal parking fell."
                 ],
                 "why": "Illegal parking fell."
               },
               "ar": {
                 "prompt": "الفراغ 12",
                 "options": [
-                  "يتطلب التصريح رقم المركبة.",
+                  "بلغ الطلب ذروته بين الحادية عشرة والظهر.",
+                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
                   "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
                   "لذلك كثفت الرقابة أسبوعين.",
-                  "شغلتها سيارات خاصة كثيرا صباحا.",
-                  "انخفض الوقوف المخالف.",
+                  "يتطلب التصريح رقم المركبة.",
                   "لذلك درست المدينة الإشغال حسب الوقت.",
-                  "بلغ الطلب ذروته بين الحادية عشرة والظهر.",
-                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول."
+                  "شغلتها سيارات خاصة كثيرا صباحا.",
+                  "انخفض الوقوف المخالف."
                 ],
                 "why": "انخفض الوقوف المخالف."
               }
@@ -671,29 +671,29 @@
             "id": "goethe-b2-m08-13",
             "prompt": "Lücke 13",
             "options": [
-              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
+              "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
               "Die Zonen waren morgens häufig von Privatwagen belegt.",
-              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
-              "Die Zahl der Falschparker ging zurück.",
+              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
               "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
               "Zwischen elf und zwölf war die Nachfrage am höchsten.",
-              "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
+              "Die Zahl der Falschparker ging zurück.",
+              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
               "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt."
             ],
-            "answer": 4,
+            "answer": 3,
             "why": "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
             "evidence": "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 13",
                 "options": [
-                  "Le permis spécial exige la plaque.",
+                  "Une zone réservée inutilisée est libérée après dix minutes.",
                   "Le matin elles étaient souvent occupées par des voitures privées.",
-                  "La ville a donc étudié l’occupation selon l’heure.",
-                  "Le nombre de stationnements interdits a baissé.",
+                  "Le permis spécial exige la plaque.",
                   "Certains livreurs ont pourtant signalé des attentes plus longues.",
                   "La demande culminait entre onze et midi.",
-                  "Une zone réservée inutilisée est libérée après dix minutes.",
+                  "Le nombre de stationnements interdits a baissé.",
+                  "La ville a donc étudié l’occupation selon l’heure.",
                   "Le service a alors renforcé les contrôles pendant deux semaines."
                 ],
                 "why": "Certains livreurs ont pourtant signalé des attentes plus longues."
@@ -701,13 +701,13 @@
               "en": {
                 "prompt": "Gap 13",
                 "options": [
-                  "A special permit requires the registration number.",
+                  "Unused reserved zones must be released after ten minutes.",
                   "Private cars often occupied them in the morning.",
-                  "The city therefore checked occupancy at different times.",
-                  "Illegal parking fell.",
+                  "A special permit requires the registration number.",
                   "Some delivery firms still reported longer waits.",
                   "Demand peaked between eleven and noon.",
-                  "Unused reserved zones must be released after ten minutes.",
+                  "Illegal parking fell.",
+                  "The city therefore checked occupancy at different times.",
                   "Enforcement increased for two weeks in response."
                 ],
                 "why": "Some delivery firms still reported longer waits."
@@ -715,13 +715,13 @@
               "ar": {
                 "prompt": "الفراغ 13",
                 "options": [
-                  "يتطلب التصريح رقم المركبة.",
+                  "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
                   "شغلتها سيارات خاصة كثيرا صباحا.",
-                  "لذلك درست المدينة الإشغال حسب الوقت.",
-                  "انخفض الوقوف المخالف.",
+                  "يتطلب التصريح رقم المركبة.",
                   "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
                   "بلغ الطلب ذروته بين الحادية عشرة والظهر.",
-                  "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
+                  "انخفض الوقوف المخالف.",
+                  "لذلك درست المدينة الإشغال حسب الوقت.",
                   "لذلك كثفت الرقابة أسبوعين."
                 ],
                 "why": "أبلغت بعض الشركات مع ذلك عن انتظار أطول."
@@ -732,58 +732,58 @@
             "id": "goethe-b2-m08-14",
             "prompt": "Lücke 14",
             "options": [
-              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
-              "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
-              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
-              "Die Zonen waren morgens häufig von Privatwagen belegt.",
-              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
               "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
               "Zwischen elf und zwölf war die Nachfrage am höchsten.",
-              "Die Zahl der Falschparker ging zurück."
+              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
+              "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
+              "Die Zonen waren morgens häufig von Privatwagen belegt.",
+              "Die Zahl der Falschparker ging zurück.",
+              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
+              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten."
             ],
-            "answer": 0,
+            "answer": 7,
             "why": "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
             "evidence": "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 14",
                 "options": [
-                  "La ville a donc étudié l’occupation selon l’heure.",
-                  "Une zone réservée inutilisée est libérée après dix minutes.",
-                  "Certains livreurs ont pourtant signalé des attentes plus longues.",
-                  "Le matin elles étaient souvent occupées par des voitures privées.",
-                  "Le permis spécial exige la plaque.",
                   "Le service a alors renforcé les contrôles pendant deux semaines.",
                   "La demande culminait entre onze et midi.",
-                  "Le nombre de stationnements interdits a baissé."
+                  "Certains livreurs ont pourtant signalé des attentes plus longues.",
+                  "Une zone réservée inutilisée est libérée après dix minutes.",
+                  "Le matin elles étaient souvent occupées par des voitures privées.",
+                  "Le nombre de stationnements interdits a baissé.",
+                  "Le permis spécial exige la plaque.",
+                  "La ville a donc étudié l’occupation selon l’heure."
                 ],
                 "why": "La ville a donc étudié l’occupation selon l’heure."
               },
               "en": {
                 "prompt": "Gap 14",
                 "options": [
-                  "The city therefore checked occupancy at different times.",
-                  "Unused reserved zones must be released after ten minutes.",
-                  "Some delivery firms still reported longer waits.",
-                  "Private cars often occupied them in the morning.",
-                  "A special permit requires the registration number.",
                   "Enforcement increased for two weeks in response.",
                   "Demand peaked between eleven and noon.",
-                  "Illegal parking fell."
+                  "Some delivery firms still reported longer waits.",
+                  "Unused reserved zones must be released after ten minutes.",
+                  "Private cars often occupied them in the morning.",
+                  "Illegal parking fell.",
+                  "A special permit requires the registration number.",
+                  "The city therefore checked occupancy at different times."
                 ],
                 "why": "The city therefore checked occupancy at different times."
               },
               "ar": {
                 "prompt": "الفراغ 14",
                 "options": [
-                  "لذلك درست المدينة الإشغال حسب الوقت.",
-                  "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
-                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
-                  "شغلتها سيارات خاصة كثيرا صباحا.",
-                  "يتطلب التصريح رقم المركبة.",
                   "لذلك كثفت الرقابة أسبوعين.",
                   "بلغ الطلب ذروته بين الحادية عشرة والظهر.",
-                  "انخفض الوقوف المخالف."
+                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
+                  "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
+                  "شغلتها سيارات خاصة كثيرا صباحا.",
+                  "انخفض الوقوف المخالف.",
+                  "يتطلب التصريح رقم المركبة.",
+                  "لذلك درست المدينة الإشغال حسب الوقت."
                 ],
                 "why": "لذلك درست المدينة الإشغال حسب الوقت."
               }
@@ -793,13 +793,13 @@
             "id": "goethe-b2-m08-15",
             "prompt": "Lücke 15",
             "options": [
-              "Die Zahl der Falschparker ging zurück.",
-              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
-              "Die Zonen waren morgens häufig von Privatwagen belegt.",
-              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
               "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
-              "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
+              "Die Zonen waren morgens häufig von Privatwagen belegt.",
               "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
+              "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
+              "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
+              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
+              "Die Zahl der Falschparker ging zurück.",
               "Zwischen elf und zwölf war die Nachfrage am höchsten."
             ],
             "answer": 7,
@@ -809,13 +809,13 @@
               "fr": {
                 "prompt": "Lacune 15",
                 "options": [
-                  "Le nombre de stationnements interdits a baissé.",
-                  "Le permis spécial exige la plaque.",
-                  "Le matin elles étaient souvent occupées par des voitures privées.",
-                  "La ville a donc étudié l’occupation selon l’heure.",
                   "Une zone réservée inutilisée est libérée après dix minutes.",
-                  "Le service a alors renforcé les contrôles pendant deux semaines.",
+                  "Le matin elles étaient souvent occupées par des voitures privées.",
                   "Certains livreurs ont pourtant signalé des attentes plus longues.",
+                  "Le service a alors renforcé les contrôles pendant deux semaines.",
+                  "Le permis spécial exige la plaque.",
+                  "La ville a donc étudié l’occupation selon l’heure.",
+                  "Le nombre de stationnements interdits a baissé.",
                   "La demande culminait entre onze et midi."
                 ],
                 "why": "La demande culminait entre onze et midi."
@@ -823,13 +823,13 @@
               "en": {
                 "prompt": "Gap 15",
                 "options": [
-                  "Illegal parking fell.",
-                  "A special permit requires the registration number.",
-                  "Private cars often occupied them in the morning.",
-                  "The city therefore checked occupancy at different times.",
                   "Unused reserved zones must be released after ten minutes.",
-                  "Enforcement increased for two weeks in response.",
+                  "Private cars often occupied them in the morning.",
                   "Some delivery firms still reported longer waits.",
+                  "Enforcement increased for two weeks in response.",
+                  "A special permit requires the registration number.",
+                  "The city therefore checked occupancy at different times.",
+                  "Illegal parking fell.",
                   "Demand peaked between eleven and noon."
                 ],
                 "why": "Demand peaked between eleven and noon."
@@ -837,13 +837,13 @@
               "ar": {
                 "prompt": "الفراغ 15",
                 "options": [
-                  "انخفض الوقوف المخالف.",
-                  "يتطلب التصريح رقم المركبة.",
-                  "شغلتها سيارات خاصة كثيرا صباحا.",
-                  "لذلك درست المدينة الإشغال حسب الوقت.",
                   "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
-                  "لذلك كثفت الرقابة أسبوعين.",
+                  "شغلتها سيارات خاصة كثيرا صباحا.",
                   "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
+                  "لذلك كثفت الرقابة أسبوعين.",
+                  "يتطلب التصريح رقم المركبة.",
+                  "لذلك درست المدينة الإشغال حسب الوقت.",
+                  "انخفض الوقوف المخالف.",
                   "بلغ الطلب ذروته بين الحادية عشرة والظهر."
                 ],
                 "why": "بلغ الطلب ذروته بين الحادية عشرة والظهر."
@@ -855,7 +855,7 @@
           "fr": {
             "instruction": "Quels passages complètent le texte ? Deux restent inutilisés.",
             "texts": [
-              "La ville a d’abord marqué six nouvelles aires. [10] [11] [12] [13] [14] [15] Dès septembre les créneaux y seront plus courts."
+              "La ville a d’abord marqué six nouvelles aires. [10] Le marquage seul n’a pas écarté les voitures. [11] Il fallait donc d’abord contrôler les places. [12] Le contrôle n’a toutefois pas tout résolu. [13] L’analyse a montré des écarts selon l’heure. [14] Les heures chargées exigeaient une règle spéciale. [15] Dès septembre les créneaux y seront plus courts."
             ],
             "titles": [
               "Livraisons en centre-ville"
@@ -864,7 +864,7 @@
           "en": {
             "instruction": "Which sentences fill the gaps? Two remain unused.",
             "texts": [
-              "The city first marked six new loading zones. [10] [11] [12] [13] [14] [15] From September shorter booking slots apply there."
+              "The city first marked six new loading zones. [10] Markings alone did not keep other cars away. [11] The first priority was therefore monitoring the bays. [12] Monitoring did not solve every problem. [13] Analysis showed clear differences by time of day. [14] Busy hours needed a separate rule. [15] From September shorter booking slots apply there."
             ],
             "titles": [
               "City centre deliveries"
@@ -873,7 +873,7 @@
           "ar": {
             "instruction": "أي الجمل تكمل الفراغات؟ تبقى جملتان.",
             "texts": [
-              "حددت المدينة أولا ست مناطق تحميل جديدة. [10] [11] [12] [13] [14] [15] من سبتمبر تطبق فترات حجز أقصر هناك."
+              "حددت المدينة أولا ست مناطق تحميل جديدة. [10] لم تمنع العلامات السيارات الأخرى وحدها. [11] كانت الأولوية مراقبة المساحات. [12] لكن المراقبة لم تحل كل المشاكل. [13] أظهر التحليل فروقا حسب الوقت. [14] احتاجت الساعات المزدحمة قاعدة خاصة. [15] من سبتمبر تطبق فترات حجز أقصر هناك."
             ],
             "titles": [
               "التوصيل في وسط المدينة"
@@ -883,7 +883,7 @@
         "texts": [
           {
             "title": "Lieferverkehr in Innenstädten",
-            "body": "Die Stadt markierte zunächst sechs neue Ladezonen. [10] [11] [12] [13] [14] [15] Ab September gelten dort kürzere Buchungsfenster."
+            "body": "Die Stadt markierte zunächst sechs neue Ladezonen. [10] Die Markierung allein hielt andere Autos nicht fern. [11] Zunächst ging es deshalb um die Kontrolle der Flächen. [12] Die Kontrolle löste allerdings nicht jedes Problem. [13] Die Auswertung zeigte deutliche Unterschiede im Tagesverlauf. [14] Für die stark nachgefragten Stunden war eine eigene Regel nötig. [15] Ab September gelten dort kürzere Buchungsfenster."
           }
         ]
       },
@@ -895,38 +895,38 @@
             "id": "goethe-b2-m08-16",
             "prompt": "maximale Nutzungszeit",
             "options": [
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
+              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
               "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
-              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt."
+              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
             "evidence": "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
             "translations": {
               "fr": {
                 "prompt": "durée maximale",
                 "options": [
-                  "Les aires sont utilisables vingt minutes au maximum.",
+                  "Les livraisons avant sept heures sont interdites en zone résidentielle.",
                   "Les coursiers ne bloquent pas les trottoirs.",
-                  "Les livraisons avant sept heures sont interdites en zone résidentielle."
+                  "Les aires sont utilisables vingt minutes au maximum."
                 ],
                 "why": "Les aires sont utilisables vingt minutes au maximum."
               },
               "en": {
                 "prompt": "maximum time",
                 "options": [
-                  "Loading zones may be used for at most twenty minutes.",
+                  "Deliveries before seven are banned in residential zones.",
                   "Cycle couriers must not block pavements.",
-                  "Deliveries before seven are banned in residential zones."
+                  "Loading zones may be used for at most twenty minutes."
                 ],
                 "why": "Loading zones may be used for at most twenty minutes."
               },
               "ar": {
                 "prompt": "المدة القصوى",
                 "options": [
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
+                  "يمنع التوصيل قبل السابعة في المنطقة السكنية.",
                   "لا يجوز لسعاة الدراجات سد الأرصفة.",
-                  "يمنع التوصيل قبل السابعة في المنطقة السكنية."
+                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
                 ],
                 "why": "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
               }
@@ -937,10 +937,10 @@
             "prompt": "kostenlose Buchung",
             "options": [
               "Die Stadt veröffentlicht monatlich Belegungszahlen.",
-              "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend."
+              "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
+              "Sondergenehmigungen gelten nur für den angegebenen Tag."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
             "evidence": "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
             "translations": {
@@ -948,8 +948,8 @@
                 "prompt": "réservation gratuite",
                 "options": [
                   "La ville publie les taux d’occupation chaque mois.",
-                  "Les autorisations spéciales ne valent que pour le jour indiqué.",
-                  "La réservation est gratuite mais facultative."
+                  "La réservation est gratuite mais facultative.",
+                  "Les autorisations spéciales ne valent que pour le jour indiqué."
                 ],
                 "why": "La réservation est gratuite mais facultative."
               },
@@ -957,8 +957,8 @@
                 "prompt": "free booking",
                 "options": [
                   "The city publishes occupancy figures monthly.",
-                  "Special permits apply only on the stated day.",
-                  "Booking is free but optional."
+                  "Booking is free but optional.",
+                  "Special permits apply only on the stated day."
                 ],
                 "why": "Booking is free but optional."
               },
@@ -966,8 +966,8 @@
                 "prompt": "حجز مجاني",
                 "options": [
                   "تنشر المدينة نسب الإشغال شهريا.",
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط.",
-                  "الحجز مجاني لكنه غير إلزامي."
+                  "الحجز مجاني لكنه غير إلزامي.",
+                  "تسري التصاريح الخاصة في اليوم المحدد فقط."
                 ],
                 "why": "الحجز مجاني لكنه غير إلزامي."
               }
@@ -978,10 +978,10 @@
             "prompt": "Gehwege",
             "options": [
               "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
-              "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
-              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt."
+              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
+              "Fahrradkurierdienste dürfen keine Gehwege blockieren."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
             "evidence": "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
             "translations": {
@@ -989,8 +989,8 @@
                 "prompt": "trottoirs",
                 "options": [
                   "Les aires sont utilisables vingt minutes au maximum.",
-                  "Les coursiers ne bloquent pas les trottoirs.",
-                  "Les livraisons avant sept heures sont interdites en zone résidentielle."
+                  "Les livraisons avant sept heures sont interdites en zone résidentielle.",
+                  "Les coursiers ne bloquent pas les trottoirs."
                 ],
                 "why": "Les coursiers ne bloquent pas les trottoirs."
               },
@@ -998,8 +998,8 @@
                 "prompt": "pavements",
                 "options": [
                   "Loading zones may be used for at most twenty minutes.",
-                  "Cycle couriers must not block pavements.",
-                  "Deliveries before seven are banned in residential zones."
+                  "Deliveries before seven are banned in residential zones.",
+                  "Cycle couriers must not block pavements."
                 ],
                 "why": "Cycle couriers must not block pavements."
               },
@@ -1007,8 +1007,8 @@
                 "prompt": "أرصفة",
                 "options": [
                   "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
-                  "لا يجوز لسعاة الدراجات سد الأرصفة.",
-                  "يمنع التوصيل قبل السابعة في المنطقة السكنية."
+                  "يمنع التوصيل قبل السابعة في المنطقة السكنية.",
+                  "لا يجوز لسعاة الدراجات سد الأرصفة."
                 ],
                 "why": "لا يجوز لسعاة الدراجات سد الأرصفة."
               }
@@ -1018,9 +1018,9 @@
             "id": "goethe-b2-m08-19",
             "prompt": "Sondergenehmigung",
             "options": [
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
+              "Die Stadt veröffentlicht monatlich Belegungszahlen.",
               "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-              "Die Stadt veröffentlicht monatlich Belegungszahlen."
+              "Eine Buchung ist kostenlos, aber nicht verpflichtend."
             ],
             "answer": 1,
             "why": "Sondergenehmigungen gelten nur für den angegebenen Tag.",
@@ -1029,27 +1029,27 @@
               "fr": {
                 "prompt": "permis spécial",
                 "options": [
-                  "La réservation est gratuite mais facultative.",
+                  "La ville publie les taux d’occupation chaque mois.",
                   "Les autorisations spéciales ne valent que pour le jour indiqué.",
-                  "La ville publie les taux d’occupation chaque mois."
+                  "La réservation est gratuite mais facultative."
                 ],
                 "why": "Les autorisations spéciales ne valent que pour le jour indiqué."
               },
               "en": {
                 "prompt": "special permit",
                 "options": [
-                  "Booking is free but optional.",
+                  "The city publishes occupancy figures monthly.",
                   "Special permits apply only on the stated day.",
-                  "The city publishes occupancy figures monthly."
+                  "Booking is free but optional."
                 ],
                 "why": "Special permits apply only on the stated day."
               },
               "ar": {
                 "prompt": "تصريح خاص",
                 "options": [
-                  "الحجز مجاني لكنه غير إلزامي.",
+                  "تنشر المدينة نسب الإشغال شهريا.",
                   "تسري التصاريح الخاصة في اليوم المحدد فقط.",
-                  "تنشر المدينة نسب الإشغال شهريا."
+                  "الحجز مجاني لكنه غير إلزامي."
                 ],
                 "why": "تسري التصاريح الخاصة في اليوم المحدد فقط."
               }
@@ -1059,38 +1059,38 @@
             "id": "goethe-b2-m08-20",
             "prompt": "frühe Lieferungen",
             "options": [
-              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
+              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
               "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden."
+              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
             "evidence": "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
             "translations": {
               "fr": {
                 "prompt": "livraisons tôt",
                 "options": [
-                  "Les livraisons avant sept heures sont interdites en zone résidentielle.",
+                  "Les aires sont utilisables vingt minutes au maximum.",
                   "Les coursiers ne bloquent pas les trottoirs.",
-                  "Les aires sont utilisables vingt minutes au maximum."
+                  "Les livraisons avant sept heures sont interdites en zone résidentielle."
                 ],
                 "why": "Les livraisons avant sept heures sont interdites en zone résidentielle."
               },
               "en": {
                 "prompt": "early deliveries",
                 "options": [
-                  "Deliveries before seven are banned in residential zones.",
+                  "Loading zones may be used for at most twenty minutes.",
                   "Cycle couriers must not block pavements.",
-                  "Loading zones may be used for at most twenty minutes."
+                  "Deliveries before seven are banned in residential zones."
                 ],
                 "why": "Deliveries before seven are banned in residential zones."
               },
               "ar": {
                 "prompt": "تسليم مبكر",
                 "options": [
-                  "يمنع التوصيل قبل السابعة في المنطقة السكنية.",
+                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
                   "لا يجوز لسعاة الدراجات سد الأرصفة.",
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
+                  "يمنع التوصيل قبل السابعة في المنطقة السكنية."
                 ],
                 "why": "يمنع التوصيل قبل السابعة في المنطقة السكنية."
               }
@@ -1100,38 +1100,38 @@
             "id": "goethe-b2-m08-21",
             "prompt": "Statistik",
             "options": [
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
               "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-              "Die Stadt veröffentlicht monatlich Belegungszahlen."
+              "Die Stadt veröffentlicht monatlich Belegungszahlen.",
+              "Eine Buchung ist kostenlos, aber nicht verpflichtend."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Die Stadt veröffentlicht monatlich Belegungszahlen.",
             "evidence": "Die Stadt veröffentlicht monatlich Belegungszahlen.",
             "translations": {
               "fr": {
                 "prompt": "statistiques",
                 "options": [
-                  "La réservation est gratuite mais facultative.",
                   "Les autorisations spéciales ne valent que pour le jour indiqué.",
-                  "La ville publie les taux d’occupation chaque mois."
+                  "La ville publie les taux d’occupation chaque mois.",
+                  "La réservation est gratuite mais facultative."
                 ],
                 "why": "La ville publie les taux d’occupation chaque mois."
               },
               "en": {
                 "prompt": "statistics",
                 "options": [
-                  "Booking is free but optional.",
                   "Special permits apply only on the stated day.",
-                  "The city publishes occupancy figures monthly."
+                  "The city publishes occupancy figures monthly.",
+                  "Booking is free but optional."
                 ],
                 "why": "The city publishes occupancy figures monthly."
               },
               "ar": {
                 "prompt": "إحصاءات",
                 "options": [
-                  "الحجز مجاني لكنه غير إلزامي.",
                   "تسري التصاريح الخاصة في اليوم المحدد فقط.",
-                  "تنشر المدينة نسب الإشغال شهريا."
+                  "تنشر المدينة نسب الإشغال شهريا.",
+                  "الحجز مجاني لكنه غير إلزامي."
                 ],
                 "why": "تنشر المدينة نسب الإشغال شهريا."
               }
@@ -1142,7 +1142,7 @@
           "fr": {
             "instruction": "Quelle proposition répond à la question selon le rapport ?",
             "texts": [
-              "Les aires sont utilisables vingt minutes au maximum. La réservation est gratuite mais facultative. Les coursiers ne bloquent pas les trottoirs. Les autorisations spéciales ne valent que pour le jour indiqué. Les livraisons avant sept heures sont interdites en zone résidentielle. La ville publie les taux d’occupation chaque mois."
+              "Dans les rues étroites, livraisons, piétons et cyclistes se disputent l’espace. La ville teste de nouvelles règles. Les aires sont utilisables vingt minutes au maximum. La réservation est gratuite mais facultative. Les coursiers ne bloquent pas les trottoirs. Les autorisations spéciales ne valent que pour le jour indiqué. Les livraisons avant sept heures sont interdites en zone résidentielle. La ville publie les taux d’occupation chaque mois."
             ],
             "titles": [
               "Livraisons en centre-ville"
@@ -1151,7 +1151,7 @@
           "en": {
             "instruction": "Which statement answers the question according to the report?",
             "texts": [
-              "Loading zones may be used for at most twenty minutes. Booking is free but optional. Cycle couriers must not block pavements. Special permits apply only on the stated day. Deliveries before seven are banned in residential zones. The city publishes occupancy figures monthly."
+              "In narrow streets deliveries, pedestrians and cyclists compete for space. The town is testing new rules. Loading zones may be used for at most twenty minutes. Booking is free but optional. Cycle couriers must not block pavements. Special permits apply only on the stated day. Deliveries before seven are banned in residential zones. The city publishes occupancy figures monthly."
             ],
             "titles": [
               "City centre deliveries"
@@ -1160,7 +1160,7 @@
           "ar": {
             "instruction": "أي عبارة تجيب عن السؤال وفق التقرير؟",
             "texts": [
-              "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى. الحجز مجاني لكنه غير إلزامي. لا يجوز لسعاة الدراجات سد الأرصفة. تسري التصاريح الخاصة في اليوم المحدد فقط. يمنع التوصيل قبل السابعة في المنطقة السكنية. تنشر المدينة نسب الإشغال شهريا."
+              "يتنافس التوصيل والمشاة والدراجات على المساحة. تختبر المدينة قواعد جديدة في حيين. تستخدم مناطق التحميل عشرين دقيقة كحد أقصى. الحجز مجاني لكنه غير إلزامي. لا يجوز لسعاة الدراجات سد الأرصفة. تسري التصاريح الخاصة في اليوم المحدد فقط. يمنع التوصيل قبل السابعة في المنطقة السكنية. تنشر المدينة نسب الإشغال شهريا."
             ],
             "titles": [
               "التوصيل في وسط المدينة"
@@ -1170,7 +1170,7 @@
         "texts": [
           {
             "title": "Lieferverkehr in Innenstädten",
-            "body": "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden. Eine Buchung ist kostenlos, aber nicht verpflichtend. Fahrradkurierdienste dürfen keine Gehwege blockieren. Sondergenehmigungen gelten nur für den angegebenen Tag. Lieferungen vor sieben Uhr sind in der Wohnzone untersagt. Die Stadt veröffentlicht monatlich Belegungszahlen."
+            "body": "In engen Straßen konkurrieren Lieferverkehr, Fußgänger und Radfahrer um Platz. Die Stadt testet deshalb neue Regeln in zwei Wohnvierteln. Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden. Eine Buchung ist kostenlos, aber nicht verpflichtend. Fahrradkurierdienste dürfen keine Gehwege blockieren. Sondergenehmigungen gelten nur für den angegebenen Tag. Lieferungen vor sieben Uhr sind in der Wohnzone untersagt. Die Stadt veröffentlicht monatlich Belegungszahlen."
           }
         ]
       },
@@ -1182,54 +1182,54 @@
             "id": "goethe-b2-m08-22",
             "prompt": "Kontrollen reichen nicht",
             "options": [
-              "b",
               "c",
-              "f",
+              "e",
               "a",
               "g",
               "d",
-              "e"
+              "f",
+              "b"
             ],
-            "answer": 3,
+            "answer": 2,
             "why": "Kontrollen allein lösen den Platzmangel nicht.",
             "evidence": "Kontrollen allein lösen den Platzmangel nicht.",
             "translations": {
               "fr": {
                 "prompt": "contrôles insuffisants",
                 "options": [
-                  "b",
                   "c",
-                  "f",
+                  "e",
                   "a",
                   "g",
                   "d",
-                  "e"
+                  "f",
+                  "b"
                 ],
                 "why": "Les contrôles seuls ne résolvent pas le manque de place."
               },
               "en": {
                 "prompt": "enforcement insufficient",
                 "options": [
-                  "b",
                   "c",
-                  "f",
+                  "e",
                   "a",
                   "g",
                   "d",
-                  "e"
+                  "f",
+                  "b"
                 ],
                 "why": "Enforcement alone cannot solve space shortages."
               },
               "ar": {
                 "prompt": "الرقابة لا تكفي",
                 "options": [
-                  "b",
                   "c",
-                  "f",
+                  "e",
                   "a",
                   "g",
                   "d",
-                  "e"
+                  "f",
+                  "b"
                 ],
                 "why": "الرقابة وحدها لا تحل نقص المساحة."
               }
@@ -1239,13 +1239,13 @@
             "id": "goethe-b2-m08-23",
             "prompt": "Rücksicht auf Bewohner",
             "options": [
-              "e",
-              "d",
-              "g",
-              "b",
-              "a",
+              "c",
               "f",
-              "c"
+              "d",
+              "b",
+              "e",
+              "a",
+              "g"
             ],
             "answer": 3,
             "why": "Lieferzeiten müssen auf die Wohnbevölkerung Rücksicht nehmen.",
@@ -1254,39 +1254,39 @@
               "fr": {
                 "prompt": "respect des riverains",
                 "options": [
-                  "e",
-                  "d",
-                  "g",
-                  "b",
-                  "a",
+                  "c",
                   "f",
-                  "c"
+                  "d",
+                  "b",
+                  "e",
+                  "a",
+                  "g"
                 ],
                 "why": "Les horaires doivent respecter les riverains."
               },
               "en": {
                 "prompt": "respect residents",
                 "options": [
-                  "e",
-                  "d",
-                  "g",
-                  "b",
-                  "a",
+                  "c",
                   "f",
-                  "c"
+                  "d",
+                  "b",
+                  "e",
+                  "a",
+                  "g"
                 ],
                 "why": "Delivery hours must respect residents."
               },
               "ar": {
                 "prompt": "مراعاة السكان",
                 "options": [
-                  "e",
-                  "d",
-                  "g",
-                  "b",
-                  "a",
+                  "c",
                   "f",
-                  "c"
+                  "d",
+                  "b",
+                  "e",
+                  "a",
+                  "g"
                 ],
                 "why": "يجب مراعاة السكان في مواعيد التوصيل."
               }
@@ -1296,54 +1296,54 @@
             "id": "goethe-b2-m08-24",
             "prompt": "gemeinsames Depot",
             "options": [
-              "f",
-              "d",
-              "e",
+              "b",
               "a",
+              "f",
               "c",
-              "g",
-              "b"
+              "e",
+              "d",
+              "g"
             ],
-            "answer": 4,
+            "answer": 3,
             "why": "Ein gemeinsames Depot könnte Fahrten bündeln.",
             "evidence": "Ein gemeinsames Depot könnte Fahrten bündeln.",
             "translations": {
               "fr": {
                 "prompt": "dépôt commun",
                 "options": [
-                  "f",
-                  "d",
-                  "e",
+                  "b",
                   "a",
+                  "f",
                   "c",
-                  "g",
-                  "b"
+                  "e",
+                  "d",
+                  "g"
                 ],
                 "why": "Un dépôt partagé pourrait regrouper les trajets."
               },
               "en": {
                 "prompt": "shared depot",
                 "options": [
-                  "f",
-                  "d",
-                  "e",
+                  "b",
                   "a",
+                  "f",
                   "c",
-                  "g",
-                  "b"
+                  "e",
+                  "d",
+                  "g"
                 ],
                 "why": "A shared depot could combine trips."
               },
               "ar": {
                 "prompt": "مستودع مشترك",
                 "options": [
-                  "f",
-                  "d",
-                  "e",
+                  "b",
                   "a",
+                  "f",
                   "c",
-                  "g",
-                  "b"
+                  "e",
+                  "d",
+                  "g"
                 ],
                 "why": "قد يجمع مستودع مشترك الرحلات."
               }
@@ -1353,54 +1353,54 @@
             "id": "goethe-b2-m08-25",
             "prompt": "flexible Buchungen",
             "options": [
-              "b",
-              "f",
-              "e",
-              "g",
-              "d",
               "a",
-              "c"
+              "d",
+              "b",
+              "e",
+              "c",
+              "g",
+              "f"
             ],
-            "answer": 4,
+            "answer": 1,
             "why": "Ich bevorzuge flexible Buchungen für kleine Betriebe.",
             "evidence": "Ich bevorzuge flexible Buchungen für kleine Betriebe.",
             "translations": {
               "fr": {
                 "prompt": "réservations flexibles",
                 "options": [
-                  "b",
-                  "f",
-                  "e",
-                  "g",
-                  "d",
                   "a",
-                  "c"
+                  "d",
+                  "b",
+                  "e",
+                  "c",
+                  "g",
+                  "f"
                 ],
                 "why": "Je préfère des réservations flexibles pour les petites entreprises."
               },
               "en": {
                 "prompt": "flexible bookings",
                 "options": [
-                  "b",
-                  "f",
-                  "e",
-                  "g",
-                  "d",
                   "a",
-                  "c"
+                  "d",
+                  "b",
+                  "e",
+                  "c",
+                  "g",
+                  "f"
                 ],
                 "why": "I favour flexible bookings for small firms."
               },
               "ar": {
                 "prompt": "حجوزات مرنة",
                 "options": [
-                  "b",
-                  "f",
-                  "e",
-                  "g",
-                  "d",
                   "a",
-                  "c"
+                  "d",
+                  "b",
+                  "e",
+                  "c",
+                  "g",
+                  "f"
                 ],
                 "why": "أفضل حجوزات مرنة للشركات الصغيرة."
               }
@@ -1410,54 +1410,54 @@
             "id": "goethe-b2-m08-26",
             "prompt": "freie Radwege",
             "options": [
-              "a",
-              "d",
-              "b",
               "e",
-              "c",
+              "a",
               "g",
-              "f"
+              "f",
+              "b",
+              "c",
+              "d"
             ],
-            "answer": 3,
+            "answer": 0,
             "why": "Radwege dürfen auch bei Lieferengpässen nicht blockiert werden.",
             "evidence": "Radwege dürfen auch bei Lieferengpässen nicht blockiert werden.",
             "translations": {
               "fr": {
                 "prompt": "pistes libres",
                 "options": [
-                  "a",
-                  "d",
-                  "b",
                   "e",
-                  "c",
+                  "a",
                   "g",
-                  "f"
+                  "f",
+                  "b",
+                  "c",
+                  "d"
                 ],
                 "why": "Même en cas de manque de place, les pistes restent libres."
               },
               "en": {
                 "prompt": "clear cycle lanes",
                 "options": [
-                  "a",
-                  "d",
-                  "b",
                   "e",
-                  "c",
+                  "a",
                   "g",
-                  "f"
+                  "f",
+                  "b",
+                  "c",
+                  "d"
                 ],
                 "why": "Cycle lanes must stay clear even when space is scarce."
               },
               "ar": {
                 "prompt": "مسارات خالية",
                 "options": [
-                  "a",
-                  "d",
-                  "b",
                   "e",
-                  "c",
+                  "a",
                   "g",
-                  "f"
+                  "f",
+                  "b",
+                  "c",
+                  "d"
                 ],
                 "why": "يجب ألا تسد مسارات الدراجات حتى عند نقص المكان."
               }
@@ -1467,13 +1467,13 @@
             "id": "goethe-b2-m08-27",
             "prompt": "öffentliche Zahlen",
             "options": [
-              "e",
               "a",
-              "g",
-              "f",
-              "b",
+              "e",
               "c",
-              "d"
+              "f",
+              "d",
+              "g",
+              "b"
             ],
             "answer": 3,
             "why": "Zahlen zur Auslastung sollten öffentlich sein.",
@@ -1482,39 +1482,39 @@
               "fr": {
                 "prompt": "chiffres publics",
                 "options": [
-                  "e",
                   "a",
-                  "g",
-                  "f",
-                  "b",
+                  "e",
                   "c",
-                  "d"
+                  "f",
+                  "d",
+                  "g",
+                  "b"
                 ],
                 "why": "Les taux d’occupation devraient être publics."
               },
               "en": {
                 "prompt": "public figures",
                 "options": [
-                  "e",
                   "a",
-                  "g",
-                  "f",
-                  "b",
+                  "e",
                   "c",
-                  "d"
+                  "f",
+                  "d",
+                  "g",
+                  "b"
                 ],
                 "why": "Occupancy figures should be public."
               },
               "ar": {
                 "prompt": "أرقام عامة",
                 "options": [
-                  "e",
                   "a",
-                  "g",
-                  "f",
-                  "b",
+                  "e",
                   "c",
-                  "d"
+                  "f",
+                  "d",
+                  "g",
+                  "b"
                 ],
                 "why": "ينبغي نشر أرقام الإشغال."
               }
@@ -1619,48 +1619,64 @@
       },
       {
         "title": "Teil 5 · Regelungen",
-        "instruction": "Welche Regel passt zur Situation? Eine Regel bleibt übrig.",
+        "instruction": "Welche Überschrift passt zum Absatz? Fünf Überschriften bleiben übrig.",
         "questions": [
           {
             "id": "goethe-b2-m08-28",
             "prompt": "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
             "options": [
-              "c",
-              "d",
-              "a",
-              "b"
+              "maximale Nutzungszeit",
+              "Kontrollen reichen nicht",
+              "Gehwege",
+              "Sondergenehmigung",
+              "Beschwerdestelle",
+              "kostenlose Buchung",
+              "Kennzeichen",
+              "unbenutzte Buchung"
             ],
-            "answer": 2,
+            "answer": 6,
             "why": "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
             "evidence": "Für eine Sondergenehmigung ist das Kennzeichen anzugeben.",
             "translations": {
               "fr": {
                 "prompt": "Le permis spécial exige la plaque.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "durée maximale",
+                  "contrôles insuffisants",
+                  "trottoirs",
+                  "permis spécial",
+                  "service réclamations",
+                  "réservation gratuite",
+                  "plaque",
+                  "réservation inutilisée"
                 ],
                 "why": "Le permis spécial exige la plaque."
               },
               "en": {
                 "prompt": "A special permit requires the registration number.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "maximum time",
+                  "enforcement insufficient",
+                  "pavements",
+                  "special permit",
+                  "complaints office",
+                  "free booking",
+                  "registration number",
+                  "unused booking"
                 ],
                 "why": "A special permit requires the registration number."
               },
               "ar": {
                 "prompt": "يتطلب التصريح رقم المركبة.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "المدة القصوى",
+                  "الرقابة لا تكفي",
+                  "أرصفة",
+                  "تصريح خاص",
+                  "مكتب الشكاوى",
+                  "حجز مجاني",
+                  "رقم المركبة",
+                  "حجز غير مستخدم"
                 ],
                 "why": "يتطلب التصريح رقم المركبة."
               }
@@ -1670,42 +1686,58 @@
             "id": "goethe-b2-m08-29",
             "prompt": "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
             "options": [
-              "a",
-              "d",
-              "c",
-              "b"
+              "Beschwerdestelle",
+              "Kennzeichen",
+              "Kontrollen reichen nicht",
+              "kostenlose Buchung",
+              "maximale Nutzungszeit",
+              "Gehwege",
+              "Sondergenehmigung",
+              "unbenutzte Buchung"
             ],
-            "answer": 3,
+            "answer": 7,
             "why": "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
             "evidence": "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden.",
             "translations": {
               "fr": {
                 "prompt": "Une zone réservée inutilisée est libérée après dix minutes.",
                 "options": [
-                  "a",
-                  "d",
-                  "c",
-                  "b"
+                  "service réclamations",
+                  "plaque",
+                  "contrôles insuffisants",
+                  "réservation gratuite",
+                  "durée maximale",
+                  "trottoirs",
+                  "permis spécial",
+                  "réservation inutilisée"
                 ],
                 "why": "Une zone réservée inutilisée est libérée après dix minutes."
               },
               "en": {
                 "prompt": "Unused reserved zones must be released after ten minutes.",
                 "options": [
-                  "a",
-                  "d",
-                  "c",
-                  "b"
+                  "complaints office",
+                  "registration number",
+                  "enforcement insufficient",
+                  "free booking",
+                  "maximum time",
+                  "pavements",
+                  "special permit",
+                  "unused booking"
                 ],
                 "why": "Unused reserved zones must be released after ten minutes."
               },
               "ar": {
                 "prompt": "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
                 "options": [
-                  "a",
-                  "d",
-                  "c",
-                  "b"
+                  "مكتب الشكاوى",
+                  "رقم المركبة",
+                  "الرقابة لا تكفي",
+                  "حجز مجاني",
+                  "المدة القصوى",
+                  "أرصفة",
+                  "تصريح خاص",
+                  "حجز غير مستخدم"
                 ],
                 "why": "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق."
               }
@@ -1715,42 +1747,58 @@
             "id": "goethe-b2-m08-30",
             "prompt": "Beschwerden werden beim Bürgerbüro eingereicht.",
             "options": [
-              "b",
-              "d",
-              "a",
-              "c"
+              "Sondergenehmigung",
+              "kostenlose Buchung",
+              "Gehwege",
+              "Kontrollen reichen nicht",
+              "Kennzeichen",
+              "unbenutzte Buchung",
+              "maximale Nutzungszeit",
+              "Beschwerdestelle"
             ],
-            "answer": 3,
+            "answer": 7,
             "why": "Beschwerden werden beim Bürgerbüro eingereicht.",
             "evidence": "Beschwerden werden beim Bürgerbüro eingereicht.",
             "translations": {
               "fr": {
                 "prompt": "Les plaintes sont déposées au bureau municipal.",
                 "options": [
-                  "b",
-                  "d",
-                  "a",
-                  "c"
+                  "permis spécial",
+                  "réservation gratuite",
+                  "trottoirs",
+                  "contrôles insuffisants",
+                  "plaque",
+                  "réservation inutilisée",
+                  "durée maximale",
+                  "service réclamations"
                 ],
                 "why": "Les plaintes sont déposées au bureau municipal."
               },
               "en": {
                 "prompt": "Complaints go to the citizens’ office.",
                 "options": [
-                  "b",
-                  "d",
-                  "a",
-                  "c"
+                  "special permit",
+                  "free booking",
+                  "pavements",
+                  "enforcement insufficient",
+                  "registration number",
+                  "unused booking",
+                  "maximum time",
+                  "complaints office"
                 ],
                 "why": "Complaints go to the citizens’ office."
               },
               "ar": {
                 "prompt": "تقدم الشكاوى لمكتب المواطنين.",
                 "options": [
-                  "b",
-                  "d",
-                  "a",
-                  "c"
+                  "تصريح خاص",
+                  "حجز مجاني",
+                  "أرصفة",
+                  "الرقابة لا تكفي",
+                  "رقم المركبة",
+                  "حجز غير مستخدم",
+                  "المدة القصوى",
+                  "مكتب الشكاوى"
                 ],
                 "why": "تقدم الشكاوى لمكتب المواطنين."
               }
@@ -1759,75 +1807,45 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Quelle règle correspond à la situation ? Une règle reste inutilisée.",
+            "instruction": "Quel titre correspond au paragraphe ? Cinq titres restent inutilisés.",
             "texts": [
-              "Le permis spécial exige la plaque.",
-              "Une zone réservée inutilisée est libérée après dix minutes.",
-              "Les plaintes sont déposées au bureau municipal.",
-              "La statistique mensuelle ne contient pas de plaques."
+              "a. service réclamations\nb. durée maximale\nc. réservation gratuite\nd. contrôles insuffisants\ne. plaque\nf. permis spécial\ng. réservation inutilisée\nh. trottoirs"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Sommaire"
             ]
           },
           "en": {
-            "instruction": "Which rule applies to the situation? One rule remains unused.",
+            "instruction": "Which heading fits the paragraph? Five headings remain unused.",
             "texts": [
-              "A special permit requires the registration number.",
-              "Unused reserved zones must be released after ten minutes.",
-              "Complaints go to the citizens’ office.",
-              "Monthly statistics contain no registration numbers."
+              "a. complaints office\nb. maximum time\nc. free booking\nd. enforcement insufficient\ne. registration number\nf. special permit\ng. unused booking\nh. pavements"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Contents"
             ]
           },
           "ar": {
-            "instruction": "أي قاعدة تناسب الموقف؟ تبقى قاعدة واحدة.",
+            "instruction": "أي عنوان يناسب الفقرة؟ تبقى خمسة عناوين دون استخدام.",
             "texts": [
-              "يتطلب التصريح رقم المركبة.",
-              "تحرر المنطقة المحجوزة غير المستخدمة بعد عشر دقائق.",
-              "تقدم الشكاوى لمكتب المواطنين.",
-              "لا تتضمن الإحصاءات الشهرية أرقام المركبات."
+              "a. مكتب الشكاوى\nb. المدة القصوى\nc. حجز مجاني\nd. الرقابة لا تكفي\ne. رقم المركبة\nf. تصريح خاص\ng. حجز غير مستخدم\nh. أرصفة"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "الفهرس"
             ]
           }
         },
         "texts": [
           {
-            "title": "a",
-            "body": "Für eine Sondergenehmigung ist das Kennzeichen anzugeben."
-          },
-          {
-            "title": "b",
-            "body": "Reservierte Zonen müssen nach zehn Minuten ohne Nutzung freigegeben werden."
-          },
-          {
-            "title": "c",
-            "body": "Beschwerden werden beim Bürgerbüro eingereicht."
-          },
-          {
-            "title": "d",
-            "body": "Die Monatsstatistik enthält keine Kennzeichen."
+            "title": "Inhaltsverzeichnis",
+            "body": "a. Beschwerdestelle\nb. maximale Nutzungszeit\nc. kostenlose Buchung\nd. Kontrollen reichen nicht\ne. Kennzeichen\nf. Sondergenehmigung\ng. unbenutzte Buchung\nh. Gehwege"
           }
         ]
       }
     ]
   },
   "hoeren": {
-    "title": "Hören",
-    "skill": "Hören",
+    "title": "hoeren",
+    "skill": "hoeren",
     "minutes": 40,
     "parts": [
       {
@@ -1836,83 +1854,79 @@
         "questions": [
           {
             "id": "goethe-b2-m08-31",
-            "prompt": "maximale Nutzungszeit",
+            "prompt": "Als Termin war Dienstag vorgesehen.",
             "options": [
-              "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
-              "Sondergenehmigungen gelten nur für den angegebenen Tag."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 1,
-            "why": "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
-            "evidence": "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
+            "answer": 0,
+            "why": "Hinweis für alle: Ladezonenprüfung ist für Dienstag vorgesehen. Es gilt: höchstens zwanzig Minuten.",
+            "evidence": "Hinweis für alle: Ladezonenprüfung ist für Dienstag vorgesehen. Es gilt: höchstens zwanzig Minuten.",
             "translations": {
               "fr": {
-                "prompt": "durée maximale",
+                "prompt": "Le créneau prévu est mardi.",
                 "options": [
-                  "Les coursiers ne bloquent pas les trottoirs.",
-                  "Les aires sont utilisables vingt minutes au maximum.",
-                  "Les autorisations spéciales ne valent que pour le jour indiqué."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Les aires sont utilisables vingt minutes au maximum."
+                "why": "Avis : Contrôle de livraison est prévu pour mardi. Condition : Vingt minutes maximum."
               },
               "en": {
-                "prompt": "maximum time",
+                "prompt": "The scheduled time is Tuesday.",
                 "options": [
-                  "Cycle couriers must not block pavements.",
-                  "Loading zones may be used for at most twenty minutes.",
-                  "Special permits apply only on the stated day."
+                  "True",
+                  "False"
                 ],
-                "why": "Loading zones may be used for at most twenty minutes."
+                "why": "Notice: Loading bay check is scheduled for Tuesday. Condition: Twenty minutes maximum."
               },
               "ar": {
-                "prompt": "المدة القصوى",
+                "prompt": "الموعد المحدد هو الثلاثاء.",
                 "options": [
-                  "لا يجوز لسعاة الدراجات سد الأرصفة.",
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
+                "why": "تنبيه: فحص منطقة التحميل في الثلاثاء. الشرط: عشرون دقيقة كحد أقصى."
               }
             }
           },
           {
             "id": "goethe-b2-m08-32",
-            "prompt": "kostenlose Buchung",
+            "prompt": "Welcher Termin gilt für Ladezonenprüfung?",
             "options": [
-              "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
-              "Sondergenehmigungen gelten nur für den angegebenen Tag."
+              "Dienstag",
+              "Mittwoch",
+              "9 Uhr"
             ],
-            "answer": 1,
-            "why": "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
-            "evidence": "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
+            "answer": 0,
+            "why": "Hinweis für alle: Ladezonenprüfung ist für Dienstag vorgesehen. Es gilt: höchstens zwanzig Minuten.",
+            "evidence": "Hinweis für alle: Ladezonenprüfung ist für Dienstag vorgesehen. Es gilt: höchstens zwanzig Minuten.",
             "translations": {
               "fr": {
-                "prompt": "réservation gratuite",
+                "prompt": "Quel créneau vaut pour Contrôle de livraison ?",
                 "options": [
-                  "Les coursiers ne bloquent pas les trottoirs.",
-                  "La réservation est gratuite mais facultative.",
-                  "Les autorisations spéciales ne valent que pour le jour indiqué."
+                  "mardi",
+                  "mercredi",
+                  "9 h"
                 ],
-                "why": "La réservation est gratuite mais facultative."
+                "why": "Avis : Contrôle de livraison est prévu pour mardi. Condition : Vingt minutes maximum."
               },
               "en": {
-                "prompt": "free booking",
+                "prompt": "When is Loading bay check?",
                 "options": [
-                  "Cycle couriers must not block pavements.",
-                  "Booking is free but optional.",
-                  "Special permits apply only on the stated day."
+                  "Tuesday",
+                  "Wednesday",
+                  "9 am"
                 ],
-                "why": "Booking is free but optional."
+                "why": "Notice: Loading bay check is scheduled for Tuesday. Condition: Twenty minutes maximum."
               },
               "ar": {
-                "prompt": "حجز مجاني",
+                "prompt": "متى موعد فحص منطقة التحميل؟",
                 "options": [
-                  "لا يجوز لسعاة الدراجات سد الأرصفة.",
-                  "الحجز مجاني لكنه غير إلزامي.",
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط."
+                  "الثلاثاء",
+                  "الأربعاء",
+                  "التاسعة صباحا"
                 ],
-                "why": "الحجز مجاني لكنه غير إلزامي."
+                "why": "تنبيه: فحص منطقة التحميل في الثلاثاء. الشرط: عشرون دقيقة كحد أقصى."
               }
             }
           }
@@ -1928,11 +1942,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden. Eine Buchung ist kostenlos, aber nicht verpflichtend.",
+        "audio_transcript": "Hinweis für alle: Ladezonenprüfung ist für Dienstag vorgesehen. Es gilt: höchstens zwanzig Minuten.",
         "audio_translations": {
-          "fr": "Les aires sont utilisables vingt minutes au maximum. La réservation est gratuite mais facultative.",
-          "en": "Loading zones may be used for at most twenty minutes. Booking is free but optional.",
-          "ar": "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى. الحجز مجاني لكنه غير إلزامي."
+          "fr": "Avis : Contrôle de livraison est prévu pour mardi. Condition : Vingt minutes maximum.",
+          "en": "Notice: Loading bay check is scheduled for Tuesday. Condition: Twenty minutes maximum.",
+          "ar": "تنبيه: فحص منطقة التحميل في الثلاثاء. الشرط: عشرون دقيقة كحد أقصى."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -1945,83 +1959,79 @@
         "questions": [
           {
             "id": "goethe-b2-m08-33",
-            "prompt": "kostenlose Buchung",
+            "prompt": "Als Termin war 10 Uhr vorgesehen.",
             "options": [
-              "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 2,
-            "why": "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
-            "evidence": "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
+            "answer": 1,
+            "why": "Hinweis für alle: Buchungsservice ist für 9 Uhr vorgesehen. Es gilt: Buchung freiwillig.",
+            "evidence": "Hinweis für alle: Buchungsservice ist für 9 Uhr vorgesehen. Es gilt: Buchung freiwillig.",
             "translations": {
               "fr": {
-                "prompt": "réservation gratuite",
+                "prompt": "Le créneau prévu est 10 h.",
                 "options": [
-                  "Les autorisations spéciales ne valent que pour le jour indiqué.",
-                  "Les aires sont utilisables vingt minutes au maximum.",
-                  "La réservation est gratuite mais facultative."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "La réservation est gratuite mais facultative."
+                "why": "Avis : Service réservation est prévu pour 9 h. Condition : Réservation facultative."
               },
               "en": {
-                "prompt": "free booking",
+                "prompt": "The scheduled time is 10 am.",
                 "options": [
-                  "Special permits apply only on the stated day.",
-                  "Loading zones may be used for at most twenty minutes.",
-                  "Booking is free but optional."
+                  "True",
+                  "False"
                 ],
-                "why": "Booking is free but optional."
+                "why": "Notice: Booking service is scheduled for 9 am. Condition: Booking optional."
               },
               "ar": {
-                "prompt": "حجز مجاني",
+                "prompt": "الموعد المحدد هو العاشرة صباحا.",
                 "options": [
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط.",
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
-                  "الحجز مجاني لكنه غير إلزامي."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "الحجز مجاني لكنه غير إلزامي."
+                "why": "تنبيه: خدمة الحجز في التاسعة صباحا. الشرط: الحجز اختياري."
               }
             }
           },
           {
             "id": "goethe-b2-m08-34",
-            "prompt": "Gehwege",
+            "prompt": "Welcher Termin gilt für Buchungsservice?",
             "options": [
-              "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
-              "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden."
+              "9 Uhr",
+              "Dienstag",
+              "10 Uhr"
             ],
             "answer": 0,
-            "why": "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
-            "evidence": "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
+            "why": "Hinweis für alle: Buchungsservice ist für 9 Uhr vorgesehen. Es gilt: Buchung freiwillig.",
+            "evidence": "Hinweis für alle: Buchungsservice ist für 9 Uhr vorgesehen. Es gilt: Buchung freiwillig.",
             "translations": {
               "fr": {
-                "prompt": "trottoirs",
+                "prompt": "Quel créneau vaut pour Service réservation ?",
                 "options": [
-                  "Les coursiers ne bloquent pas les trottoirs.",
-                  "Les autorisations spéciales ne valent que pour le jour indiqué.",
-                  "Les aires sont utilisables vingt minutes au maximum."
+                  "9 h",
+                  "mardi",
+                  "10 h"
                 ],
-                "why": "Les coursiers ne bloquent pas les trottoirs."
+                "why": "Avis : Service réservation est prévu pour 9 h. Condition : Réservation facultative."
               },
               "en": {
-                "prompt": "pavements",
+                "prompt": "When is Booking service?",
                 "options": [
-                  "Cycle couriers must not block pavements.",
-                  "Special permits apply only on the stated day.",
-                  "Loading zones may be used for at most twenty minutes."
+                  "9 am",
+                  "Tuesday",
+                  "10 am"
                 ],
-                "why": "Cycle couriers must not block pavements."
+                "why": "Notice: Booking service is scheduled for 9 am. Condition: Booking optional."
               },
               "ar": {
-                "prompt": "أرصفة",
+                "prompt": "متى موعد خدمة الحجز؟",
                 "options": [
-                  "لا يجوز لسعاة الدراجات سد الأرصفة.",
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط.",
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
+                  "التاسعة صباحا",
+                  "الثلاثاء",
+                  "العاشرة صباحا"
                 ],
-                "why": "لا يجوز لسعاة الدراجات سد الأرصفة."
+                "why": "تنبيه: خدمة الحجز في التاسعة صباحا. الشرط: الحجز اختياري."
               }
             }
           }
@@ -2037,11 +2047,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Eine Buchung ist kostenlos, aber nicht verpflichtend. Fahrradkurierdienste dürfen keine Gehwege blockieren.",
+        "audio_transcript": "Hinweis für alle: Buchungsservice ist für 9 Uhr vorgesehen. Es gilt: Buchung freiwillig.",
         "audio_translations": {
-          "fr": "La réservation est gratuite mais facultative. Les coursiers ne bloquent pas les trottoirs.",
-          "en": "Booking is free but optional. Cycle couriers must not block pavements.",
-          "ar": "الحجز مجاني لكنه غير إلزامي. لا يجوز لسعاة الدراجات سد الأرصفة."
+          "fr": "Avis : Service réservation est prévu pour 9 h. Condition : Réservation facultative.",
+          "en": "Notice: Booking service is scheduled for 9 am. Condition: Booking optional.",
+          "ar": "تنبيه: خدمة الحجز في التاسعة صباحا. الشرط: الحجز اختياري."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2054,83 +2064,79 @@
         "questions": [
           {
             "id": "goethe-b2-m08-35",
-            "prompt": "Gehwege",
+            "prompt": "Als Termin war Donnerstag vorgesehen.",
             "options": [
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
-              "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend."
+              "Falsch",
+              "Richtig"
             ],
             "answer": 1,
-            "why": "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
-            "evidence": "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
+            "why": "Hinweis für alle: Radwegkontrolle ist für Donnerstag vorgesehen. Es gilt: Gehwege frei halten.",
+            "evidence": "Hinweis für alle: Radwegkontrolle ist für Donnerstag vorgesehen. Es gilt: Gehwege frei halten.",
             "translations": {
               "fr": {
-                "prompt": "trottoirs",
+                "prompt": "Le créneau prévu est jeudi.",
                 "options": [
-                  "Les aires sont utilisables vingt minutes au maximum.",
-                  "Les coursiers ne bloquent pas les trottoirs.",
-                  "La réservation est gratuite mais facultative."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les coursiers ne bloquent pas les trottoirs."
+                "why": "Avis : Contrôle piste cyclable est prévu pour jeudi. Condition : Libérer les trottoirs."
               },
               "en": {
-                "prompt": "pavements",
+                "prompt": "The scheduled time is Thursday.",
                 "options": [
-                  "Loading zones may be used for at most twenty minutes.",
-                  "Cycle couriers must not block pavements.",
-                  "Booking is free but optional."
+                  "False",
+                  "True"
                 ],
-                "why": "Cycle couriers must not block pavements."
+                "why": "Notice: Cycle lane check is scheduled for Thursday. Condition: Keep pavements clear."
               },
               "ar": {
-                "prompt": "أرصفة",
+                "prompt": "الموعد المحدد هو الخميس.",
                 "options": [
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
-                  "لا يجوز لسعاة الدراجات سد الأرصفة.",
-                  "الحجز مجاني لكنه غير إلزامي."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "لا يجوز لسعاة الدراجات سد الأرصفة."
+                "why": "تنبيه: فحص مسار الدراجات في الخميس. الشرط: اترك الأرصفة خالية."
               }
             }
           },
           {
             "id": "goethe-b2-m08-36",
-            "prompt": "Sondergenehmigung",
+            "prompt": "Welcher Termin gilt für Radwegkontrolle?",
             "options": [
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
-              "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden."
+              "Dienstag",
+              "Donnerstag",
+              "Freitag"
             ],
             "answer": 1,
-            "why": "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-            "evidence": "Sondergenehmigungen gelten nur für den angegebenen Tag.",
+            "why": "Hinweis für alle: Radwegkontrolle ist für Donnerstag vorgesehen. Es gilt: Gehwege frei halten.",
+            "evidence": "Hinweis für alle: Radwegkontrolle ist für Donnerstag vorgesehen. Es gilt: Gehwege frei halten.",
             "translations": {
               "fr": {
-                "prompt": "permis spécial",
+                "prompt": "Quel créneau vaut pour Contrôle piste cyclable ?",
                 "options": [
-                  "La réservation est gratuite mais facultative.",
-                  "Les autorisations spéciales ne valent que pour le jour indiqué.",
-                  "Les aires sont utilisables vingt minutes au maximum."
+                  "mardi",
+                  "jeudi",
+                  "vendredi"
                 ],
-                "why": "Les autorisations spéciales ne valent que pour le jour indiqué."
+                "why": "Avis : Contrôle piste cyclable est prévu pour jeudi. Condition : Libérer les trottoirs."
               },
               "en": {
-                "prompt": "special permit",
+                "prompt": "When is Cycle lane check?",
                 "options": [
-                  "Booking is free but optional.",
-                  "Special permits apply only on the stated day.",
-                  "Loading zones may be used for at most twenty minutes."
+                  "Tuesday",
+                  "Thursday",
+                  "Friday"
                 ],
-                "why": "Special permits apply only on the stated day."
+                "why": "Notice: Cycle lane check is scheduled for Thursday. Condition: Keep pavements clear."
               },
               "ar": {
-                "prompt": "تصريح خاص",
+                "prompt": "متى موعد فحص مسار الدراجات؟",
                 "options": [
-                  "الحجز مجاني لكنه غير إلزامي.",
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط.",
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
+                  "الثلاثاء",
+                  "الخميس",
+                  "الجمعة"
                 ],
-                "why": "تسري التصاريح الخاصة في اليوم المحدد فقط."
+                "why": "تنبيه: فحص مسار الدراجات في الخميس. الشرط: اترك الأرصفة خالية."
               }
             }
           }
@@ -2146,11 +2152,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Fahrradkurierdienste dürfen keine Gehwege blockieren. Sondergenehmigungen gelten nur für den angegebenen Tag.",
+        "audio_transcript": "Hinweis für alle: Radwegkontrolle ist für Donnerstag vorgesehen. Es gilt: Gehwege frei halten.",
         "audio_translations": {
-          "fr": "Les coursiers ne bloquent pas les trottoirs. Les autorisations spéciales ne valent que pour le jour indiqué.",
-          "en": "Cycle couriers must not block pavements. Special permits apply only on the stated day.",
-          "ar": "لا يجوز لسعاة الدراجات سد الأرصفة. تسري التصاريح الخاصة في اليوم المحدد فقط."
+          "fr": "Avis : Contrôle piste cyclable est prévu pour jeudi. Condition : Libérer les trottoirs.",
+          "en": "Notice: Cycle lane check is scheduled for Thursday. Condition: Keep pavements clear.",
+          "ar": "تنبيه: فحص مسار الدراجات في الخميس. الشرط: اترك الأرصفة خالية."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2163,83 +2169,79 @@
         "questions": [
           {
             "id": "goethe-b2-m08-37",
-            "prompt": "Sondergenehmigung",
+            "prompt": "Als Termin war 12 Uhr vorgesehen.",
             "options": [
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
-              "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend."
+              "Richtig",
+              "Falsch"
             ],
             "answer": 1,
-            "why": "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-            "evidence": "Sondergenehmigungen gelten nur für den angegebenen Tag.",
+            "why": "Hinweis für alle: Sondergenehmigung ist für 11 Uhr vorgesehen. Es gilt: nur für einen Tag.",
+            "evidence": "Hinweis für alle: Sondergenehmigung ist für 11 Uhr vorgesehen. Es gilt: nur für einen Tag.",
             "translations": {
               "fr": {
-                "prompt": "permis spécial",
+                "prompt": "Le créneau prévu est 12 h.",
                 "options": [
-                  "Les aires sont utilisables vingt minutes au maximum.",
-                  "Les autorisations spéciales ne valent que pour le jour indiqué.",
-                  "La réservation est gratuite mais facultative."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Les autorisations spéciales ne valent que pour le jour indiqué."
+                "why": "Avis : Permis spécial est prévu pour 11 h. Condition : Un jour seulement."
               },
               "en": {
-                "prompt": "special permit",
+                "prompt": "The scheduled time is noon.",
                 "options": [
-                  "Loading zones may be used for at most twenty minutes.",
-                  "Special permits apply only on the stated day.",
-                  "Booking is free but optional."
+                  "True",
+                  "False"
                 ],
-                "why": "Special permits apply only on the stated day."
+                "why": "Notice: Special permit is scheduled for 11 am. Condition: One day only."
               },
               "ar": {
-                "prompt": "تصريح خاص",
+                "prompt": "الموعد المحدد هو الظهر.",
                 "options": [
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط.",
-                  "الحجز مجاني لكنه غير إلزامي."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "تسري التصاريح الخاصة في اليوم المحدد فقط."
+                "why": "تنبيه: تصريح خاص في الحادية عشرة صباحا. الشرط: ليوم واحد فقط."
               }
             }
           },
           {
             "id": "goethe-b2-m08-38",
-            "prompt": "frühe Lieferungen",
+            "prompt": "Welcher Termin gilt für Sondergenehmigung?",
             "options": [
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
-              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden."
+              "Dienstag",
+              "11 Uhr",
+              "12 Uhr"
             ],
             "answer": 1,
-            "why": "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
-            "evidence": "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
+            "why": "Hinweis für alle: Sondergenehmigung ist für 11 Uhr vorgesehen. Es gilt: nur für einen Tag.",
+            "evidence": "Hinweis für alle: Sondergenehmigung ist für 11 Uhr vorgesehen. Es gilt: nur für einen Tag.",
             "translations": {
               "fr": {
-                "prompt": "livraisons tôt",
+                "prompt": "Quel créneau vaut pour Permis spécial ?",
                 "options": [
-                  "La réservation est gratuite mais facultative.",
-                  "Les livraisons avant sept heures sont interdites en zone résidentielle.",
-                  "Les aires sont utilisables vingt minutes au maximum."
+                  "mardi",
+                  "11 h",
+                  "12 h"
                 ],
-                "why": "Les livraisons avant sept heures sont interdites en zone résidentielle."
+                "why": "Avis : Permis spécial est prévu pour 11 h. Condition : Un jour seulement."
               },
               "en": {
-                "prompt": "early deliveries",
+                "prompt": "When is Special permit?",
                 "options": [
-                  "Booking is free but optional.",
-                  "Deliveries before seven are banned in residential zones.",
-                  "Loading zones may be used for at most twenty minutes."
+                  "Tuesday",
+                  "11 am",
+                  "noon"
                 ],
-                "why": "Deliveries before seven are banned in residential zones."
+                "why": "Notice: Special permit is scheduled for 11 am. Condition: One day only."
               },
               "ar": {
-                "prompt": "تسليم مبكر",
+                "prompt": "متى موعد تصريح خاص؟",
                 "options": [
-                  "الحجز مجاني لكنه غير إلزامي.",
-                  "يمنع التوصيل قبل السابعة في المنطقة السكنية.",
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
+                  "الثلاثاء",
+                  "الحادية عشرة صباحا",
+                  "الظهر"
                 ],
-                "why": "يمنع التوصيل قبل السابعة في المنطقة السكنية."
+                "why": "تنبيه: تصريح خاص في الحادية عشرة صباحا. الشرط: ليوم واحد فقط."
               }
             }
           }
@@ -2255,11 +2257,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Sondergenehmigungen gelten nur für den angegebenen Tag. Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
+        "audio_transcript": "Hinweis für alle: Sondergenehmigung ist für 11 Uhr vorgesehen. Es gilt: nur für einen Tag.",
         "audio_translations": {
-          "fr": "Les autorisations spéciales ne valent que pour le jour indiqué. Les livraisons avant sept heures sont interdites en zone résidentielle.",
-          "en": "Special permits apply only on the stated day. Deliveries before seven are banned in residential zones.",
-          "ar": "تسري التصاريح الخاصة في اليوم المحدد فقط. يمنع التوصيل قبل السابعة في المنطقة السكنية."
+          "fr": "Avis : Permis spécial est prévu pour 11 h. Condition : Un jour seulement.",
+          "en": "Notice: Special permit is scheduled for 11 am. Condition: One day only.",
+          "ar": "تنبيه: تصريح خاص في الحادية عشرة صباحا. الشرط: ليوم واحد فقط."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2272,83 +2274,79 @@
         "questions": [
           {
             "id": "goethe-b2-m08-39",
-            "prompt": "frühe Lieferungen",
+            "prompt": "Als Termin war Freitag vorgesehen.",
             "options": [
-              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend."
+              "Richtig",
+              "Falsch"
             ],
             "answer": 0,
-            "why": "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
-            "evidence": "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
+            "why": "Hinweis für alle: Lieferstatistik ist für Freitag vorgesehen. Es gilt: monatliche Veröffentlichung.",
+            "evidence": "Hinweis für alle: Lieferstatistik ist für Freitag vorgesehen. Es gilt: monatliche Veröffentlichung.",
             "translations": {
               "fr": {
-                "prompt": "livraisons tôt",
+                "prompt": "Le créneau prévu est vendredi.",
                 "options": [
-                  "Les livraisons avant sept heures sont interdites en zone résidentielle.",
-                  "Les aires sont utilisables vingt minutes au maximum.",
-                  "La réservation est gratuite mais facultative."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Les livraisons avant sept heures sont interdites en zone résidentielle."
+                "why": "Avis : Statistiques des livraisons est prévu pour vendredi. Condition : Publication mensuelle."
               },
               "en": {
-                "prompt": "early deliveries",
+                "prompt": "The scheduled time is Friday.",
                 "options": [
-                  "Deliveries before seven are banned in residential zones.",
-                  "Loading zones may be used for at most twenty minutes.",
-                  "Booking is free but optional."
+                  "True",
+                  "False"
                 ],
-                "why": "Deliveries before seven are banned in residential zones."
+                "why": "Notice: Delivery figures is scheduled for Friday. Condition: Monthly publication."
               },
               "ar": {
-                "prompt": "تسليم مبكر",
+                "prompt": "الموعد المحدد هو الجمعة.",
                 "options": [
-                  "يمنع التوصيل قبل السابعة في المنطقة السكنية.",
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
-                  "الحجز مجاني لكنه غير إلزامي."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "يمنع التوصيل قبل السابعة في المنطقة السكنية."
+                "why": "تنبيه: إحصاءات التوصيل في الجمعة. الشرط: نشر شهري."
               }
             }
           },
           {
             "id": "goethe-b2-m08-40",
-            "prompt": "Statistik",
+            "prompt": "Welcher Termin gilt für Lieferstatistik?",
             "options": [
-              "Die Stadt veröffentlicht monatlich Belegungszahlen.",
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend."
+              "Samstag",
+              "Dienstag",
+              "Freitag"
             ],
-            "answer": 0,
-            "why": "Die Stadt veröffentlicht monatlich Belegungszahlen.",
-            "evidence": "Die Stadt veröffentlicht monatlich Belegungszahlen.",
+            "answer": 2,
+            "why": "Hinweis für alle: Lieferstatistik ist für Freitag vorgesehen. Es gilt: monatliche Veröffentlichung.",
+            "evidence": "Hinweis für alle: Lieferstatistik ist für Freitag vorgesehen. Es gilt: monatliche Veröffentlichung.",
             "translations": {
               "fr": {
-                "prompt": "statistiques",
+                "prompt": "Quel créneau vaut pour Statistiques des livraisons ?",
                 "options": [
-                  "La ville publie les taux d’occupation chaque mois.",
-                  "Les aires sont utilisables vingt minutes au maximum.",
-                  "La réservation est gratuite mais facultative."
+                  "samedi",
+                  "mardi",
+                  "vendredi"
                 ],
-                "why": "La ville publie les taux d’occupation chaque mois."
+                "why": "Avis : Statistiques des livraisons est prévu pour vendredi. Condition : Publication mensuelle."
               },
               "en": {
-                "prompt": "statistics",
+                "prompt": "When is Delivery figures?",
                 "options": [
-                  "The city publishes occupancy figures monthly.",
-                  "Loading zones may be used for at most twenty minutes.",
-                  "Booking is free but optional."
+                  "Saturday",
+                  "Tuesday",
+                  "Friday"
                 ],
-                "why": "The city publishes occupancy figures monthly."
+                "why": "Notice: Delivery figures is scheduled for Friday. Condition: Monthly publication."
               },
               "ar": {
-                "prompt": "إحصاءات",
+                "prompt": "متى موعد إحصاءات التوصيل؟",
                 "options": [
-                  "تنشر المدينة نسب الإشغال شهريا.",
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
-                  "الحجز مجاني لكنه غير إلزامي."
+                  "السبت",
+                  "الثلاثاء",
+                  "الجمعة"
                 ],
-                "why": "تنشر المدينة نسب الإشغال شهريا."
+                "why": "تنبيه: إحصاءات التوصيل في الجمعة. الشرط: نشر شهري."
               }
             }
           }
@@ -2364,11 +2362,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt. Die Stadt veröffentlicht monatlich Belegungszahlen.",
+        "audio_transcript": "Hinweis für alle: Lieferstatistik ist für Freitag vorgesehen. Es gilt: monatliche Veröffentlichung.",
         "audio_translations": {
-          "fr": "Les livraisons avant sept heures sont interdites en zone résidentielle. La ville publie les taux d’occupation chaque mois.",
-          "en": "Deliveries before seven are banned in residential zones. The city publishes occupancy figures monthly.",
-          "ar": "يمنع التوصيل قبل السابعة في المنطقة السكنية. تنشر المدينة نسب الإشغال شهريا."
+          "fr": "Avis : Statistiques des livraisons est prévu pour vendredi. Condition : Publication mensuelle.",
+          "en": "Notice: Delivery figures is scheduled for Friday. Condition: Monthly publication.",
+          "ar": "تنبيه: إحصاءات التوصيل في الجمعة. الشرط: نشر شهري."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2385,7 +2383,7 @@
             "options": [
               "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
               "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
-              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt."
+              "Ladezonen dürfen dreißig Minuten genutzt werden."
             ],
             "answer": 1,
             "why": "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.",
@@ -2396,7 +2394,7 @@
                 "options": [
                   "Les coursiers ne bloquent pas les trottoirs.",
                   "Les aires sont utilisables vingt minutes au maximum.",
-                  "Les livraisons avant sept heures sont interdites en zone résidentielle."
+                  "Les zones sont utilisables trente minutes."
                 ],
                 "why": "Les aires sont utilisables vingt minutes au maximum."
               },
@@ -2405,7 +2403,7 @@
                 "options": [
                   "Cycle couriers must not block pavements.",
                   "Loading zones may be used for at most twenty minutes.",
-                  "Deliveries before seven are banned in residential zones."
+                  "Loading bays can be used for thirty minutes."
                 ],
                 "why": "Loading zones may be used for at most twenty minutes."
               },
@@ -2414,7 +2412,7 @@
                 "options": [
                   "لا يجوز لسعاة الدراجات سد الأرصفة.",
                   "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.",
-                  "يمنع التوصيل قبل السابعة في المنطقة السكنية."
+                  "تستخدم مناطق التحميل ثلاثين دقيقة."
                 ],
                 "why": "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
               }
@@ -2425,7 +2423,7 @@
             "prompt": "kostenlose Buchung",
             "options": [
               "Sondergenehmigungen gelten nur für den angegebenen Tag.",
-              "Die Stadt veröffentlicht monatlich Belegungszahlen.",
+              "Eine kostenlose Buchung ist verpflichtend.",
               "Eine Buchung ist kostenlos, aber nicht verpflichtend."
             ],
             "answer": 2,
@@ -2436,7 +2434,7 @@
                 "prompt": "réservation gratuite",
                 "options": [
                   "Les autorisations spéciales ne valent que pour le jour indiqué.",
-                  "La ville publie les taux d’occupation chaque mois.",
+                  "La réservation gratuite est obligatoire.",
                   "La réservation est gratuite mais facultative."
                 ],
                 "why": "La réservation est gratuite mais facultative."
@@ -2445,7 +2443,7 @@
                 "prompt": "free booking",
                 "options": [
                   "Special permits apply only on the stated day.",
-                  "The city publishes occupancy figures monthly.",
+                  "Free booking is mandatory.",
                   "Booking is free but optional."
                 ],
                 "why": "Booking is free but optional."
@@ -2454,7 +2452,7 @@
                 "prompt": "حجز مجاني",
                 "options": [
                   "تسري التصاريح الخاصة في اليوم المحدد فقط.",
-                  "تنشر المدينة نسب الإشغال شهريا.",
+                  "الحجز المجاني إلزامي.",
                   "الحجز مجاني لكنه غير إلزامي."
                 ],
                 "why": "الحجز مجاني لكنه غير إلزامي."
@@ -2465,38 +2463,38 @@
             "id": "goethe-b2-m08-43",
             "prompt": "Gehwege",
             "options": [
+              "Fahrradkurierdienste dürfen Gehwege blockieren.",
               "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
-              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
-              "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden."
+              "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
             "evidence": "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
             "translations": {
               "fr": {
                 "prompt": "trottoirs",
                 "options": [
+                  "Les coursiers peuvent bloquer les trottoirs.",
                   "Les coursiers ne bloquent pas les trottoirs.",
-                  "Les livraisons avant sept heures sont interdites en zone résidentielle.",
-                  "Les aires sont utilisables vingt minutes au maximum."
+                  "Les livraisons avant sept heures sont interdites en zone résidentielle."
                 ],
                 "why": "Les coursiers ne bloquent pas les trottoirs."
               },
               "en": {
                 "prompt": "pavements",
                 "options": [
+                  "Cycle couriers may block pavements.",
                   "Cycle couriers must not block pavements.",
-                  "Deliveries before seven are banned in residential zones.",
-                  "Loading zones may be used for at most twenty minutes."
+                  "Deliveries before seven are banned in residential zones."
                 ],
                 "why": "Cycle couriers must not block pavements."
               },
               "ar": {
                 "prompt": "أرصفة",
                 "options": [
+                  "يمكن لسعاة الدراجات إغلاق الأرصفة.",
                   "لا يجوز لسعاة الدراجات سد الأرصفة.",
-                  "يمنع التوصيل قبل السابعة في المنطقة السكنية.",
-                  "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
+                  "يمنع التوصيل قبل السابعة في المنطقة السكنية."
                 ],
                 "why": "لا يجوز لسعاة الدراجات سد الأرصفة."
               }
@@ -2506,38 +2504,38 @@
             "id": "goethe-b2-m08-44",
             "prompt": "Sondergenehmigung",
             "options": [
-              "Die Stadt veröffentlicht monatlich Belegungszahlen.",
-              "Eine Buchung ist kostenlos, aber nicht verpflichtend.",
-              "Sondergenehmigungen gelten nur für den angegebenen Tag."
+              "Sondergenehmigungen gelten eine ganze Woche.",
+              "Sondergenehmigungen gelten nur für den angegebenen Tag.",
+              "Die Stadt veröffentlicht monatlich Belegungszahlen."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Sondergenehmigungen gelten nur für den angegebenen Tag.",
             "evidence": "Sondergenehmigungen gelten nur für den angegebenen Tag.",
             "translations": {
               "fr": {
                 "prompt": "permis spécial",
                 "options": [
-                  "La ville publie les taux d’occupation chaque mois.",
-                  "La réservation est gratuite mais facultative.",
-                  "Les autorisations spéciales ne valent que pour le jour indiqué."
+                  "Les permis valent une semaine.",
+                  "Les autorisations spéciales ne valent que pour le jour indiqué.",
+                  "La ville publie les taux d’occupation chaque mois."
                 ],
                 "why": "Les autorisations spéciales ne valent que pour le jour indiqué."
               },
               "en": {
                 "prompt": "special permit",
                 "options": [
-                  "The city publishes occupancy figures monthly.",
-                  "Booking is free but optional.",
-                  "Special permits apply only on the stated day."
+                  "Special permits last a week.",
+                  "Special permits apply only on the stated day.",
+                  "The city publishes occupancy figures monthly."
                 ],
                 "why": "Special permits apply only on the stated day."
               },
               "ar": {
                 "prompt": "تصريح خاص",
                 "options": [
-                  "تنشر المدينة نسب الإشغال شهريا.",
-                  "الحجز مجاني لكنه غير إلزامي.",
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط."
+                  "تسري التصاريح الخاصة أسبوعا.",
+                  "تسري التصاريح الخاصة في اليوم المحدد فقط.",
+                  "تنشر المدينة نسب الإشغال شهريا."
                 ],
                 "why": "تسري التصاريح الخاصة في اليوم المحدد فقط."
               }
@@ -2547,19 +2545,19 @@
             "id": "goethe-b2-m08-45",
             "prompt": "frühe Lieferungen",
             "options": [
+              "Lieferungen vor sieben Uhr sind erlaubt.",
               "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
-              "Fahrradkurierdienste dürfen keine Gehwege blockieren.",
               "Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
             "evidence": "Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.",
             "translations": {
               "fr": {
                 "prompt": "livraisons tôt",
                 "options": [
+                  "Les livraisons avant sept heures sont permises.",
                   "Les livraisons avant sept heures sont interdites en zone résidentielle.",
-                  "Les coursiers ne bloquent pas les trottoirs.",
                   "Les aires sont utilisables vingt minutes au maximum."
                 ],
                 "why": "Les livraisons avant sept heures sont interdites en zone résidentielle."
@@ -2567,8 +2565,8 @@
               "en": {
                 "prompt": "early deliveries",
                 "options": [
+                  "Deliveries before seven are allowed.",
                   "Deliveries before seven are banned in residential zones.",
-                  "Cycle couriers must not block pavements.",
                   "Loading zones may be used for at most twenty minutes."
                 ],
                 "why": "Deliveries before seven are banned in residential zones."
@@ -2576,8 +2574,8 @@
               "ar": {
                 "prompt": "تسليم مبكر",
                 "options": [
+                  "يسمح بالتسليم قبل السابعة.",
                   "يمنع التوصيل قبل السابعة في المنطقة السكنية.",
-                  "لا يجوز لسعاة الدراجات سد الأرصفة.",
                   "تستخدم مناطق التحميل عشرين دقيقة كحد أقصى."
                 ],
                 "why": "يمنع التوصيل قبل السابعة في المنطقة السكنية."
@@ -2588,19 +2586,19 @@
             "id": "goethe-b2-m08-46",
             "prompt": "Statistik",
             "options": [
+              "Die Stadt veröffentlicht die Zahlen jährlich.",
               "Die Stadt veröffentlicht monatlich Belegungszahlen.",
-              "Sondergenehmigungen gelten nur für den angegebenen Tag.",
               "Eine Buchung ist kostenlos, aber nicht verpflichtend."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Die Stadt veröffentlicht monatlich Belegungszahlen.",
             "evidence": "Die Stadt veröffentlicht monatlich Belegungszahlen.",
             "translations": {
               "fr": {
                 "prompt": "statistiques",
                 "options": [
+                  "La ville publie les chiffres chaque année.",
                   "La ville publie les taux d’occupation chaque mois.",
-                  "Les autorisations spéciales ne valent que pour le jour indiqué.",
                   "La réservation est gratuite mais facultative."
                 ],
                 "why": "La ville publie les taux d’occupation chaque mois."
@@ -2608,8 +2606,8 @@
               "en": {
                 "prompt": "statistics",
                 "options": [
+                  "The town publishes figures yearly.",
                   "The city publishes occupancy figures monthly.",
-                  "Special permits apply only on the stated day.",
                   "Booking is free but optional."
                 ],
                 "why": "The city publishes occupancy figures monthly."
@@ -2617,8 +2615,8 @@
               "ar": {
                 "prompt": "إحصاءات",
                 "options": [
+                  "تنشر المدينة الأرقام سنويا.",
                   "تنشر المدينة نسب الإشغال شهريا.",
-                  "تسري التصاريح الخاصة في اليوم المحدد فقط.",
                   "الحجز مجاني لكنه غير إلزامي."
                 ],
                 "why": "تنشر المدينة نسب الإشغال شهريا."
@@ -2637,11 +2635,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Stadt markierte zunächst sechs neue Ladezonen.\nDie Zonen waren morgens häufig von Privatwagen belegt.\nDaraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.\nDie Zahl der Falschparker ging zurück.\nEinige Lieferbetriebe meldeten dennoch längere Wartezeiten.\nDie Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.\nZwischen elf und zwölf war die Nachfrage am höchsten.\nAb September gelten dort kürzere Buchungsfenster.\nDie Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.\nEine Buchung ist kostenlos, aber nicht verpflichtend.\nFahrradkurierdienste dürfen keine Gehwege blockieren.\nSondergenehmigungen gelten nur für den angegebenen Tag.\nLieferungen vor sieben Uhr sind in der Wohnzone untersagt.\nDie Stadt veröffentlicht monatlich Belegungszahlen.",
+        "audio_transcript": "A: maximale Nutzungszeit\nB: Die Ladezonen dürfen höchstens zwanzig Minuten genutzt werden.\nA: kostenlose Buchung\nB: Eine Buchung ist kostenlos, aber nicht verpflichtend.\nA: Gehwege\nB: Fahrradkurierdienste dürfen keine Gehwege blockieren.\nA: Sondergenehmigung\nB: Sondergenehmigungen gelten nur für den angegebenen Tag.\nA: frühe Lieferungen\nB: Lieferungen vor sieben Uhr sind in der Wohnzone untersagt.\nA: Statistik\nB: Die Stadt veröffentlicht monatlich Belegungszahlen.",
         "audio_translations": {
-          "fr": "La ville a d’abord marqué six nouvelles aires.\nLe matin elles étaient souvent occupées par des voitures privées.\nLe service a alors renforcé les contrôles pendant deux semaines.\nLe nombre de stationnements interdits a baissé.\nCertains livreurs ont pourtant signalé des attentes plus longues.\nLa ville a donc étudié l’occupation selon l’heure.\nLa demande culminait entre onze et midi.\nDès septembre les créneaux y seront plus courts.\nLes aires sont utilisables vingt minutes au maximum.\nLa réservation est gratuite mais facultative.\nLes coursiers ne bloquent pas les trottoirs.\nLes autorisations spéciales ne valent que pour le jour indiqué.\nLes livraisons avant sept heures sont interdites en zone résidentielle.\nLa ville publie les taux d’occupation chaque mois.",
-          "en": "The city first marked six new loading zones.\nPrivate cars often occupied them in the morning.\nEnforcement increased for two weeks in response.\nIllegal parking fell.\nSome delivery firms still reported longer waits.\nThe city therefore checked occupancy at different times.\nDemand peaked between eleven and noon.\nFrom September shorter booking slots apply there.\nLoading zones may be used for at most twenty minutes.\nBooking is free but optional.\nCycle couriers must not block pavements.\nSpecial permits apply only on the stated day.\nDeliveries before seven are banned in residential zones.\nThe city publishes occupancy figures monthly.",
-          "ar": "حددت المدينة أولا ست مناطق تحميل جديدة.\nشغلتها سيارات خاصة كثيرا صباحا.\nلذلك كثفت الرقابة أسبوعين.\nانخفض الوقوف المخالف.\nأبلغت بعض الشركات مع ذلك عن انتظار أطول.\nلذلك درست المدينة الإشغال حسب الوقت.\nبلغ الطلب ذروته بين الحادية عشرة والظهر.\nمن سبتمبر تطبق فترات حجز أقصر هناك.\nتستخدم مناطق التحميل عشرين دقيقة كحد أقصى.\nالحجز مجاني لكنه غير إلزامي.\nلا يجوز لسعاة الدراجات سد الأرصفة.\nتسري التصاريح الخاصة في اليوم المحدد فقط.\nيمنع التوصيل قبل السابعة في المنطقة السكنية.\nتنشر المدينة نسب الإشغال شهريا."
+          "fr": "A: durée maximale\nB: Les aires sont utilisables vingt minutes au maximum.\nA: réservation gratuite\nB: La réservation est gratuite mais facultative.\nA: trottoirs\nB: Les coursiers ne bloquent pas les trottoirs.\nA: permis spécial\nB: Les autorisations spéciales ne valent que pour le jour indiqué.\nA: livraisons tôt\nB: Les livraisons avant sept heures sont interdites en zone résidentielle.\nA: statistiques\nB: La ville publie les taux d’occupation chaque mois.",
+          "en": "A: maximum time\nB: Loading zones may be used for at most twenty minutes.\nA: free booking\nB: Booking is free but optional.\nA: pavements\nB: Cycle couriers must not block pavements.\nA: special permit\nB: Special permits apply only on the stated day.\nA: early deliveries\nB: Deliveries before seven are banned in residential zones.\nA: statistics\nB: The city publishes occupancy figures monthly.",
+          "ar": "A: المدة القصوى\nB: تستخدم مناطق التحميل عشرين دقيقة كحد أقصى.\nA: حجز مجاني\nB: الحجز مجاني لكنه غير إلزامي.\nA: أرصفة\nB: لا يجوز لسعاة الدراجات سد الأرصفة.\nA: تصريح خاص\nB: تسري التصاريح الخاصة في اليوم المحدد فقط.\nA: تسليم مبكر\nB: يمنع التوصيل قبل السابعة في المنطقة السكنية.\nA: إحصاءات\nB: تنشر المدينة نسب الإشغال شهريا."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -2656,19 +2654,19 @@
             "id": "goethe-b2-m08-47",
             "prompt": "Kontrollen reichen nicht",
             "options": [
-              "Person C",
               "Person A",
+              "Person C",
               "Person B"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Kontrollen allein lösen den Platzmangel nicht.",
             "evidence": "Kontrollen allein lösen den Platzmangel nicht.",
             "translations": {
               "fr": {
                 "prompt": "contrôles insuffisants",
                 "options": [
-                  "Personne C",
                   "Personne A",
+                  "Personne C",
                   "Personne B"
                 ],
                 "why": "Les contrôles seuls ne résolvent pas le manque de place."
@@ -2676,8 +2674,8 @@
               "en": {
                 "prompt": "enforcement insufficient",
                 "options": [
-                  "Person C",
                   "Person A",
+                  "Person C",
                   "Person B"
                 ],
                 "why": "Enforcement alone cannot solve space shortages."
@@ -2685,8 +2683,8 @@
               "ar": {
                 "prompt": "الرقابة لا تكفي",
                 "options": [
-                  "الشخص C",
                   "الشخص A",
+                  "الشخص C",
                   "الشخص B"
                 ],
                 "why": "الرقابة وحدها لا تحل نقص المساحة."
@@ -2697,38 +2695,38 @@
             "id": "goethe-b2-m08-48",
             "prompt": "Rücksicht auf Bewohner",
             "options": [
+              "Person B",
               "Person C",
-              "Person A",
-              "Person B"
+              "Person A"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Lieferzeiten müssen auf die Wohnbevölkerung Rücksicht nehmen.",
             "evidence": "Lieferzeiten müssen auf die Wohnbevölkerung Rücksicht nehmen.",
             "translations": {
               "fr": {
                 "prompt": "respect des riverains",
                 "options": [
+                  "Personne B",
                   "Personne C",
-                  "Personne A",
-                  "Personne B"
+                  "Personne A"
                 ],
                 "why": "Les horaires doivent respecter les riverains."
               },
               "en": {
                 "prompt": "respect residents",
                 "options": [
+                  "Person B",
                   "Person C",
-                  "Person A",
-                  "Person B"
+                  "Person A"
                 ],
                 "why": "Delivery hours must respect residents."
               },
               "ar": {
                 "prompt": "مراعاة السكان",
                 "options": [
+                  "الشخص B",
                   "الشخص C",
-                  "الشخص A",
-                  "الشخص B"
+                  "الشخص A"
                 ],
                 "why": "يجب مراعاة السكان في مواعيد التوصيل."
               }
@@ -2738,38 +2736,38 @@
             "id": "goethe-b2-m08-49",
             "prompt": "gemeinsames Depot",
             "options": [
-              "Person A",
+              "Person C",
               "Person B",
-              "Person C"
+              "Person A"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Ein gemeinsames Depot könnte Fahrten bündeln.",
             "evidence": "Ein gemeinsames Depot könnte Fahrten bündeln.",
             "translations": {
               "fr": {
                 "prompt": "dépôt commun",
                 "options": [
-                  "Personne A",
+                  "Personne C",
                   "Personne B",
-                  "Personne C"
+                  "Personne A"
                 ],
                 "why": "Un dépôt partagé pourrait regrouper les trajets."
               },
               "en": {
                 "prompt": "shared depot",
                 "options": [
-                  "Person A",
+                  "Person C",
                   "Person B",
-                  "Person C"
+                  "Person A"
                 ],
                 "why": "A shared depot could combine trips."
               },
               "ar": {
                 "prompt": "مستودع مشترك",
                 "options": [
-                  "الشخص A",
+                  "الشخص C",
                   "الشخص B",
-                  "الشخص C"
+                  "الشخص A"
                 ],
                 "why": "قد يجمع مستودع مشترك الرحلات."
               }
@@ -2779,9 +2777,9 @@
             "id": "goethe-b2-m08-50",
             "prompt": "flexible Buchungen",
             "options": [
-              "Person C",
+              "Person B",
               "Person A",
-              "Person B"
+              "Person C"
             ],
             "answer": 1,
             "why": "Ich bevorzuge flexible Buchungen für kleine Betriebe.",
@@ -2790,27 +2788,27 @@
               "fr": {
                 "prompt": "réservations flexibles",
                 "options": [
-                  "Personne C",
+                  "Personne B",
                   "Personne A",
-                  "Personne B"
+                  "Personne C"
                 ],
                 "why": "Je préfère des réservations flexibles pour les petites entreprises."
               },
               "en": {
                 "prompt": "flexible bookings",
                 "options": [
-                  "Person C",
+                  "Person B",
                   "Person A",
-                  "Person B"
+                  "Person C"
                 ],
                 "why": "I favour flexible bookings for small firms."
               },
               "ar": {
                 "prompt": "حجوزات مرنة",
                 "options": [
-                  "الشخص C",
+                  "الشخص B",
                   "الشخص A",
-                  "الشخص B"
+                  "الشخص C"
                 ],
                 "why": "أفضل حجوزات مرنة للشركات الصغيرة."
               }
@@ -2820,38 +2818,38 @@
             "id": "goethe-b2-m08-51",
             "prompt": "freie Radwege",
             "options": [
-              "Person A",
               "Person B",
-              "Person C"
+              "Person C",
+              "Person A"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Radwege dürfen auch bei Lieferengpässen nicht blockiert werden.",
             "evidence": "Radwege dürfen auch bei Lieferengpässen nicht blockiert werden.",
             "translations": {
               "fr": {
                 "prompt": "pistes libres",
                 "options": [
-                  "Personne A",
                   "Personne B",
-                  "Personne C"
+                  "Personne C",
+                  "Personne A"
                 ],
                 "why": "Même en cas de manque de place, les pistes restent libres."
               },
               "en": {
                 "prompt": "clear cycle lanes",
                 "options": [
-                  "Person A",
                   "Person B",
-                  "Person C"
+                  "Person C",
+                  "Person A"
                 ],
                 "why": "Cycle lanes must stay clear even when space is scarce."
               },
               "ar": {
                 "prompt": "مسارات خالية",
                 "options": [
-                  "الشخص A",
                   "الشخص B",
-                  "الشخص C"
+                  "الشخص C",
+                  "الشخص A"
                 ],
                 "why": "يجب ألا تسد مسارات الدراجات حتى عند نقص المكان."
               }
@@ -2861,9 +2859,9 @@
             "id": "goethe-b2-m08-52",
             "prompt": "öffentliche Zahlen",
             "options": [
-              "Person B",
+              "Person A",
               "Person C",
-              "Person A"
+              "Person B"
             ],
             "answer": 1,
             "why": "Zahlen zur Auslastung sollten öffentlich sein.",
@@ -2872,27 +2870,27 @@
               "fr": {
                 "prompt": "chiffres publics",
                 "options": [
-                  "Personne B",
+                  "Personne A",
                   "Personne C",
-                  "Personne A"
+                  "Personne B"
                 ],
                 "why": "Les taux d’occupation devraient être publics."
               },
               "en": {
                 "prompt": "public figures",
                 "options": [
-                  "Person B",
+                  "Person A",
                   "Person C",
-                  "Person A"
+                  "Person B"
                 ],
                 "why": "Occupancy figures should be public."
               },
               "ar": {
                 "prompt": "أرقام عامة",
                 "options": [
-                  "الشخص B",
+                  "الشخص A",
                   "الشخص C",
-                  "الشخص A"
+                  "الشخص B"
                 ],
                 "why": "ينبغي نشر أرقام الإشغال."
               }
@@ -2927,40 +2925,40 @@
         "questions": [
           {
             "id": "goethe-b2-m08-53",
-            "prompt": "Was wird in Abschnitt 1 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 1 im Mittelpunkt?",
             "options": [
-              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
-              "Die Stadt markierte zunächst sechs neue Ladezonen.",
-              "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt."
+              "verstärkte Kontrolle",
+              "sechs Ladezonen",
+              "weiterhin Wartezeiten"
             ],
             "answer": 1,
             "why": "Die Stadt markierte zunächst sechs neue Ladezonen.",
             "evidence": "Die Stadt markierte zunächst sechs neue Ladezonen.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 1 ?",
+                "prompt": "Quel aspect est central dans la section 1 ?",
                 "options": [
-                  "Certains livreurs ont pourtant signalé des attentes plus longues.",
-                  "La ville a d’abord marqué six nouvelles aires.",
-                  "Le service a alors renforcé les contrôles pendant deux semaines."
+                  "contrôles renforcés",
+                  "six zones de livraison",
+                  "attente persistante"
                 ],
                 "why": "La ville a d’abord marqué six nouvelles aires."
               },
               "en": {
-                "prompt": "What does section 1 explain?",
+                "prompt": "Which aspect is central in section 1?",
                 "options": [
-                  "Some delivery firms still reported longer waits.",
-                  "The city first marked six new loading zones.",
-                  "Enforcement increased for two weeks in response."
+                  "extra monitoring",
+                  "six loading bays",
+                  "remaining delays"
                 ],
                 "why": "The city first marked six new loading zones."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 1؟",
+                "prompt": "ما الجانب الأساسي في القسم 1؟",
                 "options": [
-                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
-                  "حددت المدينة أولا ست مناطق تحميل جديدة.",
-                  "لذلك كثفت الرقابة أسبوعين."
+                  "رقابة مكثفة",
+                  "ست مناطق تحميل",
+                  "استمرار الانتظار"
                 ],
                 "why": "حددت المدينة أولا ست مناطق تحميل جديدة."
               }
@@ -2968,40 +2966,40 @@
           },
           {
             "id": "goethe-b2-m08-54",
-            "prompt": "Was wird in Abschnitt 2 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 2 im Mittelpunkt?",
             "options": [
-              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
-              "Die Zahl der Falschparker ging zurück.",
-              "Die Zonen waren morgens häufig von Privatwagen belegt."
+              "weniger Falschparker",
+              "Auslastung nach Uhrzeit",
+              "falsch parkende Autos"
             ],
             "answer": 2,
             "why": "Die Zonen waren morgens häufig von Privatwagen belegt.",
             "evidence": "Die Zonen waren morgens häufig von Privatwagen belegt.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 2 ?",
+                "prompt": "Quel aspect est central dans la section 2 ?",
                 "options": [
-                  "La ville a donc étudié l’occupation selon l’heure.",
-                  "Le nombre de stationnements interdits a baissé.",
-                  "Le matin elles étaient souvent occupées par des voitures privées."
+                  "moins d’infractions",
+                  "occupation selon l’heure",
+                  "stationnement illégal"
                 ],
                 "why": "Le matin elles étaient souvent occupées par des voitures privées."
               },
               "en": {
-                "prompt": "What does section 2 explain?",
+                "prompt": "Which aspect is central in section 2?",
                 "options": [
-                  "The city therefore checked occupancy at different times.",
-                  "Illegal parking fell.",
-                  "Private cars often occupied them in the morning."
+                  "fewer violations",
+                  "usage by time",
+                  "illegal parking"
                 ],
                 "why": "Private cars often occupied them in the morning."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 2؟",
+                "prompt": "ما الجانب الأساسي في القسم 2؟",
                 "options": [
-                  "لذلك درست المدينة الإشغال حسب الوقت.",
-                  "انخفض الوقوف المخالف.",
-                  "شغلتها سيارات خاصة كثيرا صباحا."
+                  "مخالفات أقل",
+                  "الاستخدام حسب الساعة",
+                  "وقوف مخالف"
                 ],
                 "why": "شغلتها سيارات خاصة كثيرا صباحا."
               }
@@ -3009,40 +3007,40 @@
           },
           {
             "id": "goethe-b2-m08-55",
-            "prompt": "Was wird in Abschnitt 3 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 3 im Mittelpunkt?",
             "options": [
-              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
-              "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
-              "Zwischen elf und zwölf war die Nachfrage am höchsten."
+              "Spitze um Mittag",
+              "weiterhin Wartezeiten",
+              "verstärkte Kontrolle"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
             "evidence": "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 3 ?",
+                "prompt": "Quel aspect est central dans la section 3 ?",
                 "options": [
-                  "Certains livreurs ont pourtant signalé des attentes plus longues.",
-                  "Le service a alors renforcé les contrôles pendant deux semaines.",
-                  "La demande culminait entre onze et midi."
+                  "pic à midi",
+                  "attente persistante",
+                  "contrôles renforcés"
                 ],
                 "why": "Le service a alors renforcé les contrôles pendant deux semaines."
               },
               "en": {
-                "prompt": "What does section 3 explain?",
+                "prompt": "Which aspect is central in section 3?",
                 "options": [
-                  "Some delivery firms still reported longer waits.",
-                  "Enforcement increased for two weeks in response.",
-                  "Demand peaked between eleven and noon."
+                  "midday peak",
+                  "remaining delays",
+                  "extra monitoring"
                 ],
                 "why": "Enforcement increased for two weeks in response."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 3؟",
+                "prompt": "ما الجانب الأساسي في القسم 3؟",
                 "options": [
-                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
-                  "لذلك كثفت الرقابة أسبوعين.",
-                  "بلغ الطلب ذروته بين الحادية عشرة والظهر."
+                  "ذروة الظهيرة",
+                  "استمرار الانتظار",
+                  "رقابة مكثفة"
                 ],
                 "why": "لذلك كثفت الرقابة أسبوعين."
               }
@@ -3050,40 +3048,40 @@
           },
           {
             "id": "goethe-b2-m08-56",
-            "prompt": "Was wird in Abschnitt 4 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 4 im Mittelpunkt?",
             "options": [
-              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
-              "Die Zahl der Falschparker ging zurück.",
-              "Ab September gelten dort kürzere Buchungsfenster."
+              "kürzere Buchungsfenster",
+              "Auslastung nach Uhrzeit",
+              "weniger Falschparker"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Die Zahl der Falschparker ging zurück.",
             "evidence": "Die Zahl der Falschparker ging zurück.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 4 ?",
+                "prompt": "Quel aspect est central dans la section 4 ?",
                 "options": [
-                  "La ville a donc étudié l’occupation selon l’heure.",
-                  "Le nombre de stationnements interdits a baissé.",
-                  "Dès septembre les créneaux y seront plus courts."
+                  "créneaux réduits",
+                  "occupation selon l’heure",
+                  "moins d’infractions"
                 ],
                 "why": "Le nombre de stationnements interdits a baissé."
               },
               "en": {
-                "prompt": "What does section 4 explain?",
+                "prompt": "Which aspect is central in section 4?",
                 "options": [
-                  "The city therefore checked occupancy at different times.",
-                  "Illegal parking fell.",
-                  "From September shorter booking slots apply there."
+                  "shorter booking slots",
+                  "usage by time",
+                  "fewer violations"
                 ],
                 "why": "Illegal parking fell."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 4؟",
+                "prompt": "ما الجانب الأساسي في القسم 4؟",
                 "options": [
-                  "لذلك درست المدينة الإشغال حسب الوقت.",
-                  "انخفض الوقوف المخالف.",
-                  "من سبتمبر تطبق فترات حجز أقصر هناك."
+                  "فترات حجز أقصر",
+                  "الاستخدام حسب الساعة",
+                  "مخالفات أقل"
                 ],
                 "why": "انخفض الوقوف المخالف."
               }
@@ -3091,40 +3089,40 @@
           },
           {
             "id": "goethe-b2-m08-57",
-            "prompt": "Was wird in Abschnitt 5 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 5 im Mittelpunkt?",
             "options": [
-              "Zwischen elf und zwölf war die Nachfrage am höchsten.",
-              "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
-              "Die Stadt markierte zunächst sechs neue Ladezonen."
+              "sechs Ladezonen",
+              "weiterhin Wartezeiten",
+              "Spitze um Mittag"
             ],
             "answer": 1,
             "why": "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
             "evidence": "Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 5 ?",
+                "prompt": "Quel aspect est central dans la section 5 ?",
                 "options": [
-                  "La demande culminait entre onze et midi.",
-                  "Certains livreurs ont pourtant signalé des attentes plus longues.",
-                  "La ville a d’abord marqué six nouvelles aires."
+                  "six zones de livraison",
+                  "attente persistante",
+                  "pic à midi"
                 ],
                 "why": "Certains livreurs ont pourtant signalé des attentes plus longues."
               },
               "en": {
-                "prompt": "What does section 5 explain?",
+                "prompt": "Which aspect is central in section 5?",
                 "options": [
-                  "Demand peaked between eleven and noon.",
-                  "Some delivery firms still reported longer waits.",
-                  "The city first marked six new loading zones."
+                  "six loading bays",
+                  "remaining delays",
+                  "midday peak"
                 ],
                 "why": "Some delivery firms still reported longer waits."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 5؟",
+                "prompt": "ما الجانب الأساسي في القسم 5؟",
                 "options": [
-                  "بلغ الطلب ذروته بين الحادية عشرة والظهر.",
-                  "أبلغت بعض الشركات مع ذلك عن انتظار أطول.",
-                  "حددت المدينة أولا ست مناطق تحميل جديدة."
+                  "ست مناطق تحميل",
+                  "استمرار الانتظار",
+                  "ذروة الظهيرة"
                 ],
                 "why": "أبلغت بعض الشركات مع ذلك عن انتظار أطول."
               }
@@ -3132,40 +3130,40 @@
           },
           {
             "id": "goethe-b2-m08-58",
-            "prompt": "Was wird in Abschnitt 6 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 6 im Mittelpunkt?",
             "options": [
-              "Ab September gelten dort kürzere Buchungsfenster.",
-              "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
-              "Die Zonen waren morgens häufig von Privatwagen belegt."
+              "kürzere Buchungsfenster",
+              "Auslastung nach Uhrzeit",
+              "falsch parkende Autos"
             ],
             "answer": 1,
             "why": "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
             "evidence": "Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 6 ?",
+                "prompt": "Quel aspect est central dans la section 6 ?",
                 "options": [
-                  "Dès septembre les créneaux y seront plus courts.",
-                  "La ville a donc étudié l’occupation selon l’heure.",
-                  "Le matin elles étaient souvent occupées par des voitures privées."
+                  "créneaux réduits",
+                  "occupation selon l’heure",
+                  "stationnement illégal"
                 ],
                 "why": "La ville a donc étudié l’occupation selon l’heure."
               },
               "en": {
-                "prompt": "What does section 6 explain?",
+                "prompt": "Which aspect is central in section 6?",
                 "options": [
-                  "From September shorter booking slots apply there.",
-                  "The city therefore checked occupancy at different times.",
-                  "Private cars often occupied them in the morning."
+                  "shorter booking slots",
+                  "usage by time",
+                  "illegal parking"
                 ],
                 "why": "The city therefore checked occupancy at different times."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 6؟",
+                "prompt": "ما الجانب الأساسي في القسم 6؟",
                 "options": [
-                  "من سبتمبر تطبق فترات حجز أقصر هناك.",
-                  "لذلك درست المدينة الإشغال حسب الوقت.",
-                  "شغلتها سيارات خاصة كثيرا صباحا."
+                  "فترات حجز أقصر",
+                  "الاستخدام حسب الساعة",
+                  "وقوف مخالف"
                 ],
                 "why": "لذلك درست المدينة الإشغال حسب الوقت."
               }
@@ -3173,40 +3171,40 @@
           },
           {
             "id": "goethe-b2-m08-59",
-            "prompt": "Was wird in Abschnitt 7 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 7 im Mittelpunkt?",
             "options": [
-              "Zwischen elf und zwölf war die Nachfrage am höchsten.",
-              "Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.",
-              "Die Stadt markierte zunächst sechs neue Ladezonen."
+              "verstärkte Kontrolle",
+              "sechs Ladezonen",
+              "Spitze um Mittag"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Zwischen elf und zwölf war die Nachfrage am höchsten.",
             "evidence": "Zwischen elf und zwölf war die Nachfrage am höchsten.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 7 ?",
+                "prompt": "Quel aspect est central dans la section 7 ?",
                 "options": [
-                  "La demande culminait entre onze et midi.",
-                  "Le service a alors renforcé les contrôles pendant deux semaines.",
-                  "La ville a d’abord marqué six nouvelles aires."
+                  "contrôles renforcés",
+                  "six zones de livraison",
+                  "pic à midi"
                 ],
                 "why": "La demande culminait entre onze et midi."
               },
               "en": {
-                "prompt": "What does section 7 explain?",
+                "prompt": "Which aspect is central in section 7?",
                 "options": [
-                  "Demand peaked between eleven and noon.",
-                  "Enforcement increased for two weeks in response.",
-                  "The city first marked six new loading zones."
+                  "extra monitoring",
+                  "six loading bays",
+                  "midday peak"
                 ],
                 "why": "Demand peaked between eleven and noon."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 7؟",
+                "prompt": "ما الجانب الأساسي في القسم 7؟",
                 "options": [
-                  "بلغ الطلب ذروته بين الحادية عشرة والظهر.",
-                  "لذلك كثفت الرقابة أسبوعين.",
-                  "حددت المدينة أولا ست مناطق تحميل جديدة."
+                  "رقابة مكثفة",
+                  "ست مناطق تحميل",
+                  "ذروة الظهيرة"
                 ],
                 "why": "بلغ الطلب ذروته بين الحادية عشرة والظهر."
               }
@@ -3214,40 +3212,40 @@
           },
           {
             "id": "goethe-b2-m08-60",
-            "prompt": "Was wird in Abschnitt 8 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 8 im Mittelpunkt?",
             "options": [
-              "Die Zonen waren morgens häufig von Privatwagen belegt.",
-              "Die Zahl der Falschparker ging zurück.",
-              "Ab September gelten dort kürzere Buchungsfenster."
+              "weniger Falschparker",
+              "falsch parkende Autos",
+              "kürzere Buchungsfenster"
             ],
             "answer": 2,
             "why": "Ab September gelten dort kürzere Buchungsfenster.",
             "evidence": "Ab September gelten dort kürzere Buchungsfenster.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 8 ?",
+                "prompt": "Quel aspect est central dans la section 8 ?",
                 "options": [
-                  "Le matin elles étaient souvent occupées par des voitures privées.",
-                  "Le nombre de stationnements interdits a baissé.",
-                  "Dès septembre les créneaux y seront plus courts."
+                  "moins d’infractions",
+                  "stationnement illégal",
+                  "créneaux réduits"
                 ],
                 "why": "Dès septembre les créneaux y seront plus courts."
               },
               "en": {
-                "prompt": "What does section 8 explain?",
+                "prompt": "Which aspect is central in section 8?",
                 "options": [
-                  "Private cars often occupied them in the morning.",
-                  "Illegal parking fell.",
-                  "From September shorter booking slots apply there."
+                  "fewer violations",
+                  "illegal parking",
+                  "shorter booking slots"
                 ],
                 "why": "From September shorter booking slots apply there."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 8؟",
+                "prompt": "ما الجانب الأساسي في القسم 8؟",
                 "options": [
-                  "شغلتها سيارات خاصة كثيرا صباحا.",
-                  "انخفض الوقوف المخالف.",
-                  "من سبتمبر تطبق فترات حجز أقصر هناك."
+                  "مخالفات أقل",
+                  "وقوف مخالف",
+                  "فترات حجز أقصر"
                 ],
                 "why": "من سبتمبر تطبق فترات حجز أقصر هناك."
               }
@@ -3265,11 +3263,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Abschnitt 1: Die Stadt markierte zunächst sechs neue Ladezonen.\nAbschnitt 2: Die Zonen waren morgens häufig von Privatwagen belegt.\nAbschnitt 3: Daraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.\nAbschnitt 4: Die Zahl der Falschparker ging zurück.\nAbschnitt 5: Einige Lieferbetriebe meldeten dennoch längere Wartezeiten.\nAbschnitt 6: Die Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.\nAbschnitt 7: Zwischen elf und zwölf war die Nachfrage am höchsten.\nAbschnitt 8: Ab September gelten dort kürzere Buchungsfenster.",
+        "audio_transcript": "Die Stadt markierte zunächst sechs neue Ladezonen.\nDie Zonen waren morgens häufig von Privatwagen belegt.\nDaraufhin kontrollierte das Ordnungsamt zwei Wochen lang verstärkt.\nDie Zahl der Falschparker ging zurück.\nEinige Lieferbetriebe meldeten dennoch längere Wartezeiten.\nDie Stadt prüfte deshalb die Auslastung zu verschiedenen Tageszeiten.\nZwischen elf und zwölf war die Nachfrage am höchsten.\nAb September gelten dort kürzere Buchungsfenster.",
         "audio_translations": {
-          "fr": "Section 1: La ville a d’abord marqué six nouvelles aires.\nSection 2: Le matin elles étaient souvent occupées par des voitures privées.\nSection 3: Le service a alors renforcé les contrôles pendant deux semaines.\nSection 4: Le nombre de stationnements interdits a baissé.\nSection 5: Certains livreurs ont pourtant signalé des attentes plus longues.\nSection 6: La ville a donc étudié l’occupation selon l’heure.\nSection 7: La demande culminait entre onze et midi.\nSection 8: Dès septembre les créneaux y seront plus courts.",
-          "en": "Section 1: The city first marked six new loading zones.\nSection 2: Private cars often occupied them in the morning.\nSection 3: Enforcement increased for two weeks in response.\nSection 4: Illegal parking fell.\nSection 5: Some delivery firms still reported longer waits.\nSection 6: The city therefore checked occupancy at different times.\nSection 7: Demand peaked between eleven and noon.\nSection 8: From September shorter booking slots apply there.",
-          "ar": "القسم 1: حددت المدينة أولا ست مناطق تحميل جديدة.\nالقسم 2: شغلتها سيارات خاصة كثيرا صباحا.\nالقسم 3: لذلك كثفت الرقابة أسبوعين.\nالقسم 4: انخفض الوقوف المخالف.\nالقسم 5: أبلغت بعض الشركات مع ذلك عن انتظار أطول.\nالقسم 6: لذلك درست المدينة الإشغال حسب الوقت.\nالقسم 7: بلغ الطلب ذروته بين الحادية عشرة والظهر.\nالقسم 8: من سبتمبر تطبق فترات حجز أقصر هناك."
+          "fr": "La ville a d’abord marqué six nouvelles aires.\nLe matin elles étaient souvent occupées par des voitures privées.\nLe service a alors renforcé les contrôles pendant deux semaines.\nLe nombre de stationnements interdits a baissé.\nCertains livreurs ont pourtant signalé des attentes plus longues.\nLa ville a donc étudié l’occupation selon l’heure.\nLa demande culminait entre onze et midi.\nDès septembre les créneaux y seront plus courts.",
+          "en": "The city first marked six new loading zones.\nPrivate cars often occupied them in the morning.\nEnforcement increased for two weeks in response.\nIllegal parking fell.\nSome delivery firms still reported longer waits.\nThe city therefore checked occupancy at different times.\nDemand peaked between eleven and noon.\nFrom September shorter booking slots apply there.",
+          "ar": "حددت المدينة أولا ست مناطق تحميل جديدة.\nشغلتها سيارات خاصة كثيرا صباحا.\nلذلك كثفت الرقابة أسبوعين.\nانخفض الوقوف المخالف.\nأبلغت بعض الشركات مع ذلك عن انتظار أطول.\nلذلك درست المدينة الإشغال حسب الوقت.\nبلغ الطلب ذروته بين الحادية عشرة والظهر.\nمن سبتمبر تطبق فترات حجز أقصر هناك."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -3279,8 +3277,8 @@
     ]
   },
   "schreiben": {
-    "title": "Schreiben",
-    "skill": "Schreiben",
+    "title": "schreiben",
+    "skill": "schreiben",
     "minutes": 75,
     "parts": [
       {
@@ -3372,8 +3370,8 @@
     ]
   },
   "sprechen": {
-    "title": "Sprechen",
-    "skill": "Sprechen",
+    "title": "sprechen",
+    "skill": "sprechen",
     "minutes": 15,
     "parts": [
       {
@@ -3382,7 +3380,7 @@
         "questions": [
           {
             "id": "goethe-b2-m08-speak-0",
-            "prompt": "Wie lassen sich Lieferungen bündeln?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.",
+            "prompt": "Wie lassen sich Lieferungen bündeln?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.\n\nOder Thema B\nWählen Sie eines der beiden Themen für Ihre Präsentation.\nBraucht der Lieferverkehr strengere Regeln?\n• Äußern Sie Ihre Meinung.\n• Nennen Sie ein Problem.\n• Beschreiben Sie eine Maßnahme.\n• Bewerten Sie deren Folgen.",
             "options": [],
             "response_type": "audio",
             "rubric": [
@@ -3393,15 +3391,15 @@
             ],
             "translations": {
               "fr": {
-                "prompt": "Comment regrouper les livraisons ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.",
+                "prompt": "Comment regrouper les livraisons ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.\n\nOu sujet B\nChoisissez un des deux sujets.\nFaut-il renforcer les règles de livraison ?\n• Donnez votre avis.\n• Citez un problème.\n• Décrivez une mesure.\n• Évaluez ses effets.",
                 "options": []
               },
               "en": {
-                "prompt": "How can deliveries be combined?\nDescribe several options, explain advantages and disadvantages and evaluate them.",
+                "prompt": "How can deliveries be combined?\nDescribe several options, explain advantages and disadvantages and evaluate them.\n\nOr topic B\nChoose one of the two presentation topics.\nDoes delivery traffic need stricter rules?\n• State your opinion.\n• Name a problem.\n• Describe a measure.\n• Evaluate its effects.",
                 "options": []
               },
               "ar": {
-                "prompt": "كيف تجمع عمليات التوصيل؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.",
+                "prompt": "كيف تجمع عمليات التوصيل؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.\n\nأو الموضوع ب\nاختر أحد الموضوعين للعرض.\nهل يحتاج التوصيل قواعد أشد؟\n• أبد رأيك.\n• اذكر مشكلة.\n• صف إجراء.\n• قيّم آثاره.",
                 "options": []
               }
             }

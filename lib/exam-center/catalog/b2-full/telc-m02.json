@@ -1,0 +1,4105 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Globalverstehen",
+        "instruction": "Ordnen Sie jedem Text eine Überschrift zu.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-1",
+            "prompt": "Text 1",
+            "options": [
+              "Unterlagen können digital mitgenommen werden.",
+              "Vortragsdauer",
+              "Eintritt",
+              "Messeschluss",
+              "Betriebszahl",
+              "Schulklassen",
+              "Öffnungszeit",
+              "Beratung findet im Obergeschoss statt.",
+              "Ein Dolmetschdienst ist vor Ort.",
+              "Anmeldungen erfolgen bis Mittwoch."
+            ],
+            "answer": 6,
+            "why": "Beleg: Kostenloser Eintritt fördert die Teilnahme.",
+            "evidence": "Kostenloser Eintritt fördert die Teilnahme.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "Les documents sont disponibles en ligne.",
+                  "durée conférence",
+                  "entrée",
+                  "fin salon",
+                  "nombre entreprises",
+                  "classes",
+                  "heure ouverture",
+                  "Le conseil est à l’étage.",
+                  "Un service d’interprétation est présent.",
+                  "Inscription avant mercredi."
+                ],
+                "why": "Passage justificatif : La gratuité favorise la participation."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "Materials are available digitally.",
+                  "talk length",
+                  "admission",
+                  "closing time",
+                  "firm count",
+                  "school groups",
+                  "opening time",
+                  "Advice is upstairs.",
+                  "Interpreting is available.",
+                  "Registration closes Wednesday."
+                ],
+                "why": "Evidence: Free entry encourages attendance."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "تتاح الوثائق رقميا.",
+                  "مدة المحاضرة",
+                  "الدخول",
+                  "وقت الإغلاق",
+                  "عدد الشركات",
+                  "الصفوف",
+                  "وقت الفتح",
+                  "الاستشارة في الطابق العلوي.",
+                  "تتوفر الترجمة الشفوية.",
+                  "ينتهي التسجيل الأربعاء."
+                ],
+                "why": "الدليل: يشجع الدخول المجاني المشاركة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-2",
+            "prompt": "Text 2",
+            "options": [
+              "Eintritt",
+              "Anmeldungen erfolgen bis Mittwoch.",
+              "Beratung findet im Obergeschoss statt.",
+              "Schulklassen",
+              "Öffnungszeit",
+              "Unterlagen können digital mitgenommen werden.",
+              "Vortragsdauer",
+              "Betriebszahl",
+              "Messeschluss",
+              "Ein Dolmetschdienst ist vor Ort."
+            ],
+            "answer": 7,
+            "why": "Beleg: Dreißig Minuten reichen für einen Überblick.",
+            "evidence": "Dreißig Minuten reichen für einen Überblick.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "entrée",
+                  "Inscription avant mercredi.",
+                  "Le conseil est à l’étage.",
+                  "classes",
+                  "heure ouverture",
+                  "Les documents sont disponibles en ligne.",
+                  "durée conférence",
+                  "nombre entreprises",
+                  "fin salon",
+                  "Un service d’interprétation est présent."
+                ],
+                "why": "Passage justificatif : Trente minutes donnent un aperçu."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "admission",
+                  "Registration closes Wednesday.",
+                  "Advice is upstairs.",
+                  "school groups",
+                  "opening time",
+                  "Materials are available digitally.",
+                  "talk length",
+                  "firm count",
+                  "closing time",
+                  "Interpreting is available."
+                ],
+                "why": "Evidence: Thirty minutes give an overview."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "الدخول",
+                  "ينتهي التسجيل الأربعاء.",
+                  "الاستشارة في الطابق العلوي.",
+                  "الصفوف",
+                  "وقت الفتح",
+                  "تتاح الوثائق رقميا.",
+                  "مدة المحاضرة",
+                  "عدد الشركات",
+                  "وقت الإغلاق",
+                  "تتوفر الترجمة الشفوية."
+                ],
+                "why": "الدليل: ثلاثون دقيقة تكفي لنظرة عامة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-3",
+            "prompt": "Text 3",
+            "options": [
+              "Öffnungszeit",
+              "Eintritt",
+              "Anmeldungen erfolgen bis Mittwoch.",
+              "Beratung findet im Obergeschoss statt.",
+              "Betriebszahl",
+              "Vortragsdauer",
+              "Ein Dolmetschdienst ist vor Ort.",
+              "Unterlagen können digital mitgenommen werden.",
+              "Schulklassen",
+              "Messeschluss"
+            ],
+            "answer": 5,
+            "why": "Beleg: Klassen brauchen eine feste Zeit.",
+            "evidence": "Klassen brauchen eine feste Zeit.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "heure ouverture",
+                  "entrée",
+                  "Inscription avant mercredi.",
+                  "Le conseil est à l’étage.",
+                  "nombre entreprises",
+                  "durée conférence",
+                  "Un service d’interprétation est présent.",
+                  "Les documents sont disponibles en ligne.",
+                  "classes",
+                  "fin salon"
+                ],
+                "why": "Passage justificatif : Les classes ont besoin d’un créneau."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "opening time",
+                  "admission",
+                  "Registration closes Wednesday.",
+                  "Advice is upstairs.",
+                  "firm count",
+                  "talk length",
+                  "Interpreting is available.",
+                  "Materials are available digitally.",
+                  "school groups",
+                  "closing time"
+                ],
+                "why": "Evidence: Classes need a fixed slot."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "وقت الفتح",
+                  "الدخول",
+                  "ينتهي التسجيل الأربعاء.",
+                  "الاستشارة في الطابق العلوي.",
+                  "عدد الشركات",
+                  "مدة المحاضرة",
+                  "تتوفر الترجمة الشفوية.",
+                  "تتاح الوثائق رقميا.",
+                  "الصفوف",
+                  "وقت الإغلاق"
+                ],
+                "why": "الدليل: تحتاج الصفوف موعدا محددا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-4",
+            "prompt": "Text 4",
+            "options": [
+              "Betriebszahl",
+              "Anmeldungen erfolgen bis Mittwoch.",
+              "Unterlagen können digital mitgenommen werden.",
+              "Beratung findet im Obergeschoss statt.",
+              "Schulklassen",
+              "Eintritt",
+              "Öffnungszeit",
+              "Ein Dolmetschdienst ist vor Ort.",
+              "Vortragsdauer",
+              "Messeschluss"
+            ],
+            "answer": 4,
+            "why": "Beleg: Digitale Unterlagen sparen Papier.",
+            "evidence": "Digitale Unterlagen sparen Papier.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "nombre entreprises",
+                  "Inscription avant mercredi.",
+                  "Les documents sont disponibles en ligne.",
+                  "Le conseil est à l’étage.",
+                  "classes",
+                  "entrée",
+                  "heure ouverture",
+                  "Un service d’interprétation est présent.",
+                  "durée conférence",
+                  "fin salon"
+                ],
+                "why": "Passage justificatif : Les documents numériques économisent du papier."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "firm count",
+                  "Registration closes Wednesday.",
+                  "Materials are available digitally.",
+                  "Advice is upstairs.",
+                  "school groups",
+                  "admission",
+                  "opening time",
+                  "Interpreting is available.",
+                  "talk length",
+                  "closing time"
+                ],
+                "why": "Evidence: Digital materials save paper."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "عدد الشركات",
+                  "ينتهي التسجيل الأربعاء.",
+                  "تتاح الوثائق رقميا.",
+                  "الاستشارة في الطابق العلوي.",
+                  "الصفوف",
+                  "الدخول",
+                  "وقت الفتح",
+                  "تتوفر الترجمة الشفوية.",
+                  "مدة المحاضرة",
+                  "وقت الإغلاق"
+                ],
+                "why": "الدليل: توفر الوثائق الرقمية الورق."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-5",
+            "prompt": "Text 5",
+            "options": [
+              "Messeschluss",
+              "Öffnungszeit",
+              "Eintritt",
+              "Ein Dolmetschdienst ist vor Ort.",
+              "Schulklassen",
+              "Betriebszahl",
+              "Vortragsdauer",
+              "Beratung findet im Obergeschoss statt.",
+              "Unterlagen können digital mitgenommen werden.",
+              "Anmeldungen erfolgen bis Mittwoch."
+            ],
+            "answer": 2,
+            "why": "Beleg: Vier Sprachen wären hilfreicher als zwei.",
+            "evidence": "Vier Sprachen wären hilfreicher als zwei.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "fin salon",
+                  "heure ouverture",
+                  "entrée",
+                  "Un service d’interprétation est présent.",
+                  "classes",
+                  "nombre entreprises",
+                  "durée conférence",
+                  "Le conseil est à l’étage.",
+                  "Les documents sont disponibles en ligne.",
+                  "Inscription avant mercredi."
+                ],
+                "why": "Passage justificatif : Quatre langues seraient mieux que deux."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "closing time",
+                  "opening time",
+                  "admission",
+                  "Interpreting is available.",
+                  "school groups",
+                  "firm count",
+                  "talk length",
+                  "Advice is upstairs.",
+                  "Materials are available digitally.",
+                  "Registration closes Wednesday."
+                ],
+                "why": "Evidence: Four languages would help more than two."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "وقت الإغلاق",
+                  "وقت الفتح",
+                  "الدخول",
+                  "تتوفر الترجمة الشفوية.",
+                  "الصفوف",
+                  "عدد الشركات",
+                  "مدة المحاضرة",
+                  "الاستشارة في الطابق العلوي.",
+                  "تتاح الوثائق رقميا.",
+                  "ينتهي التسجيل الأربعاء."
+                ],
+                "why": "الدليل: أربع لغات أنفع من اثنتين."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez un titre à chaque texte.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "heure ouverture",
+              "nombre entreprises",
+              "durée conférence",
+              "classes",
+              "entrée",
+              "fin salon",
+              "Inscription avant mercredi.",
+              "Le conseil est à l’étage.",
+              "Les documents sont disponibles en ligne.",
+              "Un service d’interprétation est présent.",
+              "La gratuité favorise la participation.\nTrente minutes donnent un aperçu.\nLes classes ont besoin d’un créneau.\nLes documents numériques économisent du papier.\nQuatre langues seraient mieux que deux."
+            ]
+          },
+          "en": {
+            "instruction": "Match each text to a heading.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "opening time",
+              "firm count",
+              "talk length",
+              "school groups",
+              "admission",
+              "closing time",
+              "Registration closes Wednesday.",
+              "Advice is upstairs.",
+              "Materials are available digitally.",
+              "Interpreting is available.",
+              "Free entry encourages attendance.\nThirty minutes give an overview.\nClasses need a fixed slot.\nDigital materials save paper.\nFour languages would help more than two."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق كل نص بعنوان.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "وقت الفتح",
+              "عدد الشركات",
+              "مدة المحاضرة",
+              "الصفوف",
+              "الدخول",
+              "وقت الإغلاق",
+              "ينتهي التسجيل الأربعاء.",
+              "الاستشارة في الطابق العلوي.",
+              "تتاح الوثائق رقميا.",
+              "تتوفر الترجمة الشفوية.",
+              "يشجع الدخول المجاني المشاركة.\nثلاثون دقيقة تكفي لنظرة عامة.\nتحتاج الصفوف موعدا محددا.\nتوفر الوثائق الرقمية الورق.\nأربع لغات أنفع من اثنتين."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Öffnungszeit"
+          },
+          {
+            "title": "B",
+            "body": "Betriebszahl"
+          },
+          {
+            "title": "C",
+            "body": "Vortragsdauer"
+          },
+          {
+            "title": "D",
+            "body": "Schulklassen"
+          },
+          {
+            "title": "E",
+            "body": "Eintritt"
+          },
+          {
+            "title": "F",
+            "body": "Messeschluss"
+          },
+          {
+            "title": "G",
+            "body": "Anmeldungen erfolgen bis Mittwoch."
+          },
+          {
+            "title": "H",
+            "body": "Beratung findet im Obergeschoss statt."
+          },
+          {
+            "title": "I",
+            "body": "Unterlagen können digital mitgenommen werden."
+          },
+          {
+            "title": "J",
+            "body": "Ein Dolmetschdienst ist vor Ort."
+          },
+          {
+            "title": "Texte 1–5",
+            "body": "Kostenloser Eintritt fördert die Teilnahme.\nDreißig Minuten reichen für einen Überblick.\nKlassen brauchen eine feste Zeit.\nDigitale Unterlagen sparen Papier.\nVier Sprachen wären hilfreicher als zwei."
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Detailverstehen",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-6",
+            "prompt": "Öffnungszeit",
+            "options": [
+              "Vorträge dauern jeweils dreißig Minuten.",
+              "Der Eintritt ist kostenlos.",
+              "Die Messe öffnet am Freitag um zehn Uhr."
+            ],
+            "answer": 2,
+            "why": "Beleg: Die Messe öffnet am Freitag um zehn Uhr.",
+            "evidence": "Die Messe öffnet am Freitag um zehn Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "heure ouverture",
+                "options": [
+                  "Chaque conférence dure trente minutes.",
+                  "L’entrée est gratuite.",
+                  "Le salon ouvre vendredi à dix heures."
+                ],
+                "why": "Passage justificatif : Le salon ouvre vendredi à dix heures."
+              },
+              "en": {
+                "prompt": "opening time",
+                "options": [
+                  "Talks last thirty minutes.",
+                  "Admission is free.",
+                  "The fair opens Friday at ten."
+                ],
+                "why": "Evidence: The fair opens Friday at ten."
+              },
+              "ar": {
+                "prompt": "وقت الفتح",
+                "options": [
+                  "تدوم المحاضرة ثلاثين دقيقة.",
+                  "الدخول مجاني.",
+                  "يفتح المعرض الجمعة العاشرة."
+                ],
+                "why": "الدليل: يفتح المعرض الجمعة العاشرة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-7",
+            "prompt": "Betriebszahl",
+            "options": [
+              "Zwanzig Betriebe nehmen teil.",
+              "Die Messe endet um sechzehn Uhr.",
+              "Schulklassen müssen sich anmelden."
+            ],
+            "answer": 0,
+            "why": "Beleg: Zwanzig Betriebe nehmen teil.",
+            "evidence": "Zwanzig Betriebe nehmen teil.",
+            "translations": {
+              "fr": {
+                "prompt": "nombre entreprises",
+                "options": [
+                  "Vingt entreprises participent.",
+                  "Le salon finit à seize heures.",
+                  "Les classes doivent s’inscrire."
+                ],
+                "why": "Passage justificatif : Vingt entreprises participent."
+              },
+              "en": {
+                "prompt": "firm count",
+                "options": [
+                  "Twenty firms participate.",
+                  "The fair ends at four.",
+                  "School classes must register."
+                ],
+                "why": "Evidence: Twenty firms participate."
+              },
+              "ar": {
+                "prompt": "عدد الشركات",
+                "options": [
+                  "تشارك عشرون شركة.",
+                  "ينتهي المعرض الرابعة.",
+                  "يجب تسجيل الصفوف."
+                ],
+                "why": "الدليل: تشارك عشرون شركة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-8",
+            "prompt": "Vortragsdauer",
+            "options": [
+              "Die Messe öffnet am Freitag um zehn Uhr.",
+              "Vorträge dauern jeweils dreißig Minuten.",
+              "Der Eintritt ist kostenlos."
+            ],
+            "answer": 1,
+            "why": "Beleg: Vorträge dauern jeweils dreißig Minuten.",
+            "evidence": "Vorträge dauern jeweils dreißig Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "durée conférence",
+                "options": [
+                  "Le salon ouvre vendredi à dix heures.",
+                  "Chaque conférence dure trente minutes.",
+                  "L’entrée est gratuite."
+                ],
+                "why": "Passage justificatif : Chaque conférence dure trente minutes."
+              },
+              "en": {
+                "prompt": "talk length",
+                "options": [
+                  "The fair opens Friday at ten.",
+                  "Talks last thirty minutes.",
+                  "Admission is free."
+                ],
+                "why": "Evidence: Talks last thirty minutes."
+              },
+              "ar": {
+                "prompt": "مدة المحاضرة",
+                "options": [
+                  "يفتح المعرض الجمعة العاشرة.",
+                  "تدوم المحاضرة ثلاثين دقيقة.",
+                  "الدخول مجاني."
+                ],
+                "why": "الدليل: تدوم المحاضرة ثلاثين دقيقة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-9",
+            "prompt": "Schulklassen",
+            "options": [
+              "Die Messe endet um sechzehn Uhr.",
+              "Zwanzig Betriebe nehmen teil.",
+              "Schulklassen müssen sich anmelden."
+            ],
+            "answer": 2,
+            "why": "Beleg: Schulklassen müssen sich anmelden.",
+            "evidence": "Schulklassen müssen sich anmelden.",
+            "translations": {
+              "fr": {
+                "prompt": "classes",
+                "options": [
+                  "Le salon finit à seize heures.",
+                  "Vingt entreprises participent.",
+                  "Les classes doivent s’inscrire."
+                ],
+                "why": "Passage justificatif : Les classes doivent s’inscrire."
+              },
+              "en": {
+                "prompt": "school groups",
+                "options": [
+                  "The fair ends at four.",
+                  "Twenty firms participate.",
+                  "School classes must register."
+                ],
+                "why": "Evidence: School classes must register."
+              },
+              "ar": {
+                "prompt": "الصفوف",
+                "options": [
+                  "ينتهي المعرض الرابعة.",
+                  "تشارك عشرون شركة.",
+                  "يجب تسجيل الصفوف."
+                ],
+                "why": "الدليل: يجب تسجيل الصفوف."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-10",
+            "prompt": "Eintritt",
+            "options": [
+              "Die Messe öffnet am Freitag um zehn Uhr.",
+              "Vorträge dauern jeweils dreißig Minuten.",
+              "Der Eintritt ist kostenlos."
+            ],
+            "answer": 2,
+            "why": "Beleg: Der Eintritt ist kostenlos.",
+            "evidence": "Der Eintritt ist kostenlos.",
+            "translations": {
+              "fr": {
+                "prompt": "entrée",
+                "options": [
+                  "Le salon ouvre vendredi à dix heures.",
+                  "Chaque conférence dure trente minutes.",
+                  "L’entrée est gratuite."
+                ],
+                "why": "Passage justificatif : L’entrée est gratuite."
+              },
+              "en": {
+                "prompt": "admission",
+                "options": [
+                  "The fair opens Friday at ten.",
+                  "Talks last thirty minutes.",
+                  "Admission is free."
+                ],
+                "why": "Evidence: Admission is free."
+              },
+              "ar": {
+                "prompt": "الدخول",
+                "options": [
+                  "يفتح المعرض الجمعة العاشرة.",
+                  "تدوم المحاضرة ثلاثين دقيقة.",
+                  "الدخول مجاني."
+                ],
+                "why": "الدليل: الدخول مجاني."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le rapport et choisissez A, B ou C.",
+            "titles": [
+              "Salon des formations"
+            ],
+            "texts": [
+              "La maison culturelle organise un salon des métiers. Les écoles doivent accéder aux conseils sans foule à l’entrée. Le salon ouvre vendredi à dix heures. Vingt entreprises participent. Chaque conférence dure trente minutes. Les classes doivent s’inscrire. L’entrée est gratuite. Le salon finit à seize heures."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Training fair"
+            ],
+            "texts": [
+              "The cultural centre hosts a careers fair. Schools should access advice without crowding the entrance. The fair opens Friday at ten. Twenty firms participate. Talks last thirty minutes. School classes must register. Admission is free. The fair ends at four."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "معرض التدريب"
+            ],
+            "texts": [
+              "ينظم المركز معرضا مهنيا. ينبغي وصول المدارس للاستشارة دون ازدحام عند المدخل. يفتح المعرض الجمعة العاشرة. تشارك عشرون شركة. تدوم المحاضرة ثلاثين دقيقة. يجب تسجيل الصفوف. الدخول مجاني. ينتهي المعرض الرابعة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Ausbildungsmesse im Kulturhaus",
+            "body": "Das Kulturhaus organisiert eine Messe zur Berufswahl. Schulen sollen die Beratung nutzen können, ohne dass sich die Gruppen am Eingang drängen. Die Messe öffnet am Freitag um zehn Uhr. Zwanzig Betriebe nehmen teil. Vorträge dauern jeweils dreißig Minuten. Schulklassen müssen sich anmelden. Der Eintritt ist kostenlos. Die Messe endet um sechzehn Uhr."
+          }
+        ]
+      },
+      {
+        "title": "Teil 3 · Selektives Verstehen",
+        "instruction": "Ordnen Sie die Situationen den Anzeigen A–L zu. Wenn keine passt, wählen Sie X.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-11",
+            "prompt": "Betriebszahl",
+            "options": [
+              "B",
+              "D",
+              "I",
+              "K",
+              "X",
+              "L",
+              "A",
+              "H",
+              "J",
+              "G",
+              "C",
+              "F",
+              "E"
+            ],
+            "answer": 9,
+            "why": "Beleg: Zwanzig Betriebe nehmen teil.",
+            "evidence": "Zwanzig Betriebe nehmen teil.",
+            "translations": {
+              "fr": {
+                "prompt": "nombre entreprises",
+                "options": [
+                  "B",
+                  "D",
+                  "I",
+                  "K",
+                  "X",
+                  "L",
+                  "A",
+                  "H",
+                  "J",
+                  "G",
+                  "C",
+                  "F",
+                  "E"
+                ],
+                "why": "Passage justificatif : Vingt entreprises participent."
+              },
+              "en": {
+                "prompt": "firm count",
+                "options": [
+                  "B",
+                  "D",
+                  "I",
+                  "K",
+                  "X",
+                  "L",
+                  "A",
+                  "H",
+                  "J",
+                  "G",
+                  "C",
+                  "F",
+                  "E"
+                ],
+                "why": "Evidence: Twenty firms participate."
+              },
+              "ar": {
+                "prompt": "عدد الشركات",
+                "options": [
+                  "B",
+                  "D",
+                  "I",
+                  "K",
+                  "X",
+                  "L",
+                  "A",
+                  "H",
+                  "J",
+                  "G",
+                  "C",
+                  "F",
+                  "E"
+                ],
+                "why": "الدليل: تشارك عشرون شركة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-12",
+            "prompt": "Ich möchte einen Stand für Lebensmittel mieten.",
+            "options": [
+              "L",
+              "C",
+              "G",
+              "I",
+              "A",
+              "J",
+              "B",
+              "F",
+              "E",
+              "K",
+              "D",
+              "H",
+              "X"
+            ],
+            "answer": 12,
+            "why": "Beleg: Anmeldungen erfolgen bis Mittwoch. Beratung findet im Obergeschoss statt. Unterlagen können digital mitgenommen werden. Ein Dolmetschdienst ist vor Ort. Die Messe öffnet am Freitag um zehn Uhr. Zwanzig Betriebe nehmen teil. Vorträge dauern jeweils dreißig Minuten. Schulklassen müssen sich anmelden. Der Eintritt ist kostenlos. Die Messe endet um sechzehn Uhr. Die Anreise für Schulklassen wird separat organisiert. Ein Aussteller bietet kostenlose Bewerbungsfotos an.",
+            "evidence": "Anmeldungen erfolgen bis Mittwoch. Beratung findet im Obergeschoss statt. Unterlagen können digital mitgenommen werden. Ein Dolmetschdienst ist vor Ort. Die Messe öffnet am Freitag um zehn Uhr. Zwanzig Betriebe nehmen teil. Vorträge dauern jeweils dreißig Minuten. Schulklassen müssen sich anmelden. Der Eintritt ist kostenlos. Die Messe endet um sechzehn Uhr. Die Anreise für Schulklassen wird separat organisiert. Ein Aussteller bietet kostenlose Bewerbungsfotos an.",
+            "translations": {
+              "fr": {
+                "prompt": "Je veux louer un stand alimentaire.",
+                "options": [
+                  "L",
+                  "C",
+                  "G",
+                  "I",
+                  "A",
+                  "J",
+                  "B",
+                  "F",
+                  "E",
+                  "K",
+                  "D",
+                  "H",
+                  "X"
+                ],
+                "why": "Passage justificatif : Inscription avant mercredi. Le conseil est à l’étage. Les documents sont disponibles en ligne. Un service d’interprétation est présent. Le salon ouvre vendredi à dix heures. Vingt entreprises participent. Chaque conférence dure trente minutes. Les classes doivent s’inscrire. L’entrée est gratuite. Le salon finit à seize heures. Le trajet des classes est organisé séparément. Un exposant propose des photos gratuites."
+              },
+              "en": {
+                "prompt": "I want to rent a food stall.",
+                "options": [
+                  "L",
+                  "C",
+                  "G",
+                  "I",
+                  "A",
+                  "J",
+                  "B",
+                  "F",
+                  "E",
+                  "K",
+                  "D",
+                  "H",
+                  "X"
+                ],
+                "why": "Evidence: Registration closes Wednesday. Advice is upstairs. Materials are available digitally. Interpreting is available. The fair opens Friday at ten. Twenty firms participate. Talks last thirty minutes. School classes must register. Admission is free. The fair ends at four. School transport is arranged separately. An exhibitor offers free application photos."
+              },
+              "ar": {
+                "prompt": "أريد استئجار جناح للأغذية.",
+                "options": [
+                  "L",
+                  "C",
+                  "G",
+                  "I",
+                  "A",
+                  "J",
+                  "B",
+                  "F",
+                  "E",
+                  "K",
+                  "D",
+                  "H",
+                  "X"
+                ],
+                "why": "الدليل: ينتهي التسجيل الأربعاء. الاستشارة في الطابق العلوي. تتاح الوثائق رقميا. تتوفر الترجمة الشفوية. يفتح المعرض الجمعة العاشرة. تشارك عشرون شركة. تدوم المحاضرة ثلاثين دقيقة. يجب تسجيل الصفوف. الدخول مجاني. ينتهي المعرض الرابعة. ينظم نقل الصفوف بشكل منفصل. يقدم عارض صور طلبات مجانية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-13",
+            "prompt": "Vortragsdauer",
+            "options": [
+              "K",
+              "B",
+              "I",
+              "F",
+              "H",
+              "D",
+              "G",
+              "E",
+              "A",
+              "J",
+              "L",
+              "C",
+              "X"
+            ],
+            "answer": 0,
+            "why": "Beleg: Vorträge dauern jeweils dreißig Minuten.",
+            "evidence": "Vorträge dauern jeweils dreißig Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "durée conférence",
+                "options": [
+                  "K",
+                  "B",
+                  "I",
+                  "F",
+                  "H",
+                  "D",
+                  "G",
+                  "E",
+                  "A",
+                  "J",
+                  "L",
+                  "C",
+                  "X"
+                ],
+                "why": "Passage justificatif : Chaque conférence dure trente minutes."
+              },
+              "en": {
+                "prompt": "talk length",
+                "options": [
+                  "K",
+                  "B",
+                  "I",
+                  "F",
+                  "H",
+                  "D",
+                  "G",
+                  "E",
+                  "A",
+                  "J",
+                  "L",
+                  "C",
+                  "X"
+                ],
+                "why": "Evidence: Talks last thirty minutes."
+              },
+              "ar": {
+                "prompt": "مدة المحاضرة",
+                "options": [
+                  "K",
+                  "B",
+                  "I",
+                  "F",
+                  "H",
+                  "D",
+                  "G",
+                  "E",
+                  "A",
+                  "J",
+                  "L",
+                  "C",
+                  "X"
+                ],
+                "why": "الدليل: تدوم المحاضرة ثلاثين دقيقة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-14",
+            "prompt": "Eintritt",
+            "options": [
+              "D",
+              "E",
+              "A",
+              "G",
+              "L",
+              "K",
+              "B",
+              "F",
+              "H",
+              "X",
+              "C",
+              "J",
+              "I"
+            ],
+            "answer": 4,
+            "why": "Beleg: Der Eintritt ist kostenlos.",
+            "evidence": "Der Eintritt ist kostenlos.",
+            "translations": {
+              "fr": {
+                "prompt": "entrée",
+                "options": [
+                  "D",
+                  "E",
+                  "A",
+                  "G",
+                  "L",
+                  "K",
+                  "B",
+                  "F",
+                  "H",
+                  "X",
+                  "C",
+                  "J",
+                  "I"
+                ],
+                "why": "Passage justificatif : L’entrée est gratuite."
+              },
+              "en": {
+                "prompt": "admission",
+                "options": [
+                  "D",
+                  "E",
+                  "A",
+                  "G",
+                  "L",
+                  "K",
+                  "B",
+                  "F",
+                  "H",
+                  "X",
+                  "C",
+                  "J",
+                  "I"
+                ],
+                "why": "Evidence: Admission is free."
+              },
+              "ar": {
+                "prompt": "الدخول",
+                "options": [
+                  "D",
+                  "E",
+                  "A",
+                  "G",
+                  "L",
+                  "K",
+                  "B",
+                  "F",
+                  "H",
+                  "X",
+                  "C",
+                  "J",
+                  "I"
+                ],
+                "why": "الدليل: الدخول مجاني."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-15",
+            "prompt": "Unterlagen können digital mitgenommen werden.",
+            "options": [
+              "E",
+              "K",
+              "I",
+              "L",
+              "G",
+              "F",
+              "C",
+              "H",
+              "B",
+              "X",
+              "D",
+              "J",
+              "A"
+            ],
+            "answer": 6,
+            "why": "Beleg: Unterlagen können digital mitgenommen werden.",
+            "evidence": "Unterlagen können digital mitgenommen werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les documents sont disponibles en ligne.",
+                "options": [
+                  "E",
+                  "K",
+                  "I",
+                  "L",
+                  "G",
+                  "F",
+                  "C",
+                  "H",
+                  "B",
+                  "X",
+                  "D",
+                  "J",
+                  "A"
+                ],
+                "why": "Passage justificatif : Les documents sont disponibles en ligne."
+              },
+              "en": {
+                "prompt": "Materials are available digitally.",
+                "options": [
+                  "E",
+                  "K",
+                  "I",
+                  "L",
+                  "G",
+                  "F",
+                  "C",
+                  "H",
+                  "B",
+                  "X",
+                  "D",
+                  "J",
+                  "A"
+                ],
+                "why": "Evidence: Materials are available digitally."
+              },
+              "ar": {
+                "prompt": "تتاح الوثائق رقميا.",
+                "options": [
+                  "E",
+                  "K",
+                  "I",
+                  "L",
+                  "G",
+                  "F",
+                  "C",
+                  "H",
+                  "B",
+                  "X",
+                  "D",
+                  "J",
+                  "A"
+                ],
+                "why": "الدليل: تتاح الوثائق رقميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-16",
+            "prompt": "Ich suche einen Ausbildungsplatz im Ausland.",
+            "options": [
+              "G",
+              "K",
+              "C",
+              "X",
+              "J",
+              "B",
+              "D",
+              "F",
+              "H",
+              "L",
+              "A",
+              "I",
+              "E"
+            ],
+            "answer": 3,
+            "why": "Beleg: Anmeldungen erfolgen bis Mittwoch. Beratung findet im Obergeschoss statt. Unterlagen können digital mitgenommen werden. Ein Dolmetschdienst ist vor Ort. Die Messe öffnet am Freitag um zehn Uhr. Zwanzig Betriebe nehmen teil. Vorträge dauern jeweils dreißig Minuten. Schulklassen müssen sich anmelden. Der Eintritt ist kostenlos. Die Messe endet um sechzehn Uhr. Die Anreise für Schulklassen wird separat organisiert. Ein Aussteller bietet kostenlose Bewerbungsfotos an.",
+            "evidence": "Anmeldungen erfolgen bis Mittwoch. Beratung findet im Obergeschoss statt. Unterlagen können digital mitgenommen werden. Ein Dolmetschdienst ist vor Ort. Die Messe öffnet am Freitag um zehn Uhr. Zwanzig Betriebe nehmen teil. Vorträge dauern jeweils dreißig Minuten. Schulklassen müssen sich anmelden. Der Eintritt ist kostenlos. Die Messe endet um sechzehn Uhr. Die Anreise für Schulklassen wird separat organisiert. Ein Aussteller bietet kostenlose Bewerbungsfotos an.",
+            "translations": {
+              "fr": {
+                "prompt": "Je cherche un apprentissage à l’étranger.",
+                "options": [
+                  "G",
+                  "K",
+                  "C",
+                  "X",
+                  "J",
+                  "B",
+                  "D",
+                  "F",
+                  "H",
+                  "L",
+                  "A",
+                  "I",
+                  "E"
+                ],
+                "why": "Passage justificatif : Inscription avant mercredi. Le conseil est à l’étage. Les documents sont disponibles en ligne. Un service d’interprétation est présent. Le salon ouvre vendredi à dix heures. Vingt entreprises participent. Chaque conférence dure trente minutes. Les classes doivent s’inscrire. L’entrée est gratuite. Le salon finit à seize heures. Le trajet des classes est organisé séparément. Un exposant propose des photos gratuites."
+              },
+              "en": {
+                "prompt": "I seek an apprenticeship abroad.",
+                "options": [
+                  "G",
+                  "K",
+                  "C",
+                  "X",
+                  "J",
+                  "B",
+                  "D",
+                  "F",
+                  "H",
+                  "L",
+                  "A",
+                  "I",
+                  "E"
+                ],
+                "why": "Evidence: Registration closes Wednesday. Advice is upstairs. Materials are available digitally. Interpreting is available. The fair opens Friday at ten. Twenty firms participate. Talks last thirty minutes. School classes must register. Admission is free. The fair ends at four. School transport is arranged separately. An exhibitor offers free application photos."
+              },
+              "ar": {
+                "prompt": "أبحث عن تدريب مهني بالخارج.",
+                "options": [
+                  "G",
+                  "K",
+                  "C",
+                  "X",
+                  "J",
+                  "B",
+                  "D",
+                  "F",
+                  "H",
+                  "L",
+                  "A",
+                  "I",
+                  "E"
+                ],
+                "why": "الدليل: ينتهي التسجيل الأربعاء. الاستشارة في الطابق العلوي. تتاح الوثائق رقميا. تتوفر الترجمة الشفوية. يفتح المعرض الجمعة العاشرة. تشارك عشرون شركة. تدوم المحاضرة ثلاثين دقيقة. يجب تسجيل الصفوف. الدخول مجاني. ينتهي المعرض الرابعة. ينظم نقل الصفوف بشكل منفصل. يقدم عارض صور طلبات مجانية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-17",
+            "prompt": "Öffnungszeit",
+            "options": [
+              "G",
+              "F",
+              "E",
+              "L",
+              "H",
+              "I",
+              "J",
+              "X",
+              "B",
+              "A",
+              "C",
+              "K",
+              "D"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Messe öffnet am Freitag um zehn Uhr.",
+            "evidence": "Die Messe öffnet am Freitag um zehn Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "heure ouverture",
+                "options": [
+                  "G",
+                  "F",
+                  "E",
+                  "L",
+                  "H",
+                  "I",
+                  "J",
+                  "X",
+                  "B",
+                  "A",
+                  "C",
+                  "K",
+                  "D"
+                ],
+                "why": "Passage justificatif : Le salon ouvre vendredi à dix heures."
+              },
+              "en": {
+                "prompt": "opening time",
+                "options": [
+                  "G",
+                  "F",
+                  "E",
+                  "L",
+                  "H",
+                  "I",
+                  "J",
+                  "X",
+                  "B",
+                  "A",
+                  "C",
+                  "K",
+                  "D"
+                ],
+                "why": "Evidence: The fair opens Friday at ten."
+              },
+              "ar": {
+                "prompt": "وقت الفتح",
+                "options": [
+                  "G",
+                  "F",
+                  "E",
+                  "L",
+                  "H",
+                  "I",
+                  "J",
+                  "X",
+                  "B",
+                  "A",
+                  "C",
+                  "K",
+                  "D"
+                ],
+                "why": "الدليل: يفتح المعرض الجمعة العاشرة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-18",
+            "prompt": "Beratung findet im Obergeschoss statt.",
+            "options": [
+              "X",
+              "H",
+              "B",
+              "E",
+              "I",
+              "L",
+              "G",
+              "D",
+              "K",
+              "A",
+              "C",
+              "J",
+              "F"
+            ],
+            "answer": 3,
+            "why": "Beleg: Beratung findet im Obergeschoss statt.",
+            "evidence": "Beratung findet im Obergeschoss statt.",
+            "translations": {
+              "fr": {
+                "prompt": "Le conseil est à l’étage.",
+                "options": [
+                  "X",
+                  "H",
+                  "B",
+                  "E",
+                  "I",
+                  "L",
+                  "G",
+                  "D",
+                  "K",
+                  "A",
+                  "C",
+                  "J",
+                  "F"
+                ],
+                "why": "Passage justificatif : Le conseil est à l’étage."
+              },
+              "en": {
+                "prompt": "Advice is upstairs.",
+                "options": [
+                  "X",
+                  "H",
+                  "B",
+                  "E",
+                  "I",
+                  "L",
+                  "G",
+                  "D",
+                  "K",
+                  "A",
+                  "C",
+                  "J",
+                  "F"
+                ],
+                "why": "Evidence: Advice is upstairs."
+              },
+              "ar": {
+                "prompt": "الاستشارة في الطابق العلوي.",
+                "options": [
+                  "X",
+                  "H",
+                  "B",
+                  "E",
+                  "I",
+                  "L",
+                  "G",
+                  "D",
+                  "K",
+                  "A",
+                  "C",
+                  "J",
+                  "F"
+                ],
+                "why": "الدليل: الاستشارة في الطابق العلوي."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-19",
+            "prompt": "Schulklassen",
+            "options": [
+              "C",
+              "G",
+              "A",
+              "L",
+              "B",
+              "F",
+              "D",
+              "E",
+              "X",
+              "H",
+              "K",
+              "I",
+              "J"
+            ],
+            "answer": 12,
+            "why": "Beleg: Schulklassen müssen sich anmelden.",
+            "evidence": "Schulklassen müssen sich anmelden.",
+            "translations": {
+              "fr": {
+                "prompt": "classes",
+                "options": [
+                  "C",
+                  "G",
+                  "A",
+                  "L",
+                  "B",
+                  "F",
+                  "D",
+                  "E",
+                  "X",
+                  "H",
+                  "K",
+                  "I",
+                  "J"
+                ],
+                "why": "Passage justificatif : Les classes doivent s’inscrire."
+              },
+              "en": {
+                "prompt": "school groups",
+                "options": [
+                  "C",
+                  "G",
+                  "A",
+                  "L",
+                  "B",
+                  "F",
+                  "D",
+                  "E",
+                  "X",
+                  "H",
+                  "K",
+                  "I",
+                  "J"
+                ],
+                "why": "Evidence: School classes must register."
+              },
+              "ar": {
+                "prompt": "الصفوف",
+                "options": [
+                  "C",
+                  "G",
+                  "A",
+                  "L",
+                  "B",
+                  "F",
+                  "D",
+                  "E",
+                  "X",
+                  "H",
+                  "K",
+                  "I",
+                  "J"
+                ],
+                "why": "الدليل: يجب تسجيل الصفوف."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-20",
+            "prompt": "Anmeldungen erfolgen bis Mittwoch.",
+            "options": [
+              "C",
+              "J",
+              "H",
+              "K",
+              "D",
+              "I",
+              "A",
+              "B",
+              "G",
+              "F",
+              "E",
+              "X",
+              "L"
+            ],
+            "answer": 5,
+            "why": "Beleg: Anmeldungen erfolgen bis Mittwoch.",
+            "evidence": "Anmeldungen erfolgen bis Mittwoch.",
+            "translations": {
+              "fr": {
+                "prompt": "Inscription avant mercredi.",
+                "options": [
+                  "C",
+                  "J",
+                  "H",
+                  "K",
+                  "D",
+                  "I",
+                  "A",
+                  "B",
+                  "G",
+                  "F",
+                  "E",
+                  "X",
+                  "L"
+                ],
+                "why": "Passage justificatif : Inscription avant mercredi."
+              },
+              "en": {
+                "prompt": "Registration closes Wednesday.",
+                "options": [
+                  "C",
+                  "J",
+                  "H",
+                  "K",
+                  "D",
+                  "I",
+                  "A",
+                  "B",
+                  "G",
+                  "F",
+                  "E",
+                  "X",
+                  "L"
+                ],
+                "why": "Evidence: Registration closes Wednesday."
+              },
+              "ar": {
+                "prompt": "ينتهي التسجيل الأربعاء.",
+                "options": [
+                  "C",
+                  "J",
+                  "H",
+                  "K",
+                  "D",
+                  "I",
+                  "A",
+                  "B",
+                  "G",
+                  "F",
+                  "E",
+                  "X",
+                  "L"
+                ],
+                "why": "الدليل: ينتهي التسجيل الأربعاء."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les situations aux annonces A–L ou choisissez X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "Un service d’interprétation est présent.",
+              "Le trajet des classes est organisé séparément.",
+              "Les documents sont disponibles en ligne.",
+              "Un exposant propose des photos gratuites.",
+              "Le conseil est à l’étage.",
+              "Le salon ouvre vendredi à dix heures.",
+              "Vingt entreprises participent.",
+              "Le salon finit à seize heures.",
+              "Inscription avant mercredi.",
+              "Les classes doivent s’inscrire.",
+              "Chaque conférence dure trente minutes.",
+              "L’entrée est gratuite."
+            ]
+          },
+          "en": {
+            "instruction": "Match situations to notices A–L or choose X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "Interpreting is available.",
+              "School transport is arranged separately.",
+              "Materials are available digitally.",
+              "An exhibitor offers free application photos.",
+              "Advice is upstairs.",
+              "The fair opens Friday at ten.",
+              "Twenty firms participate.",
+              "The fair ends at four.",
+              "Registration closes Wednesday.",
+              "School classes must register.",
+              "Talks last thirty minutes.",
+              "Admission is free."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق المواقف مع الإعلانات A–L أو اختر X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "تتوفر الترجمة الشفوية.",
+              "ينظم نقل الصفوف بشكل منفصل.",
+              "تتاح الوثائق رقميا.",
+              "يقدم عارض صور طلبات مجانية.",
+              "الاستشارة في الطابق العلوي.",
+              "يفتح المعرض الجمعة العاشرة.",
+              "تشارك عشرون شركة.",
+              "ينتهي المعرض الرابعة.",
+              "ينتهي التسجيل الأربعاء.",
+              "يجب تسجيل الصفوف.",
+              "تدوم المحاضرة ثلاثين دقيقة.",
+              "الدخول مجاني."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Ein Dolmetschdienst ist vor Ort."
+          },
+          {
+            "title": "B",
+            "body": "Die Anreise für Schulklassen wird separat organisiert."
+          },
+          {
+            "title": "C",
+            "body": "Unterlagen können digital mitgenommen werden."
+          },
+          {
+            "title": "D",
+            "body": "Ein Aussteller bietet kostenlose Bewerbungsfotos an."
+          },
+          {
+            "title": "E",
+            "body": "Beratung findet im Obergeschoss statt."
+          },
+          {
+            "title": "F",
+            "body": "Die Messe öffnet am Freitag um zehn Uhr."
+          },
+          {
+            "title": "G",
+            "body": "Zwanzig Betriebe nehmen teil."
+          },
+          {
+            "title": "H",
+            "body": "Die Messe endet um sechzehn Uhr."
+          },
+          {
+            "title": "I",
+            "body": "Anmeldungen erfolgen bis Mittwoch."
+          },
+          {
+            "title": "J",
+            "body": "Schulklassen müssen sich anmelden."
+          },
+          {
+            "title": "K",
+            "body": "Vorträge dauern jeweils dreißig Minuten."
+          },
+          {
+            "title": "L",
+            "body": "Der Eintritt ist kostenlos."
+          }
+        ]
+      }
+    ]
+  },
+  "sprachbausteine": {
+    "skill": "sprachbausteine",
+    "title": "sprachbausteine",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Grammatik",
+        "instruction": "Ergänzen Sie die zehn Lücken.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-21",
+            "prompt": "Die Händler hoffen, ___ mehr Kunden zu Fuß kommen.",
+            "options": [
+              "sobald",
+              "obwohl",
+              "dass"
+            ],
+            "answer": 2,
+            "why": "Beleg: Nach einem Verb des Wartens, Hoffens oder Prüfens kann ein dass-Satz den Inhalt nennen.",
+            "evidence": "Nach einem Verb des Wartens, Hoffens oder Prüfens kann ein dass-Satz den Inhalt nennen.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Händler hoffen, ___ mehr Kunden zu Fuß kommen.",
+                "options": [
+                  "sobald",
+                  "obwohl",
+                  "dass"
+                ],
+                "why": "Passage justificatif : Une subordonnée en dass précise le contenu de l’attente ou de l’espoir."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Händler hoffen, ___ mehr Kunden zu Fuß kommen.",
+                "options": [
+                  "sobald",
+                  "obwohl",
+                  "dass"
+                ],
+                "why": "Evidence: A dass-clause can state what is hoped or awaited."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Händler hoffen, ___ mehr Kunden zu Fuß kommen.",
+                "options": [
+                  "sobald",
+                  "obwohl",
+                  "dass"
+                ],
+                "why": "الدليل: توضح جملة dass مضمون الأمل أو الانتظار."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-22",
+            "prompt": "Der Platz, ___ die Stände stehen, ist gesperrt.",
+            "options": [
+              "auf dem",
+              "auf den",
+              "auf dessen"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "evidence": "Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Platz, ___ die Stände stehen, ist gesperrt.",
+                "options": [
+                  "auf dem",
+                  "auf den",
+                  "auf dessen"
+                ],
+                "why": "Passage justificatif : Le cas du relatif dépend de sa fonction dans la relative."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Platz, ___ die Stände stehen, ist gesperrt.",
+                "options": [
+                  "auf dem",
+                  "auf den",
+                  "auf dessen"
+                ],
+                "why": "Evidence: The relative pronoun’s case depends on its role in the relative clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Platz, ___ die Stände stehen, ist gesperrt.",
+                "options": [
+                  "auf dem",
+                  "auf den",
+                  "auf dessen"
+                ],
+                "why": "الدليل: تتحدد حالة ضمير الوصل حسب وظيفته في جملة الوصل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-23",
+            "prompt": "Die Ware wird nur gegen Beleg ___.",
+            "options": [
+              "ausgeben",
+              "ausgegeben",
+              "ausgab"
+            ],
+            "answer": 1,
+            "why": "Beleg: Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "evidence": "Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Ware wird nur gegen Beleg ___.",
+                "options": [
+                  "ausgeben",
+                  "ausgegeben",
+                  "ausgab"
+                ],
+                "why": "Passage justificatif : Au passif avec un modal, le participe II s’associe à l’infinitif werden."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Ware wird nur gegen Beleg ___.",
+                "options": [
+                  "ausgeben",
+                  "ausgegeben",
+                  "ausgab"
+                ],
+                "why": "Evidence: In the modal passive, the past participle is followed by infinitive werden."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Ware wird nur gegen Beleg ___.",
+                "options": [
+                  "ausgeben",
+                  "ausgegeben",
+                  "ausgab"
+                ],
+                "why": "الدليل: في المبني للمجهول مع فعل ناقص يأتي اسم المفعول مع المصدر werden."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-24",
+            "prompt": "Wenn die Zufahrt breiter wäre, ___ Lieferungen leichter.",
+            "options": [
+              "wurden",
+              "werden",
+              "wären"
+            ],
+            "answer": 2,
+            "why": "Beleg: Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "evidence": "Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Wenn die Zufahrt breiter wäre, ___ Lieferungen leichter.",
+                "options": [
+                  "wurden",
+                  "werden",
+                  "wären"
+                ],
+                "why": "Passage justificatif : La condition irréelle appelle ici le subjonctif allemand II dans la principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Wenn die Zufahrt breiter wäre, ___ Lieferungen leichter.",
+                "options": [
+                  "wurden",
+                  "werden",
+                  "wären"
+                ],
+                "why": "Evidence: The unreal condition requires the subjunctive II in the main clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Wenn die Zufahrt breiter wäre, ___ Lieferungen leichter.",
+                "options": [
+                  "wurden",
+                  "werden",
+                  "wären"
+                ],
+                "why": "الدليل: يتطلب الشرط غير الواقعي صيغة Konjunktiv II في الجملة الرئيسية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-25",
+            "prompt": "Die Kosten hängen ___ der Liefermenge ab.",
+            "options": [
+              "von",
+              "für",
+              "über"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "evidence": "Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Kosten hängen ___ der Liefermenge ab.",
+                "options": [
+                  "von",
+                  "für",
+                  "über"
+                ],
+                "why": "Passage justificatif : Le verbe ou l’adjectif exige ici une préposition fixe et le cas qui suit."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Kosten hängen ___ der Liefermenge ab.",
+                "options": [
+                  "von",
+                  "für",
+                  "über"
+                ],
+                "why": "Evidence: The verb or adjective requires a fixed preposition here; note the following case."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Kosten hängen ___ der Liefermenge ab.",
+                "options": [
+                  "von",
+                  "für",
+                  "über"
+                ],
+                "why": "الدليل: يتطلب الفعل أو الصفة حرف جر ثابتا، مع الانتباه للحالة التالية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-26",
+            "prompt": "Trotz ___ Regens blieben die Stände geöffnet.",
+            "options": [
+              "den",
+              "des",
+              "dem"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "evidence": "Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Trotz ___ Regens blieben die Stände geöffnet.",
+                "options": [
+                  "den",
+                  "des",
+                  "dem"
+                ],
+                "why": "Passage justificatif : La préposition régit ici le génitif en allemand standard."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Trotz ___ Regens blieben die Stände geöffnet.",
+                "options": [
+                  "den",
+                  "des",
+                  "dem"
+                ],
+                "why": "Evidence: The preposition takes the genitive in standard German here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Trotz ___ Regens blieben die Stände geöffnet.",
+                "options": [
+                  "den",
+                  "des",
+                  "dem"
+                ],
+                "why": "الدليل: تتطلب أداة الجر المضاف إليه في الألمانية المعيارية هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-27",
+            "prompt": "Die Händler bitten darum, pünktlich ___.",
+            "options": [
+              "anliefern",
+              "anzuliefern zu",
+              "anzuliefern"
+            ],
+            "answer": 2,
+            "why": "Beleg: Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "evidence": "Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Händler bitten darum, pünktlich ___.",
+                "options": [
+                  "anliefern",
+                  "anzuliefern zu",
+                  "anzuliefern"
+                ],
+                "why": "Passage justificatif : L’infinitif avec zu complète ici la construction principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Händler bitten darum, pünktlich ___.",
+                "options": [
+                  "anliefern",
+                  "anzuliefern zu",
+                  "anzuliefern"
+                ],
+                "why": "Evidence: The zu-infinitive completes the governing construction here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Händler bitten darum, pünktlich ___.",
+                "options": [
+                  "anliefern",
+                  "anzuliefern zu",
+                  "anzuliefern"
+                ],
+                "why": "الدليل: يكمل المصدر مع zu التركيب الرئيسي هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-28",
+            "prompt": "Der Markt beginnt früher, ___ die Läden öffnen.",
+            "options": [
+              "obwohl",
+              "bevor",
+              "nachdem"
+            ],
+            "answer": 1,
+            "why": "Beleg: Nach einem Komparativ leitet als den Vergleich ein.",
+            "evidence": "Nach einem Komparativ leitet als den Vergleich ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Markt beginnt früher, ___ die Läden öffnen.",
+                "options": [
+                  "obwohl",
+                  "bevor",
+                  "nachdem"
+                ],
+                "why": "Passage justificatif : Après un comparatif, als introduit la comparaison."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Markt beginnt früher, ___ die Läden öffnen.",
+                "options": [
+                  "obwohl",
+                  "bevor",
+                  "nachdem"
+                ],
+                "why": "Evidence: After a comparative, als introduces the comparison."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Markt beginnt früher, ___ die Läden öffnen.",
+                "options": [
+                  "obwohl",
+                  "bevor",
+                  "nachdem"
+                ],
+                "why": "الدليل: بعد صيغة المقارنة تقدم als المقارنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-29",
+            "prompt": "Niemand weiß, ___ die Zufahrt wieder frei wird.",
+            "options": [
+              "damit",
+              "obwohl",
+              "wann"
+            ],
+            "answer": 2,
+            "why": "Beleg: Das Fragewort leitet eine indirekte Frage nach Zeit oder Grund ein.",
+            "evidence": "Das Fragewort leitet eine indirekte Frage nach Zeit oder Grund ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Niemand weiß, ___ die Zufahrt wieder frei wird.",
+                "options": [
+                  "damit",
+                  "obwohl",
+                  "wann"
+                ],
+                "why": "Passage justificatif : Le mot interrogatif introduit une question indirecte de temps ou de cause."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Niemand weiß, ___ die Zufahrt wieder frei wird.",
+                "options": [
+                  "damit",
+                  "obwohl",
+                  "wann"
+                ],
+                "why": "Evidence: The question word introduces an indirect question about time or reason."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Niemand weiß, ___ die Zufahrt wieder frei wird.",
+                "options": [
+                  "damit",
+                  "obwohl",
+                  "wann"
+                ],
+                "why": "الدليل: تقدم أداة السؤال سؤالا غير مباشر عن الوقت أو السبب."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-30",
+            "prompt": "Die Kisten, mit ___ die Waren transportiert werden, sind neu.",
+            "options": [
+              "denen",
+              "die",
+              "deren"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "evidence": "Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Kisten, mit ___ die Waren transportiert werden, sind neu.",
+                "options": [
+                  "denen",
+                  "die",
+                  "deren"
+                ],
+                "why": "Passage justificatif : Le cas du relatif dépend de sa fonction dans la relative."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Kisten, mit ___ die Waren transportiert werden, sind neu.",
+                "options": [
+                  "denen",
+                  "die",
+                  "deren"
+                ],
+                "why": "Evidence: The relative pronoun’s case depends on its role in the relative clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Kisten, mit ___ die Waren transportiert werden, sind neu.",
+                "options": [
+                  "denen",
+                  "die",
+                  "deren"
+                ],
+                "why": "الدليل: تتحدد حالة ضمير الوصل حسب وظيفته في جملة الوصل."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les dix lacunes.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "Les commerçants espèrent que davantage de clients viendront à pied.\nLa place où se trouvent les stands est fermée.\nLa marchandise n’est remise que sur présentation du reçu.\nSi l’accès était plus large, les livraisons seraient plus faciles.\nLes coûts dépendent de la quantité livrée.\nMalgré la pluie, les stands sont restés ouverts.\nLes commerçants demandent de livrer à l’heure.\nLe marché commence plus tôt que l’ouverture des magasins.\nPersonne ne sait quand l’accès sera libre.\nLes caisses dans lesquelles les marchandises sont transportées sont neuves."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the ten gaps.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "The traders hope more customers will come on foot.\nThe square where the stalls stand is closed.\nGoods are issued only on presentation of a receipt.\nIf the access road were wider, deliveries would be easier.\nCosts depend on the quantity delivered.\nDespite the rain, the stalls remained open.\nThe traders ask for punctual deliveries.\nThe market starts earlier than the shops open.\nNobody knows when the access road will reopen.\nThe crates in which the goods are carried are new."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الفراغات العشرة.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "يأمل التجار أن يأتي زبائن أكثر سيرا.\nالساحة التي تقع فيها الأكشاك مغلقة.\nتسلم البضاعة عند إبراز الإيصال فقط.\nلو كان المدخل أوسع لكانت التوصيلات أسهل.\nتعتمد التكاليف على كمية التسليم.\nبقيت الأكشاك مفتوحة رغم المطر.\nيطلب التجار التسليم في الموعد.\nيبدأ السوق قبل فتح المتاجر.\nلا أحد يعرف متى يفتح المدخل.\nالصناديق التي تنقل فيها البضائع جديدة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "E-Mail · Grammatik",
+            "body": "Guten Tag,\nDie Händler hoffen, ___ (1) mehr Kunden zu Fuß kommen.\nDer Platz, ___ (2) die Stände stehen, ist gesperrt.\nDie Ware wird nur gegen Beleg ___ (3).\nWenn die Zufahrt breiter wäre, ___ (4) Lieferungen leichter.\nDie Kosten hängen ___ (5) der Liefermenge ab.\nTrotz ___ (6) Regens blieben die Stände geöffnet.\nDie Händler bitten darum, pünktlich ___ (7).\nDer Markt beginnt früher, ___ (8) die Läden öffnen.\nNiemand weiß, ___ (9) die Zufahrt wieder frei wird.\nDie Kisten, mit ___ (10) die Waren transportiert werden, sind neu.\nMit freundlichen Grüßen"
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Lexik",
+        "instruction": "Ordnen Sie die Wörter den Lücken zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-31",
+            "prompt": "Der Markt wurde vor dem Regen ___.",
+            "options": [
+              "verpackt werden",
+              "verlängern",
+              "angeschlossen",
+              "zurückgeben",
+              "bleiben",
+              "vereinbart",
+              "abholen",
+              "abgerechnet",
+              "ausgebucht",
+              "öffnen",
+              "entgegen",
+              "kontrolliert",
+              "ersetzen",
+              "geschützt",
+              "vorbestellen"
+            ],
+            "answer": 13,
+            "why": "Beleg: Im Satz passt „geschützt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „geschützt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Markt wurde vor dem Regen ___.",
+                "options": [
+                  "verpackt werden",
+                  "verlängern",
+                  "angeschlossen",
+                  "zurückgeben",
+                  "bleiben",
+                  "vereinbart",
+                  "abholen",
+                  "abgerechnet",
+                  "ausgebucht",
+                  "öffnen",
+                  "entgegen",
+                  "kontrolliert",
+                  "ersetzen",
+                  "geschützt",
+                  "vorbestellen"
+                ],
+                "why": "Passage justificatif : La forme « geschützt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Markt wurde vor dem Regen ___.",
+                "options": [
+                  "verpackt werden",
+                  "verlängern",
+                  "angeschlossen",
+                  "zurückgeben",
+                  "bleiben",
+                  "vereinbart",
+                  "abholen",
+                  "abgerechnet",
+                  "ausgebucht",
+                  "öffnen",
+                  "entgegen",
+                  "kontrolliert",
+                  "ersetzen",
+                  "geschützt",
+                  "vorbestellen"
+                ],
+                "why": "Evidence: “geschützt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Markt wurde vor dem Regen ___.",
+                "options": [
+                  "verpackt werden",
+                  "verlängern",
+                  "angeschlossen",
+                  "zurückgeben",
+                  "bleiben",
+                  "vereinbart",
+                  "abholen",
+                  "abgerechnet",
+                  "ausgebucht",
+                  "öffnen",
+                  "entgegen",
+                  "kontrolliert",
+                  "ersetzen",
+                  "geschützt",
+                  "vorbestellen"
+                ],
+                "why": "الدليل: تناسب «geschützt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-32",
+            "prompt": "Die Händler nehmen Bestellungen ___.",
+            "options": [
+              "zurückgeben",
+              "abgerechnet",
+              "bleiben",
+              "abholen",
+              "angeschlossen",
+              "ausgebucht",
+              "vereinbart",
+              "ersetzen",
+              "öffnen",
+              "verlängern",
+              "kontrolliert",
+              "vorbestellen",
+              "verpackt werden",
+              "geschützt",
+              "entgegen"
+            ],
+            "answer": 14,
+            "why": "Beleg: Im Satz passt „entgegen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „entgegen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Händler nehmen Bestellungen ___.",
+                "options": [
+                  "zurückgeben",
+                  "abgerechnet",
+                  "bleiben",
+                  "abholen",
+                  "angeschlossen",
+                  "ausgebucht",
+                  "vereinbart",
+                  "ersetzen",
+                  "öffnen",
+                  "verlängern",
+                  "kontrolliert",
+                  "vorbestellen",
+                  "verpackt werden",
+                  "geschützt",
+                  "entgegen"
+                ],
+                "why": "Passage justificatif : La forme « entgegen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Händler nehmen Bestellungen ___.",
+                "options": [
+                  "zurückgeben",
+                  "abgerechnet",
+                  "bleiben",
+                  "abholen",
+                  "angeschlossen",
+                  "ausgebucht",
+                  "vereinbart",
+                  "ersetzen",
+                  "öffnen",
+                  "verlängern",
+                  "kontrolliert",
+                  "vorbestellen",
+                  "verpackt werden",
+                  "geschützt",
+                  "entgegen"
+                ],
+                "why": "Evidence: “entgegen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Händler nehmen Bestellungen ___.",
+                "options": [
+                  "zurückgeben",
+                  "abgerechnet",
+                  "bleiben",
+                  "abholen",
+                  "angeschlossen",
+                  "ausgebucht",
+                  "vereinbart",
+                  "ersetzen",
+                  "öffnen",
+                  "verlängern",
+                  "kontrolliert",
+                  "vorbestellen",
+                  "verpackt werden",
+                  "geschützt",
+                  "entgegen"
+                ],
+                "why": "الدليل: تناسب «entgegen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-33",
+            "prompt": "Die Zufahrt muss frei ___.",
+            "options": [
+              "vorbestellen",
+              "ersetzen",
+              "geschützt",
+              "verpackt werden",
+              "bleiben",
+              "zurückgeben",
+              "öffnen",
+              "ausgebucht",
+              "abholen",
+              "vereinbart",
+              "abgerechnet",
+              "verlängern",
+              "angeschlossen",
+              "kontrolliert",
+              "entgegen"
+            ],
+            "answer": 4,
+            "why": "Beleg: Im Satz passt „bleiben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „bleiben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Zufahrt muss frei ___.",
+                "options": [
+                  "vorbestellen",
+                  "ersetzen",
+                  "geschützt",
+                  "verpackt werden",
+                  "bleiben",
+                  "zurückgeben",
+                  "öffnen",
+                  "ausgebucht",
+                  "abholen",
+                  "vereinbart",
+                  "abgerechnet",
+                  "verlängern",
+                  "angeschlossen",
+                  "kontrolliert",
+                  "entgegen"
+                ],
+                "why": "Passage justificatif : La forme « bleiben » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Zufahrt muss frei ___.",
+                "options": [
+                  "vorbestellen",
+                  "ersetzen",
+                  "geschützt",
+                  "verpackt werden",
+                  "bleiben",
+                  "zurückgeben",
+                  "öffnen",
+                  "ausgebucht",
+                  "abholen",
+                  "vereinbart",
+                  "abgerechnet",
+                  "verlängern",
+                  "angeschlossen",
+                  "kontrolliert",
+                  "entgegen"
+                ],
+                "why": "Evidence: “bleiben” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Zufahrt muss frei ___.",
+                "options": [
+                  "vorbestellen",
+                  "ersetzen",
+                  "geschützt",
+                  "verpackt werden",
+                  "bleiben",
+                  "zurückgeben",
+                  "öffnen",
+                  "ausgebucht",
+                  "abholen",
+                  "vereinbart",
+                  "abgerechnet",
+                  "verlängern",
+                  "angeschlossen",
+                  "kontrolliert",
+                  "entgegen"
+                ],
+                "why": "الدليل: تناسب «bleiben» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-34",
+            "prompt": "Die Lieferung wurde für Freitag ___.",
+            "options": [
+              "entgegen",
+              "angeschlossen",
+              "bleiben",
+              "ersetzen",
+              "abholen",
+              "kontrolliert",
+              "ausgebucht",
+              "öffnen",
+              "zurückgeben",
+              "verpackt werden",
+              "vorbestellen",
+              "abgerechnet",
+              "verlängern",
+              "vereinbart",
+              "geschützt"
+            ],
+            "answer": 13,
+            "why": "Beleg: Im Satz passt „vereinbart“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „vereinbart“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Lieferung wurde für Freitag ___.",
+                "options": [
+                  "entgegen",
+                  "angeschlossen",
+                  "bleiben",
+                  "ersetzen",
+                  "abholen",
+                  "kontrolliert",
+                  "ausgebucht",
+                  "öffnen",
+                  "zurückgeben",
+                  "verpackt werden",
+                  "vorbestellen",
+                  "abgerechnet",
+                  "verlängern",
+                  "vereinbart",
+                  "geschützt"
+                ],
+                "why": "Passage justificatif : La forme « vereinbart » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Lieferung wurde für Freitag ___.",
+                "options": [
+                  "entgegen",
+                  "angeschlossen",
+                  "bleiben",
+                  "ersetzen",
+                  "abholen",
+                  "kontrolliert",
+                  "ausgebucht",
+                  "öffnen",
+                  "zurückgeben",
+                  "verpackt werden",
+                  "vorbestellen",
+                  "abgerechnet",
+                  "verlängern",
+                  "vereinbart",
+                  "geschützt"
+                ],
+                "why": "Evidence: “vereinbart” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Lieferung wurde für Freitag ___.",
+                "options": [
+                  "entgegen",
+                  "angeschlossen",
+                  "bleiben",
+                  "ersetzen",
+                  "abholen",
+                  "kontrolliert",
+                  "ausgebucht",
+                  "öffnen",
+                  "zurückgeben",
+                  "verpackt werden",
+                  "vorbestellen",
+                  "abgerechnet",
+                  "verlängern",
+                  "vereinbart",
+                  "geschützt"
+                ],
+                "why": "الدليل: تناسب «vereinbart» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-35",
+            "prompt": "Die Kühlgeräte werden rechtzeitig ___.",
+            "options": [
+              "öffnen",
+              "verlängern",
+              "entgegen",
+              "angeschlossen",
+              "abholen",
+              "vorbestellen",
+              "vereinbart",
+              "zurückgeben",
+              "ausgebucht",
+              "ersetzen",
+              "verpackt werden",
+              "geschützt",
+              "kontrolliert",
+              "abgerechnet",
+              "bleiben"
+            ],
+            "answer": 3,
+            "why": "Beleg: Im Satz passt „angeschlossen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „angeschlossen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Kühlgeräte werden rechtzeitig ___.",
+                "options": [
+                  "öffnen",
+                  "verlängern",
+                  "entgegen",
+                  "angeschlossen",
+                  "abholen",
+                  "vorbestellen",
+                  "vereinbart",
+                  "zurückgeben",
+                  "ausgebucht",
+                  "ersetzen",
+                  "verpackt werden",
+                  "geschützt",
+                  "kontrolliert",
+                  "abgerechnet",
+                  "bleiben"
+                ],
+                "why": "Passage justificatif : La forme « angeschlossen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Kühlgeräte werden rechtzeitig ___.",
+                "options": [
+                  "öffnen",
+                  "verlängern",
+                  "entgegen",
+                  "angeschlossen",
+                  "abholen",
+                  "vorbestellen",
+                  "vereinbart",
+                  "zurückgeben",
+                  "ausgebucht",
+                  "ersetzen",
+                  "verpackt werden",
+                  "geschützt",
+                  "kontrolliert",
+                  "abgerechnet",
+                  "bleiben"
+                ],
+                "why": "Evidence: “angeschlossen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Kühlgeräte werden rechtzeitig ___.",
+                "options": [
+                  "öffnen",
+                  "verlängern",
+                  "entgegen",
+                  "angeschlossen",
+                  "abholen",
+                  "vorbestellen",
+                  "vereinbart",
+                  "zurückgeben",
+                  "ausgebucht",
+                  "ersetzen",
+                  "verpackt werden",
+                  "geschützt",
+                  "kontrolliert",
+                  "abgerechnet",
+                  "bleiben"
+                ],
+                "why": "الدليل: تناسب «angeschlossen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-36",
+            "prompt": "Die Menge wird am Eingang ___.",
+            "options": [
+              "öffnen",
+              "geschützt",
+              "verpackt werden",
+              "vereinbart",
+              "vorbestellen",
+              "ersetzen",
+              "verlängern",
+              "bleiben",
+              "abgerechnet",
+              "entgegen",
+              "angeschlossen",
+              "zurückgeben",
+              "abholen",
+              "kontrolliert",
+              "ausgebucht"
+            ],
+            "answer": 13,
+            "why": "Beleg: Im Satz passt „kontrolliert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „kontrolliert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Menge wird am Eingang ___.",
+                "options": [
+                  "öffnen",
+                  "geschützt",
+                  "verpackt werden",
+                  "vereinbart",
+                  "vorbestellen",
+                  "ersetzen",
+                  "verlängern",
+                  "bleiben",
+                  "abgerechnet",
+                  "entgegen",
+                  "angeschlossen",
+                  "zurückgeben",
+                  "abholen",
+                  "kontrolliert",
+                  "ausgebucht"
+                ],
+                "why": "Passage justificatif : La forme « kontrolliert » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Menge wird am Eingang ___.",
+                "options": [
+                  "öffnen",
+                  "geschützt",
+                  "verpackt werden",
+                  "vereinbart",
+                  "vorbestellen",
+                  "ersetzen",
+                  "verlängern",
+                  "bleiben",
+                  "abgerechnet",
+                  "entgegen",
+                  "angeschlossen",
+                  "zurückgeben",
+                  "abholen",
+                  "kontrolliert",
+                  "ausgebucht"
+                ],
+                "why": "Evidence: “kontrolliert” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Menge wird am Eingang ___.",
+                "options": [
+                  "öffnen",
+                  "geschützt",
+                  "verpackt werden",
+                  "vereinbart",
+                  "vorbestellen",
+                  "ersetzen",
+                  "verlängern",
+                  "bleiben",
+                  "abgerechnet",
+                  "entgegen",
+                  "angeschlossen",
+                  "zurückgeben",
+                  "abholen",
+                  "kontrolliert",
+                  "ausgebucht"
+                ],
+                "why": "الدليل: تناسب «kontrolliert» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-37",
+            "prompt": "Der Stand ist bereits ___.",
+            "options": [
+              "entgegen",
+              "angeschlossen",
+              "öffnen",
+              "zurückgeben",
+              "vereinbart",
+              "verlängern",
+              "ausgebucht",
+              "ersetzen",
+              "verpackt werden",
+              "bleiben",
+              "abgerechnet",
+              "abholen",
+              "kontrolliert",
+              "geschützt",
+              "vorbestellen"
+            ],
+            "answer": 6,
+            "why": "Beleg: Im Satz passt „ausgebucht“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „ausgebucht“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Stand ist bereits ___.",
+                "options": [
+                  "entgegen",
+                  "angeschlossen",
+                  "öffnen",
+                  "zurückgeben",
+                  "vereinbart",
+                  "verlängern",
+                  "ausgebucht",
+                  "ersetzen",
+                  "verpackt werden",
+                  "bleiben",
+                  "abgerechnet",
+                  "abholen",
+                  "kontrolliert",
+                  "geschützt",
+                  "vorbestellen"
+                ],
+                "why": "Passage justificatif : La forme « ausgebucht » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Stand ist bereits ___.",
+                "options": [
+                  "entgegen",
+                  "angeschlossen",
+                  "öffnen",
+                  "zurückgeben",
+                  "vereinbart",
+                  "verlängern",
+                  "ausgebucht",
+                  "ersetzen",
+                  "verpackt werden",
+                  "bleiben",
+                  "abgerechnet",
+                  "abholen",
+                  "kontrolliert",
+                  "geschützt",
+                  "vorbestellen"
+                ],
+                "why": "Evidence: “ausgebucht” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Stand ist bereits ___.",
+                "options": [
+                  "entgegen",
+                  "angeschlossen",
+                  "öffnen",
+                  "zurückgeben",
+                  "vereinbart",
+                  "verlängern",
+                  "ausgebucht",
+                  "ersetzen",
+                  "verpackt werden",
+                  "bleiben",
+                  "abgerechnet",
+                  "abholen",
+                  "kontrolliert",
+                  "geschützt",
+                  "vorbestellen"
+                ],
+                "why": "الدليل: تناسب «ausgebucht» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-38",
+            "prompt": "Die Gebühren werden später ___.",
+            "options": [
+              "verpackt werden",
+              "abholen",
+              "öffnen",
+              "kontrolliert",
+              "vorbestellen",
+              "verlängern",
+              "geschützt",
+              "abgerechnet",
+              "vereinbart",
+              "angeschlossen",
+              "entgegen",
+              "bleiben",
+              "ersetzen",
+              "ausgebucht",
+              "zurückgeben"
+            ],
+            "answer": 7,
+            "why": "Beleg: Im Satz passt „abgerechnet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „abgerechnet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Gebühren werden später ___.",
+                "options": [
+                  "verpackt werden",
+                  "abholen",
+                  "öffnen",
+                  "kontrolliert",
+                  "vorbestellen",
+                  "verlängern",
+                  "geschützt",
+                  "abgerechnet",
+                  "vereinbart",
+                  "angeschlossen",
+                  "entgegen",
+                  "bleiben",
+                  "ersetzen",
+                  "ausgebucht",
+                  "zurückgeben"
+                ],
+                "why": "Passage justificatif : La forme « abgerechnet » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Gebühren werden später ___.",
+                "options": [
+                  "verpackt werden",
+                  "abholen",
+                  "öffnen",
+                  "kontrolliert",
+                  "vorbestellen",
+                  "verlängern",
+                  "geschützt",
+                  "abgerechnet",
+                  "vereinbart",
+                  "angeschlossen",
+                  "entgegen",
+                  "bleiben",
+                  "ersetzen",
+                  "ausgebucht",
+                  "zurückgeben"
+                ],
+                "why": "Evidence: “abgerechnet” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Gebühren werden später ___.",
+                "options": [
+                  "verpackt werden",
+                  "abholen",
+                  "öffnen",
+                  "kontrolliert",
+                  "vorbestellen",
+                  "verlängern",
+                  "geschützt",
+                  "abgerechnet",
+                  "vereinbart",
+                  "angeschlossen",
+                  "entgegen",
+                  "bleiben",
+                  "ersetzen",
+                  "ausgebucht",
+                  "zurückgeben"
+                ],
+                "why": "الدليل: تناسب «abgerechnet» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-39",
+            "prompt": "Die Kundschaft kann Waren ___.",
+            "options": [
+              "geschützt",
+              "kontrolliert",
+              "verpackt werden",
+              "ausgebucht",
+              "abgerechnet",
+              "ersetzen",
+              "entgegen",
+              "vereinbart",
+              "angeschlossen",
+              "verlängern",
+              "vorbestellen",
+              "zurückgeben",
+              "bleiben",
+              "abholen",
+              "öffnen"
+            ],
+            "answer": 10,
+            "why": "Beleg: Im Satz passt „vorbestellen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „vorbestellen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Kundschaft kann Waren ___.",
+                "options": [
+                  "geschützt",
+                  "kontrolliert",
+                  "verpackt werden",
+                  "ausgebucht",
+                  "abgerechnet",
+                  "ersetzen",
+                  "entgegen",
+                  "vereinbart",
+                  "angeschlossen",
+                  "verlängern",
+                  "vorbestellen",
+                  "zurückgeben",
+                  "bleiben",
+                  "abholen",
+                  "öffnen"
+                ],
+                "why": "Passage justificatif : La forme « vorbestellen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Kundschaft kann Waren ___.",
+                "options": [
+                  "geschützt",
+                  "kontrolliert",
+                  "verpackt werden",
+                  "ausgebucht",
+                  "abgerechnet",
+                  "ersetzen",
+                  "entgegen",
+                  "vereinbart",
+                  "angeschlossen",
+                  "verlängern",
+                  "vorbestellen",
+                  "zurückgeben",
+                  "bleiben",
+                  "abholen",
+                  "öffnen"
+                ],
+                "why": "Evidence: “vorbestellen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Kundschaft kann Waren ___.",
+                "options": [
+                  "geschützt",
+                  "kontrolliert",
+                  "verpackt werden",
+                  "ausgebucht",
+                  "abgerechnet",
+                  "ersetzen",
+                  "entgegen",
+                  "vereinbart",
+                  "angeschlossen",
+                  "verlängern",
+                  "vorbestellen",
+                  "zurückgeben",
+                  "bleiben",
+                  "abholen",
+                  "öffnen"
+                ],
+                "why": "الدليل: تناسب «vorbestellen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-40",
+            "prompt": "Die Ware muss vor Ort ___.",
+            "options": [
+              "abgerechnet",
+              "ersetzen",
+              "vereinbart",
+              "abholen",
+              "entgegen",
+              "kontrolliert",
+              "bleiben",
+              "ausgebucht",
+              "öffnen",
+              "vorbestellen",
+              "verlängern",
+              "geschützt",
+              "zurückgeben",
+              "verpackt werden",
+              "angeschlossen"
+            ],
+            "answer": 13,
+            "why": "Beleg: Im Satz passt „verpackt werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „verpackt werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Ware muss vor Ort ___.",
+                "options": [
+                  "abgerechnet",
+                  "ersetzen",
+                  "vereinbart",
+                  "abholen",
+                  "entgegen",
+                  "kontrolliert",
+                  "bleiben",
+                  "ausgebucht",
+                  "öffnen",
+                  "vorbestellen",
+                  "verlängern",
+                  "geschützt",
+                  "zurückgeben",
+                  "verpackt werden",
+                  "angeschlossen"
+                ],
+                "why": "Passage justificatif : La forme « verpackt werden » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Ware muss vor Ort ___.",
+                "options": [
+                  "abgerechnet",
+                  "ersetzen",
+                  "vereinbart",
+                  "abholen",
+                  "entgegen",
+                  "kontrolliert",
+                  "bleiben",
+                  "ausgebucht",
+                  "öffnen",
+                  "vorbestellen",
+                  "verlängern",
+                  "geschützt",
+                  "zurückgeben",
+                  "verpackt werden",
+                  "angeschlossen"
+                ],
+                "why": "Evidence: “verpackt werden” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Ware muss vor Ort ___.",
+                "options": [
+                  "abgerechnet",
+                  "ersetzen",
+                  "vereinbart",
+                  "abholen",
+                  "entgegen",
+                  "kontrolliert",
+                  "bleiben",
+                  "ausgebucht",
+                  "öffnen",
+                  "vorbestellen",
+                  "verlängern",
+                  "geschützt",
+                  "zurückgeben",
+                  "verpackt werden",
+                  "angeschlossen"
+                ],
+                "why": "الدليل: تناسب «verpackt werden» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les mots aux lacunes. Cinq restent.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "Le marché a été protégé de la pluie.\nLes commerçants acceptent les commandes.\nL’accès doit rester libre.\nLa livraison a été convenue pour vendredi.\nLes appareils frigorifiques sont branchés à temps.\nLa quantité est contrôlée à l’entrée.\nLe stand affiche complet.\nLes frais seront facturés plus tard.\nLes clients peuvent commander à l’avance.\nLa marchandise doit être emballée sur place."
+            ]
+          },
+          "en": {
+            "instruction": "Match words to gaps. Five remain unused.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "The market was protected from the rain.\nThe traders accept orders.\nThe access road must remain clear.\nDelivery was agreed for Friday.\nThe refrigeration units are connected in time.\nThe quantity is checked at the entrance.\nThe stall is fully booked.\nThe fees will be billed later.\nCustomers can preorder goods.\nThe goods must be packed on site."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق الكلمات بالفراغات وتبقى خمس كلمات.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "حمي السوق من المطر.\nيقبل التجار الطلبات.\nيجب أن يبقى المدخل خاليا.\nاتفق على التسليم يوم الجمعة.\nتوصل أجهزة التبريد في الوقت المناسب.\nتفحص الكمية عند المدخل.\nحجزت المنصة بالكامل.\nستحسب الرسوم لاحقا.\nيمكن للعملاء طلب البضائع مسبقا.\nيجب تغليف البضاعة في الموقع."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Text · Lexik",
+            "body": "Der Markt wurde vor dem Regen ___ (1).\nDie Händler nehmen Bestellungen ___ (2).\nDie Zufahrt muss frei ___ (3).\nDie Lieferung wurde für Freitag ___ (4).\nDie Kühlgeräte werden rechtzeitig ___ (5).\nDie Menge wird am Eingang ___ (6).\nDer Stand ist bereits ___ (7).\nDie Gebühren werden später ___ (8).\nDie Kundschaft kann Waren ___ (9).\nDie Ware muss vor Ort ___ (10)."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 20,
+    "parts": [
+      {
+        "title": "Teil 1 · Nachrichten",
+        "instruction": "Hören Sie sechs Meldungen einmal. Entscheiden Sie zu den fünf Aussagen richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-41",
+            "prompt": "Die Musikschule bietet einen offenen Probetag an. Instrumente werden vor Ort ausgeliehen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Musikschule bietet einen offenen Probetag an. Instrumente werden vor Ort ausgeliehen.",
+            "evidence": "Die Musikschule bietet einen offenen Probetag an. Instrumente werden vor Ort ausgeliehen.",
+            "translations": {
+              "fr": {
+                "prompt": "L’école de musique organise une journée d’essai et prête des instruments sur place.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : L’école de musique organise une journée d’essai et prête des instruments sur place."
+              },
+              "en": {
+                "prompt": "The music school holds a trial day and lends instruments on site.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The music school holds a trial day and lends instruments on site."
+              },
+              "ar": {
+                "prompt": "تنظم مدرسة الموسيقى يوم تجربة وتعير الآلات في المكان.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تنظم مدرسة الموسيقى يوم تجربة وتعير الآلات في المكان."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-42",
+            "prompt": "Das Freibad öffnet auch sonntags früher.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Das Freibad öffnet im Juni eine Stunde früher, allerdings nur an Werktagen.",
+            "evidence": "Das Freibad öffnet im Juni eine Stunde früher, allerdings nur an Werktagen.",
+            "translations": {
+              "fr": {
+                "prompt": "La piscine ouvre plus tôt le dimanche aussi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La piscine ouvre une heure plus tôt en juin, seulement en semaine."
+              },
+              "en": {
+                "prompt": "The pool also opens earlier on Sundays.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The outdoor pool opens an hour earlier in June, weekdays only."
+              },
+              "ar": {
+                "prompt": "يفتح المسبح أبكر أيام الأحد أيضا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يفتح المسبح أبكر بساعة في يونيو أيام العمل فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-43",
+            "prompt": "Die Volkshochschule verschiebt ihren Fotokurs auf Mittwoch. Der Kursraum bleibt derselbe.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Volkshochschule verschiebt ihren Fotokurs auf Mittwoch. Der Kursraum bleibt derselbe.",
+            "evidence": "Die Volkshochschule verschiebt ihren Fotokurs auf Mittwoch. Der Kursraum bleibt derselbe.",
+            "translations": {
+              "fr": {
+                "prompt": "Le cours photo est déplacé au mercredi dans la même salle.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le cours photo est déplacé au mercredi dans la même salle."
+              },
+              "en": {
+                "prompt": "The photography class moves to Wednesday, in the same room.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The photography class moves to Wednesday, in the same room."
+              },
+              "ar": {
+                "prompt": "نقلت دورة التصوير للأربعاء وبقيت القاعة نفسها.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: نقلت دورة التصوير للأربعاء وبقيت القاعة نفسها."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-44",
+            "prompt": "Die Rucksäcke werden am Bahnhof abgegeben.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Ein Verein sammelt gebrauchte Rucksäcke für eine Schulinitiative. Abgabe ist am Samstag am Rathaus.",
+            "evidence": "Ein Verein sammelt gebrauchte Rucksäcke für eine Schulinitiative. Abgabe ist am Samstag am Rathaus.",
+            "translations": {
+              "fr": {
+                "prompt": "Les sacs sont déposés à la gare.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Une association collecte des sacs samedi à la mairie."
+              },
+              "en": {
+                "prompt": "Backpacks are dropped off at the station.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: A club collects used backpacks on Saturday at town hall."
+              },
+              "ar": {
+                "prompt": "تسلم الحقائب في المحطة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تجمع جمعية حقائب السبت عند البلدية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-45",
+            "prompt": "Der Regionalzug hält wegen Bauarbeiten nicht in Lindenau. Ein Ersatzbus fährt ab dem Bahnhofsvorplatz.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Regionalzug hält wegen Bauarbeiten nicht in Lindenau. Ein Ersatzbus fährt ab dem Bahnhofsvorplatz.",
+            "evidence": "Der Regionalzug hält wegen Bauarbeiten nicht in Lindenau. Ein Ersatzbus fährt ab dem Bahnhofsvorplatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Le train ne s’arrête pas à Lindenau. Un bus part du parvis.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le train ne s’arrête pas à Lindenau. Un bus part du parvis."
+              },
+              "en": {
+                "prompt": "The train skips Lindenau during works. A replacement bus leaves from the station forecourt.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The train skips Lindenau during works. A replacement bus leaves from the station forecourt."
+              },
+              "ar": {
+                "prompt": "لا يتوقف القطار في ليندناو بسبب الأشغال وتنطلق حافلة بديلة من أمام المحطة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: لا يتوقف القطار في ليندناو بسبب الأشغال وتنطلق حافلة بديلة من أمام المحطة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez six nouvelles une fois. Choisissez vrai ou faux pour les cinq affirmations."
+          },
+          "en": {
+            "instruction": "Listen to six news items once. Mark the five statements true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى ستة أخبار مرة وحدد صحة العبارات الخمس."
+          }
+        },
+        "audio_transcript": "Die Musikschule bietet einen offenen Probetag an. Instrumente werden vor Ort ausgeliehen.\nDas Freibad öffnet im Juni eine Stunde früher, allerdings nur an Werktagen.\nDie Volkshochschule verschiebt ihren Fotokurs auf Mittwoch. Der Kursraum bleibt derselbe.\nEin Verein sammelt gebrauchte Rucksäcke für eine Schulinitiative. Abgabe ist am Samstag am Rathaus.\nDer Regionalzug hält wegen Bauarbeiten nicht in Lindenau. Ein Ersatzbus fährt ab dem Bahnhofsvorplatz.\nDas Kino zeigt am Sonntag einen Film mit deutschen Untertiteln.",
+        "audio_translations": {
+          "fr": "L’école de musique organise une journée d’essai et prête des instruments sur place.\nLa piscine ouvre une heure plus tôt en juin, seulement en semaine.\nLe cours photo est déplacé au mercredi dans la même salle.\nUne association collecte des sacs samedi à la mairie.\nLe train ne s’arrête pas à Lindenau. Un bus part du parvis.\nLe cinéma propose dimanche un film sous-titré en allemand.",
+          "en": "The music school holds a trial day and lends instruments on site.\nThe outdoor pool opens an hour earlier in June, weekdays only.\nThe photography class moves to Wednesday, in the same room.\nA club collects used backpacks on Saturday at town hall.\nThe train skips Lindenau during works. A replacement bus leaves from the station forecourt.\nThe cinema shows a film with German subtitles on Sunday.",
+          "ar": "تنظم مدرسة الموسيقى يوم تجربة وتعير الآلات في المكان.\nيفتح المسبح أبكر بساعة في يونيو أيام العمل فقط.\nنقلت دورة التصوير للأربعاء وبقيت القاعة نفسها.\nتجمع جمعية حقائب السبت عند البلدية.\nلا يتوقف القطار في ليندناو بسبب الأشغال وتنطلق حافلة بديلة من أمام المحطة.\nيعرض السينما الأحد فيلما بترجمة ألمانية مكتوبة."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 2 · Interview",
+        "instruction": "Hören Sie das Interview einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-46",
+            "prompt": "Die Messe öffnet am Freitag um zehn Uhr.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Messe öffnet am Freitag um zehn Uhr.",
+            "evidence": "Die Messe öffnet am Freitag um zehn Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Le salon ouvre vendredi à dix heures.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le salon ouvre vendredi à dix heures."
+              },
+              "en": {
+                "prompt": "The fair opens Friday at ten.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The fair opens Friday at ten."
+              },
+              "ar": {
+                "prompt": "يفتح المعرض الجمعة العاشرة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يفتح المعرض الجمعة العاشرة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-47",
+            "prompt": "Zehn Betriebe nehmen teil.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Zwanzig Betriebe nehmen teil.",
+            "evidence": "Zwanzig Betriebe nehmen teil.",
+            "translations": {
+              "fr": {
+                "prompt": "Dix entreprises participent.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Vingt entreprises participent."
+              },
+              "en": {
+                "prompt": "Ten firms take part.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Twenty firms participate."
+              },
+              "ar": {
+                "prompt": "تشارك عشر شركات.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تشارك عشرون شركة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-48",
+            "prompt": "Vorträge dauern jeweils dreißig Minuten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Vorträge dauern jeweils dreißig Minuten.",
+            "evidence": "Vorträge dauern jeweils dreißig Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Chaque conférence dure trente minutes.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Chaque conférence dure trente minutes."
+              },
+              "en": {
+                "prompt": "Talks last thirty minutes.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Talks last thirty minutes."
+              },
+              "ar": {
+                "prompt": "تدوم المحاضرة ثلاثين دقيقة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تدوم المحاضرة ثلاثين دقيقة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-49",
+            "prompt": "Schulklassen können ohne Anmeldung kommen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Schulklassen müssen sich anmelden.",
+            "evidence": "Schulklassen müssen sich anmelden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les classes peuvent venir sans inscription.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les classes doivent s’inscrire."
+              },
+              "en": {
+                "prompt": "Classes may come without registering.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: School classes must register."
+              },
+              "ar": {
+                "prompt": "يمكن للصفوف الحضور دون تسجيل.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يجب تسجيل الصفوف."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-50",
+            "prompt": "Der Eintritt ist kostenlos.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Der Eintritt ist kostenlos.",
+            "evidence": "Der Eintritt ist kostenlos.",
+            "translations": {
+              "fr": {
+                "prompt": "L’entrée est gratuite.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : L’entrée est gratuite."
+              },
+              "en": {
+                "prompt": "Admission is free.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Admission is free."
+              },
+              "ar": {
+                "prompt": "الدخول مجاني.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: الدخول مجاني."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-51",
+            "prompt": "Die Messe endet um siebzehn Uhr.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Messe endet um sechzehn Uhr.",
+            "evidence": "Die Messe endet um sechzehn Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Le salon finit à dix-sept heures.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le salon finit à seize heures."
+              },
+              "en": {
+                "prompt": "The fair ends at five p.m.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The fair ends at four."
+              },
+              "ar": {
+                "prompt": "ينتهي المعرض الخامسة مساء.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ينتهي المعرض الرابعة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-52",
+            "prompt": "Anmeldungen erfolgen bis Mittwoch.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Anmeldungen erfolgen bis Mittwoch.",
+            "evidence": "Anmeldungen erfolgen bis Mittwoch.",
+            "translations": {
+              "fr": {
+                "prompt": "Inscription avant mercredi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Inscription avant mercredi."
+              },
+              "en": {
+                "prompt": "Registration closes Wednesday.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Registration closes Wednesday."
+              },
+              "ar": {
+                "prompt": "ينتهي التسجيل الأربعاء.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ينتهي التسجيل الأربعاء."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-53",
+            "prompt": "Beratung findet im Obergeschoss statt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Beratung findet im Obergeschoss statt.",
+            "evidence": "Beratung findet im Obergeschoss statt.",
+            "translations": {
+              "fr": {
+                "prompt": "Le conseil est à l’étage.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le conseil est à l’étage."
+              },
+              "en": {
+                "prompt": "Advice is upstairs.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Advice is upstairs."
+              },
+              "ar": {
+                "prompt": "الاستشارة في الطابق العلوي.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: الاستشارة في الطابق العلوي."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-54",
+            "prompt": "Unterlagen können digital mitgenommen werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Unterlagen können digital mitgenommen werden.",
+            "evidence": "Unterlagen können digital mitgenommen werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les documents sont disponibles en ligne.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les documents sont disponibles en ligne."
+              },
+              "en": {
+                "prompt": "Materials are available digitally.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Materials are available digitally."
+              },
+              "ar": {
+                "prompt": "تتاح الوثائق رقميا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تتاح الوثائق رقميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-55",
+            "prompt": "Ein Dolmetschdienst ist vor Ort.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ein Dolmetschdienst ist vor Ort.",
+            "evidence": "Ein Dolmetschdienst ist vor Ort.",
+            "translations": {
+              "fr": {
+                "prompt": "Un service d’interprétation est présent.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Un service d’interprétation est présent."
+              },
+              "en": {
+                "prompt": "Interpreting is available.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Interpreting is available."
+              },
+              "ar": {
+                "prompt": "تتوفر الترجمة الشفوية.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تتوفر الترجمة الشفوية."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez l’entretien une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the interview once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى المقابلة مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Frage zum Bereich „Öffnungszeit“: Was ist wichtig? Antwort: Die Messe öffnet am Freitag um zehn Uhr.\nFrage zum Bereich „Betriebszahl“: Was ist wichtig? Antwort: Zwanzig Betriebe nehmen teil.\nFrage zum Bereich „Vortragsdauer“: Was ist wichtig? Antwort: Vorträge dauern jeweils dreißig Minuten.\nFrage zum Bereich „Schulklassen“: Was ist wichtig? Antwort: Schulklassen müssen sich anmelden.\nFrage zum Bereich „Eintritt“: Was ist wichtig? Antwort: Der Eintritt ist kostenlos.\nFrage zum Bereich „Messeschluss“: Was ist wichtig? Antwort: Die Messe endet um sechzehn Uhr.\nAnmeldungen erfolgen bis Mittwoch.\nBeratung findet im Obergeschoss statt.\nUnterlagen können digital mitgenommen werden.\nEin Dolmetschdienst ist vor Ort.",
+        "audio_translations": {
+          "fr": "Question sur « heure ouverture » : que faut-il savoir ? Réponse : Le salon ouvre vendredi à dix heures.\nQuestion sur « nombre entreprises » : que faut-il savoir ? Réponse : Vingt entreprises participent.\nQuestion sur « durée conférence » : que faut-il savoir ? Réponse : Chaque conférence dure trente minutes.\nQuestion sur « classes » : que faut-il savoir ? Réponse : Les classes doivent s’inscrire.\nQuestion sur « entrée » : que faut-il savoir ? Réponse : L’entrée est gratuite.\nQuestion sur « fin salon » : que faut-il savoir ? Réponse : Le salon finit à seize heures.\nInscription avant mercredi.\nLe conseil est à l’étage.\nLes documents sont disponibles en ligne.\nUn service d’interprétation est présent.",
+          "en": "Question about “opening time”: what matters? Answer: The fair opens Friday at ten.\nQuestion about “firm count”: what matters? Answer: Twenty firms participate.\nQuestion about “talk length”: what matters? Answer: Talks last thirty minutes.\nQuestion about “school groups”: what matters? Answer: School classes must register.\nQuestion about “admission”: what matters? Answer: Admission is free.\nQuestion about “closing time”: what matters? Answer: The fair ends at four.\nRegistration closes Wednesday.\nAdvice is upstairs.\nMaterials are available digitally.\nInterpreting is available.",
+          "ar": "سؤال عن «وقت الفتح»: ما المهم؟ الجواب: يفتح المعرض الجمعة العاشرة.\nسؤال عن «عدد الشركات»: ما المهم؟ الجواب: تشارك عشرون شركة.\nسؤال عن «مدة المحاضرة»: ما المهم؟ الجواب: تدوم المحاضرة ثلاثين دقيقة.\nسؤال عن «الصفوف»: ما المهم؟ الجواب: يجب تسجيل الصفوف.\nسؤال عن «الدخول»: ما المهم؟ الجواب: الدخول مجاني.\nسؤال عن «وقت الإغلاق»: ما المهم؟ الجواب: ينتهي المعرض الرابعة.\nينتهي التسجيل الأربعاء.\nالاستشارة في الطابق العلوي.\nتتاح الوثائق رقميا.\nتتوفر الترجمة الشفوية."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 3 · Bericht",
+        "instruction": "Hören Sie den Bericht einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-56",
+            "prompt": "Kostenloser Eintritt fördert die Teilnahme.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Kostenloser Eintritt fördert die Teilnahme.",
+            "evidence": "Kostenloser Eintritt fördert die Teilnahme.",
+            "translations": {
+              "fr": {
+                "prompt": "La gratuité favorise la participation.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La gratuité favorise la participation."
+              },
+              "en": {
+                "prompt": "Free entry encourages attendance.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Free entry encourages attendance."
+              },
+              "ar": {
+                "prompt": "يشجع الدخول المجاني المشاركة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يشجع الدخول المجاني المشاركة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-57",
+            "prompt": "Die Aussage „Dreißig Minuten reichen für einen Überblick.“ trifft nicht zu.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Dreißig Minuten reichen für einen Überblick.",
+            "evidence": "Dreißig Minuten reichen für einen Überblick.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Trente minutes donnent un aperçu. » est fausse.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Trente minutes donnent un aperçu."
+              },
+              "en": {
+                "prompt": "The statement “Thirty minutes give an overview.” is false.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Thirty minutes give an overview."
+              },
+              "ar": {
+                "prompt": "العبارة «ثلاثون دقيقة تكفي لنظرة عامة.» غير صحيحة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثلاثون دقيقة تكفي لنظرة عامة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-58",
+            "prompt": "Klassen brauchen eine feste Zeit.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Klassen brauchen eine feste Zeit.",
+            "evidence": "Klassen brauchen eine feste Zeit.",
+            "translations": {
+              "fr": {
+                "prompt": "Les classes ont besoin d’un créneau.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les classes ont besoin d’un créneau."
+              },
+              "en": {
+                "prompt": "Classes need a fixed slot.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Classes need a fixed slot."
+              },
+              "ar": {
+                "prompt": "تحتاج الصفوف موعدا محددا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تحتاج الصفوف موعدا محددا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-59",
+            "prompt": "Die Aussage „Digitale Unterlagen sparen Papier.“ trifft nicht zu.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Digitale Unterlagen sparen Papier.",
+            "evidence": "Digitale Unterlagen sparen Papier.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Les documents numériques économisent du papier. » est fausse.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les documents numériques économisent du papier."
+              },
+              "en": {
+                "prompt": "The statement “Digital materials save paper.” is false.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Digital materials save paper."
+              },
+              "ar": {
+                "prompt": "العبارة «توفر الوثائق الرقمية الورق.» غير صحيحة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: توفر الوثائق الرقمية الورق."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m02-60",
+            "prompt": "Vier Sprachen wären hilfreicher als zwei.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Vier Sprachen wären hilfreicher als zwei.",
+            "evidence": "Vier Sprachen wären hilfreicher als zwei.",
+            "translations": {
+              "fr": {
+                "prompt": "Quatre langues seraient mieux que deux.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Quatre langues seraient mieux que deux."
+              },
+              "en": {
+                "prompt": "Four languages would help more than two.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Four languages would help more than two."
+              },
+              "ar": {
+                "prompt": "أربع لغات أنفع من اثنتين.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: أربع لغات أنفع من اثنتين."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez le rapport une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the report once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى التقرير مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Das Kulturhaus organisiert eine Messe zur Berufswahl. Schulen sollen die Beratung nutzen können, ohne dass sich die Gruppen am Eingang drängen.\nKostenloser Eintritt fördert die Teilnahme.\nDreißig Minuten reichen für einen Überblick.\nKlassen brauchen eine feste Zeit.\nDigitale Unterlagen sparen Papier.\nVier Sprachen wären hilfreicher als zwei.",
+        "audio_translations": {
+          "fr": "La maison culturelle organise un salon des métiers. Les écoles doivent accéder aux conseils sans foule à l’entrée.\nLa gratuité favorise la participation.\nTrente minutes donnent un aperçu.\nLes classes ont besoin d’un créneau.\nLes documents numériques économisent du papier.\nQuatre langues seraient mieux que deux.",
+          "en": "The cultural centre hosts a careers fair. Schools should access advice without crowding the entrance.\nFree entry encourages attendance.\nThirty minutes give an overview.\nClasses need a fixed slot.\nDigital materials save paper.\nFour languages would help more than two.",
+          "ar": "ينظم المركز معرضا مهنيا. ينبغي وصول المدارس للاستشارة دون ازدحام عند المدخل.\nيشجع الدخول المجاني المشاركة.\nثلاثون دقيقة تكفي لنظرة عامة.\nتحتاج الصفوف موعدا محددا.\nتوفر الوثائق الرقمية الورق.\nأربع لغات أنفع من اثنتين."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Schriftlicher Ausdruck · Aufgabe A oder B",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-61",
+            "prompt": "Eine Gemüselieferung für Ihren Marktstand kam zu spät. Schreiben Sie an den Lieferbetrieb.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.\n\nOder Aufgabe B\nWählen Sie eine Aufgabe. Schreiben Sie mindestens 150 Wörter und bearbeiten Sie drei Leitpunkte oder zwei Leitpunkte und einen eigenen Aspekt.\nSollten Märkte Lieferungen nur morgens erlauben?\nBitten Sie eine zuständige Stelle um Informationen zu diesem Thema. Formulieren Sie vier konkrete Fragen.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Une livraison est arrivée en retard. Écrivez au fournisseur.\nDécrivez la situation, justifiez votre demande et demandez une réponse.\n\nOu tâche B\nChoisissez une tâche. Écrivez au moins 150 mots et traitez trois points ou deux points et un aspect personnel.\nFaut-il limiter les livraisons au matin ?\nDemandez des informations au service compétent sur ce thème. Formulez quatre questions précises.",
+                "options": []
+              },
+              "en": {
+                "prompt": "A vegetable delivery arrived late. Write to the supplier.\nDescribe the situation, explain your request and ask for a reply.\n\nOr task B\nChoose one task. Write at least 150 words and cover three points or two points and one of your own.\nShould markets restrict deliveries to mornings?\nRequest information on this topic from the relevant office. Formulate four specific questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "وصلت شحنة الخضار متأخرة. اكتب للمورد.\nصف الوضع وعلل طلبك واطلب ردا.\n\nأو المهمة ب\nاختر مهمة. اكتب 150 كلمة على الأقل وتناول ثلاث نقاط أو نقطتين وجانبا من اختيارك.\nهل تقتصر التوصيلات على الصباح؟\nاطلب معلومات عن الموضوع من الجهة المختصة وصغ أربعة أسئلة محددة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Teil 1 · Erfahrungen",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-62",
+            "prompt": "Sollten alle Gartenbeete gleich groß sein?\nBerichten Sie von einer eigenen Erfahrung und beantworten Sie Rückfragen.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Les parcelles doivent-elles être égales ?\nRacontez une expérience et répondez aux questions.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should all garden plots be equal?\nDescribe an experience and answer follow-up questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تتساوى قطع الحديقة؟\nصف تجربة وأجب عن الأسئلة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 2 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-63",
+            "prompt": "Sollten Märkte Lieferungen nur morgens erlauben?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il limiter les livraisons au matin ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should markets restrict deliveries to mornings?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تقتصر التوصيلات على الصباح؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 3 · Planung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m02-64",
+            "prompt": "Eine Gemüselieferung für Ihren Marktstand kam zu spät. Schreiben Sie an den Lieferbetrieb.\nPlanen Sie gemeinsam das weitere Vorgehen. Vereinbaren Sie Aufgaben und einen Termin.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Une livraison est arrivée en retard. Écrivez au fournisseur.\nPlanifiez ensemble la suite, les tâches et un rendez-vous.",
+                "options": []
+              },
+              "en": {
+                "prompt": "A vegetable delivery arrived late. Write to the supplier.\nPlan the next steps together, assigning tasks and a date.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "وصلت شحنة الخضار متأخرة. اكتب للمورد.\nخططوا للخطوات والمهام والموعد معا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

@@ -31,8 +31,8 @@ export function duration(provider:Provider,level:Level,skill:Skill) {
  return formats[provider][level].minutes[skills.indexOf(skill)]
 }
 export type Translation = {prompt?:string;options?:string[];why?:string;notes?:string}
-export type Question = {id:string;prompt:string;options:string[];answer?:number;why?:string;evidence?:string;response_type?:string;rubric?:string[];max_words?:number;translations?:Partial<Record<Language,Translation>>}
-export type Part = {title:string;instruction:string;texts?:{title:string;body:string}[];questions:Question[];translations?:Partial<Record<Language,{instruction?:string;texts?:string[];titles?:string[]}>>;audio_transcript?:string;audio_translations?:Partial<Record<Language,string>>;preview_audio?:string;audio_exam?:{listen_count?:number;preparation_seconds?:number;auto_play?:boolean}}
+export type Question = {id:string;prompt:string;options:string[];answer?:number|string;accepted?:string[];why?:string;evidence?:string;response_type?:string;rubric?:string[];max_words?:number;translations?:Partial<Record<Language,Translation>>}
+export type Part = {title:string;image?:string;instruction:string;texts?:{title:string;body:string}[];questions:Question[];translations?:Partial<Record<Language,{instruction?:string;texts?:string[];titles?:string[]}>>;audio_transcript?:string;audio_translations?:Partial<Record<Language,string>>;preview_audio?:string;audio_exam?:{listen_count?:number;preparation_seconds?:number;auto_play?:boolean}}
 export type Content = {title:string;minutes:number;skill:Skill;parts:Part[]}
 export type Position = {skill:Skill;part:number;question:number}
 export type Session = {version:1;model:number;provider:Provider;level:Level;mode:Mode;scope:Skill|'all';position:Position;answers:Record<string,string|number>;marked:string[];deadline:number|null;finished:boolean;completed:Skill[];pausedRemaining?:number;estimates?:Partial<Record<Skill,number>>}
@@ -43,9 +43,15 @@ export function isSession(value:unknown,p:Provider,l:Level,m:Mode,scope:Skill|'a
  const s=value as Partial<Session>
  return s.version===1&&s.model===model&&s.provider===p&&s.level===l&&s.mode===m&&s.scope===scope&&!!s.position&&skillOrder(p).includes(s.position.skill)&&Number.isInteger(s.position.part)&&s.position.part>=0&&Number.isInteger(s.position.question)&&s.position.question>=0&&!!s.answers&&Array.isArray(s.marked)&&Array.isArray(s.completed)&&typeof s.finished==='boolean'&&(s.deadline===null||typeof s.deadline==='number')
 }
+export function isCorrect(q:Question,value:string|number|undefined){
+ if(typeof q.answer==='number')return value===q.answer
+ if(typeof q.answer!=='string'||typeof value!=='string')return false
+ const normalize=(v:string)=>v.normalize('NFC').trim().toLocaleLowerCase('de').replace(/\s+/g,' ')
+ return [q.answer,...(q.accepted??[])].some(a=>normalize(a)===normalize(value))
+}
 export function score(questions:Question[],answers:Record<string,string|number>,skill:Skill){
- const graded=questions.filter(q=>typeof q.answer==='number')
- const correct=graded.filter(q=>answers[questionKey(skill,q.id)]===q.answer).length
+ const graded=questions.filter(q=>typeof q.answer==='number'||typeof q.answer==='string')
+ const correct=graded.filter(q=>isCorrect(q,answers[questionKey(skill,q.id)])).length
  return {correct,total:graded.length,percent:graded.length?Math.round(correct*100/graded.length):null}
 }
 export function remaining(deadline:number|null,now:number){return deadline===null?null:Math.max(0,Math.ceil((deadline-now)/1000))}

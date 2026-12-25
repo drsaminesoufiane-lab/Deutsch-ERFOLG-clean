@@ -1,0 +1,4105 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Globalverstehen",
+        "instruction": "Ordnen Sie jedem Text eine Überschrift zu.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-1",
+            "prompt": "Text 1",
+            "options": [
+              "Abschluss",
+              "Unterrichtszeit",
+              "Ergebnisse bleiben bei den Lernenden.",
+              "Fehlzeiten",
+              "Kursdauer",
+              "Material",
+              "Anmeldung läuft über die Personalstelle.",
+              "Die Gruppe umfasst maximal zehn Personen.",
+              "Kursgebühr",
+              "Teilzeitkräfte dürfen teilnehmen."
+            ],
+            "answer": 4,
+            "why": "Beleg: Bezahlte Lernzeit motiviert Beschäftigte.",
+            "evidence": "Bezahlte Lernzeit motiviert Beschäftigte.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "fin du cours",
+                  "horaire cours",
+                  "Les résultats restent aux apprenants.",
+                  "absences",
+                  "durée cours",
+                  "supports",
+                  "On s’inscrit auprès des RH.",
+                  "Le groupe compte dix personnes au maximum.",
+                  "frais cours",
+                  "Le temps partiel est admis."
+                ],
+                "why": "Passage justificatif : Le temps payé motive les salariés."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "course end",
+                  "class time",
+                  "Results stay with learners.",
+                  "absences",
+                  "course length",
+                  "materials",
+                  "Register through HR.",
+                  "Groups have at most ten people.",
+                  "course fee",
+                  "Part-time staff may attend."
+                ],
+                "why": "Evidence: Paid learning time motivates staff."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "ختام الدورة",
+                  "وقت الدرس",
+                  "تبقى النتائج لدى المتعلمين.",
+                  "الغياب",
+                  "مدة الدورة",
+                  "المواد",
+                  "التسجيل عبر الموارد البشرية.",
+                  "تضم المجموعة عشرة أشخاص كحد أقصى.",
+                  "رسوم الدورة",
+                  "يسمح لموظفي الدوام الجزئي بالمشاركة."
+                ],
+                "why": "الدليل: يشجع وقت التعلم المدفوع الموظفين."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-2",
+            "prompt": "Text 2",
+            "options": [
+              "Unterrichtszeit",
+              "Teilzeitkräfte dürfen teilnehmen.",
+              "Kursdauer",
+              "Die Gruppe umfasst maximal zehn Personen.",
+              "Abschluss",
+              "Kursgebühr",
+              "Ergebnisse bleiben bei den Lernenden.",
+              "Anmeldung läuft über die Personalstelle.",
+              "Material",
+              "Fehlzeiten"
+            ],
+            "answer": 0,
+            "why": "Beleg: Kleine Gruppen ermöglichen mehr Sprechzeit.",
+            "evidence": "Kleine Gruppen ermöglichen mehr Sprechzeit.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "horaire cours",
+                  "Le temps partiel est admis.",
+                  "durée cours",
+                  "Le groupe compte dix personnes au maximum.",
+                  "fin du cours",
+                  "frais cours",
+                  "Les résultats restent aux apprenants.",
+                  "On s’inscrit auprès des RH.",
+                  "supports",
+                  "absences"
+                ],
+                "why": "Passage justificatif : Les petits groupes favorisent la parole."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "class time",
+                  "Part-time staff may attend.",
+                  "course length",
+                  "Groups have at most ten people.",
+                  "course end",
+                  "course fee",
+                  "Results stay with learners.",
+                  "Register through HR.",
+                  "materials",
+                  "absences"
+                ],
+                "why": "Evidence: Small groups allow more speaking time."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "وقت الدرس",
+                  "يسمح لموظفي الدوام الجزئي بالمشاركة.",
+                  "مدة الدورة",
+                  "تضم المجموعة عشرة أشخاص كحد أقصى.",
+                  "ختام الدورة",
+                  "رسوم الدورة",
+                  "تبقى النتائج لدى المتعلمين.",
+                  "التسجيل عبر الموارد البشرية.",
+                  "المواد",
+                  "الغياب"
+                ],
+                "why": "الدليل: تتيح المجموعات الصغيرة كلاما أكثر."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-3",
+            "prompt": "Text 3",
+            "options": [
+              "Kursdauer",
+              "Unterrichtszeit",
+              "Material",
+              "Abschluss",
+              "Die Gruppe umfasst maximal zehn Personen.",
+              "Kursgebühr",
+              "Ergebnisse bleiben bei den Lernenden.",
+              "Fehlzeiten",
+              "Anmeldung läuft über die Personalstelle.",
+              "Teilzeitkräfte dürfen teilnehmen."
+            ],
+            "answer": 5,
+            "why": "Beleg: Digitale Unterlagen sind flexibel nutzbar.",
+            "evidence": "Digitale Unterlagen sind flexibel nutzbar.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "durée cours",
+                  "horaire cours",
+                  "supports",
+                  "fin du cours",
+                  "Le groupe compte dix personnes au maximum.",
+                  "frais cours",
+                  "Les résultats restent aux apprenants.",
+                  "absences",
+                  "On s’inscrit auprès des RH.",
+                  "Le temps partiel est admis."
+                ],
+                "why": "Passage justificatif : Les supports numériques sont flexibles."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "course length",
+                  "class time",
+                  "materials",
+                  "course end",
+                  "Groups have at most ten people.",
+                  "course fee",
+                  "Results stay with learners.",
+                  "absences",
+                  "Register through HR.",
+                  "Part-time staff may attend."
+                ],
+                "why": "Evidence: Digital materials are flexible."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "مدة الدورة",
+                  "وقت الدرس",
+                  "المواد",
+                  "ختام الدورة",
+                  "تضم المجموعة عشرة أشخاص كحد أقصى.",
+                  "رسوم الدورة",
+                  "تبقى النتائج لدى المتعلمين.",
+                  "الغياب",
+                  "التسجيل عبر الموارد البشرية.",
+                  "يسمح لموظفي الدوام الجزئي بالمشاركة."
+                ],
+                "why": "الدليل: المواد الرقمية مرنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-4",
+            "prompt": "Text 4",
+            "options": [
+              "Teilzeitkräfte dürfen teilnehmen.",
+              "Ergebnisse bleiben bei den Lernenden.",
+              "Abschluss",
+              "Anmeldung läuft über die Personalstelle.",
+              "Kursdauer",
+              "Unterrichtszeit",
+              "Material",
+              "Fehlzeiten",
+              "Kursgebühr",
+              "Die Gruppe umfasst maximal zehn Personen."
+            ],
+            "answer": 6,
+            "why": "Beleg: Teilzeitkräfte sollten gleiche Chancen haben.",
+            "evidence": "Teilzeitkräfte sollten gleiche Chancen haben.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "Le temps partiel est admis.",
+                  "Les résultats restent aux apprenants.",
+                  "fin du cours",
+                  "On s’inscrit auprès des RH.",
+                  "durée cours",
+                  "horaire cours",
+                  "supports",
+                  "absences",
+                  "frais cours",
+                  "Le groupe compte dix personnes au maximum."
+                ],
+                "why": "Passage justificatif : Le temps partiel mérite les mêmes chances."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "Part-time staff may attend.",
+                  "Results stay with learners.",
+                  "course end",
+                  "Register through HR.",
+                  "course length",
+                  "class time",
+                  "materials",
+                  "absences",
+                  "course fee",
+                  "Groups have at most ten people."
+                ],
+                "why": "Evidence: Part-timers deserve equal chances."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "يسمح لموظفي الدوام الجزئي بالمشاركة.",
+                  "تبقى النتائج لدى المتعلمين.",
+                  "ختام الدورة",
+                  "التسجيل عبر الموارد البشرية.",
+                  "مدة الدورة",
+                  "وقت الدرس",
+                  "المواد",
+                  "الغياب",
+                  "رسوم الدورة",
+                  "تضم المجموعة عشرة أشخاص كحد أقصى."
+                ],
+                "why": "الدليل: يستحق موظفو الجزئي فرصا متساوية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-5",
+            "prompt": "Text 5",
+            "options": [
+              "Die Gruppe umfasst maximal zehn Personen.",
+              "Ergebnisse bleiben bei den Lernenden.",
+              "Kursgebühr",
+              "Kursdauer",
+              "Teilzeitkräfte dürfen teilnehmen.",
+              "Material",
+              "Unterrichtszeit",
+              "Abschluss",
+              "Fehlzeiten",
+              "Anmeldung läuft über die Personalstelle."
+            ],
+            "answer": 8,
+            "why": "Beleg: Ergebnisse gehören nicht in Personalakten.",
+            "evidence": "Ergebnisse gehören nicht in Personalakten.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "Le groupe compte dix personnes au maximum.",
+                  "Les résultats restent aux apprenants.",
+                  "frais cours",
+                  "durée cours",
+                  "Le temps partiel est admis.",
+                  "supports",
+                  "horaire cours",
+                  "fin du cours",
+                  "absences",
+                  "On s’inscrit auprès des RH."
+                ],
+                "why": "Passage justificatif : Les résultats ne vont pas au dossier RH."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "Groups have at most ten people.",
+                  "Results stay with learners.",
+                  "course fee",
+                  "course length",
+                  "Part-time staff may attend.",
+                  "materials",
+                  "class time",
+                  "course end",
+                  "absences",
+                  "Register through HR."
+                ],
+                "why": "Evidence: Results do not belong in personnel files."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "تضم المجموعة عشرة أشخاص كحد أقصى.",
+                  "تبقى النتائج لدى المتعلمين.",
+                  "رسوم الدورة",
+                  "مدة الدورة",
+                  "يسمح لموظفي الدوام الجزئي بالمشاركة.",
+                  "المواد",
+                  "وقت الدرس",
+                  "ختام الدورة",
+                  "الغياب",
+                  "التسجيل عبر الموارد البشرية."
+                ],
+                "why": "الدليل: لا توضع النتائج في ملفات الموظفين."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez un titre à chaque texte.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "durée cours",
+              "horaire cours",
+              "frais cours",
+              "supports",
+              "absences",
+              "fin du cours",
+              "On s’inscrit auprès des RH.",
+              "Le groupe compte dix personnes au maximum.",
+              "Le temps partiel est admis.",
+              "Les résultats restent aux apprenants.",
+              "Le temps payé motive les salariés.\nLes petits groupes favorisent la parole.\nLes supports numériques sont flexibles.\nLe temps partiel mérite les mêmes chances.\nLes résultats ne vont pas au dossier RH."
+            ]
+          },
+          "en": {
+            "instruction": "Match each text to a heading.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "course length",
+              "class time",
+              "course fee",
+              "materials",
+              "absences",
+              "course end",
+              "Register through HR.",
+              "Groups have at most ten people.",
+              "Part-time staff may attend.",
+              "Results stay with learners.",
+              "Paid learning time motivates staff.\nSmall groups allow more speaking time.\nDigital materials are flexible.\nPart-timers deserve equal chances.\nResults do not belong in personnel files."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق كل نص بعنوان.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "مدة الدورة",
+              "وقت الدرس",
+              "رسوم الدورة",
+              "المواد",
+              "الغياب",
+              "ختام الدورة",
+              "التسجيل عبر الموارد البشرية.",
+              "تضم المجموعة عشرة أشخاص كحد أقصى.",
+              "يسمح لموظفي الدوام الجزئي بالمشاركة.",
+              "تبقى النتائج لدى المتعلمين.",
+              "يشجع وقت التعلم المدفوع الموظفين.\nتتيح المجموعات الصغيرة كلاما أكثر.\nالمواد الرقمية مرنة.\nيستحق موظفو الجزئي فرصا متساوية.\nلا توضع النتائج في ملفات الموظفين."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Kursdauer"
+          },
+          {
+            "title": "B",
+            "body": "Unterrichtszeit"
+          },
+          {
+            "title": "C",
+            "body": "Kursgebühr"
+          },
+          {
+            "title": "D",
+            "body": "Material"
+          },
+          {
+            "title": "E",
+            "body": "Fehlzeiten"
+          },
+          {
+            "title": "F",
+            "body": "Abschluss"
+          },
+          {
+            "title": "G",
+            "body": "Anmeldung läuft über die Personalstelle."
+          },
+          {
+            "title": "H",
+            "body": "Die Gruppe umfasst maximal zehn Personen."
+          },
+          {
+            "title": "I",
+            "body": "Teilzeitkräfte dürfen teilnehmen."
+          },
+          {
+            "title": "J",
+            "body": "Ergebnisse bleiben bei den Lernenden."
+          },
+          {
+            "title": "Texte 1–5",
+            "body": "Bezahlte Lernzeit motiviert Beschäftigte.\nKleine Gruppen ermöglichen mehr Sprechzeit.\nDigitale Unterlagen sind flexibel nutzbar.\nTeilzeitkräfte sollten gleiche Chancen haben.\nErgebnisse gehören nicht in Personalakten."
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Detailverstehen",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-6",
+            "prompt": "Kursdauer",
+            "options": [
+              "Der Kurs dauert acht Wochen.",
+              "Die Firma übernimmt die Kursgebühr.",
+              "Bei Fehlzeiten gibt es Aufgaben zum Nachholen."
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Kurs dauert acht Wochen.",
+            "evidence": "Der Kurs dauert acht Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "durée cours",
+                "options": [
+                  "Le cours dure huit semaines.",
+                  "L’entreprise paie les frais.",
+                  "Des exercices permettent de rattraper."
+                ],
+                "why": "Passage justificatif : Le cours dure huit semaines."
+              },
+              "en": {
+                "prompt": "course length",
+                "options": [
+                  "The course lasts eight weeks.",
+                  "The company pays the fee.",
+                  "Catch-up tasks cover absences."
+                ],
+                "why": "Evidence: The course lasts eight weeks."
+              },
+              "ar": {
+                "prompt": "مدة الدورة",
+                "options": [
+                  "تستمر الدورة ثمانية أسابيع.",
+                  "تدفع الشركة الرسوم.",
+                  "توجد تمارين للتعويض."
+                ],
+                "why": "الدليل: تستمر الدورة ثمانية أسابيع."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-7",
+            "prompt": "Unterrichtszeit",
+            "options": [
+              "Unterricht ist mittwochs um fünfzehn Uhr.",
+              "Material wird digital bereitgestellt.",
+              "Am Ende wird ein Gespräch geführt."
+            ],
+            "answer": 0,
+            "why": "Beleg: Unterricht ist mittwochs um fünfzehn Uhr.",
+            "evidence": "Unterricht ist mittwochs um fünfzehn Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "horaire cours",
+                "options": [
+                  "Le cours est le mercredi à quinze heures.",
+                  "Les supports sont numériques.",
+                  "Un entretien termine le cours."
+                ],
+                "why": "Passage justificatif : Le cours est le mercredi à quinze heures."
+              },
+              "en": {
+                "prompt": "class time",
+                "options": [
+                  "Classes are Wednesdays at three.",
+                  "Materials are digital.",
+                  "A conversation ends the course."
+                ],
+                "why": "Evidence: Classes are Wednesdays at three."
+              },
+              "ar": {
+                "prompt": "وقت الدرس",
+                "options": [
+                  "الدرس الأربعاء الثالثة.",
+                  "تتاح المواد رقميا.",
+                  "تختتم الدورة بمحادثة."
+                ],
+                "why": "الدليل: الدرس الأربعاء الثالثة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-8",
+            "prompt": "Kursgebühr",
+            "options": [
+              "Bei Fehlzeiten gibt es Aufgaben zum Nachholen.",
+              "Der Kurs dauert acht Wochen.",
+              "Die Firma übernimmt die Kursgebühr."
+            ],
+            "answer": 2,
+            "why": "Beleg: Die Firma übernimmt die Kursgebühr.",
+            "evidence": "Die Firma übernimmt die Kursgebühr.",
+            "translations": {
+              "fr": {
+                "prompt": "frais cours",
+                "options": [
+                  "Des exercices permettent de rattraper.",
+                  "Le cours dure huit semaines.",
+                  "L’entreprise paie les frais."
+                ],
+                "why": "Passage justificatif : L’entreprise paie les frais."
+              },
+              "en": {
+                "prompt": "course fee",
+                "options": [
+                  "Catch-up tasks cover absences.",
+                  "The course lasts eight weeks.",
+                  "The company pays the fee."
+                ],
+                "why": "Evidence: The company pays the fee."
+              },
+              "ar": {
+                "prompt": "رسوم الدورة",
+                "options": [
+                  "توجد تمارين للتعويض.",
+                  "تستمر الدورة ثمانية أسابيع.",
+                  "تدفع الشركة الرسوم."
+                ],
+                "why": "الدليل: تدفع الشركة الرسوم."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-9",
+            "prompt": "Material",
+            "options": [
+              "Unterricht ist mittwochs um fünfzehn Uhr.",
+              "Am Ende wird ein Gespräch geführt.",
+              "Material wird digital bereitgestellt."
+            ],
+            "answer": 2,
+            "why": "Beleg: Material wird digital bereitgestellt.",
+            "evidence": "Material wird digital bereitgestellt.",
+            "translations": {
+              "fr": {
+                "prompt": "supports",
+                "options": [
+                  "Le cours est le mercredi à quinze heures.",
+                  "Un entretien termine le cours.",
+                  "Les supports sont numériques."
+                ],
+                "why": "Passage justificatif : Les supports sont numériques."
+              },
+              "en": {
+                "prompt": "materials",
+                "options": [
+                  "Classes are Wednesdays at three.",
+                  "A conversation ends the course.",
+                  "Materials are digital."
+                ],
+                "why": "Evidence: Materials are digital."
+              },
+              "ar": {
+                "prompt": "المواد",
+                "options": [
+                  "الدرس الأربعاء الثالثة.",
+                  "تختتم الدورة بمحادثة.",
+                  "تتاح المواد رقميا."
+                ],
+                "why": "الدليل: تتاح المواد رقميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-10",
+            "prompt": "Fehlzeiten",
+            "options": [
+              "Die Firma übernimmt die Kursgebühr.",
+              "Bei Fehlzeiten gibt es Aufgaben zum Nachholen.",
+              "Der Kurs dauert acht Wochen."
+            ],
+            "answer": 1,
+            "why": "Beleg: Bei Fehlzeiten gibt es Aufgaben zum Nachholen.",
+            "evidence": "Bei Fehlzeiten gibt es Aufgaben zum Nachholen.",
+            "translations": {
+              "fr": {
+                "prompt": "absences",
+                "options": [
+                  "L’entreprise paie les frais.",
+                  "Des exercices permettent de rattraper.",
+                  "Le cours dure huit semaines."
+                ],
+                "why": "Passage justificatif : Des exercices permettent de rattraper."
+              },
+              "en": {
+                "prompt": "absences",
+                "options": [
+                  "The company pays the fee.",
+                  "Catch-up tasks cover absences.",
+                  "The course lasts eight weeks."
+                ],
+                "why": "Evidence: Catch-up tasks cover absences."
+              },
+              "ar": {
+                "prompt": "الغياب",
+                "options": [
+                  "تدفع الشركة الرسوم.",
+                  "توجد تمارين للتعويض.",
+                  "تستمر الدورة ثمانية أسابيع."
+                ],
+                "why": "الدليل: توجد تمارين للتعويض."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le rapport et choisissez A, B ou C.",
+            "titles": [
+              "Cours de langue en entreprise"
+            ],
+            "texts": [
+              "Une entreprise lance des cours de langue. Les RH coordonnent la participation avec les responsables. Le cours dure huit semaines. Le cours est le mercredi à quinze heures. L’entreprise paie les frais. Les supports sont numériques. Des exercices permettent de rattraper. Un entretien termine le cours."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Workplace language courses"
+            ],
+            "texts": [
+              "A company introduces language courses. HR coordinates attendance with shift supervisors. The course lasts eight weeks. Classes are Wednesdays at three. The company pays the fee. Materials are digital. Catch-up tasks cover absences. A conversation ends the course."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "دورات لغة في الشركة"
+            ],
+            "texts": [
+              "تقدم شركة دورات لغة. تنسق الموارد البشرية المشاركة مع مسؤولي المناوبات. تستمر الدورة ثمانية أسابيع. الدرس الأربعاء الثالثة. تدفع الشركة الرسوم. تتاح المواد رقميا. توجد تمارين للتعويض. تختتم الدورة بمحادثة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Sprachkurse im Betrieb",
+            "body": "Ein Unternehmen führt Sprachkurse ein, damit Beschäftigte im Alltag sicherer kommunizieren. Die Personalstelle koordiniert die Teilnahme mit den Schichtleitungen. Der Kurs dauert acht Wochen. Unterricht ist mittwochs um fünfzehn Uhr. Die Firma übernimmt die Kursgebühr. Material wird digital bereitgestellt. Bei Fehlzeiten gibt es Aufgaben zum Nachholen. Am Ende wird ein Gespräch geführt."
+          }
+        ]
+      },
+      {
+        "title": "Teil 3 · Selektives Verstehen",
+        "instruction": "Ordnen Sie die Situationen den Anzeigen A–L zu. Wenn keine passt, wählen Sie X.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-11",
+            "prompt": "Material",
+            "options": [
+              "F",
+              "D",
+              "G",
+              "E",
+              "X",
+              "H",
+              "K",
+              "I",
+              "J",
+              "L",
+              "B",
+              "C",
+              "A"
+            ],
+            "answer": 9,
+            "why": "Beleg: Material wird digital bereitgestellt.",
+            "evidence": "Material wird digital bereitgestellt.",
+            "translations": {
+              "fr": {
+                "prompt": "supports",
+                "options": [
+                  "F",
+                  "D",
+                  "G",
+                  "E",
+                  "X",
+                  "H",
+                  "K",
+                  "I",
+                  "J",
+                  "L",
+                  "B",
+                  "C",
+                  "A"
+                ],
+                "why": "Passage justificatif : Les supports sont numériques."
+              },
+              "en": {
+                "prompt": "materials",
+                "options": [
+                  "F",
+                  "D",
+                  "G",
+                  "E",
+                  "X",
+                  "H",
+                  "K",
+                  "I",
+                  "J",
+                  "L",
+                  "B",
+                  "C",
+                  "A"
+                ],
+                "why": "Evidence: Materials are digital."
+              },
+              "ar": {
+                "prompt": "المواد",
+                "options": [
+                  "F",
+                  "D",
+                  "G",
+                  "E",
+                  "X",
+                  "H",
+                  "K",
+                  "I",
+                  "J",
+                  "L",
+                  "B",
+                  "C",
+                  "A"
+                ],
+                "why": "الدليل: تتاح المواد رقميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-12",
+            "prompt": "Die Gruppe umfasst maximal zehn Personen.",
+            "options": [
+              "C",
+              "F",
+              "D",
+              "H",
+              "I",
+              "B",
+              "L",
+              "A",
+              "J",
+              "X",
+              "K",
+              "G",
+              "E"
+            ],
+            "answer": 11,
+            "why": "Beleg: Die Gruppe umfasst maximal zehn Personen.",
+            "evidence": "Die Gruppe umfasst maximal zehn Personen.",
+            "translations": {
+              "fr": {
+                "prompt": "Le groupe compte dix personnes au maximum.",
+                "options": [
+                  "C",
+                  "F",
+                  "D",
+                  "H",
+                  "I",
+                  "B",
+                  "L",
+                  "A",
+                  "J",
+                  "X",
+                  "K",
+                  "G",
+                  "E"
+                ],
+                "why": "Passage justificatif : Le groupe compte dix personnes au maximum."
+              },
+              "en": {
+                "prompt": "Groups have at most ten people.",
+                "options": [
+                  "C",
+                  "F",
+                  "D",
+                  "H",
+                  "I",
+                  "B",
+                  "L",
+                  "A",
+                  "J",
+                  "X",
+                  "K",
+                  "G",
+                  "E"
+                ],
+                "why": "Evidence: Groups have at most ten people."
+              },
+              "ar": {
+                "prompt": "تضم المجموعة عشرة أشخاص كحد أقصى.",
+                "options": [
+                  "C",
+                  "F",
+                  "D",
+                  "H",
+                  "I",
+                  "B",
+                  "L",
+                  "A",
+                  "J",
+                  "X",
+                  "K",
+                  "G",
+                  "E"
+                ],
+                "why": "الدليل: تضم المجموعة عشرة أشخاص كحد أقصى."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-13",
+            "prompt": "Kursgebühr",
+            "options": [
+              "X",
+              "L",
+              "H",
+              "J",
+              "C",
+              "I",
+              "B",
+              "K",
+              "D",
+              "E",
+              "G",
+              "A",
+              "F"
+            ],
+            "answer": 12,
+            "why": "Beleg: Die Firma übernimmt die Kursgebühr.",
+            "evidence": "Die Firma übernimmt die Kursgebühr.",
+            "translations": {
+              "fr": {
+                "prompt": "frais cours",
+                "options": [
+                  "X",
+                  "L",
+                  "H",
+                  "J",
+                  "C",
+                  "I",
+                  "B",
+                  "K",
+                  "D",
+                  "E",
+                  "G",
+                  "A",
+                  "F"
+                ],
+                "why": "Passage justificatif : L’entreprise paie les frais."
+              },
+              "en": {
+                "prompt": "course fee",
+                "options": [
+                  "X",
+                  "L",
+                  "H",
+                  "J",
+                  "C",
+                  "I",
+                  "B",
+                  "K",
+                  "D",
+                  "E",
+                  "G",
+                  "A",
+                  "F"
+                ],
+                "why": "Evidence: The company pays the fee."
+              },
+              "ar": {
+                "prompt": "رسوم الدورة",
+                "options": [
+                  "X",
+                  "L",
+                  "H",
+                  "J",
+                  "C",
+                  "I",
+                  "B",
+                  "K",
+                  "D",
+                  "E",
+                  "G",
+                  "A",
+                  "F"
+                ],
+                "why": "الدليل: تدفع الشركة الرسوم."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-14",
+            "prompt": "Unterrichtszeit",
+            "options": [
+              "H",
+              "L",
+              "B",
+              "I",
+              "F",
+              "C",
+              "J",
+              "A",
+              "G",
+              "K",
+              "E",
+              "X",
+              "D"
+            ],
+            "answer": 9,
+            "why": "Beleg: Unterricht ist mittwochs um fünfzehn Uhr.",
+            "evidence": "Unterricht ist mittwochs um fünfzehn Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "horaire cours",
+                "options": [
+                  "H",
+                  "L",
+                  "B",
+                  "I",
+                  "F",
+                  "C",
+                  "J",
+                  "A",
+                  "G",
+                  "K",
+                  "E",
+                  "X",
+                  "D"
+                ],
+                "why": "Passage justificatif : Le cours est le mercredi à quinze heures."
+              },
+              "en": {
+                "prompt": "class time",
+                "options": [
+                  "H",
+                  "L",
+                  "B",
+                  "I",
+                  "F",
+                  "C",
+                  "J",
+                  "A",
+                  "G",
+                  "K",
+                  "E",
+                  "X",
+                  "D"
+                ],
+                "why": "Evidence: Classes are Wednesdays at three."
+              },
+              "ar": {
+                "prompt": "وقت الدرس",
+                "options": [
+                  "H",
+                  "L",
+                  "B",
+                  "I",
+                  "F",
+                  "C",
+                  "J",
+                  "A",
+                  "G",
+                  "K",
+                  "E",
+                  "X",
+                  "D"
+                ],
+                "why": "الدليل: الدرس الأربعاء الثالثة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-15",
+            "prompt": "Fehlzeiten",
+            "options": [
+              "F",
+              "I",
+              "B",
+              "G",
+              "X",
+              "A",
+              "L",
+              "H",
+              "E",
+              "J",
+              "K",
+              "D",
+              "C"
+            ],
+            "answer": 2,
+            "why": "Beleg: Bei Fehlzeiten gibt es Aufgaben zum Nachholen.",
+            "evidence": "Bei Fehlzeiten gibt es Aufgaben zum Nachholen.",
+            "translations": {
+              "fr": {
+                "prompt": "absences",
+                "options": [
+                  "F",
+                  "I",
+                  "B",
+                  "G",
+                  "X",
+                  "A",
+                  "L",
+                  "H",
+                  "E",
+                  "J",
+                  "K",
+                  "D",
+                  "C"
+                ],
+                "why": "Passage justificatif : Des exercices permettent de rattraper."
+              },
+              "en": {
+                "prompt": "absences",
+                "options": [
+                  "F",
+                  "I",
+                  "B",
+                  "G",
+                  "X",
+                  "A",
+                  "L",
+                  "H",
+                  "E",
+                  "J",
+                  "K",
+                  "D",
+                  "C"
+                ],
+                "why": "Evidence: Catch-up tasks cover absences."
+              },
+              "ar": {
+                "prompt": "الغياب",
+                "options": [
+                  "F",
+                  "I",
+                  "B",
+                  "G",
+                  "X",
+                  "A",
+                  "L",
+                  "H",
+                  "E",
+                  "J",
+                  "K",
+                  "D",
+                  "C"
+                ],
+                "why": "الدليل: توجد تمارين للتعويض."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-16",
+            "prompt": "Ich möchte einen Kurs in Spanien besuchen.",
+            "options": [
+              "I",
+              "F",
+              "G",
+              "C",
+              "X",
+              "E",
+              "J",
+              "H",
+              "A",
+              "B",
+              "L",
+              "D",
+              "K"
+            ],
+            "answer": 4,
+            "why": "Beleg: Anmeldung läuft über die Personalstelle. Die Gruppe umfasst maximal zehn Personen. Teilzeitkräfte dürfen teilnehmen. Ergebnisse bleiben bei den Lernenden. Der Kurs dauert acht Wochen. Unterricht ist mittwochs um fünfzehn Uhr. Die Firma übernimmt die Kursgebühr. Material wird digital bereitgestellt. Bei Fehlzeiten gibt es Aufgaben zum Nachholen. Am Ende wird ein Gespräch geführt. Für Anfänger gibt es ein Einstufungsgespräch. Fragen zum Unterricht gehen an die Kursleitung.",
+            "evidence": "Anmeldung läuft über die Personalstelle. Die Gruppe umfasst maximal zehn Personen. Teilzeitkräfte dürfen teilnehmen. Ergebnisse bleiben bei den Lernenden. Der Kurs dauert acht Wochen. Unterricht ist mittwochs um fünfzehn Uhr. Die Firma übernimmt die Kursgebühr. Material wird digital bereitgestellt. Bei Fehlzeiten gibt es Aufgaben zum Nachholen. Am Ende wird ein Gespräch geführt. Für Anfänger gibt es ein Einstufungsgespräch. Fragen zum Unterricht gehen an die Kursleitung.",
+            "translations": {
+              "fr": {
+                "prompt": "Je veux suivre un cours en Espagne.",
+                "options": [
+                  "I",
+                  "F",
+                  "G",
+                  "C",
+                  "X",
+                  "E",
+                  "J",
+                  "H",
+                  "A",
+                  "B",
+                  "L",
+                  "D",
+                  "K"
+                ],
+                "why": "Passage justificatif : On s’inscrit auprès des RH. Le groupe compte dix personnes au maximum. Le temps partiel est admis. Les résultats restent aux apprenants. Le cours dure huit semaines. Le cours est le mercredi à quinze heures. L’entreprise paie les frais. Les supports sont numériques. Des exercices permettent de rattraper. Un entretien termine le cours. Les débutants ont un entretien de niveau. Les questions vont au responsable du cours."
+              },
+              "en": {
+                "prompt": "I want to attend a course in Spain.",
+                "options": [
+                  "I",
+                  "F",
+                  "G",
+                  "C",
+                  "X",
+                  "E",
+                  "J",
+                  "H",
+                  "A",
+                  "B",
+                  "L",
+                  "D",
+                  "K"
+                ],
+                "why": "Evidence: Register through HR. Groups have at most ten people. Part-time staff may attend. Results stay with learners. The course lasts eight weeks. Classes are Wednesdays at three. The company pays the fee. Materials are digital. Catch-up tasks cover absences. A conversation ends the course. Beginners have a placement interview. Class questions go to the course leader."
+              },
+              "ar": {
+                "prompt": "أريد دورة في إسبانيا.",
+                "options": [
+                  "I",
+                  "F",
+                  "G",
+                  "C",
+                  "X",
+                  "E",
+                  "J",
+                  "H",
+                  "A",
+                  "B",
+                  "L",
+                  "D",
+                  "K"
+                ],
+                "why": "الدليل: التسجيل عبر الموارد البشرية. تضم المجموعة عشرة أشخاص كحد أقصى. يسمح لموظفي الدوام الجزئي بالمشاركة. تبقى النتائج لدى المتعلمين. تستمر الدورة ثمانية أسابيع. الدرس الأربعاء الثالثة. تدفع الشركة الرسوم. تتاح المواد رقميا. توجد تمارين للتعويض. تختتم الدورة بمحادثة. للمبتدئين مقابلة لتحديد المستوى. ترسل أسئلة الدرس لمسؤول الدورة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-17",
+            "prompt": "Kursdauer",
+            "options": [
+              "E",
+              "K",
+              "G",
+              "I",
+              "F",
+              "B",
+              "C",
+              "H",
+              "A",
+              "D",
+              "J",
+              "L",
+              "X"
+            ],
+            "answer": 6,
+            "why": "Beleg: Der Kurs dauert acht Wochen.",
+            "evidence": "Der Kurs dauert acht Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "durée cours",
+                "options": [
+                  "E",
+                  "K",
+                  "G",
+                  "I",
+                  "F",
+                  "B",
+                  "C",
+                  "H",
+                  "A",
+                  "D",
+                  "J",
+                  "L",
+                  "X"
+                ],
+                "why": "Passage justificatif : Le cours dure huit semaines."
+              },
+              "en": {
+                "prompt": "course length",
+                "options": [
+                  "E",
+                  "K",
+                  "G",
+                  "I",
+                  "F",
+                  "B",
+                  "C",
+                  "H",
+                  "A",
+                  "D",
+                  "J",
+                  "L",
+                  "X"
+                ],
+                "why": "Evidence: The course lasts eight weeks."
+              },
+              "ar": {
+                "prompt": "مدة الدورة",
+                "options": [
+                  "E",
+                  "K",
+                  "G",
+                  "I",
+                  "F",
+                  "B",
+                  "C",
+                  "H",
+                  "A",
+                  "D",
+                  "J",
+                  "L",
+                  "X"
+                ],
+                "why": "الدليل: تستمر الدورة ثمانية أسابيع."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-18",
+            "prompt": "Ich suche eine Übersetzung für einen Vertrag.",
+            "options": [
+              "G",
+              "E",
+              "J",
+              "H",
+              "A",
+              "L",
+              "C",
+              "F",
+              "X",
+              "D",
+              "K",
+              "I",
+              "B"
+            ],
+            "answer": 8,
+            "why": "Beleg: Anmeldung läuft über die Personalstelle. Die Gruppe umfasst maximal zehn Personen. Teilzeitkräfte dürfen teilnehmen. Ergebnisse bleiben bei den Lernenden. Der Kurs dauert acht Wochen. Unterricht ist mittwochs um fünfzehn Uhr. Die Firma übernimmt die Kursgebühr. Material wird digital bereitgestellt. Bei Fehlzeiten gibt es Aufgaben zum Nachholen. Am Ende wird ein Gespräch geführt. Für Anfänger gibt es ein Einstufungsgespräch. Fragen zum Unterricht gehen an die Kursleitung.",
+            "evidence": "Anmeldung läuft über die Personalstelle. Die Gruppe umfasst maximal zehn Personen. Teilzeitkräfte dürfen teilnehmen. Ergebnisse bleiben bei den Lernenden. Der Kurs dauert acht Wochen. Unterricht ist mittwochs um fünfzehn Uhr. Die Firma übernimmt die Kursgebühr. Material wird digital bereitgestellt. Bei Fehlzeiten gibt es Aufgaben zum Nachholen. Am Ende wird ein Gespräch geführt. Für Anfänger gibt es ein Einstufungsgespräch. Fragen zum Unterricht gehen an die Kursleitung.",
+            "translations": {
+              "fr": {
+                "prompt": "Je cherche la traduction d’un contrat.",
+                "options": [
+                  "G",
+                  "E",
+                  "J",
+                  "H",
+                  "A",
+                  "L",
+                  "C",
+                  "F",
+                  "X",
+                  "D",
+                  "K",
+                  "I",
+                  "B"
+                ],
+                "why": "Passage justificatif : On s’inscrit auprès des RH. Le groupe compte dix personnes au maximum. Le temps partiel est admis. Les résultats restent aux apprenants. Le cours dure huit semaines. Le cours est le mercredi à quinze heures. L’entreprise paie les frais. Les supports sont numériques. Des exercices permettent de rattraper. Un entretien termine le cours. Les débutants ont un entretien de niveau. Les questions vont au responsable du cours."
+              },
+              "en": {
+                "prompt": "I need a contract translated.",
+                "options": [
+                  "G",
+                  "E",
+                  "J",
+                  "H",
+                  "A",
+                  "L",
+                  "C",
+                  "F",
+                  "X",
+                  "D",
+                  "K",
+                  "I",
+                  "B"
+                ],
+                "why": "Evidence: Register through HR. Groups have at most ten people. Part-time staff may attend. Results stay with learners. The course lasts eight weeks. Classes are Wednesdays at three. The company pays the fee. Materials are digital. Catch-up tasks cover absences. A conversation ends the course. Beginners have a placement interview. Class questions go to the course leader."
+              },
+              "ar": {
+                "prompt": "أحتاج ترجمة عقد.",
+                "options": [
+                  "G",
+                  "E",
+                  "J",
+                  "H",
+                  "A",
+                  "L",
+                  "C",
+                  "F",
+                  "X",
+                  "D",
+                  "K",
+                  "I",
+                  "B"
+                ],
+                "why": "الدليل: التسجيل عبر الموارد البشرية. تضم المجموعة عشرة أشخاص كحد أقصى. يسمح لموظفي الدوام الجزئي بالمشاركة. تبقى النتائج لدى المتعلمين. تستمر الدورة ثمانية أسابيع. الدرس الأربعاء الثالثة. تدفع الشركة الرسوم. تتاح المواد رقميا. توجد تمارين للتعويض. تختتم الدورة بمحادثة. للمبتدئين مقابلة لتحديد المستوى. ترسل أسئلة الدرس لمسؤول الدورة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-19",
+            "prompt": "Anmeldung läuft über die Personalstelle.",
+            "options": [
+              "C",
+              "F",
+              "I",
+              "J",
+              "G",
+              "H",
+              "E",
+              "K",
+              "B",
+              "D",
+              "L",
+              "A",
+              "X"
+            ],
+            "answer": 9,
+            "why": "Beleg: Anmeldung läuft über die Personalstelle.",
+            "evidence": "Anmeldung läuft über die Personalstelle.",
+            "translations": {
+              "fr": {
+                "prompt": "On s’inscrit auprès des RH.",
+                "options": [
+                  "C",
+                  "F",
+                  "I",
+                  "J",
+                  "G",
+                  "H",
+                  "E",
+                  "K",
+                  "B",
+                  "D",
+                  "L",
+                  "A",
+                  "X"
+                ],
+                "why": "Passage justificatif : On s’inscrit auprès des RH."
+              },
+              "en": {
+                "prompt": "Register through HR.",
+                "options": [
+                  "C",
+                  "F",
+                  "I",
+                  "J",
+                  "G",
+                  "H",
+                  "E",
+                  "K",
+                  "B",
+                  "D",
+                  "L",
+                  "A",
+                  "X"
+                ],
+                "why": "Evidence: Register through HR."
+              },
+              "ar": {
+                "prompt": "التسجيل عبر الموارد البشرية.",
+                "options": [
+                  "C",
+                  "F",
+                  "I",
+                  "J",
+                  "G",
+                  "H",
+                  "E",
+                  "K",
+                  "B",
+                  "D",
+                  "L",
+                  "A",
+                  "X"
+                ],
+                "why": "الدليل: التسجيل عبر الموارد البشرية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-20",
+            "prompt": "Teilzeitkräfte dürfen teilnehmen.",
+            "options": [
+              "B",
+              "F",
+              "L",
+              "G",
+              "K",
+              "I",
+              "D",
+              "J",
+              "E",
+              "H",
+              "A",
+              "X",
+              "C"
+            ],
+            "answer": 10,
+            "why": "Beleg: Teilzeitkräfte dürfen teilnehmen.",
+            "evidence": "Teilzeitkräfte dürfen teilnehmen.",
+            "translations": {
+              "fr": {
+                "prompt": "Le temps partiel est admis.",
+                "options": [
+                  "B",
+                  "F",
+                  "L",
+                  "G",
+                  "K",
+                  "I",
+                  "D",
+                  "J",
+                  "E",
+                  "H",
+                  "A",
+                  "X",
+                  "C"
+                ],
+                "why": "Passage justificatif : Le temps partiel est admis."
+              },
+              "en": {
+                "prompt": "Part-time staff may attend.",
+                "options": [
+                  "B",
+                  "F",
+                  "L",
+                  "G",
+                  "K",
+                  "I",
+                  "D",
+                  "J",
+                  "E",
+                  "H",
+                  "A",
+                  "X",
+                  "C"
+                ],
+                "why": "Evidence: Part-time staff may attend."
+              },
+              "ar": {
+                "prompt": "يسمح لموظفي الدوام الجزئي بالمشاركة.",
+                "options": [
+                  "B",
+                  "F",
+                  "L",
+                  "G",
+                  "K",
+                  "I",
+                  "D",
+                  "J",
+                  "E",
+                  "H",
+                  "A",
+                  "X",
+                  "C"
+                ],
+                "why": "الدليل: يسمح لموظفي الدوام الجزئي بالمشاركة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les situations aux annonces A–L ou choisissez X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "Le temps partiel est admis.",
+              "Des exercices permettent de rattraper.",
+              "Le cours dure huit semaines.",
+              "On s’inscrit auprès des RH.",
+              "Un entretien termine le cours.",
+              "L’entreprise paie les frais.",
+              "Le groupe compte dix personnes au maximum.",
+              "Les résultats restent aux apprenants.",
+              "Les débutants ont un entretien de niveau.",
+              "Les questions vont au responsable du cours.",
+              "Le cours est le mercredi à quinze heures.",
+              "Les supports sont numériques."
+            ]
+          },
+          "en": {
+            "instruction": "Match situations to notices A–L or choose X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "Part-time staff may attend.",
+              "Catch-up tasks cover absences.",
+              "The course lasts eight weeks.",
+              "Register through HR.",
+              "A conversation ends the course.",
+              "The company pays the fee.",
+              "Groups have at most ten people.",
+              "Results stay with learners.",
+              "Beginners have a placement interview.",
+              "Class questions go to the course leader.",
+              "Classes are Wednesdays at three.",
+              "Materials are digital."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق المواقف مع الإعلانات A–L أو اختر X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "يسمح لموظفي الدوام الجزئي بالمشاركة.",
+              "توجد تمارين للتعويض.",
+              "تستمر الدورة ثمانية أسابيع.",
+              "التسجيل عبر الموارد البشرية.",
+              "تختتم الدورة بمحادثة.",
+              "تدفع الشركة الرسوم.",
+              "تضم المجموعة عشرة أشخاص كحد أقصى.",
+              "تبقى النتائج لدى المتعلمين.",
+              "للمبتدئين مقابلة لتحديد المستوى.",
+              "ترسل أسئلة الدرس لمسؤول الدورة.",
+              "الدرس الأربعاء الثالثة.",
+              "تتاح المواد رقميا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Teilzeitkräfte dürfen teilnehmen."
+          },
+          {
+            "title": "B",
+            "body": "Bei Fehlzeiten gibt es Aufgaben zum Nachholen."
+          },
+          {
+            "title": "C",
+            "body": "Der Kurs dauert acht Wochen."
+          },
+          {
+            "title": "D",
+            "body": "Anmeldung läuft über die Personalstelle."
+          },
+          {
+            "title": "E",
+            "body": "Am Ende wird ein Gespräch geführt."
+          },
+          {
+            "title": "F",
+            "body": "Die Firma übernimmt die Kursgebühr."
+          },
+          {
+            "title": "G",
+            "body": "Die Gruppe umfasst maximal zehn Personen."
+          },
+          {
+            "title": "H",
+            "body": "Ergebnisse bleiben bei den Lernenden."
+          },
+          {
+            "title": "I",
+            "body": "Für Anfänger gibt es ein Einstufungsgespräch."
+          },
+          {
+            "title": "J",
+            "body": "Fragen zum Unterricht gehen an die Kursleitung."
+          },
+          {
+            "title": "K",
+            "body": "Unterricht ist mittwochs um fünfzehn Uhr."
+          },
+          {
+            "title": "L",
+            "body": "Material wird digital bereitgestellt."
+          }
+        ]
+      }
+    ]
+  },
+  "sprachbausteine": {
+    "skill": "sprachbausteine",
+    "title": "sprachbausteine",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Grammatik",
+        "instruction": "Ergänzen Sie die zehn Lücken.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-21",
+            "prompt": "Die Anwohner fordern, ___ vor sieben Uhr kein Motor läuft.",
+            "options": [
+              "obwohl",
+              "dass",
+              "sobald"
+            ],
+            "answer": 1,
+            "why": "Beleg: Nach einem Verb des Wartens, Hoffens oder Prüfens kann ein dass-Satz den Inhalt nennen.",
+            "evidence": "Nach einem Verb des Wartens, Hoffens oder Prüfens kann ein dass-Satz den Inhalt nennen.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Anwohner fordern, ___ vor sieben Uhr kein Motor läuft.",
+                "options": [
+                  "obwohl",
+                  "dass",
+                  "sobald"
+                ],
+                "why": "Passage justificatif : Une subordonnée en dass précise le contenu de l’attente ou de l’espoir."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Anwohner fordern, ___ vor sieben Uhr kein Motor läuft.",
+                "options": [
+                  "obwohl",
+                  "dass",
+                  "sobald"
+                ],
+                "why": "Evidence: A dass-clause can state what is hoped or awaited."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Anwohner fordern, ___ vor sieben Uhr kein Motor läuft.",
+                "options": [
+                  "obwohl",
+                  "dass",
+                  "sobald"
+                ],
+                "why": "الدليل: توضح جملة dass مضمون الأمل أو الانتظار."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-22",
+            "prompt": "Der Platz, ___ die Lieferwagen halten, ist markiert.",
+            "options": [
+              "an deren",
+              "an dem",
+              "an den"
+            ],
+            "answer": 1,
+            "why": "Beleg: Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "evidence": "Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Platz, ___ die Lieferwagen halten, ist markiert.",
+                "options": [
+                  "an deren",
+                  "an dem",
+                  "an den"
+                ],
+                "why": "Passage justificatif : Le cas du relatif dépend de sa fonction dans la relative."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Platz, ___ die Lieferwagen halten, ist markiert.",
+                "options": [
+                  "an deren",
+                  "an dem",
+                  "an den"
+                ],
+                "why": "Evidence: The relative pronoun’s case depends on its role in the relative clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Platz, ___ die Lieferwagen halten, ist markiert.",
+                "options": [
+                  "an deren",
+                  "an dem",
+                  "an den"
+                ],
+                "why": "الدليل: تتحدد حالة ضمير الوصل حسب وظيفته في جملة الوصل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-23",
+            "prompt": "Wenn die Regel früher gegolten hätte, ___ weniger Beschwerden eingegangen.",
+            "options": [
+              "wären",
+              "sind",
+              "werden"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "evidence": "Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Wenn die Regel früher gegolten hätte, ___ weniger Beschwerden eingegangen.",
+                "options": [
+                  "wären",
+                  "sind",
+                  "werden"
+                ],
+                "why": "Passage justificatif : La condition irréelle appelle ici le subjonctif allemand II dans la principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Wenn die Regel früher gegolten hätte, ___ weniger Beschwerden eingegangen.",
+                "options": [
+                  "wären",
+                  "sind",
+                  "werden"
+                ],
+                "why": "Evidence: The unreal condition requires the subjunctive II in the main clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Wenn die Regel früher gegolten hätte, ___ weniger Beschwerden eingegangen.",
+                "options": [
+                  "wären",
+                  "sind",
+                  "werden"
+                ],
+                "why": "الدليل: يتطلب الشرط غير الواقعي صيغة Konjunktiv II في الجملة الرئيسية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-24",
+            "prompt": "Die Lieferzeiten werden künftig schriftlich ___.",
+            "options": [
+              "vereinbart",
+              "vereinbarte",
+              "vereinbaren"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "evidence": "Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Lieferzeiten werden künftig schriftlich ___.",
+                "options": [
+                  "vereinbart",
+                  "vereinbarte",
+                  "vereinbaren"
+                ],
+                "why": "Passage justificatif : Au passif avec un modal, le participe II s’associe à l’infinitif werden."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Lieferzeiten werden künftig schriftlich ___.",
+                "options": [
+                  "vereinbart",
+                  "vereinbarte",
+                  "vereinbaren"
+                ],
+                "why": "Evidence: In the modal passive, the past participle is followed by infinitive werden."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Lieferzeiten werden künftig schriftlich ___.",
+                "options": [
+                  "vereinbart",
+                  "vereinbarte",
+                  "vereinbaren"
+                ],
+                "why": "الدليل: في المبني للمجهول مع فعل ناقص يأتي اسم المفعول مع المصدر werden."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-25",
+            "prompt": "Es ist nötig, die Radwege frei ___ halten.",
+            "options": [
+              "zu",
+              "um",
+              "damit"
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "evidence": "Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Es ist nötig, die Radwege frei ___ halten.",
+                "options": [
+                  "zu",
+                  "um",
+                  "damit"
+                ],
+                "why": "Passage justificatif : L’infinitif avec zu complète ici la construction principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Es ist nötig, die Radwege frei ___ halten.",
+                "options": [
+                  "zu",
+                  "um",
+                  "damit"
+                ],
+                "why": "Evidence: The zu-infinitive completes the governing construction here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Es ist nötig, die Radwege frei ___ halten.",
+                "options": [
+                  "zu",
+                  "um",
+                  "damit"
+                ],
+                "why": "الدليل: يكمل المصدر مع zu التركيب الرئيسي هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-26",
+            "prompt": "Trotz ___ Lärms blieb der Laden geöffnet.",
+            "options": [
+              "dem",
+              "des",
+              "der"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "evidence": "Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Trotz ___ Lärms blieb der Laden geöffnet.",
+                "options": [
+                  "dem",
+                  "des",
+                  "der"
+                ],
+                "why": "Passage justificatif : La préposition régit ici le génitif en allemand standard."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Trotz ___ Lärms blieb der Laden geöffnet.",
+                "options": [
+                  "dem",
+                  "des",
+                  "der"
+                ],
+                "why": "Evidence: The preposition takes the genitive in standard German here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Trotz ___ Lärms blieb der Laden geöffnet.",
+                "options": [
+                  "dem",
+                  "des",
+                  "der"
+                ],
+                "why": "الدليل: تتطلب أداة الجر المضاف إليه في الألمانية المعيارية هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-27",
+            "prompt": "Die Fahrer warten, ___ die Schranke geöffnet wird.",
+            "options": [
+              "obwohl",
+              "seitdem nicht",
+              "bis"
+            ],
+            "answer": 2,
+            "why": "Beleg: Die Konjunktion bezeichnet hier einen zeitlichen Zusammenhang.",
+            "evidence": "Die Konjunktion bezeichnet hier einen zeitlichen Zusammenhang.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Fahrer warten, ___ die Schranke geöffnet wird.",
+                "options": [
+                  "obwohl",
+                  "seitdem nicht",
+                  "bis"
+                ],
+                "why": "Passage justificatif : La conjonction indique ici un rapport temporel."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Fahrer warten, ___ die Schranke geöffnet wird.",
+                "options": [
+                  "obwohl",
+                  "seitdem nicht",
+                  "bis"
+                ],
+                "why": "Evidence: The conjunction expresses a time relationship here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Fahrer warten, ___ die Schranke geöffnet wird.",
+                "options": [
+                  "obwohl",
+                  "seitdem nicht",
+                  "bis"
+                ],
+                "why": "الدليل: تدل أداة الربط هنا على علاقة زمنية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-28",
+            "prompt": "Der neue Plan ist klarer, ___ der alte war.",
+            "options": [
+              "wenn",
+              "wie",
+              "als"
+            ],
+            "answer": 2,
+            "why": "Beleg: Nach einem Komparativ leitet als den Vergleich ein.",
+            "evidence": "Nach einem Komparativ leitet als den Vergleich ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der neue Plan ist klarer, ___ der alte war.",
+                "options": [
+                  "wenn",
+                  "wie",
+                  "als"
+                ],
+                "why": "Passage justificatif : Après un comparatif, als introduit la comparaison."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der neue Plan ist klarer, ___ der alte war.",
+                "options": [
+                  "wenn",
+                  "wie",
+                  "als"
+                ],
+                "why": "Evidence: After a comparative, als introduces the comparison."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der neue Plan ist klarer, ___ der alte war.",
+                "options": [
+                  "wenn",
+                  "wie",
+                  "als"
+                ],
+                "why": "الدليل: بعد صيغة المقارنة تقدم als المقارنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-29",
+            "prompt": "Die Leitung informiert die Fahrer, bevor sie ___.",
+            "options": [
+              "ankam",
+              "ankommen",
+              "angekommen"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Konjunktion bezeichnet hier einen zeitlichen Zusammenhang.",
+            "evidence": "Die Konjunktion bezeichnet hier einen zeitlichen Zusammenhang.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Leitung informiert die Fahrer, bevor sie ___.",
+                "options": [
+                  "ankam",
+                  "ankommen",
+                  "angekommen"
+                ],
+                "why": "Passage justificatif : La conjonction indique ici un rapport temporel."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Leitung informiert die Fahrer, bevor sie ___.",
+                "options": [
+                  "ankam",
+                  "ankommen",
+                  "angekommen"
+                ],
+                "why": "Evidence: The conjunction expresses a time relationship here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Leitung informiert die Fahrer, bevor sie ___.",
+                "options": [
+                  "ankam",
+                  "ankommen",
+                  "angekommen"
+                ],
+                "why": "الدليل: تدل أداة الربط هنا على علاقة زمنية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-30",
+            "prompt": "Die Anwohner haben sich ___ einer Einigung gefreut.",
+            "options": [
+              "über",
+              "für",
+              "an"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "evidence": "Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Anwohner haben sich ___ einer Einigung gefreut.",
+                "options": [
+                  "über",
+                  "für",
+                  "an"
+                ],
+                "why": "Passage justificatif : Le verbe ou l’adjectif exige ici une préposition fixe et le cas qui suit."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Anwohner haben sich ___ einer Einigung gefreut.",
+                "options": [
+                  "über",
+                  "für",
+                  "an"
+                ],
+                "why": "Evidence: The verb or adjective requires a fixed preposition here; note the following case."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Anwohner haben sich ___ einer Einigung gefreut.",
+                "options": [
+                  "über",
+                  "für",
+                  "an"
+                ],
+                "why": "الدليل: يتطلب الفعل أو الصفة حرف جر ثابتا، مع الانتباه للحالة التالية."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les dix lacunes.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "Les habitants exigent qu’aucun moteur ne tourne avant sept heures.\nL’emplacement où s’arrêtent les camionnettes est marqué.\nSi la règle avait été en vigueur avant, il y aurait eu moins de plaintes.\nLes horaires de livraison seront désormais convenus par écrit.\nIl faut laisser les pistes cyclables libres.\nMalgré le bruit, le magasin est resté ouvert.\nLes chauffeurs attendent l’ouverture de la barrière.\nLe nouveau plan est plus clair que l’ancien.\nLa direction informe les chauffeurs avant leur arrivée.\nLes habitants se sont réjouis d’un accord."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the ten gaps.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "Residents demand that no engine run before seven.\nThe place where delivery vans stop is marked.\nHad the rule applied earlier, fewer complaints would have come in.\nDelivery times will be agreed in writing.\nIt is necessary to keep cycle paths clear.\nThe shop remained open despite the noise.\nDrivers wait until the barrier opens.\nThe new plan is clearer than the old one.\nManagement informs drivers before they arrive.\nResidents were pleased about an agreement."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الفراغات العشرة.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "يطالب السكان بألا يعمل محرك قبل السابعة.\nالمكان الذي تقف فيه الشاحنات محدد.\nلو سرت القاعدة سابقا لقلت الشكاوى.\nستحدد أوقات التوصيل خطيا.\nيلزم إبقاء مسارات الدراجات خالية.\nظل المتجر مفتوحا رغم الضجيج.\nينتظر السائقون حتى يفتح الحاجز.\nالخطة الجديدة أوضح من القديمة.\nتبلغ الإدارة السائقين قبل وصولهم.\nفرح السكان بالتوصل لاتفاق."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "E-Mail · Grammatik",
+            "body": "Guten Tag,\nDie Anwohner fordern, ___ (1) vor sieben Uhr kein Motor läuft.\nDer Platz, ___ (2) die Lieferwagen halten, ist markiert.\nWenn die Regel früher gegolten hätte, ___ (3) weniger Beschwerden eingegangen.\nDie Lieferzeiten werden künftig schriftlich ___ (4).\nEs ist nötig, die Radwege frei ___ (5) halten.\nTrotz ___ (6) Lärms blieb der Laden geöffnet.\nDie Fahrer warten, ___ (7) die Schranke geöffnet wird.\nDer neue Plan ist klarer, ___ (8) der alte war.\nDie Leitung informiert die Fahrer, bevor sie ___ (9).\nDie Anwohner haben sich ___ (10) einer Einigung gefreut.\nMit freundlichen Grüßen"
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Lexik",
+        "instruction": "Ordnen Sie die Wörter den Lücken zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-31",
+            "prompt": "Die Lieferzeiten wurden neu ___.",
+            "options": [
+              "vorgestellt",
+              "bestätigt",
+              "gesperrt",
+              "bleiben",
+              "beschwert",
+              "verkauft",
+              "markiert",
+              "bezahlt",
+              "werden",
+              "gedruckt",
+              "geöffnet",
+              "informiert",
+              "verteilt",
+              "ausgeliehen",
+              "vereinbart"
+            ],
+            "answer": 14,
+            "why": "Beleg: Im Satz passt „vereinbart“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „vereinbart“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Lieferzeiten wurden neu ___.",
+                "options": [
+                  "vorgestellt",
+                  "bestätigt",
+                  "gesperrt",
+                  "bleiben",
+                  "beschwert",
+                  "verkauft",
+                  "markiert",
+                  "bezahlt",
+                  "werden",
+                  "gedruckt",
+                  "geöffnet",
+                  "informiert",
+                  "verteilt",
+                  "ausgeliehen",
+                  "vereinbart"
+                ],
+                "why": "Passage justificatif : La forme « vereinbart » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Lieferzeiten wurden neu ___.",
+                "options": [
+                  "vorgestellt",
+                  "bestätigt",
+                  "gesperrt",
+                  "bleiben",
+                  "beschwert",
+                  "verkauft",
+                  "markiert",
+                  "bezahlt",
+                  "werden",
+                  "gedruckt",
+                  "geöffnet",
+                  "informiert",
+                  "verteilt",
+                  "ausgeliehen",
+                  "vereinbart"
+                ],
+                "why": "Evidence: “vereinbart” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Lieferzeiten wurden neu ___.",
+                "options": [
+                  "vorgestellt",
+                  "bestätigt",
+                  "gesperrt",
+                  "bleiben",
+                  "beschwert",
+                  "verkauft",
+                  "markiert",
+                  "bezahlt",
+                  "werden",
+                  "gedruckt",
+                  "geöffnet",
+                  "informiert",
+                  "verteilt",
+                  "ausgeliehen",
+                  "vereinbart"
+                ],
+                "why": "الدليل: تناسب «vereinbart» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-32",
+            "prompt": "Die Radwege müssen frei ___.",
+            "options": [
+              "vorgestellt",
+              "bestätigt",
+              "ausgeliehen",
+              "vereinbart",
+              "verkauft",
+              "beschwert",
+              "markiert",
+              "verteilt",
+              "geöffnet",
+              "gedruckt",
+              "bleiben",
+              "informiert",
+              "bezahlt",
+              "werden",
+              "gesperrt"
+            ],
+            "answer": 10,
+            "why": "Beleg: Im Satz passt „bleiben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „bleiben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Radwege müssen frei ___.",
+                "options": [
+                  "vorgestellt",
+                  "bestätigt",
+                  "ausgeliehen",
+                  "vereinbart",
+                  "verkauft",
+                  "beschwert",
+                  "markiert",
+                  "verteilt",
+                  "geöffnet",
+                  "gedruckt",
+                  "bleiben",
+                  "informiert",
+                  "bezahlt",
+                  "werden",
+                  "gesperrt"
+                ],
+                "why": "Passage justificatif : La forme « bleiben » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Radwege müssen frei ___.",
+                "options": [
+                  "vorgestellt",
+                  "bestätigt",
+                  "ausgeliehen",
+                  "vereinbart",
+                  "verkauft",
+                  "beschwert",
+                  "markiert",
+                  "verteilt",
+                  "geöffnet",
+                  "gedruckt",
+                  "bleiben",
+                  "informiert",
+                  "bezahlt",
+                  "werden",
+                  "gesperrt"
+                ],
+                "why": "Evidence: “bleiben” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Radwege müssen frei ___.",
+                "options": [
+                  "vorgestellt",
+                  "bestätigt",
+                  "ausgeliehen",
+                  "vereinbart",
+                  "verkauft",
+                  "beschwert",
+                  "markiert",
+                  "verteilt",
+                  "geöffnet",
+                  "gedruckt",
+                  "bleiben",
+                  "informiert",
+                  "bezahlt",
+                  "werden",
+                  "gesperrt"
+                ],
+                "why": "الدليل: تناسب «bleiben» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-33",
+            "prompt": "Die Anwohner haben sich ___.",
+            "options": [
+              "verkauft",
+              "geöffnet",
+              "vorgestellt",
+              "informiert",
+              "ausgeliehen",
+              "beschwert",
+              "gesperrt",
+              "werden",
+              "verteilt",
+              "markiert",
+              "bezahlt",
+              "bestätigt",
+              "bleiben",
+              "gedruckt",
+              "vereinbart"
+            ],
+            "answer": 5,
+            "why": "Beleg: Im Satz passt „beschwert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „beschwert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Anwohner haben sich ___.",
+                "options": [
+                  "verkauft",
+                  "geöffnet",
+                  "vorgestellt",
+                  "informiert",
+                  "ausgeliehen",
+                  "beschwert",
+                  "gesperrt",
+                  "werden",
+                  "verteilt",
+                  "markiert",
+                  "bezahlt",
+                  "bestätigt",
+                  "bleiben",
+                  "gedruckt",
+                  "vereinbart"
+                ],
+                "why": "Passage justificatif : La forme « beschwert » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Anwohner haben sich ___.",
+                "options": [
+                  "verkauft",
+                  "geöffnet",
+                  "vorgestellt",
+                  "informiert",
+                  "ausgeliehen",
+                  "beschwert",
+                  "gesperrt",
+                  "werden",
+                  "verteilt",
+                  "markiert",
+                  "bezahlt",
+                  "bestätigt",
+                  "bleiben",
+                  "gedruckt",
+                  "vereinbart"
+                ],
+                "why": "Evidence: “beschwert” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Anwohner haben sich ___.",
+                "options": [
+                  "verkauft",
+                  "geöffnet",
+                  "vorgestellt",
+                  "informiert",
+                  "ausgeliehen",
+                  "beschwert",
+                  "gesperrt",
+                  "werden",
+                  "verteilt",
+                  "markiert",
+                  "bezahlt",
+                  "bestätigt",
+                  "bleiben",
+                  "gedruckt",
+                  "vereinbart"
+                ],
+                "why": "الدليل: تناسب «beschwert» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-34",
+            "prompt": "Der Plan wurde öffentlich ___.",
+            "options": [
+              "verkauft",
+              "vereinbart",
+              "vorgestellt",
+              "geöffnet",
+              "werden",
+              "ausgeliehen",
+              "gesperrt",
+              "markiert",
+              "bleiben",
+              "informiert",
+              "beschwert",
+              "verteilt",
+              "bestätigt",
+              "gedruckt",
+              "bezahlt"
+            ],
+            "answer": 2,
+            "why": "Beleg: Im Satz passt „vorgestellt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „vorgestellt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Plan wurde öffentlich ___.",
+                "options": [
+                  "verkauft",
+                  "vereinbart",
+                  "vorgestellt",
+                  "geöffnet",
+                  "werden",
+                  "ausgeliehen",
+                  "gesperrt",
+                  "markiert",
+                  "bleiben",
+                  "informiert",
+                  "beschwert",
+                  "verteilt",
+                  "bestätigt",
+                  "gedruckt",
+                  "bezahlt"
+                ],
+                "why": "Passage justificatif : La forme « vorgestellt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Plan wurde öffentlich ___.",
+                "options": [
+                  "verkauft",
+                  "vereinbart",
+                  "vorgestellt",
+                  "geöffnet",
+                  "werden",
+                  "ausgeliehen",
+                  "gesperrt",
+                  "markiert",
+                  "bleiben",
+                  "informiert",
+                  "beschwert",
+                  "verteilt",
+                  "bestätigt",
+                  "gedruckt",
+                  "bezahlt"
+                ],
+                "why": "Evidence: “vorgestellt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Plan wurde öffentlich ___.",
+                "options": [
+                  "verkauft",
+                  "vereinbart",
+                  "vorgestellt",
+                  "geöffnet",
+                  "werden",
+                  "ausgeliehen",
+                  "gesperrt",
+                  "markiert",
+                  "bleiben",
+                  "informiert",
+                  "beschwert",
+                  "verteilt",
+                  "bestätigt",
+                  "gedruckt",
+                  "bezahlt"
+                ],
+                "why": "الدليل: تناسب «vorgestellt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-35",
+            "prompt": "Die Fahrer wurden rechtzeitig ___.",
+            "options": [
+              "beschwert",
+              "gedruckt",
+              "bezahlt",
+              "werden",
+              "geöffnet",
+              "vereinbart",
+              "bleiben",
+              "markiert",
+              "verteilt",
+              "vorgestellt",
+              "bestätigt",
+              "ausgeliehen",
+              "informiert",
+              "gesperrt",
+              "verkauft"
+            ],
+            "answer": 12,
+            "why": "Beleg: Im Satz passt „informiert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „informiert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Fahrer wurden rechtzeitig ___.",
+                "options": [
+                  "beschwert",
+                  "gedruckt",
+                  "bezahlt",
+                  "werden",
+                  "geöffnet",
+                  "vereinbart",
+                  "bleiben",
+                  "markiert",
+                  "verteilt",
+                  "vorgestellt",
+                  "bestätigt",
+                  "ausgeliehen",
+                  "informiert",
+                  "gesperrt",
+                  "verkauft"
+                ],
+                "why": "Passage justificatif : La forme « informiert » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Fahrer wurden rechtzeitig ___.",
+                "options": [
+                  "beschwert",
+                  "gedruckt",
+                  "bezahlt",
+                  "werden",
+                  "geöffnet",
+                  "vereinbart",
+                  "bleiben",
+                  "markiert",
+                  "verteilt",
+                  "vorgestellt",
+                  "bestätigt",
+                  "ausgeliehen",
+                  "informiert",
+                  "gesperrt",
+                  "verkauft"
+                ],
+                "why": "Evidence: “informiert” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Fahrer wurden rechtzeitig ___.",
+                "options": [
+                  "beschwert",
+                  "gedruckt",
+                  "bezahlt",
+                  "werden",
+                  "geöffnet",
+                  "vereinbart",
+                  "bleiben",
+                  "markiert",
+                  "verteilt",
+                  "vorgestellt",
+                  "bestätigt",
+                  "ausgeliehen",
+                  "informiert",
+                  "gesperrt",
+                  "verkauft"
+                ],
+                "why": "الدليل: تناسب «informiert» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-36",
+            "prompt": "Der Ladeplatz ist deutlich ___.",
+            "options": [
+              "bestätigt",
+              "bleiben",
+              "informiert",
+              "werden",
+              "ausgeliehen",
+              "verteilt",
+              "vorgestellt",
+              "verkauft",
+              "markiert",
+              "beschwert",
+              "gesperrt",
+              "geöffnet",
+              "bezahlt",
+              "gedruckt",
+              "vereinbart"
+            ],
+            "answer": 8,
+            "why": "Beleg: Im Satz passt „markiert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „markiert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Ladeplatz ist deutlich ___.",
+                "options": [
+                  "bestätigt",
+                  "bleiben",
+                  "informiert",
+                  "werden",
+                  "ausgeliehen",
+                  "verteilt",
+                  "vorgestellt",
+                  "verkauft",
+                  "markiert",
+                  "beschwert",
+                  "gesperrt",
+                  "geöffnet",
+                  "bezahlt",
+                  "gedruckt",
+                  "vereinbart"
+                ],
+                "why": "Passage justificatif : La forme « markiert » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Ladeplatz ist deutlich ___.",
+                "options": [
+                  "bestätigt",
+                  "bleiben",
+                  "informiert",
+                  "werden",
+                  "ausgeliehen",
+                  "verteilt",
+                  "vorgestellt",
+                  "verkauft",
+                  "markiert",
+                  "beschwert",
+                  "gesperrt",
+                  "geöffnet",
+                  "bezahlt",
+                  "gedruckt",
+                  "vereinbart"
+                ],
+                "why": "Evidence: “markiert” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Ladeplatz ist deutlich ___.",
+                "options": [
+                  "bestätigt",
+                  "bleiben",
+                  "informiert",
+                  "werden",
+                  "ausgeliehen",
+                  "verteilt",
+                  "vorgestellt",
+                  "verkauft",
+                  "markiert",
+                  "beschwert",
+                  "gesperrt",
+                  "geöffnet",
+                  "bezahlt",
+                  "gedruckt",
+                  "vereinbart"
+                ],
+                "why": "الدليل: تناسب «markiert» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-37",
+            "prompt": "Die Schranke wird automatisch ___.",
+            "options": [
+              "bestätigt",
+              "beschwert",
+              "werden",
+              "verteilt",
+              "gedruckt",
+              "vereinbart",
+              "bleiben",
+              "informiert",
+              "ausgeliehen",
+              "verkauft",
+              "bezahlt",
+              "gesperrt",
+              "markiert",
+              "vorgestellt",
+              "geöffnet"
+            ],
+            "answer": 14,
+            "why": "Beleg: Im Satz passt „geöffnet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „geöffnet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Schranke wird automatisch ___.",
+                "options": [
+                  "bestätigt",
+                  "beschwert",
+                  "werden",
+                  "verteilt",
+                  "gedruckt",
+                  "vereinbart",
+                  "bleiben",
+                  "informiert",
+                  "ausgeliehen",
+                  "verkauft",
+                  "bezahlt",
+                  "gesperrt",
+                  "markiert",
+                  "vorgestellt",
+                  "geöffnet"
+                ],
+                "why": "Passage justificatif : La forme « geöffnet » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Schranke wird automatisch ___.",
+                "options": [
+                  "bestätigt",
+                  "beschwert",
+                  "werden",
+                  "verteilt",
+                  "gedruckt",
+                  "vereinbart",
+                  "bleiben",
+                  "informiert",
+                  "ausgeliehen",
+                  "verkauft",
+                  "bezahlt",
+                  "gesperrt",
+                  "markiert",
+                  "vorgestellt",
+                  "geöffnet"
+                ],
+                "why": "Evidence: “geöffnet” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Schranke wird automatisch ___.",
+                "options": [
+                  "bestätigt",
+                  "beschwert",
+                  "werden",
+                  "verteilt",
+                  "gedruckt",
+                  "vereinbart",
+                  "bleiben",
+                  "informiert",
+                  "ausgeliehen",
+                  "verkauft",
+                  "bezahlt",
+                  "gesperrt",
+                  "markiert",
+                  "vorgestellt",
+                  "geöffnet"
+                ],
+                "why": "الدليل: تناسب «geöffnet» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-38",
+            "prompt": "Der Lärm soll reduziert ___.",
+            "options": [
+              "werden",
+              "geöffnet",
+              "beschwert",
+              "bleiben",
+              "gesperrt",
+              "bestätigt",
+              "vorgestellt",
+              "vereinbart",
+              "ausgeliehen",
+              "verkauft",
+              "informiert",
+              "bezahlt",
+              "verteilt",
+              "markiert",
+              "gedruckt"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Satz passt „werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Lärm soll reduziert ___.",
+                "options": [
+                  "werden",
+                  "geöffnet",
+                  "beschwert",
+                  "bleiben",
+                  "gesperrt",
+                  "bestätigt",
+                  "vorgestellt",
+                  "vereinbart",
+                  "ausgeliehen",
+                  "verkauft",
+                  "informiert",
+                  "bezahlt",
+                  "verteilt",
+                  "markiert",
+                  "gedruckt"
+                ],
+                "why": "Passage justificatif : La forme « werden » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Lärm soll reduziert ___.",
+                "options": [
+                  "werden",
+                  "geöffnet",
+                  "beschwert",
+                  "bleiben",
+                  "gesperrt",
+                  "bestätigt",
+                  "vorgestellt",
+                  "vereinbart",
+                  "ausgeliehen",
+                  "verkauft",
+                  "informiert",
+                  "bezahlt",
+                  "verteilt",
+                  "markiert",
+                  "gedruckt"
+                ],
+                "why": "Evidence: “werden” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Lärm soll reduziert ___.",
+                "options": [
+                  "werden",
+                  "geöffnet",
+                  "beschwert",
+                  "bleiben",
+                  "gesperrt",
+                  "bestätigt",
+                  "vorgestellt",
+                  "vereinbart",
+                  "ausgeliehen",
+                  "verkauft",
+                  "informiert",
+                  "bezahlt",
+                  "verteilt",
+                  "markiert",
+                  "gedruckt"
+                ],
+                "why": "الدليل: تناسب «werden» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-39",
+            "prompt": "Die Regel wurde schriftlich ___.",
+            "options": [
+              "informiert",
+              "gesperrt",
+              "geöffnet",
+              "bestätigt",
+              "markiert",
+              "bezahlt",
+              "bleiben",
+              "ausgeliehen",
+              "vorgestellt",
+              "beschwert",
+              "werden",
+              "verkauft",
+              "gedruckt",
+              "verteilt",
+              "vereinbart"
+            ],
+            "answer": 3,
+            "why": "Beleg: Im Satz passt „bestätigt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „bestätigt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Regel wurde schriftlich ___.",
+                "options": [
+                  "informiert",
+                  "gesperrt",
+                  "geöffnet",
+                  "bestätigt",
+                  "markiert",
+                  "bezahlt",
+                  "bleiben",
+                  "ausgeliehen",
+                  "vorgestellt",
+                  "beschwert",
+                  "werden",
+                  "verkauft",
+                  "gedruckt",
+                  "verteilt",
+                  "vereinbart"
+                ],
+                "why": "Passage justificatif : La forme « bestätigt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Regel wurde schriftlich ___.",
+                "options": [
+                  "informiert",
+                  "gesperrt",
+                  "geöffnet",
+                  "bestätigt",
+                  "markiert",
+                  "bezahlt",
+                  "bleiben",
+                  "ausgeliehen",
+                  "vorgestellt",
+                  "beschwert",
+                  "werden",
+                  "verkauft",
+                  "gedruckt",
+                  "verteilt",
+                  "vereinbart"
+                ],
+                "why": "Evidence: “bestätigt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Regel wurde schriftlich ___.",
+                "options": [
+                  "informiert",
+                  "gesperrt",
+                  "geöffnet",
+                  "bestätigt",
+                  "markiert",
+                  "bezahlt",
+                  "bleiben",
+                  "ausgeliehen",
+                  "vorgestellt",
+                  "beschwert",
+                  "werden",
+                  "verkauft",
+                  "gedruckt",
+                  "verteilt",
+                  "vereinbart"
+                ],
+                "why": "الدليل: تناسب «bestätigt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-40",
+            "prompt": "Die Zufahrt bleibt nachts ___.",
+            "options": [
+              "gesperrt",
+              "bestätigt",
+              "markiert",
+              "verkauft",
+              "vereinbart",
+              "geöffnet",
+              "vorgestellt",
+              "bezahlt",
+              "beschwert",
+              "informiert",
+              "werden",
+              "ausgeliehen",
+              "bleiben",
+              "gedruckt",
+              "verteilt"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Satz passt „gesperrt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „gesperrt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Zufahrt bleibt nachts ___.",
+                "options": [
+                  "gesperrt",
+                  "bestätigt",
+                  "markiert",
+                  "verkauft",
+                  "vereinbart",
+                  "geöffnet",
+                  "vorgestellt",
+                  "bezahlt",
+                  "beschwert",
+                  "informiert",
+                  "werden",
+                  "ausgeliehen",
+                  "bleiben",
+                  "gedruckt",
+                  "verteilt"
+                ],
+                "why": "Passage justificatif : La forme « gesperrt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Zufahrt bleibt nachts ___.",
+                "options": [
+                  "gesperrt",
+                  "bestätigt",
+                  "markiert",
+                  "verkauft",
+                  "vereinbart",
+                  "geöffnet",
+                  "vorgestellt",
+                  "bezahlt",
+                  "beschwert",
+                  "informiert",
+                  "werden",
+                  "ausgeliehen",
+                  "bleiben",
+                  "gedruckt",
+                  "verteilt"
+                ],
+                "why": "Evidence: “gesperrt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Zufahrt bleibt nachts ___.",
+                "options": [
+                  "gesperrt",
+                  "bestätigt",
+                  "markiert",
+                  "verkauft",
+                  "vereinbart",
+                  "geöffnet",
+                  "vorgestellt",
+                  "bezahlt",
+                  "beschwert",
+                  "informiert",
+                  "werden",
+                  "ausgeliehen",
+                  "bleiben",
+                  "gedruckt",
+                  "verteilt"
+                ],
+                "why": "الدليل: تناسب «gesperrt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les mots aux lacunes. Cinq restent.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "Les horaires de livraison ont été renégociés.\nLes pistes cyclables doivent rester libres.\nLes riverains ont porté plainte.\nLe plan a été présenté publiquement.\nLes conducteurs ont été informés à temps.\nLa zone de chargement est clairement marquée.\nLa barrière s’ouvre automatiquement.\nLe bruit doit être réduit.\nLa règle a été confirmée par écrit.\nL’accès reste fermé la nuit."
+            ]
+          },
+          "en": {
+            "instruction": "Match words to gaps. Five remain unused.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "Delivery times were agreed anew.\nCycle paths must remain clear.\nThe residents complained.\nThe plan was presented publicly.\nThe drivers were informed in time.\nThe loading area is clearly marked.\nThe barrier opens automatically.\nNoise is to be reduced.\nThe rule was confirmed in writing.\nAccess remains closed at night."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق الكلمات بالفراغات وتبقى خمس كلمات.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "اتفق على أوقات تسليم جديدة.\nيجب أن تبقى مسارات الدراجات خالية.\nاشتكى السكان.\nعرضت الخطة علنا.\nأبلغ السائقون في الوقت المناسب.\nحددت منطقة التحميل بوضوح.\nيفتح الحاجز تلقائيا.\nينبغي تقليل الضوضاء.\nأكدت القاعدة كتابيا.\nيبقى المدخل مغلقا ليلا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Text · Lexik",
+            "body": "Die Lieferzeiten wurden neu ___ (1).\nDie Radwege müssen frei ___ (2).\nDie Anwohner haben sich ___ (3).\nDer Plan wurde öffentlich ___ (4).\nDie Fahrer wurden rechtzeitig ___ (5).\nDer Ladeplatz ist deutlich ___ (6).\nDie Schranke wird automatisch ___ (7).\nDer Lärm soll reduziert ___ (8).\nDie Regel wurde schriftlich ___ (9).\nDie Zufahrt bleibt nachts ___ (10)."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 20,
+    "parts": [
+      {
+        "title": "Teil 1 · Nachrichten",
+        "instruction": "Hören Sie sechs Meldungen einmal. Entscheiden Sie zu den fünf Aussagen richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-41",
+            "prompt": "Die Hochschule öffnet ihre Mensa im Sommer auch für Gäste. Bezahlt wird ausschließlich mit Karte.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Hochschule öffnet ihre Mensa im Sommer auch für Gäste. Bezahlt wird ausschließlich mit Karte.",
+            "evidence": "Die Hochschule öffnet ihre Mensa im Sommer auch für Gäste. Bezahlt wird ausschließlich mit Karte.",
+            "translations": {
+              "fr": {
+                "prompt": "La cantine universitaire accueille les visiteurs en été. Paiement par carte uniquement.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La cantine universitaire accueille les visiteurs en été. Paiement par carte uniquement."
+              },
+              "en": {
+                "prompt": "The university canteen admits guests in summer. Card payments only.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The university canteen admits guests in summer. Card payments only."
+              },
+              "ar": {
+                "prompt": "تستقبل المقصف الجامعي الزوار صيفا والدفع بالبطاقة فقط.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تستقبل المقصف الجامعي الزوار صيفا والدفع بالبطاقة فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-42",
+            "prompt": "Lastenräder können nur telefonisch reserviert werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Ein Fahrradverleih stellt ab Dienstag Lastenräder bereit. Reservierungen sind online möglich.",
+            "evidence": "Ein Fahrradverleih stellt ab Dienstag Lastenräder bereit. Reservierungen sind online möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "La réservation se fait uniquement par téléphone.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le loueur propose des vélos cargo dès mardi, réservables en ligne."
+              },
+              "en": {
+                "prompt": "Cargo bikes can only be booked by phone.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Cargo bikes become available Tuesday at the rental shop. Book online."
+              },
+              "ar": {
+                "prompt": "تحجز دراجات الشحن هاتفيا فقط.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تتوفر دراجات الشحن من الثلاثاء ويمكن حجزها إلكترونيا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-43",
+            "prompt": "Die Stadt öffnet einen neuen Spielplatz am Freitag. Der Zugang vom Nordweg bleibt vorerst gesperrt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Stadt öffnet einen neuen Spielplatz am Freitag. Der Zugang vom Nordweg bleibt vorerst gesperrt.",
+            "evidence": "Die Stadt öffnet einen neuen Spielplatz am Freitag. Der Zugang vom Nordweg bleibt vorerst gesperrt.",
+            "translations": {
+              "fr": {
+                "prompt": "Le terrain ouvre vendredi. L’accès nord reste fermé provisoirement.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le terrain ouvre vendredi. L’accès nord reste fermé provisoirement."
+              },
+              "en": {
+                "prompt": "A playground opens Friday. The northern entrance remains temporarily closed.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: A playground opens Friday. The northern entrance remains temporarily closed."
+              },
+              "ar": {
+                "prompt": "تفتح ساحة اللعب الجمعة ويبقى المدخل الشمالي مغلقا مؤقتا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تفتح ساحة اللعب الجمعة ويبقى المدخل الشمالي مغلقا مؤقتا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-44",
+            "prompt": "Die Noten müssen selbst mitgebracht werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Der Chor lädt am Samstag zur öffentlichen Probe ein. Noten werden am Eingang verteilt.",
+            "evidence": "Der Chor lädt am Samstag zur öffentlichen Probe ein. Noten werden am Eingang verteilt.",
+            "translations": {
+              "fr": {
+                "prompt": "Il faut apporter ses propres partitions.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La chorale invite à une répétition samedi. Les partitions sont distribuées à l’entrée."
+              },
+              "en": {
+                "prompt": "Visitors must bring their own scores.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The choir holds an open rehearsal Saturday. Scores are handed out at the entrance."
+              },
+              "ar": {
+                "prompt": "يجب إحضار النوتات ذاتيا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تدعو الجوقة لتدريب علني السبت وتوزع النوتات عند المدخل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-45",
+            "prompt": "Ein Museum testet digitale Audioguides. Für Gäste ohne Smartphone gibt es Leihgeräte.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Ein Museum testet digitale Audioguides. Für Gäste ohne Smartphone gibt es Leihgeräte.",
+            "evidence": "Ein Museum testet digitale Audioguides. Für Gäste ohne Smartphone gibt es Leihgeräte.",
+            "translations": {
+              "fr": {
+                "prompt": "Le musée teste des audioguides numériques et prête des appareils.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le musée teste des audioguides numériques et prête des appareils."
+              },
+              "en": {
+                "prompt": "A museum trials digital audioguides and lends devices to visitors without phones.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A museum trials digital audioguides and lends devices to visitors without phones."
+              },
+              "ar": {
+                "prompt": "يجرب المتحف أدلة صوتية ويعير أجهزة لمن لا يملك هاتفا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يجرب المتحف أدلة صوتية ويعير أجهزة لمن لا يملك هاتفا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez six nouvelles une fois. Choisissez vrai ou faux pour les cinq affirmations."
+          },
+          "en": {
+            "instruction": "Listen to six news items once. Mark the five statements true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى ستة أخبار مرة وحدد صحة العبارات الخمس."
+          }
+        },
+        "audio_transcript": "Die Hochschule öffnet ihre Mensa im Sommer auch für Gäste. Bezahlt wird ausschließlich mit Karte.\nEin Fahrradverleih stellt ab Dienstag Lastenräder bereit. Reservierungen sind online möglich.\nDie Stadt öffnet einen neuen Spielplatz am Freitag. Der Zugang vom Nordweg bleibt vorerst gesperrt.\nDer Chor lädt am Samstag zur öffentlichen Probe ein. Noten werden am Eingang verteilt.\nEin Museum testet digitale Audioguides. Für Gäste ohne Smartphone gibt es Leihgeräte.\nDie Stadt pflanzt im Herbst neue Bäume. Vorschläge für Standorte nimmt sie bis August an.",
+        "audio_translations": {
+          "fr": "La cantine universitaire accueille les visiteurs en été. Paiement par carte uniquement.\nLe loueur propose des vélos cargo dès mardi, réservables en ligne.\nLe terrain ouvre vendredi. L’accès nord reste fermé provisoirement.\nLa chorale invite à une répétition samedi. Les partitions sont distribuées à l’entrée.\nLe musée teste des audioguides numériques et prête des appareils.\nLa ville plante des arbres en automne. Suggestions jusqu’en août.",
+          "en": "The university canteen admits guests in summer. Card payments only.\nCargo bikes become available Tuesday at the rental shop. Book online.\nA playground opens Friday. The northern entrance remains temporarily closed.\nThe choir holds an open rehearsal Saturday. Scores are handed out at the entrance.\nA museum trials digital audioguides and lends devices to visitors without phones.\nThe town plants trees in autumn. Suggest sites by August.",
+          "ar": "تستقبل المقصف الجامعي الزوار صيفا والدفع بالبطاقة فقط.\nتتوفر دراجات الشحن من الثلاثاء ويمكن حجزها إلكترونيا.\nتفتح ساحة اللعب الجمعة ويبقى المدخل الشمالي مغلقا مؤقتا.\nتدعو الجوقة لتدريب علني السبت وتوزع النوتات عند المدخل.\nيجرب المتحف أدلة صوتية ويعير أجهزة لمن لا يملك هاتفا.\nتزرع المدينة أشجارا خريفا وتقبل اقتراحات المواقع حتى أغسطس."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 2 · Interview",
+        "instruction": "Hören Sie das Interview einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-46",
+            "prompt": "Der Kurs dauert acht Wochen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Kurs dauert acht Wochen.",
+            "evidence": "Der Kurs dauert acht Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Le cours dure huit semaines.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le cours dure huit semaines."
+              },
+              "en": {
+                "prompt": "The course lasts eight weeks.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The course lasts eight weeks."
+              },
+              "ar": {
+                "prompt": "تستمر الدورة ثمانية أسابيع.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تستمر الدورة ثمانية أسابيع."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-47",
+            "prompt": "Unterricht ist dienstags um fünfzehn Uhr.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Unterricht ist mittwochs um fünfzehn Uhr.",
+            "evidence": "Unterricht ist mittwochs um fünfzehn Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Le cours a lieu mardi à quinze heures.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le cours est le mercredi à quinze heures."
+              },
+              "en": {
+                "prompt": "Classes are on Tuesdays at three.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Classes are Wednesdays at three."
+              },
+              "ar": {
+                "prompt": "الدرس الثلاثاء الثالثة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: الدرس الأربعاء الثالثة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-48",
+            "prompt": "Die Firma übernimmt die Kursgebühr.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Firma übernimmt die Kursgebühr.",
+            "evidence": "Die Firma übernimmt die Kursgebühr.",
+            "translations": {
+              "fr": {
+                "prompt": "L’entreprise paie les frais.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : L’entreprise paie les frais."
+              },
+              "en": {
+                "prompt": "The company pays the fee.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The company pays the fee."
+              },
+              "ar": {
+                "prompt": "تدفع الشركة الرسوم.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تدفع الشركة الرسوم."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-49",
+            "prompt": "Material wird nur gedruckt ausgegeben.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Material wird digital bereitgestellt.",
+            "evidence": "Material wird digital bereitgestellt.",
+            "translations": {
+              "fr": {
+                "prompt": "Les supports sont uniquement imprimés.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les supports sont numériques."
+              },
+              "en": {
+                "prompt": "Materials are only printed.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Materials are digital."
+              },
+              "ar": {
+                "prompt": "توزع المواد مطبوعة فقط.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تتاح المواد رقميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-50",
+            "prompt": "Bei Fehlzeiten gibt es Aufgaben zum Nachholen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Bei Fehlzeiten gibt es Aufgaben zum Nachholen.",
+            "evidence": "Bei Fehlzeiten gibt es Aufgaben zum Nachholen.",
+            "translations": {
+              "fr": {
+                "prompt": "Des exercices permettent de rattraper.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Des exercices permettent de rattraper."
+              },
+              "en": {
+                "prompt": "Catch-up tasks cover absences.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Catch-up tasks cover absences."
+              },
+              "ar": {
+                "prompt": "توجد تمارين للتعويض.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: توجد تمارين للتعويض."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-51",
+            "prompt": "Am Ende entfällt das Gespräch.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Am Ende wird ein Gespräch geführt.",
+            "evidence": "Am Ende wird ein Gespräch geführt.",
+            "translations": {
+              "fr": {
+                "prompt": "Il n’y a pas d’entretien final.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Un entretien termine le cours."
+              },
+              "en": {
+                "prompt": "There is no final conversation.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: A conversation ends the course."
+              },
+              "ar": {
+                "prompt": "لا تجرى مقابلة ختامية.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تختتم الدورة بمحادثة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-52",
+            "prompt": "Anmeldung läuft über die Personalstelle.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Anmeldung läuft über die Personalstelle.",
+            "evidence": "Anmeldung läuft über die Personalstelle.",
+            "translations": {
+              "fr": {
+                "prompt": "On s’inscrit auprès des RH.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : On s’inscrit auprès des RH."
+              },
+              "en": {
+                "prompt": "Register through HR.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Register through HR."
+              },
+              "ar": {
+                "prompt": "التسجيل عبر الموارد البشرية.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: التسجيل عبر الموارد البشرية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-53",
+            "prompt": "Die Gruppe umfasst maximal zehn Personen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Gruppe umfasst maximal zehn Personen.",
+            "evidence": "Die Gruppe umfasst maximal zehn Personen.",
+            "translations": {
+              "fr": {
+                "prompt": "Le groupe compte dix personnes au maximum.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le groupe compte dix personnes au maximum."
+              },
+              "en": {
+                "prompt": "Groups have at most ten people.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Groups have at most ten people."
+              },
+              "ar": {
+                "prompt": "تضم المجموعة عشرة أشخاص كحد أقصى.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تضم المجموعة عشرة أشخاص كحد أقصى."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-54",
+            "prompt": "Teilzeitkräfte dürfen teilnehmen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Teilzeitkräfte dürfen teilnehmen.",
+            "evidence": "Teilzeitkräfte dürfen teilnehmen.",
+            "translations": {
+              "fr": {
+                "prompt": "Le temps partiel est admis.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le temps partiel est admis."
+              },
+              "en": {
+                "prompt": "Part-time staff may attend.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Part-time staff may attend."
+              },
+              "ar": {
+                "prompt": "يسمح لموظفي الدوام الجزئي بالمشاركة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يسمح لموظفي الدوام الجزئي بالمشاركة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-55",
+            "prompt": "Ergebnisse bleiben bei den Lernenden.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Ergebnisse bleiben bei den Lernenden.",
+            "evidence": "Ergebnisse bleiben bei den Lernenden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les résultats restent aux apprenants.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les résultats restent aux apprenants."
+              },
+              "en": {
+                "prompt": "Results stay with learners.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Results stay with learners."
+              },
+              "ar": {
+                "prompt": "تبقى النتائج لدى المتعلمين.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تبقى النتائج لدى المتعلمين."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez l’entretien une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the interview once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى المقابلة مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Frage zum Bereich „Kursdauer“: Was ist wichtig? Antwort: Der Kurs dauert acht Wochen.\nFrage zum Bereich „Unterrichtszeit“: Was ist wichtig? Antwort: Unterricht ist mittwochs um fünfzehn Uhr.\nFrage zum Bereich „Kursgebühr“: Was ist wichtig? Antwort: Die Firma übernimmt die Kursgebühr.\nFrage zum Bereich „Material“: Was ist wichtig? Antwort: Material wird digital bereitgestellt.\nFrage zum Bereich „Fehlzeiten“: Was ist wichtig? Antwort: Bei Fehlzeiten gibt es Aufgaben zum Nachholen.\nFrage zum Bereich „Abschluss“: Was ist wichtig? Antwort: Am Ende wird ein Gespräch geführt.\nAnmeldung läuft über die Personalstelle.\nDie Gruppe umfasst maximal zehn Personen.\nTeilzeitkräfte dürfen teilnehmen.\nErgebnisse bleiben bei den Lernenden.",
+        "audio_translations": {
+          "fr": "Question sur « durée cours » : que faut-il savoir ? Réponse : Le cours dure huit semaines.\nQuestion sur « horaire cours » : que faut-il savoir ? Réponse : Le cours est le mercredi à quinze heures.\nQuestion sur « frais cours » : que faut-il savoir ? Réponse : L’entreprise paie les frais.\nQuestion sur « supports » : que faut-il savoir ? Réponse : Les supports sont numériques.\nQuestion sur « absences » : que faut-il savoir ? Réponse : Des exercices permettent de rattraper.\nQuestion sur « fin du cours » : que faut-il savoir ? Réponse : Un entretien termine le cours.\nOn s’inscrit auprès des RH.\nLe groupe compte dix personnes au maximum.\nLe temps partiel est admis.\nLes résultats restent aux apprenants.",
+          "en": "Question about “course length”: what matters? Answer: The course lasts eight weeks.\nQuestion about “class time”: what matters? Answer: Classes are Wednesdays at three.\nQuestion about “course fee”: what matters? Answer: The company pays the fee.\nQuestion about “materials”: what matters? Answer: Materials are digital.\nQuestion about “absences”: what matters? Answer: Catch-up tasks cover absences.\nQuestion about “course end”: what matters? Answer: A conversation ends the course.\nRegister through HR.\nGroups have at most ten people.\nPart-time staff may attend.\nResults stay with learners.",
+          "ar": "سؤال عن «مدة الدورة»: ما المهم؟ الجواب: تستمر الدورة ثمانية أسابيع.\nسؤال عن «وقت الدرس»: ما المهم؟ الجواب: الدرس الأربعاء الثالثة.\nسؤال عن «رسوم الدورة»: ما المهم؟ الجواب: تدفع الشركة الرسوم.\nسؤال عن «المواد»: ما المهم؟ الجواب: تتاح المواد رقميا.\nسؤال عن «الغياب»: ما المهم؟ الجواب: توجد تمارين للتعويض.\nسؤال عن «ختام الدورة»: ما المهم؟ الجواب: تختتم الدورة بمحادثة.\nالتسجيل عبر الموارد البشرية.\nتضم المجموعة عشرة أشخاص كحد أقصى.\nيسمح لموظفي الدوام الجزئي بالمشاركة.\nتبقى النتائج لدى المتعلمين."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 3 · Bericht",
+        "instruction": "Hören Sie den Bericht einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-56",
+            "prompt": "Bezahlte Lernzeit motiviert Beschäftigte.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Bezahlte Lernzeit motiviert Beschäftigte.",
+            "evidence": "Bezahlte Lernzeit motiviert Beschäftigte.",
+            "translations": {
+              "fr": {
+                "prompt": "Le temps payé motive les salariés.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le temps payé motive les salariés."
+              },
+              "en": {
+                "prompt": "Paid learning time motivates staff.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Paid learning time motivates staff."
+              },
+              "ar": {
+                "prompt": "يشجع وقت التعلم المدفوع الموظفين.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يشجع وقت التعلم المدفوع الموظفين."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-57",
+            "prompt": "Die Aussage „Kleine Gruppen ermöglichen mehr Sprechzeit.“ trifft nicht zu.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Kleine Gruppen ermöglichen mehr Sprechzeit.",
+            "evidence": "Kleine Gruppen ermöglichen mehr Sprechzeit.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Les petits groupes favorisent la parole. » est fausse.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les petits groupes favorisent la parole."
+              },
+              "en": {
+                "prompt": "The statement “Small groups allow more speaking time.” is false.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Small groups allow more speaking time."
+              },
+              "ar": {
+                "prompt": "العبارة «تتيح المجموعات الصغيرة كلاما أكثر.» غير صحيحة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تتيح المجموعات الصغيرة كلاما أكثر."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-58",
+            "prompt": "Digitale Unterlagen sind flexibel nutzbar.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Digitale Unterlagen sind flexibel nutzbar.",
+            "evidence": "Digitale Unterlagen sind flexibel nutzbar.",
+            "translations": {
+              "fr": {
+                "prompt": "Les supports numériques sont flexibles.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les supports numériques sont flexibles."
+              },
+              "en": {
+                "prompt": "Digital materials are flexible.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Digital materials are flexible."
+              },
+              "ar": {
+                "prompt": "المواد الرقمية مرنة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: المواد الرقمية مرنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-59",
+            "prompt": "Die Aussage „Teilzeitkräfte sollten gleiche Chancen haben.“ trifft nicht zu.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Teilzeitkräfte sollten gleiche Chancen haben.",
+            "evidence": "Teilzeitkräfte sollten gleiche Chancen haben.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Le temps partiel mérite les mêmes chances. » est fausse.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le temps partiel mérite les mêmes chances."
+              },
+              "en": {
+                "prompt": "The statement “Part-timers deserve equal chances.” is false.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Part-timers deserve equal chances."
+              },
+              "ar": {
+                "prompt": "العبارة «يستحق موظفو الجزئي فرصا متساوية.» غير صحيحة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يستحق موظفو الجزئي فرصا متساوية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m08-60",
+            "prompt": "Ergebnisse gehören nicht in Personalakten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ergebnisse gehören nicht in Personalakten.",
+            "evidence": "Ergebnisse gehören nicht in Personalakten.",
+            "translations": {
+              "fr": {
+                "prompt": "Les résultats ne vont pas au dossier RH.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les résultats ne vont pas au dossier RH."
+              },
+              "en": {
+                "prompt": "Results do not belong in personnel files.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Results do not belong in personnel files."
+              },
+              "ar": {
+                "prompt": "لا توضع النتائج في ملفات الموظفين.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: لا توضع النتائج في ملفات الموظفين."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez le rapport une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the report once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى التقرير مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Ein Unternehmen führt Sprachkurse ein, damit Beschäftigte im Alltag sicherer kommunizieren. Die Personalstelle koordiniert die Teilnahme mit den Schichtleitungen.\nBezahlte Lernzeit motiviert Beschäftigte.\nKleine Gruppen ermöglichen mehr Sprechzeit.\nDigitale Unterlagen sind flexibel nutzbar.\nTeilzeitkräfte sollten gleiche Chancen haben.\nErgebnisse gehören nicht in Personalakten.",
+        "audio_translations": {
+          "fr": "Une entreprise lance des cours de langue. Les RH coordonnent la participation avec les responsables.\nLe temps payé motive les salariés.\nLes petits groupes favorisent la parole.\nLes supports numériques sont flexibles.\nLe temps partiel mérite les mêmes chances.\nLes résultats ne vont pas au dossier RH.",
+          "en": "A company introduces language courses. HR coordinates attendance with shift supervisors.\nPaid learning time motivates staff.\nSmall groups allow more speaking time.\nDigital materials are flexible.\nPart-timers deserve equal chances.\nResults do not belong in personnel files.",
+          "ar": "تقدم شركة دورات لغة. تنسق الموارد البشرية المشاركة مع مسؤولي المناوبات.\nيشجع وقت التعلم المدفوع الموظفين.\nتتيح المجموعات الصغيرة كلاما أكثر.\nالمواد الرقمية مرنة.\nيستحق موظفو الجزئي فرصا متساوية.\nلا توضع النتائج في ملفات الموظفين."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Schriftlicher Ausdruck · Aufgabe A oder B",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-61",
+            "prompt": "Sie möchten neue Lieferzeiten für Ihre Straße vorschlagen. Schreiben Sie an die Stadt.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.\n\nOder Aufgabe B\nWählen Sie eine Aufgabe. Schreiben Sie mindestens 150 Wörter und bearbeiten Sie drei Leitpunkte oder zwei Leitpunkte und einen eigenen Aspekt.\nSollte Lieferverkehr in Wohnstraßen beschränkt werden?\nBitten Sie eine zuständige Stelle um Informationen zu diesem Thema. Formulieren Sie vier konkrete Fragen.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous proposez de nouveaux horaires de livraison. Écrivez à la ville.\nDécrivez la situation, justifiez votre demande et demandez une réponse.\n\nOu tâche B\nChoisissez une tâche. Écrivez au moins 150 mots et traitez trois points ou deux points et un aspect personnel.\nFaut-il limiter les livraisons dans les rues résidentielles ?\nDemandez des informations au service compétent sur ce thème. Formulez quatre questions précises.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You propose new delivery hours. Write to the town.\nDescribe the situation, explain your request and ask for a reply.\n\nOr task B\nChoose one task. Write at least 150 words and cover three points or two points and one of your own.\nShould deliveries be restricted on residential streets?\nRequest information on this topic from the relevant office. Formulate four specific questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تقترح أوقات توصيل جديدة. اكتب للمدينة.\nصف الوضع وعلل طلبك واطلب ردا.\n\nأو المهمة ب\nاختر مهمة. اكتب 150 كلمة على الأقل وتناول ثلاث نقاط أو نقطتين وجانبا من اختيارك.\nهل تقيد التوصيلات في الأحياء؟\nاطلب معلومات عن الموضوع من الجهة المختصة وصغ أربعة أسئلة محددة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Teil 1 · Erfahrungen",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-62",
+            "prompt": "Sollte Weiterbildung während der Arbeitszeit stattfinden?\nBerichten Sie von einer eigenen Erfahrung und beantworten Sie Rückfragen.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il se former pendant le travail ?\nRacontez une expérience et répondez aux questions.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should training take place during work hours?\nDescribe an experience and answer follow-up questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يتم التدريب أثناء العمل؟\nصف تجربة وأجب عن الأسئلة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 2 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-63",
+            "prompt": "Sollte Lieferverkehr in Wohnstraßen beschränkt werden?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il limiter les livraisons dans les rues résidentielles ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should deliveries be restricted on residential streets?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تقيد التوصيلات في الأحياء؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 3 · Planung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m08-64",
+            "prompt": "Sie möchten neue Lieferzeiten für Ihre Straße vorschlagen. Schreiben Sie an die Stadt.\nPlanen Sie gemeinsam das weitere Vorgehen. Vereinbaren Sie Aufgaben und einen Termin.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous proposez de nouveaux horaires de livraison. Écrivez à la ville.\nPlanifiez ensemble la suite, les tâches et un rendez-vous.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You propose new delivery hours. Write to the town.\nPlan the next steps together, assigning tasks and a date.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تقترح أوقات توصيل جديدة. اكتب للمدينة.\nخططوا للخطوات والمهام والموعد معا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

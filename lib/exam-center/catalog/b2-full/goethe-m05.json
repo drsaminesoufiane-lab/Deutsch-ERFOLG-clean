@@ -1,7 +1,7 @@
 {
   "lesen": {
-    "title": "Lesen",
-    "skill": "Lesen",
+    "title": "lesen",
+    "skill": "lesen",
     "minutes": 65,
     "parts": [
       {
@@ -190,7 +190,7 @@
           },
           {
             "id": "goethe-b2-m05-5",
-            "prompt": "Wer braucht Unterstützung bei: Schaltpläne",
+            "prompt": "Schaltpläne",
             "options": [
               "Person C",
               "Person B",
@@ -198,134 +198,134 @@
               "Person A"
             ],
             "answer": 3,
-            "why": "Ich repariere Radios. Ohne Schaltpläne kann ich nur einfache Fehler finden.",
-            "evidence": "Ich repariere Radios. Ohne Schaltpläne kann ich nur einfache Fehler finden.",
+            "why": "Bei einem defekten Radio hilft mir der Plan der Elektronik.",
+            "evidence": "Bei einem defekten Radio hilft mir der Plan der Elektronik.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Schémas électriques",
+                "prompt": "schémas",
                 "options": [
                   "Personne C",
                   "Personne B",
                   "Personne D",
                   "Personne A"
                 ],
-                "why": "Je répare des radios. Sans schémas je ne trouve que les pannes simples."
+                "why": "Pour une radio en panne, le schéma électronique m’aide."
               },
               "en": {
-                "prompt": "Who needs support for: Circuit diagrams",
+                "prompt": "circuit plans",
                 "options": [
                   "Person C",
                   "Person B",
                   "Person D",
                   "Person A"
                 ],
-                "why": "I repair radios. Without circuit diagrams I can only find simple faults."
+                "why": "A circuit plan helps with a broken radio."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في مخططات الدارات",
+                "prompt": "مخططات",
                 "options": [
                   "الشخص C",
                   "الشخص B",
                   "الشخص D",
                   "الشخص A"
                 ],
-                "why": "أصلح أجهزة الراديو. دون مخططات لا أجد إلا الأعطال البسيطة."
+                "why": "يساعدني مخطط الدارة في إصلاح الراديو."
               }
             }
           },
           {
             "id": "goethe-b2-m05-6",
-            "prompt": "Wer braucht Unterstützung bei: ruhiger Tisch",
+            "prompt": "Warteliste",
             "options": [
               "Person D",
               "Person B",
               "Person C",
               "Person A"
             ],
-            "answer": 2,
-            "why": "Ich bringe meinen Kindern bei, wie man Kabel prüft. Dafür brauchen wir einen ruhigen Tisch.",
-            "evidence": "Ich bringe meinen Kindern bei, wie man Kabel prüft. Dafür brauchen wir einen ruhigen Tisch.",
+            "answer": 1,
+            "why": "Wer keinen Termin bekommt, kann sich bei mir vormerken lassen.",
+            "evidence": "Wer keinen Termin bekommt, kann sich bei mir vormerken lassen.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Table calme",
+                "prompt": "liste d’attente",
                 "options": [
                   "Personne D",
                   "Personne B",
                   "Personne C",
                   "Personne A"
                 ],
-                "why": "J’apprends à mes enfants à vérifier les câbles. Il nous faut une table calme."
+                "why": "Sans créneau on peut s’inscrire sur ma liste d’attente."
               },
               "en": {
-                "prompt": "Who needs support for: Quiet table",
+                "prompt": "waiting list",
                 "options": [
                   "Person D",
                   "Person B",
                   "Person C",
                   "Person A"
                 ],
-                "why": "I teach my children to test cables. We need a quiet table."
+                "why": "People without a slot can join my waiting list."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في طاولة هادئة",
+                "prompt": "قائمة انتظار",
                 "options": [
                   "الشخص D",
                   "الشخص B",
                   "الشخص C",
                   "الشخص A"
                 ],
-                "why": "أعلم أطفالي فحص الكابلات. نحتاج طاولة هادئة."
+                "why": "يمكن لمن لا يجد موعدا التسجيل في قائمة الانتظار."
               }
             }
           },
           {
             "id": "goethe-b2-m05-7",
-            "prompt": "Wer braucht Unterstützung bei: Warteliste",
+            "prompt": "Arbeitsplatz für Kinder",
             "options": [
               "Person B",
               "Person A",
               "Person D",
               "Person C"
             ],
-            "answer": 0,
-            "why": "Ich organisiere die Termine. Eine Warteliste ist mir lieber als unangekündigter Andrang.",
-            "evidence": "Ich organisiere die Termine. Eine Warteliste ist mir lieber als unangekündigter Andrang.",
+            "answer": 3,
+            "why": "Beim Prüfen der Kabel brauchen die Kinder einen festen Arbeitsplatz.",
+            "evidence": "Beim Prüfen der Kabel brauchen die Kinder einen festen Arbeitsplatz.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Liste d’attente",
+                "prompt": "table pour enfants",
                 "options": [
                   "Personne B",
                   "Personne A",
                   "Personne D",
                   "Personne C"
                 ],
-                "why": "J’organise les rendez-vous. Une liste d’attente vaut mieux que des arrivées imprévues."
+                "why": "Pour tester les câbles, les enfants ont besoin d’une table stable."
               },
               "en": {
-                "prompt": "Who needs support for: Waiting list",
+                "prompt": "children’s workspace",
                 "options": [
                   "Person B",
                   "Person A",
                   "Person D",
                   "Person C"
                 ],
-                "why": "I organise appointments. A waiting list is better than unexpected crowds."
+                "why": "Children need a stable table to test cables."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في قائمة انتظار",
+                "prompt": "مكان للأطفال",
                 "options": [
                   "الشخص B",
                   "الشخص A",
                   "الشخص D",
                   "الشخص C"
                 ],
-                "why": "أنظم المواعيد. قائمة الانتظار أفضل من الحشود المفاجئة."
+                "why": "يحتاج الأطفال طاولة ثابتة لفحص الكابلات."
               }
             }
           },
           {
             "id": "goethe-b2-m05-8",
-            "prompt": "Wer braucht Unterstützung bei: Transport per Fahrrad",
+            "prompt": "Lastenradtransport",
             "options": [
               "Person D",
               "Person A",
@@ -333,83 +333,83 @@
               "Person B"
             ],
             "answer": 0,
-            "why": "Ich hole Geräte mit dem Fahrrad ab. Zu schwere Waschmaschinen kann ich nicht transportieren.",
-            "evidence": "Ich hole Geräte mit dem Fahrrad ab. Zu schwere Waschmaschinen kann ich nicht transportieren.",
+            "why": "Große Waschmaschinen passen nicht auf mein Lastenrad.",
+            "evidence": "Große Waschmaschinen passen nicht auf mein Lastenrad.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Transport à vélo",
+                "prompt": "transport cargo",
                 "options": [
                   "Personne D",
                   "Personne A",
                   "Personne C",
                   "Personne B"
                 ],
-                "why": "Je récupère les appareils à vélo. Je ne peux pas transporter de lourdes machines."
+                "why": "Les grandes machines ne tiennent pas sur mon vélo cargo."
               },
               "en": {
-                "prompt": "Who needs support for: Bike transport",
+                "prompt": "cargo transport",
                 "options": [
                   "Person D",
                   "Person A",
                   "Person C",
                   "Person B"
                 ],
-                "why": "I collect devices by bike. I cannot transport heavy washing machines."
+                "why": "Large washing machines do not fit on my cargo bike."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في نقل بالدراجة",
+                "prompt": "نقل الشحن",
                 "options": [
                   "الشخص D",
                   "الشخص A",
                   "الشخص C",
                   "الشخص B"
                 ],
-                "why": "أستلم الأجهزة بالدراجة. لا أستطيع نقل غسالات ثقيلة."
+                "why": "لا تتسع دراجتي للغسالات الكبيرة."
               }
             }
           },
           {
             "id": "goethe-b2-m05-9",
-            "prompt": "Wer braucht Unterstützung bei: ruhiger Tisch",
+            "prompt": "komplexe Fehler",
             "options": [
               "Person C",
               "Person D",
               "Person B",
               "Person A"
             ],
-            "answer": 0,
-            "why": "Ich bringe meinen Kindern bei, wie man Kabel prüft. Dafür brauchen wir einen ruhigen Tisch.",
-            "evidence": "Ich bringe meinen Kindern bei, wie man Kabel prüft. Dafür brauchen wir einen ruhigen Tisch.",
+            "answer": 3,
+            "why": "Ohne technische Zeichnung kann ich komplizierte Fehler nicht lokalisieren.",
+            "evidence": "Ohne technische Zeichnung kann ich komplizierte Fehler nicht lokalisieren.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Table calme",
+                "prompt": "pannes complexes",
                 "options": [
                   "Personne C",
                   "Personne D",
                   "Personne B",
                   "Personne A"
                 ],
-                "why": "J’apprends à mes enfants à vérifier les câbles. Il nous faut une table calme."
+                "why": "Sans schéma je ne localise pas les pannes complexes."
               },
               "en": {
-                "prompt": "Who needs support for: Quiet table",
+                "prompt": "complex faults",
                 "options": [
                   "Person C",
                   "Person D",
                   "Person B",
                   "Person A"
                 ],
-                "why": "I teach my children to test cables. We need a quiet table."
+                "why": "Without diagrams I cannot locate complex faults."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في طاولة هادئة",
+                "prompt": "أعطال معقدة",
                 "options": [
                   "الشخص C",
                   "الشخص D",
                   "الشخص B",
                   "الشخص A"
                 ],
-                "why": "أعلم أطفالي فحص الكابلات. نحتاج طاولة هادئة."
+                "why": "لا أحدد الأعطال المعقدة دون مخطط."
               }
             }
           }
@@ -418,10 +418,10 @@
           "fr": {
             "instruction": "Associez les affirmations aux personnes A–D. Une personne peut être choisie plusieurs fois.",
             "texts": [
-              "Je répare des radios. Sans schémas je ne trouve que les pannes simples.",
-              "J’organise les rendez-vous. Une liste d’attente vaut mieux que des arrivées imprévues.",
-              "J’apprends à mes enfants à vérifier les câbles. Il nous faut une table calme.",
-              "Je récupère les appareils à vélo. Je ne peux pas transporter de lourdes machines."
+              "Je répare des radios. Sans schémas je ne trouve que les pannes simples. Pour une radio en panne, le schéma électronique m’aide. Sans schéma je ne localise pas les pannes complexes.",
+              "J’organise les rendez-vous. Une liste d’attente vaut mieux que des arrivées imprévues. Sans créneau on peut s’inscrire sur ma liste d’attente.",
+              "J’apprends à mes enfants à vérifier les câbles. Il nous faut une table calme. Pour tester les câbles, les enfants ont besoin d’une table stable.",
+              "Je récupère les appareils à vélo. Je ne peux pas transporter de lourdes machines. Les grandes machines ne tiennent pas sur mon vélo cargo."
             ],
             "titles": [
               "Personne A",
@@ -433,10 +433,10 @@
           "en": {
             "instruction": "Match statements to people A–D. People may be used more than once.",
             "texts": [
-              "I repair radios. Without circuit diagrams I can only find simple faults.",
-              "I organise appointments. A waiting list is better than unexpected crowds.",
-              "I teach my children to test cables. We need a quiet table.",
-              "I collect devices by bike. I cannot transport heavy washing machines."
+              "I repair radios. Without circuit diagrams I can only find simple faults. A circuit plan helps with a broken radio. Without diagrams I cannot locate complex faults.",
+              "I organise appointments. A waiting list is better than unexpected crowds. People without a slot can join my waiting list.",
+              "I teach my children to test cables. We need a quiet table. Children need a stable table to test cables.",
+              "I collect devices by bike. I cannot transport heavy washing machines. Large washing machines do not fit on my cargo bike."
             ],
             "titles": [
               "Person A",
@@ -448,10 +448,10 @@
           "ar": {
             "instruction": "طابق العبارات مع الأشخاص A–D ويمكن تكرار الشخص.",
             "texts": [
-              "أصلح أجهزة الراديو. دون مخططات لا أجد إلا الأعطال البسيطة.",
-              "أنظم المواعيد. قائمة الانتظار أفضل من الحشود المفاجئة.",
-              "أعلم أطفالي فحص الكابلات. نحتاج طاولة هادئة.",
-              "أستلم الأجهزة بالدراجة. لا أستطيع نقل غسالات ثقيلة."
+              "أصلح أجهزة الراديو. دون مخططات لا أجد إلا الأعطال البسيطة. يساعدني مخطط الدارة في إصلاح الراديو. لا أحدد الأعطال المعقدة دون مخطط.",
+              "أنظم المواعيد. قائمة الانتظار أفضل من الحشود المفاجئة. يمكن لمن لا يجد موعدا التسجيل في قائمة الانتظار.",
+              "أعلم أطفالي فحص الكابلات. نحتاج طاولة هادئة. يحتاج الأطفال طاولة ثابتة لفحص الكابلات.",
+              "أستلم الأجهزة بالدراجة. لا أستطيع نقل غسالات ثقيلة. لا تتسع دراجتي للغسالات الكبيرة."
             ],
             "titles": [
               "الشخص A",
@@ -464,19 +464,19 @@
         "texts": [
           {
             "title": "Person A",
-            "body": "Ich repariere Radios. Ohne Schaltpläne kann ich nur einfache Fehler finden."
+            "body": "Ich repariere Radios. Ohne Schaltpläne kann ich nur einfache Fehler finden. Bei einem defekten Radio hilft mir der Plan der Elektronik. Ohne technische Zeichnung kann ich komplizierte Fehler nicht lokalisieren."
           },
           {
             "title": "Person B",
-            "body": "Ich organisiere die Termine. Eine Warteliste ist mir lieber als unangekündigter Andrang."
+            "body": "Ich organisiere die Termine. Eine Warteliste ist mir lieber als unangekündigter Andrang. Wer keinen Termin bekommt, kann sich bei mir vormerken lassen."
           },
           {
             "title": "Person C",
-            "body": "Ich bringe meinen Kindern bei, wie man Kabel prüft. Dafür brauchen wir einen ruhigen Tisch."
+            "body": "Ich bringe meinen Kindern bei, wie man Kabel prüft. Dafür brauchen wir einen ruhigen Tisch. Beim Prüfen der Kabel brauchen die Kinder einen festen Arbeitsplatz."
           },
           {
             "title": "Person D",
-            "body": "Ich hole Geräte mit dem Fahrrad ab. Zu schwere Waschmaschinen kann ich nicht transportieren."
+            "body": "Ich hole Geräte mit dem Fahrrad ab. Zu schwere Waschmaschinen kann ich nicht transportieren. Große Waschmaschinen passen nicht auf mein Lastenrad."
           }
         ]
       },
@@ -488,14 +488,14 @@
             "id": "goethe-b2-m05-10",
             "prompt": "Lücke 10",
             "options": [
-              "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist.",
-              "Ein Teil der Ersatzteile kam verspätet an.",
-              "Die Räume standen aber erst ab Mittag zur Verfügung.",
-              "Die Nachfrage stieg schneller als erwartet.",
               "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
-              "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
+              "Ein Teil der Ersatzteile kam verspätet an.",
               "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
-              "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers."
+              "Die Nachfrage stieg schneller als erwartet.",
+              "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist.",
+              "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
+              "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
+              "Die Räume standen aber erst ab Mittag zur Verfügung."
             ],
             "answer": 3,
             "why": "Die Nachfrage stieg schneller als erwartet.",
@@ -504,42 +504,42 @@
               "fr": {
                 "prompt": "Lacune 10",
                 "options": [
-                  "Retirez la batterie avant dépôt si possible.",
-                  "Une partie des pièces est arrivée en retard.",
-                  "Les locaux n’étaient disponibles qu’à midi.",
-                  "La demande a augmenté plus vite que prévu.",
                   "Les premiers créneaux ont donc été placés l’après-midi.",
-                  "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
+                  "Une partie des pièces est arrivée en retard.",
                   "Deux samedis supplémentaires ont donc été réservés.",
-                  "Au-delà de 30 euros, l’accord du propriétaire est requis."
+                  "La demande a augmenté plus vite que prévu.",
+                  "Retirez la batterie avant dépôt si possible.",
+                  "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
+                  "Au-delà de 30 euros, l’accord du propriétaire est requis.",
+                  "Les locaux n’étaient disponibles qu’à midi."
                 ],
                 "why": "La demande a augmenté plus vite que prévu."
               },
               "en": {
                 "prompt": "Gap 10",
                 "options": [
-                  "Remove the battery before handing it in if possible.",
-                  "Some spare parts arrived late.",
-                  "The rooms were available only from noon.",
-                  "Demand rose faster than expected.",
                   "The first appointments were therefore in the afternoon.",
-                  "Affected devices stayed in storage until the next appointment.",
+                  "Some spare parts arrived late.",
                   "Two more Saturdays were therefore reserved.",
-                  "Repairs over 30 euros need the owner’s approval."
+                  "Demand rose faster than expected.",
+                  "Remove the battery before handing it in if possible.",
+                  "Affected devices stayed in storage until the next appointment.",
+                  "Repairs over 30 euros need the owner’s approval.",
+                  "The rooms were available only from noon."
                 ],
                 "why": "Demand rose faster than expected."
               },
               "ar": {
                 "prompt": "الفراغ 10",
                 "options": [
-                  "أزل البطارية قبل التسليم إن أمكن.",
-                  "وصلت بعض القطع متأخرة.",
-                  "لم تتوفر الغرف إلا من الظهر.",
-                  "زاد الطلب أسرع من المتوقع.",
                   "لذلك حددت المواعيد الأولى بعد الظهر.",
-                  "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
+                  "وصلت بعض القطع متأخرة.",
                   "لذلك حجز يومان إضافيان من السبت.",
-                  "يلزم إذن المالك للإصلاح فوق 30 يورو."
+                  "زاد الطلب أسرع من المتوقع.",
+                  "أزل البطارية قبل التسليم إن أمكن.",
+                  "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
+                  "يلزم إذن المالك للإصلاح فوق 30 يورو.",
+                  "لم تتوفر الغرف إلا من الظهر."
                 ],
                 "why": "زاد الطلب أسرع من المتوقع."
               }
@@ -549,58 +549,58 @@
             "id": "goethe-b2-m05-11",
             "prompt": "Lücke 11",
             "options": [
-              "Ein Teil der Ersatzteile kam verspätet an.",
-              "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
               "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist.",
-              "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
-              "Die Nachfrage stieg schneller als erwartet.",
+              "Die Räume standen aber erst ab Mittag zur Verfügung.",
+              "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
               "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
+              "Die Nachfrage stieg schneller als erwartet.",
+              "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
               "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
-              "Die Räume standen aber erst ab Mittag zur Verfügung."
+              "Ein Teil der Ersatzteile kam verspätet an."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
             "evidence": "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 11",
                 "options": [
-                  "Une partie des pièces est arrivée en retard.",
-                  "Deux samedis supplémentaires ont donc été réservés.",
                   "Retirez la batterie avant dépôt si possible.",
-                  "Les premiers créneaux ont donc été placés l’après-midi.",
-                  "La demande a augmenté plus vite que prévu.",
+                  "Les locaux n’étaient disponibles qu’à midi.",
+                  "Deux samedis supplémentaires ont donc été réservés.",
                   "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
+                  "La demande a augmenté plus vite que prévu.",
+                  "Les premiers créneaux ont donc été placés l’après-midi.",
                   "Au-delà de 30 euros, l’accord du propriétaire est requis.",
-                  "Les locaux n’étaient disponibles qu’à midi."
+                  "Une partie des pièces est arrivée en retard."
                 ],
                 "why": "Deux samedis supplémentaires ont donc été réservés."
               },
               "en": {
                 "prompt": "Gap 11",
                 "options": [
-                  "Some spare parts arrived late.",
-                  "Two more Saturdays were therefore reserved.",
                   "Remove the battery before handing it in if possible.",
-                  "The first appointments were therefore in the afternoon.",
-                  "Demand rose faster than expected.",
+                  "The rooms were available only from noon.",
+                  "Two more Saturdays were therefore reserved.",
                   "Affected devices stayed in storage until the next appointment.",
+                  "Demand rose faster than expected.",
+                  "The first appointments were therefore in the afternoon.",
                   "Repairs over 30 euros need the owner’s approval.",
-                  "The rooms were available only from noon."
+                  "Some spare parts arrived late."
                 ],
                 "why": "Two more Saturdays were therefore reserved."
               },
               "ar": {
                 "prompt": "الفراغ 11",
                 "options": [
-                  "وصلت بعض القطع متأخرة.",
-                  "لذلك حجز يومان إضافيان من السبت.",
                   "أزل البطارية قبل التسليم إن أمكن.",
-                  "لذلك حددت المواعيد الأولى بعد الظهر.",
-                  "زاد الطلب أسرع من المتوقع.",
+                  "لم تتوفر الغرف إلا من الظهر.",
+                  "لذلك حجز يومان إضافيان من السبت.",
                   "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
+                  "زاد الطلب أسرع من المتوقع.",
+                  "لذلك حددت المواعيد الأولى بعد الظهر.",
                   "يلزم إذن المالك للإصلاح فوق 30 يورو.",
-                  "لم تتوفر الغرف إلا من الظهر."
+                  "وصلت بعض القطع متأخرة."
                 ],
                 "why": "لذلك حجز يومان إضافيان من السبت."
               }
@@ -611,15 +611,15 @@
             "prompt": "Lücke 12",
             "options": [
               "Die Nachfrage stieg schneller als erwartet.",
+              "Ein Teil der Ersatzteile kam verspätet an.",
+              "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
+              "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
+              "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
               "Die Räume standen aber erst ab Mittag zur Verfügung.",
               "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist.",
-              "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
-              "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
-              "Ein Teil der Ersatzteile kam verspätet an.",
-              "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
               "Deshalb wurden zwei weitere Samstage im Kalender reserviert."
             ],
-            "answer": 1,
+            "answer": 5,
             "why": "Die Räume standen aber erst ab Mittag zur Verfügung.",
             "evidence": "Die Räume standen aber erst ab Mittag zur Verfügung.",
             "translations": {
@@ -627,12 +627,12 @@
                 "prompt": "Lacune 12",
                 "options": [
                   "La demande a augmenté plus vite que prévu.",
+                  "Une partie des pièces est arrivée en retard.",
+                  "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
+                  "Au-delà de 30 euros, l’accord du propriétaire est requis.",
+                  "Les premiers créneaux ont donc été placés l’après-midi.",
                   "Les locaux n’étaient disponibles qu’à midi.",
                   "Retirez la batterie avant dépôt si possible.",
-                  "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
-                  "Les premiers créneaux ont donc été placés l’après-midi.",
-                  "Une partie des pièces est arrivée en retard.",
-                  "Au-delà de 30 euros, l’accord du propriétaire est requis.",
                   "Deux samedis supplémentaires ont donc été réservés."
                 ],
                 "why": "Les locaux n’étaient disponibles qu’à midi."
@@ -641,12 +641,12 @@
                 "prompt": "Gap 12",
                 "options": [
                   "Demand rose faster than expected.",
+                  "Some spare parts arrived late.",
+                  "Affected devices stayed in storage until the next appointment.",
+                  "Repairs over 30 euros need the owner’s approval.",
+                  "The first appointments were therefore in the afternoon.",
                   "The rooms were available only from noon.",
                   "Remove the battery before handing it in if possible.",
-                  "Affected devices stayed in storage until the next appointment.",
-                  "The first appointments were therefore in the afternoon.",
-                  "Some spare parts arrived late.",
-                  "Repairs over 30 euros need the owner’s approval.",
                   "Two more Saturdays were therefore reserved."
                 ],
                 "why": "The rooms were available only from noon."
@@ -655,12 +655,12 @@
                 "prompt": "الفراغ 12",
                 "options": [
                   "زاد الطلب أسرع من المتوقع.",
+                  "وصلت بعض القطع متأخرة.",
+                  "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
+                  "يلزم إذن المالك للإصلاح فوق 30 يورو.",
+                  "لذلك حددت المواعيد الأولى بعد الظهر.",
                   "لم تتوفر الغرف إلا من الظهر.",
                   "أزل البطارية قبل التسليم إن أمكن.",
-                  "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
-                  "لذلك حددت المواعيد الأولى بعد الظهر.",
-                  "وصلت بعض القطع متأخرة.",
-                  "يلزم إذن المالك للإصلاح فوق 30 يورو.",
                   "لذلك حجز يومان إضافيان من السبت."
                 ],
                 "why": "لم تتوفر الغرف إلا من الظهر."
@@ -671,58 +671,58 @@
             "id": "goethe-b2-m05-13",
             "prompt": "Lücke 13",
             "options": [
-              "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
+              "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist.",
               "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
               "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
-              "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
-              "Ein Teil der Ersatzteile kam verspätet an.",
               "Die Räume standen aber erst ab Mittag zur Verfügung.",
+              "Ein Teil der Ersatzteile kam verspätet an.",
+              "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
               "Die Nachfrage stieg schneller als erwartet.",
-              "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist."
+              "Die ersten Termine wurden daher auf den Nachmittag gelegt."
             ],
-            "answer": 0,
+            "answer": 7,
             "why": "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
             "evidence": "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 13",
                 "options": [
-                  "Les premiers créneaux ont donc été placés l’après-midi.",
+                  "Retirez la batterie avant dépôt si possible.",
                   "Deux samedis supplémentaires ont donc été réservés.",
                   "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
-                  "Au-delà de 30 euros, l’accord du propriétaire est requis.",
-                  "Une partie des pièces est arrivée en retard.",
                   "Les locaux n’étaient disponibles qu’à midi.",
+                  "Une partie des pièces est arrivée en retard.",
+                  "Au-delà de 30 euros, l’accord du propriétaire est requis.",
                   "La demande a augmenté plus vite que prévu.",
-                  "Retirez la batterie avant dépôt si possible."
+                  "Les premiers créneaux ont donc été placés l’après-midi."
                 ],
                 "why": "Les premiers créneaux ont donc été placés l’après-midi."
               },
               "en": {
                 "prompt": "Gap 13",
                 "options": [
-                  "The first appointments were therefore in the afternoon.",
+                  "Remove the battery before handing it in if possible.",
                   "Two more Saturdays were therefore reserved.",
                   "Affected devices stayed in storage until the next appointment.",
-                  "Repairs over 30 euros need the owner’s approval.",
-                  "Some spare parts arrived late.",
                   "The rooms were available only from noon.",
+                  "Some spare parts arrived late.",
+                  "Repairs over 30 euros need the owner’s approval.",
                   "Demand rose faster than expected.",
-                  "Remove the battery before handing it in if possible."
+                  "The first appointments were therefore in the afternoon."
                 ],
                 "why": "The first appointments were therefore in the afternoon."
               },
               "ar": {
                 "prompt": "الفراغ 13",
                 "options": [
-                  "لذلك حددت المواعيد الأولى بعد الظهر.",
+                  "أزل البطارية قبل التسليم إن أمكن.",
                   "لذلك حجز يومان إضافيان من السبت.",
                   "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
-                  "يلزم إذن المالك للإصلاح فوق 30 يورو.",
-                  "وصلت بعض القطع متأخرة.",
                   "لم تتوفر الغرف إلا من الظهر.",
+                  "وصلت بعض القطع متأخرة.",
+                  "يلزم إذن المالك للإصلاح فوق 30 يورو.",
                   "زاد الطلب أسرع من المتوقع.",
-                  "أزل البطارية قبل التسليم إن أمكن."
+                  "لذلك حددت المواعيد الأولى بعد الظهر."
                 ],
                 "why": "لذلك حددت المواعيد الأولى بعد الظهر."
               }
@@ -732,58 +732,58 @@
             "id": "goethe-b2-m05-14",
             "prompt": "Lücke 14",
             "options": [
-              "Die Nachfrage stieg schneller als erwartet.",
+              "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
+              "Ein Teil der Ersatzteile kam verspätet an.",
+              "Die Räume standen aber erst ab Mittag zur Verfügung.",
               "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist.",
               "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
-              "Die Räume standen aber erst ab Mittag zur Verfügung.",
-              "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
               "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
-              "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
-              "Ein Teil der Ersatzteile kam verspätet an."
+              "Die Nachfrage stieg schneller als erwartet.",
+              "Deshalb wurden zwei weitere Samstage im Kalender reserviert."
             ],
-            "answer": 7,
+            "answer": 1,
             "why": "Ein Teil der Ersatzteile kam verspätet an.",
             "evidence": "Ein Teil der Ersatzteile kam verspätet an.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 14",
                 "options": [
-                  "La demande a augmenté plus vite que prévu.",
+                  "Les premiers créneaux ont donc été placés l’après-midi.",
+                  "Une partie des pièces est arrivée en retard.",
+                  "Les locaux n’étaient disponibles qu’à midi.",
                   "Retirez la batterie avant dépôt si possible.",
                   "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
-                  "Les locaux n’étaient disponibles qu’à midi.",
-                  "Deux samedis supplémentaires ont donc été réservés.",
                   "Au-delà de 30 euros, l’accord du propriétaire est requis.",
-                  "Les premiers créneaux ont donc été placés l’après-midi.",
-                  "Une partie des pièces est arrivée en retard."
+                  "La demande a augmenté plus vite que prévu.",
+                  "Deux samedis supplémentaires ont donc été réservés."
                 ],
                 "why": "Une partie des pièces est arrivée en retard."
               },
               "en": {
                 "prompt": "Gap 14",
                 "options": [
-                  "Demand rose faster than expected.",
+                  "The first appointments were therefore in the afternoon.",
+                  "Some spare parts arrived late.",
+                  "The rooms were available only from noon.",
                   "Remove the battery before handing it in if possible.",
                   "Affected devices stayed in storage until the next appointment.",
-                  "The rooms were available only from noon.",
-                  "Two more Saturdays were therefore reserved.",
                   "Repairs over 30 euros need the owner’s approval.",
-                  "The first appointments were therefore in the afternoon.",
-                  "Some spare parts arrived late."
+                  "Demand rose faster than expected.",
+                  "Two more Saturdays were therefore reserved."
                 ],
                 "why": "Some spare parts arrived late."
               },
               "ar": {
                 "prompt": "الفراغ 14",
                 "options": [
-                  "زاد الطلب أسرع من المتوقع.",
+                  "لذلك حددت المواعيد الأولى بعد الظهر.",
+                  "وصلت بعض القطع متأخرة.",
+                  "لم تتوفر الغرف إلا من الظهر.",
                   "أزل البطارية قبل التسليم إن أمكن.",
                   "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
-                  "لم تتوفر الغرف إلا من الظهر.",
-                  "لذلك حجز يومان إضافيان من السبت.",
                   "يلزم إذن المالك للإصلاح فوق 30 يورو.",
-                  "لذلك حددت المواعيد الأولى بعد الظهر.",
-                  "وصلت بعض القطع متأخرة."
+                  "زاد الطلب أسرع من المتوقع.",
+                  "لذلك حجز يومان إضافيان من السبت."
                 ],
                 "why": "وصلت بعض القطع متأخرة."
               }
@@ -793,14 +793,14 @@
             "id": "goethe-b2-m05-15",
             "prompt": "Lücke 15",
             "options": [
-              "Ein Teil der Ersatzteile kam verspätet an.",
-              "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
               "Die Räume standen aber erst ab Mittag zur Verfügung.",
               "Die Nachfrage stieg schneller als erwartet.",
-              "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
-              "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
+              "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist.",
               "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
-              "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist."
+              "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
+              "Ein Teil der Ersatzteile kam verspätet an.",
+              "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
+              "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers."
             ],
             "answer": 4,
             "why": "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
@@ -809,42 +809,42 @@
               "fr": {
                 "prompt": "Lacune 15",
                 "options": [
-                  "Une partie des pièces est arrivée en retard.",
-                  "Deux samedis supplémentaires ont donc été réservés.",
                   "Les locaux n’étaient disponibles qu’à midi.",
                   "La demande a augmenté plus vite que prévu.",
-                  "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
-                  "Au-delà de 30 euros, l’accord du propriétaire est requis.",
+                  "Retirez la batterie avant dépôt si possible.",
                   "Les premiers créneaux ont donc été placés l’après-midi.",
-                  "Retirez la batterie avant dépôt si possible."
+                  "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
+                  "Une partie des pièces est arrivée en retard.",
+                  "Deux samedis supplémentaires ont donc été réservés.",
+                  "Au-delà de 30 euros, l’accord du propriétaire est requis."
                 ],
                 "why": "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant."
               },
               "en": {
                 "prompt": "Gap 15",
                 "options": [
-                  "Some spare parts arrived late.",
-                  "Two more Saturdays were therefore reserved.",
                   "The rooms were available only from noon.",
                   "Demand rose faster than expected.",
-                  "Affected devices stayed in storage until the next appointment.",
-                  "Repairs over 30 euros need the owner’s approval.",
+                  "Remove the battery before handing it in if possible.",
                   "The first appointments were therefore in the afternoon.",
-                  "Remove the battery before handing it in if possible."
+                  "Affected devices stayed in storage until the next appointment.",
+                  "Some spare parts arrived late.",
+                  "Two more Saturdays were therefore reserved.",
+                  "Repairs over 30 euros need the owner’s approval."
                 ],
                 "why": "Affected devices stayed in storage until the next appointment."
               },
               "ar": {
                 "prompt": "الفراغ 15",
                 "options": [
-                  "وصلت بعض القطع متأخرة.",
-                  "لذلك حجز يومان إضافيان من السبت.",
                   "لم تتوفر الغرف إلا من الظهر.",
                   "زاد الطلب أسرع من المتوقع.",
-                  "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
-                  "يلزم إذن المالك للإصلاح فوق 30 يورو.",
+                  "أزل البطارية قبل التسليم إن أمكن.",
                   "لذلك حددت المواعيد الأولى بعد الظهر.",
-                  "أزل البطارية قبل التسليم إن أمكن."
+                  "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
+                  "وصلت بعض القطع متأخرة.",
+                  "لذلك حجز يومان إضافيان من السبت.",
+                  "يلزم إذن المالك للإصلاح فوق 30 يورو."
                 ],
                 "why": "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي."
               }
@@ -855,7 +855,7 @@
           "fr": {
             "instruction": "Quels passages complètent le texte ? Deux restent inutilisés.",
             "texts": [
-              "L’association a d’abord ouvert un atelier mensuel. [10] [11] [12] [13] [14] [15] En juin on vérifiera si une salle supplémentaire est nécessaire."
+              "L’association a d’abord ouvert un atelier mensuel. [10] La petite offre ne suffisait pas. [11] L’association avait besoin de salles supplémentaires. [12] Les salles n’étaient disponibles que certains horaires. [13] Certaines réparations exigeaient de la patience. [14] Une nouvelle analyse précisera les besoins en salles. [15] En juin on vérifiera si une salle supplémentaire est nécessaire."
             ],
             "titles": [
               "Réparation des appareils"
@@ -864,7 +864,7 @@
           "en": {
             "instruction": "Which sentences fill the gaps? Two remain unused.",
             "texts": [
-              "The association initially opened a workshop monthly. [10] [11] [12] [13] [14] [15] In June staff will check whether another room is needed."
+              "The association initially opened a workshop monthly. [10] The small service could not meet demand. [11] Extra sessions required rooms. [12] Room access was limited. [13] Some repairs required patience. [14] A further review will clarify room needs. [15] In June staff will check whether another room is needed."
             ],
             "titles": [
               "Repairing appliances"
@@ -873,7 +873,7 @@
           "ar": {
             "instruction": "أي الجمل تكمل الفراغات؟ تبقى جملتان.",
             "texts": [
-              "افتتحت الجمعية ورشة مرة شهريا أولا. [10] [11] [12] [13] [14] [15] في يونيو يفحصون الحاجة إلى غرفة إضافية."
+              "افتتحت الجمعية ورشة مرة شهريا أولا. [10] لم تكف الخدمة الصغيرة لتلبية الطلب. [11] احتاجت الجمعية قاعات لمواعيد إضافية. [12] كان استخدام القاعات مقيدا زمنيا. [13] احتاجت بعض الإصلاحات إلى صبر. [14] ستوضح مراجعة أخرى الحاجة للقاعات. [15] في يونيو يفحصون الحاجة إلى غرفة إضافية."
             ],
             "titles": [
               "إصلاح الأجهزة"
@@ -883,7 +883,7 @@
         "texts": [
           {
             "title": "Elektrogerätereparatur",
-            "body": "Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt. [10] [11] [12] [13] [14] [15] Im Juni wird geprüft, ob ein zusätzlicher Raum nötig ist."
+            "body": "Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt. [10] Mit dem kleinen Angebot ließ sich der Bedarf nicht decken. [11] Für zusätzliche Termine brauchte der Verein Räume. [12] Die Räume waren zeitlich nur eingeschränkt nutzbar. [13] Bei einzelnen Reparaturen war Geduld nötig. [14] Eine weitere Auswertung soll den Raumbedarf klären. [15] Im Juni wird geprüft, ob ein zusätzlicher Raum nötig ist."
           }
         ]
       },
@@ -896,10 +896,10 @@
             "prompt": "Kleingeräte",
             "options": [
               "Die Abholung ist innerhalb von vier Wochen möglich.",
-              "Die Werkstatt nimmt nur Kleingeräte an.",
-              "Ersatzteile werden gesondert berechnet."
+              "Ersatzteile werden gesondert berechnet.",
+              "Die Werkstatt nimmt nur Kleingeräte an."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Die Werkstatt nimmt nur Kleingeräte an.",
             "evidence": "Die Werkstatt nimmt nur Kleingeräte an.",
             "translations": {
@@ -907,8 +907,8 @@
                 "prompt": "petits appareils",
                 "options": [
                   "Le retrait est possible sous quatre semaines.",
-                  "L’atelier accepte seulement de petits appareils.",
-                  "Les pièces sont facturées séparément."
+                  "Les pièces sont facturées séparément.",
+                  "L’atelier accepte seulement de petits appareils."
                 ],
                 "why": "L’atelier accepte seulement de petits appareils."
               },
@@ -916,8 +916,8 @@
                 "prompt": "small devices",
                 "options": [
                   "Collection is possible within four weeks.",
-                  "The workshop accepts only small appliances.",
-                  "Parts are charged separately."
+                  "Parts are charged separately.",
+                  "The workshop accepts only small appliances."
                 ],
                 "why": "The workshop accepts only small appliances."
               },
@@ -925,8 +925,8 @@
                 "prompt": "أجهزة صغيرة",
                 "options": [
                   "يمكن الاستلام خلال أربعة أسابيع.",
-                  "تقبل الورشة الأجهزة الصغيرة فقط.",
-                  "تحسب القطع بشكل منفصل."
+                  "تحسب القطع بشكل منفصل.",
+                  "تقبل الورشة الأجهزة الصغيرة فقط."
                 ],
                 "why": "تقبل الورشة الأجهزة الصغيرة فقط."
               }
@@ -1019,10 +1019,10 @@
             "prompt": "Begleitperson",
             "options": [
               "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-              "Für Kinder unter zwölf ist eine Begleitperson nötig.",
-              "Termine können bis zum Vorabend abgesagt werden."
+              "Termine können bis zum Vorabend abgesagt werden.",
+              "Für Kinder unter zwölf ist eine Begleitperson nötig."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Für Kinder unter zwölf ist eine Begleitperson nötig.",
             "evidence": "Für Kinder unter zwölf ist eine Begleitperson nötig.",
             "translations": {
@@ -1030,8 +1030,8 @@
                 "prompt": "accompagnateur",
                 "options": [
                   "Le diagnostic coûte cinq euros même si la réparation échoue.",
-                  "Un adulte doit accompagner les moins de douze ans.",
-                  "On peut annuler jusqu’à la veille au soir."
+                  "On peut annuler jusqu’à la veille au soir.",
+                  "Un adulte doit accompagner les moins de douze ans."
                 ],
                 "why": "Un adulte doit accompagner les moins de douze ans."
               },
@@ -1039,8 +1039,8 @@
                 "prompt": "accompanying adult",
                 "options": [
                   "Diagnosis costs five euros even if repair fails.",
-                  "Children under twelve need an accompanying adult.",
-                  "Appointments can be cancelled until the previous evening."
+                  "Appointments can be cancelled until the previous evening.",
+                  "Children under twelve need an accompanying adult."
                 ],
                 "why": "Children under twelve need an accompanying adult."
               },
@@ -1048,8 +1048,8 @@
                 "prompt": "مرافق",
                 "options": [
                   "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
-                  "يحتاج من دون الثانية عشرة إلى مرافق.",
-                  "يمكن الإلغاء حتى مساء اليوم السابق."
+                  "يمكن الإلغاء حتى مساء اليوم السابق.",
+                  "يحتاج من دون الثانية عشرة إلى مرافق."
                 ],
                 "why": "يحتاج من دون الثانية عشرة إلى مرافق."
               }
@@ -1059,19 +1059,19 @@
             "id": "goethe-b2-m05-20",
             "prompt": "Abholfrist",
             "options": [
-              "Ersatzteile werden gesondert berechnet.",
               "Die Abholung ist innerhalb von vier Wochen möglich.",
+              "Ersatzteile werden gesondert berechnet.",
               "Die Werkstatt nimmt nur Kleingeräte an."
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Die Abholung ist innerhalb von vier Wochen möglich.",
             "evidence": "Die Abholung ist innerhalb von vier Wochen möglich.",
             "translations": {
               "fr": {
                 "prompt": "délai retrait",
                 "options": [
-                  "Les pièces sont facturées séparément.",
                   "Le retrait est possible sous quatre semaines.",
+                  "Les pièces sont facturées séparément.",
                   "L’atelier accepte seulement de petits appareils."
                 ],
                 "why": "Le retrait est possible sous quatre semaines."
@@ -1079,8 +1079,8 @@
               "en": {
                 "prompt": "collection period",
                 "options": [
-                  "Parts are charged separately.",
                   "Collection is possible within four weeks.",
+                  "Parts are charged separately.",
                   "The workshop accepts only small appliances."
                 ],
                 "why": "Collection is possible within four weeks."
@@ -1088,8 +1088,8 @@
               "ar": {
                 "prompt": "مهلة الاستلام",
                 "options": [
-                  "تحسب القطع بشكل منفصل.",
                   "يمكن الاستلام خلال أربعة أسابيع.",
+                  "تحسب القطع بشكل منفصل.",
                   "تقبل الورشة الأجهزة الصغيرة فقط."
                 ],
                 "why": "يمكن الاستلام خلال أربعة أسابيع."
@@ -1100,38 +1100,38 @@
             "id": "goethe-b2-m05-21",
             "prompt": "Absagefrist",
             "options": [
+              "Termine können bis zum Vorabend abgesagt werden.",
               "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-              "Für Kinder unter zwölf ist eine Begleitperson nötig.",
-              "Termine können bis zum Vorabend abgesagt werden."
+              "Für Kinder unter zwölf ist eine Begleitperson nötig."
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Termine können bis zum Vorabend abgesagt werden.",
             "evidence": "Termine können bis zum Vorabend abgesagt werden.",
             "translations": {
               "fr": {
                 "prompt": "délai annulation",
                 "options": [
+                  "On peut annuler jusqu’à la veille au soir.",
                   "Le diagnostic coûte cinq euros même si la réparation échoue.",
-                  "Un adulte doit accompagner les moins de douze ans.",
-                  "On peut annuler jusqu’à la veille au soir."
+                  "Un adulte doit accompagner les moins de douze ans."
                 ],
                 "why": "On peut annuler jusqu’à la veille au soir."
               },
               "en": {
                 "prompt": "cancellation deadline",
                 "options": [
+                  "Appointments can be cancelled until the previous evening.",
                   "Diagnosis costs five euros even if repair fails.",
-                  "Children under twelve need an accompanying adult.",
-                  "Appointments can be cancelled until the previous evening."
+                  "Children under twelve need an accompanying adult."
                 ],
                 "why": "Appointments can be cancelled until the previous evening."
               },
               "ar": {
                 "prompt": "مهلة الإلغاء",
                 "options": [
+                  "يمكن الإلغاء حتى مساء اليوم السابق.",
                   "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
-                  "يحتاج من دون الثانية عشرة إلى مرافق.",
-                  "يمكن الإلغاء حتى مساء اليوم السابق."
+                  "يحتاج من دون الثانية عشرة إلى مرافق."
                 ],
                 "why": "يمكن الإلغاء حتى مساء اليوم السابق."
               }
@@ -1142,7 +1142,7 @@
           "fr": {
             "instruction": "Quelle proposition répond à la question selon le rapport ?",
             "texts": [
-              "L’atelier accepte seulement de petits appareils. Le diagnostic coûte cinq euros même si la réparation échoue. Les pièces sont facturées séparément. Un adulte doit accompagner les moins de douze ans. Le retrait est possible sous quatre semaines. On peut annuler jusqu’à la veille au soir."
+              "Beaucoup préfèrent réparer avant d’acheter. L’atelier explique les coûts même si la réparation échoue. L’atelier accepte seulement de petits appareils. Le diagnostic coûte cinq euros même si la réparation échoue. Les pièces sont facturées séparément. Un adulte doit accompagner les moins de douze ans. Le retrait est possible sous quatre semaines. On peut annuler jusqu’à la veille au soir."
             ],
             "titles": [
               "Réparation des appareils"
@@ -1151,7 +1151,7 @@
           "en": {
             "instruction": "Which statement answers the question according to the report?",
             "texts": [
-              "The workshop accepts only small appliances. Diagnosis costs five euros even if repair fails. Parts are charged separately. Children under twelve need an accompanying adult. Collection is possible within four weeks. Appointments can be cancelled until the previous evening."
+              "Many prefer repair to replacement. The workshop explains costs that apply even if repair fails. The workshop accepts only small appliances. Diagnosis costs five euros even if repair fails. Parts are charged separately. Children under twelve need an accompanying adult. Collection is possible within four weeks. Appointments can be cancelled until the previous evening."
             ],
             "titles": [
               "Repairing appliances"
@@ -1160,7 +1160,7 @@
           "ar": {
             "instruction": "أي عبارة تجيب عن السؤال وفق التقرير؟",
             "texts": [
-              "تقبل الورشة الأجهزة الصغيرة فقط. يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح. تحسب القطع بشكل منفصل. يحتاج من دون الثانية عشرة إلى مرافق. يمكن الاستلام خلال أربعة أسابيع. يمكن الإلغاء حتى مساء اليوم السابق."
+              "يفضل كثيرون الإصلاح قبل الشراء. تشرح الورشة التكاليف حتى عند فشل الإصلاح. تقبل الورشة الأجهزة الصغيرة فقط. يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح. تحسب القطع بشكل منفصل. يحتاج من دون الثانية عشرة إلى مرافق. يمكن الاستلام خلال أربعة أسابيع. يمكن الإلغاء حتى مساء اليوم السابق."
             ],
             "titles": [
               "إصلاح الأجهزة"
@@ -1170,7 +1170,7 @@
         "texts": [
           {
             "title": "Elektrogerätereparatur",
-            "body": "Die Werkstatt nimmt nur Kleingeräte an. Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert. Ersatzteile werden gesondert berechnet. Für Kinder unter zwölf ist eine Begleitperson nötig. Die Abholung ist innerhalb von vier Wochen möglich. Termine können bis zum Vorabend abgesagt werden."
+            "body": "Viele Kunden möchten Geräte reparieren lassen, bevor sie neue kaufen. Die Werkstatt erklärt vorab, welche Kosten auch bei einem erfolglosen Versuch entstehen. Die Werkstatt nimmt nur Kleingeräte an. Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert. Ersatzteile werden gesondert berechnet. Für Kinder unter zwölf ist eine Begleitperson nötig. Die Abholung ist innerhalb von vier Wochen möglich. Termine können bis zum Vorabend abgesagt werden."
           }
         ]
       },
@@ -1182,54 +1182,54 @@
             "id": "goethe-b2-m05-22",
             "prompt": "Reparaturunterricht",
             "options": [
+              "b",
               "a",
               "g",
-              "e",
               "f",
-              "c",
               "d",
-              "b"
+              "c",
+              "e"
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Reparieren sollte schon in der Schule gelehrt werden.",
             "evidence": "Reparieren sollte schon in der Schule gelehrt werden.",
             "translations": {
               "fr": {
                 "prompt": "cours de réparation",
                 "options": [
+                  "b",
                   "a",
                   "g",
-                  "e",
                   "f",
-                  "c",
                   "d",
-                  "b"
+                  "c",
+                  "e"
                 ],
                 "why": "Il faudrait enseigner la réparation dès l’école."
               },
               "en": {
                 "prompt": "repair teaching",
                 "options": [
+                  "b",
                   "a",
                   "g",
-                  "e",
                   "f",
-                  "c",
                   "d",
-                  "b"
+                  "c",
+                  "e"
                 ],
                 "why": "Repair should be taught at school."
               },
               "ar": {
                 "prompt": "تعليم الإصلاح",
                 "options": [
+                  "b",
                   "a",
                   "g",
-                  "e",
                   "f",
-                  "c",
                   "d",
-                  "b"
+                  "c",
+                  "e"
                 ],
                 "why": "ينبغي تعليم الإصلاح في المدرسة."
               }
@@ -1239,27 +1239,27 @@
             "id": "goethe-b2-m05-23",
             "prompt": "Diagnosegebühr",
             "options": [
-              "b",
-              "a",
-              "g",
               "f",
+              "g",
+              "b",
               "d",
               "c",
+              "a",
               "e"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Eine Diagnosegebühr ist fair, wenn sie vorher bekannt ist.",
             "evidence": "Eine Diagnosegebühr ist fair, wenn sie vorher bekannt ist.",
             "translations": {
               "fr": {
                 "prompt": "frais diagnostic",
                 "options": [
-                  "b",
-                  "a",
-                  "g",
                   "f",
+                  "g",
+                  "b",
                   "d",
                   "c",
+                  "a",
                   "e"
                 ],
                 "why": "Des frais de diagnostic sont justes si annoncés."
@@ -1267,12 +1267,12 @@
               "en": {
                 "prompt": "diagnosis fee",
                 "options": [
-                  "b",
-                  "a",
-                  "g",
                   "f",
+                  "g",
+                  "b",
                   "d",
                   "c",
+                  "a",
                   "e"
                 ],
                 "why": "A diagnosis fee is fair if announced beforehand."
@@ -1280,12 +1280,12 @@
               "ar": {
                 "prompt": "رسوم التشخيص",
                 "options": [
-                  "b",
-                  "a",
-                  "g",
                   "f",
+                  "g",
+                  "b",
                   "d",
                   "c",
+                  "a",
                   "e"
                 ],
                 "why": "رسوم التشخيص عادلة إن أعلنت مسبقا."
@@ -1296,27 +1296,27 @@
             "id": "goethe-b2-m05-24",
             "prompt": "Ersatzteile",
             "options": [
-              "f",
-              "g",
-              "b",
-              "d",
               "c",
               "a",
+              "d",
+              "f",
+              "b",
+              "g",
               "e"
             ],
-            "answer": 4,
+            "answer": 0,
             "why": "Hersteller sollten Ersatzteile länger anbieten.",
             "evidence": "Hersteller sollten Ersatzteile länger anbieten.",
             "translations": {
               "fr": {
                 "prompt": "pièces",
                 "options": [
-                  "f",
-                  "g",
-                  "b",
-                  "d",
                   "c",
                   "a",
+                  "d",
+                  "f",
+                  "b",
+                  "g",
                   "e"
                 ],
                 "why": "Les fabricants devraient proposer les pièces plus longtemps."
@@ -1324,12 +1324,12 @@
               "en": {
                 "prompt": "spare parts",
                 "options": [
-                  "f",
-                  "g",
-                  "b",
-                  "d",
                   "c",
                   "a",
+                  "d",
+                  "f",
+                  "b",
+                  "g",
                   "e"
                 ],
                 "why": "Manufacturers should offer parts for longer."
@@ -1337,12 +1337,12 @@
               "ar": {
                 "prompt": "قطع الغيار",
                 "options": [
-                  "f",
-                  "g",
-                  "b",
-                  "d",
                   "c",
                   "a",
+                  "d",
+                  "f",
+                  "b",
+                  "g",
                   "e"
                 ],
                 "why": "ينبغي للمصنعين توفير القطع مدة أطول."
@@ -1353,13 +1353,13 @@
             "id": "goethe-b2-m05-25",
             "prompt": "spontane Besuche",
             "options": [
-              "c",
-              "a",
+              "g",
+              "b",
               "d",
               "f",
-              "b",
-              "g",
-              "e"
+              "e",
+              "c",
+              "a"
             ],
             "answer": 2,
             "why": "Ein Terminplan darf spontane Besuche nicht ganz ausschließen.",
@@ -1368,39 +1368,39 @@
               "fr": {
                 "prompt": "visites spontanées",
                 "options": [
-                  "c",
-                  "a",
+                  "g",
+                  "b",
                   "d",
                   "f",
-                  "b",
-                  "g",
-                  "e"
+                  "e",
+                  "c",
+                  "a"
                 ],
                 "why": "Le planning ne doit pas exclure toute visite spontanée."
               },
               "en": {
                 "prompt": "walk-ins",
                 "options": [
-                  "c",
-                  "a",
+                  "g",
+                  "b",
                   "d",
                   "f",
-                  "b",
-                  "g",
-                  "e"
+                  "e",
+                  "c",
+                  "a"
                 ],
                 "why": "A schedule should not exclude all drop-ins."
               },
               "ar": {
                 "prompt": "زيارات عفوية",
                 "options": [
-                  "c",
-                  "a",
+                  "g",
+                  "b",
                   "d",
                   "f",
-                  "b",
-                  "g",
-                  "e"
+                  "e",
+                  "c",
+                  "a"
                 ],
                 "why": "لا ينبغي للجدول إقصاء الزيارات العفوية تماما."
               }
@@ -1412,13 +1412,13 @@
             "options": [
               "g",
               "b",
-              "d",
-              "f",
               "e",
-              "c",
-              "a"
+              "f",
+              "d",
+              "a",
+              "c"
             ],
-            "answer": 4,
+            "answer": 2,
             "why": "Ehrenamtliche brauchen eine Haftpflichtversicherung.",
             "evidence": "Ehrenamtliche brauchen eine Haftpflichtversicherung.",
             "translations": {
@@ -1427,11 +1427,11 @@
                 "options": [
                   "g",
                   "b",
-                  "d",
-                  "f",
                   "e",
-                  "c",
-                  "a"
+                  "f",
+                  "d",
+                  "a",
+                  "c"
                 ],
                 "why": "Les bénévoles ont besoin d’une assurance responsabilité."
               },
@@ -1440,11 +1440,11 @@
                 "options": [
                   "g",
                   "b",
-                  "d",
-                  "f",
                   "e",
-                  "c",
-                  "a"
+                  "f",
+                  "d",
+                  "a",
+                  "c"
                 ],
                 "why": "Volunteers need liability insurance."
               },
@@ -1453,11 +1453,11 @@
                 "options": [
                   "g",
                   "b",
-                  "d",
-                  "f",
                   "e",
-                  "c",
-                  "a"
+                  "f",
+                  "d",
+                  "a",
+                  "c"
                 ],
                 "why": "يحتاج المتطوعون إلى تأمين المسؤولية."
               }
@@ -1467,54 +1467,54 @@
             "id": "goethe-b2-m05-27",
             "prompt": "Reparatur lohnt sich",
             "options": [
-              "g",
-              "b",
               "e",
-              "f",
-              "d",
               "a",
-              "c"
+              "c",
+              "g",
+              "d",
+              "b",
+              "f"
             ],
-            "answer": 3,
+            "answer": 6,
             "why": "Nicht jedes Gerät lohnt eine Reparatur.",
             "evidence": "Nicht jedes Gerät lohnt eine Reparatur.",
             "translations": {
               "fr": {
                 "prompt": "réparation rentable",
                 "options": [
-                  "g",
-                  "b",
                   "e",
-                  "f",
-                  "d",
                   "a",
-                  "c"
+                  "c",
+                  "g",
+                  "d",
+                  "b",
+                  "f"
                 ],
                 "why": "Toute réparation ne vaut pas la peine."
               },
               "en": {
                 "prompt": "worth repairing",
                 "options": [
-                  "g",
-                  "b",
                   "e",
-                  "f",
-                  "d",
                   "a",
-                  "c"
+                  "c",
+                  "g",
+                  "d",
+                  "b",
+                  "f"
                 ],
                 "why": "Not every device is worth repairing."
               },
               "ar": {
                 "prompt": "جدوى الإصلاح",
                 "options": [
-                  "g",
-                  "b",
                   "e",
-                  "f",
-                  "d",
                   "a",
-                  "c"
+                  "c",
+                  "g",
+                  "d",
+                  "b",
+                  "f"
                 ],
                 "why": "لا يستحق كل جهاز الإصلاح."
               }
@@ -1619,48 +1619,64 @@
       },
       {
         "title": "Teil 5 · Regelungen",
-        "instruction": "Welche Regel passt zur Situation? Eine Regel bleibt übrig.",
+        "instruction": "Welche Überschrift passt zum Absatz? Fünf Überschriften bleiben übrig.",
         "questions": [
           {
             "id": "goethe-b2-m05-28",
             "prompt": "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist.",
             "options": [
-              "c",
-              "a",
-              "d",
-              "b"
+              "Akku entfernen",
+              "Zustimmung ab 30 Euro",
+              "zwei Erinnerungen",
+              "Diagnosekosten",
+              "Begleitperson",
+              "Reparaturunterricht",
+              "Kleingeräte",
+              "Ersatzteilkosten"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist.",
             "evidence": "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist.",
             "translations": {
               "fr": {
                 "prompt": "Retirez la batterie avant dépôt si possible.",
                 "options": [
-                  "c",
-                  "a",
-                  "d",
-                  "b"
+                  "retirer batterie",
+                  "accord au-delà de 30 euros",
+                  "deux rappels",
+                  "coût diagnostic",
+                  "accompagnateur",
+                  "cours de réparation",
+                  "petits appareils",
+                  "prix pièces"
                 ],
                 "why": "Retirez la batterie avant dépôt si possible."
               },
               "en": {
                 "prompt": "Remove the battery before handing it in if possible.",
                 "options": [
-                  "c",
-                  "a",
-                  "d",
-                  "b"
+                  "remove battery",
+                  "approval over 30 euros",
+                  "two reminders",
+                  "diagnosis cost",
+                  "accompanying adult",
+                  "repair teaching",
+                  "small devices",
+                  "parts costs"
                 ],
                 "why": "Remove the battery before handing it in if possible."
               },
               "ar": {
                 "prompt": "أزل البطارية قبل التسليم إن أمكن.",
                 "options": [
-                  "c",
-                  "a",
-                  "d",
-                  "b"
+                  "إزالة البطارية",
+                  "موافقة فوق 30 يورو",
+                  "تذكيران",
+                  "تكلفة التشخيص",
+                  "مرافق",
+                  "تعليم الإصلاح",
+                  "أجهزة صغيرة",
+                  "تكلفة القطع"
                 ],
                 "why": "أزل البطارية قبل التسليم إن أمكن."
               }
@@ -1670,42 +1686,58 @@
             "id": "goethe-b2-m05-29",
             "prompt": "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
             "options": [
-              "b",
-              "d",
-              "c",
-              "a"
+              "Akku entfernen",
+              "Diagnosekosten",
+              "zwei Erinnerungen",
+              "Reparaturunterricht",
+              "Zustimmung ab 30 Euro",
+              "Begleitperson",
+              "Ersatzteilkosten",
+              "Kleingeräte"
             ],
-            "answer": 0,
+            "answer": 4,
             "why": "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
             "evidence": "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers.",
             "translations": {
               "fr": {
                 "prompt": "Au-delà de 30 euros, l’accord du propriétaire est requis.",
                 "options": [
-                  "b",
-                  "d",
-                  "c",
-                  "a"
+                  "retirer batterie",
+                  "coût diagnostic",
+                  "deux rappels",
+                  "cours de réparation",
+                  "accord au-delà de 30 euros",
+                  "accompagnateur",
+                  "prix pièces",
+                  "petits appareils"
                 ],
                 "why": "Au-delà de 30 euros, l’accord du propriétaire est requis."
               },
               "en": {
                 "prompt": "Repairs over 30 euros need the owner’s approval.",
                 "options": [
-                  "b",
-                  "d",
-                  "c",
-                  "a"
+                  "remove battery",
+                  "diagnosis cost",
+                  "two reminders",
+                  "repair teaching",
+                  "approval over 30 euros",
+                  "accompanying adult",
+                  "parts costs",
+                  "small devices"
                 ],
                 "why": "Repairs over 30 euros need the owner’s approval."
               },
               "ar": {
                 "prompt": "يلزم إذن المالك للإصلاح فوق 30 يورو.",
                 "options": [
-                  "b",
-                  "d",
-                  "c",
-                  "a"
+                  "إزالة البطارية",
+                  "تكلفة التشخيص",
+                  "تذكيران",
+                  "تعليم الإصلاح",
+                  "موافقة فوق 30 يورو",
+                  "مرافق",
+                  "تكلفة القطع",
+                  "أجهزة صغيرة"
                 ],
                 "why": "يلزم إذن المالك للإصلاح فوق 30 يورو."
               }
@@ -1715,42 +1747,58 @@
             "id": "goethe-b2-m05-30",
             "prompt": "Nicht abgeholte Geräte werden erst nach zwei schriftlichen Erinnerungen weitergegeben.",
             "options": [
-              "d",
-              "a",
-              "b",
-              "c"
+              "Akku entfernen",
+              "Diagnosekosten",
+              "Begleitperson",
+              "Reparaturunterricht",
+              "Ersatzteilkosten",
+              "Zustimmung ab 30 Euro",
+              "Kleingeräte",
+              "zwei Erinnerungen"
             ],
-            "answer": 3,
+            "answer": 7,
             "why": "Nicht abgeholte Geräte werden erst nach zwei schriftlichen Erinnerungen weitergegeben.",
             "evidence": "Nicht abgeholte Geräte werden erst nach zwei schriftlichen Erinnerungen weitergegeben.",
             "translations": {
               "fr": {
                 "prompt": "Les appareils non retirés sont transmis après deux rappels écrits.",
                 "options": [
-                  "d",
-                  "a",
-                  "b",
-                  "c"
+                  "retirer batterie",
+                  "coût diagnostic",
+                  "accompagnateur",
+                  "cours de réparation",
+                  "prix pièces",
+                  "accord au-delà de 30 euros",
+                  "petits appareils",
+                  "deux rappels"
                 ],
                 "why": "Les appareils non retirés sont transmis après deux rappels écrits."
               },
               "en": {
                 "prompt": "Uncollected devices are passed on only after two written reminders.",
                 "options": [
-                  "d",
-                  "a",
-                  "b",
-                  "c"
+                  "remove battery",
+                  "diagnosis cost",
+                  "accompanying adult",
+                  "repair teaching",
+                  "parts costs",
+                  "approval over 30 euros",
+                  "small devices",
+                  "two reminders"
                 ],
                 "why": "Uncollected devices are passed on only after two written reminders."
               },
               "ar": {
                 "prompt": "لا تحول الأجهزة غير المستلمة إلا بعد تذكيرين خطيين.",
                 "options": [
-                  "d",
-                  "a",
-                  "b",
-                  "c"
+                  "إزالة البطارية",
+                  "تكلفة التشخيص",
+                  "مرافق",
+                  "تعليم الإصلاح",
+                  "تكلفة القطع",
+                  "موافقة فوق 30 يورو",
+                  "أجهزة صغيرة",
+                  "تذكيران"
                 ],
                 "why": "لا تحول الأجهزة غير المستلمة إلا بعد تذكيرين خطيين."
               }
@@ -1759,75 +1807,45 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Quelle règle correspond à la situation ? Une règle reste inutilisée.",
+            "instruction": "Quel titre correspond au paragraphe ? Cinq titres restent inutilisés.",
             "texts": [
-              "Retirez la batterie avant dépôt si possible.",
-              "Au-delà de 30 euros, l’accord du propriétaire est requis.",
-              "Les appareils non retirés sont transmis après deux rappels écrits.",
-              "Les appareils de mesure restent dans l’atelier."
+              "a. accord au-delà de 30 euros\nb. coût diagnostic\nc. prix pièces\nd. petits appareils\ne. cours de réparation\nf. accompagnateur\ng. deux rappels\nh. retirer batterie"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Sommaire"
             ]
           },
           "en": {
-            "instruction": "Which rule applies to the situation? One rule remains unused.",
+            "instruction": "Which heading fits the paragraph? Five headings remain unused.",
             "texts": [
-              "Remove the battery before handing it in if possible.",
-              "Repairs over 30 euros need the owner’s approval.",
-              "Uncollected devices are passed on only after two written reminders.",
-              "Measuring instruments stay in the workshop."
+              "a. approval over 30 euros\nb. diagnosis cost\nc. parts costs\nd. small devices\ne. repair teaching\nf. accompanying adult\ng. two reminders\nh. remove battery"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Contents"
             ]
           },
           "ar": {
-            "instruction": "أي قاعدة تناسب الموقف؟ تبقى قاعدة واحدة.",
+            "instruction": "أي عنوان يناسب الفقرة؟ تبقى خمسة عناوين دون استخدام.",
             "texts": [
-              "أزل البطارية قبل التسليم إن أمكن.",
-              "يلزم إذن المالك للإصلاح فوق 30 يورو.",
-              "لا تحول الأجهزة غير المستلمة إلا بعد تذكيرين خطيين.",
-              "تبقى أدوات القياس في الورشة."
+              "a. موافقة فوق 30 يورو\nb. تكلفة التشخيص\nc. تكلفة القطع\nd. أجهزة صغيرة\ne. تعليم الإصلاح\nf. مرافق\ng. تذكيران\nh. إزالة البطارية"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "الفهرس"
             ]
           }
         },
         "texts": [
           {
-            "title": "a",
-            "body": "Vor der Abgabe muss der Akku entfernt werden, sofern das möglich ist."
-          },
-          {
-            "title": "b",
-            "body": "Reparaturen über 30 Euro brauchen die Zustimmung des Eigentümers."
-          },
-          {
-            "title": "c",
-            "body": "Nicht abgeholte Geräte werden erst nach zwei schriftlichen Erinnerungen weitergegeben."
-          },
-          {
-            "title": "d",
-            "body": "Messgeräte bleiben im Werkstattraum."
+            "title": "Inhaltsverzeichnis",
+            "body": "a. Zustimmung ab 30 Euro\nb. Diagnosekosten\nc. Ersatzteilkosten\nd. Kleingeräte\ne. Reparaturunterricht\nf. Begleitperson\ng. zwei Erinnerungen\nh. Akku entfernen"
           }
         ]
       }
     ]
   },
   "hoeren": {
-    "title": "Hören",
-    "skill": "Hören",
+    "title": "hoeren",
+    "skill": "hoeren",
     "minutes": 40,
     "parts": [
       {
@@ -1836,83 +1854,79 @@
         "questions": [
           {
             "id": "goethe-b2-m05-31",
-            "prompt": "Kleingeräte",
+            "prompt": "Als Termin war Montag vorgesehen.",
             "options": [
-              "Die Werkstatt nimmt nur Kleingeräte an.",
-              "Ersatzteile werden gesondert berechnet.",
-              "Für Kinder unter zwölf ist eine Begleitperson nötig."
+              "Richtig",
+              "Falsch"
             ],
             "answer": 0,
-            "why": "Die Werkstatt nimmt nur Kleingeräte an.",
-            "evidence": "Die Werkstatt nimmt nur Kleingeräte an.",
+            "why": "Hinweis für alle: Geräteannahme ist für Montag vorgesehen. Es gilt: nur Kleingeräte.",
+            "evidence": "Hinweis für alle: Geräteannahme ist für Montag vorgesehen. Es gilt: nur Kleingeräte.",
             "translations": {
               "fr": {
-                "prompt": "petits appareils",
+                "prompt": "Le créneau prévu est lundi.",
                 "options": [
-                  "L’atelier accepte seulement de petits appareils.",
-                  "Les pièces sont facturées séparément.",
-                  "Un adulte doit accompagner les moins de douze ans."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "L’atelier accepte seulement de petits appareils."
+                "why": "Avis : Dépôt des appareils est prévu pour lundi. Condition : Petits appareils uniquement."
               },
               "en": {
-                "prompt": "small devices",
+                "prompt": "The scheduled time is Monday.",
                 "options": [
-                  "The workshop accepts only small appliances.",
-                  "Parts are charged separately.",
-                  "Children under twelve need an accompanying adult."
+                  "True",
+                  "False"
                 ],
-                "why": "The workshop accepts only small appliances."
+                "why": "Notice: Device intake is scheduled for Monday. Condition: Small devices only."
               },
               "ar": {
-                "prompt": "أجهزة صغيرة",
+                "prompt": "الموعد المحدد هو الاثنين.",
                 "options": [
-                  "تقبل الورشة الأجهزة الصغيرة فقط.",
-                  "تحسب القطع بشكل منفصل.",
-                  "يحتاج من دون الثانية عشرة إلى مرافق."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "تقبل الورشة الأجهزة الصغيرة فقط."
+                "why": "تنبيه: استلام الأجهزة في الاثنين. الشرط: أجهزة صغيرة فقط."
               }
             }
           },
           {
             "id": "goethe-b2-m05-32",
-            "prompt": "Diagnosekosten",
+            "prompt": "Welcher Termin gilt für Geräteannahme?",
             "options": [
-              "Ersatzteile werden gesondert berechnet.",
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-              "Für Kinder unter zwölf ist eine Begleitperson nötig."
+              "Dienstag",
+              "Montag",
+              "13 Uhr"
             ],
             "answer": 1,
-            "why": "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-            "evidence": "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
+            "why": "Hinweis für alle: Geräteannahme ist für Montag vorgesehen. Es gilt: nur Kleingeräte.",
+            "evidence": "Hinweis für alle: Geräteannahme ist für Montag vorgesehen. Es gilt: nur Kleingeräte.",
             "translations": {
               "fr": {
-                "prompt": "coût diagnostic",
+                "prompt": "Quel créneau vaut pour Dépôt des appareils ?",
                 "options": [
-                  "Les pièces sont facturées séparément.",
-                  "Le diagnostic coûte cinq euros même si la réparation échoue.",
-                  "Un adulte doit accompagner les moins de douze ans."
+                  "mardi",
+                  "lundi",
+                  "13 h"
                 ],
-                "why": "Le diagnostic coûte cinq euros même si la réparation échoue."
+                "why": "Avis : Dépôt des appareils est prévu pour lundi. Condition : Petits appareils uniquement."
               },
               "en": {
-                "prompt": "diagnosis cost",
+                "prompt": "When is Device intake?",
                 "options": [
-                  "Parts are charged separately.",
-                  "Diagnosis costs five euros even if repair fails.",
-                  "Children under twelve need an accompanying adult."
+                  "Tuesday",
+                  "Monday",
+                  "1 pm"
                 ],
-                "why": "Diagnosis costs five euros even if repair fails."
+                "why": "Notice: Device intake is scheduled for Monday. Condition: Small devices only."
               },
               "ar": {
-                "prompt": "تكلفة التشخيص",
+                "prompt": "متى موعد استلام الأجهزة؟",
                 "options": [
-                  "تحسب القطع بشكل منفصل.",
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
-                  "يحتاج من دون الثانية عشرة إلى مرافق."
+                  "الثلاثاء",
+                  "الاثنين",
+                  "الواحدة مساء"
                 ],
-                "why": "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
+                "why": "تنبيه: استلام الأجهزة في الاثنين. الشرط: أجهزة صغيرة فقط."
               }
             }
           }
@@ -1928,11 +1942,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Werkstatt nimmt nur Kleingeräte an. Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
+        "audio_transcript": "Hinweis für alle: Geräteannahme ist für Montag vorgesehen. Es gilt: nur Kleingeräte.",
         "audio_translations": {
-          "fr": "L’atelier accepte seulement de petits appareils. Le diagnostic coûte cinq euros même si la réparation échoue.",
-          "en": "The workshop accepts only small appliances. Diagnosis costs five euros even if repair fails.",
-          "ar": "تقبل الورشة الأجهزة الصغيرة فقط. يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
+          "fr": "Avis : Dépôt des appareils est prévu pour lundi. Condition : Petits appareils uniquement.",
+          "en": "Notice: Device intake is scheduled for Monday. Condition: Small devices only.",
+          "ar": "تنبيه: استلام الأجهزة في الاثنين. الشرط: أجهزة صغيرة فقط."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -1945,83 +1959,79 @@
         "questions": [
           {
             "id": "goethe-b2-m05-33",
-            "prompt": "Diagnosekosten",
+            "prompt": "Als Termin war 14 Uhr vorgesehen.",
             "options": [
-              "Für Kinder unter zwölf ist eine Begleitperson nötig.",
-              "Die Werkstatt nimmt nur Kleingeräte an.",
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 2,
-            "why": "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-            "evidence": "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
+            "answer": 0,
+            "why": "Hinweis für alle: Diagnoseberatung ist für 13 Uhr vorgesehen. Es gilt: Gebühr auch bei Abbruch.",
+            "evidence": "Hinweis für alle: Diagnoseberatung ist für 13 Uhr vorgesehen. Es gilt: Gebühr auch bei Abbruch.",
             "translations": {
               "fr": {
-                "prompt": "coût diagnostic",
+                "prompt": "Le créneau prévu est 14 h.",
                 "options": [
-                  "Un adulte doit accompagner les moins de douze ans.",
-                  "L’atelier accepte seulement de petits appareils.",
-                  "Le diagnostic coûte cinq euros même si la réparation échoue."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Le diagnostic coûte cinq euros même si la réparation échoue."
+                "why": "Avis : Conseil diagnostic est prévu pour 13 h. Condition : Frais même en cas d’arrêt."
               },
               "en": {
-                "prompt": "diagnosis cost",
+                "prompt": "The scheduled time is 2 pm.",
                 "options": [
-                  "Children under twelve need an accompanying adult.",
-                  "The workshop accepts only small appliances.",
-                  "Diagnosis costs five euros even if repair fails."
+                  "False",
+                  "True"
                 ],
-                "why": "Diagnosis costs five euros even if repair fails."
+                "why": "Notice: Diagnosis advice is scheduled for 1 pm. Condition: Fee even if cancelled."
               },
               "ar": {
-                "prompt": "تكلفة التشخيص",
+                "prompt": "الموعد المحدد هو الثانية مساء.",
                 "options": [
-                  "يحتاج من دون الثانية عشرة إلى مرافق.",
-                  "تقبل الورشة الأجهزة الصغيرة فقط.",
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
+                "why": "تنبيه: استشارة التشخيص في الواحدة مساء. الشرط: رسوم حتى عند الإلغاء."
               }
             }
           },
           {
             "id": "goethe-b2-m05-34",
-            "prompt": "Ersatzteilkosten",
+            "prompt": "Welcher Termin gilt für Diagnoseberatung?",
             "options": [
-              "Die Werkstatt nimmt nur Kleingeräte an.",
-              "Ersatzteile werden gesondert berechnet.",
-              "Für Kinder unter zwölf ist eine Begleitperson nötig."
+              "Montag",
+              "14 Uhr",
+              "13 Uhr"
             ],
-            "answer": 1,
-            "why": "Ersatzteile werden gesondert berechnet.",
-            "evidence": "Ersatzteile werden gesondert berechnet.",
+            "answer": 2,
+            "why": "Hinweis für alle: Diagnoseberatung ist für 13 Uhr vorgesehen. Es gilt: Gebühr auch bei Abbruch.",
+            "evidence": "Hinweis für alle: Diagnoseberatung ist für 13 Uhr vorgesehen. Es gilt: Gebühr auch bei Abbruch.",
             "translations": {
               "fr": {
-                "prompt": "prix pièces",
+                "prompt": "Quel créneau vaut pour Conseil diagnostic ?",
                 "options": [
-                  "L’atelier accepte seulement de petits appareils.",
-                  "Les pièces sont facturées séparément.",
-                  "Un adulte doit accompagner les moins de douze ans."
+                  "lundi",
+                  "14 h",
+                  "13 h"
                 ],
-                "why": "Les pièces sont facturées séparément."
+                "why": "Avis : Conseil diagnostic est prévu pour 13 h. Condition : Frais même en cas d’arrêt."
               },
               "en": {
-                "prompt": "parts costs",
+                "prompt": "When is Diagnosis advice?",
                 "options": [
-                  "The workshop accepts only small appliances.",
-                  "Parts are charged separately.",
-                  "Children under twelve need an accompanying adult."
+                  "Monday",
+                  "2 pm",
+                  "1 pm"
                 ],
-                "why": "Parts are charged separately."
+                "why": "Notice: Diagnosis advice is scheduled for 1 pm. Condition: Fee even if cancelled."
               },
               "ar": {
-                "prompt": "تكلفة القطع",
+                "prompt": "متى موعد استشارة التشخيص؟",
                 "options": [
-                  "تقبل الورشة الأجهزة الصغيرة فقط.",
-                  "تحسب القطع بشكل منفصل.",
-                  "يحتاج من دون الثانية عشرة إلى مرافق."
+                  "الاثنين",
+                  "الثانية مساء",
+                  "الواحدة مساء"
                 ],
-                "why": "تحسب القطع بشكل منفصل."
+                "why": "تنبيه: استشارة التشخيص في الواحدة مساء. الشرط: رسوم حتى عند الإلغاء."
               }
             }
           }
@@ -2037,11 +2047,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert. Ersatzteile werden gesondert berechnet.",
+        "audio_transcript": "Hinweis für alle: Diagnoseberatung ist für 13 Uhr vorgesehen. Es gilt: Gebühr auch bei Abbruch.",
         "audio_translations": {
-          "fr": "Le diagnostic coûte cinq euros même si la réparation échoue. Les pièces sont facturées séparément.",
-          "en": "Diagnosis costs five euros even if repair fails. Parts are charged separately.",
-          "ar": "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح. تحسب القطع بشكل منفصل."
+          "fr": "Avis : Conseil diagnostic est prévu pour 13 h. Condition : Frais même en cas d’arrêt.",
+          "en": "Notice: Diagnosis advice is scheduled for 1 pm. Condition: Fee even if cancelled.",
+          "ar": "تنبيه: استشارة التشخيص في الواحدة مساء. الشرط: رسوم حتى عند الإلغاء."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2054,83 +2064,79 @@
         "questions": [
           {
             "id": "goethe-b2-m05-35",
-            "prompt": "Ersatzteilkosten",
+            "prompt": "Als Termin war Donnerstag vorgesehen.",
             "options": [
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-              "Ersatzteile werden gesondert berechnet.",
-              "Die Werkstatt nimmt nur Kleingeräte an."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 1,
-            "why": "Ersatzteile werden gesondert berechnet.",
-            "evidence": "Ersatzteile werden gesondert berechnet.",
+            "answer": 0,
+            "why": "Hinweis für alle: Ersatzteilsprechstunde ist für Donnerstag vorgesehen. Es gilt: Teile separat berechnet.",
+            "evidence": "Hinweis für alle: Ersatzteilsprechstunde ist für Donnerstag vorgesehen. Es gilt: Teile separat berechnet.",
             "translations": {
               "fr": {
-                "prompt": "prix pièces",
+                "prompt": "Le créneau prévu est jeudi.",
                 "options": [
-                  "Le diagnostic coûte cinq euros même si la réparation échoue.",
-                  "Les pièces sont facturées séparément.",
-                  "L’atelier accepte seulement de petits appareils."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Les pièces sont facturées séparément."
+                "why": "Avis : Conseil pièces est prévu pour jeudi. Condition : Pièces facturées séparément."
               },
               "en": {
-                "prompt": "parts costs",
+                "prompt": "The scheduled time is Thursday.",
                 "options": [
-                  "Diagnosis costs five euros even if repair fails.",
-                  "Parts are charged separately.",
-                  "The workshop accepts only small appliances."
+                  "True",
+                  "False"
                 ],
-                "why": "Parts are charged separately."
+                "why": "Notice: Parts clinic is scheduled for Thursday. Condition: Parts billed separately."
               },
               "ar": {
-                "prompt": "تكلفة القطع",
+                "prompt": "الموعد المحدد هو الخميس.",
                 "options": [
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
-                  "تحسب القطع بشكل منفصل.",
-                  "تقبل الورشة الأجهزة الصغيرة فقط."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "تحسب القطع بشكل منفصل."
+                "why": "تنبيه: استشارة القطع في الخميس. الشرط: القطع تحاسب منفصلة."
               }
             }
           },
           {
             "id": "goethe-b2-m05-36",
-            "prompt": "Begleitperson",
+            "prompt": "Welcher Termin gilt für Ersatzteilsprechstunde?",
             "options": [
-              "Die Werkstatt nimmt nur Kleingeräte an.",
-              "Für Kinder unter zwölf ist eine Begleitperson nötig.",
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert."
+              "Freitag",
+              "Donnerstag",
+              "Montag"
             ],
             "answer": 1,
-            "why": "Für Kinder unter zwölf ist eine Begleitperson nötig.",
-            "evidence": "Für Kinder unter zwölf ist eine Begleitperson nötig.",
+            "why": "Hinweis für alle: Ersatzteilsprechstunde ist für Donnerstag vorgesehen. Es gilt: Teile separat berechnet.",
+            "evidence": "Hinweis für alle: Ersatzteilsprechstunde ist für Donnerstag vorgesehen. Es gilt: Teile separat berechnet.",
             "translations": {
               "fr": {
-                "prompt": "accompagnateur",
+                "prompt": "Quel créneau vaut pour Conseil pièces ?",
                 "options": [
-                  "L’atelier accepte seulement de petits appareils.",
-                  "Un adulte doit accompagner les moins de douze ans.",
-                  "Le diagnostic coûte cinq euros même si la réparation échoue."
+                  "vendredi",
+                  "jeudi",
+                  "lundi"
                 ],
-                "why": "Un adulte doit accompagner les moins de douze ans."
+                "why": "Avis : Conseil pièces est prévu pour jeudi. Condition : Pièces facturées séparément."
               },
               "en": {
-                "prompt": "accompanying adult",
+                "prompt": "When is Parts clinic?",
                 "options": [
-                  "The workshop accepts only small appliances.",
-                  "Children under twelve need an accompanying adult.",
-                  "Diagnosis costs five euros even if repair fails."
+                  "Friday",
+                  "Thursday",
+                  "Monday"
                 ],
-                "why": "Children under twelve need an accompanying adult."
+                "why": "Notice: Parts clinic is scheduled for Thursday. Condition: Parts billed separately."
               },
               "ar": {
-                "prompt": "مرافق",
+                "prompt": "متى موعد استشارة القطع؟",
                 "options": [
-                  "تقبل الورشة الأجهزة الصغيرة فقط.",
-                  "يحتاج من دون الثانية عشرة إلى مرافق.",
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
+                  "الجمعة",
+                  "الخميس",
+                  "الاثنين"
                 ],
-                "why": "يحتاج من دون الثانية عشرة إلى مرافق."
+                "why": "تنبيه: استشارة القطع في الخميس. الشرط: القطع تحاسب منفصلة."
               }
             }
           }
@@ -2146,11 +2152,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Ersatzteile werden gesondert berechnet. Für Kinder unter zwölf ist eine Begleitperson nötig.",
+        "audio_transcript": "Hinweis für alle: Ersatzteilsprechstunde ist für Donnerstag vorgesehen. Es gilt: Teile separat berechnet.",
         "audio_translations": {
-          "fr": "Les pièces sont facturées séparément. Un adulte doit accompagner les moins de douze ans.",
-          "en": "Parts are charged separately. Children under twelve need an accompanying adult.",
-          "ar": "تحسب القطع بشكل منفصل. يحتاج من دون الثانية عشرة إلى مرافق."
+          "fr": "Avis : Conseil pièces est prévu pour jeudi. Condition : Pièces facturées séparément.",
+          "en": "Notice: Parts clinic is scheduled for Thursday. Condition: Parts billed separately.",
+          "ar": "تنبيه: استشارة القطع في الخميس. الشرط: القطع تحاسب منفصلة."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2163,83 +2169,79 @@
         "questions": [
           {
             "id": "goethe-b2-m05-37",
-            "prompt": "Begleitperson",
+            "prompt": "Als Termin war 18 Uhr vorgesehen.",
             "options": [
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-              "Für Kinder unter zwölf ist eine Begleitperson nötig.",
-              "Die Werkstatt nimmt nur Kleingeräte an."
+              "Richtig",
+              "Falsch"
             ],
             "answer": 1,
-            "why": "Für Kinder unter zwölf ist eine Begleitperson nötig.",
-            "evidence": "Für Kinder unter zwölf ist eine Begleitperson nötig.",
+            "why": "Hinweis für alle: Abholung reparierter Geräte ist für 16 Uhr vorgesehen. Es gilt: Beleg mitbringen.",
+            "evidence": "Hinweis für alle: Abholung reparierter Geräte ist für 16 Uhr vorgesehen. Es gilt: Beleg mitbringen.",
             "translations": {
               "fr": {
-                "prompt": "accompagnateur",
+                "prompt": "Le créneau prévu est 18 h.",
                 "options": [
-                  "Le diagnostic coûte cinq euros même si la réparation échoue.",
-                  "Un adulte doit accompagner les moins de douze ans.",
-                  "L’atelier accepte seulement de petits appareils."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Un adulte doit accompagner les moins de douze ans."
+                "why": "Avis : Retrait des appareils est prévu pour 16 h. Condition : Apporter le reçu."
               },
               "en": {
-                "prompt": "accompanying adult",
+                "prompt": "The scheduled time is 6 pm.",
                 "options": [
-                  "Diagnosis costs five euros even if repair fails.",
-                  "Children under twelve need an accompanying adult.",
-                  "The workshop accepts only small appliances."
+                  "True",
+                  "False"
                 ],
-                "why": "Children under twelve need an accompanying adult."
+                "why": "Notice: Repair collection is scheduled for 4 pm. Condition: Bring the receipt."
               },
               "ar": {
-                "prompt": "مرافق",
+                "prompt": "الموعد المحدد هو السادسة مساء.",
                 "options": [
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
-                  "يحتاج من دون الثانية عشرة إلى مرافق.",
-                  "تقبل الورشة الأجهزة الصغيرة فقط."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "يحتاج من دون الثانية عشرة إلى مرافق."
+                "why": "تنبيه: استلام الأجهزة المصلحة في الرابعة مساء. الشرط: أحضر الإيصال."
               }
             }
           },
           {
             "id": "goethe-b2-m05-38",
-            "prompt": "Abholfrist",
+            "prompt": "Welcher Termin gilt für Abholung reparierter Geräte?",
             "options": [
-              "Die Werkstatt nimmt nur Kleingeräte an.",
-              "Die Abholung ist innerhalb von vier Wochen möglich.",
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert."
+              "16 Uhr",
+              "18 Uhr",
+              "Montag"
             ],
-            "answer": 1,
-            "why": "Die Abholung ist innerhalb von vier Wochen möglich.",
-            "evidence": "Die Abholung ist innerhalb von vier Wochen möglich.",
+            "answer": 0,
+            "why": "Hinweis für alle: Abholung reparierter Geräte ist für 16 Uhr vorgesehen. Es gilt: Beleg mitbringen.",
+            "evidence": "Hinweis für alle: Abholung reparierter Geräte ist für 16 Uhr vorgesehen. Es gilt: Beleg mitbringen.",
             "translations": {
               "fr": {
-                "prompt": "délai retrait",
+                "prompt": "Quel créneau vaut pour Retrait des appareils ?",
                 "options": [
-                  "L’atelier accepte seulement de petits appareils.",
-                  "Le retrait est possible sous quatre semaines.",
-                  "Le diagnostic coûte cinq euros même si la réparation échoue."
+                  "16 h",
+                  "18 h",
+                  "lundi"
                 ],
-                "why": "Le retrait est possible sous quatre semaines."
+                "why": "Avis : Retrait des appareils est prévu pour 16 h. Condition : Apporter le reçu."
               },
               "en": {
-                "prompt": "collection period",
+                "prompt": "When is Repair collection?",
                 "options": [
-                  "The workshop accepts only small appliances.",
-                  "Collection is possible within four weeks.",
-                  "Diagnosis costs five euros even if repair fails."
+                  "4 pm",
+                  "6 pm",
+                  "Monday"
                 ],
-                "why": "Collection is possible within four weeks."
+                "why": "Notice: Repair collection is scheduled for 4 pm. Condition: Bring the receipt."
               },
               "ar": {
-                "prompt": "مهلة الاستلام",
+                "prompt": "متى موعد استلام الأجهزة المصلحة؟",
                 "options": [
-                  "تقبل الورشة الأجهزة الصغيرة فقط.",
-                  "يمكن الاستلام خلال أربعة أسابيع.",
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
+                  "الرابعة مساء",
+                  "السادسة مساء",
+                  "الاثنين"
                 ],
-                "why": "يمكن الاستلام خلال أربعة أسابيع."
+                "why": "تنبيه: استلام الأجهزة المصلحة في الرابعة مساء. الشرط: أحضر الإيصال."
               }
             }
           }
@@ -2255,11 +2257,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Für Kinder unter zwölf ist eine Begleitperson nötig. Die Abholung ist innerhalb von vier Wochen möglich.",
+        "audio_transcript": "Hinweis für alle: Abholung reparierter Geräte ist für 16 Uhr vorgesehen. Es gilt: Beleg mitbringen.",
         "audio_translations": {
-          "fr": "Un adulte doit accompagner les moins de douze ans. Le retrait est possible sous quatre semaines.",
-          "en": "Children under twelve need an accompanying adult. Collection is possible within four weeks.",
-          "ar": "يحتاج من دون الثانية عشرة إلى مرافق. يمكن الاستلام خلال أربعة أسابيع."
+          "fr": "Avis : Retrait des appareils est prévu pour 16 h. Condition : Apporter le reçu.",
+          "en": "Notice: Repair collection is scheduled for 4 pm. Condition: Bring the receipt.",
+          "ar": "تنبيه: استلام الأجهزة المصلحة في الرابعة مساء. الشرط: أحضر الإيصال."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2272,83 +2274,79 @@
         "questions": [
           {
             "id": "goethe-b2-m05-39",
-            "prompt": "Abholfrist",
+            "prompt": "Als Termin war Samstag vorgesehen.",
             "options": [
-              "Die Abholung ist innerhalb von vier Wochen möglich.",
-              "Die Werkstatt nimmt nur Kleingeräte an.",
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert."
+              "Richtig",
+              "Falsch"
             ],
             "answer": 0,
-            "why": "Die Abholung ist innerhalb von vier Wochen möglich.",
-            "evidence": "Die Abholung ist innerhalb von vier Wochen möglich.",
+            "why": "Hinweis für alle: Werkstattführung ist für Samstag vorgesehen. Es gilt: Kinder nur mit Begleitung.",
+            "evidence": "Hinweis für alle: Werkstattführung ist für Samstag vorgesehen. Es gilt: Kinder nur mit Begleitung.",
             "translations": {
               "fr": {
-                "prompt": "délai retrait",
+                "prompt": "Le créneau prévu est samedi.",
                 "options": [
-                  "Le retrait est possible sous quatre semaines.",
-                  "L’atelier accepte seulement de petits appareils.",
-                  "Le diagnostic coûte cinq euros même si la réparation échoue."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Le retrait est possible sous quatre semaines."
+                "why": "Avis : Visite de l’atelier est prévu pour samedi. Condition : Enfants accompagnés uniquement."
               },
               "en": {
-                "prompt": "collection period",
+                "prompt": "The scheduled time is Saturday.",
                 "options": [
-                  "Collection is possible within four weeks.",
-                  "The workshop accepts only small appliances.",
-                  "Diagnosis costs five euros even if repair fails."
+                  "True",
+                  "False"
                 ],
-                "why": "Collection is possible within four weeks."
+                "why": "Notice: Workshop tour is scheduled for Saturday. Condition: Children accompanied only."
               },
               "ar": {
-                "prompt": "مهلة الاستلام",
+                "prompt": "الموعد المحدد هو السبت.",
                 "options": [
-                  "يمكن الاستلام خلال أربعة أسابيع.",
-                  "تقبل الورشة الأجهزة الصغيرة فقط.",
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "يمكن الاستلام خلال أربعة أسابيع."
+                "why": "تنبيه: جولة الورشة في السبت. الشرط: الأطفال مع مرافق فقط."
               }
             }
           },
           {
             "id": "goethe-b2-m05-40",
-            "prompt": "Absagefrist",
+            "prompt": "Welcher Termin gilt für Werkstattführung?",
             "options": [
-              "Termine können bis zum Vorabend abgesagt werden.",
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-              "Die Werkstatt nimmt nur Kleingeräte an."
+              "Samstag",
+              "Montag",
+              "Sonntag"
             ],
             "answer": 0,
-            "why": "Termine können bis zum Vorabend abgesagt werden.",
-            "evidence": "Termine können bis zum Vorabend abgesagt werden.",
+            "why": "Hinweis für alle: Werkstattführung ist für Samstag vorgesehen. Es gilt: Kinder nur mit Begleitung.",
+            "evidence": "Hinweis für alle: Werkstattführung ist für Samstag vorgesehen. Es gilt: Kinder nur mit Begleitung.",
             "translations": {
               "fr": {
-                "prompt": "délai annulation",
+                "prompt": "Quel créneau vaut pour Visite de l’atelier ?",
                 "options": [
-                  "On peut annuler jusqu’à la veille au soir.",
-                  "Le diagnostic coûte cinq euros même si la réparation échoue.",
-                  "L’atelier accepte seulement de petits appareils."
+                  "samedi",
+                  "lundi",
+                  "dimanche"
                 ],
-                "why": "On peut annuler jusqu’à la veille au soir."
+                "why": "Avis : Visite de l’atelier est prévu pour samedi. Condition : Enfants accompagnés uniquement."
               },
               "en": {
-                "prompt": "cancellation deadline",
+                "prompt": "When is Workshop tour?",
                 "options": [
-                  "Appointments can be cancelled until the previous evening.",
-                  "Diagnosis costs five euros even if repair fails.",
-                  "The workshop accepts only small appliances."
+                  "Saturday",
+                  "Monday",
+                  "Sunday"
                 ],
-                "why": "Appointments can be cancelled until the previous evening."
+                "why": "Notice: Workshop tour is scheduled for Saturday. Condition: Children accompanied only."
               },
               "ar": {
-                "prompt": "مهلة الإلغاء",
+                "prompt": "متى موعد جولة الورشة؟",
                 "options": [
-                  "يمكن الإلغاء حتى مساء اليوم السابق.",
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
-                  "تقبل الورشة الأجهزة الصغيرة فقط."
+                  "السبت",
+                  "الاثنين",
+                  "الأحد"
                 ],
-                "why": "يمكن الإلغاء حتى مساء اليوم السابق."
+                "why": "تنبيه: جولة الورشة في السبت. الشرط: الأطفال مع مرافق فقط."
               }
             }
           }
@@ -2364,11 +2362,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Abholung ist innerhalb von vier Wochen möglich. Termine können bis zum Vorabend abgesagt werden.",
+        "audio_transcript": "Hinweis für alle: Werkstattführung ist für Samstag vorgesehen. Es gilt: Kinder nur mit Begleitung.",
         "audio_translations": {
-          "fr": "Le retrait est possible sous quatre semaines. On peut annuler jusqu’à la veille au soir.",
-          "en": "Collection is possible within four weeks. Appointments can be cancelled until the previous evening.",
-          "ar": "يمكن الاستلام خلال أربعة أسابيع. يمكن الإلغاء حتى مساء اليوم السابق."
+          "fr": "Avis : Visite de l’atelier est prévu pour samedi. Condition : Enfants accompagnés uniquement.",
+          "en": "Notice: Workshop tour is scheduled for Saturday. Condition: Children accompanied only.",
+          "ar": "تنبيه: جولة الورشة في السبت. الشرط: الأطفال مع مرافق فقط."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2383,38 +2381,38 @@
             "id": "goethe-b2-m05-41",
             "prompt": "Kleingeräte",
             "options": [
-              "Die Abholung ist innerhalb von vier Wochen möglich.",
               "Ersatzteile werden gesondert berechnet.",
-              "Die Werkstatt nimmt nur Kleingeräte an."
+              "Die Werkstatt nimmt nur Kleingeräte an.",
+              "Die Werkstatt nimmt auch Großgeräte an."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Die Werkstatt nimmt nur Kleingeräte an.",
             "evidence": "Die Werkstatt nimmt nur Kleingeräte an.",
             "translations": {
               "fr": {
                 "prompt": "petits appareils",
                 "options": [
-                  "Le retrait est possible sous quatre semaines.",
                   "Les pièces sont facturées séparément.",
-                  "L’atelier accepte seulement de petits appareils."
+                  "L’atelier accepte seulement de petits appareils.",
+                  "L’atelier accepte aussi les gros appareils."
                 ],
                 "why": "L’atelier accepte seulement de petits appareils."
               },
               "en": {
                 "prompt": "small devices",
                 "options": [
-                  "Collection is possible within four weeks.",
                   "Parts are charged separately.",
-                  "The workshop accepts only small appliances."
+                  "The workshop accepts only small appliances.",
+                  "The workshop also accepts large appliances."
                 ],
                 "why": "The workshop accepts only small appliances."
               },
               "ar": {
                 "prompt": "أجهزة صغيرة",
                 "options": [
-                  "يمكن الاستلام خلال أربعة أسابيع.",
                   "تحسب القطع بشكل منفصل.",
-                  "تقبل الورشة الأجهزة الصغيرة فقط."
+                  "تقبل الورشة الأجهزة الصغيرة فقط.",
+                  "تقبل الورشة الأجهزة الكبيرة أيضا."
                 ],
                 "why": "تقبل الورشة الأجهزة الصغيرة فقط."
               }
@@ -2424,38 +2422,38 @@
             "id": "goethe-b2-m05-42",
             "prompt": "Diagnosekosten",
             "options": [
-              "Termine können bis zum Vorabend abgesagt werden.",
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-              "Für Kinder unter zwölf ist eine Begleitperson nötig."
+              "Für Kinder unter zwölf ist eine Begleitperson nötig.",
+              "Die Diagnose ist bei erfolgloser Reparatur kostenlos.",
+              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
             "evidence": "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
             "translations": {
               "fr": {
                 "prompt": "coût diagnostic",
                 "options": [
-                  "On peut annuler jusqu’à la veille au soir.",
-                  "Le diagnostic coûte cinq euros même si la réparation échoue.",
-                  "Un adulte doit accompagner les moins de douze ans."
+                  "Un adulte doit accompagner les moins de douze ans.",
+                  "Le diagnostic est gratuit si la réparation échoue.",
+                  "Le diagnostic coûte cinq euros même si la réparation échoue."
                 ],
                 "why": "Le diagnostic coûte cinq euros même si la réparation échoue."
               },
               "en": {
                 "prompt": "diagnosis cost",
                 "options": [
-                  "Appointments can be cancelled until the previous evening.",
-                  "Diagnosis costs five euros even if repair fails.",
-                  "Children under twelve need an accompanying adult."
+                  "Children under twelve need an accompanying adult.",
+                  "Diagnosis is free if repair fails.",
+                  "Diagnosis costs five euros even if repair fails."
                 ],
                 "why": "Diagnosis costs five euros even if repair fails."
               },
               "ar": {
                 "prompt": "تكلفة التشخيص",
                 "options": [
-                  "يمكن الإلغاء حتى مساء اليوم السابق.",
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
-                  "يحتاج من دون الثانية عشرة إلى مرافق."
+                  "يحتاج من دون الثانية عشرة إلى مرافق.",
+                  "التشخيص مجاني إذا فشل الإصلاح.",
+                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
                 ],
                 "why": "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
               }
@@ -2465,38 +2463,38 @@
             "id": "goethe-b2-m05-43",
             "prompt": "Ersatzteilkosten",
             "options": [
+              "Die Abholung ist innerhalb von vier Wochen möglich.",
               "Ersatzteile werden gesondert berechnet.",
-              "Die Werkstatt nimmt nur Kleingeräte an.",
-              "Die Abholung ist innerhalb von vier Wochen möglich."
+              "Ersatzteile sind im Grundpreis enthalten."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Ersatzteile werden gesondert berechnet.",
             "evidence": "Ersatzteile werden gesondert berechnet.",
             "translations": {
               "fr": {
                 "prompt": "prix pièces",
                 "options": [
+                  "Le retrait est possible sous quatre semaines.",
                   "Les pièces sont facturées séparément.",
-                  "L’atelier accepte seulement de petits appareils.",
-                  "Le retrait est possible sous quatre semaines."
+                  "Les pièces sont comprises dans le prix."
                 ],
                 "why": "Les pièces sont facturées séparément."
               },
               "en": {
                 "prompt": "parts costs",
                 "options": [
+                  "Collection is possible within four weeks.",
                   "Parts are charged separately.",
-                  "The workshop accepts only small appliances.",
-                  "Collection is possible within four weeks."
+                  "Parts are included in the basic price."
                 ],
                 "why": "Parts are charged separately."
               },
               "ar": {
                 "prompt": "تكلفة القطع",
                 "options": [
+                  "يمكن الاستلام خلال أربعة أسابيع.",
                   "تحسب القطع بشكل منفصل.",
-                  "تقبل الورشة الأجهزة الصغيرة فقط.",
-                  "يمكن الاستلام خلال أربعة أسابيع."
+                  "القطع مشمولة بالسعر الأساسي."
                 ],
                 "why": "تحسب القطع بشكل منفصل."
               }
@@ -2508,7 +2506,7 @@
             "options": [
               "Termine können bis zum Vorabend abgesagt werden.",
               "Für Kinder unter zwölf ist eine Begleitperson nötig.",
-              "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert."
+              "Kinder unter zwölf dürfen allein kommen."
             ],
             "answer": 1,
             "why": "Für Kinder unter zwölf ist eine Begleitperson nötig.",
@@ -2519,7 +2517,7 @@
                 "options": [
                   "On peut annuler jusqu’à la veille au soir.",
                   "Un adulte doit accompagner les moins de douze ans.",
-                  "Le diagnostic coûte cinq euros même si la réparation échoue."
+                  "Les moins de douze ans peuvent venir seuls."
                 ],
                 "why": "Un adulte doit accompagner les moins de douze ans."
               },
@@ -2528,7 +2526,7 @@
                 "options": [
                   "Appointments can be cancelled until the previous evening.",
                   "Children under twelve need an accompanying adult.",
-                  "Diagnosis costs five euros even if repair fails."
+                  "Children under twelve may come alone."
                 ],
                 "why": "Children under twelve need an accompanying adult."
               },
@@ -2537,7 +2535,7 @@
                 "options": [
                   "يمكن الإلغاء حتى مساء اليوم السابق.",
                   "يحتاج من دون الثانية عشرة إلى مرافق.",
-                  "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح."
+                  "يمكن لمن دون الثانية عشرة الحضور وحدهم."
                 ],
                 "why": "يحتاج من دون الثانية عشرة إلى مرافق."
               }
@@ -2548,7 +2546,7 @@
             "prompt": "Abholfrist",
             "options": [
               "Die Werkstatt nimmt nur Kleingeräte an.",
-              "Ersatzteile werden gesondert berechnet.",
+              "Geräte müssen innerhalb einer Woche abgeholt werden.",
               "Die Abholung ist innerhalb von vier Wochen möglich."
             ],
             "answer": 2,
@@ -2559,7 +2557,7 @@
                 "prompt": "délai retrait",
                 "options": [
                   "L’atelier accepte seulement de petits appareils.",
-                  "Les pièces sont facturées séparément.",
+                  "Il faut retirer l’appareil sous une semaine.",
                   "Le retrait est possible sous quatre semaines."
                 ],
                 "why": "Le retrait est possible sous quatre semaines."
@@ -2568,7 +2566,7 @@
                 "prompt": "collection period",
                 "options": [
                   "The workshop accepts only small appliances.",
-                  "Parts are charged separately.",
+                  "Devices must be collected within a week.",
                   "Collection is possible within four weeks."
                 ],
                 "why": "Collection is possible within four weeks."
@@ -2577,7 +2575,7 @@
                 "prompt": "مهلة الاستلام",
                 "options": [
                   "تقبل الورشة الأجهزة الصغيرة فقط.",
-                  "تحسب القطع بشكل منفصل.",
+                  "يجب استلام الأجهزة خلال أسبوع.",
                   "يمكن الاستلام خلال أربعة أسابيع."
                 ],
                 "why": "يمكن الاستلام خلال أربعة أسابيع."
@@ -2590,7 +2588,7 @@
             "options": [
               "Termine können bis zum Vorabend abgesagt werden.",
               "Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.",
-              "Für Kinder unter zwölf ist eine Begleitperson nötig."
+              "Termine können noch am selben Morgen abgesagt werden."
             ],
             "answer": 0,
             "why": "Termine können bis zum Vorabend abgesagt werden.",
@@ -2601,7 +2599,7 @@
                 "options": [
                   "On peut annuler jusqu’à la veille au soir.",
                   "Le diagnostic coûte cinq euros même si la réparation échoue.",
-                  "Un adulte doit accompagner les moins de douze ans."
+                  "On peut annuler le matin même."
                 ],
                 "why": "On peut annuler jusqu’à la veille au soir."
               },
@@ -2610,7 +2608,7 @@
                 "options": [
                   "Appointments can be cancelled until the previous evening.",
                   "Diagnosis costs five euros even if repair fails.",
-                  "Children under twelve need an accompanying adult."
+                  "Appointments can be cancelled that morning."
                 ],
                 "why": "Appointments can be cancelled until the previous evening."
               },
@@ -2619,7 +2617,7 @@
                 "options": [
                   "يمكن الإلغاء حتى مساء اليوم السابق.",
                   "يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.",
-                  "يحتاج من دون الثانية عشرة إلى مرافق."
+                  "يمكن إلغاء الموعد صباح اليوم نفسه."
                 ],
                 "why": "يمكن الإلغاء حتى مساء اليوم السابق."
               }
@@ -2637,11 +2635,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt.\nDie Nachfrage stieg schneller als erwartet.\nDeshalb wurden zwei weitere Samstage im Kalender reserviert.\nDie Räume standen aber erst ab Mittag zur Verfügung.\nDie ersten Termine wurden daher auf den Nachmittag gelegt.\nEin Teil der Ersatzteile kam verspätet an.\nBetroffene Geräte blieben bis zum nächsten Termin im Lager.\nIm Juni wird geprüft, ob ein zusätzlicher Raum nötig ist.\nDie Werkstatt nimmt nur Kleingeräte an.\nDie Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.\nErsatzteile werden gesondert berechnet.\nFür Kinder unter zwölf ist eine Begleitperson nötig.\nDie Abholung ist innerhalb von vier Wochen möglich.\nTermine können bis zum Vorabend abgesagt werden.",
+        "audio_transcript": "A: Kleingeräte\nB: Die Werkstatt nimmt nur Kleingeräte an.\nA: Diagnosekosten\nB: Die Diagnose kostet fünf Euro, auch wenn die Reparatur scheitert.\nA: Ersatzteilkosten\nB: Ersatzteile werden gesondert berechnet.\nA: Begleitperson\nB: Für Kinder unter zwölf ist eine Begleitperson nötig.\nA: Abholfrist\nB: Die Abholung ist innerhalb von vier Wochen möglich.\nA: Absagefrist\nB: Termine können bis zum Vorabend abgesagt werden.",
         "audio_translations": {
-          "fr": "L’association a d’abord ouvert un atelier mensuel.\nLa demande a augmenté plus vite que prévu.\nDeux samedis supplémentaires ont donc été réservés.\nLes locaux n’étaient disponibles qu’à midi.\nLes premiers créneaux ont donc été placés l’après-midi.\nUne partie des pièces est arrivée en retard.\nLes appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.\nEn juin on vérifiera si une salle supplémentaire est nécessaire.\nL’atelier accepte seulement de petits appareils.\nLe diagnostic coûte cinq euros même si la réparation échoue.\nLes pièces sont facturées séparément.\nUn adulte doit accompagner les moins de douze ans.\nLe retrait est possible sous quatre semaines.\nOn peut annuler jusqu’à la veille au soir.",
-          "en": "The association initially opened a workshop monthly.\nDemand rose faster than expected.\nTwo more Saturdays were therefore reserved.\nThe rooms were available only from noon.\nThe first appointments were therefore in the afternoon.\nSome spare parts arrived late.\nAffected devices stayed in storage until the next appointment.\nIn June staff will check whether another room is needed.\nThe workshop accepts only small appliances.\nDiagnosis costs five euros even if repair fails.\nParts are charged separately.\nChildren under twelve need an accompanying adult.\nCollection is possible within four weeks.\nAppointments can be cancelled until the previous evening.",
-          "ar": "افتتحت الجمعية ورشة مرة شهريا أولا.\nزاد الطلب أسرع من المتوقع.\nلذلك حجز يومان إضافيان من السبت.\nلم تتوفر الغرف إلا من الظهر.\nلذلك حددت المواعيد الأولى بعد الظهر.\nوصلت بعض القطع متأخرة.\nبقيت الأجهزة المعنية في المخزن حتى الموعد التالي.\nفي يونيو يفحصون الحاجة إلى غرفة إضافية.\nتقبل الورشة الأجهزة الصغيرة فقط.\nيكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.\nتحسب القطع بشكل منفصل.\nيحتاج من دون الثانية عشرة إلى مرافق.\nيمكن الاستلام خلال أربعة أسابيع.\nيمكن الإلغاء حتى مساء اليوم السابق."
+          "fr": "A: petits appareils\nB: L’atelier accepte seulement de petits appareils.\nA: coût diagnostic\nB: Le diagnostic coûte cinq euros même si la réparation échoue.\nA: prix pièces\nB: Les pièces sont facturées séparément.\nA: accompagnateur\nB: Un adulte doit accompagner les moins de douze ans.\nA: délai retrait\nB: Le retrait est possible sous quatre semaines.\nA: délai annulation\nB: On peut annuler jusqu’à la veille au soir.",
+          "en": "A: small devices\nB: The workshop accepts only small appliances.\nA: diagnosis cost\nB: Diagnosis costs five euros even if repair fails.\nA: parts costs\nB: Parts are charged separately.\nA: accompanying adult\nB: Children under twelve need an accompanying adult.\nA: collection period\nB: Collection is possible within four weeks.\nA: cancellation deadline\nB: Appointments can be cancelled until the previous evening.",
+          "ar": "A: أجهزة صغيرة\nB: تقبل الورشة الأجهزة الصغيرة فقط.\nA: تكلفة التشخيص\nB: يكلف التشخيص خمسة يورو حتى إن فشل الإصلاح.\nA: تكلفة القطع\nB: تحسب القطع بشكل منفصل.\nA: مرافق\nB: يحتاج من دون الثانية عشرة إلى مرافق.\nA: مهلة الاستلام\nB: يمكن الاستلام خلال أربعة أسابيع.\nA: مهلة الإلغاء\nB: يمكن الإلغاء حتى مساء اليوم السابق."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -2738,38 +2736,38 @@
             "id": "goethe-b2-m05-49",
             "prompt": "Ersatzteile",
             "options": [
+              "Person C",
               "Person A",
-              "Person B",
-              "Person C"
+              "Person B"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Hersteller sollten Ersatzteile länger anbieten.",
             "evidence": "Hersteller sollten Ersatzteile länger anbieten.",
             "translations": {
               "fr": {
                 "prompt": "pièces",
                 "options": [
+                  "Personne C",
                   "Personne A",
-                  "Personne B",
-                  "Personne C"
+                  "Personne B"
                 ],
                 "why": "Les fabricants devraient proposer les pièces plus longtemps."
               },
               "en": {
                 "prompt": "spare parts",
                 "options": [
+                  "Person C",
                   "Person A",
-                  "Person B",
-                  "Person C"
+                  "Person B"
                 ],
                 "why": "Manufacturers should offer parts for longer."
               },
               "ar": {
                 "prompt": "قطع الغيار",
                 "options": [
+                  "الشخص C",
                   "الشخص A",
-                  "الشخص B",
-                  "الشخص C"
+                  "الشخص B"
                 ],
                 "why": "ينبغي للمصنعين توفير القطع مدة أطول."
               }
@@ -2779,38 +2777,38 @@
             "id": "goethe-b2-m05-50",
             "prompt": "spontane Besuche",
             "options": [
-              "Person A",
+              "Person B",
               "Person C",
-              "Person B"
+              "Person A"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Ein Terminplan darf spontane Besuche nicht ganz ausschließen.",
             "evidence": "Ein Terminplan darf spontane Besuche nicht ganz ausschließen.",
             "translations": {
               "fr": {
                 "prompt": "visites spontanées",
                 "options": [
-                  "Personne A",
+                  "Personne B",
                   "Personne C",
-                  "Personne B"
+                  "Personne A"
                 ],
                 "why": "Le planning ne doit pas exclure toute visite spontanée."
               },
               "en": {
                 "prompt": "walk-ins",
                 "options": [
-                  "Person A",
+                  "Person B",
                   "Person C",
-                  "Person B"
+                  "Person A"
                 ],
                 "why": "A schedule should not exclude all drop-ins."
               },
               "ar": {
                 "prompt": "زيارات عفوية",
                 "options": [
-                  "الشخص A",
+                  "الشخص B",
                   "الشخص C",
-                  "الشخص B"
+                  "الشخص A"
                 ],
                 "why": "لا ينبغي للجدول إقصاء الزيارات العفوية تماما."
               }
@@ -2820,38 +2818,38 @@
             "id": "goethe-b2-m05-51",
             "prompt": "Haftpflicht",
             "options": [
-              "Person C",
+              "Person B",
               "Person A",
-              "Person B"
+              "Person C"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Ehrenamtliche brauchen eine Haftpflichtversicherung.",
             "evidence": "Ehrenamtliche brauchen eine Haftpflichtversicherung.",
             "translations": {
               "fr": {
                 "prompt": "responsabilité civile",
                 "options": [
-                  "Personne C",
+                  "Personne B",
                   "Personne A",
-                  "Personne B"
+                  "Personne C"
                 ],
                 "why": "Les bénévoles ont besoin d’une assurance responsabilité."
               },
               "en": {
                 "prompt": "liability",
                 "options": [
-                  "Person C",
+                  "Person B",
                   "Person A",
-                  "Person B"
+                  "Person C"
                 ],
                 "why": "Volunteers need liability insurance."
               },
               "ar": {
                 "prompt": "المسؤولية",
                 "options": [
-                  "الشخص C",
+                  "الشخص B",
                   "الشخص A",
-                  "الشخص B"
+                  "الشخص C"
                 ],
                 "why": "يحتاج المتطوعون إلى تأمين المسؤولية."
               }
@@ -2862,8 +2860,8 @@
             "prompt": "Reparatur lohnt sich",
             "options": [
               "Person C",
-              "Person B",
-              "Person A"
+              "Person A",
+              "Person B"
             ],
             "answer": 0,
             "why": "Nicht jedes Gerät lohnt eine Reparatur.",
@@ -2873,8 +2871,8 @@
                 "prompt": "réparation rentable",
                 "options": [
                   "Personne C",
-                  "Personne B",
-                  "Personne A"
+                  "Personne A",
+                  "Personne B"
                 ],
                 "why": "Toute réparation ne vaut pas la peine."
               },
@@ -2882,8 +2880,8 @@
                 "prompt": "worth repairing",
                 "options": [
                   "Person C",
-                  "Person B",
-                  "Person A"
+                  "Person A",
+                  "Person B"
                 ],
                 "why": "Not every device is worth repairing."
               },
@@ -2891,8 +2889,8 @@
                 "prompt": "جدوى الإصلاح",
                 "options": [
                   "الشخص C",
-                  "الشخص B",
-                  "الشخص A"
+                  "الشخص A",
+                  "الشخص B"
                 ],
                 "why": "لا يستحق كل جهاز الإصلاح."
               }
@@ -2927,40 +2925,40 @@
         "questions": [
           {
             "id": "goethe-b2-m05-53",
-            "prompt": "Was wird in Abschnitt 1 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 1 im Mittelpunkt?",
             "options": [
-              "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
-              "Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt.",
-              "Deshalb wurden zwei weitere Samstage im Kalender reserviert."
+              "monatliche Werkstatt",
+              "Nachmittagstermine",
+              "zusätzliche Samstage"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt.",
             "evidence": "Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 1 ?",
+                "prompt": "Quel aspect est central dans la section 1 ?",
                 "options": [
-                  "Les premiers créneaux ont donc été placés l’après-midi.",
-                  "L’association a d’abord ouvert un atelier mensuel.",
-                  "Deux samedis supplémentaires ont donc été réservés."
+                  "atelier mensuel",
+                  "créneaux de l’après-midi",
+                  "samedis supplémentaires"
                 ],
                 "why": "L’association a d’abord ouvert un atelier mensuel."
               },
               "en": {
-                "prompt": "What does section 1 explain?",
+                "prompt": "Which aspect is central in section 1?",
                 "options": [
-                  "The first appointments were therefore in the afternoon.",
-                  "The association initially opened a workshop monthly.",
-                  "Two more Saturdays were therefore reserved."
+                  "monthly workshop",
+                  "afternoon sessions",
+                  "extra Saturdays"
                 ],
                 "why": "The association initially opened a workshop monthly."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 1؟",
+                "prompt": "ما الجانب الأساسي في القسم 1؟",
                 "options": [
-                  "لذلك حددت المواعيد الأولى بعد الظهر.",
-                  "افتتحت الجمعية ورشة مرة شهريا أولا.",
-                  "لذلك حجز يومان إضافيان من السبت."
+                  "ورشة شهرية",
+                  "مواعيد بعد الظهر",
+                  "أيام سبت إضافية"
                 ],
                 "why": "افتتحت الجمعية ورشة مرة شهريا أولا."
               }
@@ -2968,40 +2966,40 @@
           },
           {
             "id": "goethe-b2-m05-54",
-            "prompt": "Was wird in Abschnitt 2 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 2 im Mittelpunkt?",
             "options": [
-              "Ein Teil der Ersatzteile kam verspätet an.",
-              "Die Nachfrage stieg schneller als erwartet.",
-              "Die Räume standen aber erst ab Mittag zur Verfügung."
+              "begrenzte Raumzeit",
+              "verspätete Ersatzteile",
+              "steigende Nachfrage"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Die Nachfrage stieg schneller als erwartet.",
             "evidence": "Die Nachfrage stieg schneller als erwartet.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 2 ?",
+                "prompt": "Quel aspect est central dans la section 2 ?",
                 "options": [
-                  "Une partie des pièces est arrivée en retard.",
-                  "La demande a augmenté plus vite que prévu.",
-                  "Les locaux n’étaient disponibles qu’à midi."
+                  "horaires limités des salles",
+                  "pièces en retard",
+                  "demande croissante"
                 ],
                 "why": "La demande a augmenté plus vite que prévu."
               },
               "en": {
-                "prompt": "What does section 2 explain?",
+                "prompt": "Which aspect is central in section 2?",
                 "options": [
-                  "Some spare parts arrived late.",
-                  "Demand rose faster than expected.",
-                  "The rooms were available only from noon."
+                  "limited room access",
+                  "late parts",
+                  "rising demand"
                 ],
                 "why": "Demand rose faster than expected."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 2؟",
+                "prompt": "ما الجانب الأساسي في القسم 2؟",
                 "options": [
-                  "وصلت بعض القطع متأخرة.",
-                  "زاد الطلب أسرع من المتوقع.",
-                  "لم تتوفر الغرف إلا من الظهر."
+                  "وقت قاعة محدود",
+                  "قطع متأخرة",
+                  "تزايد الطلب"
                 ],
                 "why": "زاد الطلب أسرع من المتوقع."
               }
@@ -3009,40 +3007,40 @@
           },
           {
             "id": "goethe-b2-m05-55",
-            "prompt": "Was wird in Abschnitt 3 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 3 im Mittelpunkt?",
             "options": [
-              "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
-              "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
-              "Deshalb wurden zwei weitere Samstage im Kalender reserviert."
+              "Nachmittagstermine",
+              "zusätzliche Samstage",
+              "Lagerung betroffener Geräte"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
             "evidence": "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 3 ?",
+                "prompt": "Quel aspect est central dans la section 3 ?",
                 "options": [
-                  "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
-                  "Les premiers créneaux ont donc été placés l’après-midi.",
-                  "Deux samedis supplémentaires ont donc été réservés."
+                  "créneaux de l’après-midi",
+                  "samedis supplémentaires",
+                  "stockage des appareils"
                 ],
                 "why": "Deux samedis supplémentaires ont donc été réservés."
               },
               "en": {
-                "prompt": "What does section 3 explain?",
+                "prompt": "Which aspect is central in section 3?",
                 "options": [
-                  "Affected devices stayed in storage until the next appointment.",
-                  "The first appointments were therefore in the afternoon.",
-                  "Two more Saturdays were therefore reserved."
+                  "afternoon sessions",
+                  "extra Saturdays",
+                  "device storage"
                 ],
                 "why": "Two more Saturdays were therefore reserved."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 3؟",
+                "prompt": "ما الجانب الأساسي في القسم 3؟",
                 "options": [
-                  "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
-                  "لذلك حددت المواعيد الأولى بعد الظهر.",
-                  "لذلك حجز يومان إضافيان من السبت."
+                  "مواعيد بعد الظهر",
+                  "أيام سبت إضافية",
+                  "تخزين الأجهزة"
                 ],
                 "why": "لذلك حجز يومان إضافيان من السبت."
               }
@@ -3050,40 +3048,40 @@
           },
           {
             "id": "goethe-b2-m05-56",
-            "prompt": "Was wird in Abschnitt 4 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 4 im Mittelpunkt?",
             "options": [
-              "Die Räume standen aber erst ab Mittag zur Verfügung.",
-              "Im Juni wird geprüft, ob ein zusätzlicher Raum nötig ist.",
-              "Ein Teil der Ersatzteile kam verspätet an."
+              "begrenzte Raumzeit",
+              "Raumbedarf im Juni",
+              "verspätete Ersatzteile"
             ],
             "answer": 0,
             "why": "Die Räume standen aber erst ab Mittag zur Verfügung.",
             "evidence": "Die Räume standen aber erst ab Mittag zur Verfügung.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 4 ?",
+                "prompt": "Quel aspect est central dans la section 4 ?",
                 "options": [
-                  "Les locaux n’étaient disponibles qu’à midi.",
-                  "En juin on vérifiera si une salle supplémentaire est nécessaire.",
-                  "Une partie des pièces est arrivée en retard."
+                  "horaires limités des salles",
+                  "besoin de salle en juin",
+                  "pièces en retard"
                 ],
                 "why": "Les locaux n’étaient disponibles qu’à midi."
               },
               "en": {
-                "prompt": "What does section 4 explain?",
+                "prompt": "Which aspect is central in section 4?",
                 "options": [
-                  "The rooms were available only from noon.",
-                  "In June staff will check whether another room is needed.",
-                  "Some spare parts arrived late."
+                  "limited room access",
+                  "room review in June",
+                  "late parts"
                 ],
                 "why": "The rooms were available only from noon."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 4؟",
+                "prompt": "ما الجانب الأساسي في القسم 4؟",
                 "options": [
-                  "لم تتوفر الغرف إلا من الظهر.",
-                  "في يونيو يفحصون الحاجة إلى غرفة إضافية.",
-                  "وصلت بعض القطع متأخرة."
+                  "وقت قاعة محدود",
+                  "الحاجة لقاعة في يونيو",
+                  "قطع متأخرة"
                 ],
                 "why": "لم تتوفر الغرف إلا من الظهر."
               }
@@ -3091,40 +3089,40 @@
           },
           {
             "id": "goethe-b2-m05-57",
-            "prompt": "Was wird in Abschnitt 5 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 5 im Mittelpunkt?",
             "options": [
-              "Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt.",
-              "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
-              "Betroffene Geräte blieben bis zum nächsten Termin im Lager."
+              "Nachmittagstermine",
+              "monatliche Werkstatt",
+              "Lagerung betroffener Geräte"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
             "evidence": "Die ersten Termine wurden daher auf den Nachmittag gelegt.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 5 ?",
+                "prompt": "Quel aspect est central dans la section 5 ?",
                 "options": [
-                  "L’association a d’abord ouvert un atelier mensuel.",
-                  "Les premiers créneaux ont donc été placés l’après-midi.",
-                  "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant."
+                  "créneaux de l’après-midi",
+                  "atelier mensuel",
+                  "stockage des appareils"
                 ],
                 "why": "Les premiers créneaux ont donc été placés l’après-midi."
               },
               "en": {
-                "prompt": "What does section 5 explain?",
+                "prompt": "Which aspect is central in section 5?",
                 "options": [
-                  "The association initially opened a workshop monthly.",
-                  "The first appointments were therefore in the afternoon.",
-                  "Affected devices stayed in storage until the next appointment."
+                  "afternoon sessions",
+                  "monthly workshop",
+                  "device storage"
                 ],
                 "why": "The first appointments were therefore in the afternoon."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 5؟",
+                "prompt": "ما الجانب الأساسي في القسم 5؟",
                 "options": [
-                  "افتتحت الجمعية ورشة مرة شهريا أولا.",
-                  "لذلك حددت المواعيد الأولى بعد الظهر.",
-                  "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي."
+                  "مواعيد بعد الظهر",
+                  "ورشة شهرية",
+                  "تخزين الأجهزة"
                 ],
                 "why": "لذلك حددت المواعيد الأولى بعد الظهر."
               }
@@ -3132,40 +3130,40 @@
           },
           {
             "id": "goethe-b2-m05-58",
-            "prompt": "Was wird in Abschnitt 6 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 6 im Mittelpunkt?",
             "options": [
-              "Ein Teil der Ersatzteile kam verspätet an.",
-              "Die Nachfrage stieg schneller als erwartet.",
-              "Im Juni wird geprüft, ob ein zusätzlicher Raum nötig ist."
+              "Raumbedarf im Juni",
+              "steigende Nachfrage",
+              "verspätete Ersatzteile"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Ein Teil der Ersatzteile kam verspätet an.",
             "evidence": "Ein Teil der Ersatzteile kam verspätet an.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 6 ?",
+                "prompt": "Quel aspect est central dans la section 6 ?",
                 "options": [
-                  "Une partie des pièces est arrivée en retard.",
-                  "La demande a augmenté plus vite que prévu.",
-                  "En juin on vérifiera si une salle supplémentaire est nécessaire."
+                  "besoin de salle en juin",
+                  "demande croissante",
+                  "pièces en retard"
                 ],
                 "why": "Une partie des pièces est arrivée en retard."
               },
               "en": {
-                "prompt": "What does section 6 explain?",
+                "prompt": "Which aspect is central in section 6?",
                 "options": [
-                  "Some spare parts arrived late.",
-                  "Demand rose faster than expected.",
-                  "In June staff will check whether another room is needed."
+                  "room review in June",
+                  "rising demand",
+                  "late parts"
                 ],
                 "why": "Some spare parts arrived late."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 6؟",
+                "prompt": "ما الجانب الأساسي في القسم 6؟",
                 "options": [
-                  "وصلت بعض القطع متأخرة.",
-                  "زاد الطلب أسرع من المتوقع.",
-                  "في يونيو يفحصون الحاجة إلى غرفة إضافية."
+                  "الحاجة لقاعة في يونيو",
+                  "تزايد الطلب",
+                  "قطع متأخرة"
                 ],
                 "why": "وصلت بعض القطع متأخرة."
               }
@@ -3173,40 +3171,40 @@
           },
           {
             "id": "goethe-b2-m05-59",
-            "prompt": "Was wird in Abschnitt 7 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 7 im Mittelpunkt?",
             "options": [
-              "Deshalb wurden zwei weitere Samstage im Kalender reserviert.",
-              "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
-              "Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt."
+              "zusätzliche Samstage",
+              "Lagerung betroffener Geräte",
+              "monatliche Werkstatt"
             ],
             "answer": 1,
             "why": "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
             "evidence": "Betroffene Geräte blieben bis zum nächsten Termin im Lager.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 7 ?",
+                "prompt": "Quel aspect est central dans la section 7 ?",
                 "options": [
-                  "Deux samedis supplémentaires ont donc été réservés.",
-                  "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.",
-                  "L’association a d’abord ouvert un atelier mensuel."
+                  "samedis supplémentaires",
+                  "stockage des appareils",
+                  "atelier mensuel"
                 ],
                 "why": "Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant."
               },
               "en": {
-                "prompt": "What does section 7 explain?",
+                "prompt": "Which aspect is central in section 7?",
                 "options": [
-                  "Two more Saturdays were therefore reserved.",
-                  "Affected devices stayed in storage until the next appointment.",
-                  "The association initially opened a workshop monthly."
+                  "extra Saturdays",
+                  "device storage",
+                  "monthly workshop"
                 ],
                 "why": "Affected devices stayed in storage until the next appointment."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 7؟",
+                "prompt": "ما الجانب الأساسي في القسم 7؟",
                 "options": [
-                  "لذلك حجز يومان إضافيان من السبت.",
-                  "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.",
-                  "افتتحت الجمعية ورشة مرة شهريا أولا."
+                  "أيام سبت إضافية",
+                  "تخزين الأجهزة",
+                  "ورشة شهرية"
                 ],
                 "why": "بقيت الأجهزة المعنية في المخزن حتى الموعد التالي."
               }
@@ -3214,40 +3212,40 @@
           },
           {
             "id": "goethe-b2-m05-60",
-            "prompt": "Was wird in Abschnitt 8 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 8 im Mittelpunkt?",
             "options": [
-              "Die Nachfrage stieg schneller als erwartet.",
-              "Die Räume standen aber erst ab Mittag zur Verfügung.",
-              "Im Juni wird geprüft, ob ein zusätzlicher Raum nötig ist."
+              "steigende Nachfrage",
+              "Raumbedarf im Juni",
+              "begrenzte Raumzeit"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Im Juni wird geprüft, ob ein zusätzlicher Raum nötig ist.",
             "evidence": "Im Juni wird geprüft, ob ein zusätzlicher Raum nötig ist.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 8 ?",
+                "prompt": "Quel aspect est central dans la section 8 ?",
                 "options": [
-                  "La demande a augmenté plus vite que prévu.",
-                  "Les locaux n’étaient disponibles qu’à midi.",
-                  "En juin on vérifiera si une salle supplémentaire est nécessaire."
+                  "demande croissante",
+                  "besoin de salle en juin",
+                  "horaires limités des salles"
                 ],
                 "why": "En juin on vérifiera si une salle supplémentaire est nécessaire."
               },
               "en": {
-                "prompt": "What does section 8 explain?",
+                "prompt": "Which aspect is central in section 8?",
                 "options": [
-                  "Demand rose faster than expected.",
-                  "The rooms were available only from noon.",
-                  "In June staff will check whether another room is needed."
+                  "rising demand",
+                  "room review in June",
+                  "limited room access"
                 ],
                 "why": "In June staff will check whether another room is needed."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 8؟",
+                "prompt": "ما الجانب الأساسي في القسم 8؟",
                 "options": [
-                  "زاد الطلب أسرع من المتوقع.",
-                  "لم تتوفر الغرف إلا من الظهر.",
-                  "في يونيو يفحصون الحاجة إلى غرفة إضافية."
+                  "تزايد الطلب",
+                  "الحاجة لقاعة في يونيو",
+                  "وقت قاعة محدود"
                 ],
                 "why": "في يونيو يفحصون الحاجة إلى غرفة إضافية."
               }
@@ -3265,11 +3263,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Abschnitt 1: Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt.\nAbschnitt 2: Die Nachfrage stieg schneller als erwartet.\nAbschnitt 3: Deshalb wurden zwei weitere Samstage im Kalender reserviert.\nAbschnitt 4: Die Räume standen aber erst ab Mittag zur Verfügung.\nAbschnitt 5: Die ersten Termine wurden daher auf den Nachmittag gelegt.\nAbschnitt 6: Ein Teil der Ersatzteile kam verspätet an.\nAbschnitt 7: Betroffene Geräte blieben bis zum nächsten Termin im Lager.\nAbschnitt 8: Im Juni wird geprüft, ob ein zusätzlicher Raum nötig ist.",
+        "audio_transcript": "Der Verein eröffnete zunächst nur einmal im Monat eine Werkstatt.\nDie Nachfrage stieg schneller als erwartet.\nDeshalb wurden zwei weitere Samstage im Kalender reserviert.\nDie Räume standen aber erst ab Mittag zur Verfügung.\nDie ersten Termine wurden daher auf den Nachmittag gelegt.\nEin Teil der Ersatzteile kam verspätet an.\nBetroffene Geräte blieben bis zum nächsten Termin im Lager.\nIm Juni wird geprüft, ob ein zusätzlicher Raum nötig ist.",
         "audio_translations": {
-          "fr": "Section 1: L’association a d’abord ouvert un atelier mensuel.\nSection 2: La demande a augmenté plus vite que prévu.\nSection 3: Deux samedis supplémentaires ont donc été réservés.\nSection 4: Les locaux n’étaient disponibles qu’à midi.\nSection 5: Les premiers créneaux ont donc été placés l’après-midi.\nSection 6: Une partie des pièces est arrivée en retard.\nSection 7: Les appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.\nSection 8: En juin on vérifiera si une salle supplémentaire est nécessaire.",
-          "en": "Section 1: The association initially opened a workshop monthly.\nSection 2: Demand rose faster than expected.\nSection 3: Two more Saturdays were therefore reserved.\nSection 4: The rooms were available only from noon.\nSection 5: The first appointments were therefore in the afternoon.\nSection 6: Some spare parts arrived late.\nSection 7: Affected devices stayed in storage until the next appointment.\nSection 8: In June staff will check whether another room is needed.",
-          "ar": "القسم 1: افتتحت الجمعية ورشة مرة شهريا أولا.\nالقسم 2: زاد الطلب أسرع من المتوقع.\nالقسم 3: لذلك حجز يومان إضافيان من السبت.\nالقسم 4: لم تتوفر الغرف إلا من الظهر.\nالقسم 5: لذلك حددت المواعيد الأولى بعد الظهر.\nالقسم 6: وصلت بعض القطع متأخرة.\nالقسم 7: بقيت الأجهزة المعنية في المخزن حتى الموعد التالي.\nالقسم 8: في يونيو يفحصون الحاجة إلى غرفة إضافية."
+          "fr": "L’association a d’abord ouvert un atelier mensuel.\nLa demande a augmenté plus vite que prévu.\nDeux samedis supplémentaires ont donc été réservés.\nLes locaux n’étaient disponibles qu’à midi.\nLes premiers créneaux ont donc été placés l’après-midi.\nUne partie des pièces est arrivée en retard.\nLes appareils concernés sont restés au dépôt jusqu’au rendez-vous suivant.\nEn juin on vérifiera si une salle supplémentaire est nécessaire.",
+          "en": "The association initially opened a workshop monthly.\nDemand rose faster than expected.\nTwo more Saturdays were therefore reserved.\nThe rooms were available only from noon.\nThe first appointments were therefore in the afternoon.\nSome spare parts arrived late.\nAffected devices stayed in storage until the next appointment.\nIn June staff will check whether another room is needed.",
+          "ar": "افتتحت الجمعية ورشة مرة شهريا أولا.\nزاد الطلب أسرع من المتوقع.\nلذلك حجز يومان إضافيان من السبت.\nلم تتوفر الغرف إلا من الظهر.\nلذلك حددت المواعيد الأولى بعد الظهر.\nوصلت بعض القطع متأخرة.\nبقيت الأجهزة المعنية في المخزن حتى الموعد التالي.\nفي يونيو يفحصون الحاجة إلى غرفة إضافية."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -3279,8 +3277,8 @@
     ]
   },
   "schreiben": {
-    "title": "Schreiben",
-    "skill": "Schreiben",
+    "title": "schreiben",
+    "skill": "schreiben",
     "minutes": 75,
     "parts": [
       {
@@ -3372,8 +3370,8 @@
     ]
   },
   "sprechen": {
-    "title": "Sprechen",
-    "skill": "Sprechen",
+    "title": "sprechen",
+    "skill": "sprechen",
     "minutes": 15,
     "parts": [
       {
@@ -3382,7 +3380,7 @@
         "questions": [
           {
             "id": "goethe-b2-m05-speak-0",
-            "prompt": "Wie kann man die Lebensdauer von Geräten verlängern?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.",
+            "prompt": "Wie kann man die Lebensdauer von Geräten verlängern?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.\n\nOder Thema B\nWählen Sie eines der beiden Themen für Ihre Präsentation.\nIst Reparieren günstiger als Neukaufen?\n• Äußern Sie Ihre Meinung.\n• Erläutern Sie Kostenfaktoren.\n• Beschreiben Sie eine Alternative.\n• Bewerten Sie Umweltfolgen.",
             "options": [],
             "response_type": "audio",
             "rubric": [
@@ -3393,15 +3391,15 @@
             ],
             "translations": {
               "fr": {
-                "prompt": "Comment prolonger la vie des appareils ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.",
+                "prompt": "Comment prolonger la vie des appareils ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.\n\nOu sujet B\nChoisissez un des deux sujets.\nRéparer est-il préférable à acheter neuf ?\n• Donnez votre avis.\n• Expliquez les coûts.\n• Décrivez une alternative.\n• Évaluez les effets écologiques.",
                 "options": []
               },
               "en": {
-                "prompt": "How can device lifetimes be extended?\nDescribe several options, explain advantages and disadvantages and evaluate them.",
+                "prompt": "How can device lifetimes be extended?\nDescribe several options, explain advantages and disadvantages and evaluate them.\n\nOr topic B\nChoose one of the two presentation topics.\nIs repair better than replacement?\n• State your opinion.\n• Explain cost factors.\n• Describe an alternative.\n• Evaluate environmental effects.",
                 "options": []
               },
               "ar": {
-                "prompt": "كيف يطول عمر الأجهزة؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.",
+                "prompt": "كيف يطول عمر الأجهزة؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.\n\nأو الموضوع ب\nاختر أحد الموضوعين للعرض.\nهل الإصلاح أفضل من شراء جديد؟\n• أبد رأيك.\n• اشرح عوامل التكلفة.\n• صف بديلا.\n• قيّم الأثر البيئي.",
                 "options": []
               }
             }

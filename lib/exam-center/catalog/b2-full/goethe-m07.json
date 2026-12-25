@@ -1,7 +1,7 @@
 {
   "lesen": {
-    "title": "Lesen",
-    "skill": "Lesen",
+    "title": "lesen",
+    "skill": "lesen",
     "minutes": 65,
     "parts": [
       {
@@ -190,7 +190,7 @@
           },
           {
             "id": "goethe-b2-m07-5",
-            "prompt": "Wer braucht Unterstützung bei: Honorare finanzieren",
+            "prompt": "Honorare",
             "options": [
               "Person C",
               "Person D",
@@ -198,134 +198,134 @@
               "Person A"
             ],
             "answer": 3,
-            "why": "Ich organisiere Lesungen. Ohne einen kleinen Zuschuss könnte ich keine Honorare zahlen.",
-            "evidence": "Ich organisiere Lesungen. Ohne einen kleinen Zuschuss könnte ich keine Honorare zahlen.",
+            "why": "Ohne Zuschuss kann ich den Lesenden kein Honorar anbieten.",
+            "evidence": "Ohne Zuschuss kann ich den Lesenden kein Honorar anbieten.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Financer les cachets",
+                "prompt": "cachets",
                 "options": [
                   "Personne C",
                   "Personne D",
                   "Personne B",
                   "Personne A"
                 ],
-                "why": "J’organise des lectures. Sans aide je ne pourrais pas payer les artistes."
+                "why": "Sans aide je ne peux pas rémunérer les lecteurs."
               },
               "en": {
-                "prompt": "Who needs support for: Fund fees",
+                "prompt": "fees",
                 "options": [
                   "Person C",
                   "Person D",
                   "Person B",
                   "Person A"
                 ],
-                "why": "I organise readings. Without a grant I could not pay the artists."
+                "why": "Without a grant I cannot pay the readers."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في تمويل الأتعاب",
+                "prompt": "أتعاب",
                 "options": [
                   "الشخص C",
                   "الشخص D",
                   "الشخص B",
                   "الشخص A"
                 ],
-                "why": "أنظم قراءات. دون دعم لا أستطيع دفع الأتعاب."
+                "why": "لا أستطيع دفع أتعاب القراء دون دعم."
               }
             }
           },
           {
             "id": "goethe-b2-m07-6",
-            "prompt": "Wer braucht Unterstützung bei: Proberäume",
+            "prompt": "Ausgabennachweise",
             "options": [
               "Person B",
               "Person D",
               "Person C",
               "Person A"
             ],
-            "answer": 2,
-            "why": "Ich spiele im Jugendtheater. Proberäume fehlen uns häufiger als Geld für Kostüme.",
-            "evidence": "Ich spiele im Jugendtheater. Proberäume fehlen uns häufiger als Geld für Kostüme.",
+            "answer": 0,
+            "why": "Jede Ausgabe im Antrag muss für mich nachvollziehbar sein.",
+            "evidence": "Jede Ausgabe im Antrag muss für mich nachvollziehbar sein.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Salles de répétition",
+                "prompt": "justificatifs",
                 "options": [
                   "Personne B",
                   "Personne D",
                   "Personne C",
                   "Personne A"
                 ],
-                "why": "Je joue au théâtre des jeunes. Les salles de répétition nous manquent davantage que les costumes."
+                "why": "Chaque dépense doit être justifiable."
               },
               "en": {
-                "prompt": "Who needs support for: Rehearsal rooms",
+                "prompt": "expense records",
                 "options": [
                   "Person B",
                   "Person D",
                   "Person C",
                   "Person A"
                 ],
-                "why": "I act in youth theatre. Rehearsal rooms are a bigger problem than costume money."
+                "why": "Every expense must be traceable."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في غرف تدريب",
+                "prompt": "إثبات النفقات",
                 "options": [
                   "الشخص B",
                   "الشخص D",
                   "الشخص C",
                   "الشخص A"
                 ],
-                "why": "أمثل في مسرح الشباب. تنقصنا غرف التدريب أكثر من مال الأزياء."
+                "why": "يجب أن تكون كل نفقة موثقة."
               }
             }
           },
           {
             "id": "goethe-b2-m07-7",
-            "prompt": "Wer braucht Unterstützung bei: nachvollziehbare Ausgaben",
+            "prompt": "Probenraum",
             "options": [
               "Person B",
               "Person D",
               "Person A",
               "Person C"
             ],
-            "answer": 0,
-            "why": "Ich prüfe Anträge. Mir sind nachvollziehbare Ausgaben wichtiger als eine lange Projektbeschreibung.",
-            "evidence": "Ich prüfe Anträge. Mir sind nachvollziehbare Ausgaben wichtiger als eine lange Projektbeschreibung.",
+            "answer": 3,
+            "why": "Ein Kostüm kann ich ausleihen, einen Probenraum nicht so leicht.",
+            "evidence": "Ein Kostüm kann ich ausleihen, einen Probenraum nicht so leicht.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Dépenses justifiées",
+                "prompt": "salle de répétition",
                 "options": [
                   "Personne B",
                   "Personne D",
                   "Personne A",
                   "Personne C"
                 ],
-                "why": "J’examine les demandes. Des dépenses justifiées importent plus qu’une longue description."
+                "why": "Je peux emprunter un costume mais pas facilement une salle."
               },
               "en": {
-                "prompt": "Who needs support for: Clear spending",
+                "prompt": "rehearsal room",
                 "options": [
                   "Person B",
                   "Person D",
                   "Person A",
                   "Person C"
                 ],
-                "why": "I review applications. Clear spending matters more than a long description."
+                "why": "I can borrow a costume but not easily a rehearsal room."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في نفقات موثقة",
+                "prompt": "غرفة تدريب",
                 "options": [
                   "الشخص B",
                   "الشخص D",
                   "الشخص A",
                   "الشخص C"
                 ],
-                "why": "أراجع الطلبات. النفقات الموثقة أهم من الوصف الطويل."
+                "why": "أستعير الزي لكن يصعب استعارة غرفة التدريب."
               }
             }
           },
           {
             "id": "goethe-b2-m07-8",
-            "prompt": "Wer braucht Unterstützung bei: barrierefreier Eingang",
+            "prompt": "stufenloser Zugang",
             "options": [
               "Person A",
               "Person C",
@@ -333,83 +333,83 @@
               "Person B"
             ],
             "answer": 2,
-            "why": "Ich besuche Veranstaltungen. Ein barrierefreier Eingang entscheidet, ob ich teilnehmen kann.",
-            "evidence": "Ich besuche Veranstaltungen. Ein barrierefreier Eingang entscheidet, ob ich teilnehmen kann.",
+            "why": "Eine Treppe am Eingang hält mich von manchen Veranstaltungen ab.",
+            "evidence": "Eine Treppe am Eingang hält mich von manchen Veranstaltungen ab.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Entrée accessible",
+                "prompt": "accès sans marches",
                 "options": [
                   "Personne A",
                   "Personne C",
                   "Personne D",
                   "Personne B"
                 ],
-                "why": "Je fréquente les événements. Une entrée accessible détermine ma participation."
+                "why": "Un escalier à l’entrée m’empêche parfois d’entrer."
               },
               "en": {
-                "prompt": "Who needs support for: Accessible entrance",
+                "prompt": "step-free access",
                 "options": [
                   "Person A",
                   "Person C",
                   "Person D",
                   "Person B"
                 ],
-                "why": "I attend events. An accessible entrance determines whether I can attend."
+                "why": "Steps at the entrance prevent me attending some events."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في مدخل ميسر",
+                "prompt": "دخول دون درجات",
                 "options": [
                   "الشخص A",
                   "الشخص C",
                   "الشخص D",
                   "الشخص B"
                 ],
-                "why": "أحضر الفعاليات. يحدد المدخل الميسر قدرتي على الحضور."
+                "why": "تمنعني الدرجات أحيانا من الحضور."
               }
             }
           },
           {
             "id": "goethe-b2-m07-9",
-            "prompt": "Wer braucht Unterstützung bei: Proberäume",
+            "prompt": "Vergütung zusagen",
             "options": [
               "Person B",
               "Person A",
               "Person D",
               "Person C"
             ],
-            "answer": 3,
-            "why": "Ich spiele im Jugendtheater. Proberäume fehlen uns häufiger als Geld für Kostüme.",
-            "evidence": "Ich spiele im Jugendtheater. Proberäume fehlen uns häufiger als Geld für Kostüme.",
+            "answer": 1,
+            "why": "Für eine Lesung muss ich die Vergütung vorab zusagen können.",
+            "evidence": "Für eine Lesung muss ich die Vergütung vorab zusagen können.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Salles de répétition",
+                "prompt": "promettre un cachet",
                 "options": [
                   "Personne B",
                   "Personne A",
                   "Personne D",
                   "Personne C"
                 ],
-                "why": "Je joue au théâtre des jeunes. Les salles de répétition nous manquent davantage que les costumes."
+                "why": "Pour une lecture je dois promettre un cachet à l’avance."
               },
               "en": {
-                "prompt": "Who needs support for: Rehearsal rooms",
+                "prompt": "promise fees",
                 "options": [
                   "Person B",
                   "Person A",
                   "Person D",
                   "Person C"
                 ],
-                "why": "I act in youth theatre. Rehearsal rooms are a bigger problem than costume money."
+                "why": "For a reading I must promise a fee in advance."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في غرف تدريب",
+                "prompt": "وعد بالأتعاب",
                 "options": [
                   "الشخص B",
                   "الشخص A",
                   "الشخص D",
                   "الشخص C"
                 ],
-                "why": "أمثل في مسرح الشباب. تنقصنا غرف التدريب أكثر من مال الأزياء."
+                "why": "يجب أن أعد بالأتعاب مسبقا للقراءة."
               }
             }
           }
@@ -418,10 +418,10 @@
           "fr": {
             "instruction": "Associez les affirmations aux personnes A–D. Une personne peut être choisie plusieurs fois.",
             "texts": [
-              "J’organise des lectures. Sans aide je ne pourrais pas payer les artistes.",
-              "J’examine les demandes. Des dépenses justifiées importent plus qu’une longue description.",
-              "Je joue au théâtre des jeunes. Les salles de répétition nous manquent davantage que les costumes.",
-              "Je fréquente les événements. Une entrée accessible détermine ma participation."
+              "J’organise des lectures. Sans aide je ne pourrais pas payer les artistes. Sans aide je ne peux pas rémunérer les lecteurs. Pour une lecture je dois promettre un cachet à l’avance.",
+              "J’examine les demandes. Des dépenses justifiées importent plus qu’une longue description. Chaque dépense doit être justifiable.",
+              "Je joue au théâtre des jeunes. Les salles de répétition nous manquent davantage que les costumes. Je peux emprunter un costume mais pas facilement une salle.",
+              "Je fréquente les événements. Une entrée accessible détermine ma participation. Un escalier à l’entrée m’empêche parfois d’entrer."
             ],
             "titles": [
               "Personne A",
@@ -433,10 +433,10 @@
           "en": {
             "instruction": "Match statements to people A–D. People may be used more than once.",
             "texts": [
-              "I organise readings. Without a grant I could not pay the artists.",
-              "I review applications. Clear spending matters more than a long description.",
-              "I act in youth theatre. Rehearsal rooms are a bigger problem than costume money.",
-              "I attend events. An accessible entrance determines whether I can attend."
+              "I organise readings. Without a grant I could not pay the artists. Without a grant I cannot pay the readers. For a reading I must promise a fee in advance.",
+              "I review applications. Clear spending matters more than a long description. Every expense must be traceable.",
+              "I act in youth theatre. Rehearsal rooms are a bigger problem than costume money. I can borrow a costume but not easily a rehearsal room.",
+              "I attend events. An accessible entrance determines whether I can attend. Steps at the entrance prevent me attending some events."
             ],
             "titles": [
               "Person A",
@@ -448,10 +448,10 @@
           "ar": {
             "instruction": "طابق العبارات مع الأشخاص A–D ويمكن تكرار الشخص.",
             "texts": [
-              "أنظم قراءات. دون دعم لا أستطيع دفع الأتعاب.",
-              "أراجع الطلبات. النفقات الموثقة أهم من الوصف الطويل.",
-              "أمثل في مسرح الشباب. تنقصنا غرف التدريب أكثر من مال الأزياء.",
-              "أحضر الفعاليات. يحدد المدخل الميسر قدرتي على الحضور."
+              "أنظم قراءات. دون دعم لا أستطيع دفع الأتعاب. لا أستطيع دفع أتعاب القراء دون دعم. يجب أن أعد بالأتعاب مسبقا للقراءة.",
+              "أراجع الطلبات. النفقات الموثقة أهم من الوصف الطويل. يجب أن تكون كل نفقة موثقة.",
+              "أمثل في مسرح الشباب. تنقصنا غرف التدريب أكثر من مال الأزياء. أستعير الزي لكن يصعب استعارة غرفة التدريب.",
+              "أحضر الفعاليات. يحدد المدخل الميسر قدرتي على الحضور. تمنعني الدرجات أحيانا من الحضور."
             ],
             "titles": [
               "الشخص A",
@@ -464,19 +464,19 @@
         "texts": [
           {
             "title": "Person A",
-            "body": "Ich organisiere Lesungen. Ohne einen kleinen Zuschuss könnte ich keine Honorare zahlen."
+            "body": "Ich organisiere Lesungen. Ohne einen kleinen Zuschuss könnte ich keine Honorare zahlen. Ohne Zuschuss kann ich den Lesenden kein Honorar anbieten. Für eine Lesung muss ich die Vergütung vorab zusagen können."
           },
           {
             "title": "Person B",
-            "body": "Ich prüfe Anträge. Mir sind nachvollziehbare Ausgaben wichtiger als eine lange Projektbeschreibung."
+            "body": "Ich prüfe Anträge. Mir sind nachvollziehbare Ausgaben wichtiger als eine lange Projektbeschreibung. Jede Ausgabe im Antrag muss für mich nachvollziehbar sein."
           },
           {
             "title": "Person C",
-            "body": "Ich spiele im Jugendtheater. Proberäume fehlen uns häufiger als Geld für Kostüme."
+            "body": "Ich spiele im Jugendtheater. Proberäume fehlen uns häufiger als Geld für Kostüme. Ein Kostüm kann ich ausleihen, einen Probenraum nicht so leicht."
           },
           {
             "title": "Person D",
-            "body": "Ich besuche Veranstaltungen. Ein barrierefreier Eingang entscheidet, ob ich teilnehmen kann."
+            "body": "Ich besuche Veranstaltungen. Ein barrierefreier Eingang entscheidet, ob ich teilnehmen kann. Eine Treppe am Eingang hält mich von manchen Veranstaltungen ab."
           }
         ]
       },
@@ -488,58 +488,58 @@
             "id": "goethe-b2-m07-10",
             "prompt": "Lücke 10",
             "options": [
-              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
               "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
-              "Rechnungen müssen auf den Projektträger ausgestellt sein.",
-              "Der Rest wird nach Vorlage der Belege ausgezahlt.",
               "Gefördert werden nur Projekte im Bezirk.",
               "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
-              "Die Zahl der Anträge überstieg das verfügbare Budget.",
-              "Reine Vereinsfeiern erhielten keine Förderung."
+              "Rechnungen müssen auf den Projektträger ausgestellt sein.",
+              "Reine Vereinsfeiern erhielten keine Förderung.",
+              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
+              "Der Rest wird nach Vorlage der Belege ausgezahlt.",
+              "Die Zahl der Anträge überstieg das verfügbare Budget."
             ],
-            "answer": 6,
+            "answer": 7,
             "why": "Die Zahl der Anträge überstieg das verfügbare Budget.",
             "evidence": "Die Zahl der Anträge überstieg das verfügbare Budget.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 10",
                 "options": [
-                  "Les événements accessibles à tous ont été privilégiés.",
                   "Un jury a donc fixé des critères publics.",
-                  "Les factures doivent être au nom du porteur.",
-                  "Le reste est versé après présentation des justificatifs.",
                   "Seuls les projets du district sont soutenus.",
                   "Les projets approuvés reçoivent d’abord la moitié.",
-                  "Les demandes ont dépassé le budget disponible.",
-                  "Les fêtes réservées aux clubs n’ont pas été aidées."
+                  "Les factures doivent être au nom du porteur.",
+                  "Les fêtes réservées aux clubs n’ont pas été aidées.",
+                  "Les événements accessibles à tous ont été privilégiés.",
+                  "Le reste est versé après présentation des justificatifs.",
+                  "Les demandes ont dépassé le budget disponible."
                 ],
                 "why": "Les demandes ont dépassé le budget disponible."
               },
               "en": {
                 "prompt": "Gap 10",
                 "options": [
-                  "Open-access events received particular consideration.",
                   "A panel therefore set published selection criteria.",
-                  "Invoices must name the project organiser.",
-                  "The rest is paid after receipts are submitted.",
                   "Only district projects qualify.",
                   "Approved projects receive half the sum initially.",
-                  "Applications exceeded the available budget.",
-                  "Private club celebrations received no funding."
+                  "Invoices must name the project organiser.",
+                  "Private club celebrations received no funding.",
+                  "Open-access events received particular consideration.",
+                  "The rest is paid after receipts are submitted.",
+                  "Applications exceeded the available budget."
                 ],
                 "why": "Applications exceeded the available budget."
               },
               "ar": {
                 "prompt": "الفراغ 10",
                 "options": [
-                  "أعطيت أولوية للفعاليات المفتوحة.",
                   "لذلك وضعت لجنة معايير منشورة للاختيار.",
-                  "يجب أن تكون الفواتير باسم صاحب المشروع.",
-                  "يدفع الباقي بعد تقديم الإيصالات.",
                   "تدعم مشاريع الحي فقط.",
                   "تتلقى المشاريع المقبولة نصف المبلغ أولا.",
-                  "تجاوزت الطلبات الميزانية المتاحة.",
-                  "لم تدعم احتفالات الأندية الخاصة."
+                  "يجب أن تكون الفواتير باسم صاحب المشروع.",
+                  "لم تدعم احتفالات الأندية الخاصة.",
+                  "أعطيت أولوية للفعاليات المفتوحة.",
+                  "يدفع الباقي بعد تقديم الإيصالات.",
+                  "تجاوزت الطلبات الميزانية المتاحة."
                 ],
                 "why": "تجاوزت الطلبات الميزانية المتاحة."
               }
@@ -549,58 +549,58 @@
             "id": "goethe-b2-m07-11",
             "prompt": "Lücke 11",
             "options": [
-              "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
-              "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
-              "Der Rest wird nach Vorlage der Belege ausgezahlt.",
-              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
-              "Rechnungen müssen auf den Projektträger ausgestellt sein.",
               "Die Zahl der Anträge überstieg das verfügbare Budget.",
+              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
+              "Gefördert werden nur Projekte im Bezirk.",
+              "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
               "Reine Vereinsfeiern erhielten keine Förderung.",
-              "Gefördert werden nur Projekte im Bezirk."
+              "Der Rest wird nach Vorlage der Belege ausgezahlt.",
+              "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
+              "Rechnungen müssen auf den Projektträger ausgestellt sein."
             ],
-            "answer": 0,
+            "answer": 6,
             "why": "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
             "evidence": "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 11",
                 "options": [
-                  "Un jury a donc fixé des critères publics.",
-                  "Les projets approuvés reçoivent d’abord la moitié.",
-                  "Le reste est versé après présentation des justificatifs.",
-                  "Les événements accessibles à tous ont été privilégiés.",
-                  "Les factures doivent être au nom du porteur.",
                   "Les demandes ont dépassé le budget disponible.",
+                  "Les événements accessibles à tous ont été privilégiés.",
+                  "Seuls les projets du district sont soutenus.",
+                  "Les projets approuvés reçoivent d’abord la moitié.",
                   "Les fêtes réservées aux clubs n’ont pas été aidées.",
-                  "Seuls les projets du district sont soutenus."
+                  "Le reste est versé après présentation des justificatifs.",
+                  "Un jury a donc fixé des critères publics.",
+                  "Les factures doivent être au nom du porteur."
                 ],
                 "why": "Un jury a donc fixé des critères publics."
               },
               "en": {
                 "prompt": "Gap 11",
                 "options": [
-                  "A panel therefore set published selection criteria.",
-                  "Approved projects receive half the sum initially.",
-                  "The rest is paid after receipts are submitted.",
-                  "Open-access events received particular consideration.",
-                  "Invoices must name the project organiser.",
                   "Applications exceeded the available budget.",
+                  "Open-access events received particular consideration.",
+                  "Only district projects qualify.",
+                  "Approved projects receive half the sum initially.",
                   "Private club celebrations received no funding.",
-                  "Only district projects qualify."
+                  "The rest is paid after receipts are submitted.",
+                  "A panel therefore set published selection criteria.",
+                  "Invoices must name the project organiser."
                 ],
                 "why": "A panel therefore set published selection criteria."
               },
               "ar": {
                 "prompt": "الفراغ 11",
                 "options": [
-                  "لذلك وضعت لجنة معايير منشورة للاختيار.",
-                  "تتلقى المشاريع المقبولة نصف المبلغ أولا.",
-                  "يدفع الباقي بعد تقديم الإيصالات.",
-                  "أعطيت أولوية للفعاليات المفتوحة.",
-                  "يجب أن تكون الفواتير باسم صاحب المشروع.",
                   "تجاوزت الطلبات الميزانية المتاحة.",
+                  "أعطيت أولوية للفعاليات المفتوحة.",
+                  "تدعم مشاريع الحي فقط.",
+                  "تتلقى المشاريع المقبولة نصف المبلغ أولا.",
                   "لم تدعم احتفالات الأندية الخاصة.",
-                  "تدعم مشاريع الحي فقط."
+                  "يدفع الباقي بعد تقديم الإيصالات.",
+                  "لذلك وضعت لجنة معايير منشورة للاختيار.",
+                  "يجب أن تكون الفواتير باسم صاحب المشروع."
                 ],
                 "why": "لذلك وضعت لجنة معايير منشورة للاختيار."
               }
@@ -610,58 +610,58 @@
             "id": "goethe-b2-m07-12",
             "prompt": "Lücke 12",
             "options": [
+              "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
+              "Reine Vereinsfeiern erhielten keine Förderung.",
               "Gefördert werden nur Projekte im Bezirk.",
-              "Die Zahl der Anträge überstieg das verfügbare Budget.",
               "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
               "Der Rest wird nach Vorlage der Belege ausgezahlt.",
+              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
               "Rechnungen müssen auf den Projektträger ausgestellt sein.",
-              "Reine Vereinsfeiern erhielten keine Förderung.",
-              "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
-              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen."
+              "Die Zahl der Anträge überstieg das verfügbare Budget."
             ],
-            "answer": 7,
+            "answer": 5,
             "why": "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
             "evidence": "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 12",
                 "options": [
+                  "Un jury a donc fixé des critères publics.",
+                  "Les fêtes réservées aux clubs n’ont pas été aidées.",
                   "Seuls les projets du district sont soutenus.",
-                  "Les demandes ont dépassé le budget disponible.",
                   "Les projets approuvés reçoivent d’abord la moitié.",
                   "Le reste est versé après présentation des justificatifs.",
+                  "Les événements accessibles à tous ont été privilégiés.",
                   "Les factures doivent être au nom du porteur.",
-                  "Les fêtes réservées aux clubs n’ont pas été aidées.",
-                  "Un jury a donc fixé des critères publics.",
-                  "Les événements accessibles à tous ont été privilégiés."
+                  "Les demandes ont dépassé le budget disponible."
                 ],
                 "why": "Les événements accessibles à tous ont été privilégiés."
               },
               "en": {
                 "prompt": "Gap 12",
                 "options": [
+                  "A panel therefore set published selection criteria.",
+                  "Private club celebrations received no funding.",
                   "Only district projects qualify.",
-                  "Applications exceeded the available budget.",
                   "Approved projects receive half the sum initially.",
                   "The rest is paid after receipts are submitted.",
+                  "Open-access events received particular consideration.",
                   "Invoices must name the project organiser.",
-                  "Private club celebrations received no funding.",
-                  "A panel therefore set published selection criteria.",
-                  "Open-access events received particular consideration."
+                  "Applications exceeded the available budget."
                 ],
                 "why": "Open-access events received particular consideration."
               },
               "ar": {
                 "prompt": "الفراغ 12",
                 "options": [
+                  "لذلك وضعت لجنة معايير منشورة للاختيار.",
+                  "لم تدعم احتفالات الأندية الخاصة.",
                   "تدعم مشاريع الحي فقط.",
-                  "تجاوزت الطلبات الميزانية المتاحة.",
                   "تتلقى المشاريع المقبولة نصف المبلغ أولا.",
                   "يدفع الباقي بعد تقديم الإيصالات.",
+                  "أعطيت أولوية للفعاليات المفتوحة.",
                   "يجب أن تكون الفواتير باسم صاحب المشروع.",
-                  "لم تدعم احتفالات الأندية الخاصة.",
-                  "لذلك وضعت لجنة معايير منشورة للاختيار.",
-                  "أعطيت أولوية للفعاليات المفتوحة."
+                  "تجاوزت الطلبات الميزانية المتاحة."
                 ],
                 "why": "أعطيت أولوية للفعاليات المفتوحة."
               }
@@ -671,13 +671,13 @@
             "id": "goethe-b2-m07-13",
             "prompt": "Lücke 13",
             "options": [
-              "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
-              "Rechnungen müssen auf den Projektträger ausgestellt sein.",
               "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
               "Der Rest wird nach Vorlage der Belege ausgezahlt.",
+              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
+              "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
               "Reine Vereinsfeiern erhielten keine Förderung.",
               "Die Zahl der Anträge überstieg das verfügbare Budget.",
-              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
+              "Rechnungen müssen auf den Projektträger ausgestellt sein.",
               "Gefördert werden nur Projekte im Bezirk."
             ],
             "answer": 4,
@@ -687,13 +687,13 @@
               "fr": {
                 "prompt": "Lacune 13",
                 "options": [
-                  "Un jury a donc fixé des critères publics.",
-                  "Les factures doivent être au nom du porteur.",
                   "Les projets approuvés reçoivent d’abord la moitié.",
                   "Le reste est versé après présentation des justificatifs.",
+                  "Les événements accessibles à tous ont été privilégiés.",
+                  "Un jury a donc fixé des critères publics.",
                   "Les fêtes réservées aux clubs n’ont pas été aidées.",
                   "Les demandes ont dépassé le budget disponible.",
-                  "Les événements accessibles à tous ont été privilégiés.",
+                  "Les factures doivent être au nom du porteur.",
                   "Seuls les projets du district sont soutenus."
                 ],
                 "why": "Les fêtes réservées aux clubs n’ont pas été aidées."
@@ -701,13 +701,13 @@
               "en": {
                 "prompt": "Gap 13",
                 "options": [
-                  "A panel therefore set published selection criteria.",
-                  "Invoices must name the project organiser.",
                   "Approved projects receive half the sum initially.",
                   "The rest is paid after receipts are submitted.",
+                  "Open-access events received particular consideration.",
+                  "A panel therefore set published selection criteria.",
                   "Private club celebrations received no funding.",
                   "Applications exceeded the available budget.",
-                  "Open-access events received particular consideration.",
+                  "Invoices must name the project organiser.",
                   "Only district projects qualify."
                 ],
                 "why": "Private club celebrations received no funding."
@@ -715,13 +715,13 @@
               "ar": {
                 "prompt": "الفراغ 13",
                 "options": [
-                  "لذلك وضعت لجنة معايير منشورة للاختيار.",
-                  "يجب أن تكون الفواتير باسم صاحب المشروع.",
                   "تتلقى المشاريع المقبولة نصف المبلغ أولا.",
                   "يدفع الباقي بعد تقديم الإيصالات.",
+                  "أعطيت أولوية للفعاليات المفتوحة.",
+                  "لذلك وضعت لجنة معايير منشورة للاختيار.",
                   "لم تدعم احتفالات الأندية الخاصة.",
                   "تجاوزت الطلبات الميزانية المتاحة.",
-                  "أعطيت أولوية للفعاليات المفتوحة.",
+                  "يجب أن تكون الفواتير باسم صاحب المشروع.",
                   "تدعم مشاريع الحي فقط."
                 ],
                 "why": "لم تدعم احتفالات الأندية الخاصة."
@@ -732,58 +732,58 @@
             "id": "goethe-b2-m07-14",
             "prompt": "Lücke 14",
             "options": [
-              "Der Rest wird nach Vorlage der Belege ausgezahlt.",
+              "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
               "Reine Vereinsfeiern erhielten keine Förderung.",
-              "Die Zahl der Anträge überstieg das verfügbare Budget.",
               "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
+              "Die Zahl der Anträge überstieg das verfügbare Budget.",
               "Rechnungen müssen auf den Projektträger ausgestellt sein.",
               "Gefördert werden nur Projekte im Bezirk.",
               "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
-              "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe."
+              "Der Rest wird nach Vorlage der Belege ausgezahlt."
             ],
-            "answer": 7,
+            "answer": 0,
             "why": "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
             "evidence": "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 14",
                 "options": [
-                  "Le reste est versé après présentation des justificatifs.",
+                  "Les projets approuvés reçoivent d’abord la moitié.",
                   "Les fêtes réservées aux clubs n’ont pas été aidées.",
-                  "Les demandes ont dépassé le budget disponible.",
                   "Un jury a donc fixé des critères publics.",
+                  "Les demandes ont dépassé le budget disponible.",
                   "Les factures doivent être au nom du porteur.",
                   "Seuls les projets du district sont soutenus.",
                   "Les événements accessibles à tous ont été privilégiés.",
-                  "Les projets approuvés reçoivent d’abord la moitié."
+                  "Le reste est versé après présentation des justificatifs."
                 ],
                 "why": "Les projets approuvés reçoivent d’abord la moitié."
               },
               "en": {
                 "prompt": "Gap 14",
                 "options": [
-                  "The rest is paid after receipts are submitted.",
+                  "Approved projects receive half the sum initially.",
                   "Private club celebrations received no funding.",
-                  "Applications exceeded the available budget.",
                   "A panel therefore set published selection criteria.",
+                  "Applications exceeded the available budget.",
                   "Invoices must name the project organiser.",
                   "Only district projects qualify.",
                   "Open-access events received particular consideration.",
-                  "Approved projects receive half the sum initially."
+                  "The rest is paid after receipts are submitted."
                 ],
                 "why": "Approved projects receive half the sum initially."
               },
               "ar": {
                 "prompt": "الفراغ 14",
                 "options": [
-                  "يدفع الباقي بعد تقديم الإيصالات.",
+                  "تتلقى المشاريع المقبولة نصف المبلغ أولا.",
                   "لم تدعم احتفالات الأندية الخاصة.",
-                  "تجاوزت الطلبات الميزانية المتاحة.",
                   "لذلك وضعت لجنة معايير منشورة للاختيار.",
+                  "تجاوزت الطلبات الميزانية المتاحة.",
                   "يجب أن تكون الفواتير باسم صاحب المشروع.",
                   "تدعم مشاريع الحي فقط.",
                   "أعطيت أولوية للفعاليات المفتوحة.",
-                  "تتلقى المشاريع المقبولة نصف المبلغ أولا."
+                  "يدفع الباقي بعد تقديم الإيصالات."
                 ],
                 "why": "تتلقى المشاريع المقبولة نصف المبلغ أولا."
               }
@@ -793,58 +793,58 @@
             "id": "goethe-b2-m07-15",
             "prompt": "Lücke 15",
             "options": [
-              "Der Rest wird nach Vorlage der Belege ausgezahlt.",
-              "Rechnungen müssen auf den Projektträger ausgestellt sein.",
               "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
+              "Der Rest wird nach Vorlage der Belege ausgezahlt.",
               "Gefördert werden nur Projekte im Bezirk.",
-              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
-              "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
               "Die Zahl der Anträge überstieg das verfügbare Budget.",
-              "Reine Vereinsfeiern erhielten keine Förderung."
+              "Rechnungen müssen auf den Projektträger ausgestellt sein.",
+              "Reine Vereinsfeiern erhielten keine Förderung.",
+              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
+              "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Der Rest wird nach Vorlage der Belege ausgezahlt.",
             "evidence": "Der Rest wird nach Vorlage der Belege ausgezahlt.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 15",
                 "options": [
-                  "Le reste est versé après présentation des justificatifs.",
-                  "Les factures doivent être au nom du porteur.",
                   "Un jury a donc fixé des critères publics.",
+                  "Le reste est versé après présentation des justificatifs.",
                   "Seuls les projets du district sont soutenus.",
-                  "Les événements accessibles à tous ont été privilégiés.",
-                  "Les projets approuvés reçoivent d’abord la moitié.",
                   "Les demandes ont dépassé le budget disponible.",
-                  "Les fêtes réservées aux clubs n’ont pas été aidées."
+                  "Les factures doivent être au nom du porteur.",
+                  "Les fêtes réservées aux clubs n’ont pas été aidées.",
+                  "Les événements accessibles à tous ont été privilégiés.",
+                  "Les projets approuvés reçoivent d’abord la moitié."
                 ],
                 "why": "Le reste est versé après présentation des justificatifs."
               },
               "en": {
                 "prompt": "Gap 15",
                 "options": [
-                  "The rest is paid after receipts are submitted.",
-                  "Invoices must name the project organiser.",
                   "A panel therefore set published selection criteria.",
+                  "The rest is paid after receipts are submitted.",
                   "Only district projects qualify.",
-                  "Open-access events received particular consideration.",
-                  "Approved projects receive half the sum initially.",
                   "Applications exceeded the available budget.",
-                  "Private club celebrations received no funding."
+                  "Invoices must name the project organiser.",
+                  "Private club celebrations received no funding.",
+                  "Open-access events received particular consideration.",
+                  "Approved projects receive half the sum initially."
                 ],
                 "why": "The rest is paid after receipts are submitted."
               },
               "ar": {
                 "prompt": "الفراغ 15",
                 "options": [
-                  "يدفع الباقي بعد تقديم الإيصالات.",
-                  "يجب أن تكون الفواتير باسم صاحب المشروع.",
                   "لذلك وضعت لجنة معايير منشورة للاختيار.",
+                  "يدفع الباقي بعد تقديم الإيصالات.",
                   "تدعم مشاريع الحي فقط.",
-                  "أعطيت أولوية للفعاليات المفتوحة.",
-                  "تتلقى المشاريع المقبولة نصف المبلغ أولا.",
                   "تجاوزت الطلبات الميزانية المتاحة.",
-                  "لم تدعم احتفالات الأندية الخاصة."
+                  "يجب أن تكون الفواتير باسم صاحب المشروع.",
+                  "لم تدعم احتفالات الأندية الخاصة.",
+                  "أعطيت أولوية للفعاليات المفتوحة.",
+                  "تتلقى المشاريع المقبولة نصف المبلغ أولا."
                 ],
                 "why": "يدفع الباقي بعد تقديم الإيصالات."
               }
@@ -855,7 +855,7 @@
           "fr": {
             "instruction": "Quels passages complètent le texte ? Deux restent inutilisés.",
             "texts": [
-              "Le district a d’abord lancé un petit fonds culturel. [10] [11] [12] [13] [14] [15] Le district évaluera la première session en décembre."
+              "Le district a d’abord lancé un petit fonds culturel. [10] La demande dépassait les attentes. [11] Les règles devaient être claires même pour les refus. [12] L’accès comptait beaucoup dans la sélection. [13] Le paiement se fait donc en plusieurs étapes. [14] Le décompte détermine le solde. [15] Le district évaluera la première session en décembre."
             ],
             "titles": [
               "Soutien culturel de quartier"
@@ -864,7 +864,7 @@
           "en": {
             "instruction": "Which sentences fill the gaps? Two remain unused.",
             "texts": [
-              "The district first announced a small arts fund. [10] [11] [12] [13] [14] [15] The district will review the first round in December."
+              "The district first announced a small arts fund. [10] Demand exceeded expectations. [11] Rules had to be clear even to rejected applicants. [12] Public access mattered in selection. [13] Payments therefore take place in stages. [14] The accounts determine the remaining payment. [15] The district will review the first round in December."
             ],
             "titles": [
               "Neighbourhood arts funding"
@@ -873,7 +873,7 @@
           "ar": {
             "instruction": "أي الجمل تكمل الفراغات؟ تبقى جملتان.",
             "texts": [
-              "أعلن الحي أولا صندوقا ثقافيا صغيرا. [10] [11] [12] [13] [14] [15] يقيّم الحي الجولة الأولى في ديسمبر."
+              "أعلن الحي أولا صندوقا ثقافيا صغيرا. [10] فاق الطلب التوقعات. [11] وجب وضوح القواعد حتى للمرفوضين. [12] كانت الإتاحة مهمة في الاختيار. [13] لذلك يتم الدفع على مراحل. [14] تحدد الحسابات المبلغ المتبقي. [15] يقيّم الحي الجولة الأولى في ديسمبر."
             ],
             "titles": [
               "دعم الثقافة في الحي"
@@ -883,7 +883,7 @@
         "texts": [
           {
             "title": "Kulturförderung im Quartier",
-            "body": "Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus. [10] [11] [12] [13] [14] [15] Im Dezember bewertet der Bezirk die erste Runde."
+            "body": "Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus. [10] Die Nachfrage nach Unterstützung war größer als erwartet. [11] Die Regeln sollten auch für abgelehnte Projekte nachvollziehbar sein. [12] Die Zugänglichkeit spielte bei der Auswahl eine wichtige Rolle. [13] Die Auszahlung erfolgt deshalb in mehreren Schritten. [14] Die Abrechnung entscheidet über den verbleibenden Betrag. [15] Im Dezember bewertet der Bezirk die erste Runde."
           }
         ]
       },
@@ -937,8 +937,8 @@
             "prompt": "Eigenanteil",
             "options": [
               "Ein Eigenanteil ist nicht vorgeschrieben.",
-              "Ausgaben für Bewirtung werden nicht erstattet.",
-              "Eine Verlängerung muss vor Projektende beantragt werden."
+              "Eine Verlängerung muss vor Projektende beantragt werden.",
+              "Ausgaben für Bewirtung werden nicht erstattet."
             ],
             "answer": 0,
             "why": "Ein Eigenanteil ist nicht vorgeschrieben.",
@@ -948,8 +948,8 @@
                 "prompt": "apport personnel",
                 "options": [
                   "Aucun apport personnel n’est obligatoire.",
-                  "Les frais de réception ne sont pas remboursés.",
-                  "Une prolongation se demande avant la fin du projet."
+                  "Une prolongation se demande avant la fin du projet.",
+                  "Les frais de réception ne sont pas remboursés."
                 ],
                 "why": "Aucun apport personnel n’est obligatoire."
               },
@@ -957,8 +957,8 @@
                 "prompt": "own contribution",
                 "options": [
                   "A contribution of one’s own is not required.",
-                  "Hospitality costs are not reimbursed.",
-                  "Extensions must be requested before project end."
+                  "Extensions must be requested before project end.",
+                  "Hospitality costs are not reimbursed."
                 ],
                 "why": "A contribution of one’s own is not required."
               },
@@ -966,8 +966,8 @@
                 "prompt": "مساهمة ذاتية",
                 "options": [
                   "لا تشترط مساهمة ذاتية.",
-                  "لا تعوض نفقات الضيافة.",
-                  "يطلب التمديد قبل نهاية المشروع."
+                  "يطلب التمديد قبل نهاية المشروع.",
+                  "لا تعوض نفقات الضيافة."
                 ],
                 "why": "لا تشترط مساهمة ذاتية."
               }
@@ -978,10 +978,10 @@
             "prompt": "Jurytagung",
             "options": [
               "Der Abschlussbericht umfasst höchstens fünf Seiten.",
-              "Anträge müssen bis zum 15. Mai eingehen.",
-              "Die Jury tagt unter Ausschluss der Öffentlichkeit."
+              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
+              "Anträge müssen bis zum 15. Mai eingehen."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
             "evidence": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
             "translations": {
@@ -989,8 +989,8 @@
                 "prompt": "réunion jury",
                 "options": [
                   "Le rapport final compte cinq pages au maximum.",
-                  "Les demandes arrivent au plus tard le 15 mai.",
-                  "Le jury siège à huis clos."
+                  "Le jury siège à huis clos.",
+                  "Les demandes arrivent au plus tard le 15 mai."
                 ],
                 "why": "Le jury siège à huis clos."
               },
@@ -998,8 +998,8 @@
                 "prompt": "panel meeting",
                 "options": [
                   "The final report is at most five pages.",
-                  "Applications must arrive by 15 May.",
-                  "The panel meets in private."
+                  "The panel meets in private.",
+                  "Applications must arrive by 15 May."
                 ],
                 "why": "The panel meets in private."
               },
@@ -1007,8 +1007,8 @@
                 "prompt": "اجتماع اللجنة",
                 "options": [
                   "لا يتجاوز التقرير خمس صفحات.",
-                  "تصل الطلبات حتى 15 مايو.",
-                  "تجتمع اللجنة سرا."
+                  "تجتمع اللجنة سرا.",
+                  "تصل الطلبات حتى 15 مايو."
                 ],
                 "why": "تجتمع اللجنة سرا."
               }
@@ -1018,9 +1018,9 @@
             "id": "goethe-b2-m07-19",
             "prompt": "Bewirtung",
             "options": [
-              "Ein Eigenanteil ist nicht vorgeschrieben.",
+              "Eine Verlängerung muss vor Projektende beantragt werden.",
               "Ausgaben für Bewirtung werden nicht erstattet.",
-              "Eine Verlängerung muss vor Projektende beantragt werden."
+              "Ein Eigenanteil ist nicht vorgeschrieben."
             ],
             "answer": 1,
             "why": "Ausgaben für Bewirtung werden nicht erstattet.",
@@ -1029,27 +1029,27 @@
               "fr": {
                 "prompt": "réception",
                 "options": [
-                  "Aucun apport personnel n’est obligatoire.",
+                  "Une prolongation se demande avant la fin du projet.",
                   "Les frais de réception ne sont pas remboursés.",
-                  "Une prolongation se demande avant la fin du projet."
+                  "Aucun apport personnel n’est obligatoire."
                 ],
                 "why": "Les frais de réception ne sont pas remboursés."
               },
               "en": {
                 "prompt": "hospitality",
                 "options": [
-                  "A contribution of one’s own is not required.",
+                  "Extensions must be requested before project end.",
                   "Hospitality costs are not reimbursed.",
-                  "Extensions must be requested before project end."
+                  "A contribution of one’s own is not required."
                 ],
                 "why": "Hospitality costs are not reimbursed."
               },
               "ar": {
                 "prompt": "ضيافة",
                 "options": [
-                  "لا تشترط مساهمة ذاتية.",
+                  "يطلب التمديد قبل نهاية المشروع.",
                   "لا تعوض نفقات الضيافة.",
-                  "يطلب التمديد قبل نهاية المشروع."
+                  "لا تشترط مساهمة ذاتية."
                 ],
                 "why": "لا تعوض نفقات الضيافة."
               }
@@ -1100,9 +1100,9 @@
             "id": "goethe-b2-m07-21",
             "prompt": "Verlängerung",
             "options": [
-              "Ein Eigenanteil ist nicht vorgeschrieben.",
+              "Ausgaben für Bewirtung werden nicht erstattet.",
               "Eine Verlängerung muss vor Projektende beantragt werden.",
-              "Ausgaben für Bewirtung werden nicht erstattet."
+              "Ein Eigenanteil ist nicht vorgeschrieben."
             ],
             "answer": 1,
             "why": "Eine Verlängerung muss vor Projektende beantragt werden.",
@@ -1111,27 +1111,27 @@
               "fr": {
                 "prompt": "prolongation",
                 "options": [
-                  "Aucun apport personnel n’est obligatoire.",
+                  "Les frais de réception ne sont pas remboursés.",
                   "Une prolongation se demande avant la fin du projet.",
-                  "Les frais de réception ne sont pas remboursés."
+                  "Aucun apport personnel n’est obligatoire."
                 ],
                 "why": "Une prolongation se demande avant la fin du projet."
               },
               "en": {
                 "prompt": "extension",
                 "options": [
-                  "A contribution of one’s own is not required.",
+                  "Hospitality costs are not reimbursed.",
                   "Extensions must be requested before project end.",
-                  "Hospitality costs are not reimbursed."
+                  "A contribution of one’s own is not required."
                 ],
                 "why": "Extensions must be requested before project end."
               },
               "ar": {
                 "prompt": "تمديد",
                 "options": [
-                  "لا تشترط مساهمة ذاتية.",
+                  "لا تعوض نفقات الضيافة.",
                   "يطلب التمديد قبل نهاية المشروع.",
-                  "لا تعوض نفقات الضيافة."
+                  "لا تشترط مساهمة ذاتية."
                 ],
                 "why": "يطلب التمديد قبل نهاية المشروع."
               }
@@ -1142,7 +1142,7 @@
           "fr": {
             "instruction": "Quelle proposition répond à la question selon le rapport ?",
             "texts": [
-              "Les demandes arrivent au plus tard le 15 mai. Aucun apport personnel n’est obligatoire. Le jury siège à huis clos. Les frais de réception ne sont pas remboursés. Le rapport final compte cinq pages au maximum. Une prolongation se demande avant la fin du projet."
+              "Les petites associations n’ont souvent pas de bureau. Le district veut simplifier les demandes tout en gardant des comptes clairs. Les demandes arrivent au plus tard le 15 mai. Aucun apport personnel n’est obligatoire. Le jury siège à huis clos. Les frais de réception ne sont pas remboursés. Le rapport final compte cinq pages au maximum. Une prolongation se demande avant la fin du projet."
             ],
             "titles": [
               "Soutien culturel de quartier"
@@ -1151,7 +1151,7 @@
           "en": {
             "instruction": "Which statement answers the question according to the report?",
             "texts": [
-              "Applications must arrive by 15 May. A contribution of one’s own is not required. The panel meets in private. Hospitality costs are not reimbursed. The final report is at most five pages. Extensions must be requested before project end."
+              "Small arts groups often lack an office. The district wanted simpler applications while retaining clear accounting. Applications must arrive by 15 May. A contribution of one’s own is not required. The panel meets in private. Hospitality costs are not reimbursed. The final report is at most five pages. Extensions must be requested before project end."
             ],
             "titles": [
               "Neighbourhood arts funding"
@@ -1160,7 +1160,7 @@
           "ar": {
             "instruction": "أي عبارة تجيب عن السؤال وفق التقرير؟",
             "texts": [
-              "تصل الطلبات حتى 15 مايو. لا تشترط مساهمة ذاتية. تجتمع اللجنة سرا. لا تعوض نفقات الضيافة. لا يتجاوز التقرير خمس صفحات. يطلب التمديد قبل نهاية المشروع."
+              "غالبا لا تملك الجمعيات الثقافية الصغيرة مكتبا. أراد الحي تبسيط الطلبات مع بقاء الحسابات واضحة. تصل الطلبات حتى 15 مايو. لا تشترط مساهمة ذاتية. تجتمع اللجنة سرا. لا تعوض نفقات الضيافة. لا يتجاوز التقرير خمس صفحات. يطلب التمديد قبل نهاية المشروع."
             ],
             "titles": [
               "دعم الثقافة في الحي"
@@ -1170,7 +1170,7 @@
         "texts": [
           {
             "title": "Kulturförderung im Quartier",
-            "body": "Anträge müssen bis zum 15. Mai eingehen. Ein Eigenanteil ist nicht vorgeschrieben. Die Jury tagt unter Ausschluss der Öffentlichkeit. Ausgaben für Bewirtung werden nicht erstattet. Der Abschlussbericht umfasst höchstens fünf Seiten. Eine Verlängerung muss vor Projektende beantragt werden."
+            "body": "Kleine Kulturvereine haben oft kein festes Büro. Der Bezirk wollte die Anträge vereinfachen, ohne auf eine nachvollziehbare Abrechnung zu verzichten. Anträge müssen bis zum 15. Mai eingehen. Ein Eigenanteil ist nicht vorgeschrieben. Die Jury tagt unter Ausschluss der Öffentlichkeit. Ausgaben für Bewirtung werden nicht erstattet. Der Abschlussbericht umfasst höchstens fünf Seiten. Eine Verlängerung muss vor Projektende beantragt werden."
           }
         ]
       },
@@ -1184,10 +1184,10 @@
             "options": [
               "a",
               "d",
-              "e",
-              "c",
               "b",
               "f",
+              "e",
+              "c",
               "g"
             ],
             "answer": 0,
@@ -1199,10 +1199,10 @@
                 "options": [
                   "a",
                   "d",
-                  "e",
-                  "c",
                   "b",
                   "f",
+                  "e",
+                  "c",
                   "g"
                 ],
                 "why": "Le soutien culturel devrait toucher les petites initiatives."
@@ -1212,10 +1212,10 @@
                 "options": [
                   "a",
                   "d",
-                  "e",
-                  "c",
                   "b",
                   "f",
+                  "e",
+                  "c",
                   "g"
                 ],
                 "why": "Arts funding should reach small initiatives too."
@@ -1225,10 +1225,10 @@
                 "options": [
                   "a",
                   "d",
-                  "e",
-                  "c",
                   "b",
                   "f",
+                  "e",
+                  "c",
                   "g"
                 ],
                 "why": "ينبغي دعم المبادرات الصغيرة أيضا."
@@ -1239,12 +1239,12 @@
             "id": "goethe-b2-m07-23",
             "prompt": "Interessenkonflikte",
             "options": [
-              "a",
-              "d",
               "g",
-              "f",
               "e",
+              "d",
+              "a",
               "c",
+              "f",
               "b"
             ],
             "answer": 6,
@@ -1254,12 +1254,12 @@
               "fr": {
                 "prompt": "conflits intérêts",
                 "options": [
-                  "a",
-                  "d",
                   "g",
-                  "f",
                   "e",
+                  "d",
+                  "a",
                   "c",
+                  "f",
                   "b"
                 ],
                 "why": "Le jury doit éviter les conflits d’intérêts."
@@ -1267,12 +1267,12 @@
               "en": {
                 "prompt": "conflicts of interest",
                 "options": [
-                  "a",
-                  "d",
                   "g",
-                  "f",
                   "e",
+                  "d",
+                  "a",
                   "c",
+                  "f",
                   "b"
                 ],
                 "why": "Panels need rules against conflicts of interest."
@@ -1280,12 +1280,12 @@
               "ar": {
                 "prompt": "تضارب المصالح",
                 "options": [
-                  "a",
-                  "d",
                   "g",
-                  "f",
                   "e",
+                  "d",
+                  "a",
                   "c",
+                  "f",
                   "b"
                 ],
                 "why": "تحتاج اللجنة قواعد لتجنب تضارب المصالح."
@@ -1297,12 +1297,12 @@
             "prompt": "kostenlos reicht nicht",
             "options": [
               "g",
-              "e",
+              "b",
               "d",
               "a",
               "c",
               "f",
-              "b"
+              "e"
             ],
             "answer": 4,
             "why": "Kostenlose Veranstaltungen erreichen nicht automatisch alle.",
@@ -1312,12 +1312,12 @@
                 "prompt": "gratuité insuffisante",
                 "options": [
                   "g",
-                  "e",
+                  "b",
                   "d",
                   "a",
                   "c",
                   "f",
-                  "b"
+                  "e"
                 ],
                 "why": "Les événements gratuits ne touchent pas forcément tous les publics."
               },
@@ -1325,12 +1325,12 @@
                 "prompt": "free is not enough",
                 "options": [
                   "g",
-                  "e",
+                  "b",
                   "d",
                   "a",
                   "c",
                   "f",
-                  "b"
+                  "e"
                 ],
                 "why": "Free events do not automatically reach everyone."
               },
@@ -1338,12 +1338,12 @@
                 "prompt": "المجانية لا تكفي",
                 "options": [
                   "g",
-                  "e",
+                  "b",
                   "d",
                   "a",
                   "c",
                   "f",
-                  "b"
+                  "e"
                 ],
                 "why": "الفعاليات المجانية لا تصل تلقائيا للجميع."
               }
@@ -1353,27 +1353,27 @@
             "id": "goethe-b2-m07-25",
             "prompt": "Honorare statt Werbung",
             "options": [
-              "g",
-              "b",
-              "d",
-              "a",
-              "c",
               "f",
+              "a",
+              "b",
+              "c",
+              "d",
+              "g",
               "e"
             ],
-            "answer": 2,
+            "answer": 4,
             "why": "Honorare sind wichtiger als aufwendige Werbung.",
             "evidence": "Honorare sind wichtiger als aufwendige Werbung.",
             "translations": {
               "fr": {
                 "prompt": "cachets avant publicité",
                 "options": [
-                  "g",
-                  "b",
-                  "d",
-                  "a",
-                  "c",
                   "f",
+                  "a",
+                  "b",
+                  "c",
+                  "d",
+                  "g",
                   "e"
                 ],
                 "why": "Les honoraires priment sur la publicité coûteuse."
@@ -1381,12 +1381,12 @@
               "en": {
                 "prompt": "fees before advertising",
                 "options": [
-                  "g",
-                  "b",
-                  "d",
-                  "a",
-                  "c",
                   "f",
+                  "a",
+                  "b",
+                  "c",
+                  "d",
+                  "g",
                   "e"
                 ],
                 "why": "Fees matter more than elaborate advertising."
@@ -1394,12 +1394,12 @@
               "ar": {
                 "prompt": "الأتعاب قبل الإعلان",
                 "options": [
-                  "g",
-                  "b",
-                  "d",
-                  "a",
-                  "c",
                   "f",
+                  "a",
+                  "b",
+                  "c",
+                  "d",
+                  "g",
                   "e"
                 ],
                 "why": "الأتعاب أهم من الدعاية المكلفة."
@@ -1410,54 +1410,54 @@
             "id": "goethe-b2-m07-26",
             "prompt": "Zugänglichkeit",
             "options": [
-              "f",
               "a",
               "b",
               "c",
-              "d",
               "g",
-              "e"
+              "d",
+              "e",
+              "f"
             ],
-            "answer": 6,
+            "answer": 5,
             "why": "Ich würde zuerst die Zugänglichkeit der Räume prüfen.",
             "evidence": "Ich würde zuerst die Zugänglichkeit der Räume prüfen.",
             "translations": {
               "fr": {
                 "prompt": "accessibilité",
                 "options": [
-                  "f",
                   "a",
                   "b",
                   "c",
-                  "d",
                   "g",
-                  "e"
+                  "d",
+                  "e",
+                  "f"
                 ],
                 "why": "Je vérifierais d’abord l’accessibilité des salles."
               },
               "en": {
                 "prompt": "accessibility",
                 "options": [
-                  "f",
                   "a",
                   "b",
                   "c",
-                  "d",
                   "g",
-                  "e"
+                  "d",
+                  "e",
+                  "f"
                 ],
                 "why": "I would check venue accessibility first."
               },
               "ar": {
                 "prompt": "سهولة الوصول",
                 "options": [
-                  "f",
                   "a",
                   "b",
                   "c",
-                  "d",
                   "g",
-                  "e"
+                  "d",
+                  "e",
+                  "f"
                 ],
                 "why": "سأفحص أولا سهولة الوصول للغرف."
               }
@@ -1467,54 +1467,54 @@
             "id": "goethe-b2-m07-27",
             "prompt": "kurze Berichte",
             "options": [
-              "a",
-              "b",
               "c",
-              "g",
-              "d",
+              "f",
               "e",
-              "f"
+              "a",
+              "d",
+              "g",
+              "b"
             ],
-            "answer": 6,
+            "answer": 1,
             "why": "Ein kurzer Bericht genügt bei kleinen Beträgen.",
             "evidence": "Ein kurzer Bericht genügt bei kleinen Beträgen.",
             "translations": {
               "fr": {
                 "prompt": "rapports courts",
                 "options": [
-                  "a",
-                  "b",
                   "c",
-                  "g",
-                  "d",
+                  "f",
                   "e",
-                  "f"
+                  "a",
+                  "d",
+                  "g",
+                  "b"
                 ],
                 "why": "Un bref rapport suffit pour de petits montants."
               },
               "en": {
                 "prompt": "short reports",
                 "options": [
-                  "a",
-                  "b",
                   "c",
-                  "g",
-                  "d",
+                  "f",
                   "e",
-                  "f"
+                  "a",
+                  "d",
+                  "g",
+                  "b"
                 ],
                 "why": "A short report suffices for small grants."
               },
               "ar": {
                 "prompt": "تقارير قصيرة",
                 "options": [
-                  "a",
-                  "b",
                   "c",
-                  "g",
-                  "d",
+                  "f",
                   "e",
-                  "f"
+                  "a",
+                  "d",
+                  "g",
+                  "b"
                 ],
                 "why": "يكفي تقرير قصير للمبالغ الصغيرة."
               }
@@ -1619,48 +1619,64 @@
       },
       {
         "title": "Teil 5 · Regelungen",
-        "instruction": "Welche Regel passt zur Situation? Eine Regel bleibt übrig.",
+        "instruction": "Welche Überschrift passt zum Absatz? Fünf Überschriften bleiben übrig.",
         "questions": [
           {
             "id": "goethe-b2-m07-28",
             "prompt": "Gefördert werden nur Projekte im Bezirk.",
             "options": [
-              "c",
-              "d",
-              "a",
-              "b"
+              "Jurytagung",
+              "kleine Initiativen",
+              "Eigenanteil",
+              "Programmänderung",
+              "Bewirtung",
+              "Bezirk",
+              "Antragsfrist",
+              "Rechnungsname"
             ],
-            "answer": 2,
+            "answer": 5,
             "why": "Gefördert werden nur Projekte im Bezirk.",
             "evidence": "Gefördert werden nur Projekte im Bezirk.",
             "translations": {
               "fr": {
                 "prompt": "Seuls les projets du district sont soutenus.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "réunion jury",
+                  "petites initiatives",
+                  "apport personnel",
+                  "changement programme",
+                  "réception",
+                  "district",
+                  "date limite",
+                  "nom facturation"
                 ],
                 "why": "Seuls les projets du district sont soutenus."
               },
               "en": {
                 "prompt": "Only district projects qualify.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "panel meeting",
+                  "small initiatives",
+                  "own contribution",
+                  "programme change",
+                  "hospitality",
+                  "district",
+                  "deadline",
+                  "invoice name"
                 ],
                 "why": "Only district projects qualify."
               },
               "ar": {
                 "prompt": "تدعم مشاريع الحي فقط.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "اجتماع اللجنة",
+                  "مبادرات صغيرة",
+                  "مساهمة ذاتية",
+                  "تغيير البرنامج",
+                  "ضيافة",
+                  "الحي",
+                  "مهلة",
+                  "اسم الفاتورة"
                 ],
                 "why": "تدعم مشاريع الحي فقط."
               }
@@ -1670,42 +1686,58 @@
             "id": "goethe-b2-m07-29",
             "prompt": "Rechnungen müssen auf den Projektträger ausgestellt sein.",
             "options": [
-              "c",
-              "b",
-              "d",
-              "a"
+              "Bewirtung",
+              "Jurytagung",
+              "Eigenanteil",
+              "Antragsfrist",
+              "Bezirk",
+              "Rechnungsname",
+              "Programmänderung",
+              "kleine Initiativen"
             ],
-            "answer": 1,
+            "answer": 5,
             "why": "Rechnungen müssen auf den Projektträger ausgestellt sein.",
             "evidence": "Rechnungen müssen auf den Projektträger ausgestellt sein.",
             "translations": {
               "fr": {
                 "prompt": "Les factures doivent être au nom du porteur.",
                 "options": [
-                  "c",
-                  "b",
-                  "d",
-                  "a"
+                  "réception",
+                  "réunion jury",
+                  "apport personnel",
+                  "date limite",
+                  "district",
+                  "nom facturation",
+                  "changement programme",
+                  "petites initiatives"
                 ],
                 "why": "Les factures doivent être au nom du porteur."
               },
               "en": {
                 "prompt": "Invoices must name the project organiser.",
                 "options": [
-                  "c",
-                  "b",
-                  "d",
-                  "a"
+                  "hospitality",
+                  "panel meeting",
+                  "own contribution",
+                  "deadline",
+                  "district",
+                  "invoice name",
+                  "programme change",
+                  "small initiatives"
                 ],
                 "why": "Invoices must name the project organiser."
               },
               "ar": {
                 "prompt": "يجب أن تكون الفواتير باسم صاحب المشروع.",
                 "options": [
-                  "c",
-                  "b",
-                  "d",
-                  "a"
+                  "ضيافة",
+                  "اجتماع اللجنة",
+                  "مساهمة ذاتية",
+                  "مهلة",
+                  "الحي",
+                  "اسم الفاتورة",
+                  "تغيير البرنامج",
+                  "مبادرات صغيرة"
                 ],
                 "why": "يجب أن تكون الفواتير باسم صاحب المشروع."
               }
@@ -1715,42 +1747,58 @@
             "id": "goethe-b2-m07-30",
             "prompt": "Änderungen am Programm sind schriftlich mitzuteilen.",
             "options": [
-              "d",
-              "a",
-              "c",
-              "b"
+              "Rechnungsname",
+              "Jurytagung",
+              "Eigenanteil",
+              "Bewirtung",
+              "Bezirk",
+              "Programmänderung",
+              "Antragsfrist",
+              "kleine Initiativen"
             ],
-            "answer": 2,
+            "answer": 5,
             "why": "Änderungen am Programm sind schriftlich mitzuteilen.",
             "evidence": "Änderungen am Programm sind schriftlich mitzuteilen.",
             "translations": {
               "fr": {
                 "prompt": "Les changements sont signalés par écrit.",
                 "options": [
-                  "d",
-                  "a",
-                  "c",
-                  "b"
+                  "nom facturation",
+                  "réunion jury",
+                  "apport personnel",
+                  "réception",
+                  "district",
+                  "changement programme",
+                  "date limite",
+                  "petites initiatives"
                 ],
                 "why": "Les changements sont signalés par écrit."
               },
               "en": {
                 "prompt": "Programme changes must be reported in writing.",
                 "options": [
-                  "d",
-                  "a",
-                  "c",
-                  "b"
+                  "invoice name",
+                  "panel meeting",
+                  "own contribution",
+                  "hospitality",
+                  "district",
+                  "programme change",
+                  "deadline",
+                  "small initiatives"
                 ],
                 "why": "Programme changes must be reported in writing."
               },
               "ar": {
                 "prompt": "تبلغ تغييرات البرنامج خطيا.",
                 "options": [
-                  "d",
-                  "a",
-                  "c",
-                  "b"
+                  "اسم الفاتورة",
+                  "اجتماع اللجنة",
+                  "مساهمة ذاتية",
+                  "ضيافة",
+                  "الحي",
+                  "تغيير البرنامج",
+                  "مهلة",
+                  "مبادرات صغيرة"
                 ],
                 "why": "تبلغ تغييرات البرنامج خطيا."
               }
@@ -1759,75 +1807,45 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Quelle règle correspond à la situation ? Une règle reste inutilisée.",
+            "instruction": "Quel titre correspond au paragraphe ? Cinq titres restent inutilisés.",
             "texts": [
-              "Seuls les projets du district sont soutenus.",
-              "Les factures doivent être au nom du porteur.",
-              "Les changements sont signalés par écrit.",
-              "Les fonds inutilisés sont à restituer."
+              "a. changement programme\nb. apport personnel\nc. district\nd. petites initiatives\ne. nom facturation\nf. réception\ng. réunion jury\nh. date limite"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Sommaire"
             ]
           },
           "en": {
-            "instruction": "Which rule applies to the situation? One rule remains unused.",
+            "instruction": "Which heading fits the paragraph? Five headings remain unused.",
             "texts": [
-              "Only district projects qualify.",
-              "Invoices must name the project organiser.",
-              "Programme changes must be reported in writing.",
-              "Unused funds must be returned."
+              "a. programme change\nb. own contribution\nc. district\nd. small initiatives\ne. invoice name\nf. hospitality\ng. panel meeting\nh. deadline"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Contents"
             ]
           },
           "ar": {
-            "instruction": "أي قاعدة تناسب الموقف؟ تبقى قاعدة واحدة.",
+            "instruction": "أي عنوان يناسب الفقرة؟ تبقى خمسة عناوين دون استخدام.",
             "texts": [
-              "تدعم مشاريع الحي فقط.",
-              "يجب أن تكون الفواتير باسم صاحب المشروع.",
-              "تبلغ تغييرات البرنامج خطيا.",
-              "تعاد الأموال غير المستخدمة."
+              "a. تغيير البرنامج\nb. مساهمة ذاتية\nc. الحي\nd. مبادرات صغيرة\ne. اسم الفاتورة\nf. ضيافة\ng. اجتماع اللجنة\nh. مهلة"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "الفهرس"
             ]
           }
         },
         "texts": [
           {
-            "title": "a",
-            "body": "Gefördert werden nur Projekte im Bezirk."
-          },
-          {
-            "title": "b",
-            "body": "Rechnungen müssen auf den Projektträger ausgestellt sein."
-          },
-          {
-            "title": "c",
-            "body": "Änderungen am Programm sind schriftlich mitzuteilen."
-          },
-          {
-            "title": "d",
-            "body": "Nicht verwendete Mittel sind zurückzuzahlen."
+            "title": "Inhaltsverzeichnis",
+            "body": "a. Programmänderung\nb. Eigenanteil\nc. Bezirk\nd. kleine Initiativen\ne. Rechnungsname\nf. Bewirtung\ng. Jurytagung\nh. Antragsfrist"
           }
         ]
       }
     ]
   },
   "hoeren": {
-    "title": "Hören",
-    "skill": "Hören",
+    "title": "hoeren",
+    "skill": "hoeren",
     "minutes": 40,
     "parts": [
       {
@@ -1836,83 +1854,79 @@
         "questions": [
           {
             "id": "goethe-b2-m07-31",
-            "prompt": "Antragsfrist",
+            "prompt": "Als Termin war 15. Mai vorgesehen.",
             "options": [
-              "Anträge müssen bis zum 15. Mai eingehen.",
-              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-              "Ausgaben für Bewirtung werden nicht erstattet."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 0,
-            "why": "Anträge müssen bis zum 15. Mai eingehen.",
-            "evidence": "Anträge müssen bis zum 15. Mai eingehen.",
+            "answer": 1,
+            "why": "Hinweis für alle: Förderberatung ist für 15. Mai vorgesehen. Es gilt: kein Eigenanteil nötig.",
+            "evidence": "Hinweis für alle: Förderberatung ist für 15. Mai vorgesehen. Es gilt: kein Eigenanteil nötig.",
             "translations": {
               "fr": {
-                "prompt": "date limite",
+                "prompt": "Le créneau prévu est 15 mai.",
                 "options": [
-                  "Les demandes arrivent au plus tard le 15 mai.",
-                  "Le jury siège à huis clos.",
-                  "Les frais de réception ne sont pas remboursés."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les demandes arrivent au plus tard le 15 mai."
+                "why": "Avis : Conseil financement est prévu pour 15 mai. Condition : Aucun apport requis."
               },
               "en": {
-                "prompt": "deadline",
+                "prompt": "The scheduled time is 15 May.",
                 "options": [
-                  "Applications must arrive by 15 May.",
-                  "The panel meets in private.",
-                  "Hospitality costs are not reimbursed."
+                  "False",
+                  "True"
                 ],
-                "why": "Applications must arrive by 15 May."
+                "why": "Notice: Funding advice is scheduled for 15 May. Condition: No contribution required."
               },
               "ar": {
-                "prompt": "مهلة",
+                "prompt": "الموعد المحدد هو 15 مايو.",
                 "options": [
-                  "تصل الطلبات حتى 15 مايو.",
-                  "تجتمع اللجنة سرا.",
-                  "لا تعوض نفقات الضيافة."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تصل الطلبات حتى 15 مايو."
+                "why": "تنبيه: استشارة التمويل في 15 مايو. الشرط: لا مساهمة مطلوبة."
               }
             }
           },
           {
             "id": "goethe-b2-m07-32",
-            "prompt": "Eigenanteil",
+            "prompt": "Welcher Termin gilt für Förderberatung?",
             "options": [
-              "Ausgaben für Bewirtung werden nicht erstattet.",
-              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-              "Ein Eigenanteil ist nicht vorgeschrieben."
+              "15. Juni",
+              "15. Mai",
+              "Montag"
             ],
-            "answer": 2,
-            "why": "Ein Eigenanteil ist nicht vorgeschrieben.",
-            "evidence": "Ein Eigenanteil ist nicht vorgeschrieben.",
+            "answer": 1,
+            "why": "Hinweis für alle: Förderberatung ist für 15. Mai vorgesehen. Es gilt: kein Eigenanteil nötig.",
+            "evidence": "Hinweis für alle: Förderberatung ist für 15. Mai vorgesehen. Es gilt: kein Eigenanteil nötig.",
             "translations": {
               "fr": {
-                "prompt": "apport personnel",
+                "prompt": "Quel créneau vaut pour Conseil financement ?",
                 "options": [
-                  "Les frais de réception ne sont pas remboursés.",
-                  "Le jury siège à huis clos.",
-                  "Aucun apport personnel n’est obligatoire."
+                  "15 juin",
+                  "15 mai",
+                  "lundi"
                 ],
-                "why": "Aucun apport personnel n’est obligatoire."
+                "why": "Avis : Conseil financement est prévu pour 15 mai. Condition : Aucun apport requis."
               },
               "en": {
-                "prompt": "own contribution",
+                "prompt": "When is Funding advice?",
                 "options": [
-                  "Hospitality costs are not reimbursed.",
-                  "The panel meets in private.",
-                  "A contribution of one’s own is not required."
+                  "15 June",
+                  "15 May",
+                  "Monday"
                 ],
-                "why": "A contribution of one’s own is not required."
+                "why": "Notice: Funding advice is scheduled for 15 May. Condition: No contribution required."
               },
               "ar": {
-                "prompt": "مساهمة ذاتية",
+                "prompt": "متى موعد استشارة التمويل؟",
                 "options": [
-                  "لا تعوض نفقات الضيافة.",
-                  "تجتمع اللجنة سرا.",
-                  "لا تشترط مساهمة ذاتية."
+                  "15 يونيو",
+                  "15 مايو",
+                  "الاثنين"
                 ],
-                "why": "لا تشترط مساهمة ذاتية."
+                "why": "تنبيه: استشارة التمويل في 15 مايو. الشرط: لا مساهمة مطلوبة."
               }
             }
           }
@@ -1928,11 +1942,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Anträge müssen bis zum 15. Mai eingehen. Ein Eigenanteil ist nicht vorgeschrieben.",
+        "audio_transcript": "Hinweis für alle: Förderberatung ist für 15. Mai vorgesehen. Es gilt: kein Eigenanteil nötig.",
         "audio_translations": {
-          "fr": "Les demandes arrivent au plus tard le 15 mai. Aucun apport personnel n’est obligatoire.",
-          "en": "Applications must arrive by 15 May. A contribution of one’s own is not required.",
-          "ar": "تصل الطلبات حتى 15 مايو. لا تشترط مساهمة ذاتية."
+          "fr": "Avis : Conseil financement est prévu pour 15 mai. Condition : Aucun apport requis.",
+          "en": "Notice: Funding advice is scheduled for 15 May. Condition: No contribution required.",
+          "ar": "تنبيه: استشارة التمويل في 15 مايو. الشرط: لا مساهمة مطلوبة."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -1945,83 +1959,79 @@
         "questions": [
           {
             "id": "goethe-b2-m07-33",
-            "prompt": "Eigenanteil",
+            "prompt": "Als Termin war Dienstag vorgesehen.",
             "options": [
-              "Ein Eigenanteil ist nicht vorgeschrieben.",
-              "Anträge müssen bis zum 15. Mai eingehen.",
-              "Ausgaben für Bewirtung werden nicht erstattet."
+              "Falsch",
+              "Richtig"
             ],
             "answer": 0,
-            "why": "Ein Eigenanteil ist nicht vorgeschrieben.",
-            "evidence": "Ein Eigenanteil ist nicht vorgeschrieben.",
+            "why": "Hinweis für alle: Jurytermin ist für Montag vorgesehen. Es gilt: nicht öffentlich.",
+            "evidence": "Hinweis für alle: Jurytermin ist für Montag vorgesehen. Es gilt: nicht öffentlich.",
             "translations": {
               "fr": {
-                "prompt": "apport personnel",
+                "prompt": "Le créneau prévu est mardi.",
                 "options": [
-                  "Aucun apport personnel n’est obligatoire.",
-                  "Les demandes arrivent au plus tard le 15 mai.",
-                  "Les frais de réception ne sont pas remboursés."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Aucun apport personnel n’est obligatoire."
+                "why": "Avis : Réunion du jury est prévu pour lundi. Condition : À huis clos."
               },
               "en": {
-                "prompt": "own contribution",
+                "prompt": "The scheduled time is Tuesday.",
                 "options": [
-                  "A contribution of one’s own is not required.",
-                  "Applications must arrive by 15 May.",
-                  "Hospitality costs are not reimbursed."
+                  "False",
+                  "True"
                 ],
-                "why": "A contribution of one’s own is not required."
+                "why": "Notice: Panel meeting is scheduled for Monday. Condition: Closed to public."
               },
               "ar": {
-                "prompt": "مساهمة ذاتية",
+                "prompt": "الموعد المحدد هو الثلاثاء.",
                 "options": [
-                  "لا تشترط مساهمة ذاتية.",
-                  "تصل الطلبات حتى 15 مايو.",
-                  "لا تعوض نفقات الضيافة."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "لا تشترط مساهمة ذاتية."
+                "why": "تنبيه: اجتماع اللجنة في الاثنين. الشرط: مغلق للجمهور."
               }
             }
           },
           {
             "id": "goethe-b2-m07-34",
-            "prompt": "Jurytagung",
+            "prompt": "Welcher Termin gilt für Jurytermin?",
             "options": [
-              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-              "Anträge müssen bis zum 15. Mai eingehen.",
-              "Ausgaben für Bewirtung werden nicht erstattet."
+              "Montag",
+              "Dienstag",
+              "15. Mai"
             ],
             "answer": 0,
-            "why": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-            "evidence": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
+            "why": "Hinweis für alle: Jurytermin ist für Montag vorgesehen. Es gilt: nicht öffentlich.",
+            "evidence": "Hinweis für alle: Jurytermin ist für Montag vorgesehen. Es gilt: nicht öffentlich.",
             "translations": {
               "fr": {
-                "prompt": "réunion jury",
+                "prompt": "Quel créneau vaut pour Réunion du jury ?",
                 "options": [
-                  "Le jury siège à huis clos.",
-                  "Les demandes arrivent au plus tard le 15 mai.",
-                  "Les frais de réception ne sont pas remboursés."
+                  "lundi",
+                  "mardi",
+                  "15 mai"
                 ],
-                "why": "Le jury siège à huis clos."
+                "why": "Avis : Réunion du jury est prévu pour lundi. Condition : À huis clos."
               },
               "en": {
-                "prompt": "panel meeting",
+                "prompt": "When is Panel meeting?",
                 "options": [
-                  "The panel meets in private.",
-                  "Applications must arrive by 15 May.",
-                  "Hospitality costs are not reimbursed."
+                  "Monday",
+                  "Tuesday",
+                  "15 May"
                 ],
-                "why": "The panel meets in private."
+                "why": "Notice: Panel meeting is scheduled for Monday. Condition: Closed to public."
               },
               "ar": {
-                "prompt": "اجتماع اللجنة",
+                "prompt": "متى موعد اجتماع اللجنة؟",
                 "options": [
-                  "تجتمع اللجنة سرا.",
-                  "تصل الطلبات حتى 15 مايو.",
-                  "لا تعوض نفقات الضيافة."
+                  "الاثنين",
+                  "الثلاثاء",
+                  "15 مايو"
                 ],
-                "why": "تجتمع اللجنة سرا."
+                "why": "تنبيه: اجتماع اللجنة في الاثنين. الشرط: مغلق للجمهور."
               }
             }
           }
@@ -2037,11 +2047,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Ein Eigenanteil ist nicht vorgeschrieben. Die Jury tagt unter Ausschluss der Öffentlichkeit.",
+        "audio_transcript": "Hinweis für alle: Jurytermin ist für Montag vorgesehen. Es gilt: nicht öffentlich.",
         "audio_translations": {
-          "fr": "Aucun apport personnel n’est obligatoire. Le jury siège à huis clos.",
-          "en": "A contribution of one’s own is not required. The panel meets in private.",
-          "ar": "لا تشترط مساهمة ذاتية. تجتمع اللجنة سرا."
+          "fr": "Avis : Réunion du jury est prévu pour lundi. Condition : À huis clos.",
+          "en": "Notice: Panel meeting is scheduled for Monday. Condition: Closed to public.",
+          "ar": "تنبيه: اجتماع اللجنة في الاثنين. الشرط: مغلق للجمهور."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2054,83 +2064,79 @@
         "questions": [
           {
             "id": "goethe-b2-m07-35",
-            "prompt": "Jurytagung",
+            "prompt": "Als Termin war 10 Uhr vorgesehen.",
             "options": [
-              "Ein Eigenanteil ist nicht vorgeschrieben.",
-              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-              "Anträge müssen bis zum 15. Mai eingehen."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 1,
-            "why": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-            "evidence": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
+            "answer": 0,
+            "why": "Hinweis für alle: Kostenberatung ist für 10 Uhr vorgesehen. Es gilt: Bewirtung ausgeschlossen.",
+            "evidence": "Hinweis für alle: Kostenberatung ist für 10 Uhr vorgesehen. Es gilt: Bewirtung ausgeschlossen.",
             "translations": {
               "fr": {
-                "prompt": "réunion jury",
+                "prompt": "Le créneau prévu est 10 h.",
                 "options": [
-                  "Aucun apport personnel n’est obligatoire.",
-                  "Le jury siège à huis clos.",
-                  "Les demandes arrivent au plus tard le 15 mai."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Le jury siège à huis clos."
+                "why": "Avis : Conseil coûts est prévu pour 10 h. Condition : Accueil exclu."
               },
               "en": {
-                "prompt": "panel meeting",
+                "prompt": "The scheduled time is 10 am.",
                 "options": [
-                  "A contribution of one’s own is not required.",
-                  "The panel meets in private.",
-                  "Applications must arrive by 15 May."
+                  "True",
+                  "False"
                 ],
-                "why": "The panel meets in private."
+                "why": "Notice: Cost advice is scheduled for 10 am. Condition: Hospitality excluded."
               },
               "ar": {
-                "prompt": "اجتماع اللجنة",
+                "prompt": "الموعد المحدد هو العاشرة صباحا.",
                 "options": [
-                  "لا تشترط مساهمة ذاتية.",
-                  "تجتمع اللجنة سرا.",
-                  "تصل الطلبات حتى 15 مايو."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "تجتمع اللجنة سرا."
+                "why": "تنبيه: استشارة التكاليف في العاشرة صباحا. الشرط: الضيافة مستثناة."
               }
             }
           },
           {
             "id": "goethe-b2-m07-36",
-            "prompt": "Bewirtung",
+            "prompt": "Welcher Termin gilt für Kostenberatung?",
             "options": [
-              "Ein Eigenanteil ist nicht vorgeschrieben.",
-              "Ausgaben für Bewirtung werden nicht erstattet.",
-              "Anträge müssen bis zum 15. Mai eingehen."
+              "11 Uhr",
+              "15. Mai",
+              "10 Uhr"
             ],
-            "answer": 1,
-            "why": "Ausgaben für Bewirtung werden nicht erstattet.",
-            "evidence": "Ausgaben für Bewirtung werden nicht erstattet.",
+            "answer": 2,
+            "why": "Hinweis für alle: Kostenberatung ist für 10 Uhr vorgesehen. Es gilt: Bewirtung ausgeschlossen.",
+            "evidence": "Hinweis für alle: Kostenberatung ist für 10 Uhr vorgesehen. Es gilt: Bewirtung ausgeschlossen.",
             "translations": {
               "fr": {
-                "prompt": "réception",
+                "prompt": "Quel créneau vaut pour Conseil coûts ?",
                 "options": [
-                  "Aucun apport personnel n’est obligatoire.",
-                  "Les frais de réception ne sont pas remboursés.",
-                  "Les demandes arrivent au plus tard le 15 mai."
+                  "11 h",
+                  "15 mai",
+                  "10 h"
                 ],
-                "why": "Les frais de réception ne sont pas remboursés."
+                "why": "Avis : Conseil coûts est prévu pour 10 h. Condition : Accueil exclu."
               },
               "en": {
-                "prompt": "hospitality",
+                "prompt": "When is Cost advice?",
                 "options": [
-                  "A contribution of one’s own is not required.",
-                  "Hospitality costs are not reimbursed.",
-                  "Applications must arrive by 15 May."
+                  "11 am",
+                  "15 May",
+                  "10 am"
                 ],
-                "why": "Hospitality costs are not reimbursed."
+                "why": "Notice: Cost advice is scheduled for 10 am. Condition: Hospitality excluded."
               },
               "ar": {
-                "prompt": "ضيافة",
+                "prompt": "متى موعد استشارة التكاليف؟",
                 "options": [
-                  "لا تشترط مساهمة ذاتية.",
-                  "لا تعوض نفقات الضيافة.",
-                  "تصل الطلبات حتى 15 مايو."
+                  "الحادية عشرة صباحا",
+                  "15 مايو",
+                  "العاشرة صباحا"
                 ],
-                "why": "لا تعوض نفقات الضيافة."
+                "why": "تنبيه: استشارة التكاليف في العاشرة صباحا. الشرط: الضيافة مستثناة."
               }
             }
           }
@@ -2146,11 +2152,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Jury tagt unter Ausschluss der Öffentlichkeit. Ausgaben für Bewirtung werden nicht erstattet.",
+        "audio_transcript": "Hinweis für alle: Kostenberatung ist für 10 Uhr vorgesehen. Es gilt: Bewirtung ausgeschlossen.",
         "audio_translations": {
-          "fr": "Le jury siège à huis clos. Les frais de réception ne sont pas remboursés.",
-          "en": "The panel meets in private. Hospitality costs are not reimbursed.",
-          "ar": "تجتمع اللجنة سرا. لا تعوض نفقات الضيافة."
+          "fr": "Avis : Conseil coûts est prévu pour 10 h. Condition : Accueil exclu.",
+          "en": "Notice: Cost advice is scheduled for 10 am. Condition: Hospitality excluded.",
+          "ar": "تنبيه: استشارة التكاليف في العاشرة صباحا. الشرط: الضيافة مستثناة."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2163,83 +2169,79 @@
         "questions": [
           {
             "id": "goethe-b2-m07-37",
-            "prompt": "Bewirtung",
+            "prompt": "Als Termin war Donnerstag vorgesehen.",
             "options": [
-              "Anträge müssen bis zum 15. Mai eingehen.",
-              "Ein Eigenanteil ist nicht vorgeschrieben.",
-              "Ausgaben für Bewirtung werden nicht erstattet."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 2,
-            "why": "Ausgaben für Bewirtung werden nicht erstattet.",
-            "evidence": "Ausgaben für Bewirtung werden nicht erstattet.",
+            "answer": 1,
+            "why": "Hinweis für alle: Berichtsabgabe ist für Freitag vorgesehen. Es gilt: höchstens fünf Seiten.",
+            "evidence": "Hinweis für alle: Berichtsabgabe ist für Freitag vorgesehen. Es gilt: höchstens fünf Seiten.",
             "translations": {
               "fr": {
-                "prompt": "réception",
+                "prompt": "Le créneau prévu est jeudi.",
                 "options": [
-                  "Les demandes arrivent au plus tard le 15 mai.",
-                  "Aucun apport personnel n’est obligatoire.",
-                  "Les frais de réception ne sont pas remboursés."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Les frais de réception ne sont pas remboursés."
+                "why": "Avis : Remise du rapport est prévu pour vendredi. Condition : Cinq pages maximum."
               },
               "en": {
-                "prompt": "hospitality",
+                "prompt": "The scheduled time is Thursday.",
                 "options": [
-                  "Applications must arrive by 15 May.",
-                  "A contribution of one’s own is not required.",
-                  "Hospitality costs are not reimbursed."
+                  "True",
+                  "False"
                 ],
-                "why": "Hospitality costs are not reimbursed."
+                "why": "Notice: Report submission is scheduled for Friday. Condition: Five pages maximum."
               },
               "ar": {
-                "prompt": "ضيافة",
+                "prompt": "الموعد المحدد هو الخميس.",
                 "options": [
-                  "تصل الطلبات حتى 15 مايو.",
-                  "لا تشترط مساهمة ذاتية.",
-                  "لا تعوض نفقات الضيافة."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "لا تعوض نفقات الضيافة."
+                "why": "تنبيه: تسليم التقرير في الجمعة. الشرط: خمس صفحات كحد أقصى."
               }
             }
           },
           {
             "id": "goethe-b2-m07-38",
-            "prompt": "Berichtslänge",
+            "prompt": "Welcher Termin gilt für Berichtsabgabe?",
             "options": [
-              "Der Abschlussbericht umfasst höchstens fünf Seiten.",
-              "Anträge müssen bis zum 15. Mai eingehen.",
-              "Ein Eigenanteil ist nicht vorgeschrieben."
+              "Donnerstag",
+              "Freitag",
+              "15. Mai"
             ],
-            "answer": 0,
-            "why": "Der Abschlussbericht umfasst höchstens fünf Seiten.",
-            "evidence": "Der Abschlussbericht umfasst höchstens fünf Seiten.",
+            "answer": 1,
+            "why": "Hinweis für alle: Berichtsabgabe ist für Freitag vorgesehen. Es gilt: höchstens fünf Seiten.",
+            "evidence": "Hinweis für alle: Berichtsabgabe ist für Freitag vorgesehen. Es gilt: höchstens fünf Seiten.",
             "translations": {
               "fr": {
-                "prompt": "longueur rapport",
+                "prompt": "Quel créneau vaut pour Remise du rapport ?",
                 "options": [
-                  "Le rapport final compte cinq pages au maximum.",
-                  "Les demandes arrivent au plus tard le 15 mai.",
-                  "Aucun apport personnel n’est obligatoire."
+                  "jeudi",
+                  "vendredi",
+                  "15 mai"
                 ],
-                "why": "Le rapport final compte cinq pages au maximum."
+                "why": "Avis : Remise du rapport est prévu pour vendredi. Condition : Cinq pages maximum."
               },
               "en": {
-                "prompt": "report length",
+                "prompt": "When is Report submission?",
                 "options": [
-                  "The final report is at most five pages.",
-                  "Applications must arrive by 15 May.",
-                  "A contribution of one’s own is not required."
+                  "Thursday",
+                  "Friday",
+                  "15 May"
                 ],
-                "why": "The final report is at most five pages."
+                "why": "Notice: Report submission is scheduled for Friday. Condition: Five pages maximum."
               },
               "ar": {
-                "prompt": "طول التقرير",
+                "prompt": "متى موعد تسليم التقرير؟",
                 "options": [
-                  "لا يتجاوز التقرير خمس صفحات.",
-                  "تصل الطلبات حتى 15 مايو.",
-                  "لا تشترط مساهمة ذاتية."
+                  "الخميس",
+                  "الجمعة",
+                  "15 مايو"
                 ],
-                "why": "لا يتجاوز التقرير خمس صفحات."
+                "why": "تنبيه: تسليم التقرير في الجمعة. الشرط: خمس صفحات كحد أقصى."
               }
             }
           }
@@ -2255,11 +2257,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Ausgaben für Bewirtung werden nicht erstattet. Der Abschlussbericht umfasst höchstens fünf Seiten.",
+        "audio_transcript": "Hinweis für alle: Berichtsabgabe ist für Freitag vorgesehen. Es gilt: höchstens fünf Seiten.",
         "audio_translations": {
-          "fr": "Les frais de réception ne sont pas remboursés. Le rapport final compte cinq pages au maximum.",
-          "en": "Hospitality costs are not reimbursed. The final report is at most five pages.",
-          "ar": "لا تعوض نفقات الضيافة. لا يتجاوز التقرير خمس صفحات."
+          "fr": "Avis : Remise du rapport est prévu pour vendredi. Condition : Cinq pages maximum.",
+          "en": "Notice: Report submission is scheduled for Friday. Condition: Five pages maximum.",
+          "ar": "تنبيه: تسليم التقرير في الجمعة. الشرط: خمس صفحات كحد أقصى."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2272,51 +2274,320 @@
         "questions": [
           {
             "id": "goethe-b2-m07-39",
-            "prompt": "Berichtslänge",
+            "prompt": "Als Termin war 16 Uhr vorgesehen.",
             "options": [
-              "Der Abschlussbericht umfasst höchstens fünf Seiten.",
-              "Ein Eigenanteil ist nicht vorgeschrieben.",
-              "Anträge müssen bis zum 15. Mai eingehen."
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Hinweis für alle: Verlängerungsantrag ist für 16 Uhr vorgesehen. Es gilt: vor Projektende.",
+            "evidence": "Hinweis für alle: Verlängerungsantrag ist für 16 Uhr vorgesehen. Es gilt: vor Projektende.",
+            "translations": {
+              "fr": {
+                "prompt": "Le créneau prévu est 16 h.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Avis : Demande de prolongation est prévu pour 16 h. Condition : Avant la fin du projet."
+              },
+              "en": {
+                "prompt": "The scheduled time is 4 pm.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Notice: Extension request is scheduled for 4 pm. Condition: Before project end."
+              },
+              "ar": {
+                "prompt": "الموعد المحدد هو الرابعة مساء.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "تنبيه: طلب التمديد في الرابعة مساء. الشرط: قبل نهاية المشروع."
+              }
+            }
+          },
+          {
+            "id": "goethe-b2-m07-40",
+            "prompt": "Welcher Termin gilt für Verlängerungsantrag?",
+            "options": [
+              "16 Uhr",
+              "17 Uhr",
+              "15. Mai"
             ],
             "answer": 0,
+            "why": "Hinweis für alle: Verlängerungsantrag ist für 16 Uhr vorgesehen. Es gilt: vor Projektende.",
+            "evidence": "Hinweis für alle: Verlängerungsantrag ist für 16 Uhr vorgesehen. Es gilt: vor Projektende.",
+            "translations": {
+              "fr": {
+                "prompt": "Quel créneau vaut pour Demande de prolongation ?",
+                "options": [
+                  "16 h",
+                  "17 h",
+                  "15 mai"
+                ],
+                "why": "Avis : Demande de prolongation est prévu pour 16 h. Condition : Avant la fin du projet."
+              },
+              "en": {
+                "prompt": "When is Extension request?",
+                "options": [
+                  "4 pm",
+                  "5 pm",
+                  "15 May"
+                ],
+                "why": "Notice: Extension request is scheduled for 4 pm. Condition: Before project end."
+              },
+              "ar": {
+                "prompt": "متى موعد طلب التمديد؟",
+                "options": [
+                  "الرابعة مساء",
+                  "الخامسة مساء",
+                  "15 مايو"
+                ],
+                "why": "تنبيه: طلب التمديد في الرابعة مساء. الشرط: قبل نهاية المشروع."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez et choisissez la réponse appropriée."
+          },
+          "en": {
+            "instruction": "Listen and choose the appropriate answer."
+          },
+          "ar": {
+            "instruction": "استمع واختر الإجابة المناسبة."
+          }
+        },
+        "audio_transcript": "Hinweis für alle: Verlängerungsantrag ist für 16 Uhr vorgesehen. Es gilt: vor Projektende.",
+        "audio_translations": {
+          "fr": "Avis : Demande de prolongation est prévu pour 16 h. Condition : Avant la fin du projet.",
+          "en": "Notice: Extension request is scheduled for 4 pm. Condition: Before project end.",
+          "ar": "تنبيه: طلب التمديد في الرابعة مساء. الشرط: قبل نهاية المشروع."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 15
+        }
+      },
+      {
+        "title": "Teil 2 · Text 6",
+        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
+        "questions": [
+          {
+            "id": "goethe-b2-m07-41",
+            "prompt": "Antragsfrist",
+            "options": [
+              "Anträge müssen bis zum 15. Mai eingehen.",
+              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
+              "Die Antragsfrist endet am 15. Juni."
+            ],
+            "answer": 0,
+            "why": "Anträge müssen bis zum 15. Mai eingehen.",
+            "evidence": "Anträge müssen bis zum 15. Mai eingehen.",
+            "translations": {
+              "fr": {
+                "prompt": "date limite",
+                "options": [
+                  "Les demandes arrivent au plus tard le 15 mai.",
+                  "Le jury siège à huis clos.",
+                  "La date limite est le 15 juin."
+                ],
+                "why": "Les demandes arrivent au plus tard le 15 mai."
+              },
+              "en": {
+                "prompt": "deadline",
+                "options": [
+                  "Applications must arrive by 15 May.",
+                  "The panel meets in private.",
+                  "Applications close on 15 June."
+                ],
+                "why": "Applications must arrive by 15 May."
+              },
+              "ar": {
+                "prompt": "مهلة",
+                "options": [
+                  "تصل الطلبات حتى 15 مايو.",
+                  "تجتمع اللجنة سرا.",
+                  "المهلة 15 يونيو."
+                ],
+                "why": "تصل الطلبات حتى 15 مايو."
+              }
+            }
+          },
+          {
+            "id": "goethe-b2-m07-42",
+            "prompt": "Eigenanteil",
+            "options": [
+              "Ein Eigenanteil ist zwingend vorgeschrieben.",
+              "Ausgaben für Bewirtung werden nicht erstattet.",
+              "Ein Eigenanteil ist nicht vorgeschrieben."
+            ],
+            "answer": 2,
+            "why": "Ein Eigenanteil ist nicht vorgeschrieben.",
+            "evidence": "Ein Eigenanteil ist nicht vorgeschrieben.",
+            "translations": {
+              "fr": {
+                "prompt": "apport personnel",
+                "options": [
+                  "Une contribution personnelle est obligatoire.",
+                  "Les frais de réception ne sont pas remboursés.",
+                  "Aucun apport personnel n’est obligatoire."
+                ],
+                "why": "Aucun apport personnel n’est obligatoire."
+              },
+              "en": {
+                "prompt": "own contribution",
+                "options": [
+                  "A contribution is mandatory.",
+                  "Hospitality costs are not reimbursed.",
+                  "A contribution of one’s own is not required."
+                ],
+                "why": "A contribution of one’s own is not required."
+              },
+              "ar": {
+                "prompt": "مساهمة ذاتية",
+                "options": [
+                  "المساهمة الذاتية إلزامية.",
+                  "لا تعوض نفقات الضيافة.",
+                  "لا تشترط مساهمة ذاتية."
+                ],
+                "why": "لا تشترط مساهمة ذاتية."
+              }
+            }
+          },
+          {
+            "id": "goethe-b2-m07-43",
+            "prompt": "Jurytagung",
+            "options": [
+              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
+              "Die Jury tagt öffentlich.",
+              "Der Abschlussbericht umfasst höchstens fünf Seiten."
+            ],
+            "answer": 0,
+            "why": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
+            "evidence": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
+            "translations": {
+              "fr": {
+                "prompt": "réunion jury",
+                "options": [
+                  "Le jury siège à huis clos.",
+                  "Le jury siège en public.",
+                  "Le rapport final compte cinq pages au maximum."
+                ],
+                "why": "Le jury siège à huis clos."
+              },
+              "en": {
+                "prompt": "panel meeting",
+                "options": [
+                  "The panel meets in private.",
+                  "The panel meets in public.",
+                  "The final report is at most five pages."
+                ],
+                "why": "The panel meets in private."
+              },
+              "ar": {
+                "prompt": "اجتماع اللجنة",
+                "options": [
+                  "تجتمع اللجنة سرا.",
+                  "تجتمع اللجنة علنا.",
+                  "لا يتجاوز التقرير خمس صفحات."
+                ],
+                "why": "تجتمع اللجنة سرا."
+              }
+            }
+          },
+          {
+            "id": "goethe-b2-m07-44",
+            "prompt": "Bewirtung",
+            "options": [
+              "Eine Verlängerung muss vor Projektende beantragt werden.",
+              "Ausgaben für Bewirtung werden nicht erstattet.",
+              "Bewirtungskosten werden erstattet."
+            ],
+            "answer": 1,
+            "why": "Ausgaben für Bewirtung werden nicht erstattet.",
+            "evidence": "Ausgaben für Bewirtung werden nicht erstattet.",
+            "translations": {
+              "fr": {
+                "prompt": "réception",
+                "options": [
+                  "Une prolongation se demande avant la fin du projet.",
+                  "Les frais de réception ne sont pas remboursés.",
+                  "Les frais d’accueil sont remboursés."
+                ],
+                "why": "Les frais de réception ne sont pas remboursés."
+              },
+              "en": {
+                "prompt": "hospitality",
+                "options": [
+                  "Extensions must be requested before project end.",
+                  "Hospitality costs are not reimbursed.",
+                  "Hospitality costs are reimbursed."
+                ],
+                "why": "Hospitality costs are not reimbursed."
+              },
+              "ar": {
+                "prompt": "ضيافة",
+                "options": [
+                  "يطلب التمديد قبل نهاية المشروع.",
+                  "لا تعوض نفقات الضيافة.",
+                  "تعوض تكاليف الضيافة."
+                ],
+                "why": "لا تعوض نفقات الضيافة."
+              }
+            }
+          },
+          {
+            "id": "goethe-b2-m07-45",
+            "prompt": "Berichtslänge",
+            "options": [
+              "Anträge müssen bis zum 15. Mai eingehen.",
+              "Der Abschlussbericht darf zehn Seiten umfassen.",
+              "Der Abschlussbericht umfasst höchstens fünf Seiten."
+            ],
+            "answer": 2,
             "why": "Der Abschlussbericht umfasst höchstens fünf Seiten.",
             "evidence": "Der Abschlussbericht umfasst höchstens fünf Seiten.",
             "translations": {
               "fr": {
                 "prompt": "longueur rapport",
                 "options": [
-                  "Le rapport final compte cinq pages au maximum.",
-                  "Aucun apport personnel n’est obligatoire.",
-                  "Les demandes arrivent au plus tard le 15 mai."
+                  "Les demandes arrivent au plus tard le 15 mai.",
+                  "Le rapport peut faire dix pages.",
+                  "Le rapport final compte cinq pages au maximum."
                 ],
                 "why": "Le rapport final compte cinq pages au maximum."
               },
               "en": {
                 "prompt": "report length",
                 "options": [
-                  "The final report is at most five pages.",
-                  "A contribution of one’s own is not required.",
-                  "Applications must arrive by 15 May."
+                  "Applications must arrive by 15 May.",
+                  "The final report may be ten pages.",
+                  "The final report is at most five pages."
                 ],
                 "why": "The final report is at most five pages."
               },
               "ar": {
                 "prompt": "طول التقرير",
                 "options": [
-                  "لا يتجاوز التقرير خمس صفحات.",
-                  "لا تشترط مساهمة ذاتية.",
-                  "تصل الطلبات حتى 15 مايو."
+                  "تصل الطلبات حتى 15 مايو.",
+                  "يمكن أن يبلغ التقرير عشر صفحات.",
+                  "لا يتجاوز التقرير خمس صفحات."
                 ],
                 "why": "لا يتجاوز التقرير خمس صفحات."
               }
             }
           },
           {
-            "id": "goethe-b2-m07-40",
+            "id": "goethe-b2-m07-46",
             "prompt": "Verlängerung",
             "options": [
-              "Anträge müssen bis zum 15. Mai eingehen.",
               "Ein Eigenanteil ist nicht vorgeschrieben.",
+              "Eine Verlängerung kann erst nach Projektende beantragt werden.",
               "Eine Verlängerung muss vor Projektende beantragt werden."
             ],
             "answer": 2,
@@ -2326,8 +2597,8 @@
               "fr": {
                 "prompt": "prolongation",
                 "options": [
-                  "Les demandes arrivent au plus tard le 15 mai.",
                   "Aucun apport personnel n’est obligatoire.",
+                  "La prolongation se demande après la fin.",
                   "Une prolongation se demande avant la fin du projet."
                 ],
                 "why": "Une prolongation se demande avant la fin du projet."
@@ -2335,8 +2606,8 @@
               "en": {
                 "prompt": "extension",
                 "options": [
-                  "Applications must arrive by 15 May.",
                   "A contribution of one’s own is not required.",
+                  "Extensions can be requested only after the project ends.",
                   "Extensions must be requested before project end."
                 ],
                 "why": "Extensions must be requested before project end."
@@ -2344,8 +2615,8 @@
               "ar": {
                 "prompt": "تمديد",
                 "options": [
-                  "تصل الطلبات حتى 15 مايو.",
                   "لا تشترط مساهمة ذاتية.",
+                  "يطلب التمديد بعد نهاية المشروع فقط.",
                   "يطلب التمديد قبل نهاية المشروع."
                 ],
                 "why": "يطلب التمديد قبل نهاية المشروع."
@@ -2364,284 +2635,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Der Abschlussbericht umfasst höchstens fünf Seiten. Eine Verlängerung muss vor Projektende beantragt werden.",
+        "audio_transcript": "A: Antragsfrist\nB: Anträge müssen bis zum 15. Mai eingehen.\nA: Eigenanteil\nB: Ein Eigenanteil ist nicht vorgeschrieben.\nA: Jurytagung\nB: Die Jury tagt unter Ausschluss der Öffentlichkeit.\nA: Bewirtung\nB: Ausgaben für Bewirtung werden nicht erstattet.\nA: Berichtslänge\nB: Der Abschlussbericht umfasst höchstens fünf Seiten.\nA: Verlängerung\nB: Eine Verlängerung muss vor Projektende beantragt werden.",
         "audio_translations": {
-          "fr": "Le rapport final compte cinq pages au maximum. Une prolongation se demande avant la fin du projet.",
-          "en": "The final report is at most five pages. Extensions must be requested before project end.",
-          "ar": "لا يتجاوز التقرير خمس صفحات. يطلب التمديد قبل نهاية المشروع."
-        },
-        "audio_exam": {
-          "listen_count": 1,
-          "preparation_seconds": 15
-        }
-      },
-      {
-        "title": "Teil 2 · Text 6",
-        "instruction": "Hören Sie und wählen Sie die passende Antwort.",
-        "questions": [
-          {
-            "id": "goethe-b2-m07-41",
-            "prompt": "Antragsfrist",
-            "options": [
-              "Der Abschlussbericht umfasst höchstens fünf Seiten.",
-              "Anträge müssen bis zum 15. Mai eingehen.",
-              "Die Jury tagt unter Ausschluss der Öffentlichkeit."
-            ],
-            "answer": 1,
-            "why": "Anträge müssen bis zum 15. Mai eingehen.",
-            "evidence": "Anträge müssen bis zum 15. Mai eingehen.",
-            "translations": {
-              "fr": {
-                "prompt": "date limite",
-                "options": [
-                  "Le rapport final compte cinq pages au maximum.",
-                  "Les demandes arrivent au plus tard le 15 mai.",
-                  "Le jury siège à huis clos."
-                ],
-                "why": "Les demandes arrivent au plus tard le 15 mai."
-              },
-              "en": {
-                "prompt": "deadline",
-                "options": [
-                  "The final report is at most five pages.",
-                  "Applications must arrive by 15 May.",
-                  "The panel meets in private."
-                ],
-                "why": "Applications must arrive by 15 May."
-              },
-              "ar": {
-                "prompt": "مهلة",
-                "options": [
-                  "لا يتجاوز التقرير خمس صفحات.",
-                  "تصل الطلبات حتى 15 مايو.",
-                  "تجتمع اللجنة سرا."
-                ],
-                "why": "تصل الطلبات حتى 15 مايو."
-              }
-            }
-          },
-          {
-            "id": "goethe-b2-m07-42",
-            "prompt": "Eigenanteil",
-            "options": [
-              "Eine Verlängerung muss vor Projektende beantragt werden.",
-              "Ein Eigenanteil ist nicht vorgeschrieben.",
-              "Ausgaben für Bewirtung werden nicht erstattet."
-            ],
-            "answer": 1,
-            "why": "Ein Eigenanteil ist nicht vorgeschrieben.",
-            "evidence": "Ein Eigenanteil ist nicht vorgeschrieben.",
-            "translations": {
-              "fr": {
-                "prompt": "apport personnel",
-                "options": [
-                  "Une prolongation se demande avant la fin du projet.",
-                  "Aucun apport personnel n’est obligatoire.",
-                  "Les frais de réception ne sont pas remboursés."
-                ],
-                "why": "Aucun apport personnel n’est obligatoire."
-              },
-              "en": {
-                "prompt": "own contribution",
-                "options": [
-                  "Extensions must be requested before project end.",
-                  "A contribution of one’s own is not required.",
-                  "Hospitality costs are not reimbursed."
-                ],
-                "why": "A contribution of one’s own is not required."
-              },
-              "ar": {
-                "prompt": "مساهمة ذاتية",
-                "options": [
-                  "يطلب التمديد قبل نهاية المشروع.",
-                  "لا تشترط مساهمة ذاتية.",
-                  "لا تعوض نفقات الضيافة."
-                ],
-                "why": "لا تشترط مساهمة ذاتية."
-              }
-            }
-          },
-          {
-            "id": "goethe-b2-m07-43",
-            "prompt": "Jurytagung",
-            "options": [
-              "Anträge müssen bis zum 15. Mai eingehen.",
-              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-              "Der Abschlussbericht umfasst höchstens fünf Seiten."
-            ],
-            "answer": 1,
-            "why": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-            "evidence": "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-            "translations": {
-              "fr": {
-                "prompt": "réunion jury",
-                "options": [
-                  "Les demandes arrivent au plus tard le 15 mai.",
-                  "Le jury siège à huis clos.",
-                  "Le rapport final compte cinq pages au maximum."
-                ],
-                "why": "Le jury siège à huis clos."
-              },
-              "en": {
-                "prompt": "panel meeting",
-                "options": [
-                  "Applications must arrive by 15 May.",
-                  "The panel meets in private.",
-                  "The final report is at most five pages."
-                ],
-                "why": "The panel meets in private."
-              },
-              "ar": {
-                "prompt": "اجتماع اللجنة",
-                "options": [
-                  "تصل الطلبات حتى 15 مايو.",
-                  "تجتمع اللجنة سرا.",
-                  "لا يتجاوز التقرير خمس صفحات."
-                ],
-                "why": "تجتمع اللجنة سرا."
-              }
-            }
-          },
-          {
-            "id": "goethe-b2-m07-44",
-            "prompt": "Bewirtung",
-            "options": [
-              "Eine Verlängerung muss vor Projektende beantragt werden.",
-              "Ein Eigenanteil ist nicht vorgeschrieben.",
-              "Ausgaben für Bewirtung werden nicht erstattet."
-            ],
-            "answer": 2,
-            "why": "Ausgaben für Bewirtung werden nicht erstattet.",
-            "evidence": "Ausgaben für Bewirtung werden nicht erstattet.",
-            "translations": {
-              "fr": {
-                "prompt": "réception",
-                "options": [
-                  "Une prolongation se demande avant la fin du projet.",
-                  "Aucun apport personnel n’est obligatoire.",
-                  "Les frais de réception ne sont pas remboursés."
-                ],
-                "why": "Les frais de réception ne sont pas remboursés."
-              },
-              "en": {
-                "prompt": "hospitality",
-                "options": [
-                  "Extensions must be requested before project end.",
-                  "A contribution of one’s own is not required.",
-                  "Hospitality costs are not reimbursed."
-                ],
-                "why": "Hospitality costs are not reimbursed."
-              },
-              "ar": {
-                "prompt": "ضيافة",
-                "options": [
-                  "يطلب التمديد قبل نهاية المشروع.",
-                  "لا تشترط مساهمة ذاتية.",
-                  "لا تعوض نفقات الضيافة."
-                ],
-                "why": "لا تعوض نفقات الضيافة."
-              }
-            }
-          },
-          {
-            "id": "goethe-b2-m07-45",
-            "prompt": "Berichtslänge",
-            "options": [
-              "Die Jury tagt unter Ausschluss der Öffentlichkeit.",
-              "Anträge müssen bis zum 15. Mai eingehen.",
-              "Der Abschlussbericht umfasst höchstens fünf Seiten."
-            ],
-            "answer": 2,
-            "why": "Der Abschlussbericht umfasst höchstens fünf Seiten.",
-            "evidence": "Der Abschlussbericht umfasst höchstens fünf Seiten.",
-            "translations": {
-              "fr": {
-                "prompt": "longueur rapport",
-                "options": [
-                  "Le jury siège à huis clos.",
-                  "Les demandes arrivent au plus tard le 15 mai.",
-                  "Le rapport final compte cinq pages au maximum."
-                ],
-                "why": "Le rapport final compte cinq pages au maximum."
-              },
-              "en": {
-                "prompt": "report length",
-                "options": [
-                  "The panel meets in private.",
-                  "Applications must arrive by 15 May.",
-                  "The final report is at most five pages."
-                ],
-                "why": "The final report is at most five pages."
-              },
-              "ar": {
-                "prompt": "طول التقرير",
-                "options": [
-                  "تجتمع اللجنة سرا.",
-                  "تصل الطلبات حتى 15 مايو.",
-                  "لا يتجاوز التقرير خمس صفحات."
-                ],
-                "why": "لا يتجاوز التقرير خمس صفحات."
-              }
-            }
-          },
-          {
-            "id": "goethe-b2-m07-46",
-            "prompt": "Verlängerung",
-            "options": [
-              "Eine Verlängerung muss vor Projektende beantragt werden.",
-              "Ein Eigenanteil ist nicht vorgeschrieben.",
-              "Ausgaben für Bewirtung werden nicht erstattet."
-            ],
-            "answer": 0,
-            "why": "Eine Verlängerung muss vor Projektende beantragt werden.",
-            "evidence": "Eine Verlängerung muss vor Projektende beantragt werden.",
-            "translations": {
-              "fr": {
-                "prompt": "prolongation",
-                "options": [
-                  "Une prolongation se demande avant la fin du projet.",
-                  "Aucun apport personnel n’est obligatoire.",
-                  "Les frais de réception ne sont pas remboursés."
-                ],
-                "why": "Une prolongation se demande avant la fin du projet."
-              },
-              "en": {
-                "prompt": "extension",
-                "options": [
-                  "Extensions must be requested before project end.",
-                  "A contribution of one’s own is not required.",
-                  "Hospitality costs are not reimbursed."
-                ],
-                "why": "Extensions must be requested before project end."
-              },
-              "ar": {
-                "prompt": "تمديد",
-                "options": [
-                  "يطلب التمديد قبل نهاية المشروع.",
-                  "لا تشترط مساهمة ذاتية.",
-                  "لا تعوض نفقات الضيافة."
-                ],
-                "why": "يطلب التمديد قبل نهاية المشروع."
-              }
-            }
-          }
-        ],
-        "translations": {
-          "fr": {
-            "instruction": "Écoutez et choisissez la réponse appropriée."
-          },
-          "en": {
-            "instruction": "Listen and choose the appropriate answer."
-          },
-          "ar": {
-            "instruction": "استمع واختر الإجابة المناسبة."
-          }
-        },
-        "audio_transcript": "Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus.\nDie Zahl der Anträge überstieg das verfügbare Budget.\nEine Jury legte deshalb veröffentlichte Auswahlkriterien fest.\nBesonders berücksichtigt wurden frei zugängliche Veranstaltungen.\nReine Vereinsfeiern erhielten keine Förderung.\nDie bewilligten Projekte erhalten zunächst die Hälfte der Summe.\nDer Rest wird nach Vorlage der Belege ausgezahlt.\nIm Dezember bewertet der Bezirk die erste Runde.\nAnträge müssen bis zum 15. Mai eingehen.\nEin Eigenanteil ist nicht vorgeschrieben.\nDie Jury tagt unter Ausschluss der Öffentlichkeit.\nAusgaben für Bewirtung werden nicht erstattet.\nDer Abschlussbericht umfasst höchstens fünf Seiten.\nEine Verlängerung muss vor Projektende beantragt werden.",
-        "audio_translations": {
-          "fr": "Le district a d’abord lancé un petit fonds culturel.\nLes demandes ont dépassé le budget disponible.\nUn jury a donc fixé des critères publics.\nLes événements accessibles à tous ont été privilégiés.\nLes fêtes réservées aux clubs n’ont pas été aidées.\nLes projets approuvés reçoivent d’abord la moitié.\nLe reste est versé après présentation des justificatifs.\nLe district évaluera la première session en décembre.\nLes demandes arrivent au plus tard le 15 mai.\nAucun apport personnel n’est obligatoire.\nLe jury siège à huis clos.\nLes frais de réception ne sont pas remboursés.\nLe rapport final compte cinq pages au maximum.\nUne prolongation se demande avant la fin du projet.",
-          "en": "The district first announced a small arts fund.\nApplications exceeded the available budget.\nA panel therefore set published selection criteria.\nOpen-access events received particular consideration.\nPrivate club celebrations received no funding.\nApproved projects receive half the sum initially.\nThe rest is paid after receipts are submitted.\nThe district will review the first round in December.\nApplications must arrive by 15 May.\nA contribution of one’s own is not required.\nThe panel meets in private.\nHospitality costs are not reimbursed.\nThe final report is at most five pages.\nExtensions must be requested before project end.",
-          "ar": "أعلن الحي أولا صندوقا ثقافيا صغيرا.\nتجاوزت الطلبات الميزانية المتاحة.\nلذلك وضعت لجنة معايير منشورة للاختيار.\nأعطيت أولوية للفعاليات المفتوحة.\nلم تدعم احتفالات الأندية الخاصة.\nتتلقى المشاريع المقبولة نصف المبلغ أولا.\nيدفع الباقي بعد تقديم الإيصالات.\nيقيّم الحي الجولة الأولى في ديسمبر.\nتصل الطلبات حتى 15 مايو.\nلا تشترط مساهمة ذاتية.\nتجتمع اللجنة سرا.\nلا تعوض نفقات الضيافة.\nلا يتجاوز التقرير خمس صفحات.\nيطلب التمديد قبل نهاية المشروع."
+          "fr": "A: date limite\nB: Les demandes arrivent au plus tard le 15 mai.\nA: apport personnel\nB: Aucun apport personnel n’est obligatoire.\nA: réunion jury\nB: Le jury siège à huis clos.\nA: réception\nB: Les frais de réception ne sont pas remboursés.\nA: longueur rapport\nB: Le rapport final compte cinq pages au maximum.\nA: prolongation\nB: Une prolongation se demande avant la fin du projet.",
+          "en": "A: deadline\nB: Applications must arrive by 15 May.\nA: own contribution\nB: A contribution of one’s own is not required.\nA: panel meeting\nB: The panel meets in private.\nA: hospitality\nB: Hospitality costs are not reimbursed.\nA: report length\nB: The final report is at most five pages.\nA: extension\nB: Extensions must be requested before project end.",
+          "ar": "A: مهلة\nB: تصل الطلبات حتى 15 مايو.\nA: مساهمة ذاتية\nB: لا تشترط مساهمة ذاتية.\nA: اجتماع اللجنة\nB: تجتمع اللجنة سرا.\nA: ضيافة\nB: لا تعوض نفقات الضيافة.\nA: طول التقرير\nB: لا يتجاوز التقرير خمس صفحات.\nA: تمديد\nB: يطلب التمديد قبل نهاية المشروع."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -2657,10 +2655,10 @@
             "prompt": "kleine Initiativen",
             "options": [
               "Person B",
-              "Person C",
-              "Person A"
+              "Person A",
+              "Person C"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Kulturförderung sollte auch kleine Initiativen erreichen.",
             "evidence": "Kulturförderung sollte auch kleine Initiativen erreichen.",
             "translations": {
@@ -2668,8 +2666,8 @@
                 "prompt": "petites initiatives",
                 "options": [
                   "Personne B",
-                  "Personne C",
-                  "Personne A"
+                  "Personne A",
+                  "Personne C"
                 ],
                 "why": "Le soutien culturel devrait toucher les petites initiatives."
               },
@@ -2677,8 +2675,8 @@
                 "prompt": "small initiatives",
                 "options": [
                   "Person B",
-                  "Person C",
-                  "Person A"
+                  "Person A",
+                  "Person C"
                 ],
                 "why": "Arts funding should reach small initiatives too."
               },
@@ -2686,8 +2684,8 @@
                 "prompt": "مبادرات صغيرة",
                 "options": [
                   "الشخص B",
-                  "الشخص C",
-                  "الشخص A"
+                  "الشخص A",
+                  "الشخص C"
                 ],
                 "why": "ينبغي دعم المبادرات الصغيرة أيضا."
               }
@@ -2698,10 +2696,10 @@
             "prompt": "Interessenkonflikte",
             "options": [
               "Person C",
-              "Person A",
-              "Person B"
+              "Person B",
+              "Person A"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Eine Jury braucht Regeln gegen Interessenkonflikte.",
             "evidence": "Eine Jury braucht Regeln gegen Interessenkonflikte.",
             "translations": {
@@ -2709,8 +2707,8 @@
                 "prompt": "conflits intérêts",
                 "options": [
                   "Personne C",
-                  "Personne A",
-                  "Personne B"
+                  "Personne B",
+                  "Personne A"
                 ],
                 "why": "Le jury doit éviter les conflits d’intérêts."
               },
@@ -2718,8 +2716,8 @@
                 "prompt": "conflicts of interest",
                 "options": [
                   "Person C",
-                  "Person A",
-                  "Person B"
+                  "Person B",
+                  "Person A"
                 ],
                 "why": "Panels need rules against conflicts of interest."
               },
@@ -2727,8 +2725,8 @@
                 "prompt": "تضارب المصالح",
                 "options": [
                   "الشخص C",
-                  "الشخص A",
-                  "الشخص B"
+                  "الشخص B",
+                  "الشخص A"
                 ],
                 "why": "تحتاج اللجنة قواعد لتجنب تضارب المصالح."
               }
@@ -2820,8 +2818,8 @@
             "id": "goethe-b2-m07-51",
             "prompt": "Zugänglichkeit",
             "options": [
-              "Person A",
               "Person C",
+              "Person A",
               "Person B"
             ],
             "answer": 2,
@@ -2831,8 +2829,8 @@
               "fr": {
                 "prompt": "accessibilité",
                 "options": [
-                  "Personne A",
                   "Personne C",
+                  "Personne A",
                   "Personne B"
                 ],
                 "why": "Je vérifierais d’abord l’accessibilité des salles."
@@ -2840,8 +2838,8 @@
               "en": {
                 "prompt": "accessibility",
                 "options": [
-                  "Person A",
                   "Person C",
+                  "Person A",
                   "Person B"
                 ],
                 "why": "I would check venue accessibility first."
@@ -2849,8 +2847,8 @@
               "ar": {
                 "prompt": "سهولة الوصول",
                 "options": [
-                  "الشخص A",
                   "الشخص C",
+                  "الشخص A",
                   "الشخص B"
                 ],
                 "why": "سأفحص أولا سهولة الوصول للغرف."
@@ -2861,38 +2859,38 @@
             "id": "goethe-b2-m07-52",
             "prompt": "kurze Berichte",
             "options": [
-              "Person B",
               "Person C",
-              "Person A"
+              "Person A",
+              "Person B"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Ein kurzer Bericht genügt bei kleinen Beträgen.",
             "evidence": "Ein kurzer Bericht genügt bei kleinen Beträgen.",
             "translations": {
               "fr": {
                 "prompt": "rapports courts",
                 "options": [
-                  "Personne B",
                   "Personne C",
-                  "Personne A"
+                  "Personne A",
+                  "Personne B"
                 ],
                 "why": "Un bref rapport suffit pour de petits montants."
               },
               "en": {
                 "prompt": "short reports",
                 "options": [
-                  "Person B",
                   "Person C",
-                  "Person A"
+                  "Person A",
+                  "Person B"
                 ],
                 "why": "A short report suffices for small grants."
               },
               "ar": {
                 "prompt": "تقارير قصيرة",
                 "options": [
-                  "الشخص B",
                   "الشخص C",
-                  "الشخص A"
+                  "الشخص A",
+                  "الشخص B"
                 ],
                 "why": "يكفي تقرير قصير للمبالغ الصغيرة."
               }
@@ -2927,40 +2925,40 @@
         "questions": [
           {
             "id": "goethe-b2-m07-53",
-            "prompt": "Was wird in Abschnitt 1 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 1 im Mittelpunkt?",
             "options": [
-              "Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus.",
-              "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
-              "Reine Vereinsfeiern erhielten keine Förderung."
+              "kleiner Kulturfonds",
+              "Ausschluss privater Feiern",
+              "veröffentlichte Kriterien"
             ],
             "answer": 0,
             "why": "Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus.",
             "evidence": "Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 1 ?",
+                "prompt": "Quel aspect est central dans la section 1 ?",
                 "options": [
-                  "Le district a d’abord lancé un petit fonds culturel.",
-                  "Un jury a donc fixé des critères publics.",
-                  "Les fêtes réservées aux clubs n’ont pas été aidées."
+                  "petit fonds culturel",
+                  "exclusion des fêtes privées",
+                  "critères publiés"
                 ],
                 "why": "Le district a d’abord lancé un petit fonds culturel."
               },
               "en": {
-                "prompt": "What does section 1 explain?",
+                "prompt": "Which aspect is central in section 1?",
                 "options": [
-                  "The district first announced a small arts fund.",
-                  "A panel therefore set published selection criteria.",
-                  "Private club celebrations received no funding."
+                  "small arts fund",
+                  "excluding private parties",
+                  "published criteria"
                 ],
                 "why": "The district first announced a small arts fund."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 1؟",
+                "prompt": "ما الجانب الأساسي في القسم 1؟",
                 "options": [
-                  "أعلن الحي أولا صندوقا ثقافيا صغيرا.",
-                  "لذلك وضعت لجنة معايير منشورة للاختيار.",
-                  "لم تدعم احتفالات الأندية الخاصة."
+                  "صندوق ثقافي صغير",
+                  "استبعاد الحفلات الخاصة",
+                  "معايير منشورة"
                 ],
                 "why": "أعلن الحي أولا صندوقا ثقافيا صغيرا."
               }
@@ -2968,40 +2966,40 @@
           },
           {
             "id": "goethe-b2-m07-54",
-            "prompt": "Was wird in Abschnitt 2 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 2 im Mittelpunkt?",
             "options": [
-              "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
-              "Die Zahl der Anträge überstieg das verfügbare Budget.",
-              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen."
+              "öffentlicher Zugang",
+              "erste Teilzahlung",
+              "knappes Budget"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Die Zahl der Anträge überstieg das verfügbare Budget.",
             "evidence": "Die Zahl der Anträge überstieg das verfügbare Budget.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 2 ?",
+                "prompt": "Quel aspect est central dans la section 2 ?",
                 "options": [
-                  "Les projets approuvés reçoivent d’abord la moitié.",
-                  "Les demandes ont dépassé le budget disponible.",
-                  "Les événements accessibles à tous ont été privilégiés."
+                  "accès public",
+                  "premier versement",
+                  "budget limité"
                 ],
                 "why": "Les demandes ont dépassé le budget disponible."
               },
               "en": {
-                "prompt": "What does section 2 explain?",
+                "prompt": "Which aspect is central in section 2?",
                 "options": [
-                  "Approved projects receive half the sum initially.",
-                  "Applications exceeded the available budget.",
-                  "Open-access events received particular consideration."
+                  "public access",
+                  "first instalment",
+                  "limited budget"
                 ],
                 "why": "Applications exceeded the available budget."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 2؟",
+                "prompt": "ما الجانب الأساسي في القسم 2؟",
                 "options": [
-                  "تتلقى المشاريع المقبولة نصف المبلغ أولا.",
-                  "تجاوزت الطلبات الميزانية المتاحة.",
-                  "أعطيت أولوية للفعاليات المفتوحة."
+                  "وصول عام",
+                  "دفعة أولى",
+                  "ميزانية محدودة"
                 ],
                 "why": "تجاوزت الطلبات الميزانية المتاحة."
               }
@@ -3009,40 +3007,40 @@
           },
           {
             "id": "goethe-b2-m07-55",
-            "prompt": "Was wird in Abschnitt 3 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 3 im Mittelpunkt?",
             "options": [
-              "Der Rest wird nach Vorlage der Belege ausgezahlt.",
-              "Reine Vereinsfeiern erhielten keine Förderung.",
-              "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest."
+              "Belege für den Rest",
+              "veröffentlichte Kriterien",
+              "Ausschluss privater Feiern"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
             "evidence": "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 3 ?",
+                "prompt": "Quel aspect est central dans la section 3 ?",
                 "options": [
-                  "Le reste est versé après présentation des justificatifs.",
-                  "Les fêtes réservées aux clubs n’ont pas été aidées.",
-                  "Un jury a donc fixé des critères publics."
+                  "justificatifs du solde",
+                  "critères publiés",
+                  "exclusion des fêtes privées"
                 ],
                 "why": "Un jury a donc fixé des critères publics."
               },
               "en": {
-                "prompt": "What does section 3 explain?",
+                "prompt": "Which aspect is central in section 3?",
                 "options": [
-                  "The rest is paid after receipts are submitted.",
-                  "Private club celebrations received no funding.",
-                  "A panel therefore set published selection criteria."
+                  "receipts for balance",
+                  "published criteria",
+                  "excluding private parties"
                 ],
                 "why": "A panel therefore set published selection criteria."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 3؟",
+                "prompt": "ما الجانب الأساسي في القسم 3؟",
                 "options": [
-                  "يدفع الباقي بعد تقديم الإيصالات.",
-                  "لم تدعم احتفالات الأندية الخاصة.",
-                  "لذلك وضعت لجنة معايير منشورة للاختيار."
+                  "إيصالات الباقي",
+                  "معايير منشورة",
+                  "استبعاد الحفلات الخاصة"
                 ],
                 "why": "لذلك وضعت لجنة معايير منشورة للاختيار."
               }
@@ -3050,40 +3048,40 @@
           },
           {
             "id": "goethe-b2-m07-56",
-            "prompt": "Was wird in Abschnitt 4 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 4 im Mittelpunkt?",
             "options": [
-              "Im Dezember bewertet der Bezirk die erste Runde.",
-              "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
-              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen."
+              "Bewertung im Dezember",
+              "öffentlicher Zugang",
+              "erste Teilzahlung"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
             "evidence": "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 4 ?",
+                "prompt": "Quel aspect est central dans la section 4 ?",
                 "options": [
-                  "Le district évaluera la première session en décembre.",
-                  "Les projets approuvés reçoivent d’abord la moitié.",
-                  "Les événements accessibles à tous ont été privilégiés."
+                  "bilan en décembre",
+                  "accès public",
+                  "premier versement"
                 ],
                 "why": "Les événements accessibles à tous ont été privilégiés."
               },
               "en": {
-                "prompt": "What does section 4 explain?",
+                "prompt": "Which aspect is central in section 4?",
                 "options": [
-                  "The district will review the first round in December.",
-                  "Approved projects receive half the sum initially.",
-                  "Open-access events received particular consideration."
+                  "December review",
+                  "public access",
+                  "first instalment"
                 ],
                 "why": "Open-access events received particular consideration."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 4؟",
+                "prompt": "ما الجانب الأساسي في القسم 4؟",
                 "options": [
-                  "يقيّم الحي الجولة الأولى في ديسمبر.",
-                  "تتلقى المشاريع المقبولة نصف المبلغ أولا.",
-                  "أعطيت أولوية للفعاليات المفتوحة."
+                  "تقييم ديسمبر",
+                  "وصول عام",
+                  "دفعة أولى"
                 ],
                 "why": "أعطيت أولوية للفعاليات المفتوحة."
               }
@@ -3091,40 +3089,40 @@
           },
           {
             "id": "goethe-b2-m07-57",
-            "prompt": "Was wird in Abschnitt 5 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 5 im Mittelpunkt?",
             "options": [
-              "Der Rest wird nach Vorlage der Belege ausgezahlt.",
-              "Reine Vereinsfeiern erhielten keine Förderung.",
-              "Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus."
+              "Ausschluss privater Feiern",
+              "Belege für den Rest",
+              "kleiner Kulturfonds"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Reine Vereinsfeiern erhielten keine Förderung.",
             "evidence": "Reine Vereinsfeiern erhielten keine Förderung.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 5 ?",
+                "prompt": "Quel aspect est central dans la section 5 ?",
                 "options": [
-                  "Le reste est versé après présentation des justificatifs.",
-                  "Les fêtes réservées aux clubs n’ont pas été aidées.",
-                  "Le district a d’abord lancé un petit fonds culturel."
+                  "exclusion des fêtes privées",
+                  "justificatifs du solde",
+                  "petit fonds culturel"
                 ],
                 "why": "Les fêtes réservées aux clubs n’ont pas été aidées."
               },
               "en": {
-                "prompt": "What does section 5 explain?",
+                "prompt": "Which aspect is central in section 5?",
                 "options": [
-                  "The rest is paid after receipts are submitted.",
-                  "Private club celebrations received no funding.",
-                  "The district first announced a small arts fund."
+                  "excluding private parties",
+                  "receipts for balance",
+                  "small arts fund"
                 ],
                 "why": "Private club celebrations received no funding."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 5؟",
+                "prompt": "ما الجانب الأساسي في القسم 5؟",
                 "options": [
-                  "يدفع الباقي بعد تقديم الإيصالات.",
-                  "لم تدعم احتفالات الأندية الخاصة.",
-                  "أعلن الحي أولا صندوقا ثقافيا صغيرا."
+                  "استبعاد الحفلات الخاصة",
+                  "إيصالات الباقي",
+                  "صندوق ثقافي صغير"
                 ],
                 "why": "لم تدعم احتفالات الأندية الخاصة."
               }
@@ -3132,40 +3130,40 @@
           },
           {
             "id": "goethe-b2-m07-58",
-            "prompt": "Was wird in Abschnitt 6 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 6 im Mittelpunkt?",
             "options": [
-              "Die Zahl der Anträge überstieg das verfügbare Budget.",
-              "Im Dezember bewertet der Bezirk die erste Runde.",
-              "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe."
+              "knappes Budget",
+              "Bewertung im Dezember",
+              "erste Teilzahlung"
             ],
             "answer": 2,
             "why": "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
             "evidence": "Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 6 ?",
+                "prompt": "Quel aspect est central dans la section 6 ?",
                 "options": [
-                  "Les demandes ont dépassé le budget disponible.",
-                  "Le district évaluera la première session en décembre.",
-                  "Les projets approuvés reçoivent d’abord la moitié."
+                  "budget limité",
+                  "bilan en décembre",
+                  "premier versement"
                 ],
                 "why": "Les projets approuvés reçoivent d’abord la moitié."
               },
               "en": {
-                "prompt": "What does section 6 explain?",
+                "prompt": "Which aspect is central in section 6?",
                 "options": [
-                  "Applications exceeded the available budget.",
-                  "The district will review the first round in December.",
-                  "Approved projects receive half the sum initially."
+                  "limited budget",
+                  "December review",
+                  "first instalment"
                 ],
                 "why": "Approved projects receive half the sum initially."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 6؟",
+                "prompt": "ما الجانب الأساسي في القسم 6؟",
                 "options": [
-                  "تجاوزت الطلبات الميزانية المتاحة.",
-                  "يقيّم الحي الجولة الأولى في ديسمبر.",
-                  "تتلقى المشاريع المقبولة نصف المبلغ أولا."
+                  "ميزانية محدودة",
+                  "تقييم ديسمبر",
+                  "دفعة أولى"
                 ],
                 "why": "تتلقى المشاريع المقبولة نصف المبلغ أولا."
               }
@@ -3173,40 +3171,40 @@
           },
           {
             "id": "goethe-b2-m07-59",
-            "prompt": "Was wird in Abschnitt 7 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 7 im Mittelpunkt?",
             "options": [
-              "Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus.",
-              "Der Rest wird nach Vorlage der Belege ausgezahlt.",
-              "Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest."
+              "kleiner Kulturfonds",
+              "Belege für den Rest",
+              "veröffentlichte Kriterien"
             ],
             "answer": 1,
             "why": "Der Rest wird nach Vorlage der Belege ausgezahlt.",
             "evidence": "Der Rest wird nach Vorlage der Belege ausgezahlt.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 7 ?",
+                "prompt": "Quel aspect est central dans la section 7 ?",
                 "options": [
-                  "Le district a d’abord lancé un petit fonds culturel.",
-                  "Le reste est versé après présentation des justificatifs.",
-                  "Un jury a donc fixé des critères publics."
+                  "petit fonds culturel",
+                  "justificatifs du solde",
+                  "critères publiés"
                 ],
                 "why": "Le reste est versé après présentation des justificatifs."
               },
               "en": {
-                "prompt": "What does section 7 explain?",
+                "prompt": "Which aspect is central in section 7?",
                 "options": [
-                  "The district first announced a small arts fund.",
-                  "The rest is paid after receipts are submitted.",
-                  "A panel therefore set published selection criteria."
+                  "small arts fund",
+                  "receipts for balance",
+                  "published criteria"
                 ],
                 "why": "The rest is paid after receipts are submitted."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 7؟",
+                "prompt": "ما الجانب الأساسي في القسم 7؟",
                 "options": [
-                  "أعلن الحي أولا صندوقا ثقافيا صغيرا.",
-                  "يدفع الباقي بعد تقديم الإيصالات.",
-                  "لذلك وضعت لجنة معايير منشورة للاختيار."
+                  "صندوق ثقافي صغير",
+                  "إيصالات الباقي",
+                  "معايير منشورة"
                 ],
                 "why": "يدفع الباقي بعد تقديم الإيصالات."
               }
@@ -3214,40 +3212,40 @@
           },
           {
             "id": "goethe-b2-m07-60",
-            "prompt": "Was wird in Abschnitt 8 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 8 im Mittelpunkt?",
             "options": [
-              "Im Dezember bewertet der Bezirk die erste Runde.",
-              "Die Zahl der Anträge überstieg das verfügbare Budget.",
-              "Besonders berücksichtigt wurden frei zugängliche Veranstaltungen."
+              "knappes Budget",
+              "Bewertung im Dezember",
+              "öffentlicher Zugang"
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Im Dezember bewertet der Bezirk die erste Runde.",
             "evidence": "Im Dezember bewertet der Bezirk die erste Runde.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 8 ?",
+                "prompt": "Quel aspect est central dans la section 8 ?",
                 "options": [
-                  "Le district évaluera la première session en décembre.",
-                  "Les demandes ont dépassé le budget disponible.",
-                  "Les événements accessibles à tous ont été privilégiés."
+                  "budget limité",
+                  "bilan en décembre",
+                  "accès public"
                 ],
                 "why": "Le district évaluera la première session en décembre."
               },
               "en": {
-                "prompt": "What does section 8 explain?",
+                "prompt": "Which aspect is central in section 8?",
                 "options": [
-                  "The district will review the first round in December.",
-                  "Applications exceeded the available budget.",
-                  "Open-access events received particular consideration."
+                  "limited budget",
+                  "December review",
+                  "public access"
                 ],
                 "why": "The district will review the first round in December."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 8؟",
+                "prompt": "ما الجانب الأساسي في القسم 8؟",
                 "options": [
-                  "يقيّم الحي الجولة الأولى في ديسمبر.",
-                  "تجاوزت الطلبات الميزانية المتاحة.",
-                  "أعطيت أولوية للفعاليات المفتوحة."
+                  "ميزانية محدودة",
+                  "تقييم ديسمبر",
+                  "وصول عام"
                 ],
                 "why": "يقيّم الحي الجولة الأولى في ديسمبر."
               }
@@ -3265,11 +3263,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Abschnitt 1: Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus.\nAbschnitt 2: Die Zahl der Anträge überstieg das verfügbare Budget.\nAbschnitt 3: Eine Jury legte deshalb veröffentlichte Auswahlkriterien fest.\nAbschnitt 4: Besonders berücksichtigt wurden frei zugängliche Veranstaltungen.\nAbschnitt 5: Reine Vereinsfeiern erhielten keine Förderung.\nAbschnitt 6: Die bewilligten Projekte erhalten zunächst die Hälfte der Summe.\nAbschnitt 7: Der Rest wird nach Vorlage der Belege ausgezahlt.\nAbschnitt 8: Im Dezember bewertet der Bezirk die erste Runde.",
+        "audio_transcript": "Der Bezirk schrieb zunächst einen kleinen Kulturfonds aus.\nDie Zahl der Anträge überstieg das verfügbare Budget.\nEine Jury legte deshalb veröffentlichte Auswahlkriterien fest.\nBesonders berücksichtigt wurden frei zugängliche Veranstaltungen.\nReine Vereinsfeiern erhielten keine Förderung.\nDie bewilligten Projekte erhalten zunächst die Hälfte der Summe.\nDer Rest wird nach Vorlage der Belege ausgezahlt.\nIm Dezember bewertet der Bezirk die erste Runde.",
         "audio_translations": {
-          "fr": "Section 1: Le district a d’abord lancé un petit fonds culturel.\nSection 2: Les demandes ont dépassé le budget disponible.\nSection 3: Un jury a donc fixé des critères publics.\nSection 4: Les événements accessibles à tous ont été privilégiés.\nSection 5: Les fêtes réservées aux clubs n’ont pas été aidées.\nSection 6: Les projets approuvés reçoivent d’abord la moitié.\nSection 7: Le reste est versé après présentation des justificatifs.\nSection 8: Le district évaluera la première session en décembre.",
-          "en": "Section 1: The district first announced a small arts fund.\nSection 2: Applications exceeded the available budget.\nSection 3: A panel therefore set published selection criteria.\nSection 4: Open-access events received particular consideration.\nSection 5: Private club celebrations received no funding.\nSection 6: Approved projects receive half the sum initially.\nSection 7: The rest is paid after receipts are submitted.\nSection 8: The district will review the first round in December.",
-          "ar": "القسم 1: أعلن الحي أولا صندوقا ثقافيا صغيرا.\nالقسم 2: تجاوزت الطلبات الميزانية المتاحة.\nالقسم 3: لذلك وضعت لجنة معايير منشورة للاختيار.\nالقسم 4: أعطيت أولوية للفعاليات المفتوحة.\nالقسم 5: لم تدعم احتفالات الأندية الخاصة.\nالقسم 6: تتلقى المشاريع المقبولة نصف المبلغ أولا.\nالقسم 7: يدفع الباقي بعد تقديم الإيصالات.\nالقسم 8: يقيّم الحي الجولة الأولى في ديسمبر."
+          "fr": "Le district a d’abord lancé un petit fonds culturel.\nLes demandes ont dépassé le budget disponible.\nUn jury a donc fixé des critères publics.\nLes événements accessibles à tous ont été privilégiés.\nLes fêtes réservées aux clubs n’ont pas été aidées.\nLes projets approuvés reçoivent d’abord la moitié.\nLe reste est versé après présentation des justificatifs.\nLe district évaluera la première session en décembre.",
+          "en": "The district first announced a small arts fund.\nApplications exceeded the available budget.\nA panel therefore set published selection criteria.\nOpen-access events received particular consideration.\nPrivate club celebrations received no funding.\nApproved projects receive half the sum initially.\nThe rest is paid after receipts are submitted.\nThe district will review the first round in December.",
+          "ar": "أعلن الحي أولا صندوقا ثقافيا صغيرا.\nتجاوزت الطلبات الميزانية المتاحة.\nلذلك وضعت لجنة معايير منشورة للاختيار.\nأعطيت أولوية للفعاليات المفتوحة.\nلم تدعم احتفالات الأندية الخاصة.\nتتلقى المشاريع المقبولة نصف المبلغ أولا.\nيدفع الباقي بعد تقديم الإيصالات.\nيقيّم الحي الجولة الأولى في ديسمبر."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -3279,8 +3277,8 @@
     ]
   },
   "schreiben": {
-    "title": "Schreiben",
-    "skill": "Schreiben",
+    "title": "schreiben",
+    "skill": "schreiben",
     "minutes": 75,
     "parts": [
       {
@@ -3372,8 +3370,8 @@
     ]
   },
   "sprechen": {
-    "title": "Sprechen",
-    "skill": "Sprechen",
+    "title": "sprechen",
+    "skill": "sprechen",
     "minutes": 15,
     "parts": [
       {
@@ -3382,7 +3380,7 @@
         "questions": [
           {
             "id": "goethe-b2-m07-speak-0",
-            "prompt": "Wie erreicht Kultur Menschen außerhalb großer Städte?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.",
+            "prompt": "Wie erreicht Kultur Menschen außerhalb großer Städte?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.\n\nOder Thema B\nWählen Sie eines der beiden Themen für Ihre Präsentation.\nSoll öffentliche Kulturförderung an Besucherzahlen gebunden sein?\n• Begründen Sie Ihre Meinung.\n• Beschreiben Sie ein Kriterium.\n• Nennen Sie eine Alternative.\n• Bewerten Sie deren Fairness.",
             "options": [],
             "response_type": "audio",
             "rubric": [
@@ -3393,15 +3391,15 @@
             ],
             "translations": {
               "fr": {
-                "prompt": "Comment diffuser la culture hors des grandes villes ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.",
+                "prompt": "Comment diffuser la culture hors des grandes villes ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.\n\nOu sujet B\nChoisissez un des deux sujets.\nFaut-il lier les aides culturelles aux entrées ?\n• Justifiez votre avis.\n• Décrivez un critère.\n• Donnez une alternative.\n• Évaluez son équité.",
                 "options": []
               },
               "en": {
-                "prompt": "How can arts reach people outside cities?\nDescribe several options, explain advantages and disadvantages and evaluate them.",
+                "prompt": "How can arts reach people outside cities?\nDescribe several options, explain advantages and disadvantages and evaluate them.\n\nOr topic B\nChoose one of the two presentation topics.\nShould arts funding depend on attendance?\n• Justify your view.\n• Describe a criterion.\n• Give an alternative.\n• Evaluate its fairness.",
                 "options": []
               },
               "ar": {
-                "prompt": "كيف يصل الفن خارج المدن الكبيرة؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.",
+                "prompt": "كيف يصل الفن خارج المدن الكبيرة؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.\n\nأو الموضوع ب\nاختر أحد الموضوعين للعرض.\nهل يربط دعم الثقافة بعدد الزوار؟\n• علل رأيك.\n• صف معيارا.\n• اذكر بديلا.\n• قيّم عدالتها.",
                 "options": []
               }
             }

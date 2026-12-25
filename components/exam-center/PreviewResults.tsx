@@ -1,11 +1,11 @@
 'use client'
-import {assess,scoreProfile} from '@/lib/exam-center/scoring'
-import {names,score,type Content,type Language,type Session,type Skill} from '@/lib/exam-center/engine'
+import {assess,scoreProfile,receptivePoints} from '@/lib/exam-center/scoring'
+import {names,score,questionKey,isCorrect,type Content,type Language,type Session,type Skill} from '@/lib/exam-center/engine'
 import s from './center.module.css'
 const labels={
  estimate:['Autoévaluation indicative','Indikative Selbsteinschätzung','Indicative self-assessment','تقييم ذاتي استرشادي'],
  pending:['À évaluer','Noch zu bewerten','Pending assessment','بانتظار التقييم'],
- notice:['Estimation pédagogique locale. Les points des questions fermées sont convertis proportionnellement et ne constituent pas une note officielle.','Lokale pädagogische Schätzung. Punkte geschlossener Fragen werden proportional umgerechnet. Keine offizielle Note.','Local educational estimate. Closed-question points are converted proportionally and are not an official grade.','تقدير تعليمي محلي. تُحوّل نقاط الأسئلة المغلقة تناسبياً ولا تمثل درجة رسمية.'],
+ notice:['Estimation pédagogique locale. Les points suivent le barème pédagogique du module et ne constituent pas une note officielle.','Lokale pädagogische Schätzung. Geschlossene Aufgaben werden nach dem Modulraster bewertet. Keine offizielle Note.','Local educational estimate. Closed questions use the module scoring grid and do not constitute an official grade.','تقدير تعليمي محلي. تُحسب نقاط الأسئلة المغلقة وفق سلم الوحدة ولا تمثل درجة رسمية.'],
  total:['Bilan indicatif','Indikative Bilanz','Indicative result','النتيجة التقديرية'],
  pass:['Seuils atteints','Schwellen erreicht','Thresholds met','تم بلوغ الحدود'],
  fail:['Seuils non atteints','Schwellen nicht erreicht','Thresholds not met','لم يتم بلوغ الحدود'],
@@ -17,7 +17,10 @@ export function PreviewResults({session,catalog,skills,lang,onEstimate}:{session
  const rows=skills.map(skill=>{
   const max=profile.maximum[skill]??100,qs=catalog[skill]?.parts.flatMap(p=>p.questions)??[],result=score(qs,session.answers,skill)
   const open=skill==='schreiben'||skill==='sprechen'
-  const value=open?session.estimates?.[skill]:result.percent===null?undefined:Math.round(result.correct/result.total*max*10)/10
+  const parts=catalog[skill]?.parts??[]
+  const totals=parts.map(p=>p.questions.filter(q=>q.answer!==undefined).length)
+  const correct=parts.map(p=>p.questions.filter(q=>isCorrect(q,session.answers[questionKey(skill,q.id)])).length)
+  const value=open?session.estimates?.[skill]:receptivePoints(session.provider,session.level,skill,correct,totals)
   if(value!==undefined)points[skill]=value
   return {skill,max,result,open,value}
  })

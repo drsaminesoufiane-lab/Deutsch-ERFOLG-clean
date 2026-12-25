@@ -1,0 +1,2682 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Reportage",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-1",
+            "prompt": "Sprachenzahl",
+            "options": [
+              "QR-Codes führen zur digitalen Fassung.",
+              "Die Schrift kann online vergrößert werden.",
+              "Das Theater bietet Programme in vier Sprachen."
+            ],
+            "answer": 2,
+            "why": "Beleg: Das Theater bietet Programme in vier Sprachen.",
+            "evidence": "Das Theater bietet Programme in vier Sprachen.",
+            "translations": {
+              "fr": {
+                "prompt": "nombre de langues",
+                "options": [
+                  "Les codes QR ouvrent la version numérique.",
+                  "La police en ligne peut être agrandie.",
+                  "Le théâtre propose quatre langues."
+                ],
+                "why": "Passage justificatif : Le théâtre propose quatre langues."
+              },
+              "en": {
+                "prompt": "language count",
+                "options": [
+                  "QR codes open the digital version.",
+                  "Online text can be enlarged.",
+                  "The theatre offers four languages."
+                ],
+                "why": "Evidence: The theatre offers four languages."
+              },
+              "ar": {
+                "prompt": "عدد اللغات",
+                "options": [
+                  "تفتح رموز QR النسخة الرقمية.",
+                  "يمكن تكبير النص إلكترونيا.",
+                  "يقدم المسرح أربع لغات."
+                ],
+                "why": "الدليل: يقدم المسرح أربع لغات."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-2",
+            "prompt": "Übersetzungsprüfung",
+            "options": [
+              "Die Kosten trägt ein Förderverein.",
+              "Die Übersetzung wird vor der Premiere geprüft.",
+              "Gedruckte Hefte liegen am Eingang."
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Übersetzung wird vor der Premiere geprüft.",
+            "evidence": "Die Übersetzung wird vor der Premiere geprüft.",
+            "translations": {
+              "fr": {
+                "prompt": "contrôle traduction",
+                "options": [
+                  "Une association finance les coûts.",
+                  "La traduction est vérifiée avant la première.",
+                  "Les brochures sont à l’entrée."
+                ],
+                "why": "Passage justificatif : La traduction est vérifiée avant la première."
+              },
+              "en": {
+                "prompt": "translation review",
+                "options": [
+                  "A support association pays the costs.",
+                  "Translations are checked before opening night.",
+                  "Printed booklets are at the entrance."
+                ],
+                "why": "Evidence: Translations are checked before opening night."
+              },
+              "ar": {
+                "prompt": "مراجعة الترجمة",
+                "options": [
+                  "تتحمل جمعية الدعم التكاليف.",
+                  "تراجع الترجمة قبل الافتتاح.",
+                  "الكتيبات المطبوعة عند المدخل."
+                ],
+                "why": "الدليل: تراجع الترجمة قبل الافتتاح."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-3",
+            "prompt": "QR-Codes",
+            "options": [
+              "Die Schrift kann online vergrößert werden.",
+              "QR-Codes führen zur digitalen Fassung.",
+              "Das Theater bietet Programme in vier Sprachen."
+            ],
+            "answer": 1,
+            "why": "Beleg: QR-Codes führen zur digitalen Fassung.",
+            "evidence": "QR-Codes führen zur digitalen Fassung.",
+            "translations": {
+              "fr": {
+                "prompt": "codes QR",
+                "options": [
+                  "La police en ligne peut être agrandie.",
+                  "Les codes QR ouvrent la version numérique.",
+                  "Le théâtre propose quatre langues."
+                ],
+                "why": "Passage justificatif : Les codes QR ouvrent la version numérique."
+              },
+              "en": {
+                "prompt": "QR codes",
+                "options": [
+                  "Online text can be enlarged.",
+                  "QR codes open the digital version.",
+                  "The theatre offers four languages."
+                ],
+                "why": "Evidence: QR codes open the digital version."
+              },
+              "ar": {
+                "prompt": "رموز QR",
+                "options": [
+                  "يمكن تكبير النص إلكترونيا.",
+                  "تفتح رموز QR النسخة الرقمية.",
+                  "يقدم المسرح أربع لغات."
+                ],
+                "why": "الدليل: تفتح رموز QR النسخة الرقمية."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-4",
+            "prompt": "gedruckte Hefte",
+            "options": [
+              "Gedruckte Hefte liegen am Eingang.",
+              "Die Kosten trägt ein Förderverein.",
+              "Die Übersetzung wird vor der Premiere geprüft."
+            ],
+            "answer": 0,
+            "why": "Beleg: Gedruckte Hefte liegen am Eingang.",
+            "evidence": "Gedruckte Hefte liegen am Eingang.",
+            "translations": {
+              "fr": {
+                "prompt": "brochures papier",
+                "options": [
+                  "Les brochures sont à l’entrée.",
+                  "Une association finance les coûts.",
+                  "La traduction est vérifiée avant la première."
+                ],
+                "why": "Passage justificatif : Les brochures sont à l’entrée."
+              },
+              "en": {
+                "prompt": "printed booklets",
+                "options": [
+                  "Printed booklets are at the entrance.",
+                  "A support association pays the costs.",
+                  "Translations are checked before opening night."
+                ],
+                "why": "Evidence: Printed booklets are at the entrance."
+              },
+              "ar": {
+                "prompt": "كتيبات مطبوعة",
+                "options": [
+                  "الكتيبات المطبوعة عند المدخل.",
+                  "تتحمل جمعية الدعم التكاليف.",
+                  "تراجع الترجمة قبل الافتتاح."
+                ],
+                "why": "الدليل: الكتيبات المطبوعة عند المدخل."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-5",
+            "prompt": "Schriftgröße",
+            "options": [
+              "QR-Codes führen zur digitalen Fassung.",
+              "Die Schrift kann online vergrößert werden.",
+              "Das Theater bietet Programme in vier Sprachen."
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Schrift kann online vergrößert werden.",
+            "evidence": "Die Schrift kann online vergrößert werden.",
+            "translations": {
+              "fr": {
+                "prompt": "taille du texte",
+                "options": [
+                  "Les codes QR ouvrent la version numérique.",
+                  "La police en ligne peut être agrandie.",
+                  "Le théâtre propose quatre langues."
+                ],
+                "why": "Passage justificatif : La police en ligne peut être agrandie."
+              },
+              "en": {
+                "prompt": "text size",
+                "options": [
+                  "QR codes open the digital version.",
+                  "Online text can be enlarged.",
+                  "The theatre offers four languages."
+                ],
+                "why": "Evidence: Online text can be enlarged."
+              },
+              "ar": {
+                "prompt": "حجم الخط",
+                "options": [
+                  "تفتح رموز QR النسخة الرقمية.",
+                  "يمكن تكبير النص إلكترونيا.",
+                  "يقدم المسرح أربع لغات."
+                ],
+                "why": "الدليل: يمكن تكبير النص إلكترونيا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le reportage et choisissez A, B ou C.",
+            "titles": [
+              "Programmes de théâtre multilingues"
+            ],
+            "texts": [
+              "Le théâtre souhaite expliquer l’intrigue en plusieurs langues. La rédaction coordonne les versions papier et numériques. Le théâtre propose quatre langues. La traduction est vérifiée avant la première. Les codes QR ouvrent la version numérique. Les brochures sont à l’entrée. La police en ligne peut être agrandie. Une association finance les coûts."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Multilingual theatre programmes"
+            ],
+            "texts": [
+              "The theatre wants to explain plots in several languages. Editors coordinate digital and printed editions. The theatre offers four languages. Translations are checked before opening night. QR codes open the digital version. Printed booklets are at the entrance. Online text can be enlarged. A support association pays the costs."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "برامج مسرح متعددة اللغات"
+            ],
+            "texts": [
+              "يريد المسرح شرح الحبكة بلغات عدة. ينسق التحرير النسخ الرقمية والمطبوعة. يقدم المسرح أربع لغات. تراجع الترجمة قبل الافتتاح. تفتح رموز QR النسخة الرقمية. الكتيبات المطبوعة عند المدخل. يمكن تكبير النص إلكترونيا. تتحمل جمعية الدعم التكاليف."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Mehrsprachige Theaterprogramme",
+            "body": "Das Theater möchte Gästen die Handlung in mehreren Sprachen erklären. Die Redaktion koordiniert digitale und gedruckte Ausgaben. Das Theater bietet Programme in vier Sprachen. Die Übersetzung wird vor der Premiere geprüft. QR-Codes führen zur digitalen Fassung. Gedruckte Hefte liegen am Eingang. Die Schrift kann online vergrößert werden. Die Kosten trägt ein Förderverein."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 2 · Überschriften",
+        "instruction": "Ordnen Sie den fünf Texten die passenden Überschriften zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-6",
+            "prompt": "Text 1",
+            "options": [
+              "Fotos dürfen nur mit Freigabe erscheinen.",
+              "QR-Codes",
+              "Papier bleibt für manche Gäste notwendig.",
+              "Korrekturen gehen an die Redaktion.",
+              "Finanzierung",
+              "Neue Fassungen erhalten ein Datum.",
+              "Übersetzungsprüfung",
+              "gedruckte Hefte",
+              "Schriftgröße",
+              "Sprachenzahl"
+            ],
+            "answer": 9,
+            "why": "Beleg: Das Theater bietet Programme in vier Sprachen.",
+            "evidence": "Das Theater bietet Programme in vier Sprachen.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "Les photos exigent une autorisation.",
+                  "codes QR",
+                  "Le papier reste nécessaire à certains.",
+                  "Les corrections vont à la rédaction.",
+                  "financement",
+                  "Chaque version porte une date.",
+                  "contrôle traduction",
+                  "brochures papier",
+                  "taille du texte",
+                  "nombre de langues"
+                ],
+                "why": "Passage justificatif : Le théâtre propose quatre langues."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "Photos require approval.",
+                  "QR codes",
+                  "Paper remains necessary for some guests.",
+                  "Corrections go to the editor.",
+                  "funding",
+                  "New versions carry a date.",
+                  "translation review",
+                  "printed booklets",
+                  "text size",
+                  "language count"
+                ],
+                "why": "Evidence: The theatre offers four languages."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "تحتاج الصور موافقة.",
+                  "رموز QR",
+                  "يبقى الورق ضروريا لبعض الزوار.",
+                  "ترسل التصحيحات للتحرير.",
+                  "التمويل",
+                  "تحمل النسخ الجديدة تاريخا.",
+                  "مراجعة الترجمة",
+                  "كتيبات مطبوعة",
+                  "حجم الخط",
+                  "عدد اللغات"
+                ],
+                "why": "الدليل: يقدم المسرح أربع لغات."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-7",
+            "prompt": "Text 2",
+            "options": [
+              "Finanzierung",
+              "gedruckte Hefte",
+              "Fotos dürfen nur mit Freigabe erscheinen.",
+              "Korrekturen gehen an die Redaktion.",
+              "Übersetzungsprüfung",
+              "Schriftgröße",
+              "Neue Fassungen erhalten ein Datum.",
+              "Sprachenzahl",
+              "QR-Codes",
+              "Papier bleibt für manche Gäste notwendig."
+            ],
+            "answer": 4,
+            "why": "Beleg: Die Übersetzung wird vor der Premiere geprüft.",
+            "evidence": "Die Übersetzung wird vor der Premiere geprüft.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "financement",
+                  "brochures papier",
+                  "Les photos exigent une autorisation.",
+                  "Les corrections vont à la rédaction.",
+                  "contrôle traduction",
+                  "taille du texte",
+                  "Chaque version porte une date.",
+                  "nombre de langues",
+                  "codes QR",
+                  "Le papier reste nécessaire à certains."
+                ],
+                "why": "Passage justificatif : La traduction est vérifiée avant la première."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "funding",
+                  "printed booklets",
+                  "Photos require approval.",
+                  "Corrections go to the editor.",
+                  "translation review",
+                  "text size",
+                  "New versions carry a date.",
+                  "language count",
+                  "QR codes",
+                  "Paper remains necessary for some guests."
+                ],
+                "why": "Evidence: Translations are checked before opening night."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "التمويل",
+                  "كتيبات مطبوعة",
+                  "تحتاج الصور موافقة.",
+                  "ترسل التصحيحات للتحرير.",
+                  "مراجعة الترجمة",
+                  "حجم الخط",
+                  "تحمل النسخ الجديدة تاريخا.",
+                  "عدد اللغات",
+                  "رموز QR",
+                  "يبقى الورق ضروريا لبعض الزوار."
+                ],
+                "why": "الدليل: تراجع الترجمة قبل الافتتاح."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-8",
+            "prompt": "Text 3",
+            "options": [
+              "Sprachenzahl",
+              "Schriftgröße",
+              "Fotos dürfen nur mit Freigabe erscheinen.",
+              "Übersetzungsprüfung",
+              "Korrekturen gehen an die Redaktion.",
+              "gedruckte Hefte",
+              "QR-Codes",
+              "Papier bleibt für manche Gäste notwendig.",
+              "Neue Fassungen erhalten ein Datum.",
+              "Finanzierung"
+            ],
+            "answer": 6,
+            "why": "Beleg: QR-Codes führen zur digitalen Fassung.",
+            "evidence": "QR-Codes führen zur digitalen Fassung.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "nombre de langues",
+                  "taille du texte",
+                  "Les photos exigent une autorisation.",
+                  "contrôle traduction",
+                  "Les corrections vont à la rédaction.",
+                  "brochures papier",
+                  "codes QR",
+                  "Le papier reste nécessaire à certains.",
+                  "Chaque version porte une date.",
+                  "financement"
+                ],
+                "why": "Passage justificatif : Les codes QR ouvrent la version numérique."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "language count",
+                  "text size",
+                  "Photos require approval.",
+                  "translation review",
+                  "Corrections go to the editor.",
+                  "printed booklets",
+                  "QR codes",
+                  "Paper remains necessary for some guests.",
+                  "New versions carry a date.",
+                  "funding"
+                ],
+                "why": "Evidence: QR codes open the digital version."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "عدد اللغات",
+                  "حجم الخط",
+                  "تحتاج الصور موافقة.",
+                  "مراجعة الترجمة",
+                  "ترسل التصحيحات للتحرير.",
+                  "كتيبات مطبوعة",
+                  "رموز QR",
+                  "يبقى الورق ضروريا لبعض الزوار.",
+                  "تحمل النسخ الجديدة تاريخا.",
+                  "التمويل"
+                ],
+                "why": "الدليل: تفتح رموز QR النسخة الرقمية."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-9",
+            "prompt": "Text 4",
+            "options": [
+              "Neue Fassungen erhalten ein Datum.",
+              "Korrekturen gehen an die Redaktion.",
+              "Schriftgröße",
+              "Papier bleibt für manche Gäste notwendig.",
+              "Sprachenzahl",
+              "Finanzierung",
+              "gedruckte Hefte",
+              "Übersetzungsprüfung",
+              "QR-Codes",
+              "Fotos dürfen nur mit Freigabe erscheinen."
+            ],
+            "answer": 6,
+            "why": "Beleg: Gedruckte Hefte liegen am Eingang.",
+            "evidence": "Gedruckte Hefte liegen am Eingang.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "Chaque version porte une date.",
+                  "Les corrections vont à la rédaction.",
+                  "taille du texte",
+                  "Le papier reste nécessaire à certains.",
+                  "nombre de langues",
+                  "financement",
+                  "brochures papier",
+                  "contrôle traduction",
+                  "codes QR",
+                  "Les photos exigent une autorisation."
+                ],
+                "why": "Passage justificatif : Les brochures sont à l’entrée."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "New versions carry a date.",
+                  "Corrections go to the editor.",
+                  "text size",
+                  "Paper remains necessary for some guests.",
+                  "language count",
+                  "funding",
+                  "printed booklets",
+                  "translation review",
+                  "QR codes",
+                  "Photos require approval."
+                ],
+                "why": "Evidence: Printed booklets are at the entrance."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "تحمل النسخ الجديدة تاريخا.",
+                  "ترسل التصحيحات للتحرير.",
+                  "حجم الخط",
+                  "يبقى الورق ضروريا لبعض الزوار.",
+                  "عدد اللغات",
+                  "التمويل",
+                  "كتيبات مطبوعة",
+                  "مراجعة الترجمة",
+                  "رموز QR",
+                  "تحتاج الصور موافقة."
+                ],
+                "why": "الدليل: الكتيبات المطبوعة عند المدخل."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-10",
+            "prompt": "Text 5",
+            "options": [
+              "QR-Codes",
+              "Übersetzungsprüfung",
+              "Neue Fassungen erhalten ein Datum.",
+              "Papier bleibt für manche Gäste notwendig.",
+              "Fotos dürfen nur mit Freigabe erscheinen.",
+              "Finanzierung",
+              "gedruckte Hefte",
+              "Schriftgröße",
+              "Sprachenzahl",
+              "Korrekturen gehen an die Redaktion."
+            ],
+            "answer": 7,
+            "why": "Beleg: Die Schrift kann online vergrößert werden.",
+            "evidence": "Die Schrift kann online vergrößert werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "codes QR",
+                  "contrôle traduction",
+                  "Chaque version porte une date.",
+                  "Le papier reste nécessaire à certains.",
+                  "Les photos exigent une autorisation.",
+                  "financement",
+                  "brochures papier",
+                  "taille du texte",
+                  "nombre de langues",
+                  "Les corrections vont à la rédaction."
+                ],
+                "why": "Passage justificatif : La police en ligne peut être agrandie."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "QR codes",
+                  "translation review",
+                  "New versions carry a date.",
+                  "Paper remains necessary for some guests.",
+                  "Photos require approval.",
+                  "funding",
+                  "printed booklets",
+                  "text size",
+                  "language count",
+                  "Corrections go to the editor."
+                ],
+                "why": "Evidence: Online text can be enlarged."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "رموز QR",
+                  "مراجعة الترجمة",
+                  "تحمل النسخ الجديدة تاريخا.",
+                  "يبقى الورق ضروريا لبعض الزوار.",
+                  "تحتاج الصور موافقة.",
+                  "التمويل",
+                  "كتيبات مطبوعة",
+                  "حجم الخط",
+                  "عدد اللغات",
+                  "ترسل التصحيحات للتحرير."
+                ],
+                "why": "الدليل: يمكن تكبير النص إلكترونيا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les cinq textes aux titres. Cinq restent inutilisés.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Le théâtre propose quatre langues.",
+              "La traduction est vérifiée avant la première.",
+              "Les codes QR ouvrent la version numérique.",
+              "Les brochures sont à l’entrée.",
+              "La police en ligne peut être agrandie."
+            ]
+          },
+          "en": {
+            "instruction": "Match five texts to headings. Five remain unused.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "The theatre offers four languages.",
+              "Translations are checked before opening night.",
+              "QR codes open the digital version.",
+              "Printed booklets are at the entrance.",
+              "Online text can be enlarged."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق النصوص الخمسة بالعناوين وتبقى خمسة.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "يقدم المسرح أربع لغات.",
+              "تراجع الترجمة قبل الافتتاح.",
+              "تفتح رموز QR النسخة الرقمية.",
+              "الكتيبات المطبوعة عند المدخل.",
+              "يمكن تكبير النص إلكترونيا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "1",
+            "body": "Das Theater bietet Programme in vier Sprachen."
+          },
+          {
+            "title": "2",
+            "body": "Die Übersetzung wird vor der Premiere geprüft."
+          },
+          {
+            "title": "3",
+            "body": "QR-Codes führen zur digitalen Fassung."
+          },
+          {
+            "title": "4",
+            "body": "Gedruckte Hefte liegen am Eingang."
+          },
+          {
+            "title": "5",
+            "body": "Die Schrift kann online vergrößert werden."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 3 · Wortteile",
+        "instruction": "Ergänzen Sie die fehlenden Buchstaben (höchstens drei).",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-11",
+            "prompt": "Ergänzen Sie das Zeilenende 1.",
+            "options": [],
+            "answer": "er",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Theater“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 1.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Theater »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 1.",
+                "options": [],
+                "why": "The word at the end of the line is “Theater”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 1.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Theater»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-12",
+            "prompt": "Ergänzen Sie das Zeilenende 2.",
+            "options": [],
+            "answer": "ng",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Handlung“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 2.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Handlung »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 2.",
+                "options": [],
+                "why": "The word at the end of the line is “Handlung”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 2.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Handlung»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-13",
+            "prompt": "Ergänzen Sie das Zeilenende 3.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Sprachen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 3.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Sprachen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 3.",
+                "options": [],
+                "why": "The word at the end of the line is “Sprachen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 3.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Sprachen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-14",
+            "prompt": "Ergänzen Sie das Zeilenende 4.",
+            "options": [],
+            "answer": "rt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „koordiniert“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 4.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « koordiniert »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 4.",
+                "options": [],
+                "why": "The word at the end of the line is “koordiniert”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 4.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «koordiniert»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-15",
+            "prompt": "Ergänzen Sie das Zeilenende 5.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „gedruckte“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 5.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « gedruckte »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 5.",
+                "options": [],
+                "why": "The word at the end of the line is “gedruckte”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 5.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «gedruckte»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-16",
+            "prompt": "Ergänzen Sie das Zeilenende 6.",
+            "options": [],
+            "answer": "t",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „bietet“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 6.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « bietet »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 6.",
+                "options": [],
+                "why": "The word at the end of the line is “bietet”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 6.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «bietet»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-17",
+            "prompt": "Ergänzen Sie das Zeilenende 7.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Sprachen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 7.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Sprachen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 7.",
+                "options": [],
+                "why": "The word at the end of the line is “Sprachen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 7.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Sprachen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-18",
+            "prompt": "Ergänzen Sie das Zeilenende 8.",
+            "options": [],
+            "answer": "ft",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „geprüft“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 8.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « geprüft »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 8.",
+                "options": [],
+                "why": "The word at the end of the line is “geprüft”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 8.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «geprüft»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-19",
+            "prompt": "Ergänzen Sie das Zeilenende 9.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „führen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 9.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « führen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 9.",
+                "options": [],
+                "why": "The word at the end of the line is “führen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 9.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «führen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-20",
+            "prompt": "Ergänzen Sie das Zeilenende 10.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Gedruckte“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 10.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Gedruckte »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 10.",
+                "options": [],
+                "why": "The word at the end of the line is “Gedruckte”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 10.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Gedruckte»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-21",
+            "prompt": "Ergänzen Sie das Zeilenende 11.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „liegen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 11.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « liegen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 11.",
+                "options": [],
+                "why": "The word at the end of the line is “liegen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 11.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «liegen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-22",
+            "prompt": "Ergänzen Sie das Zeilenende 12.",
+            "options": [],
+            "answer": "e",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „online“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 12.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « online »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 12.",
+                "options": [],
+                "why": "The word at the end of the line is “online”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 12.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «online»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-23",
+            "prompt": "Ergänzen Sie das Zeilenende 13.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 13.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 13.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 13.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-24",
+            "prompt": "Ergänzen Sie das Zeilenende 14.",
+            "options": [],
+            "answer": "in",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Förderverein“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 14.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Förderverein »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 14.",
+                "options": [],
+                "why": "The word at the end of the line is “Förderverein”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 14.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Förderverein»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-25",
+            "prompt": "Ergänzen Sie das Zeilenende 15.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „dürfen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 15.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « dürfen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 15.",
+                "options": [],
+                "why": "The word at the end of the line is “dürfen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 15.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «dürfen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-26",
+            "prompt": "Ergänzen Sie das Zeilenende 16.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Fassungen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 16.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Fassungen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 16.",
+                "options": [],
+                "why": "The word at the end of the line is “Fassungen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 16.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Fassungen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-27",
+            "prompt": "Ergänzen Sie das Zeilenende 17.",
+            "options": [],
+            "answer": "m",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Datum“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 17.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Datum »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 17.",
+                "options": [],
+                "why": "The word at the end of the line is “Datum”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 17.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Datum»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-28",
+            "prompt": "Ergänzen Sie das Zeilenende 18.",
+            "options": [],
+            "answer": "on",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Redaktion“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 18.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Redaktion »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 18.",
+                "options": [],
+                "why": "The word at the end of the line is “Redaktion”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 18.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Redaktion»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-29",
+            "prompt": "Ergänzen Sie das Zeilenende 19.",
+            "options": [],
+            "answer": "t",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „bleibt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 19.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « bleibt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 19.",
+                "options": [],
+                "why": "The word at the end of the line is “bleibt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 19.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «bleibt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-30",
+            "prompt": "Ergänzen Sie das Zeilenende 20.",
+            "options": [],
+            "answer": "ig",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „notwendig“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 20.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « notwendig »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 20.",
+                "options": [],
+                "why": "The word at the end of the line is “notwendig”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 20.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «notwendig»."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les lettres manquantes (trois au maximum).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Le théâtre souhaite expliquer l’intrigue en plusieurs langues. La rédaction coordonne les versions papier et numériques. Le théâtre propose quatre langues. La traduction est vérifiée avant la première. Les codes QR ouvrent la version numérique. Les brochures sont à l’entrée. La police en ligne peut être agrandie. Une association finance les coûts. Les photos exigent une autorisation. Chaque version porte une date. Les corrections vont à la rédaction. Le papier reste nécessaire à certains."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the missing letters (up to three).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "The theatre wants to explain plots in several languages. Editors coordinate digital and printed editions. The theatre offers four languages. Translations are checked before opening night. QR codes open the digital version. Printed booklets are at the entrance. Online text can be enlarged. A support association pays the costs. Photos require approval. New versions carry a date. Corrections go to the editor. Paper remains necessary for some guests."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الحروف الناقصة بحد أقصى ثلاثة.",
+            "titles": [
+              "مقال"
+            ],
+            "texts": [
+              "يريد المسرح شرح الحبكة بلغات عدة. ينسق التحرير النسخ الرقمية والمطبوعة. يقدم المسرح أربع لغات. تراجع الترجمة قبل الافتتاح. تفتح رموز QR النسخة الرقمية. الكتيبات المطبوعة عند المدخل. يمكن تكبير النص إلكترونيا. تتحمل جمعية الدعم التكاليف. تحتاج الصور موافقة. تحمل النسخ الجديدة تاريخا. ترسل التصحيحات للتحرير. يبقى الورق ضروريا لبعض الزوار."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Zeitungsartikel",
+            "body": "Das Theat\nmöchte Gästen die Handlu\nin mehreren Sprach\nerklären. Die Redaktion koordinie\ndigitale und gedruck\nAusgaben. Das Theater biete\nProgramme in vier Sprach.\nDie Übersetzung wird vor der Premiere geprü.\nQR-Codes führe\nzur digitalen Fassung. Gedruck\nHefte liege\nam Eingang. Die Schrift kann onlin\nvergrößert werde.\nDie Kosten trägt ein Fördervere.\nFotos dürfe\nnur mit Freigabe erscheinen. Neue Fassung\nerhalten ein Datu.\nKorrekturen gehen an die Redakti.\nPapier bleib\nfür manche Gäste notwend."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 4 · Werbebrief",
+        "instruction": "Ergänzen Sie jede Lücke mit einem Wort.",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-31",
+            "prompt": "Ergänzen Sie Lücke 1 im Werbebrief.",
+            "options": [],
+            "answer": "in",
+            "response_type": "gap",
+            "why": "Im Brief passt „in“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 1 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « in » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 1 in the letter.",
+                "options": [],
+                "why": "In this letter “in” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 1 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «in» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m07-32",
+            "prompt": "Ergänzen Sie Lücke 2 im Werbebrief.",
+            "options": [],
+            "answer": "geprüft",
+            "response_type": "gap",
+            "why": "Im Brief passt „geprüft“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 2 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « geprüft » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 2 in the letter.",
+                "options": [],
+                "why": "In this letter “geprüft” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 2 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «geprüft» مع هذا الفراغ."
+              }
+            },
+            "accepted": [
+              "kontrolliert"
+            ]
+          },
+          {
+            "id": "oesd-b2-m07-33",
+            "prompt": "Ergänzen Sie Lücke 3 im Werbebrief.",
+            "options": [],
+            "answer": "am",
+            "response_type": "gap",
+            "why": "Im Brief passt „am“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 3 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « am » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 3 in the letter.",
+                "options": [],
+                "why": "In this letter “am” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 3 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «am» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m07-34",
+            "prompt": "Ergänzen Sie Lücke 4 im Werbebrief.",
+            "options": [],
+            "answer": "über",
+            "response_type": "gap",
+            "why": "Im Brief passt „über“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 4 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « über » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 4 in the letter.",
+                "options": [],
+                "why": "In this letter “über” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 4 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «über» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m07-35",
+            "prompt": "Ergänzen Sie Lücke 5 im Werbebrief.",
+            "options": [],
+            "answer": "machen",
+            "response_type": "gap",
+            "why": "Im Brief passt „machen“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 5 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « machen » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 5 in the letter.",
+                "options": [],
+                "why": "In this letter “machen” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 5 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «machen» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m07-36",
+            "prompt": "Ergänzen Sie Lücke 6 im Werbebrief.",
+            "options": [],
+            "answer": "für",
+            "response_type": "gap",
+            "why": "Im Brief passt „für“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 6 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « für » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 6 in the letter.",
+                "options": [],
+                "why": "In this letter “für” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 6 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «für» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m07-37",
+            "prompt": "Ergänzen Sie Lücke 7 im Werbebrief.",
+            "options": [],
+            "answer": "mit",
+            "response_type": "gap",
+            "why": "Im Brief passt „mit“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 7 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « mit » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 7 in the letter.",
+                "options": [],
+                "why": "In this letter “mit” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 7 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «mit» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m07-38",
+            "prompt": "Ergänzen Sie Lücke 8 im Werbebrief.",
+            "options": [],
+            "answer": "damit",
+            "response_type": "gap",
+            "why": "Im Brief passt „damit“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 8 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « damit » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 8 in the letter.",
+                "options": [],
+                "why": "In this letter “damit” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 8 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «damit» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m07-39",
+            "prompt": "Ergänzen Sie Lücke 9 im Werbebrief.",
+            "options": [],
+            "answer": "an",
+            "response_type": "gap",
+            "why": "Im Brief passt „an“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 9 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « an » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 9 in the letter.",
+                "options": [],
+                "why": "In this letter “an” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 9 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «an» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m07-40",
+            "prompt": "Ergänzen Sie Lücke 10 im Werbebrief.",
+            "options": [],
+            "answer": "für",
+            "response_type": "gap",
+            "why": "Im Brief passt „für“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 10 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « für » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 10 in the letter.",
+                "options": [],
+                "why": "In this letter “für” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 10 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «für» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez chaque lacune par un mot.",
+            "titles": [
+              "Lettre publicitaire"
+            ],
+            "texts": [
+              "Le théâtre propose quatre langues. Traductions contrôlées avant la première. Codes QR pour les versions numériques. Brochures à l’entrée, police ajustable. Une association finance. Les photos nécessitent une autorisation. Chaque version porte une date."
+            ]
+          },
+          "en": {
+            "instruction": "Fill each gap with one word.",
+            "titles": [
+              "Advertising letter"
+            ],
+            "texts": [
+              "The theatre offers four languages. Translations are checked before opening night. QR codes open digital versions. Printed booklets are at the entrance, and text size is adjustable. A support club funds it. Photos require approval. Each version carries a date."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل كل فراغ بكلمة واحدة.",
+            "titles": [
+              "رسالة إعلانية"
+            ],
+            "texts": [
+              "يقدم المسرح أربع لغات. تراجع الترجمة قبل الافتتاح. تفتح رموز QR النسخ الرقمية. الكتيبات عند المدخل والخط قابل للتكبير. تمول جمعية الدعم التكاليف. تحتاج الصور موافقة. لكل نسخة تاريخ."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Werbebrief",
+            "body": "Liebe Gäste, das Theater bietet Programme ___ (1) vier Sprachen. Die Übersetzung wird vor der Premiere ___ (2). Gedruckte Hefte liegen ___ (3) Eingang. Die digitale Fassung erreichen Sie ___ (4) einen QR-Code. Die Schrift können Sie online größer ___ (5). Ein Förderverein kommt ___ (6) die Kosten auf. Fotos erscheinen nur ___ (7) Freigabe. Jede Fassung trägt ein Datum, ___ (8) Änderungen erkennbar sind. Bitte senden Sie Hinweise ___ (9) Redaktion. Wir danken Ihnen ___ (10) Ihre Rückmeldung."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Radiosendung",
+        "instruction": "Hören Sie zweimal und entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-41",
+            "prompt": "Das Theater bietet Programme in vier Sprachen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Das Theater bietet Programme in vier Sprachen.",
+            "evidence": "Das Theater bietet Programme in vier Sprachen.",
+            "translations": {
+              "fr": {
+                "prompt": "Le théâtre propose quatre langues.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le théâtre propose quatre langues."
+              },
+              "en": {
+                "prompt": "The theatre offers four languages.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The theatre offers four languages."
+              },
+              "ar": {
+                "prompt": "يقدم المسرح أربع لغات.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يقدم المسرح أربع لغات."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-42",
+            "prompt": "Die Übersetzung wird erst nach der Premiere geprüft.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Übersetzung wird vor der Premiere geprüft.",
+            "evidence": "Die Übersetzung wird vor der Premiere geprüft.",
+            "translations": {
+              "fr": {
+                "prompt": "La traduction est vérifiée après la première.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La traduction est vérifiée avant la première."
+              },
+              "en": {
+                "prompt": "Translation is checked after opening night.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Translations are checked before opening night."
+              },
+              "ar": {
+                "prompt": "تراجع الترجمة بعد العرض الأول.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تراجع الترجمة قبل الافتتاح."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-43",
+            "prompt": "QR-Codes führen zur digitalen Fassung.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: QR-Codes führen zur digitalen Fassung.",
+            "evidence": "QR-Codes führen zur digitalen Fassung.",
+            "translations": {
+              "fr": {
+                "prompt": "Les codes QR ouvrent la version numérique.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les codes QR ouvrent la version numérique."
+              },
+              "en": {
+                "prompt": "QR codes open the digital version.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: QR codes open the digital version."
+              },
+              "ar": {
+                "prompt": "تفتح رموز QR النسخة الرقمية.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تفتح رموز QR النسخة الرقمية."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-44",
+            "prompt": "Gedruckte Hefte liegen nur am Ausgang.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Gedruckte Hefte liegen am Eingang.",
+            "evidence": "Gedruckte Hefte liegen am Eingang.",
+            "translations": {
+              "fr": {
+                "prompt": "Les brochures sont à la sortie uniquement.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les brochures sont à l’entrée."
+              },
+              "en": {
+                "prompt": "Printed booklets are only at the exit.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Printed booklets are at the entrance."
+              },
+              "ar": {
+                "prompt": "الكتيبات عند المخرج فقط.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: الكتيبات المطبوعة عند المدخل."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-45",
+            "prompt": "Die Schrift kann online vergrößert werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Schrift kann online vergrößert werden.",
+            "evidence": "Die Schrift kann online vergrößert werden.",
+            "translations": {
+              "fr": {
+                "prompt": "La police en ligne peut être agrandie.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La police en ligne peut être agrandie."
+              },
+              "en": {
+                "prompt": "Online text can be enlarged.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Online text can be enlarged."
+              },
+              "ar": {
+                "prompt": "يمكن تكبير النص إلكترونيا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يمكن تكبير النص إلكترونيا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-46",
+            "prompt": "Die Besucher bezahlen die Programme selbst.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Kosten trägt ein Förderverein.",
+            "evidence": "Die Kosten trägt ein Förderverein.",
+            "translations": {
+              "fr": {
+                "prompt": "Les visiteurs paient eux-mêmes les programmes.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Une association finance les coûts."
+              },
+              "en": {
+                "prompt": "Visitors pay for the programmes themselves.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A support association pays the costs."
+              },
+              "ar": {
+                "prompt": "يدفع الزوار ثمن البرامج بأنفسهم.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تتحمل جمعية الدعم التكاليف."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-47",
+            "prompt": "Zu Beginn stellte das Team den Plan vor. Das Theater bietet Programme in vier Sprachen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Zu Beginn stellte das Team den Plan vor. Das Theater bietet Programme in vier Sprachen.",
+            "evidence": "Zu Beginn stellte das Team den Plan vor. Das Theater bietet Programme in vier Sprachen.",
+            "translations": {
+              "fr": {
+                "prompt": "Au début, l’équipe présente le plan. Le théâtre propose quatre langues.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Au début, l’équipe présente le plan. Le théâtre propose quatre langues."
+              },
+              "en": {
+                "prompt": "First the team presented the plan. The theatre offers four languages.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: First the team presented the plan. The theatre offers four languages."
+              },
+              "ar": {
+                "prompt": "قدم الفريق الخطة أولا. يقدم المسرح أربع لغات.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: قدم الفريق الخطة أولا. يقدم المسرح أربع لغات."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-48",
+            "prompt": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Übersetzung wird vor der Premiere geprüft.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Übersetzung wird vor der Premiere geprüft.",
+            "evidence": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Übersetzung wird vor der Premiere geprüft.",
+            "translations": {
+              "fr": {
+                "prompt": "Ensuite, on a vérifié le fonctionnement. La traduction est vérifiée avant la première.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Ensuite, on a vérifié le fonctionnement. La traduction est vérifiée avant la première."
+              },
+              "en": {
+                "prompt": "Next the process was checked. Translations are checked before opening night.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Next the process was checked. Translations are checked before opening night."
+              },
+              "ar": {
+                "prompt": "ثم فحص الفريق سير العمل. تراجع الترجمة قبل الافتتاح.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثم فحص الفريق سير العمل. تراجع الترجمة قبل الافتتاح."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-49",
+            "prompt": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "evidence": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "translations": {
+              "fr": {
+                "prompt": "Une fiche a été préparée pour tous.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Une fiche a été préparée pour tous."
+              },
+              "en": {
+                "prompt": "A sheet was prepared so everyone had the same information.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A sheet was prepared so everyone had the same information."
+              },
+              "ar": {
+                "prompt": "أعدت ورقة ليحصل الجميع على المعلومات نفسها.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: أعدت ورقة ليحصل الجميع على المعلومات نفسها."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-50",
+            "prompt": "Anschließend wurde die Durchführung vorbereitet. QR-Codes führen zur digitalen Fassung.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Anschließend wurde die Durchführung vorbereitet. QR-Codes führen zur digitalen Fassung.",
+            "evidence": "Anschließend wurde die Durchführung vorbereitet. QR-Codes führen zur digitalen Fassung.",
+            "translations": {
+              "fr": {
+                "prompt": "Puis la mise en œuvre a été préparée. Les codes QR ouvrent la version numérique.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Puis la mise en œuvre a été préparée. Les codes QR ouvrent la version numérique."
+              },
+              "en": {
+                "prompt": "Implementation was then prepared. QR codes open the digital version.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Implementation was then prepared. QR codes open the digital version."
+              },
+              "ar": {
+                "prompt": "ثم أعد التنفيذ. تفتح رموز QR النسخة الرقمية.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ثم أعد التنفيذ. تفتح رموز QR النسخة الرقمية."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez deux fois et choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen twice and choose true or false."
+          },
+          "ar": {
+            "instruction": "استمع مرتين واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Das Theater möchte Gästen die Handlung in mehreren Sprachen erklären. Die Redaktion koordiniert digitale und gedruckte Ausgaben.\nDas Theater bietet Programme in vier Sprachen.\nDie Übersetzung wird vor der Premiere geprüft.\nQR-Codes führen zur digitalen Fassung.\nGedruckte Hefte liegen am Eingang.\nDie Schrift kann online vergrößert werden.\nDie Kosten trägt ein Förderverein.\nZu Beginn stellte das Team den Plan vor. Das Theater bietet Programme in vier Sprachen.\nIm nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Übersetzung wird vor der Premiere geprüft.\nDamit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.\nAnschließend wurde die Durchführung vorbereitet. QR-Codes führen zur digitalen Fassung.",
+        "audio_translations": {
+          "fr": "Le théâtre souhaite expliquer l’intrigue en plusieurs langues. La rédaction coordonne les versions papier et numériques.\nLe théâtre propose quatre langues.\nLa traduction est vérifiée avant la première.\nLes codes QR ouvrent la version numérique.\nLes brochures sont à l’entrée.\nLa police en ligne peut être agrandie.\nUne association finance les coûts.\nAu début, l’équipe présente le plan. Le théâtre propose quatre langues.\nEnsuite, on a vérifié le fonctionnement. La traduction est vérifiée avant la première.\nUne fiche a été préparée pour tous.\nPuis la mise en œuvre a été préparée. Les codes QR ouvrent la version numérique.",
+          "en": "The theatre wants to explain plots in several languages. Editors coordinate digital and printed editions.\nThe theatre offers four languages.\nTranslations are checked before opening night.\nQR codes open the digital version.\nPrinted booklets are at the entrance.\nOnline text can be enlarged.\nA support association pays the costs.\nFirst the team presented the plan. The theatre offers four languages.\nNext the process was checked. Translations are checked before opening night.\nA sheet was prepared so everyone had the same information.\nImplementation was then prepared. QR codes open the digital version.",
+          "ar": "يريد المسرح شرح الحبكة بلغات عدة. ينسق التحرير النسخ الرقمية والمطبوعة.\nيقدم المسرح أربع لغات.\nتراجع الترجمة قبل الافتتاح.\nتفتح رموز QR النسخة الرقمية.\nالكتيبات المطبوعة عند المدخل.\nيمكن تكبير النص إلكترونيا.\nتتحمل جمعية الدعم التكاليف.\nقدم الفريق الخطة أولا. يقدم المسرح أربع لغات.\nثم فحص الفريق سير العمل. تراجع الترجمة قبل الافتتاح.\nأعدت ورقة ليحصل الجميع على المعلومات نفسها.\nثم أعد التنفيذ. تفتح رموز QR النسخة الرقمية."
+        },
+        "audio_exam": {
+          "listen_count": 2,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Vergleichsgespräch",
+        "instruction": "Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-51",
+            "prompt": "Welche Angabe gilt für Angebot B bei Beginn?",
+            "options": [
+              "17 Uhr",
+              "15 Uhr",
+              "13 Uhr"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Beginn? B: A: 15 Uhr, B: 17 Uhr, C: 13 Uhr.",
+            "evidence": "A: Was gilt bei Beginn? B: A: 15 Uhr, B: 17 Uhr, C: 13 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : début ?",
+                "options": [
+                  "17 Uhr",
+                  "15 Uhr",
+                  "13 Uhr"
+                ],
+                "why": "Passage justificatif : A : Pour début ? B : A : 15 Uhr, B : 17 Uhr, C : 13 Uhr."
+              },
+              "en": {
+                "prompt": "What is start for offer B?",
+                "options": [
+                  "17 Uhr",
+                  "15 Uhr",
+                  "13 Uhr"
+                ],
+                "why": "Evidence: A: What about start? B: A: 15 Uhr, B: 17 Uhr, C: 13 Uhr."
+              },
+              "ar": {
+                "prompt": "ما قيمة البداية للعرض B؟",
+                "options": [
+                  "17 Uhr",
+                  "15 Uhr",
+                  "13 Uhr"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 15 Uhr، ب 17 Uhr، ج 13 Uhr."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-52",
+            "prompt": "Welche Angabe gilt für Angebot C bei Preis?",
+            "options": [
+              "14 Euro",
+              "9 Euro",
+              "19 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Preis? B: A: 19 Euro, B: 9 Euro, C: 14 Euro.",
+            "evidence": "A: Was gilt bei Preis? B: A: 19 Euro, B: 9 Euro, C: 14 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : prix ?",
+                "options": [
+                  "14 Euro",
+                  "9 Euro",
+                  "19 Euro"
+                ],
+                "why": "Passage justificatif : A : Pour prix ? B : A : 19 Euro, B : 9 Euro, C : 14 Euro."
+              },
+              "en": {
+                "prompt": "What is price for offer C?",
+                "options": [
+                  "14 Euro",
+                  "9 Euro",
+                  "19 Euro"
+                ],
+                "why": "Evidence: A: What about price? B: A: 19 Euro, B: 9 Euro, C: 14 Euro."
+              },
+              "ar": {
+                "prompt": "ما قيمة السعر للعرض C؟",
+                "options": [
+                  "14 Euro",
+                  "9 Euro",
+                  "19 Euro"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 19 Euro، ب 9 Euro، ج 14 Euro."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-53",
+            "prompt": "Welche Angabe gilt für Angebot A bei Umfang?",
+            "options": [
+              "20 Personen",
+              "10 Personen",
+              "15 Personen"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Umfang? B: A: 10 Personen, B: 15 Personen, C: 20 Personen.",
+            "evidence": "A: Was gilt bei Umfang? B: A: 10 Personen, B: 15 Personen, C: 20 Personen.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : quantité ?",
+                "options": [
+                  "20 Personen",
+                  "10 Personen",
+                  "15 Personen"
+                ],
+                "why": "Passage justificatif : A : Pour quantité ? B : A : 10 Personen, B : 15 Personen, C : 20 Personen."
+              },
+              "en": {
+                "prompt": "What is quantity for offer A?",
+                "options": [
+                  "20 Personen",
+                  "10 Personen",
+                  "15 Personen"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 10 Personen, B: 15 Personen, C: 20 Personen."
+              },
+              "ar": {
+                "prompt": "ما قيمة الكمية للعرض A؟",
+                "options": [
+                  "20 Personen",
+                  "10 Personen",
+                  "15 Personen"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 10 Personen، ب 15 Personen، ج 20 Personen."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-54",
+            "prompt": "Welche Angabe gilt für Angebot B bei Dauer?",
+            "options": [
+              "80 Minuten",
+              "60 Minuten",
+              "40 Minuten"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Dauer? B: A: 60 Minuten, B: 80 Minuten, C: 40 Minuten.",
+            "evidence": "A: Was gilt bei Dauer? B: A: 60 Minuten, B: 80 Minuten, C: 40 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : durée ?",
+                "options": [
+                  "80 Minuten",
+                  "60 Minuten",
+                  "40 Minuten"
+                ],
+                "why": "Passage justificatif : A : Pour durée ? B : A : 60 Minuten, B : 80 Minuten, C : 40 Minuten."
+              },
+              "en": {
+                "prompt": "What is duration for offer B?",
+                "options": [
+                  "80 Minuten",
+                  "60 Minuten",
+                  "40 Minuten"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 60 Minuten, B: 80 Minuten, C: 40 Minuten."
+              },
+              "ar": {
+                "prompt": "ما قيمة المدة للعرض B؟",
+                "options": [
+                  "80 Minuten",
+                  "60 Minuten",
+                  "40 Minuten"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 60 Minuten، ب 80 Minuten، ج 40 Minuten."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-55",
+            "prompt": "Welche Angabe gilt für Angebot C bei Zusatzangabe?",
+            "options": [
+              "2 Sprachen",
+              "4 Sprachen",
+              "1 Sprache"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 4 Sprachen, B: 1 Sprache, C: 2 Sprachen.",
+            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 4 Sprachen, B: 1 Sprache, C: 2 Sprachen.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : précision ?",
+                "options": [
+                  "2 Sprachen",
+                  "4 Sprachen",
+                  "1 Sprache"
+                ],
+                "why": "Passage justificatif : A : Pour précision ? B : A : 4 Sprachen, B : 1 Sprache, C : 2 Sprachen."
+              },
+              "en": {
+                "prompt": "What is additional detail for offer C?",
+                "options": [
+                  "2 Sprachen",
+                  "4 Sprachen",
+                  "1 Sprache"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 4 Sprachen, B: 1 Sprache, C: 2 Sprachen."
+              },
+              "ar": {
+                "prompt": "ما قيمة تفصيل إضافي للعرض C؟",
+                "options": [
+                  "2 Sprachen",
+                  "4 Sprachen",
+                  "1 Sprache"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 4 Sprachen، ب 1 Sprache، ج 2 Sprachen."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-56",
+            "prompt": "Welche Angebote enthalten Bühnenzugang?",
+            "options": [
+              "ABC",
+              "AB",
+              "C",
+              "A",
+              "AC",
+              "B",
+              "BC"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Und Bühnenzugang? B: Das bieten C an.",
+            "evidence": "A: Und Bühnenzugang? B: Das bieten C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent accès à la scène ?",
+                "options": [
+                  "ABC",
+                  "AB",
+                  "C",
+                  "A",
+                  "AC",
+                  "B",
+                  "BC"
+                ],
+                "why": "Passage justificatif : A : Et accès à la scène ? B : Offres C."
+              },
+              "en": {
+                "prompt": "Which offers include stage access?",
+                "options": [
+                  "ABC",
+                  "AB",
+                  "C",
+                  "A",
+                  "AC",
+                  "B",
+                  "BC"
+                ],
+                "why": "Evidence: A: And stage access? B: Offers C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل وصول للمسرح؟",
+                "options": [
+                  "ABC",
+                  "AB",
+                  "C",
+                  "A",
+                  "AC",
+                  "B",
+                  "BC"
+                ],
+                "why": "الدليل: أ: وماذا عن وصول للمسرح؟ ب: العروض C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-57",
+            "prompt": "Welche Angebote enthalten Programmheft?",
+            "options": [
+              "B",
+              "BC",
+              "AC",
+              "A",
+              "AB",
+              "ABC",
+              "C"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Und Programmheft? B: Das bieten A, C an.",
+            "evidence": "A: Und Programmheft? B: Das bieten A, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent programme papier ?",
+                "options": [
+                  "B",
+                  "BC",
+                  "AC",
+                  "A",
+                  "AB",
+                  "ABC",
+                  "C"
+                ],
+                "why": "Passage justificatif : A : Et programme papier ? B : Offres A, C."
+              },
+              "en": {
+                "prompt": "Which offers include printed programme?",
+                "options": [
+                  "B",
+                  "BC",
+                  "AC",
+                  "A",
+                  "AB",
+                  "ABC",
+                  "C"
+                ],
+                "why": "Evidence: A: And printed programme? B: Offers A, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل برنامج مطبوع؟",
+                "options": [
+                  "B",
+                  "BC",
+                  "AC",
+                  "A",
+                  "AB",
+                  "ABC",
+                  "C"
+                ],
+                "why": "الدليل: أ: وماذا عن برنامج مطبوع؟ ب: العروض A, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-58",
+            "prompt": "Welche Angebote enthalten Untertitel?",
+            "options": [
+              "ABC",
+              "A",
+              "B",
+              "C",
+              "AB",
+              "BC",
+              "AC"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Und Untertitel? B: Das bieten B an.",
+            "evidence": "A: Und Untertitel? B: Das bieten B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent sous-titres ?",
+                "options": [
+                  "ABC",
+                  "A",
+                  "B",
+                  "C",
+                  "AB",
+                  "BC",
+                  "AC"
+                ],
+                "why": "Passage justificatif : A : Et sous-titres ? B : Offres B."
+              },
+              "en": {
+                "prompt": "Which offers include subtitles?",
+                "options": [
+                  "ABC",
+                  "A",
+                  "B",
+                  "C",
+                  "AB",
+                  "BC",
+                  "AC"
+                ],
+                "why": "Evidence: A: And subtitles? B: Offers B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل ترجمة مكتوبة؟",
+                "options": [
+                  "ABC",
+                  "A",
+                  "B",
+                  "C",
+                  "AB",
+                  "BC",
+                  "AC"
+                ],
+                "why": "الدليل: أ: وماذا عن ترجمة مكتوبة؟ ب: العروض B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-59",
+            "prompt": "Welche Angebote enthalten Fotopause?",
+            "options": [
+              "C",
+              "AB",
+              "A",
+              "AC",
+              "BC",
+              "B",
+              "ABC"
+            ],
+            "answer": 4,
+            "why": "Beleg: A: Und Fotopause? B: Das bieten B, C an.",
+            "evidence": "A: Und Fotopause? B: Das bieten B, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent pause photo ?",
+                "options": [
+                  "C",
+                  "AB",
+                  "A",
+                  "AC",
+                  "BC",
+                  "B",
+                  "ABC"
+                ],
+                "why": "Passage justificatif : A : Et pause photo ? B : Offres B, C."
+              },
+              "en": {
+                "prompt": "Which offers include photo break?",
+                "options": [
+                  "C",
+                  "AB",
+                  "A",
+                  "AC",
+                  "BC",
+                  "B",
+                  "ABC"
+                ],
+                "why": "Evidence: A: And photo break? B: Offers B, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل استراحة تصوير؟",
+                "options": [
+                  "C",
+                  "AB",
+                  "A",
+                  "AC",
+                  "BC",
+                  "B",
+                  "ABC"
+                ],
+                "why": "الدليل: أ: وماذا عن استراحة تصوير؟ ب: العروض B, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m07-60",
+            "prompt": "Welche Angebote enthalten Gruppenrabatt?",
+            "options": [
+              "C",
+              "AB",
+              "BC",
+              "AC",
+              "A",
+              "B",
+              "ABC"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Und Gruppenrabatt? B: Das bieten A, B an.",
+            "evidence": "A: Und Gruppenrabatt? B: Das bieten A, B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent réduction groupe ?",
+                "options": [
+                  "C",
+                  "AB",
+                  "BC",
+                  "AC",
+                  "A",
+                  "B",
+                  "ABC"
+                ],
+                "why": "Passage justificatif : A : Et réduction groupe ? B : Offres A, B."
+              },
+              "en": {
+                "prompt": "Which offers include group discount?",
+                "options": [
+                  "C",
+                  "AB",
+                  "BC",
+                  "AC",
+                  "A",
+                  "B",
+                  "ABC"
+                ],
+                "why": "Evidence: A: And group discount? B: Offers A, B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل خصم مجموعة؟",
+                "options": [
+                  "C",
+                  "AB",
+                  "BC",
+                  "AC",
+                  "A",
+                  "B",
+                  "ABC"
+                ],
+                "why": "الدليل: أ: وماذا عن خصم مجموعة؟ ب: العروض A, B."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes."
+          },
+          "en": {
+            "instruction": "Listen once and compare the three offers. Select the matching information."
+          },
+          "ar": {
+            "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
+          }
+        },
+        "audio_transcript": "A: Wir vergleichen heute drei Theaterführungen. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 15 Uhr, B: 17 Uhr, C: 13 Uhr.\nA: Was gilt bei Preis? B: A: 19 Euro, B: 9 Euro, C: 14 Euro.\nA: Was gilt bei Umfang? B: A: 10 Personen, B: 15 Personen, C: 20 Personen.\nA: Was gilt bei Dauer? B: A: 60 Minuten, B: 80 Minuten, C: 40 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 4 Sprachen, B: 1 Sprache, C: 2 Sprachen.\nA: Und Bühnenzugang? B: Das bieten C an.\nA: Und Programmheft? B: Das bieten A, C an.\nA: Und Untertitel? B: Das bieten B an.\nA: Und Fotopause? B: Das bieten B, C an.\nA: Und Gruppenrabatt? B: Das bieten A, B an.",
+        "audio_translations": {
+          "fr": "A : Comparons trois visites de théâtre. B : Regardons les détails.\nA : Pour début ? B : A : 15 Uhr, B : 17 Uhr, C : 13 Uhr.\nA : Pour prix ? B : A : 19 Euro, B : 9 Euro, C : 14 Euro.\nA : Pour quantité ? B : A : 10 Personen, B : 15 Personen, C : 20 Personen.\nA : Pour durée ? B : A : 60 Minuten, B : 80 Minuten, C : 40 Minuten.\nA : Pour précision ? B : A : 4 Sprachen, B : 1 Sprache, C : 2 Sprachen.\nA : Et accès à la scène ? B : Offres C.\nA : Et programme papier ? B : Offres A, C.\nA : Et sous-titres ? B : Offres B.\nA : Et pause photo ? B : Offres B, C.\nA : Et réduction groupe ? B : Offres A, B.",
+          "en": "A: Let us compare three theatre tours. B: Let us check the details.\nA: What about start? B: A: 15 Uhr, B: 17 Uhr, C: 13 Uhr.\nA: What about price? B: A: 19 Euro, B: 9 Euro, C: 14 Euro.\nA: What about quantity? B: A: 10 Personen, B: 15 Personen, C: 20 Personen.\nA: What about duration? B: A: 60 Minuten, B: 80 Minuten, C: 40 Minuten.\nA: What about additional detail? B: A: 4 Sprachen, B: 1 Sprache, C: 2 Sprachen.\nA: And stage access? B: Offers C.\nA: And printed programme? B: Offers A, C.\nA: And subtitles? B: Offers B.\nA: And photo break? B: Offers B, C.\nA: And group discount? B: Offers A, B.",
+          "ar": "أ: نقارن اليوم ثلاث جولات مسرحية. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 15 Uhr، ب 17 Uhr، ج 13 Uhr.\nأ: ماذا عن السعر؟ ب: أ 19 Euro، ب 9 Euro، ج 14 Euro.\nأ: ماذا عن الكمية؟ ب: أ 10 Personen، ب 15 Personen، ج 20 Personen.\nأ: ماذا عن المدة؟ ب: أ 60 Minuten، ب 80 Minuten، ج 40 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 4 Sprachen، ب 1 Sprache، ج 2 Sprachen.\nأ: وماذا عن وصول للمسرح؟ ب: العروض C.\nأ: وماذا عن برنامج مطبوع؟ ب: العروض A, C.\nأ: وماذا عن ترجمة مكتوبة؟ ب: العروض B.\nأ: وماذا عن استراحة تصوير؟ ب: العروض B, C.\nأ: وماذا عن خصم مجموعة؟ ب: العروض A, B."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-62",
+            "prompt": "Ihr Verein braucht eine Bestätigung für einen barrierefreien Eingang. Schreiben Sie an den Saalbetreiber.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Votre association demande une confirmation d’accès. Écrivez au gestionnaire.\nDécrivez la situation, justifiez votre demande et demandez une réponse.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Your group needs confirmation of accessible entry. Write to the venue.\nDescribe the situation, explain your request and ask for a reply.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تحتاج جمعيتك تأكيدا لمدخل ميسر. اكتب لإدارة القاعة.\nصف الوضع وعلل طلبك واطلب ردا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-63",
+            "prompt": "Sollte Weiterbildung während der Arbeitszeit stattfinden?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il se former pendant le travail ?\nRédigez un avis avec des exemples et une conclusion.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should training take place during work hours?\nWrite an opinion with examples and a conclusion.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يتم التدريب أثناء العمل؟\nاكتب رأيا مع أمثلة وخلاصة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Informationsgespräch",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-64",
+            "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten kleine Vereine öffentliche Zuschüsse erhalten?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous rencontrez une personne en voyage. Parlez de votre destination et conseillez-vous sur le thème :\nFaut-il soutenir les petites associations ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "You meet someone while travelling. Discuss your destination and advise each other on:\nShould small clubs receive public grants?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تلتقي شخصا أثناء السفر. تحدثا عن الوجهة وتبادلا النصائح حول:\nهل تدعم الجمعيات الصغيرة؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Bildbesprechung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-61",
+            "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten kleine Vereine öffentliche Zuschüsse erhalten?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Décrivez et interprétez l’image. Formulez des hypothèses et justifiez votre avis.\nFaut-il soutenir les petites associations ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "Describe and interpret the picture. Make assumptions and justify your view.\nShould small clubs receive public grants?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "صف الصورة وفسرها وقدم تخميناتك وعلل رأيك.\nهل تدعم الجمعيات الصغيرة؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        },
+        "texts": [
+          {
+            "title": "Bild",
+            "body": ""
+          }
+        ],
+        "image": "/exam-center/b2/oesd-scenes/m07.svg"
+      },
+      {
+        "title": "Aufgabe 3 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m07-65",
+            "prompt": "Sollten kleine Vereine öffentliche Zuschüsse erhalten?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il soutenir les petites associations ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should small clubs receive public grants?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تدعم الجمعيات الصغيرة؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

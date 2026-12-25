@@ -1,0 +1,2680 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Reportage",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-1",
+            "prompt": "erste Dokumente",
+            "options": [
+              "Die Metadaten werden offen bereitgestellt.",
+              "Die Plattform startet im September.",
+              "Das Archiv digitalisiert zuerst Briefe."
+            ],
+            "answer": 2,
+            "why": "Beleg: Das Archiv digitalisiert zuerst Briefe.",
+            "evidence": "Das Archiv digitalisiert zuerst Briefe.",
+            "translations": {
+              "fr": {
+                "prompt": "premiers documents",
+                "options": [
+                  "Les métadonnées sont publiques.",
+                  "La plateforme démarre en septembre.",
+                  "Les lettres sont numérisées en premier."
+                ],
+                "why": "Passage justificatif : Les lettres sont numérisées en premier."
+              },
+              "en": {
+                "prompt": "first documents",
+                "options": [
+                  "Metadata are made public.",
+                  "The platform launches in September.",
+                  "Letters are digitised first."
+                ],
+                "why": "Evidence: Letters are digitised first."
+              },
+              "ar": {
+                "prompt": "الوثائق الأولى",
+                "options": [
+                  "تنشر البيانات الوصفية.",
+                  "تنطلق المنصة في سبتمبر.",
+                  "ترقمن الرسائل أولا."
+                ],
+                "why": "الدليل: ترقمن الرسائل أولا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-2",
+            "prompt": "Prüfende",
+            "options": [
+              "Private Namen bleiben vorerst gesperrt.",
+              "Zwei Fachkräfte prüfen jede Abschrift.",
+              "Ein Beirat prüft die Freigaben."
+            ],
+            "answer": 1,
+            "why": "Beleg: Zwei Fachkräfte prüfen jede Abschrift.",
+            "evidence": "Zwei Fachkräfte prüfen jede Abschrift.",
+            "translations": {
+              "fr": {
+                "prompt": "relecteurs",
+                "options": [
+                  "Les noms privés restent masqués.",
+                  "Deux spécialistes vérifient chaque copie.",
+                  "Un conseil examine les autorisations."
+                ],
+                "why": "Passage justificatif : Deux spécialistes vérifient chaque copie."
+              },
+              "en": {
+                "prompt": "reviewers",
+                "options": [
+                  "Private names remain restricted for now.",
+                  "Two specialists review each transcription.",
+                  "An advisory board reviews releases."
+                ],
+                "why": "Evidence: Two specialists review each transcription."
+              },
+              "ar": {
+                "prompt": "المراجعون",
+                "options": [
+                  "تبقى الأسماء الخاصة محجوبة مؤقتا.",
+                  "يراجع مختصان كل نسخة.",
+                  "تراجع لجنة الإتاحة."
+                ],
+                "why": "الدليل: يراجع مختصان كل نسخة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-3",
+            "prompt": "Metadaten",
+            "options": [
+              "Die Metadaten werden offen bereitgestellt.",
+              "Das Archiv digitalisiert zuerst Briefe.",
+              "Die Plattform startet im September."
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Metadaten werden offen bereitgestellt.",
+            "evidence": "Die Metadaten werden offen bereitgestellt.",
+            "translations": {
+              "fr": {
+                "prompt": "métadonnées",
+                "options": [
+                  "Les métadonnées sont publiques.",
+                  "Les lettres sont numérisées en premier.",
+                  "La plateforme démarre en septembre."
+                ],
+                "why": "Passage justificatif : Les métadonnées sont publiques."
+              },
+              "en": {
+                "prompt": "metadata",
+                "options": [
+                  "Metadata are made public.",
+                  "Letters are digitised first.",
+                  "The platform launches in September."
+                ],
+                "why": "Evidence: Metadata are made public."
+              },
+              "ar": {
+                "prompt": "البيانات الوصفية",
+                "options": [
+                  "تنشر البيانات الوصفية.",
+                  "ترقمن الرسائل أولا.",
+                  "تنطلق المنصة في سبتمبر."
+                ],
+                "why": "الدليل: تنشر البيانات الوصفية."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-4",
+            "prompt": "private Namen",
+            "options": [
+              "Zwei Fachkräfte prüfen jede Abschrift.",
+              "Private Namen bleiben vorerst gesperrt.",
+              "Ein Beirat prüft die Freigaben."
+            ],
+            "answer": 1,
+            "why": "Beleg: Private Namen bleiben vorerst gesperrt.",
+            "evidence": "Private Namen bleiben vorerst gesperrt.",
+            "translations": {
+              "fr": {
+                "prompt": "noms privés",
+                "options": [
+                  "Deux spécialistes vérifient chaque copie.",
+                  "Les noms privés restent masqués.",
+                  "Un conseil examine les autorisations."
+                ],
+                "why": "Passage justificatif : Les noms privés restent masqués."
+              },
+              "en": {
+                "prompt": "private names",
+                "options": [
+                  "Two specialists review each transcription.",
+                  "Private names remain restricted for now.",
+                  "An advisory board reviews releases."
+                ],
+                "why": "Evidence: Private names remain restricted for now."
+              },
+              "ar": {
+                "prompt": "الأسماء الخاصة",
+                "options": [
+                  "يراجع مختصان كل نسخة.",
+                  "تبقى الأسماء الخاصة محجوبة مؤقتا.",
+                  "تراجع لجنة الإتاحة."
+                ],
+                "why": "الدليل: تبقى الأسماء الخاصة محجوبة مؤقتا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-5",
+            "prompt": "Plattformstart",
+            "options": [
+              "Das Archiv digitalisiert zuerst Briefe.",
+              "Die Plattform startet im September.",
+              "Die Metadaten werden offen bereitgestellt."
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Plattform startet im September.",
+            "evidence": "Die Plattform startet im September.",
+            "translations": {
+              "fr": {
+                "prompt": "lancement",
+                "options": [
+                  "Les lettres sont numérisées en premier.",
+                  "La plateforme démarre en septembre.",
+                  "Les métadonnées sont publiques."
+                ],
+                "why": "Passage justificatif : La plateforme démarre en septembre."
+              },
+              "en": {
+                "prompt": "launch",
+                "options": [
+                  "Letters are digitised first.",
+                  "The platform launches in September.",
+                  "Metadata are made public."
+                ],
+                "why": "Evidence: The platform launches in September."
+              },
+              "ar": {
+                "prompt": "الإطلاق",
+                "options": [
+                  "ترقمن الرسائل أولا.",
+                  "تنطلق المنصة في سبتمبر.",
+                  "تنشر البيانات الوصفية."
+                ],
+                "why": "الدليل: تنطلق المنصة في سبتمبر."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le reportage et choisissez A, B ou C.",
+            "titles": [
+              "Petites archives de traduction"
+            ],
+            "texts": [
+              "Une petite archive numérise des lettres tout en protégeant les noms privés et en documentant leur origine. Les lettres sont numérisées en premier. Deux spécialistes vérifient chaque copie. Les métadonnées sont publiques. Les noms privés restent masqués. La plateforme démarre en septembre. Un conseil examine les autorisations."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Small translation archives"
+            ],
+            "texts": [
+              "A small archive digitises letters while protecting private names and documenting provenance. Letters are digitised first. Two specialists review each transcription. Metadata are made public. Private names remain restricted for now. The platform launches in September. An advisory board reviews releases."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "أرشيفات الترجمة الصغيرة"
+            ],
+            "texts": [
+              "يرقمن أرشيف صغير الرسائل مع حماية الأسماء الخاصة وتوثيق المصدر. ترقمن الرسائل أولا. يراجع مختصان كل نسخة. تنشر البيانات الوصفية. تبقى الأسماء الخاصة محجوبة مؤقتا. تنطلق المنصة في سبتمبر. تراجع لجنة الإتاحة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Kleine Übersetzungsarchive",
+            "body": "Ein kleines Archiv digitalisiert Briefe für Forschende. Es muss dabei private Namen schützen und die Herkunft der Abschriften dokumentieren. Das Archiv digitalisiert zuerst Briefe. Zwei Fachkräfte prüfen jede Abschrift. Die Metadaten werden offen bereitgestellt. Private Namen bleiben vorerst gesperrt. Die Plattform startet im September. Ein Beirat prüft die Freigaben."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 2 · Überschriften",
+        "instruction": "Ordnen Sie den fünf Texten die passenden Überschriften zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-6",
+            "prompt": "Text 1",
+            "options": [
+              "Metadaten",
+              "Plattformstart",
+              "Zugriffsrechte werden jährlich geprüft.",
+              "private Namen",
+              "erste Dokumente",
+              "Originale verlassen das Archiv nicht.",
+              "Zitate benötigen eine Quellenangabe.",
+              "Prüfende",
+              "Freigaben",
+              "Korrekturen werden dokumentiert."
+            ],
+            "answer": 4,
+            "why": "Beleg: Das Archiv digitalisiert zuerst Briefe.",
+            "evidence": "Das Archiv digitalisiert zuerst Briefe.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "métadonnées",
+                  "lancement",
+                  "Les droits sont vérifiés chaque année.",
+                  "noms privés",
+                  "premiers documents",
+                  "Les originaux restent aux archives.",
+                  "Les citations exigent une source.",
+                  "relecteurs",
+                  "autorisations",
+                  "Les corrections sont documentées."
+                ],
+                "why": "Passage justificatif : Les lettres sont numérisées en premier."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "metadata",
+                  "launch",
+                  "Access rights are reviewed annually.",
+                  "private names",
+                  "first documents",
+                  "Originals do not leave the archive.",
+                  "Quotations require a source.",
+                  "reviewers",
+                  "release decisions",
+                  "Corrections are documented."
+                ],
+                "why": "Evidence: Letters are digitised first."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "البيانات الوصفية",
+                  "الإطلاق",
+                  "تراجع الحقوق سنويا.",
+                  "الأسماء الخاصة",
+                  "الوثائق الأولى",
+                  "لا تغادر الأصول الأرشيف.",
+                  "تحتاج الاقتباسات إلى مصدر.",
+                  "المراجعون",
+                  "الإتاحة",
+                  "توثق التصحيحات."
+                ],
+                "why": "الدليل: ترقمن الرسائل أولا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-7",
+            "prompt": "Text 2",
+            "options": [
+              "private Namen",
+              "Originale verlassen das Archiv nicht.",
+              "Plattformstart",
+              "erste Dokumente",
+              "Freigaben",
+              "Zugriffsrechte werden jährlich geprüft.",
+              "Metadaten",
+              "Zitate benötigen eine Quellenangabe.",
+              "Prüfende",
+              "Korrekturen werden dokumentiert."
+            ],
+            "answer": 8,
+            "why": "Beleg: Zwei Fachkräfte prüfen jede Abschrift.",
+            "evidence": "Zwei Fachkräfte prüfen jede Abschrift.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "noms privés",
+                  "Les originaux restent aux archives.",
+                  "lancement",
+                  "premiers documents",
+                  "autorisations",
+                  "Les droits sont vérifiés chaque année.",
+                  "métadonnées",
+                  "Les citations exigent une source.",
+                  "relecteurs",
+                  "Les corrections sont documentées."
+                ],
+                "why": "Passage justificatif : Deux spécialistes vérifient chaque copie."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "private names",
+                  "Originals do not leave the archive.",
+                  "launch",
+                  "first documents",
+                  "release decisions",
+                  "Access rights are reviewed annually.",
+                  "metadata",
+                  "Quotations require a source.",
+                  "reviewers",
+                  "Corrections are documented."
+                ],
+                "why": "Evidence: Two specialists review each transcription."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "الأسماء الخاصة",
+                  "لا تغادر الأصول الأرشيف.",
+                  "الإطلاق",
+                  "الوثائق الأولى",
+                  "الإتاحة",
+                  "تراجع الحقوق سنويا.",
+                  "البيانات الوصفية",
+                  "تحتاج الاقتباسات إلى مصدر.",
+                  "المراجعون",
+                  "توثق التصحيحات."
+                ],
+                "why": "الدليل: يراجع مختصان كل نسخة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-8",
+            "prompt": "Text 3",
+            "options": [
+              "Korrekturen werden dokumentiert.",
+              "Zugriffsrechte werden jährlich geprüft.",
+              "erste Dokumente",
+              "Originale verlassen das Archiv nicht.",
+              "Plattformstart",
+              "Metadaten",
+              "Freigaben",
+              "Prüfende",
+              "private Namen",
+              "Zitate benötigen eine Quellenangabe."
+            ],
+            "answer": 5,
+            "why": "Beleg: Die Metadaten werden offen bereitgestellt.",
+            "evidence": "Die Metadaten werden offen bereitgestellt.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "Les corrections sont documentées.",
+                  "Les droits sont vérifiés chaque année.",
+                  "premiers documents",
+                  "Les originaux restent aux archives.",
+                  "lancement",
+                  "métadonnées",
+                  "autorisations",
+                  "relecteurs",
+                  "noms privés",
+                  "Les citations exigent une source."
+                ],
+                "why": "Passage justificatif : Les métadonnées sont publiques."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "Corrections are documented.",
+                  "Access rights are reviewed annually.",
+                  "first documents",
+                  "Originals do not leave the archive.",
+                  "launch",
+                  "metadata",
+                  "release decisions",
+                  "reviewers",
+                  "private names",
+                  "Quotations require a source."
+                ],
+                "why": "Evidence: Metadata are made public."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "توثق التصحيحات.",
+                  "تراجع الحقوق سنويا.",
+                  "الوثائق الأولى",
+                  "لا تغادر الأصول الأرشيف.",
+                  "الإطلاق",
+                  "البيانات الوصفية",
+                  "الإتاحة",
+                  "المراجعون",
+                  "الأسماء الخاصة",
+                  "تحتاج الاقتباسات إلى مصدر."
+                ],
+                "why": "الدليل: تنشر البيانات الوصفية."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-9",
+            "prompt": "Text 4",
+            "options": [
+              "Freigaben",
+              "Metadaten",
+              "Prüfende",
+              "Zitate benötigen eine Quellenangabe.",
+              "erste Dokumente",
+              "Zugriffsrechte werden jährlich geprüft.",
+              "Plattformstart",
+              "Korrekturen werden dokumentiert.",
+              "private Namen",
+              "Originale verlassen das Archiv nicht."
+            ],
+            "answer": 8,
+            "why": "Beleg: Private Namen bleiben vorerst gesperrt.",
+            "evidence": "Private Namen bleiben vorerst gesperrt.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "autorisations",
+                  "métadonnées",
+                  "relecteurs",
+                  "Les citations exigent une source.",
+                  "premiers documents",
+                  "Les droits sont vérifiés chaque année.",
+                  "lancement",
+                  "Les corrections sont documentées.",
+                  "noms privés",
+                  "Les originaux restent aux archives."
+                ],
+                "why": "Passage justificatif : Les noms privés restent masqués."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "release decisions",
+                  "metadata",
+                  "reviewers",
+                  "Quotations require a source.",
+                  "first documents",
+                  "Access rights are reviewed annually.",
+                  "launch",
+                  "Corrections are documented.",
+                  "private names",
+                  "Originals do not leave the archive."
+                ],
+                "why": "Evidence: Private names remain restricted for now."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "الإتاحة",
+                  "البيانات الوصفية",
+                  "المراجعون",
+                  "تحتاج الاقتباسات إلى مصدر.",
+                  "الوثائق الأولى",
+                  "تراجع الحقوق سنويا.",
+                  "الإطلاق",
+                  "توثق التصحيحات.",
+                  "الأسماء الخاصة",
+                  "لا تغادر الأصول الأرشيف."
+                ],
+                "why": "الدليل: تبقى الأسماء الخاصة محجوبة مؤقتا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-10",
+            "prompt": "Text 5",
+            "options": [
+              "Freigaben",
+              "Metadaten",
+              "private Namen",
+              "Plattformstart",
+              "Zugriffsrechte werden jährlich geprüft.",
+              "Korrekturen werden dokumentiert.",
+              "Originale verlassen das Archiv nicht.",
+              "Zitate benötigen eine Quellenangabe.",
+              "Prüfende",
+              "erste Dokumente"
+            ],
+            "answer": 3,
+            "why": "Beleg: Die Plattform startet im September.",
+            "evidence": "Die Plattform startet im September.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "autorisations",
+                  "métadonnées",
+                  "noms privés",
+                  "lancement",
+                  "Les droits sont vérifiés chaque année.",
+                  "Les corrections sont documentées.",
+                  "Les originaux restent aux archives.",
+                  "Les citations exigent une source.",
+                  "relecteurs",
+                  "premiers documents"
+                ],
+                "why": "Passage justificatif : La plateforme démarre en septembre."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "release decisions",
+                  "metadata",
+                  "private names",
+                  "launch",
+                  "Access rights are reviewed annually.",
+                  "Corrections are documented.",
+                  "Originals do not leave the archive.",
+                  "Quotations require a source.",
+                  "reviewers",
+                  "first documents"
+                ],
+                "why": "Evidence: The platform launches in September."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "الإتاحة",
+                  "البيانات الوصفية",
+                  "الأسماء الخاصة",
+                  "الإطلاق",
+                  "تراجع الحقوق سنويا.",
+                  "توثق التصحيحات.",
+                  "لا تغادر الأصول الأرشيف.",
+                  "تحتاج الاقتباسات إلى مصدر.",
+                  "المراجعون",
+                  "الوثائق الأولى"
+                ],
+                "why": "الدليل: تنطلق المنصة في سبتمبر."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les cinq textes aux titres. Cinq restent inutilisés.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Les lettres sont numérisées en premier.",
+              "Deux spécialistes vérifient chaque copie.",
+              "Les métadonnées sont publiques.",
+              "Les noms privés restent masqués.",
+              "La plateforme démarre en septembre."
+            ]
+          },
+          "en": {
+            "instruction": "Match five texts to headings. Five remain unused.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Letters are digitised first.",
+              "Two specialists review each transcription.",
+              "Metadata are made public.",
+              "Private names remain restricted for now.",
+              "The platform launches in September."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق النصوص الخمسة بالعناوين وتبقى خمسة.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "ترقمن الرسائل أولا.",
+              "يراجع مختصان كل نسخة.",
+              "تنشر البيانات الوصفية.",
+              "تبقى الأسماء الخاصة محجوبة مؤقتا.",
+              "تنطلق المنصة في سبتمبر."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "1",
+            "body": "Das Archiv digitalisiert zuerst Briefe."
+          },
+          {
+            "title": "2",
+            "body": "Zwei Fachkräfte prüfen jede Abschrift."
+          },
+          {
+            "title": "3",
+            "body": "Die Metadaten werden offen bereitgestellt."
+          },
+          {
+            "title": "4",
+            "body": "Private Namen bleiben vorerst gesperrt."
+          },
+          {
+            "title": "5",
+            "body": "Die Plattform startet im September."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 3 · Wortteile",
+        "instruction": "Ergänzen Sie die fehlenden Buchstaben (höchstens drei).",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-11",
+            "prompt": "Ergänzen Sie das Zeilenende 1.",
+            "options": [],
+            "answer": "es",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „kleines“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 1.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « kleines »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 1.",
+                "options": [],
+                "why": "The word at the end of the line is “kleines”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 1.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «kleines»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-12",
+            "prompt": "Ergänzen Sie das Zeilenende 2.",
+            "options": [],
+            "answer": "rt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „digitalisiert“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 2.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « digitalisiert »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 2.",
+                "options": [],
+                "why": "The word at the end of the line is “digitalisiert”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 2.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «digitalisiert»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-13",
+            "prompt": "Ergänzen Sie das Zeilenende 3.",
+            "options": [],
+            "answer": "i",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „dabei“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 3.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « dabei »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 3.",
+                "options": [],
+                "why": "The word at the end of the line is “dabei”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 3.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «dabei»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-14",
+            "prompt": "Ergänzen Sie das Zeilenende 4.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Namen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 4.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Namen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 4.",
+                "options": [],
+                "why": "The word at the end of the line is “Namen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 4.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Namen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-15",
+            "prompt": "Ergänzen Sie das Zeilenende 5.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Abschriften“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 5.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Abschriften »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 5.",
+                "options": [],
+                "why": "The word at the end of the line is “Abschriften”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 5.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Abschriften»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-16",
+            "prompt": "Ergänzen Sie das Zeilenende 6.",
+            "options": [],
+            "answer": "v",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Archiv“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 6.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Archiv »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 6.",
+                "options": [],
+                "why": "The word at the end of the line is “Archiv”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 6.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Archiv»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-17",
+            "prompt": "Ergänzen Sie das Zeilenende 7.",
+            "options": [],
+            "answer": "e",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Briefe“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 7.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Briefe »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 7.",
+                "options": [],
+                "why": "The word at the end of the line is “Briefe”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 7.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Briefe»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-18",
+            "prompt": "Ergänzen Sie das Zeilenende 8.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „prüfen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 8.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « prüfen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 8.",
+                "options": [],
+                "why": "The word at the end of the line is “prüfen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 8.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «prüfen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-19",
+            "prompt": "Ergänzen Sie das Zeilenende 9.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 9.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 9.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 9.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-20",
+            "prompt": "Ergänzen Sie das Zeilenende 10.",
+            "options": [],
+            "answer": "lt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „bereitgestellt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 10.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « bereitgestellt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 10.",
+                "options": [],
+                "why": "The word at the end of the line is “bereitgestellt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 10.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «bereitgestellt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-21",
+            "prompt": "Ergänzen Sie das Zeilenende 11.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „bleiben“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 11.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « bleiben »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 11.",
+                "options": [],
+                "why": "The word at the end of the line is “bleiben”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 11.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «bleiben»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-22",
+            "prompt": "Ergänzen Sie das Zeilenende 12.",
+            "options": [],
+            "answer": "rt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „gesperrt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 12.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « gesperrt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 12.",
+                "options": [],
+                "why": "The word at the end of the line is “gesperrt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 12.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «gesperrt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-23",
+            "prompt": "Ergänzen Sie das Zeilenende 13.",
+            "options": [],
+            "answer": "er",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „September“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 13.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « September »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 13.",
+                "options": [],
+                "why": "The word at the end of the line is “September”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 13.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «September»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-24",
+            "prompt": "Ergänzen Sie das Zeilenende 14.",
+            "options": [],
+            "answer": "t",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „prüft“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 14.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « prüft »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 14.",
+                "options": [],
+                "why": "The word at the end of the line is “prüft”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 14.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «prüft»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-25",
+            "prompt": "Ergänzen Sie das Zeilenende 15.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „verlassen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 15.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « verlassen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 15.",
+                "options": [],
+                "why": "The word at the end of the line is “verlassen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 15.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «verlassen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-26",
+            "prompt": "Ergänzen Sie das Zeilenende 16.",
+            "options": [],
+            "answer": "t",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „nicht“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 16.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « nicht »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 16.",
+                "options": [],
+                "why": "The word at the end of the line is “nicht”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 16.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «nicht»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-27",
+            "prompt": "Ergänzen Sie das Zeilenende 17.",
+            "options": [],
+            "answer": "be",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Quellenangabe“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 17.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Quellenangabe »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 17.",
+                "options": [],
+                "why": "The word at the end of the line is “Quellenangabe”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 17.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Quellenangabe»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-28",
+            "prompt": "Ergänzen Sie das Zeilenende 18.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 18.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 18.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 18.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-29",
+            "prompt": "Ergänzen Sie das Zeilenende 19.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 19.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 19.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 19.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-30",
+            "prompt": "Ergänzen Sie das Zeilenende 20.",
+            "options": [],
+            "answer": "ft",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „geprüft“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 20.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « geprüft »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 20.",
+                "options": [],
+                "why": "The word at the end of the line is “geprüft”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 20.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «geprüft»."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les lettres manquantes (trois au maximum).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Une petite archive numérise des lettres tout en protégeant les noms privés et en documentant leur origine. Les lettres sont numérisées en premier. Deux spécialistes vérifient chaque copie. Les métadonnées sont publiques. Les noms privés restent masqués. La plateforme démarre en septembre. Un conseil examine les autorisations. Les originaux restent aux archives. Les citations exigent une source. Les corrections sont documentées. Les droits sont vérifiés chaque année."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the missing letters (up to three).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "A small archive digitises letters while protecting private names and documenting provenance. Letters are digitised first. Two specialists review each transcription. Metadata are made public. Private names remain restricted for now. The platform launches in September. An advisory board reviews releases. Originals do not leave the archive. Quotations require a source. Corrections are documented. Access rights are reviewed annually."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الحروف الناقصة بحد أقصى ثلاثة.",
+            "titles": [
+              "مقال"
+            ],
+            "texts": [
+              "يرقمن أرشيف صغير الرسائل مع حماية الأسماء الخاصة وتوثيق المصدر. ترقمن الرسائل أولا. يراجع مختصان كل نسخة. تنشر البيانات الوصفية. تبقى الأسماء الخاصة محجوبة مؤقتا. تنطلق المنصة في سبتمبر. تراجع لجنة الإتاحة. لا تغادر الأصول الأرشيف. تحتاج الاقتباسات إلى مصدر. توثق التصحيحات. تراجع الحقوق سنويا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Zeitungsartikel",
+            "body": "Ein klein\nArchiv digitalisie\nBriefe für Forschende. Es muss dabe\nprivate Name\nschützen und die Herkunft der Abschrift\ndokumentieren. Das Archi\ndigitalisiert zuerst Brief.\nZwei Fachkräfte prüfe\njede Abschrift. Die Metadaten werde\noffen bereitgestel.\nPrivate Namen bleib\nvorerst gesper.\nDie Plattform startet im Septemb.\nEin Beirat prüf\ndie Freigaben. Originale verlass\ndas Archiv nich.\nZitate benötigen eine Quellenanga.\nKorrekturen werde\ndokumentiert. Zugriffsrechte werde\njährlich geprü."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 4 · Werbebrief",
+        "instruction": "Ergänzen Sie jede Lücke mit einem Wort.",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-31",
+            "prompt": "Ergänzen Sie Lücke 1 im Werbebrief.",
+            "options": [],
+            "answer": "von",
+            "response_type": "gap",
+            "why": "Im Brief passt „von“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 1 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « von » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 1 in the letter.",
+                "options": [],
+                "why": "In this letter “von” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 1 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «von» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m09-32",
+            "prompt": "Ergänzen Sie Lücke 2 im Werbebrief.",
+            "options": [],
+            "answer": "zur",
+            "response_type": "gap",
+            "why": "Im Brief passt „zur“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 2 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « zur » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 2 in the letter.",
+                "options": [],
+                "why": "In this letter “zur” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 2 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «zur» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m09-33",
+            "prompt": "Ergänzen Sie Lücke 3 im Werbebrief.",
+            "options": [],
+            "answer": "bis",
+            "response_type": "gap",
+            "why": "Im Brief passt „bis“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 3 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « bis » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 3 in the letter.",
+                "options": [],
+                "why": "In this letter “bis” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 3 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «bis» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m09-34",
+            "prompt": "Ergänzen Sie Lücke 4 im Werbebrief.",
+            "options": [],
+            "answer": "im",
+            "response_type": "gap",
+            "why": "Im Brief passt „im“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 4 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « im » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 4 in the letter.",
+                "options": [],
+                "why": "In this letter “im” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 4 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «im» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m09-35",
+            "prompt": "Ergänzen Sie Lücke 5 im Werbebrief.",
+            "options": [],
+            "answer": "im",
+            "response_type": "gap",
+            "why": "Im Brief passt „im“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 5 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « im » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 5 in the letter.",
+                "options": [],
+                "why": "In this letter “im” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 5 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «im» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m09-36",
+            "prompt": "Ergänzen Sie Lücke 6 im Werbebrief.",
+            "options": [],
+            "answer": "an",
+            "response_type": "gap",
+            "why": "Im Brief passt „an“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 6 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « an » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 6 in the letter.",
+                "options": [],
+                "why": "In this letter “an” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 6 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «an» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m09-37",
+            "prompt": "Ergänzen Sie Lücke 7 im Werbebrief.",
+            "options": [],
+            "answer": "dokumentiert",
+            "response_type": "gap",
+            "why": "Im Brief passt „dokumentiert“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 7 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « dokumentiert » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 7 in the letter.",
+                "options": [],
+                "why": "In this letter “dokumentiert” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 7 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «dokumentiert» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m09-38",
+            "prompt": "Ergänzen Sie Lücke 8 im Werbebrief.",
+            "options": [],
+            "answer": "im",
+            "response_type": "gap",
+            "why": "Im Brief passt „im“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 8 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « im » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 8 in the letter.",
+                "options": [],
+                "why": "In this letter “im” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 8 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «im» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m09-39",
+            "prompt": "Ergänzen Sie Lücke 9 im Werbebrief.",
+            "options": [],
+            "answer": "an",
+            "response_type": "gap",
+            "why": "Im Brief passt „an“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 9 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « an » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 9 in the letter.",
+                "options": [],
+                "why": "In this letter “an” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 9 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «an» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m09-40",
+            "prompt": "Ergänzen Sie Lücke 10 im Werbebrief.",
+            "options": [],
+            "answer": "für",
+            "response_type": "gap",
+            "why": "Im Brief passt „für“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 10 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « für » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 10 in the letter.",
+                "options": [],
+                "why": "In this letter “für” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 10 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «für» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez chaque lacune par un mot.",
+            "titles": [
+              "Lettre publicitaire"
+            ],
+            "texts": [
+              "L’archive numérise d’abord les lettres. Deux spécialistes vérifient chaque copie. Les métadonnées sont publiques, les noms privés masqués. Lancement en septembre. Un conseil examine les autorisations. Les originaux restent aux archives. Les citations nécessitent une source."
+            ]
+          },
+          "en": {
+            "instruction": "Fill each gap with one word.",
+            "titles": [
+              "Advertising letter"
+            ],
+            "texts": [
+              "Letters are digitised first. Two specialists check each copy. Metadata are public, private names restricted. Launch is in September. A board reviews releases. Originals stay in the archive. Quotations require a source."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل كل فراغ بكلمة واحدة.",
+            "titles": [
+              "رسالة إعلانية"
+            ],
+            "texts": [
+              "ترقمن الرسائل أولا. يراجع مختصان كل نسخة. البيانات الوصفية عامة والأسماء الخاصة محجوبة. الإطلاق في سبتمبر. تراجع لجنة الإتاحة. تبقى الأصول في الأرشيف. تحتاج الاقتباسات مصدرا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Werbebrief",
+            "body": "Sehr geehrte Forschende, das Archiv digitalisiert zunächst Briefe. Jede Abschrift wird ___ (1) zwei Fachkräften geprüft. Metadaten stehen frei ___ (2) Verfügung. Private Namen bleiben vorerst gesperrt, ___ (3) die Freigabe geprüft ist. Die Plattform startet ___ (4) September. Originale bleiben ___ (5) Archiv. Geben Sie bei Zitaten eine Quelle ___ (6). Korrekturen werden sorgfältig ___ (7). Die Rechte werden einmal ___ (8) Jahr geprüft. Wenden Sie sich bei Fragen ___ (9) den Beirat. Wir danken Ihnen ___ (10) Ihre Mitarbeit."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Radiosendung",
+        "instruction": "Hören Sie zweimal und entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-41",
+            "prompt": "Das Archiv digitalisiert zuerst Briefe.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Das Archiv digitalisiert zuerst Briefe.",
+            "evidence": "Das Archiv digitalisiert zuerst Briefe.",
+            "translations": {
+              "fr": {
+                "prompt": "Les lettres sont numérisées en premier.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les lettres sont numérisées en premier."
+              },
+              "en": {
+                "prompt": "Letters are digitised first.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Letters are digitised first."
+              },
+              "ar": {
+                "prompt": "ترقمن الرسائل أولا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ترقمن الرسائل أولا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-42",
+            "prompt": "Jede Abschrift prüft nur eine Fachkraft.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Zwei Fachkräfte prüfen jede Abschrift.",
+            "evidence": "Zwei Fachkräfte prüfen jede Abschrift.",
+            "translations": {
+              "fr": {
+                "prompt": "Une seule personne vérifie chaque transcription.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Deux spécialistes vérifient chaque copie."
+              },
+              "en": {
+                "prompt": "Only one specialist checks each transcript.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Two specialists review each transcription."
+              },
+              "ar": {
+                "prompt": "يراجع كل نسخة مختص واحد.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يراجع مختصان كل نسخة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-43",
+            "prompt": "Die Metadaten werden offen bereitgestellt.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Metadaten werden offen bereitgestellt.",
+            "evidence": "Die Metadaten werden offen bereitgestellt.",
+            "translations": {
+              "fr": {
+                "prompt": "Les métadonnées sont publiques.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les métadonnées sont publiques."
+              },
+              "en": {
+                "prompt": "Metadata are made public.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Metadata are made public."
+              },
+              "ar": {
+                "prompt": "تنشر البيانات الوصفية.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تنشر البيانات الوصفية."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-44",
+            "prompt": "Private Namen sind sofort öffentlich.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Private Namen bleiben vorerst gesperrt.",
+            "evidence": "Private Namen bleiben vorerst gesperrt.",
+            "translations": {
+              "fr": {
+                "prompt": "Les noms privés sont immédiatement publics.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les noms privés restent masqués."
+              },
+              "en": {
+                "prompt": "Private names are public immediately.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Private names remain restricted for now."
+              },
+              "ar": {
+                "prompt": "تنشر الأسماء الخاصة فورا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تبقى الأسماء الخاصة محجوبة مؤقتا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-45",
+            "prompt": "Die Plattform startet im September.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Plattform startet im September.",
+            "evidence": "Die Plattform startet im September.",
+            "translations": {
+              "fr": {
+                "prompt": "La plateforme démarre en septembre.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La plateforme démarre en septembre."
+              },
+              "en": {
+                "prompt": "The platform launches in September.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The platform launches in September."
+              },
+              "ar": {
+                "prompt": "تنطلق المنصة في سبتمبر.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تنطلق المنصة في سبتمبر."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-46",
+            "prompt": "Ein Beirat ist an der Freigabe nicht beteiligt.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ein Beirat prüft die Freigaben.",
+            "evidence": "Ein Beirat prüft die Freigaben.",
+            "translations": {
+              "fr": {
+                "prompt": "Le conseil ne participe pas aux autorisations.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Un conseil examine les autorisations."
+              },
+              "en": {
+                "prompt": "The board does not review release decisions.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: An advisory board reviews releases."
+              },
+              "ar": {
+                "prompt": "لا يشارك المجلس في قرارات الإتاحة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تراجع لجنة الإتاحة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-47",
+            "prompt": "Zu Beginn stellte das Team den Plan vor. Das Archiv digitalisiert zuerst Briefe.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Zu Beginn stellte das Team den Plan vor. Das Archiv digitalisiert zuerst Briefe.",
+            "evidence": "Zu Beginn stellte das Team den Plan vor. Das Archiv digitalisiert zuerst Briefe.",
+            "translations": {
+              "fr": {
+                "prompt": "Au début, l’équipe présente le plan. Les lettres sont numérisées en premier.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Au début, l’équipe présente le plan. Les lettres sont numérisées en premier."
+              },
+              "en": {
+                "prompt": "First the team presented the plan. Letters are digitised first.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: First the team presented the plan. Letters are digitised first."
+              },
+              "ar": {
+                "prompt": "قدم الفريق الخطة أولا. ترقمن الرسائل أولا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: قدم الفريق الخطة أولا. ترقمن الرسائل أولا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-48",
+            "prompt": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Zwei Fachkräfte prüfen jede Abschrift.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Zwei Fachkräfte prüfen jede Abschrift.",
+            "evidence": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Zwei Fachkräfte prüfen jede Abschrift.",
+            "translations": {
+              "fr": {
+                "prompt": "Ensuite, on a vérifié le fonctionnement. Deux spécialistes vérifient chaque copie.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Ensuite, on a vérifié le fonctionnement. Deux spécialistes vérifient chaque copie."
+              },
+              "en": {
+                "prompt": "Next the process was checked. Two specialists review each transcription.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Next the process was checked. Two specialists review each transcription."
+              },
+              "ar": {
+                "prompt": "ثم فحص الفريق سير العمل. يراجع مختصان كل نسخة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ثم فحص الفريق سير العمل. يراجع مختصان كل نسخة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-49",
+            "prompt": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "evidence": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "translations": {
+              "fr": {
+                "prompt": "Une fiche a été préparée pour tous.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Une fiche a été préparée pour tous."
+              },
+              "en": {
+                "prompt": "A sheet was prepared so everyone had the same information.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: A sheet was prepared so everyone had the same information."
+              },
+              "ar": {
+                "prompt": "أعدت ورقة ليحصل الجميع على المعلومات نفسها.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: أعدت ورقة ليحصل الجميع على المعلومات نفسها."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-50",
+            "prompt": "Anschließend wurde die Durchführung vorbereitet. Die Metadaten werden offen bereitgestellt.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Anschließend wurde die Durchführung vorbereitet. Die Metadaten werden offen bereitgestellt.",
+            "evidence": "Anschließend wurde die Durchführung vorbereitet. Die Metadaten werden offen bereitgestellt.",
+            "translations": {
+              "fr": {
+                "prompt": "Puis la mise en œuvre a été préparée. Les métadonnées sont publiques.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Puis la mise en œuvre a été préparée. Les métadonnées sont publiques."
+              },
+              "en": {
+                "prompt": "Implementation was then prepared. Metadata are made public.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Implementation was then prepared. Metadata are made public."
+              },
+              "ar": {
+                "prompt": "ثم أعد التنفيذ. تنشر البيانات الوصفية.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثم أعد التنفيذ. تنشر البيانات الوصفية."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez deux fois et choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen twice and choose true or false."
+          },
+          "ar": {
+            "instruction": "استمع مرتين واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Ein kleines Archiv digitalisiert Briefe für Forschende. Es muss dabei private Namen schützen und die Herkunft der Abschriften dokumentieren.\nDas Archiv digitalisiert zuerst Briefe.\nZwei Fachkräfte prüfen jede Abschrift.\nDie Metadaten werden offen bereitgestellt.\nPrivate Namen bleiben vorerst gesperrt.\nDie Plattform startet im September.\nEin Beirat prüft die Freigaben.\nZu Beginn stellte das Team den Plan vor. Das Archiv digitalisiert zuerst Briefe.\nIm nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Zwei Fachkräfte prüfen jede Abschrift.\nDamit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.\nAnschließend wurde die Durchführung vorbereitet. Die Metadaten werden offen bereitgestellt.",
+        "audio_translations": {
+          "fr": "Une petite archive numérise des lettres tout en protégeant les noms privés et en documentant leur origine.\nLes lettres sont numérisées en premier.\nDeux spécialistes vérifient chaque copie.\nLes métadonnées sont publiques.\nLes noms privés restent masqués.\nLa plateforme démarre en septembre.\nUn conseil examine les autorisations.\nAu début, l’équipe présente le plan. Les lettres sont numérisées en premier.\nEnsuite, on a vérifié le fonctionnement. Deux spécialistes vérifient chaque copie.\nUne fiche a été préparée pour tous.\nPuis la mise en œuvre a été préparée. Les métadonnées sont publiques.",
+          "en": "A small archive digitises letters while protecting private names and documenting provenance.\nLetters are digitised first.\nTwo specialists review each transcription.\nMetadata are made public.\nPrivate names remain restricted for now.\nThe platform launches in September.\nAn advisory board reviews releases.\nFirst the team presented the plan. Letters are digitised first.\nNext the process was checked. Two specialists review each transcription.\nA sheet was prepared so everyone had the same information.\nImplementation was then prepared. Metadata are made public.",
+          "ar": "يرقمن أرشيف صغير الرسائل مع حماية الأسماء الخاصة وتوثيق المصدر.\nترقمن الرسائل أولا.\nيراجع مختصان كل نسخة.\nتنشر البيانات الوصفية.\nتبقى الأسماء الخاصة محجوبة مؤقتا.\nتنطلق المنصة في سبتمبر.\nتراجع لجنة الإتاحة.\nقدم الفريق الخطة أولا. ترقمن الرسائل أولا.\nثم فحص الفريق سير العمل. يراجع مختصان كل نسخة.\nأعدت ورقة ليحصل الجميع على المعلومات نفسها.\nثم أعد التنفيذ. تنشر البيانات الوصفية."
+        },
+        "audio_exam": {
+          "listen_count": 2,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Vergleichsgespräch",
+        "instruction": "Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-51",
+            "prompt": "Welche Angabe gilt für Angebot A bei Beginn?",
+            "options": [
+              "9 Uhr",
+              "11 Uhr",
+              "14 Uhr"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Beginn? B: A: 9 Uhr, B: 11 Uhr, C: 14 Uhr.",
+            "evidence": "A: Was gilt bei Beginn? B: A: 9 Uhr, B: 11 Uhr, C: 14 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : début ?",
+                "options": [
+                  "9 Uhr",
+                  "11 Uhr",
+                  "14 Uhr"
+                ],
+                "why": "Passage justificatif : A : Pour début ? B : A : 9 Uhr, B : 11 Uhr, C : 14 Uhr."
+              },
+              "en": {
+                "prompt": "What is start for offer A?",
+                "options": [
+                  "9 Uhr",
+                  "11 Uhr",
+                  "14 Uhr"
+                ],
+                "why": "Evidence: A: What about start? B: A: 9 Uhr, B: 11 Uhr, C: 14 Uhr."
+              },
+              "ar": {
+                "prompt": "ما قيمة البداية للعرض A؟",
+                "options": [
+                  "9 Uhr",
+                  "11 Uhr",
+                  "14 Uhr"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 9 Uhr، ب 11 Uhr، ج 14 Uhr."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-52",
+            "prompt": "Welche Angabe gilt für Angebot B bei Preis?",
+            "options": [
+              "10 Euro",
+              "30 Euro",
+              "20 Euro"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Preis? B: A: 20 Euro, B: 30 Euro, C: 10 Euro.",
+            "evidence": "A: Was gilt bei Preis? B: A: 20 Euro, B: 30 Euro, C: 10 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : prix ?",
+                "options": [
+                  "10 Euro",
+                  "30 Euro",
+                  "20 Euro"
+                ],
+                "why": "Passage justificatif : A : Pour prix ? B : A : 20 Euro, B : 30 Euro, C : 10 Euro."
+              },
+              "en": {
+                "prompt": "What is price for offer B?",
+                "options": [
+                  "10 Euro",
+                  "30 Euro",
+                  "20 Euro"
+                ],
+                "why": "Evidence: A: What about price? B: A: 20 Euro, B: 30 Euro, C: 10 Euro."
+              },
+              "ar": {
+                "prompt": "ما قيمة السعر للعرض B؟",
+                "options": [
+                  "10 Euro",
+                  "30 Euro",
+                  "20 Euro"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 20 Euro، ب 30 Euro، ج 10 Euro."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-53",
+            "prompt": "Welche Angabe gilt für Angebot C bei Umfang?",
+            "options": [
+              "15 Seiten",
+              "5 Seiten",
+              "10 Seiten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Umfang? B: A: 15 Seiten, B: 5 Seiten, C: 10 Seiten.",
+            "evidence": "A: Was gilt bei Umfang? B: A: 15 Seiten, B: 5 Seiten, C: 10 Seiten.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : quantité ?",
+                "options": [
+                  "15 Seiten",
+                  "5 Seiten",
+                  "10 Seiten"
+                ],
+                "why": "Passage justificatif : A : Pour quantité ? B : A : 15 Seiten, B : 5 Seiten, C : 10 Seiten."
+              },
+              "en": {
+                "prompt": "What is quantity for offer C?",
+                "options": [
+                  "15 Seiten",
+                  "5 Seiten",
+                  "10 Seiten"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 15 Seiten, B: 5 Seiten, C: 10 Seiten."
+              },
+              "ar": {
+                "prompt": "ما قيمة الكمية للعرض C؟",
+                "options": [
+                  "15 Seiten",
+                  "5 Seiten",
+                  "10 Seiten"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 15 Seiten، ب 5 Seiten، ج 10 Seiten."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-54",
+            "prompt": "Welche Angabe gilt für Angebot A bei Dauer?",
+            "options": [
+              "90 Minuten",
+              "60 Minuten",
+              "30 Minuten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Dauer? B: A: 30 Minuten, B: 60 Minuten, C: 90 Minuten.",
+            "evidence": "A: Was gilt bei Dauer? B: A: 30 Minuten, B: 60 Minuten, C: 90 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : durée ?",
+                "options": [
+                  "90 Minuten",
+                  "60 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "Passage justificatif : A : Pour durée ? B : A : 30 Minuten, B : 60 Minuten, C : 90 Minuten."
+              },
+              "en": {
+                "prompt": "What is duration for offer A?",
+                "options": [
+                  "90 Minuten",
+                  "60 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 30 Minuten, B: 60 Minuten, C: 90 Minuten."
+              },
+              "ar": {
+                "prompt": "ما قيمة المدة للعرض A؟",
+                "options": [
+                  "90 Minuten",
+                  "60 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 30 Minuten، ب 60 Minuten، ج 90 Minuten."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-55",
+            "prompt": "Welche Angabe gilt für Angebot B bei Zusatzangabe?",
+            "options": [
+              "1 Woche",
+              "3 Wochen",
+              "2 Wochen"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 2 Wochen, B: 3 Wochen, C: 1 Woche.",
+            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 2 Wochen, B: 3 Wochen, C: 1 Woche.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : précision ?",
+                "options": [
+                  "1 Woche",
+                  "3 Wochen",
+                  "2 Wochen"
+                ],
+                "why": "Passage justificatif : A : Pour précision ? B : A : 2 Wochen, B : 3 Wochen, C : 1 Woche."
+              },
+              "en": {
+                "prompt": "What is additional detail for offer B?",
+                "options": [
+                  "1 Woche",
+                  "3 Wochen",
+                  "2 Wochen"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 2 Wochen, B: 3 Wochen, C: 1 Woche."
+              },
+              "ar": {
+                "prompt": "ما قيمة تفصيل إضافي للعرض B؟",
+                "options": [
+                  "1 Woche",
+                  "3 Wochen",
+                  "2 Wochen"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 2 Wochen، ب 3 Wochen، ج 1 Woche."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-56",
+            "prompt": "Welche Angebote enthalten Quellenprüfung?",
+            "options": [
+              "A",
+              "C",
+              "AC",
+              "BC",
+              "ABC",
+              "AB",
+              "B"
+            ],
+            "answer": 6,
+            "why": "Beleg: A: Und Quellenprüfung? B: Das bieten B an.",
+            "evidence": "A: Und Quellenprüfung? B: Das bieten B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent vérification des sources ?",
+                "options": [
+                  "A",
+                  "C",
+                  "AC",
+                  "BC",
+                  "ABC",
+                  "AB",
+                  "B"
+                ],
+                "why": "Passage justificatif : A : Et vérification des sources ? B : Offres B."
+              },
+              "en": {
+                "prompt": "Which offers include source check?",
+                "options": [
+                  "A",
+                  "C",
+                  "AC",
+                  "BC",
+                  "ABC",
+                  "AB",
+                  "B"
+                ],
+                "why": "Evidence: A: And source check? B: Offers B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل فحص المصادر؟",
+                "options": [
+                  "A",
+                  "C",
+                  "AC",
+                  "BC",
+                  "ABC",
+                  "AB",
+                  "B"
+                ],
+                "why": "الدليل: أ: وماذا عن فحص المصادر؟ ب: العروض B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-57",
+            "prompt": "Welche Angebote enthalten Namensschutz?",
+            "options": [
+              "A",
+              "AC",
+              "AB",
+              "C",
+              "ABC",
+              "B",
+              "BC"
+            ],
+            "answer": 6,
+            "why": "Beleg: A: Und Namensschutz? B: Das bieten B, C an.",
+            "evidence": "A: Und Namensschutz? B: Das bieten B, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent protection des noms ?",
+                "options": [
+                  "A",
+                  "AC",
+                  "AB",
+                  "C",
+                  "ABC",
+                  "B",
+                  "BC"
+                ],
+                "why": "Passage justificatif : A : Et protection des noms ? B : Offres B, C."
+              },
+              "en": {
+                "prompt": "Which offers include name protection?",
+                "options": [
+                  "A",
+                  "AC",
+                  "AB",
+                  "C",
+                  "ABC",
+                  "B",
+                  "BC"
+                ],
+                "why": "Evidence: A: And name protection? B: Offers B, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل حماية الأسماء؟",
+                "options": [
+                  "A",
+                  "AC",
+                  "AB",
+                  "C",
+                  "ABC",
+                  "B",
+                  "BC"
+                ],
+                "why": "الدليل: أ: وماذا عن حماية الأسماء؟ ب: العروض B, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-58",
+            "prompt": "Welche Angebote enthalten Digitalisierung?",
+            "options": [
+              "ABC",
+              "B",
+              "C",
+              "BC",
+              "AB",
+              "A",
+              "AC"
+            ],
+            "answer": 4,
+            "why": "Beleg: A: Und Digitalisierung? B: Das bieten A, B an.",
+            "evidence": "A: Und Digitalisierung? B: Das bieten A, B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent numérisation ?",
+                "options": [
+                  "ABC",
+                  "B",
+                  "C",
+                  "BC",
+                  "AB",
+                  "A",
+                  "AC"
+                ],
+                "why": "Passage justificatif : A : Et numérisation ? B : Offres A, B."
+              },
+              "en": {
+                "prompt": "Which offers include digitisation?",
+                "options": [
+                  "ABC",
+                  "B",
+                  "C",
+                  "BC",
+                  "AB",
+                  "A",
+                  "AC"
+                ],
+                "why": "Evidence: A: And digitisation? B: Offers A, B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل رقمنة؟",
+                "options": [
+                  "ABC",
+                  "B",
+                  "C",
+                  "BC",
+                  "AB",
+                  "A",
+                  "AC"
+                ],
+                "why": "الدليل: أ: وماذا عن رقمنة؟ ب: العروض A, B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-59",
+            "prompt": "Welche Angebote enthalten Beratung?",
+            "options": [
+              "AC",
+              "B",
+              "C",
+              "ABC",
+              "A",
+              "BC",
+              "AB"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Und Beratung? B: Das bieten C an.",
+            "evidence": "A: Und Beratung? B: Das bieten C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent conseil ?",
+                "options": [
+                  "AC",
+                  "B",
+                  "C",
+                  "ABC",
+                  "A",
+                  "BC",
+                  "AB"
+                ],
+                "why": "Passage justificatif : A : Et conseil ? B : Offres C."
+              },
+              "en": {
+                "prompt": "Which offers include consultation?",
+                "options": [
+                  "AC",
+                  "B",
+                  "C",
+                  "ABC",
+                  "A",
+                  "BC",
+                  "AB"
+                ],
+                "why": "Evidence: A: And consultation? B: Offers C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل استشارة؟",
+                "options": [
+                  "AC",
+                  "B",
+                  "C",
+                  "ABC",
+                  "A",
+                  "BC",
+                  "AB"
+                ],
+                "why": "الدليل: أ: وماذا عن استشارة؟ ب: العروض C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m09-60",
+            "prompt": "Welche Angebote enthalten Jahreszugang?",
+            "options": [
+              "BC",
+              "ABC",
+              "AB",
+              "AC",
+              "A",
+              "B",
+              "C"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Und Jahreszugang? B: Das bieten A, C an.",
+            "evidence": "A: Und Jahreszugang? B: Das bieten A, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent accès annuel ?",
+                "options": [
+                  "BC",
+                  "ABC",
+                  "AB",
+                  "AC",
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "why": "Passage justificatif : A : Et accès annuel ? B : Offres A, C."
+              },
+              "en": {
+                "prompt": "Which offers include annual access?",
+                "options": [
+                  "BC",
+                  "ABC",
+                  "AB",
+                  "AC",
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "why": "Evidence: A: And annual access? B: Offers A, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل وصول سنوي؟",
+                "options": [
+                  "BC",
+                  "ABC",
+                  "AB",
+                  "AC",
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "why": "الدليل: أ: وماذا عن وصول سنوي؟ ب: العروض A, C."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes."
+          },
+          "en": {
+            "instruction": "Listen once and compare the three offers. Select the matching information."
+          },
+          "ar": {
+            "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
+          }
+        },
+        "audio_transcript": "A: Wir vergleichen heute drei Archivdienste. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 9 Uhr, B: 11 Uhr, C: 14 Uhr.\nA: Was gilt bei Preis? B: A: 20 Euro, B: 30 Euro, C: 10 Euro.\nA: Was gilt bei Umfang? B: A: 15 Seiten, B: 5 Seiten, C: 10 Seiten.\nA: Was gilt bei Dauer? B: A: 30 Minuten, B: 60 Minuten, C: 90 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 2 Wochen, B: 3 Wochen, C: 1 Woche.\nA: Und Quellenprüfung? B: Das bieten B an.\nA: Und Namensschutz? B: Das bieten B, C an.\nA: Und Digitalisierung? B: Das bieten A, B an.\nA: Und Beratung? B: Das bieten C an.\nA: Und Jahreszugang? B: Das bieten A, C an.",
+        "audio_translations": {
+          "fr": "A : Comparons trois services d’archives. B : Regardons les détails.\nA : Pour début ? B : A : 9 Uhr, B : 11 Uhr, C : 14 Uhr.\nA : Pour prix ? B : A : 20 Euro, B : 30 Euro, C : 10 Euro.\nA : Pour quantité ? B : A : 15 Seiten, B : 5 Seiten, C : 10 Seiten.\nA : Pour durée ? B : A : 30 Minuten, B : 60 Minuten, C : 90 Minuten.\nA : Pour précision ? B : A : 2 Wochen, B : 3 Wochen, C : 1 Woche.\nA : Et vérification des sources ? B : Offres B.\nA : Et protection des noms ? B : Offres B, C.\nA : Et numérisation ? B : Offres A, B.\nA : Et conseil ? B : Offres C.\nA : Et accès annuel ? B : Offres A, C.",
+          "en": "A: Let us compare three archive services. B: Let us check the details.\nA: What about start? B: A: 9 Uhr, B: 11 Uhr, C: 14 Uhr.\nA: What about price? B: A: 20 Euro, B: 30 Euro, C: 10 Euro.\nA: What about quantity? B: A: 15 Seiten, B: 5 Seiten, C: 10 Seiten.\nA: What about duration? B: A: 30 Minuten, B: 60 Minuten, C: 90 Minuten.\nA: What about additional detail? B: A: 2 Wochen, B: 3 Wochen, C: 1 Woche.\nA: And source check? B: Offers B.\nA: And name protection? B: Offers B, C.\nA: And digitisation? B: Offers A, B.\nA: And consultation? B: Offers C.\nA: And annual access? B: Offers A, C.",
+          "ar": "أ: نقارن اليوم ثلاث خدمات أرشيف. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 9 Uhr، ب 11 Uhr، ج 14 Uhr.\nأ: ماذا عن السعر؟ ب: أ 20 Euro، ب 30 Euro، ج 10 Euro.\nأ: ماذا عن الكمية؟ ب: أ 15 Seiten، ب 5 Seiten، ج 10 Seiten.\nأ: ماذا عن المدة؟ ب: أ 30 Minuten، ب 60 Minuten، ج 90 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 2 Wochen، ب 3 Wochen، ج 1 Woche.\nأ: وماذا عن فحص المصادر؟ ب: العروض B.\nأ: وماذا عن حماية الأسماء؟ ب: العروض B, C.\nأ: وماذا عن رقمنة؟ ب: العروض A, B.\nأ: وماذا عن استشارة؟ ب: العروض C.\nأ: وماذا عن وصول سنوي؟ ب: العروض A, C."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-62",
+            "prompt": "Sie haben eine Vollmacht eingereicht, aber keine Antwort erhalten. Schreiben Sie an die Sachbearbeitung.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous n’avez pas reçu de réponse après une procuration. Écrivez au service.\nDécrivez la situation, justifiez votre demande et demandez une réponse.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You submitted authorisation but received no reply. Write to the case worker.\nDescribe the situation, explain your request and ask for a reply.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "قدمت وكالة ولم تتلق ردا. اكتب للموظف المسؤول.\nصف الوضع وعلل طلبك واطلب ردا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-63",
+            "prompt": "Sollten Märkte Lieferungen nur morgens erlauben?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il limiter les livraisons au matin ?\nRédigez un avis avec des exemples et une conclusion.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should markets restrict deliveries to mornings?\nWrite an opinion with examples and a conclusion.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تقتصر التوصيلات على الصباح؟\nاكتب رأيا مع أمثلة وخلاصة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Informationsgespräch",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-64",
+            "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten Behörden nur noch digitale Termine anbieten?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous rencontrez une personne en voyage. Parlez de votre destination et conseillez-vous sur le thème :\nFaut-il proposer uniquement des rendez-vous numériques ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "You meet someone while travelling. Discuss your destination and advise each other on:\nShould offices only offer digital appointments?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تلتقي شخصا أثناء السفر. تحدثا عن الوجهة وتبادلا النصائح حول:\nهل تعتمد المكاتب المواعيد الرقمية فقط؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Bildbesprechung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-61",
+            "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten Behörden nur noch digitale Termine anbieten?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Décrivez et interprétez l’image. Formulez des hypothèses et justifiez votre avis.\nFaut-il proposer uniquement des rendez-vous numériques ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "Describe and interpret the picture. Make assumptions and justify your view.\nShould offices only offer digital appointments?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "صف الصورة وفسرها وقدم تخميناتك وعلل رأيك.\nهل تعتمد المكاتب المواعيد الرقمية فقط؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        },
+        "texts": [
+          {
+            "title": "Bild",
+            "body": ""
+          }
+        ],
+        "image": "/exam-center/b2/oesd-scenes/m09.svg"
+      },
+      {
+        "title": "Aufgabe 3 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m09-65",
+            "prompt": "Sollten Behörden nur noch digitale Termine anbieten?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il proposer uniquement des rendez-vous numériques ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should offices only offer digital appointments?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تعتمد المكاتب المواعيد الرقمية فقط؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

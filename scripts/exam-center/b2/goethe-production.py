@@ -63,4 +63,6 @@ for i,(topic,points,msg,mp,oral) in enumerate(data,1):
     speech={l: L(oral)[l]+'\n'+suffix[l] for l in suffix}
     discussion=L("Sollte man dafür öffentliche Mittel einsetzen? Tauschen Sie Argumente aus und reagieren Sie auf Ihren Partner.|Faut-il des fonds publics ? Échangez des arguments et réagissez à votre partenaire.|Should public funds support this? Exchange arguments and respond to your partner.|هل تستخدم أموال عامة؟ تبادلوا الحجج وردوا على الشريك.")
     discussion={l:L(oral)[l]+'\n'+discussion[l] for l in discussion}
+    choice=L("Oder Thema B\nWählen Sie eines der beiden Themen für Ihre Präsentation.|Ou sujet B\nChoisissez un des deux sujets.|Or topic B\nChoose one of the two presentation topics.|أو الموضوع ب\nاختر أحد الموضوعين للعرض.")
+    speech={l:speech[l]+'\n\n'+choice[l]+'\n'+t[l] for l in speech}
     PRODUCTION[i]=([t,task(msg,mp)],[speech,discussion])

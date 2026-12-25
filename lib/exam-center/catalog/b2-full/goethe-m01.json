@@ -1,7 +1,7 @@
 {
   "lesen": {
-    "title": "Lesen",
-    "skill": "Lesen",
+    "title": "lesen",
+    "skill": "lesen",
     "minutes": 65,
     "parts": [
       {
@@ -190,7 +190,7 @@
           },
           {
             "id": "goethe-b2-m01-5",
-            "prompt": "Wer braucht Unterstützung bei: Lernplatz ohne Anmeldung",
+            "prompt": "Besuch zwischen Schichten",
             "options": [
               "Person A",
               "Person C",
@@ -198,89 +198,44 @@
               "Person B"
             ],
             "answer": 0,
-            "why": "Ich komme zum Lernen her, weil meine Wohnung laut ist. Einen Platz reserviere ich nie, denn mein Dienstplan ändert sich oft.",
-            "evidence": "Ich komme zum Lernen her, weil meine Wohnung laut ist. Einen Platz reserviere ich nie, denn mein Dienstplan ändert sich oft.",
+            "why": "Am liebsten komme ich zwischen zwei Schichten, ohne vorher zu buchen.",
+            "evidence": "Am liebsten komme ich zwischen zwei Schichten, ohne vorher zu buchen.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Place sans inscription",
+                "prompt": "Visite entre services",
                 "options": [
                   "Personne A",
                   "Personne C",
                   "Personne D",
                   "Personne B"
                 ],
-                "why": "Je viens étudier car mon logement est bruyant. Je ne réserve jamais car mes horaires changent souvent."
+                "why": "Je viens entre deux services sans réserver."
               },
               "en": {
-                "prompt": "Who needs support for: Desk without booking",
+                "prompt": "Visits between shifts",
                 "options": [
                   "Person A",
                   "Person C",
                   "Person D",
                   "Person B"
                 ],
-                "why": "I study here because my flat is noisy. I never book because my shifts change often."
+                "why": "I come between shifts without booking."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في مكان دون حجز",
+                "prompt": "زيارة بين المناوبات",
                 "options": [
                   "الشخص A",
                   "الشخص C",
                   "الشخص D",
                   "الشخص B"
                 ],
-                "why": "آتي للدراسة لأن منزلي صاخب. لا أحجز لأن مناوباتي تتغير كثيرا."
+                "why": "آتي بين المناوبات دون حجز."
               }
             }
           },
           {
             "id": "goethe-b2-m01-6",
-            "prompt": "Wer braucht Unterstützung bei: Spiele für Kinder",
-            "options": [
-              "Person A",
-              "Person D",
-              "Person C",
-              "Person B"
-            ],
-            "answer": 2,
-            "why": "Ich betreue die Kindergruppe am Samstag. Die Spiele können wir inzwischen ausleihen und später gemeinsam ausprobieren.",
-            "evidence": "Ich betreue die Kindergruppe am Samstag. Die Spiele können wir inzwischen ausleihen und später gemeinsam ausprobieren.",
-            "translations": {
-              "fr": {
-                "prompt": "Qui a besoin de soutien pour : Jeux pour enfants",
-                "options": [
-                  "Personne A",
-                  "Personne D",
-                  "Personne C",
-                  "Personne B"
-                ],
-                "why": "J’encadre le groupe d’enfants le samedi. Nous pouvons désormais emprunter les jeux et les essayer ensemble plus tard."
-              },
-              "en": {
-                "prompt": "Who needs support for: Children’s games",
-                "options": [
-                  "Person A",
-                  "Person D",
-                  "Person C",
-                  "Person B"
-                ],
-                "why": "I supervise the Saturday children’s group. We can now borrow games and try them together later."
-              },
-              "ar": {
-                "prompt": "من يحتاج دعما في ألعاب الأطفال",
-                "options": [
-                  "الشخص A",
-                  "الشخص D",
-                  "الشخص C",
-                  "الشخص B"
-                ],
-                "why": "أشرف على مجموعة الأطفال السبت. يمكننا الآن استعارة الألعاب وتجربتها معا لاحقا."
-              }
-            }
-          },
-          {
-            "id": "goethe-b2-m01-7",
-            "prompt": "Wer braucht Unterstützung bei: vertrauliche Beratung",
+            "prompt": "Finanzfragen unter Ausschluss anderer",
             "options": [
               "Person A",
               "Person D",
@@ -288,44 +243,89 @@
               "Person B"
             ],
             "answer": 3,
-            "why": "Für meine Beratung brauche ich einen geschlossenen Raum. Die offenen Tische helfen mir wegen der vertraulichen Gespräche nicht.",
-            "evidence": "Für meine Beratung brauche ich einen geschlossenen Raum. Die offenen Tische helfen mir wegen der vertraulichen Gespräche nicht.",
+            "why": "Bei Gesprächen über persönliche Finanzen schließe ich die Tür.",
+            "evidence": "Bei Gesprächen über persönliche Finanzen schließe ich die Tür.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Conseil confidentiel",
+                "prompt": "Finances à huis clos",
                 "options": [
                   "Personne A",
                   "Personne D",
                   "Personne C",
                   "Personne B"
                 ],
-                "why": "Pour mes consultations, il me faut une salle fermée. Les tables ouvertes ne conviennent pas aux échanges confidentiels."
+                "why": "Je ferme la porte pour parler de finances personnelles."
               },
               "en": {
-                "prompt": "Who needs support for: Confidential advice",
+                "prompt": "Private financial talks",
                 "options": [
                   "Person A",
                   "Person D",
                   "Person C",
                   "Person B"
                 ],
-                "why": "I need a closed room for consultations. Open tables do not work for confidential conversations."
+                "why": "I close the door for personal finance talks."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في استشارة سرية",
+                "prompt": "مناقشات مالية خاصة",
                 "options": [
                   "الشخص A",
                   "الشخص D",
                   "الشخص C",
                   "الشخص B"
                 ],
-                "why": "أحتاج إلى غرفة مغلقة للاستشارات. لا تناسبني الطاولات المفتوحة للمحادثات السرية."
+                "why": "أغلق الباب عند مناقشة الشؤون المالية."
+              }
+            }
+          },
+          {
+            "id": "goethe-b2-m01-7",
+            "prompt": "Spiele vorab mit Eltern testen",
+            "options": [
+              "Person A",
+              "Person D",
+              "Person C",
+              "Person B"
+            ],
+            "answer": 2,
+            "why": "Die ausgeliehenen Spiele teste ich erst zu Hause mit den Eltern.",
+            "evidence": "Die ausgeliehenen Spiele teste ich erst zu Hause mit den Eltern.",
+            "translations": {
+              "fr": {
+                "prompt": "Tester avec les parents",
+                "options": [
+                  "Personne A",
+                  "Personne D",
+                  "Personne C",
+                  "Personne B"
+                ],
+                "why": "Je teste les jeux chez moi avec les parents."
+              },
+              "en": {
+                "prompt": "Test games with parents",
+                "options": [
+                  "Person A",
+                  "Person D",
+                  "Person C",
+                  "Person B"
+                ],
+                "why": "I test borrowed games at home with parents first."
+              },
+              "ar": {
+                "prompt": "تجربة الألعاب مع الأهل",
+                "options": [
+                  "الشخص A",
+                  "الشخص D",
+                  "الشخص C",
+                  "الشخص B"
+                ],
+                "why": "أجرب الألعاب في المنزل مع الأهل أولا."
               }
             }
           },
           {
             "id": "goethe-b2-m01-8",
-            "prompt": "Wer braucht Unterstützung bei: große Fotos digitalisieren",
+            "prompt": "empfindliche Plakate schützen",
             "options": [
               "Person A",
               "Person D",
@@ -333,83 +333,83 @@
               "Person C"
             ],
             "answer": 1,
-            "why": "Ich digitalisiere alte Fotos für das Stadtarchiv. Wichtig ist mir ein Scanner, der auch große Vorlagen ohne Knicken erfasst.",
-            "evidence": "Ich digitalisiere alte Fotos für das Stadtarchiv. Wichtig ist mir ein Scanner, der auch große Vorlagen ohne Knicken erfasst.",
+            "why": "Bei den alten Plakaten darf das Gerät das Papier nicht falten.",
+            "evidence": "Bei den alten Plakaten darf das Gerät das Papier nicht falten.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Numériser de grandes photos",
+                "prompt": "protéger les affiches",
                 "options": [
                   "Personne A",
                   "Personne D",
                   "Personne B",
                   "Personne C"
                 ],
-                "why": "Je numérise des photos pour les archives. Il me faut un scanner qui accepte les grands formats sans les plier."
+                "why": "L’appareil ne doit pas plier les anciennes affiches."
               },
               "en": {
-                "prompt": "Who needs support for: Digitise large photos",
+                "prompt": "Protect fragile posters",
                 "options": [
                   "Person A",
                   "Person D",
                   "Person B",
                   "Person C"
                 ],
-                "why": "I digitise old photos for the archive. I need a scanner that handles large originals without bending them."
+                "why": "The device must not crease old posters."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في رقمنة صور كبيرة",
+                "prompt": "حماية الملصقات الحساسة",
                 "options": [
                   "الشخص A",
                   "الشخص D",
                   "الشخص B",
                   "الشخص C"
                 ],
-                "why": "أرقمن صورا قديمة للأرشيف. أحتاج ماسحا يتعامل مع الأصول الكبيرة دون ثنيها."
+                "why": "يجب ألا يطوي الجهاز الملصقات القديمة."
               }
             }
           },
           {
             "id": "goethe-b2-m01-9",
-            "prompt": "Wer braucht Unterstützung bei: Spiele für Kinder",
+            "prompt": "wechselnde Arbeitszeiten",
             "options": [
               "Person D",
               "Person C",
               "Person B",
               "Person A"
             ],
-            "answer": 1,
-            "why": "Ich betreue die Kindergruppe am Samstag. Die Spiele können wir inzwischen ausleihen und später gemeinsam ausprobieren.",
-            "evidence": "Ich betreue die Kindergruppe am Samstag. Die Spiele können wir inzwischen ausleihen und später gemeinsam ausprobieren.",
+            "answer": 3,
+            "why": "Mit einem festen Wochenplan könnte ich keinen Arbeitsplatz zuverlässig buchen.",
+            "evidence": "Mit einem festen Wochenplan könnte ich keinen Arbeitsplatz zuverlässig buchen.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Jeux pour enfants",
+                "prompt": "horaires variables",
                 "options": [
                   "Personne D",
                   "Personne C",
                   "Personne B",
                   "Personne A"
                 ],
-                "why": "J’encadre le groupe d’enfants le samedi. Nous pouvons désormais emprunter les jeux et les essayer ensemble plus tard."
+                "why": "Un horaire fixe ne me permettrait pas de réserver de façon fiable."
               },
               "en": {
-                "prompt": "Who needs support for: Children’s games",
+                "prompt": "Changing shifts",
                 "options": [
                   "Person D",
                   "Person C",
                   "Person B",
                   "Person A"
                 ],
-                "why": "I supervise the Saturday children’s group. We can now borrow games and try them together later."
+                "why": "A fixed weekly plan would make reliable booking difficult."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في ألعاب الأطفال",
+                "prompt": "مناوبات متغيرة",
                 "options": [
                   "الشخص D",
                   "الشخص C",
                   "الشخص B",
                   "الشخص A"
                 ],
-                "why": "أشرف على مجموعة الأطفال السبت. يمكننا الآن استعارة الألعاب وتجربتها معا لاحقا."
+                "why": "لا أستطيع الحجز بانتظام بسبب تغير جدولي."
               }
             }
           }
@@ -418,10 +418,10 @@
           "fr": {
             "instruction": "Associez les affirmations aux personnes A–D. Une personne peut être choisie plusieurs fois.",
             "texts": [
-              "Je viens étudier car mon logement est bruyant. Je ne réserve jamais car mes horaires changent souvent.",
-              "Pour mes consultations, il me faut une salle fermée. Les tables ouvertes ne conviennent pas aux échanges confidentiels.",
-              "J’encadre le groupe d’enfants le samedi. Nous pouvons désormais emprunter les jeux et les essayer ensemble plus tard.",
-              "Je numérise des photos pour les archives. Il me faut un scanner qui accepte les grands formats sans les plier."
+              "Je viens étudier car mon logement est bruyant. Je ne réserve jamais car mes horaires changent souvent. Je viens entre deux services sans réserver. Un horaire fixe ne me permettrait pas de réserver de façon fiable.",
+              "Pour mes consultations, il me faut une salle fermée. Les tables ouvertes ne conviennent pas aux échanges confidentiels. Je ferme la porte pour parler de finances personnelles.",
+              "J’encadre le groupe d’enfants le samedi. Nous pouvons désormais emprunter les jeux et les essayer ensemble plus tard. Je teste les jeux chez moi avec les parents.",
+              "Je numérise des photos pour les archives. Il me faut un scanner qui accepte les grands formats sans les plier. L’appareil ne doit pas plier les anciennes affiches."
             ],
             "titles": [
               "Personne A",
@@ -433,10 +433,10 @@
           "en": {
             "instruction": "Match statements to people A–D. People may be used more than once.",
             "texts": [
-              "I study here because my flat is noisy. I never book because my shifts change often.",
-              "I need a closed room for consultations. Open tables do not work for confidential conversations.",
-              "I supervise the Saturday children’s group. We can now borrow games and try them together later.",
-              "I digitise old photos for the archive. I need a scanner that handles large originals without bending them."
+              "I study here because my flat is noisy. I never book because my shifts change often. I come between shifts without booking. A fixed weekly plan would make reliable booking difficult.",
+              "I need a closed room for consultations. Open tables do not work for confidential conversations. I close the door for personal finance talks.",
+              "I supervise the Saturday children’s group. We can now borrow games and try them together later. I test borrowed games at home with parents first.",
+              "I digitise old photos for the archive. I need a scanner that handles large originals without bending them. The device must not crease old posters."
             ],
             "titles": [
               "Person A",
@@ -448,10 +448,10 @@
           "ar": {
             "instruction": "طابق العبارات مع الأشخاص A–D ويمكن تكرار الشخص.",
             "texts": [
-              "آتي للدراسة لأن منزلي صاخب. لا أحجز لأن مناوباتي تتغير كثيرا.",
-              "أحتاج إلى غرفة مغلقة للاستشارات. لا تناسبني الطاولات المفتوحة للمحادثات السرية.",
-              "أشرف على مجموعة الأطفال السبت. يمكننا الآن استعارة الألعاب وتجربتها معا لاحقا.",
-              "أرقمن صورا قديمة للأرشيف. أحتاج ماسحا يتعامل مع الأصول الكبيرة دون ثنيها."
+              "آتي للدراسة لأن منزلي صاخب. لا أحجز لأن مناوباتي تتغير كثيرا. آتي بين المناوبات دون حجز. لا أستطيع الحجز بانتظام بسبب تغير جدولي.",
+              "أحتاج إلى غرفة مغلقة للاستشارات. لا تناسبني الطاولات المفتوحة للمحادثات السرية. أغلق الباب عند مناقشة الشؤون المالية.",
+              "أشرف على مجموعة الأطفال السبت. يمكننا الآن استعارة الألعاب وتجربتها معا لاحقا. أجرب الألعاب في المنزل مع الأهل أولا.",
+              "أرقمن صورا قديمة للأرشيف. أحتاج ماسحا يتعامل مع الأصول الكبيرة دون ثنيها. يجب ألا يطوي الجهاز الملصقات القديمة."
             ],
             "titles": [
               "الشخص A",
@@ -464,19 +464,19 @@
         "texts": [
           {
             "title": "Person A",
-            "body": "Ich komme zum Lernen her, weil meine Wohnung laut ist. Einen Platz reserviere ich nie, denn mein Dienstplan ändert sich oft."
+            "body": "Ich komme zum Lernen her, weil meine Wohnung laut ist. Einen Platz reserviere ich nie, denn mein Dienstplan ändert sich oft. Am liebsten komme ich zwischen zwei Schichten, ohne vorher zu buchen. Mit einem festen Wochenplan könnte ich keinen Arbeitsplatz zuverlässig buchen."
           },
           {
             "title": "Person B",
-            "body": "Für meine Beratung brauche ich einen geschlossenen Raum. Die offenen Tische helfen mir wegen der vertraulichen Gespräche nicht."
+            "body": "Für meine Beratung brauche ich einen geschlossenen Raum. Die offenen Tische helfen mir wegen der vertraulichen Gespräche nicht. Bei Gesprächen über persönliche Finanzen schließe ich die Tür."
           },
           {
             "title": "Person C",
-            "body": "Ich betreue die Kindergruppe am Samstag. Die Spiele können wir inzwischen ausleihen und später gemeinsam ausprobieren."
+            "body": "Ich betreue die Kindergruppe am Samstag. Die Spiele können wir inzwischen ausleihen und später gemeinsam ausprobieren. Die ausgeliehenen Spiele teste ich erst zu Hause mit den Eltern."
           },
           {
             "title": "Person D",
-            "body": "Ich digitalisiere alte Fotos für das Stadtarchiv. Wichtig ist mir ein Scanner, der auch große Vorlagen ohne Knicken erfasst."
+            "body": "Ich digitalisiere alte Fotos für das Stadtarchiv. Wichtig ist mir ein Scanner, der auch große Vorlagen ohne Knicken erfasst. Bei den alten Plakaten darf das Gerät das Papier nicht falten."
           }
         ]
       },
@@ -489,15 +489,15 @@
             "prompt": "Lücke 10",
             "options": [
               "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
-              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
               "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden.",
-              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
-              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
               "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
+              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
               "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
-              "Deshalb führte die Leitung ein Buchungssystem ein."
+              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
+              "Deshalb führte die Leitung ein Buchungssystem ein.",
+              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung."
             ],
-            "answer": 7,
+            "answer": 6,
             "why": "Deshalb führte die Leitung ein Buchungssystem ein.",
             "evidence": "Deshalb führte die Leitung ein Buchungssystem ein.",
             "translations": {
@@ -505,13 +505,13 @@
                 "prompt": "Lacune 10",
                 "options": [
                   "La direction a alors raccourci le délai des réservations inutilisées.",
-                  "Le soir, près d’un tiers des places réservées restait libre.",
                   "Il faut une carte valide pour emprunter les appareils.",
-                  "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
-                  "Désormais, après dix minutes de retard la réservation est perdue.",
                   "Mais il ne montrait pas combien de places étaient réellement utilisées.",
+                  "Le soir, près d’un tiers des places réservées restait libre.",
                   "La réservation d’une salle de groupe se fait au plus tard la veille.",
-                  "La direction a donc introduit un système de réservation."
+                  "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
+                  "La direction a donc introduit un système de réservation.",
+                  "Désormais, après dix minutes de retard la réservation est perdue."
                 ],
                 "why": "La direction a donc introduit un système de réservation."
               },
@@ -519,13 +519,13 @@
                 "prompt": "Gap 10",
                 "options": [
                   "Management then shortened the deadline for unused bookings.",
-                  "In the evenings almost a third of reserved desks were empty.",
                   "A valid library card is required to borrow equipment.",
-                  "To find out, staff counted visitors for two weeks.",
-                  "Anyone over ten minutes late now loses the reservation.",
                   "However, it did not show how many booked desks were actually used.",
+                  "In the evenings almost a third of reserved desks were empty.",
                   "Group rooms must be booked by the previous day.",
-                  "Management therefore introduced a booking system."
+                  "To find out, staff counted visitors for two weeks.",
+                  "Management therefore introduced a booking system.",
+                  "Anyone over ten minutes late now loses the reservation."
                 ],
                 "why": "Management therefore introduced a booking system."
               },
@@ -533,13 +533,13 @@
                 "prompt": "الفراغ 10",
                 "options": [
                   "فقصرت الإدارة مهلة الحجوزات غير المستخدمة.",
-                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
                   "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة.",
-                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
-                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
                   "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
+                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
                   "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
-                  "لذلك أدخلت الإدارة نظام حجز."
+                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
+                  "لذلك أدخلت الإدارة نظام حجز.",
+                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن."
                 ],
                 "why": "لذلك أدخلت الإدارة نظام حجز."
               }
@@ -549,14 +549,14 @@
             "id": "goethe-b2-m01-11",
             "prompt": "Lücke 11",
             "options": [
-              "Deshalb führte die Leitung ein Buchungssystem ein.",
-              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
-              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
-              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
-              "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
-              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
               "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden.",
-              "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen."
+              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
+              "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
+              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
+              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
+              "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
+              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
+              "Deshalb führte die Leitung ein Buchungssystem ein."
             ],
             "answer": 3,
             "why": "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
@@ -565,42 +565,42 @@
               "fr": {
                 "prompt": "Lacune 11",
                 "options": [
-                  "La direction a donc introduit un système de réservation.",
-                  "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
-                  "Désormais, après dix minutes de retard la réservation est perdue.",
-                  "Mais il ne montrait pas combien de places étaient réellement utilisées.",
-                  "La réservation d’une salle de groupe se fait au plus tard la veille.",
-                  "Le soir, près d’un tiers des places réservées restait libre.",
                   "Il faut une carte valide pour emprunter les appareils.",
-                  "La direction a alors raccourci le délai des réservations inutilisées."
+                  "Le soir, près d’un tiers des places réservées restait libre.",
+                  "La réservation d’une salle de groupe se fait au plus tard la veille.",
+                  "Mais il ne montrait pas combien de places étaient réellement utilisées.",
+                  "Désormais, après dix minutes de retard la réservation est perdue.",
+                  "La direction a alors raccourci le délai des réservations inutilisées.",
+                  "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
+                  "La direction a donc introduit un système de réservation."
                 ],
                 "why": "Mais il ne montrait pas combien de places étaient réellement utilisées."
               },
               "en": {
                 "prompt": "Gap 11",
                 "options": [
-                  "Management therefore introduced a booking system.",
-                  "To find out, staff counted visitors for two weeks.",
-                  "Anyone over ten minutes late now loses the reservation.",
-                  "However, it did not show how many booked desks were actually used.",
-                  "Group rooms must be booked by the previous day.",
-                  "In the evenings almost a third of reserved desks were empty.",
                   "A valid library card is required to borrow equipment.",
-                  "Management then shortened the deadline for unused bookings."
+                  "In the evenings almost a third of reserved desks were empty.",
+                  "Group rooms must be booked by the previous day.",
+                  "However, it did not show how many booked desks were actually used.",
+                  "Anyone over ten minutes late now loses the reservation.",
+                  "Management then shortened the deadline for unused bookings.",
+                  "To find out, staff counted visitors for two weeks.",
+                  "Management therefore introduced a booking system."
                 ],
                 "why": "However, it did not show how many booked desks were actually used."
               },
               "ar": {
                 "prompt": "الفراغ 11",
                 "options": [
-                  "لذلك أدخلت الإدارة نظام حجز.",
-                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
-                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
-                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
-                  "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
-                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
                   "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة.",
-                  "فقصرت الإدارة مهلة الحجوزات غير المستخدمة."
+                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
+                  "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
+                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
+                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
+                  "فقصرت الإدارة مهلة الحجوزات غير المستخدمة.",
+                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
+                  "لذلك أدخلت الإدارة نظام حجز."
                 ],
                 "why": "لكنه لم يبين عدد الأماكن المستخدمة فعليا."
               }
@@ -610,58 +610,58 @@
             "id": "goethe-b2-m01-12",
             "prompt": "Lücke 12",
             "options": [
-              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
-              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
-              "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
-              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
               "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
-              "Deshalb führte die Leitung ein Buchungssystem ein.",
+              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
+              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
+              "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden.",
               "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
-              "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden."
+              "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
+              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
+              "Deshalb führte die Leitung ein Buchungssystem ein."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
             "evidence": "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 12",
                 "options": [
-                  "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
-                  "Mais il ne montrait pas combien de places étaient réellement utilisées.",
-                  "La réservation d’une salle de groupe se fait au plus tard la veille.",
-                  "Désormais, après dix minutes de retard la réservation est perdue.",
                   "La direction a alors raccourci le délai des réservations inutilisées.",
-                  "La direction a donc introduit un système de réservation.",
+                  "Désormais, après dix minutes de retard la réservation est perdue.",
+                  "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
+                  "Il faut une carte valide pour emprunter les appareils.",
                   "Le soir, près d’un tiers des places réservées restait libre.",
-                  "Il faut une carte valide pour emprunter les appareils."
+                  "La réservation d’une salle de groupe se fait au plus tard la veille.",
+                  "Mais il ne montrait pas combien de places étaient réellement utilisées.",
+                  "La direction a donc introduit un système de réservation."
                 ],
                 "why": "Pour le savoir, l’équipe a compté les présents durant deux semaines."
               },
               "en": {
                 "prompt": "Gap 12",
                 "options": [
-                  "To find out, staff counted visitors for two weeks.",
-                  "However, it did not show how many booked desks were actually used.",
-                  "Group rooms must be booked by the previous day.",
-                  "Anyone over ten minutes late now loses the reservation.",
                   "Management then shortened the deadline for unused bookings.",
-                  "Management therefore introduced a booking system.",
+                  "Anyone over ten minutes late now loses the reservation.",
+                  "To find out, staff counted visitors for two weeks.",
+                  "A valid library card is required to borrow equipment.",
                   "In the evenings almost a third of reserved desks were empty.",
-                  "A valid library card is required to borrow equipment."
+                  "Group rooms must be booked by the previous day.",
+                  "However, it did not show how many booked desks were actually used.",
+                  "Management therefore introduced a booking system."
                 ],
                 "why": "To find out, staff counted visitors for two weeks."
               },
               "ar": {
                 "prompt": "الفراغ 12",
                 "options": [
-                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
-                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
-                  "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
-                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
                   "فقصرت الإدارة مهلة الحجوزات غير المستخدمة.",
-                  "لذلك أدخلت الإدارة نظام حجز.",
+                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
+                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
+                  "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة.",
                   "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
-                  "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة."
+                  "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
+                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
+                  "لذلك أدخلت الإدارة نظام حجز."
                 ],
                 "why": "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين."
               }
@@ -671,58 +671,58 @@
             "id": "goethe-b2-m01-13",
             "prompt": "Lücke 13",
             "options": [
-              "Deshalb führte die Leitung ein Buchungssystem ein.",
               "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
-              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
-              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
-              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
-              "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
               "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
-              "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden."
+              "Deshalb führte die Leitung ein Buchungssystem ein.",
+              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
+              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
+              "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
+              "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden.",
+              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden."
             ],
-            "answer": 2,
+            "answer": 4,
             "why": "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
             "evidence": "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 13",
                 "options": [
-                  "La direction a donc introduit un système de réservation.",
                   "La direction a alors raccourci le délai des réservations inutilisées.",
-                  "Le soir, près d’un tiers des places réservées restait libre.",
-                  "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
-                  "Mais il ne montrait pas combien de places étaient réellement utilisées.",
-                  "La réservation d’une salle de groupe se fait au plus tard la veille.",
                   "Désormais, après dix minutes de retard la réservation est perdue.",
-                  "Il faut une carte valide pour emprunter les appareils."
+                  "La direction a donc introduit un système de réservation.",
+                  "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
+                  "Le soir, près d’un tiers des places réservées restait libre.",
+                  "La réservation d’une salle de groupe se fait au plus tard la veille.",
+                  "Il faut une carte valide pour emprunter les appareils.",
+                  "Mais il ne montrait pas combien de places étaient réellement utilisées."
                 ],
                 "why": "Le soir, près d’un tiers des places réservées restait libre."
               },
               "en": {
                 "prompt": "Gap 13",
                 "options": [
-                  "Management therefore introduced a booking system.",
                   "Management then shortened the deadline for unused bookings.",
-                  "In the evenings almost a third of reserved desks were empty.",
-                  "To find out, staff counted visitors for two weeks.",
-                  "However, it did not show how many booked desks were actually used.",
-                  "Group rooms must be booked by the previous day.",
                   "Anyone over ten minutes late now loses the reservation.",
-                  "A valid library card is required to borrow equipment."
+                  "Management therefore introduced a booking system.",
+                  "To find out, staff counted visitors for two weeks.",
+                  "In the evenings almost a third of reserved desks were empty.",
+                  "Group rooms must be booked by the previous day.",
+                  "A valid library card is required to borrow equipment.",
+                  "However, it did not show how many booked desks were actually used."
                 ],
                 "why": "In the evenings almost a third of reserved desks were empty."
               },
               "ar": {
                 "prompt": "الفراغ 13",
                 "options": [
-                  "لذلك أدخلت الإدارة نظام حجز.",
                   "فقصرت الإدارة مهلة الحجوزات غير المستخدمة.",
-                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
-                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
-                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
-                  "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
                   "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
-                  "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة."
+                  "لذلك أدخلت الإدارة نظام حجز.",
+                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
+                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
+                  "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
+                  "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة.",
+                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا."
                 ],
                 "why": "بقي نحو ثلث الأماكن المحجوزة فارغا مساء."
               }
@@ -732,58 +732,58 @@
             "id": "goethe-b2-m01-14",
             "prompt": "Lücke 14",
             "options": [
-              "Deshalb führte die Leitung ein Buchungssystem ein.",
-              "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
-              "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden.",
-              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
-              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
               "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
+              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
+              "Deshalb führte die Leitung ein Buchungssystem ein.",
               "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
-              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung."
+              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
+              "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
+              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
+              "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden."
             ],
-            "answer": 1,
+            "answer": 5,
             "why": "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
             "evidence": "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 14",
                 "options": [
-                  "La direction a donc introduit un système de réservation.",
-                  "La direction a alors raccourci le délai des réservations inutilisées.",
-                  "Il faut une carte valide pour emprunter les appareils.",
-                  "Le soir, près d’un tiers des places réservées restait libre.",
-                  "Mais il ne montrait pas combien de places étaient réellement utilisées.",
                   "La réservation d’une salle de groupe se fait au plus tard la veille.",
+                  "Désormais, après dix minutes de retard la réservation est perdue.",
+                  "La direction a donc introduit un système de réservation.",
                   "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
-                  "Désormais, après dix minutes de retard la réservation est perdue."
+                  "Mais il ne montrait pas combien de places étaient réellement utilisées.",
+                  "La direction a alors raccourci le délai des réservations inutilisées.",
+                  "Le soir, près d’un tiers des places réservées restait libre.",
+                  "Il faut une carte valide pour emprunter les appareils."
                 ],
                 "why": "La direction a alors raccourci le délai des réservations inutilisées."
               },
               "en": {
                 "prompt": "Gap 14",
                 "options": [
-                  "Management therefore introduced a booking system.",
-                  "Management then shortened the deadline for unused bookings.",
-                  "A valid library card is required to borrow equipment.",
-                  "In the evenings almost a third of reserved desks were empty.",
-                  "However, it did not show how many booked desks were actually used.",
                   "Group rooms must be booked by the previous day.",
+                  "Anyone over ten minutes late now loses the reservation.",
+                  "Management therefore introduced a booking system.",
                   "To find out, staff counted visitors for two weeks.",
-                  "Anyone over ten minutes late now loses the reservation."
+                  "However, it did not show how many booked desks were actually used.",
+                  "Management then shortened the deadline for unused bookings.",
+                  "In the evenings almost a third of reserved desks were empty.",
+                  "A valid library card is required to borrow equipment."
                 ],
                 "why": "Management then shortened the deadline for unused bookings."
               },
               "ar": {
                 "prompt": "الفراغ 14",
                 "options": [
-                  "لذلك أدخلت الإدارة نظام حجز.",
-                  "فقصرت الإدارة مهلة الحجوزات غير المستخدمة.",
-                  "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة.",
-                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
-                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
                   "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
+                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
+                  "لذلك أدخلت الإدارة نظام حجز.",
                   "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
-                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن."
+                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
+                  "فقصرت الإدارة مهلة الحجوزات غير المستخدمة.",
+                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
+                  "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة."
                 ],
                 "why": "فقصرت الإدارة مهلة الحجوزات غير المستخدمة."
               }
@@ -793,28 +793,28 @@
             "id": "goethe-b2-m01-15",
             "prompt": "Lücke 15",
             "options": [
+              "Deshalb führte die Leitung ein Buchungssystem ein.",
+              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
               "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
+              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
               "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
               "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden.",
-              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
-              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
-              "Deshalb führte die Leitung ein Buchungssystem ein.",
               "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
               "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden."
             ],
-            "answer": 4,
+            "answer": 3,
             "why": "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
             "evidence": "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 15",
                 "options": [
+                  "La direction a donc introduit un système de réservation.",
+                  "Le soir, près d’un tiers des places réservées restait libre.",
                   "La réservation d’une salle de groupe se fait au plus tard la veille.",
+                  "Désormais, après dix minutes de retard la réservation est perdue.",
                   "La direction a alors raccourci le délai des réservations inutilisées.",
                   "Il faut une carte valide pour emprunter les appareils.",
-                  "Le soir, près d’un tiers des places réservées restait libre.",
-                  "Désormais, après dix minutes de retard la réservation est perdue.",
-                  "La direction a donc introduit un système de réservation.",
                   "Mais il ne montrait pas combien de places étaient réellement utilisées.",
                   "Pour le savoir, l’équipe a compté les présents durant deux semaines."
                 ],
@@ -823,12 +823,12 @@
               "en": {
                 "prompt": "Gap 15",
                 "options": [
+                  "Management therefore introduced a booking system.",
+                  "In the evenings almost a third of reserved desks were empty.",
                   "Group rooms must be booked by the previous day.",
+                  "Anyone over ten minutes late now loses the reservation.",
                   "Management then shortened the deadline for unused bookings.",
                   "A valid library card is required to borrow equipment.",
-                  "In the evenings almost a third of reserved desks were empty.",
-                  "Anyone over ten minutes late now loses the reservation.",
-                  "Management therefore introduced a booking system.",
                   "However, it did not show how many booked desks were actually used.",
                   "To find out, staff counted visitors for two weeks."
                 ],
@@ -837,12 +837,12 @@
               "ar": {
                 "prompt": "الفراغ 15",
                 "options": [
+                  "لذلك أدخلت الإدارة نظام حجز.",
+                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
                   "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
+                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
                   "فقصرت الإدارة مهلة الحجوزات غير المستخدمة.",
                   "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة.",
-                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
-                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
-                  "لذلك أدخلت الإدارة نظام حجز.",
                   "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
                   "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين."
                 ],
@@ -855,7 +855,7 @@
           "fr": {
             "instruction": "Quels passages complètent le texte ? Deux restent inutilisés.",
             "texts": [
-              "Au début, beaucoup de personnes ont demandé une place. [10] [11] [12] [13] [14] [15] Depuis, les places libres peuvent être attribuées rapidement."
+              "Au début, beaucoup de personnes ont demandé une place. [10] Même le week-end les places manquaient parfois. [11] Il manquait des chiffres fiables pour une solution durable. [12] L’étude a fourni des chiffres selon l’heure. [13] Une règle devait éviter de bloquer les places. [14] Le changement a d’abord été annoncé pour un mois. [15] Depuis, les places libres peuvent être attribuées rapidement."
             ],
             "titles": [
               "Les bibliothèques comme lieux d’étude"
@@ -864,7 +864,7 @@
           "en": {
             "instruction": "Which sentences fill the gaps? Two remain unused.",
             "texts": [
-              "Initially, unusually many people applied for a desk. [10] [11] [12] [13] [14] [15] Since then, free desks can be reassigned at short notice."
+              "Initially, unusually many people applied for a desk. [10] At weekends desks were sometimes scarce too. [11] Reliable figures were initially missing for a lasting solution. [12] The study produced figures for different times of day. [13] A rule was needed to prevent desks being held unused. [14] The change was initially announced for one month. [15] Since then, free desks can be reassigned at short notice."
             ],
             "titles": [
               "Libraries as learning spaces"
@@ -873,7 +873,7 @@
           "ar": {
             "instruction": "أي الجمل تكمل الفراغات؟ تبقى جملتان.",
             "texts": [
-              "في البداية طلب كثيرون مكانا للعمل. [10] [11] [12] [13] [14] [15] ومنذ ذلك الحين يمكن تخصيص الأماكن الحرة بسرعة."
+              "في البداية طلب كثيرون مكانا للعمل. [10] كانت الأماكن قليلة أحيانا في العطلة أيضا. [11] افتقرت الإدارة أولا إلى أرقام موثوقة لحل دائم. [12] قدمت الدراسة أرقاما حسب أوقات اليوم. [13] لزم نظام لمنع حجز أماكن لا تستخدم. [14] أعلن التغيير أولا لمدة شهر. [15] ومنذ ذلك الحين يمكن تخصيص الأماكن الحرة بسرعة."
             ],
             "titles": [
               "المكتبات كأماكن للتعلم"
@@ -883,7 +883,7 @@
         "texts": [
           {
             "title": "Bibliotheken als Lernorte",
-            "body": "Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an. [10] [11] [12] [13] [14] [15] Seitdem lassen sich freie Plätze kurzfristig vergeben."
+            "body": "Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an. [10] Auch am Wochenende waren die Plätze zeitweise knapp. [11] Für eine dauerhafte Lösung fehlten zunächst verlässliche Zahlen. [12] Die Untersuchung lieferte Zahlen für verschiedene Tageszeiten. [13] Eine Regel sollte verhindern, dass Plätze blockiert blieben. [14] Die Änderung wurde zunächst für einen Monat angekündigt. [15] Seitdem lassen sich freie Plätze kurzfristig vergeben."
           }
         ]
       },
@@ -936,38 +936,38 @@
             "id": "goethe-b2-m01-17",
             "prompt": "Anmeldung für Gruppen",
             "options": [
-              "Die Kosten für die Umbauten trug die Stadt allein.",
               "Im Winter wird die Auslastung erneut überprüft.",
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich."
+              "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
+              "Die Kosten für die Umbauten trug die Stadt allein."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
             "evidence": "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
             "translations": {
               "fr": {
                 "prompt": "inscription des groupes",
                 "options": [
-                  "La ville a financé seule les travaux.",
                   "La fréquentation sera réexaminée en hiver.",
-                  "Il faut réserver les salles de groupe."
+                  "Il faut réserver les salles de groupe.",
+                  "La ville a financé seule les travaux."
                 ],
                 "why": "Il faut réserver les salles de groupe."
               },
               "en": {
                 "prompt": "group registration",
                 "options": [
-                  "The city alone paid for the alterations.",
                   "Usage will be reviewed again in winter.",
-                  "Group rooms require registration."
+                  "Group rooms require registration.",
+                  "The city alone paid for the alterations."
                 ],
                 "why": "Group rooms require registration."
               },
               "ar": {
                 "prompt": "تسجيل المجموعات",
                 "options": [
-                  "تحملت المدينة وحدها تكلفة التعديلات.",
                   "تراجع نسبة الاستخدام مجددا في الشتاء.",
-                  "تتطلب غرف المجموعات تسجيلا."
+                  "تتطلب غرف المجموعات تسجيلا.",
+                  "تحملت المدينة وحدها تكلفة التعديلات."
                 ],
                 "why": "تتطلب غرف المجموعات تسجيلا."
               }
@@ -977,38 +977,38 @@
             "id": "goethe-b2-m01-18",
             "prompt": "freie Einzelplätze",
             "options": [
-              "Einzelflächen bleiben ohne Anmeldung zugänglich.",
               "Das Institut liefert lediglich die Geräte.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr."
+              "Die neue Lernzone öffnet werktags um sieben Uhr.",
+              "Einzelflächen bleiben ohne Anmeldung zugänglich."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Einzelflächen bleiben ohne Anmeldung zugänglich.",
             "evidence": "Einzelflächen bleiben ohne Anmeldung zugänglich.",
             "translations": {
               "fr": {
                 "prompt": "places individuelles libres",
                 "options": [
-                  "Les places individuelles restent libres d’accès.",
                   "L’institut fournit uniquement les appareils.",
-                  "La zone d’étude ouvre à sept heures en semaine."
+                  "La zone d’étude ouvre à sept heures en semaine.",
+                  "Les places individuelles restent libres d’accès."
                 ],
                 "why": "Les places individuelles restent libres d’accès."
               },
               "en": {
                 "prompt": "unbooked individual desks",
                 "options": [
-                  "Individual desks remain accessible without booking.",
                   "The institute only supplies equipment.",
-                  "The new study zone opens at seven on weekdays."
+                  "The new study zone opens at seven on weekdays.",
+                  "Individual desks remain accessible without booking."
                 ],
                 "why": "Individual desks remain accessible without booking."
               },
               "ar": {
                 "prompt": "أماكن فردية حرة",
                 "options": [
-                  "تبقى الأماكن الفردية متاحة دون تسجيل.",
                   "يوفر المعهد الأجهزة فقط.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
+                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
+                  "تبقى الأماكن الفردية متاحة دون تسجيل."
                 ],
                 "why": "تبقى الأماكن الفردية متاحة دون تسجيل."
               }
@@ -1059,38 +1059,38 @@
             "id": "goethe-b2-m01-20",
             "prompt": "Rolle des Instituts",
             "options": [
+              "Die neue Lernzone öffnet werktags um sieben Uhr.",
               "Einzelflächen bleiben ohne Anmeldung zugänglich.",
-              "Das Institut liefert lediglich die Geräte.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr."
+              "Das Institut liefert lediglich die Geräte."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Das Institut liefert lediglich die Geräte.",
             "evidence": "Das Institut liefert lediglich die Geräte.",
             "translations": {
               "fr": {
                 "prompt": "rôle de l’institut",
                 "options": [
+                  "La zone d’étude ouvre à sept heures en semaine.",
                   "Les places individuelles restent libres d’accès.",
-                  "L’institut fournit uniquement les appareils.",
-                  "La zone d’étude ouvre à sept heures en semaine."
+                  "L’institut fournit uniquement les appareils."
                 ],
                 "why": "L’institut fournit uniquement les appareils."
               },
               "en": {
                 "prompt": "institute role",
                 "options": [
+                  "The new study zone opens at seven on weekdays.",
                   "Individual desks remain accessible without booking.",
-                  "The institute only supplies equipment.",
-                  "The new study zone opens at seven on weekdays."
+                  "The institute only supplies equipment."
                 ],
                 "why": "The institute only supplies equipment."
               },
               "ar": {
                 "prompt": "دور المعهد",
                 "options": [
+                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
                   "تبقى الأماكن الفردية متاحة دون تسجيل.",
-                  "يوفر المعهد الأجهزة فقط.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
+                  "يوفر المعهد الأجهزة فقط."
                 ],
                 "why": "يوفر المعهد الأجهزة فقط."
               }
@@ -1100,38 +1100,38 @@
             "id": "goethe-b2-m01-21",
             "prompt": "Prüfung im Winter",
             "options": [
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
               "Die Kosten für die Umbauten trug die Stadt allein.",
-              "Im Winter wird die Auslastung erneut überprüft."
+              "Im Winter wird die Auslastung erneut überprüft.",
+              "Für die Gruppenzimmer ist eine Anmeldung erforderlich."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Im Winter wird die Auslastung erneut überprüft.",
             "evidence": "Im Winter wird die Auslastung erneut überprüft.",
             "translations": {
               "fr": {
                 "prompt": "contrôle en hiver",
                 "options": [
-                  "Il faut réserver les salles de groupe.",
                   "La ville a financé seule les travaux.",
-                  "La fréquentation sera réexaminée en hiver."
+                  "La fréquentation sera réexaminée en hiver.",
+                  "Il faut réserver les salles de groupe."
                 ],
                 "why": "La fréquentation sera réexaminée en hiver."
               },
               "en": {
                 "prompt": "winter review",
                 "options": [
-                  "Group rooms require registration.",
                   "The city alone paid for the alterations.",
-                  "Usage will be reviewed again in winter."
+                  "Usage will be reviewed again in winter.",
+                  "Group rooms require registration."
                 ],
                 "why": "Usage will be reviewed again in winter."
               },
               "ar": {
                 "prompt": "مراجعة الشتاء",
                 "options": [
-                  "تتطلب غرف المجموعات تسجيلا.",
                   "تحملت المدينة وحدها تكلفة التعديلات.",
-                  "تراجع نسبة الاستخدام مجددا في الشتاء."
+                  "تراجع نسبة الاستخدام مجددا في الشتاء.",
+                  "تتطلب غرف المجموعات تسجيلا."
                 ],
                 "why": "تراجع نسبة الاستخدام مجددا في الشتاء."
               }
@@ -1142,7 +1142,7 @@
           "fr": {
             "instruction": "Quelle proposition répond à la question selon le rapport ?",
             "texts": [
-              "La zone d’étude ouvre à sept heures en semaine. Il faut réserver les salles de groupe. Les places individuelles restent libres d’accès. La ville a financé seule les travaux. L’institut fournit uniquement les appareils. La fréquentation sera réexaminée en hiver."
+              "La bibliothèque devait répondre à la demande sans transformer toute la salle. En fin d’après-midi, beaucoup cherchaient une place calme. La zone d’étude ouvre à sept heures en semaine. Il faut réserver les salles de groupe. Les places individuelles restent libres d’accès. La ville a financé seule les travaux. L’institut fournit uniquement les appareils. La fréquentation sera réexaminée en hiver."
             ],
             "titles": [
               "Les bibliothèques comme lieux d’étude"
@@ -1151,7 +1151,7 @@
           "en": {
             "instruction": "Which statement answers the question according to the report?",
             "texts": [
-              "The new study zone opens at seven on weekdays. Group rooms require registration. Individual desks remain accessible without booking. The city alone paid for the alterations. The institute only supplies equipment. Usage will be reviewed again in winter."
+              "The library had to meet rising demand without rebuilding the whole reading room. Many sought a quiet desk late in the afternoon. The new study zone opens at seven on weekdays. Group rooms require registration. Individual desks remain accessible without booking. The city alone paid for the alterations. The institute only supplies equipment. Usage will be reviewed again in winter."
             ],
             "titles": [
               "Libraries as learning spaces"
@@ -1160,7 +1160,7 @@
           "ar": {
             "instruction": "أي عبارة تجيب عن السؤال وفق التقرير؟",
             "texts": [
-              "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل. تتطلب غرف المجموعات تسجيلا. تبقى الأماكن الفردية متاحة دون تسجيل. تحملت المدينة وحدها تكلفة التعديلات. يوفر المعهد الأجهزة فقط. تراجع نسبة الاستخدام مجددا في الشتاء."
+              "كان على المكتبة تلبية الطلب المتزايد دون إعادة بناء القاعة. بحث كثيرون عن مكان هادئ آخر النهار. تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل. تتطلب غرف المجموعات تسجيلا. تبقى الأماكن الفردية متاحة دون تسجيل. تحملت المدينة وحدها تكلفة التعديلات. يوفر المعهد الأجهزة فقط. تراجع نسبة الاستخدام مجددا في الشتاء."
             ],
             "titles": [
               "المكتبات كأماكن للتعلم"
@@ -1170,7 +1170,7 @@
         "texts": [
           {
             "title": "Bibliotheken als Lernorte",
-            "body": "Die neue Lernzone öffnet werktags um sieben Uhr. Für die Gruppenzimmer ist eine Anmeldung erforderlich. Einzelflächen bleiben ohne Anmeldung zugänglich. Die Kosten für die Umbauten trug die Stadt allein. Das Institut liefert lediglich die Geräte. Im Winter wird die Auslastung erneut überprüft."
+            "body": "Die Bibliothek musste auf die steigende Nachfrage reagieren, ohne den Lesesaal vollständig umzubauen. Besonders am späten Nachmittag suchten viele Menschen einen ruhigen Platz. Die neue Lernzone öffnet werktags um sieben Uhr. Für die Gruppenzimmer ist eine Anmeldung erforderlich. Einzelflächen bleiben ohne Anmeldung zugänglich. Die Kosten für die Umbauten trug die Stadt allein. Das Institut liefert lediglich die Geräte. Im Winter wird die Auslastung erneut überprüft."
           }
         ]
       },
@@ -1182,54 +1182,54 @@
             "id": "goethe-b2-m01-22",
             "prompt": "kurze Besuche",
             "options": [
-              "e",
-              "d",
-              "g",
-              "b",
-              "c",
               "f",
-              "a"
+              "a",
+              "g",
+              "d",
+              "b",
+              "e",
+              "c"
             ],
-            "answer": 6,
+            "answer": 1,
             "why": "Ich möchte kurze Besuche ohne jede Anmeldung ermöglichen.",
             "evidence": "Ich möchte kurze Besuche ohne jede Anmeldung ermöglichen.",
             "translations": {
               "fr": {
                 "prompt": "visites courtes",
                 "options": [
-                  "e",
-                  "d",
-                  "g",
-                  "b",
-                  "c",
                   "f",
-                  "a"
+                  "a",
+                  "g",
+                  "d",
+                  "b",
+                  "e",
+                  "c"
                 ],
                 "why": "Je veux permettre de courtes visites sans inscription."
               },
               "en": {
                 "prompt": "short visits",
                 "options": [
-                  "e",
-                  "d",
-                  "g",
-                  "b",
-                  "c",
                   "f",
-                  "a"
+                  "a",
+                  "g",
+                  "d",
+                  "b",
+                  "e",
+                  "c"
                 ],
                 "why": "I want short visits to be possible without registration."
               },
               "ar": {
                 "prompt": "زيارات قصيرة",
                 "options": [
-                  "e",
-                  "d",
-                  "g",
-                  "b",
-                  "c",
                   "f",
-                  "a"
+                  "a",
+                  "g",
+                  "d",
+                  "b",
+                  "e",
+                  "c"
                 ],
                 "why": "أريد السماح بزيارات قصيرة دون تسجيل."
               }
@@ -1239,54 +1239,54 @@
             "id": "goethe-b2-m01-23",
             "prompt": "Gruppenräume",
             "options": [
-              "g",
-              "a",
-              "d",
               "f",
+              "a",
               "c",
+              "e",
               "b",
-              "e"
+              "g",
+              "d"
             ],
-            "answer": 5,
+            "answer": 4,
             "why": "Für konzentrierte Gruppenarbeit sind geschlossene Räume unverzichtbar.",
             "evidence": "Für konzentrierte Gruppenarbeit sind geschlossene Räume unverzichtbar.",
             "translations": {
               "fr": {
                 "prompt": "salles de groupe",
                 "options": [
-                  "g",
-                  "a",
-                  "d",
                   "f",
+                  "a",
                   "c",
+                  "e",
                   "b",
-                  "e"
+                  "g",
+                  "d"
                 ],
                 "why": "Les salles fermées sont indispensables au travail de groupe concentré."
               },
               "en": {
                 "prompt": "group rooms",
                 "options": [
-                  "g",
-                  "a",
-                  "d",
                   "f",
+                  "a",
                   "c",
+                  "e",
                   "b",
-                  "e"
+                  "g",
+                  "d"
                 ],
                 "why": "Closed rooms are essential for focused group work."
               },
               "ar": {
                 "prompt": "غرف المجموعات",
                 "options": [
-                  "g",
-                  "a",
-                  "d",
                   "f",
+                  "a",
                   "c",
+                  "e",
                   "b",
-                  "e"
+                  "g",
+                  "d"
                 ],
                 "why": "الغرف المغلقة ضرورية لعمل المجموعات بتركيز."
               }
@@ -1297,12 +1297,12 @@
             "prompt": "Geräte am Abend",
             "options": [
               "f",
-              "a",
+              "d",
               "c",
-              "e",
               "b",
               "g",
-              "d"
+              "e",
+              "a"
             ],
             "answer": 2,
             "why": "Die Geräte sollten auch abends ausgeliehen werden können.",
@@ -1312,12 +1312,12 @@
                 "prompt": "appareils le soir",
                 "options": [
                   "f",
-                  "a",
+                  "d",
                   "c",
-                  "e",
                   "b",
                   "g",
-                  "d"
+                  "e",
+                  "a"
                 ],
                 "why": "Le matériel devrait aussi pouvoir être emprunté le soir."
               },
@@ -1325,12 +1325,12 @@
                 "prompt": "evening equipment",
                 "options": [
                   "f",
-                  "a",
+                  "d",
                   "c",
-                  "e",
                   "b",
                   "g",
-                  "d"
+                  "e",
+                  "a"
                 ],
                 "why": "Equipment should also be available to borrow in the evening."
               },
@@ -1338,12 +1338,12 @@
                 "prompt": "أجهزة مساء",
                 "options": [
                   "f",
-                  "a",
+                  "d",
                   "c",
-                  "e",
                   "b",
                   "g",
-                  "d"
+                  "e",
+                  "a"
                 ],
                 "why": "ينبغي إتاحة استعارة الأجهزة مساء أيضا."
               }
@@ -1353,54 +1353,54 @@
             "id": "goethe-b2-m01-25",
             "prompt": "Personalbedarf",
             "options": [
-              "f",
-              "d",
-              "c",
               "b",
-              "g",
+              "f",
+              "a",
               "e",
-              "a"
+              "g",
+              "d",
+              "c"
             ],
-            "answer": 1,
+            "answer": 5,
             "why": "Eine längere Öffnungszeit lohnt sich nur mit zusätzlichem Personal.",
             "evidence": "Eine längere Öffnungszeit lohnt sich nur mit zusätzlichem Personal.",
             "translations": {
               "fr": {
                 "prompt": "besoin de personnel",
                 "options": [
-                  "f",
-                  "d",
-                  "c",
                   "b",
-                  "g",
+                  "f",
+                  "a",
                   "e",
-                  "a"
+                  "g",
+                  "d",
+                  "c"
                 ],
                 "why": "Une ouverture plus longue n’a de sens qu’avec du personnel supplémentaire."
               },
               "en": {
                 "prompt": "staff needs",
                 "options": [
-                  "f",
-                  "d",
-                  "c",
                   "b",
-                  "g",
+                  "f",
+                  "a",
                   "e",
-                  "a"
+                  "g",
+                  "d",
+                  "c"
                 ],
                 "why": "Longer hours only make sense with extra staff."
               },
               "ar": {
                 "prompt": "حاجة للموظفين",
                 "options": [
-                  "f",
-                  "d",
-                  "c",
                   "b",
-                  "g",
+                  "f",
+                  "a",
                   "e",
-                  "a"
+                  "g",
+                  "d",
+                  "c"
                 ],
                 "why": "لا جدوى من تمديد الدوام دون موظفين إضافيين."
               }
@@ -1410,13 +1410,13 @@
             "id": "goethe-b2-m01-26",
             "prompt": "Licht vor Möbeln",
             "options": [
-              "b",
-              "f",
-              "a",
-              "e",
               "g",
               "d",
-              "c"
+              "a",
+              "e",
+              "c",
+              "b",
+              "f"
             ],
             "answer": 3,
             "why": "Ich würde zuerst die Beleuchtung verbessern und erst danach neue Möbel kaufen.",
@@ -1425,39 +1425,39 @@
               "fr": {
                 "prompt": "éclairage avant meubles",
                 "options": [
-                  "b",
-                  "f",
-                  "a",
-                  "e",
                   "g",
                   "d",
-                  "c"
+                  "a",
+                  "e",
+                  "c",
+                  "b",
+                  "f"
                 ],
                 "why": "J’améliorerais d’abord l’éclairage avant d’acheter des meubles."
               },
               "en": {
                 "prompt": "lighting before furniture",
                 "options": [
-                  "b",
-                  "f",
-                  "a",
-                  "e",
                   "g",
                   "d",
-                  "c"
+                  "a",
+                  "e",
+                  "c",
+                  "b",
+                  "f"
                 ],
                 "why": "I would improve lighting before buying furniture."
               },
               "ar": {
                 "prompt": "الإضاءة قبل الأثاث",
                 "options": [
-                  "b",
-                  "f",
-                  "a",
-                  "e",
                   "g",
                   "d",
-                  "c"
+                  "a",
+                  "e",
+                  "c",
+                  "b",
+                  "f"
                 ],
                 "why": "سأحسن الإضاءة أولا ثم أشتري الأثاث."
               }
@@ -1467,54 +1467,54 @@
             "id": "goethe-b2-m01-27",
             "prompt": "Gebühren für Extras",
             "options": [
+              "c",
+              "e",
+              "a",
               "g",
               "d",
-              "a",
-              "e",
-              "c",
-              "b",
-              "f"
+              "f",
+              "b"
             ],
-            "answer": 6,
+            "answer": 5,
             "why": "Eine kleine Gebühr für Sonderleistungen halte ich für vertretbar.",
             "evidence": "Eine kleine Gebühr für Sonderleistungen halte ich für vertretbar.",
             "translations": {
               "fr": {
                 "prompt": "tarifs des extras",
                 "options": [
+                  "c",
+                  "e",
+                  "a",
                   "g",
                   "d",
-                  "a",
-                  "e",
-                  "c",
-                  "b",
-                  "f"
+                  "f",
+                  "b"
                 ],
                 "why": "Un petit tarif pour les services spéciaux me paraît acceptable."
               },
               "en": {
                 "prompt": "extra fees",
                 "options": [
+                  "c",
+                  "e",
+                  "a",
                   "g",
                   "d",
-                  "a",
-                  "e",
-                  "c",
-                  "b",
-                  "f"
+                  "f",
+                  "b"
                 ],
                 "why": "I consider a small fee for special services reasonable."
               },
               "ar": {
                 "prompt": "رسوم الإضافات",
                 "options": [
+                  "c",
+                  "e",
+                  "a",
                   "g",
                   "d",
-                  "a",
-                  "e",
-                  "c",
-                  "b",
-                  "f"
+                  "f",
+                  "b"
                 ],
                 "why": "أرى رسما صغيرا للخدمات الخاصة مقبولا."
               }
@@ -1619,16 +1619,20 @@
       },
       {
         "title": "Teil 5 · Regelungen",
-        "instruction": "Welche Regel passt zur Situation? Eine Regel bleibt übrig.",
+        "instruction": "Welche Überschrift passt zum Absatz? Fünf Überschriften bleiben übrig.",
         "questions": [
           {
             "id": "goethe-b2-m01-28",
             "prompt": "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
             "options": [
-              "a",
-              "d",
-              "c",
-              "b"
+              "Vortagsbuchung",
+              "kurze Besuche",
+              "gültiger Ausweis",
+              "Öffnung an Werktagen",
+              "schriftliche Freigabe",
+              "freie Einzelplätze",
+              "Anmeldung für Gruppen",
+              "Kosten der Stadt"
             ],
             "answer": 0,
             "why": "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich.",
@@ -1637,30 +1641,42 @@
               "fr": {
                 "prompt": "La réservation d’une salle de groupe se fait au plus tard la veille.",
                 "options": [
-                  "a",
-                  "d",
-                  "c",
-                  "b"
+                  "réservation la veille",
+                  "visites courtes",
+                  "carte valide",
+                  "ouverture en semaine",
+                  "accord écrit",
+                  "places individuelles libres",
+                  "inscription des groupes",
+                  "coûts municipaux"
                 ],
                 "why": "La réservation d’une salle de groupe se fait au plus tard la veille."
               },
               "en": {
                 "prompt": "Group rooms must be booked by the previous day.",
                 "options": [
-                  "a",
-                  "d",
-                  "c",
-                  "b"
+                  "day-before booking",
+                  "short visits",
+                  "valid card",
+                  "weekday opening",
+                  "written approval",
+                  "unbooked individual desks",
+                  "group registration",
+                  "town costs"
                 ],
                 "why": "Group rooms must be booked by the previous day."
               },
               "ar": {
                 "prompt": "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
                 "options": [
-                  "a",
-                  "d",
-                  "c",
-                  "b"
+                  "حجز مسبق بيوم",
+                  "زيارات قصيرة",
+                  "بطاقة سارية",
+                  "دوام أيام العمل",
+                  "موافقة خطية",
+                  "أماكن فردية حرة",
+                  "تسجيل المجموعات",
+                  "تكاليف المدينة"
                 ],
                 "why": "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق."
               }
@@ -1670,42 +1686,58 @@
             "id": "goethe-b2-m01-29",
             "prompt": "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden.",
             "options": [
-              "c",
-              "d",
-              "a",
-              "b"
+              "Öffnung an Werktagen",
+              "gültiger Ausweis",
+              "schriftliche Freigabe",
+              "Vortagsbuchung",
+              "Kosten der Stadt",
+              "kurze Besuche",
+              "freie Einzelplätze",
+              "Anmeldung für Gruppen"
             ],
-            "answer": 3,
+            "answer": 1,
             "why": "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden.",
             "evidence": "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden.",
             "translations": {
               "fr": {
                 "prompt": "Il faut une carte valide pour emprunter les appareils.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "ouverture en semaine",
+                  "carte valide",
+                  "accord écrit",
+                  "réservation la veille",
+                  "coûts municipaux",
+                  "visites courtes",
+                  "places individuelles libres",
+                  "inscription des groupes"
                 ],
                 "why": "Il faut une carte valide pour emprunter les appareils."
               },
               "en": {
                 "prompt": "A valid library card is required to borrow equipment.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "weekday opening",
+                  "valid card",
+                  "written approval",
+                  "day-before booking",
+                  "town costs",
+                  "short visits",
+                  "unbooked individual desks",
+                  "group registration"
                 ],
                 "why": "A valid library card is required to borrow equipment."
               },
               "ar": {
                 "prompt": "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة.",
                 "options": [
-                  "c",
-                  "d",
-                  "a",
-                  "b"
+                  "دوام أيام العمل",
+                  "بطاقة سارية",
+                  "موافقة خطية",
+                  "حجز مسبق بيوم",
+                  "تكاليف المدينة",
+                  "زيارات قصيرة",
+                  "أماكن فردية حرة",
+                  "تسجيل المجموعات"
                 ],
                 "why": "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة."
               }
@@ -1715,42 +1747,58 @@
             "id": "goethe-b2-m01-30",
             "prompt": "Für öffentliche Lesungen ist die schriftliche Zustimmung der Leitung nötig.",
             "options": [
-              "c",
-              "b",
-              "d",
-              "a"
+              "Vortagsbuchung",
+              "Kosten der Stadt",
+              "Öffnung an Werktagen",
+              "Anmeldung für Gruppen",
+              "gültiger Ausweis",
+              "kurze Besuche",
+              "freie Einzelplätze",
+              "schriftliche Freigabe"
             ],
-            "answer": 0,
+            "answer": 7,
             "why": "Für öffentliche Lesungen ist die schriftliche Zustimmung der Leitung nötig.",
             "evidence": "Für öffentliche Lesungen ist die schriftliche Zustimmung der Leitung nötig.",
             "translations": {
               "fr": {
                 "prompt": "Les lectures publiques nécessitent l’accord écrit de la direction.",
                 "options": [
-                  "c",
-                  "b",
-                  "d",
-                  "a"
+                  "réservation la veille",
+                  "coûts municipaux",
+                  "ouverture en semaine",
+                  "inscription des groupes",
+                  "carte valide",
+                  "visites courtes",
+                  "places individuelles libres",
+                  "accord écrit"
                 ],
                 "why": "Les lectures publiques nécessitent l’accord écrit de la direction."
               },
               "en": {
                 "prompt": "Public readings require written approval from management.",
                 "options": [
-                  "c",
-                  "b",
-                  "d",
-                  "a"
+                  "day-before booking",
+                  "town costs",
+                  "weekday opening",
+                  "group registration",
+                  "valid card",
+                  "short visits",
+                  "unbooked individual desks",
+                  "written approval"
                 ],
                 "why": "Public readings require written approval from management."
               },
               "ar": {
                 "prompt": "تتطلب القراءات العامة موافقة خطية من الإدارة.",
                 "options": [
-                  "c",
-                  "b",
-                  "d",
-                  "a"
+                  "حجز مسبق بيوم",
+                  "تكاليف المدينة",
+                  "دوام أيام العمل",
+                  "تسجيل المجموعات",
+                  "بطاقة سارية",
+                  "زيارات قصيرة",
+                  "أماكن فردية حرة",
+                  "موافقة خطية"
                 ],
                 "why": "تتطلب القراءات العامة موافقة خطية من الإدارة."
               }
@@ -1759,75 +1807,45 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Quelle règle correspond à la situation ? Une règle reste inutilisée.",
+            "instruction": "Quel titre correspond au paragraphe ? Cinq titres restent inutilisés.",
             "texts": [
-              "La réservation d’une salle de groupe se fait au plus tard la veille.",
-              "Il faut une carte valide pour emprunter les appareils.",
-              "Les lectures publiques nécessitent l’accord écrit de la direction.",
-              "Les appareils empruntés sont rendus au guichet."
+              "a. visites courtes\nb. coûts municipaux\nc. ouverture en semaine\nd. places individuelles libres\ne. accord écrit\nf. inscription des groupes\ng. carte valide\nh. réservation la veille"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Sommaire"
             ]
           },
           "en": {
-            "instruction": "Which rule applies to the situation? One rule remains unused.",
+            "instruction": "Which heading fits the paragraph? Five headings remain unused.",
             "texts": [
-              "Group rooms must be booked by the previous day.",
-              "A valid library card is required to borrow equipment.",
-              "Public readings require written approval from management.",
-              "Borrowed equipment must be returned to the service desk."
+              "a. short visits\nb. town costs\nc. weekday opening\nd. unbooked individual desks\ne. written approval\nf. group registration\ng. valid card\nh. day-before booking"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Contents"
             ]
           },
           "ar": {
-            "instruction": "أي قاعدة تناسب الموقف؟ تبقى قاعدة واحدة.",
+            "instruction": "أي عنوان يناسب الفقرة؟ تبقى خمسة عناوين دون استخدام.",
             "texts": [
-              "يجب حجز غرفة المجموعة في موعد أقصاه اليوم السابق.",
-              "تلزم بطاقة مكتبة سارية لاستعارة الأجهزة.",
-              "تتطلب القراءات العامة موافقة خطية من الإدارة.",
-              "تعاد الأجهزة المستعارة إلى مكتب الخدمة."
+              "a. زيارات قصيرة\nb. تكاليف المدينة\nc. دوام أيام العمل\nd. أماكن فردية حرة\ne. موافقة خطية\nf. تسجيل المجموعات\ng. بطاقة سارية\nh. حجز مسبق بيوم"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "الفهرس"
             ]
           }
         },
         "texts": [
           {
-            "title": "a",
-            "body": "Die Anmeldung für einen Gruppenraum ist spätestens am Vortag möglich."
-          },
-          {
-            "title": "b",
-            "body": "Geräte dürfen nur mit einem gültigen Bibliotheksausweis ausgeliehen werden."
-          },
-          {
-            "title": "c",
-            "body": "Für öffentliche Lesungen ist die schriftliche Zustimmung der Leitung nötig."
-          },
-          {
-            "title": "d",
-            "body": "Die Rückgabe ausgeliehener Geräte erfolgt am Serviceschalter."
+            "title": "Inhaltsverzeichnis",
+            "body": "a. kurze Besuche\nb. Kosten der Stadt\nc. Öffnung an Werktagen\nd. freie Einzelplätze\ne. schriftliche Freigabe\nf. Anmeldung für Gruppen\ng. gültiger Ausweis\nh. Vortagsbuchung"
           }
         ]
       }
     ]
   },
   "hoeren": {
-    "title": "Hören",
-    "skill": "Hören",
+    "title": "hoeren",
+    "skill": "hoeren",
     "minutes": 40,
     "parts": [
       {
@@ -1836,83 +1854,79 @@
         "questions": [
           {
             "id": "goethe-b2-m01-31",
-            "prompt": "Öffnung an Werktagen",
+            "prompt": "Als Termin war 18 Uhr vorgesehen.",
             "options": [
-              "Die neue Lernzone öffnet werktags um sieben Uhr.",
-              "Die Kosten für die Umbauten trug die Stadt allein.",
-              "Einzelflächen bleiben ohne Anmeldung zugänglich."
+              "Richtig",
+              "Falsch"
             ],
             "answer": 0,
-            "why": "Die neue Lernzone öffnet werktags um sieben Uhr.",
-            "evidence": "Die neue Lernzone öffnet werktags um sieben Uhr.",
+            "why": "Hinweis für alle: Lesung im Lesesaal ist für 18 Uhr vorgesehen. Es gilt: Eintritt nur mit Ausweis.",
+            "evidence": "Hinweis für alle: Lesung im Lesesaal ist für 18 Uhr vorgesehen. Es gilt: Eintritt nur mit Ausweis.",
             "translations": {
               "fr": {
-                "prompt": "ouverture en semaine",
+                "prompt": "Le créneau prévu est 18 h.",
                 "options": [
-                  "La zone d’étude ouvre à sept heures en semaine.",
-                  "La ville a financé seule les travaux.",
-                  "Les places individuelles restent libres d’accès."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "La zone d’étude ouvre à sept heures en semaine."
+                "why": "Avis : Lecture en salle est prévu pour 18 h. Condition : Entrée sur présentation d’une carte."
               },
               "en": {
-                "prompt": "weekday opening",
+                "prompt": "The scheduled time is 6 pm.",
                 "options": [
-                  "The new study zone opens at seven on weekdays.",
-                  "The city alone paid for the alterations.",
-                  "Individual desks remain accessible without booking."
+                  "True",
+                  "False"
                 ],
-                "why": "The new study zone opens at seven on weekdays."
+                "why": "Notice: Reading in the hall is scheduled for 6 pm. Condition: ID required for entry."
               },
               "ar": {
-                "prompt": "دوام أيام العمل",
+                "prompt": "الموعد المحدد هو السادسة مساء.",
                 "options": [
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
-                  "تحملت المدينة وحدها تكلفة التعديلات.",
-                  "تبقى الأماكن الفردية متاحة دون تسجيل."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
+                "why": "تنبيه: قراءة في القاعة في السادسة مساء. الشرط: الدخول ببطاقة فقط."
               }
             }
           },
           {
             "id": "goethe-b2-m01-32",
-            "prompt": "Anmeldung für Gruppen",
+            "prompt": "Welcher Termin gilt für Lesung im Lesesaal?",
             "options": [
-              "Einzelflächen bleiben ohne Anmeldung zugänglich.",
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
-              "Die Kosten für die Umbauten trug die Stadt allein."
+              "18 Uhr",
+              "19 Uhr",
+              "Dienstag"
             ],
-            "answer": 1,
-            "why": "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
-            "evidence": "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
+            "answer": 0,
+            "why": "Hinweis für alle: Lesung im Lesesaal ist für 18 Uhr vorgesehen. Es gilt: Eintritt nur mit Ausweis.",
+            "evidence": "Hinweis für alle: Lesung im Lesesaal ist für 18 Uhr vorgesehen. Es gilt: Eintritt nur mit Ausweis.",
             "translations": {
               "fr": {
-                "prompt": "inscription des groupes",
+                "prompt": "Quel créneau vaut pour Lecture en salle ?",
                 "options": [
-                  "Les places individuelles restent libres d’accès.",
-                  "Il faut réserver les salles de groupe.",
-                  "La ville a financé seule les travaux."
+                  "18 h",
+                  "19 h",
+                  "mardi"
                 ],
-                "why": "Il faut réserver les salles de groupe."
+                "why": "Avis : Lecture en salle est prévu pour 18 h. Condition : Entrée sur présentation d’une carte."
               },
               "en": {
-                "prompt": "group registration",
+                "prompt": "When is Reading in the hall?",
                 "options": [
-                  "Individual desks remain accessible without booking.",
-                  "Group rooms require registration.",
-                  "The city alone paid for the alterations."
+                  "6 pm",
+                  "7 pm",
+                  "Tuesday"
                 ],
-                "why": "Group rooms require registration."
+                "why": "Notice: Reading in the hall is scheduled for 6 pm. Condition: ID required for entry."
               },
               "ar": {
-                "prompt": "تسجيل المجموعات",
+                "prompt": "متى موعد قراءة في القاعة؟",
                 "options": [
-                  "تبقى الأماكن الفردية متاحة دون تسجيل.",
-                  "تتطلب غرف المجموعات تسجيلا.",
-                  "تحملت المدينة وحدها تكلفة التعديلات."
+                  "السادسة مساء",
+                  "السابعة مساء",
+                  "الثلاثاء"
                 ],
-                "why": "تتطلب غرف المجموعات تسجيلا."
+                "why": "تنبيه: قراءة في القاعة في السادسة مساء. الشرط: الدخول ببطاقة فقط."
               }
             }
           }
@@ -1928,11 +1942,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die neue Lernzone öffnet werktags um sieben Uhr. Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
+        "audio_transcript": "Hinweis für alle: Lesung im Lesesaal ist für 18 Uhr vorgesehen. Es gilt: Eintritt nur mit Ausweis.",
         "audio_translations": {
-          "fr": "La zone d’étude ouvre à sept heures en semaine. Il faut réserver les salles de groupe.",
-          "en": "The new study zone opens at seven on weekdays. Group rooms require registration.",
-          "ar": "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل. تتطلب غرف المجموعات تسجيلا."
+          "fr": "Avis : Lecture en salle est prévu pour 18 h. Condition : Entrée sur présentation d’une carte.",
+          "en": "Notice: Reading in the hall is scheduled for 6 pm. Condition: ID required for entry.",
+          "ar": "تنبيه: قراءة في القاعة في السادسة مساء. الشرط: الدخول ببطاقة فقط."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -1945,83 +1959,79 @@
         "questions": [
           {
             "id": "goethe-b2-m01-33",
-            "prompt": "Anmeldung für Gruppen",
+            "prompt": "Als Termin war Mittwoch vorgesehen.",
             "options": [
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr.",
-              "Die Kosten für die Umbauten trug die Stadt allein."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 0,
-            "why": "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
-            "evidence": "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
+            "answer": 1,
+            "why": "Hinweis für alle: Einführung in die Suche ist für Dienstag vorgesehen. Es gilt: Anmeldung am Schalter.",
+            "evidence": "Hinweis für alle: Einführung in die Suche ist für Dienstag vorgesehen. Es gilt: Anmeldung am Schalter.",
             "translations": {
               "fr": {
-                "prompt": "inscription des groupes",
+                "prompt": "Le créneau prévu est mercredi.",
                 "options": [
-                  "Il faut réserver les salles de groupe.",
-                  "La zone d’étude ouvre à sept heures en semaine.",
-                  "La ville a financé seule les travaux."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Il faut réserver les salles de groupe."
+                "why": "Avis : Initiation à la recherche est prévu pour mardi. Condition : Inscription au guichet."
               },
               "en": {
-                "prompt": "group registration",
+                "prompt": "The scheduled time is Wednesday.",
                 "options": [
-                  "Group rooms require registration.",
-                  "The new study zone opens at seven on weekdays.",
-                  "The city alone paid for the alterations."
+                  "True",
+                  "False"
                 ],
-                "why": "Group rooms require registration."
+                "why": "Notice: Search introduction is scheduled for Tuesday. Condition: Register at the desk."
               },
               "ar": {
-                "prompt": "تسجيل المجموعات",
+                "prompt": "الموعد المحدد هو الأربعاء.",
                 "options": [
-                  "تتطلب غرف المجموعات تسجيلا.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
-                  "تحملت المدينة وحدها تكلفة التعديلات."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "تتطلب غرف المجموعات تسجيلا."
+                "why": "تنبيه: مقدمة البحث في الثلاثاء. الشرط: التسجيل عند الشباك."
               }
             }
           },
           {
             "id": "goethe-b2-m01-34",
-            "prompt": "freie Einzelplätze",
+            "prompt": "Welcher Termin gilt für Einführung in die Suche?",
             "options": [
-              "Einzelflächen bleiben ohne Anmeldung zugänglich.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr.",
-              "Die Kosten für die Umbauten trug die Stadt allein."
+              "18 Uhr",
+              "Dienstag",
+              "Mittwoch"
             ],
-            "answer": 0,
-            "why": "Einzelflächen bleiben ohne Anmeldung zugänglich.",
-            "evidence": "Einzelflächen bleiben ohne Anmeldung zugänglich.",
+            "answer": 1,
+            "why": "Hinweis für alle: Einführung in die Suche ist für Dienstag vorgesehen. Es gilt: Anmeldung am Schalter.",
+            "evidence": "Hinweis für alle: Einführung in die Suche ist für Dienstag vorgesehen. Es gilt: Anmeldung am Schalter.",
             "translations": {
               "fr": {
-                "prompt": "places individuelles libres",
+                "prompt": "Quel créneau vaut pour Initiation à la recherche ?",
                 "options": [
-                  "Les places individuelles restent libres d’accès.",
-                  "La zone d’étude ouvre à sept heures en semaine.",
-                  "La ville a financé seule les travaux."
+                  "18 h",
+                  "mardi",
+                  "mercredi"
                 ],
-                "why": "Les places individuelles restent libres d’accès."
+                "why": "Avis : Initiation à la recherche est prévu pour mardi. Condition : Inscription au guichet."
               },
               "en": {
-                "prompt": "unbooked individual desks",
+                "prompt": "When is Search introduction?",
                 "options": [
-                  "Individual desks remain accessible without booking.",
-                  "The new study zone opens at seven on weekdays.",
-                  "The city alone paid for the alterations."
+                  "6 pm",
+                  "Tuesday",
+                  "Wednesday"
                 ],
-                "why": "Individual desks remain accessible without booking."
+                "why": "Notice: Search introduction is scheduled for Tuesday. Condition: Register at the desk."
               },
               "ar": {
-                "prompt": "أماكن فردية حرة",
+                "prompt": "متى موعد مقدمة البحث؟",
                 "options": [
-                  "تبقى الأماكن الفردية متاحة دون تسجيل.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
-                  "تحملت المدينة وحدها تكلفة التعديلات."
+                  "السادسة مساء",
+                  "الثلاثاء",
+                  "الأربعاء"
                 ],
-                "why": "تبقى الأماكن الفردية متاحة دون تسجيل."
+                "why": "تنبيه: مقدمة البحث في الثلاثاء. الشرط: التسجيل عند الشباك."
               }
             }
           }
@@ -2037,11 +2047,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Für die Gruppenzimmer ist eine Anmeldung erforderlich. Einzelflächen bleiben ohne Anmeldung zugänglich.",
+        "audio_transcript": "Hinweis für alle: Einführung in die Suche ist für Dienstag vorgesehen. Es gilt: Anmeldung am Schalter.",
         "audio_translations": {
-          "fr": "Il faut réserver les salles de groupe. Les places individuelles restent libres d’accès.",
-          "en": "Group rooms require registration. Individual desks remain accessible without booking.",
-          "ar": "تتطلب غرف المجموعات تسجيلا. تبقى الأماكن الفردية متاحة دون تسجيل."
+          "fr": "Avis : Initiation à la recherche est prévu pour mardi. Condition : Inscription au guichet.",
+          "en": "Notice: Search introduction is scheduled for Tuesday. Condition: Register at the desk.",
+          "ar": "تنبيه: مقدمة البحث في الثلاثاء. الشرط: التسجيل عند الشباك."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2054,83 +2064,79 @@
         "questions": [
           {
             "id": "goethe-b2-m01-35",
-            "prompt": "freie Einzelplätze",
+            "prompt": "Als Termin war 16 Uhr vorgesehen.",
             "options": [
-              "Die neue Lernzone öffnet werktags um sieben Uhr.",
-              "Einzelflächen bleiben ohne Anmeldung zugänglich.",
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich."
+              "Falsch",
+              "Richtig"
             ],
             "answer": 1,
-            "why": "Einzelflächen bleiben ohne Anmeldung zugänglich.",
-            "evidence": "Einzelflächen bleiben ohne Anmeldung zugänglich.",
+            "why": "Hinweis für alle: Rückgabe der Tablets ist für 16 Uhr vorgesehen. Es gilt: nur am Haupteingang.",
+            "evidence": "Hinweis für alle: Rückgabe der Tablets ist für 16 Uhr vorgesehen. Es gilt: nur am Haupteingang.",
             "translations": {
               "fr": {
-                "prompt": "places individuelles libres",
+                "prompt": "Le créneau prévu est 16 h.",
                 "options": [
-                  "La zone d’étude ouvre à sept heures en semaine.",
-                  "Les places individuelles restent libres d’accès.",
-                  "Il faut réserver les salles de groupe."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les places individuelles restent libres d’accès."
+                "why": "Avis : Retour des tablettes est prévu pour 16 h. Condition : Seulement à l’entrée principale."
               },
               "en": {
-                "prompt": "unbooked individual desks",
+                "prompt": "The scheduled time is 4 pm.",
                 "options": [
-                  "The new study zone opens at seven on weekdays.",
-                  "Individual desks remain accessible without booking.",
-                  "Group rooms require registration."
+                  "False",
+                  "True"
                 ],
-                "why": "Individual desks remain accessible without booking."
+                "why": "Notice: Tablet returns is scheduled for 4 pm. Condition: Only at the main entrance."
               },
               "ar": {
-                "prompt": "أماكن فردية حرة",
+                "prompt": "الموعد المحدد هو الرابعة مساء.",
                 "options": [
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
-                  "تبقى الأماكن الفردية متاحة دون تسجيل.",
-                  "تتطلب غرف المجموعات تسجيلا."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تبقى الأماكن الفردية متاحة دون تسجيل."
+                "why": "تنبيه: إرجاع الأجهزة في الرابعة مساء. الشرط: عند المدخل الرئيسي فقط."
               }
             }
           },
           {
             "id": "goethe-b2-m01-36",
-            "prompt": "Kosten der Stadt",
+            "prompt": "Welcher Termin gilt für Rückgabe der Tablets?",
             "options": [
-              "Die Kosten für die Umbauten trug die Stadt allein.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr.",
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich."
+              "16 Uhr",
+              "18 Uhr",
+              "17 Uhr"
             ],
             "answer": 0,
-            "why": "Die Kosten für die Umbauten trug die Stadt allein.",
-            "evidence": "Die Kosten für die Umbauten trug die Stadt allein.",
+            "why": "Hinweis für alle: Rückgabe der Tablets ist für 16 Uhr vorgesehen. Es gilt: nur am Haupteingang.",
+            "evidence": "Hinweis für alle: Rückgabe der Tablets ist für 16 Uhr vorgesehen. Es gilt: nur am Haupteingang.",
             "translations": {
               "fr": {
-                "prompt": "coûts municipaux",
+                "prompt": "Quel créneau vaut pour Retour des tablettes ?",
                 "options": [
-                  "La ville a financé seule les travaux.",
-                  "La zone d’étude ouvre à sept heures en semaine.",
-                  "Il faut réserver les salles de groupe."
+                  "16 h",
+                  "18 h",
+                  "17 h"
                 ],
-                "why": "La ville a financé seule les travaux."
+                "why": "Avis : Retour des tablettes est prévu pour 16 h. Condition : Seulement à l’entrée principale."
               },
               "en": {
-                "prompt": "town costs",
+                "prompt": "When is Tablet returns?",
                 "options": [
-                  "The city alone paid for the alterations.",
-                  "The new study zone opens at seven on weekdays.",
-                  "Group rooms require registration."
+                  "4 pm",
+                  "6 pm",
+                  "5 pm"
                 ],
-                "why": "The city alone paid for the alterations."
+                "why": "Notice: Tablet returns is scheduled for 4 pm. Condition: Only at the main entrance."
               },
               "ar": {
-                "prompt": "تكاليف المدينة",
+                "prompt": "متى موعد إرجاع الأجهزة؟",
                 "options": [
-                  "تحملت المدينة وحدها تكلفة التعديلات.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
-                  "تتطلب غرف المجموعات تسجيلا."
+                  "الرابعة مساء",
+                  "السادسة مساء",
+                  "الخامسة مساء"
                 ],
-                "why": "تحملت المدينة وحدها تكلفة التعديلات."
+                "why": "تنبيه: إرجاع الأجهزة في الرابعة مساء. الشرط: عند المدخل الرئيسي فقط."
               }
             }
           }
@@ -2146,11 +2152,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Einzelflächen bleiben ohne Anmeldung zugänglich. Die Kosten für die Umbauten trug die Stadt allein.",
+        "audio_transcript": "Hinweis für alle: Rückgabe der Tablets ist für 16 Uhr vorgesehen. Es gilt: nur am Haupteingang.",
         "audio_translations": {
-          "fr": "Les places individuelles restent libres d’accès. La ville a financé seule les travaux.",
-          "en": "Individual desks remain accessible without booking. The city alone paid for the alterations.",
-          "ar": "تبقى الأماكن الفردية متاحة دون تسجيل. تحملت المدينة وحدها تكلفة التعديلات."
+          "fr": "Avis : Retour des tablettes est prévu pour 16 h. Condition : Seulement à l’entrée principale.",
+          "en": "Notice: Tablet returns is scheduled for 4 pm. Condition: Only at the main entrance.",
+          "ar": "تنبيه: إرجاع الأجهزة في الرابعة مساء. الشرط: عند المدخل الرئيسي فقط."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2163,83 +2169,79 @@
         "questions": [
           {
             "id": "goethe-b2-m01-37",
-            "prompt": "Kosten der Stadt",
+            "prompt": "Als Termin war Freitag vorgesehen.",
             "options": [
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
-              "Die Kosten für die Umbauten trug die Stadt allein.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 1,
-            "why": "Die Kosten für die Umbauten trug die Stadt allein.",
-            "evidence": "Die Kosten für die Umbauten trug die Stadt allein.",
+            "answer": 0,
+            "why": "Hinweis für alle: Archivführung ist für Samstag vorgesehen. Es gilt: maximal zwölf Personen.",
+            "evidence": "Hinweis für alle: Archivführung ist für Samstag vorgesehen. Es gilt: maximal zwölf Personen.",
             "translations": {
               "fr": {
-                "prompt": "coûts municipaux",
+                "prompt": "Le créneau prévu est vendredi.",
                 "options": [
-                  "Il faut réserver les salles de groupe.",
-                  "La ville a financé seule les travaux.",
-                  "La zone d’étude ouvre à sept heures en semaine."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "La ville a financé seule les travaux."
+                "why": "Avis : Visite des archives est prévu pour samedi. Condition : Douze personnes au maximum."
               },
               "en": {
-                "prompt": "town costs",
+                "prompt": "The scheduled time is Friday.",
                 "options": [
-                  "Group rooms require registration.",
-                  "The city alone paid for the alterations.",
-                  "The new study zone opens at seven on weekdays."
+                  "False",
+                  "True"
                 ],
-                "why": "The city alone paid for the alterations."
+                "why": "Notice: Archive tour is scheduled for Saturday. Condition: Maximum twelve people."
               },
               "ar": {
-                "prompt": "تكاليف المدينة",
+                "prompt": "الموعد المحدد هو الجمعة.",
                 "options": [
-                  "تتطلب غرف المجموعات تسجيلا.",
-                  "تحملت المدينة وحدها تكلفة التعديلات.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تحملت المدينة وحدها تكلفة التعديلات."
+                "why": "تنبيه: جولة الأرشيف في السبت. الشرط: اثنا عشر شخصا كحد أقصى."
               }
             }
           },
           {
             "id": "goethe-b2-m01-38",
-            "prompt": "Rolle des Instituts",
+            "prompt": "Welcher Termin gilt für Archivführung?",
             "options": [
-              "Die neue Lernzone öffnet werktags um sieben Uhr.",
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
-              "Das Institut liefert lediglich die Geräte."
+              "Freitag",
+              "18 Uhr",
+              "Samstag"
             ],
             "answer": 2,
-            "why": "Das Institut liefert lediglich die Geräte.",
-            "evidence": "Das Institut liefert lediglich die Geräte.",
+            "why": "Hinweis für alle: Archivführung ist für Samstag vorgesehen. Es gilt: maximal zwölf Personen.",
+            "evidence": "Hinweis für alle: Archivführung ist für Samstag vorgesehen. Es gilt: maximal zwölf Personen.",
             "translations": {
               "fr": {
-                "prompt": "rôle de l’institut",
+                "prompt": "Quel créneau vaut pour Visite des archives ?",
                 "options": [
-                  "La zone d’étude ouvre à sept heures en semaine.",
-                  "Il faut réserver les salles de groupe.",
-                  "L’institut fournit uniquement les appareils."
+                  "vendredi",
+                  "18 h",
+                  "samedi"
                 ],
-                "why": "L’institut fournit uniquement les appareils."
+                "why": "Avis : Visite des archives est prévu pour samedi. Condition : Douze personnes au maximum."
               },
               "en": {
-                "prompt": "institute role",
+                "prompt": "When is Archive tour?",
                 "options": [
-                  "The new study zone opens at seven on weekdays.",
-                  "Group rooms require registration.",
-                  "The institute only supplies equipment."
+                  "Friday",
+                  "6 pm",
+                  "Saturday"
                 ],
-                "why": "The institute only supplies equipment."
+                "why": "Notice: Archive tour is scheduled for Saturday. Condition: Maximum twelve people."
               },
               "ar": {
-                "prompt": "دور المعهد",
+                "prompt": "متى موعد جولة الأرشيف؟",
                 "options": [
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
-                  "تتطلب غرف المجموعات تسجيلا.",
-                  "يوفر المعهد الأجهزة فقط."
+                  "الجمعة",
+                  "السادسة مساء",
+                  "السبت"
                 ],
-                "why": "يوفر المعهد الأجهزة فقط."
+                "why": "تنبيه: جولة الأرشيف في السبت. الشرط: اثنا عشر شخصا كحد أقصى."
               }
             }
           }
@@ -2255,11 +2257,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Kosten für die Umbauten trug die Stadt allein. Das Institut liefert lediglich die Geräte.",
+        "audio_transcript": "Hinweis für alle: Archivführung ist für Samstag vorgesehen. Es gilt: maximal zwölf Personen.",
         "audio_translations": {
-          "fr": "La ville a financé seule les travaux. L’institut fournit uniquement les appareils.",
-          "en": "The city alone paid for the alterations. The institute only supplies equipment.",
-          "ar": "تحملت المدينة وحدها تكلفة التعديلات. يوفر المعهد الأجهزة فقط."
+          "fr": "Avis : Visite des archives est prévu pour samedi. Condition : Douze personnes au maximum.",
+          "en": "Notice: Archive tour is scheduled for Saturday. Condition: Maximum twelve people.",
+          "ar": "تنبيه: جولة الأرشيف في السبت. الشرط: اثنا عشر شخصا كحد أقصى."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2272,83 +2274,79 @@
         "questions": [
           {
             "id": "goethe-b2-m01-39",
-            "prompt": "Rolle des Instituts",
+            "prompt": "Als Termin war 10 Uhr vorgesehen.",
             "options": [
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
-              "Das Institut liefert lediglich die Geräte.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr."
+              "Falsch",
+              "Richtig"
             ],
             "answer": 1,
-            "why": "Das Institut liefert lediglich die Geräte.",
-            "evidence": "Das Institut liefert lediglich die Geräte.",
+            "why": "Hinweis für alle: Buchtausch ist für 10 Uhr vorgesehen. Es gilt: kostenlos bei Anmeldung.",
+            "evidence": "Hinweis für alle: Buchtausch ist für 10 Uhr vorgesehen. Es gilt: kostenlos bei Anmeldung.",
             "translations": {
               "fr": {
-                "prompt": "rôle de l’institut",
+                "prompt": "Le créneau prévu est 10 h.",
                 "options": [
-                  "Il faut réserver les salles de groupe.",
-                  "L’institut fournit uniquement les appareils.",
-                  "La zone d’étude ouvre à sept heures en semaine."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "L’institut fournit uniquement les appareils."
+                "why": "Avis : Échange de livres est prévu pour 10 h. Condition : Gratuit sur inscription."
               },
               "en": {
-                "prompt": "institute role",
+                "prompt": "The scheduled time is 10 am.",
                 "options": [
-                  "Group rooms require registration.",
-                  "The institute only supplies equipment.",
-                  "The new study zone opens at seven on weekdays."
+                  "False",
+                  "True"
                 ],
-                "why": "The institute only supplies equipment."
+                "why": "Notice: Book exchange is scheduled for 10 am. Condition: Free with registration."
               },
               "ar": {
-                "prompt": "دور المعهد",
+                "prompt": "الموعد المحدد هو العاشرة صباحا.",
                 "options": [
-                  "تتطلب غرف المجموعات تسجيلا.",
-                  "يوفر المعهد الأجهزة فقط.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "يوفر المعهد الأجهزة فقط."
+                "why": "تنبيه: تبادل الكتب في العاشرة صباحا. الشرط: مجاني عند التسجيل."
               }
             }
           },
           {
             "id": "goethe-b2-m01-40",
-            "prompt": "Prüfung im Winter",
+            "prompt": "Welcher Termin gilt für Buchtausch?",
             "options": [
-              "Im Winter wird die Auslastung erneut überprüft.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr.",
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich."
+              "11 Uhr",
+              "18 Uhr",
+              "10 Uhr"
             ],
-            "answer": 0,
-            "why": "Im Winter wird die Auslastung erneut überprüft.",
-            "evidence": "Im Winter wird die Auslastung erneut überprüft.",
+            "answer": 2,
+            "why": "Hinweis für alle: Buchtausch ist für 10 Uhr vorgesehen. Es gilt: kostenlos bei Anmeldung.",
+            "evidence": "Hinweis für alle: Buchtausch ist für 10 Uhr vorgesehen. Es gilt: kostenlos bei Anmeldung.",
             "translations": {
               "fr": {
-                "prompt": "contrôle en hiver",
+                "prompt": "Quel créneau vaut pour Échange de livres ?",
                 "options": [
-                  "La fréquentation sera réexaminée en hiver.",
-                  "La zone d’étude ouvre à sept heures en semaine.",
-                  "Il faut réserver les salles de groupe."
+                  "11 h",
+                  "18 h",
+                  "10 h"
                 ],
-                "why": "La fréquentation sera réexaminée en hiver."
+                "why": "Avis : Échange de livres est prévu pour 10 h. Condition : Gratuit sur inscription."
               },
               "en": {
-                "prompt": "winter review",
+                "prompt": "When is Book exchange?",
                 "options": [
-                  "Usage will be reviewed again in winter.",
-                  "The new study zone opens at seven on weekdays.",
-                  "Group rooms require registration."
+                  "11 am",
+                  "6 pm",
+                  "10 am"
                 ],
-                "why": "Usage will be reviewed again in winter."
+                "why": "Notice: Book exchange is scheduled for 10 am. Condition: Free with registration."
               },
               "ar": {
-                "prompt": "مراجعة الشتاء",
+                "prompt": "متى موعد تبادل الكتب؟",
                 "options": [
-                  "تراجع نسبة الاستخدام مجددا في الشتاء.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
-                  "تتطلب غرف المجموعات تسجيلا."
+                  "الحادية عشرة صباحا",
+                  "السادسة مساء",
+                  "العاشرة صباحا"
                 ],
-                "why": "تراجع نسبة الاستخدام مجددا في الشتاء."
+                "why": "تنبيه: تبادل الكتب في العاشرة صباحا. الشرط: مجاني عند التسجيل."
               }
             }
           }
@@ -2364,11 +2362,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Das Institut liefert lediglich die Geräte. Im Winter wird die Auslastung erneut überprüft.",
+        "audio_transcript": "Hinweis für alle: Buchtausch ist für 10 Uhr vorgesehen. Es gilt: kostenlos bei Anmeldung.",
         "audio_translations": {
-          "fr": "L’institut fournit uniquement les appareils. La fréquentation sera réexaminée en hiver.",
-          "en": "The institute only supplies equipment. Usage will be reviewed again in winter.",
-          "ar": "يوفر المعهد الأجهزة فقط. تراجع نسبة الاستخدام مجددا في الشتاء."
+          "fr": "Avis : Échange de livres est prévu pour 10 h. Condition : Gratuit sur inscription.",
+          "en": "Notice: Book exchange is scheduled for 10 am. Condition: Free with registration.",
+          "ar": "تنبيه: تبادل الكتب في العاشرة صباحا. الشرط: مجاني عند التسجيل."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2383,38 +2381,38 @@
             "id": "goethe-b2-m01-41",
             "prompt": "Öffnung an Werktagen",
             "options": [
-              "Das Institut liefert lediglich die Geräte.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr.",
-              "Einzelflächen bleiben ohne Anmeldung zugänglich."
+              "Einzelflächen bleiben ohne Anmeldung zugänglich.",
+              "Die Lernzone öffnet auch sonntags um sieben Uhr.",
+              "Die neue Lernzone öffnet werktags um sieben Uhr."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Die neue Lernzone öffnet werktags um sieben Uhr.",
             "evidence": "Die neue Lernzone öffnet werktags um sieben Uhr.",
             "translations": {
               "fr": {
                 "prompt": "ouverture en semaine",
                 "options": [
-                  "L’institut fournit uniquement les appareils.",
-                  "La zone d’étude ouvre à sept heures en semaine.",
-                  "Les places individuelles restent libres d’accès."
+                  "Les places individuelles restent libres d’accès.",
+                  "La zone ouvre aussi le dimanche à sept heures.",
+                  "La zone d’étude ouvre à sept heures en semaine."
                 ],
                 "why": "La zone d’étude ouvre à sept heures en semaine."
               },
               "en": {
                 "prompt": "weekday opening",
                 "options": [
-                  "The institute only supplies equipment.",
-                  "The new study zone opens at seven on weekdays.",
-                  "Individual desks remain accessible without booking."
+                  "Individual desks remain accessible without booking.",
+                  "The zone also opens at seven on Sundays.",
+                  "The new study zone opens at seven on weekdays."
                 ],
                 "why": "The new study zone opens at seven on weekdays."
               },
               "ar": {
                 "prompt": "دوام أيام العمل",
                 "options": [
-                  "يوفر المعهد الأجهزة فقط.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
-                  "تبقى الأماكن الفردية متاحة دون تسجيل."
+                  "تبقى الأماكن الفردية متاحة دون تسجيل.",
+                  "تفتح المنطقة أيضا الأحد في السابعة.",
+                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
                 ],
                 "why": "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
               }
@@ -2424,19 +2422,19 @@
             "id": "goethe-b2-m01-42",
             "prompt": "Anmeldung für Gruppen",
             "options": [
-              "Im Winter wird die Auslastung erneut überprüft.",
               "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
+              "Gruppenräume können ohne Anmeldung genutzt werden.",
               "Die Kosten für die Umbauten trug die Stadt allein."
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
             "evidence": "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
             "translations": {
               "fr": {
                 "prompt": "inscription des groupes",
                 "options": [
-                  "La fréquentation sera réexaminée en hiver.",
                   "Il faut réserver les salles de groupe.",
+                  "Les salles de groupe sont libres sans inscription.",
                   "La ville a financé seule les travaux."
                 ],
                 "why": "Il faut réserver les salles de groupe."
@@ -2444,8 +2442,8 @@
               "en": {
                 "prompt": "group registration",
                 "options": [
-                  "Usage will be reviewed again in winter.",
                   "Group rooms require registration.",
+                  "Group rooms need no booking.",
                   "The city alone paid for the alterations."
                 ],
                 "why": "Group rooms require registration."
@@ -2453,8 +2451,8 @@
               "ar": {
                 "prompt": "تسجيل المجموعات",
                 "options": [
-                  "تراجع نسبة الاستخدام مجددا في الشتاء.",
                   "تتطلب غرف المجموعات تسجيلا.",
+                  "لا تحتاج غرف المجموعات تسجيلا.",
                   "تحملت المدينة وحدها تكلفة التعديلات."
                 ],
                 "why": "تتطلب غرف المجموعات تسجيلا."
@@ -2465,38 +2463,38 @@
             "id": "goethe-b2-m01-43",
             "prompt": "freie Einzelplätze",
             "options": [
-              "Einzelflächen bleiben ohne Anmeldung zugänglich.",
               "Das Institut liefert lediglich die Geräte.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr."
+              "Einzelflächen bleiben ohne Anmeldung zugänglich.",
+              "Einzelplätze müssen vorher gebucht werden."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Einzelflächen bleiben ohne Anmeldung zugänglich.",
             "evidence": "Einzelflächen bleiben ohne Anmeldung zugänglich.",
             "translations": {
               "fr": {
                 "prompt": "places individuelles libres",
                 "options": [
-                  "Les places individuelles restent libres d’accès.",
                   "L’institut fournit uniquement les appareils.",
-                  "La zone d’étude ouvre à sept heures en semaine."
+                  "Les places individuelles restent libres d’accès.",
+                  "Les places individuelles doivent être réservées."
                 ],
                 "why": "Les places individuelles restent libres d’accès."
               },
               "en": {
                 "prompt": "unbooked individual desks",
                 "options": [
-                  "Individual desks remain accessible without booking.",
                   "The institute only supplies equipment.",
-                  "The new study zone opens at seven on weekdays."
+                  "Individual desks remain accessible without booking.",
+                  "Individual desks must be booked."
                 ],
                 "why": "Individual desks remain accessible without booking."
               },
               "ar": {
                 "prompt": "أماكن فردية حرة",
                 "options": [
-                  "تبقى الأماكن الفردية متاحة دون تسجيل.",
                   "يوفر المعهد الأجهزة فقط.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
+                  "تبقى الأماكن الفردية متاحة دون تسجيل.",
+                  "يجب حجز الأماكن الفردية."
                 ],
                 "why": "تبقى الأماكن الفردية متاحة دون تسجيل."
               }
@@ -2506,38 +2504,38 @@
             "id": "goethe-b2-m01-44",
             "prompt": "Kosten der Stadt",
             "options": [
-              "Die Kosten für die Umbauten trug die Stadt allein.",
+              "Das Institut allein finanzierte den Umbau.",
               "Im Winter wird die Auslastung erneut überprüft.",
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich."
+              "Die Kosten für die Umbauten trug die Stadt allein."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Die Kosten für die Umbauten trug die Stadt allein.",
             "evidence": "Die Kosten für die Umbauten trug die Stadt allein.",
             "translations": {
               "fr": {
                 "prompt": "coûts municipaux",
                 "options": [
-                  "La ville a financé seule les travaux.",
+                  "L’institut a financé seul les travaux.",
                   "La fréquentation sera réexaminée en hiver.",
-                  "Il faut réserver les salles de groupe."
+                  "La ville a financé seule les travaux."
                 ],
                 "why": "La ville a financé seule les travaux."
               },
               "en": {
                 "prompt": "town costs",
                 "options": [
-                  "The city alone paid for the alterations.",
+                  "The institute alone funded the alterations.",
                   "Usage will be reviewed again in winter.",
-                  "Group rooms require registration."
+                  "The city alone paid for the alterations."
                 ],
                 "why": "The city alone paid for the alterations."
               },
               "ar": {
                 "prompt": "تكاليف المدينة",
                 "options": [
-                  "تحملت المدينة وحدها تكلفة التعديلات.",
+                  "مول المعهد التعديلات وحده.",
                   "تراجع نسبة الاستخدام مجددا في الشتاء.",
-                  "تتطلب غرف المجموعات تسجيلا."
+                  "تحملت المدينة وحدها تكلفة التعديلات."
                 ],
                 "why": "تحملت المدينة وحدها تكلفة التعديلات."
               }
@@ -2548,8 +2546,8 @@
             "prompt": "Rolle des Instituts",
             "options": [
               "Das Institut liefert lediglich die Geräte.",
-              "Die neue Lernzone öffnet werktags um sieben Uhr.",
-              "Einzelflächen bleiben ohne Anmeldung zugänglich."
+              "Die Stadt liefert nur die Geräte.",
+              "Die neue Lernzone öffnet werktags um sieben Uhr."
             ],
             "answer": 0,
             "why": "Das Institut liefert lediglich die Geräte.",
@@ -2559,8 +2557,8 @@
                 "prompt": "rôle de l’institut",
                 "options": [
                   "L’institut fournit uniquement les appareils.",
-                  "La zone d’étude ouvre à sept heures en semaine.",
-                  "Les places individuelles restent libres d’accès."
+                  "La ville fournit seulement les appareils.",
+                  "La zone d’étude ouvre à sept heures en semaine."
                 ],
                 "why": "L’institut fournit uniquement les appareils."
               },
@@ -2568,8 +2566,8 @@
                 "prompt": "institute role",
                 "options": [
                   "The institute only supplies equipment.",
-                  "The new study zone opens at seven on weekdays.",
-                  "Individual desks remain accessible without booking."
+                  "The town supplies only equipment.",
+                  "The new study zone opens at seven on weekdays."
                 ],
                 "why": "The institute only supplies equipment."
               },
@@ -2577,8 +2575,8 @@
                 "prompt": "دور المعهد",
                 "options": [
                   "يوفر المعهد الأجهزة فقط.",
-                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.",
-                  "تبقى الأماكن الفردية متاحة دون تسجيل."
+                  "توفر المدينة الأجهزة فقط.",
+                  "تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل."
                 ],
                 "why": "يوفر المعهد الأجهزة فقط."
               }
@@ -2588,38 +2586,38 @@
             "id": "goethe-b2-m01-46",
             "prompt": "Prüfung im Winter",
             "options": [
-              "Im Winter wird die Auslastung erneut überprüft.",
-              "Die Kosten für die Umbauten trug die Stadt allein.",
-              "Für die Gruppenzimmer ist eine Anmeldung erforderlich."
+              "Für die Gruppenzimmer ist eine Anmeldung erforderlich.",
+              "Die Auslastung wird schon im Sommer geprüft.",
+              "Im Winter wird die Auslastung erneut überprüft."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Im Winter wird die Auslastung erneut überprüft.",
             "evidence": "Im Winter wird die Auslastung erneut überprüft.",
             "translations": {
               "fr": {
                 "prompt": "contrôle en hiver",
                 "options": [
-                  "La fréquentation sera réexaminée en hiver.",
-                  "La ville a financé seule les travaux.",
-                  "Il faut réserver les salles de groupe."
+                  "Il faut réserver les salles de groupe.",
+                  "La fréquentation sera vérifiée dès l’été.",
+                  "La fréquentation sera réexaminée en hiver."
                 ],
                 "why": "La fréquentation sera réexaminée en hiver."
               },
               "en": {
                 "prompt": "winter review",
                 "options": [
-                  "Usage will be reviewed again in winter.",
-                  "The city alone paid for the alterations.",
-                  "Group rooms require registration."
+                  "Group rooms require registration.",
+                  "Usage will be reviewed in summer.",
+                  "Usage will be reviewed again in winter."
                 ],
                 "why": "Usage will be reviewed again in winter."
               },
               "ar": {
                 "prompt": "مراجعة الشتاء",
                 "options": [
-                  "تراجع نسبة الاستخدام مجددا في الشتاء.",
-                  "تحملت المدينة وحدها تكلفة التعديلات.",
-                  "تتطلب غرف المجموعات تسجيلا."
+                  "تتطلب غرف المجموعات تسجيلا.",
+                  "يراجع الاستخدام في الصيف.",
+                  "تراجع نسبة الاستخدام مجددا في الشتاء."
                 ],
                 "why": "تراجع نسبة الاستخدام مجددا في الشتاء."
               }
@@ -2637,11 +2635,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an.\nDeshalb führte die Leitung ein Buchungssystem ein.\nDas System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.\nUm das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.\nDabei blieb am Abend fast ein Drittel der reservierten Plätze frei.\nDaraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.\nWer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.\nSeitdem lassen sich freie Plätze kurzfristig vergeben.\nDie neue Lernzone öffnet werktags um sieben Uhr.\nFür die Gruppenzimmer ist eine Anmeldung erforderlich.\nEinzelflächen bleiben ohne Anmeldung zugänglich.\nDie Kosten für die Umbauten trug die Stadt allein.\nDas Institut liefert lediglich die Geräte.\nIm Winter wird die Auslastung erneut überprüft.",
+        "audio_transcript": "A: Öffnung an Werktagen\nB: Die neue Lernzone öffnet werktags um sieben Uhr.\nA: Anmeldung für Gruppen\nB: Für die Gruppenzimmer ist eine Anmeldung erforderlich.\nA: freie Einzelplätze\nB: Einzelflächen bleiben ohne Anmeldung zugänglich.\nA: Kosten der Stadt\nB: Die Kosten für die Umbauten trug die Stadt allein.\nA: Rolle des Instituts\nB: Das Institut liefert lediglich die Geräte.\nA: Prüfung im Winter\nB: Im Winter wird die Auslastung erneut überprüft.",
         "audio_translations": {
-          "fr": "Au début, beaucoup de personnes ont demandé une place.\nLa direction a donc introduit un système de réservation.\nMais il ne montrait pas combien de places étaient réellement utilisées.\nPour le savoir, l’équipe a compté les présents durant deux semaines.\nLe soir, près d’un tiers des places réservées restait libre.\nLa direction a alors raccourci le délai des réservations inutilisées.\nDésormais, après dix minutes de retard la réservation est perdue.\nDepuis, les places libres peuvent être attribuées rapidement.\nLa zone d’étude ouvre à sept heures en semaine.\nIl faut réserver les salles de groupe.\nLes places individuelles restent libres d’accès.\nLa ville a financé seule les travaux.\nL’institut fournit uniquement les appareils.\nLa fréquentation sera réexaminée en hiver.",
-          "en": "Initially, unusually many people applied for a desk.\nManagement therefore introduced a booking system.\nHowever, it did not show how many booked desks were actually used.\nTo find out, staff counted visitors for two weeks.\nIn the evenings almost a third of reserved desks were empty.\nManagement then shortened the deadline for unused bookings.\nAnyone over ten minutes late now loses the reservation.\nSince then, free desks can be reassigned at short notice.\nThe new study zone opens at seven on weekdays.\nGroup rooms require registration.\nIndividual desks remain accessible without booking.\nThe city alone paid for the alterations.\nThe institute only supplies equipment.\nUsage will be reviewed again in winter.",
-          "ar": "في البداية طلب كثيرون مكانا للعمل.\nلذلك أدخلت الإدارة نظام حجز.\nلكنه لم يبين عدد الأماكن المستخدمة فعليا.\nلمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.\nبقي نحو ثلث الأماكن المحجوزة فارغا مساء.\nفقصرت الإدارة مهلة الحجوزات غير المستخدمة.\nيفقد المتأخر أكثر من عشر دقائق حجزه الآن.\nومنذ ذلك الحين يمكن تخصيص الأماكن الحرة بسرعة.\nتفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.\nتتطلب غرف المجموعات تسجيلا.\nتبقى الأماكن الفردية متاحة دون تسجيل.\nتحملت المدينة وحدها تكلفة التعديلات.\nيوفر المعهد الأجهزة فقط.\nتراجع نسبة الاستخدام مجددا في الشتاء."
+          "fr": "A: ouverture en semaine\nB: La zone d’étude ouvre à sept heures en semaine.\nA: inscription des groupes\nB: Il faut réserver les salles de groupe.\nA: places individuelles libres\nB: Les places individuelles restent libres d’accès.\nA: coûts municipaux\nB: La ville a financé seule les travaux.\nA: rôle de l’institut\nB: L’institut fournit uniquement les appareils.\nA: contrôle en hiver\nB: La fréquentation sera réexaminée en hiver.",
+          "en": "A: weekday opening\nB: The new study zone opens at seven on weekdays.\nA: group registration\nB: Group rooms require registration.\nA: unbooked individual desks\nB: Individual desks remain accessible without booking.\nA: town costs\nB: The city alone paid for the alterations.\nA: institute role\nB: The institute only supplies equipment.\nA: winter review\nB: Usage will be reviewed again in winter.",
+          "ar": "A: دوام أيام العمل\nB: تفتح منطقة الدراسة الجديدة الساعة السابعة في أيام العمل.\nA: تسجيل المجموعات\nB: تتطلب غرف المجموعات تسجيلا.\nA: أماكن فردية حرة\nB: تبقى الأماكن الفردية متاحة دون تسجيل.\nA: تكاليف المدينة\nB: تحملت المدينة وحدها تكلفة التعديلات.\nA: دور المعهد\nB: يوفر المعهد الأجهزة فقط.\nA: مراجعة الشتاء\nB: تراجع نسبة الاستخدام مجددا في الشتاء."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -2656,38 +2654,38 @@
             "id": "goethe-b2-m01-47",
             "prompt": "kurze Besuche",
             "options": [
-              "Person B",
               "Person A",
-              "Person C"
+              "Person C",
+              "Person B"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Ich möchte kurze Besuche ohne jede Anmeldung ermöglichen.",
             "evidence": "Ich möchte kurze Besuche ohne jede Anmeldung ermöglichen.",
             "translations": {
               "fr": {
                 "prompt": "visites courtes",
                 "options": [
-                  "Personne B",
                   "Personne A",
-                  "Personne C"
+                  "Personne C",
+                  "Personne B"
                 ],
                 "why": "Je veux permettre de courtes visites sans inscription."
               },
               "en": {
                 "prompt": "short visits",
                 "options": [
-                  "Person B",
                   "Person A",
-                  "Person C"
+                  "Person C",
+                  "Person B"
                 ],
                 "why": "I want short visits to be possible without registration."
               },
               "ar": {
                 "prompt": "زيارات قصيرة",
                 "options": [
-                  "الشخص B",
                   "الشخص A",
-                  "الشخص C"
+                  "الشخص C",
+                  "الشخص B"
                 ],
                 "why": "أريد السماح بزيارات قصيرة دون تسجيل."
               }
@@ -2697,38 +2695,38 @@
             "id": "goethe-b2-m01-48",
             "prompt": "Gruppenräume",
             "options": [
-              "Person B",
+              "Person C",
               "Person A",
-              "Person C"
+              "Person B"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Für konzentrierte Gruppenarbeit sind geschlossene Räume unverzichtbar.",
             "evidence": "Für konzentrierte Gruppenarbeit sind geschlossene Räume unverzichtbar.",
             "translations": {
               "fr": {
                 "prompt": "salles de groupe",
                 "options": [
-                  "Personne B",
+                  "Personne C",
                   "Personne A",
-                  "Personne C"
+                  "Personne B"
                 ],
                 "why": "Les salles fermées sont indispensables au travail de groupe concentré."
               },
               "en": {
                 "prompt": "group rooms",
                 "options": [
-                  "Person B",
+                  "Person C",
                   "Person A",
-                  "Person C"
+                  "Person B"
                 ],
                 "why": "Closed rooms are essential for focused group work."
               },
               "ar": {
                 "prompt": "غرف المجموعات",
                 "options": [
-                  "الشخص B",
+                  "الشخص C",
                   "الشخص A",
-                  "الشخص C"
+                  "الشخص B"
                 ],
                 "why": "الغرف المغلقة ضرورية لعمل المجموعات بتركيز."
               }
@@ -2738,19 +2736,19 @@
             "id": "goethe-b2-m01-49",
             "prompt": "Geräte am Abend",
             "options": [
-              "Person A",
               "Person C",
+              "Person A",
               "Person B"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Die Geräte sollten auch abends ausgeliehen werden können.",
             "evidence": "Die Geräte sollten auch abends ausgeliehen werden können.",
             "translations": {
               "fr": {
                 "prompt": "appareils le soir",
                 "options": [
-                  "Personne A",
                   "Personne C",
+                  "Personne A",
                   "Personne B"
                 ],
                 "why": "Le matériel devrait aussi pouvoir être emprunté le soir."
@@ -2758,8 +2756,8 @@
               "en": {
                 "prompt": "evening equipment",
                 "options": [
-                  "Person A",
                   "Person C",
+                  "Person A",
                   "Person B"
                 ],
                 "why": "Equipment should also be available to borrow in the evening."
@@ -2767,8 +2765,8 @@
               "ar": {
                 "prompt": "أجهزة مساء",
                 "options": [
-                  "الشخص A",
                   "الشخص C",
+                  "الشخص A",
                   "الشخص B"
                 ],
                 "why": "ينبغي إتاحة استعارة الأجهزة مساء أيضا."
@@ -2779,8 +2777,8 @@
             "id": "goethe-b2-m01-50",
             "prompt": "Personalbedarf",
             "options": [
-              "Person B",
               "Person C",
+              "Person B",
               "Person A"
             ],
             "answer": 2,
@@ -2790,8 +2788,8 @@
               "fr": {
                 "prompt": "besoin de personnel",
                 "options": [
-                  "Personne B",
                   "Personne C",
+                  "Personne B",
                   "Personne A"
                 ],
                 "why": "Une ouverture plus longue n’a de sens qu’avec du personnel supplémentaire."
@@ -2799,8 +2797,8 @@
               "en": {
                 "prompt": "staff needs",
                 "options": [
-                  "Person B",
                   "Person C",
+                  "Person B",
                   "Person A"
                 ],
                 "why": "Longer hours only make sense with extra staff."
@@ -2808,8 +2806,8 @@
               "ar": {
                 "prompt": "حاجة للموظفين",
                 "options": [
-                  "الشخص B",
                   "الشخص C",
+                  "الشخص B",
                   "الشخص A"
                 ],
                 "why": "لا جدوى من تمديد الدوام دون موظفين إضافيين."
@@ -2821,8 +2819,8 @@
             "prompt": "Licht vor Möbeln",
             "options": [
               "Person B",
-              "Person C",
-              "Person A"
+              "Person A",
+              "Person C"
             ],
             "answer": 0,
             "why": "Ich würde zuerst die Beleuchtung verbessern und erst danach neue Möbel kaufen.",
@@ -2832,8 +2830,8 @@
                 "prompt": "éclairage avant meubles",
                 "options": [
                   "Personne B",
-                  "Personne C",
-                  "Personne A"
+                  "Personne A",
+                  "Personne C"
                 ],
                 "why": "J’améliorerais d’abord l’éclairage avant d’acheter des meubles."
               },
@@ -2841,8 +2839,8 @@
                 "prompt": "lighting before furniture",
                 "options": [
                   "Person B",
-                  "Person C",
-                  "Person A"
+                  "Person A",
+                  "Person C"
                 ],
                 "why": "I would improve lighting before buying furniture."
               },
@@ -2850,8 +2848,8 @@
                 "prompt": "الإضاءة قبل الأثاث",
                 "options": [
                   "الشخص B",
-                  "الشخص C",
-                  "الشخص A"
+                  "الشخص A",
+                  "الشخص C"
                 ],
                 "why": "سأحسن الإضاءة أولا ثم أشتري الأثاث."
               }
@@ -2861,38 +2859,38 @@
             "id": "goethe-b2-m01-52",
             "prompt": "Gebühren für Extras",
             "options": [
-              "Person B",
               "Person C",
-              "Person A"
+              "Person A",
+              "Person B"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Eine kleine Gebühr für Sonderleistungen halte ich für vertretbar.",
             "evidence": "Eine kleine Gebühr für Sonderleistungen halte ich für vertretbar.",
             "translations": {
               "fr": {
                 "prompt": "tarifs des extras",
                 "options": [
-                  "Personne B",
                   "Personne C",
-                  "Personne A"
+                  "Personne A",
+                  "Personne B"
                 ],
                 "why": "Un petit tarif pour les services spéciaux me paraît acceptable."
               },
               "en": {
                 "prompt": "extra fees",
                 "options": [
-                  "Person B",
                   "Person C",
-                  "Person A"
+                  "Person A",
+                  "Person B"
                 ],
                 "why": "I consider a small fee for special services reasonable."
               },
               "ar": {
                 "prompt": "رسوم الإضافات",
                 "options": [
-                  "الشخص B",
                   "الشخص C",
-                  "الشخص A"
+                  "الشخص A",
+                  "الشخص B"
                 ],
                 "why": "أرى رسما صغيرا للخدمات الخاصة مقبولا."
               }
@@ -2927,40 +2925,40 @@
         "questions": [
           {
             "id": "goethe-b2-m01-53",
-            "prompt": "Was wird in Abschnitt 1 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 1 im Mittelpunkt?",
             "options": [
-              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
-              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
-              "Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an."
+              "steigende Nachfrage",
+              "fehlende Nutzungsdaten",
+              "leere Reservierungen"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an.",
             "evidence": "Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 1 ?",
+                "prompt": "Quel aspect est central dans la section 1 ?",
                 "options": [
-                  "Le soir, près d’un tiers des places réservées restait libre.",
-                  "Mais il ne montrait pas combien de places étaient réellement utilisées.",
-                  "Au début, beaucoup de personnes ont demandé une place."
+                  "demande croissante",
+                  "données d’usage manquantes",
+                  "réservations inutilisées"
                 ],
                 "why": "Au début, beaucoup de personnes ont demandé une place."
               },
               "en": {
-                "prompt": "What does section 1 explain?",
+                "prompt": "Which aspect is central in section 1?",
                 "options": [
-                  "In the evenings almost a third of reserved desks were empty.",
-                  "However, it did not show how many booked desks were actually used.",
-                  "Initially, unusually many people applied for a desk."
+                  "rising demand",
+                  "missing usage data",
+                  "unused bookings"
                 ],
                 "why": "Initially, unusually many people applied for a desk."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 1؟",
+                "prompt": "ما الجانب الأساسي في القسم 1؟",
                 "options": [
-                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
-                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
-                  "في البداية طلب كثيرون مكانا للعمل."
+                  "تزايد الطلب",
+                  "غياب بيانات الاستخدام",
+                  "الحجوزات غير المستخدمة"
                 ],
                 "why": "في البداية طلب كثيرون مكانا للعمل."
               }
@@ -2968,40 +2966,40 @@
           },
           {
             "id": "goethe-b2-m01-54",
-            "prompt": "Was wird in Abschnitt 2 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 2 im Mittelpunkt?",
             "options": [
-              "Deshalb führte die Leitung ein Buchungssystem ein.",
-              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
-              "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen."
+              "kürzere Frist",
+              "Zählung der Gäste",
+              "Buchungssystem"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Deshalb führte die Leitung ein Buchungssystem ein.",
             "evidence": "Deshalb führte die Leitung ein Buchungssystem ein.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 2 ?",
+                "prompt": "Quel aspect est central dans la section 2 ?",
                 "options": [
-                  "La direction a donc introduit un système de réservation.",
-                  "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
-                  "La direction a alors raccourci le délai des réservations inutilisées."
+                  "délai réduit",
+                  "comptage des visiteurs",
+                  "système de réservation"
                 ],
                 "why": "La direction a donc introduit un système de réservation."
               },
               "en": {
-                "prompt": "What does section 2 explain?",
+                "prompt": "Which aspect is central in section 2?",
                 "options": [
-                  "Management therefore introduced a booking system.",
-                  "To find out, staff counted visitors for two weeks.",
-                  "Management then shortened the deadline for unused bookings."
+                  "shorter deadline",
+                  "visitor counts",
+                  "booking system"
                 ],
                 "why": "Management therefore introduced a booking system."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 2؟",
+                "prompt": "ما الجانب الأساسي في القسم 2؟",
                 "options": [
-                  "لذلك أدخلت الإدارة نظام حجز.",
-                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
-                  "فقصرت الإدارة مهلة الحجوزات غير المستخدمة."
+                  "مهلة أقصر",
+                  "عد الزوار",
+                  "نظام الحجز"
                 ],
                 "why": "لذلك أدخلت الإدارة نظام حجز."
               }
@@ -3009,40 +3007,40 @@
           },
           {
             "id": "goethe-b2-m01-55",
-            "prompt": "Was wird in Abschnitt 3 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 3 im Mittelpunkt?",
             "options": [
-              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
-              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
-              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei."
+              "Folgen einer Verspätung",
+              "fehlende Nutzungsdaten",
+              "leere Reservierungen"
             ],
             "answer": 1,
             "why": "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
             "evidence": "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 3 ?",
+                "prompt": "Quel aspect est central dans la section 3 ?",
                 "options": [
-                  "Désormais, après dix minutes de retard la réservation est perdue.",
-                  "Mais il ne montrait pas combien de places étaient réellement utilisées.",
-                  "Le soir, près d’un tiers des places réservées restait libre."
+                  "conséquences du retard",
+                  "données d’usage manquantes",
+                  "réservations inutilisées"
                 ],
                 "why": "Mais il ne montrait pas combien de places étaient réellement utilisées."
               },
               "en": {
-                "prompt": "What does section 3 explain?",
+                "prompt": "Which aspect is central in section 3?",
                 "options": [
-                  "Anyone over ten minutes late now loses the reservation.",
-                  "However, it did not show how many booked desks were actually used.",
-                  "In the evenings almost a third of reserved desks were empty."
+                  "effect of lateness",
+                  "missing usage data",
+                  "unused bookings"
                 ],
                 "why": "However, it did not show how many booked desks were actually used."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 3؟",
+                "prompt": "ما الجانب الأساسي في القسم 3؟",
                 "options": [
-                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
-                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
-                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء."
+                  "أثر التأخر",
+                  "غياب بيانات الاستخدام",
+                  "الحجوزات غير المستخدمة"
                 ],
                 "why": "لكنه لم يبين عدد الأماكن المستخدمة فعليا."
               }
@@ -3050,40 +3048,40 @@
           },
           {
             "id": "goethe-b2-m01-56",
-            "prompt": "Was wird in Abschnitt 4 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 4 im Mittelpunkt?",
             "options": [
-              "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
-              "Seitdem lassen sich freie Plätze kurzfristig vergeben.",
-              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden."
+              "rasche Neuvergabe",
+              "kürzere Frist",
+              "Zählung der Gäste"
             ],
             "answer": 2,
             "why": "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
             "evidence": "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 4 ?",
+                "prompt": "Quel aspect est central dans la section 4 ?",
                 "options": [
-                  "La direction a alors raccourci le délai des réservations inutilisées.",
-                  "Depuis, les places libres peuvent être attribuées rapidement.",
-                  "Pour le savoir, l’équipe a compté les présents durant deux semaines."
+                  "réattribution rapide",
+                  "délai réduit",
+                  "comptage des visiteurs"
                 ],
                 "why": "Pour le savoir, l’équipe a compté les présents durant deux semaines."
               },
               "en": {
-                "prompt": "What does section 4 explain?",
+                "prompt": "Which aspect is central in section 4?",
                 "options": [
-                  "Management then shortened the deadline for unused bookings.",
-                  "Since then, free desks can be reassigned at short notice.",
-                  "To find out, staff counted visitors for two weeks."
+                  "rapid reassignment",
+                  "shorter deadline",
+                  "visitor counts"
                 ],
                 "why": "To find out, staff counted visitors for two weeks."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 4؟",
+                "prompt": "ما الجانب الأساسي في القسم 4؟",
                 "options": [
-                  "فقصرت الإدارة مهلة الحجوزات غير المستخدمة.",
-                  "ومنذ ذلك الحين يمكن تخصيص الأماكن الحرة بسرعة.",
-                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين."
+                  "إعادة تخصيص سريعة",
+                  "مهلة أقصر",
+                  "عد الزوار"
                 ],
                 "why": "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين."
               }
@@ -3091,40 +3089,40 @@
           },
           {
             "id": "goethe-b2-m01-57",
-            "prompt": "Was wird in Abschnitt 5 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 5 im Mittelpunkt?",
             "options": [
-              "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
-              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
-              "Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an."
+              "steigende Nachfrage",
+              "Folgen einer Verspätung",
+              "leere Reservierungen"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
             "evidence": "Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 5 ?",
+                "prompt": "Quel aspect est central dans la section 5 ?",
                 "options": [
-                  "Le soir, près d’un tiers des places réservées restait libre.",
-                  "Désormais, après dix minutes de retard la réservation est perdue.",
-                  "Au début, beaucoup de personnes ont demandé une place."
+                  "demande croissante",
+                  "conséquences du retard",
+                  "réservations inutilisées"
                 ],
                 "why": "Le soir, près d’un tiers des places réservées restait libre."
               },
               "en": {
-                "prompt": "What does section 5 explain?",
+                "prompt": "Which aspect is central in section 5?",
                 "options": [
-                  "In the evenings almost a third of reserved desks were empty.",
-                  "Anyone over ten minutes late now loses the reservation.",
-                  "Initially, unusually many people applied for a desk."
+                  "rising demand",
+                  "effect of lateness",
+                  "unused bookings"
                 ],
                 "why": "In the evenings almost a third of reserved desks were empty."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 5؟",
+                "prompt": "ما الجانب الأساسي في القسم 5؟",
                 "options": [
-                  "بقي نحو ثلث الأماكن المحجوزة فارغا مساء.",
-                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
-                  "في البداية طلب كثيرون مكانا للعمل."
+                  "تزايد الطلب",
+                  "أثر التأخر",
+                  "الحجوزات غير المستخدمة"
                 ],
                 "why": "بقي نحو ثلث الأماكن المحجوزة فارغا مساء."
               }
@@ -3132,40 +3130,40 @@
           },
           {
             "id": "goethe-b2-m01-58",
-            "prompt": "Was wird in Abschnitt 6 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 6 im Mittelpunkt?",
             "options": [
-              "Deshalb führte die Leitung ein Buchungssystem ein.",
-              "Seitdem lassen sich freie Plätze kurzfristig vergeben.",
-              "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen."
+              "kürzere Frist",
+              "rasche Neuvergabe",
+              "Buchungssystem"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
             "evidence": "Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 6 ?",
+                "prompt": "Quel aspect est central dans la section 6 ?",
                 "options": [
-                  "La direction a donc introduit un système de réservation.",
-                  "Depuis, les places libres peuvent être attribuées rapidement.",
-                  "La direction a alors raccourci le délai des réservations inutilisées."
+                  "délai réduit",
+                  "réattribution rapide",
+                  "système de réservation"
                 ],
                 "why": "La direction a alors raccourci le délai des réservations inutilisées."
               },
               "en": {
-                "prompt": "What does section 6 explain?",
+                "prompt": "Which aspect is central in section 6?",
                 "options": [
-                  "Management therefore introduced a booking system.",
-                  "Since then, free desks can be reassigned at short notice.",
-                  "Management then shortened the deadline for unused bookings."
+                  "shorter deadline",
+                  "rapid reassignment",
+                  "booking system"
                 ],
                 "why": "Management then shortened the deadline for unused bookings."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 6؟",
+                "prompt": "ما الجانب الأساسي في القسم 6؟",
                 "options": [
-                  "لذلك أدخلت الإدارة نظام حجز.",
-                  "ومنذ ذلك الحين يمكن تخصيص الأماكن الحرة بسرعة.",
-                  "فقصرت الإدارة مهلة الحجوزات غير المستخدمة."
+                  "مهلة أقصر",
+                  "إعادة تخصيص سريعة",
+                  "نظام الحجز"
                 ],
                 "why": "فقصرت الإدارة مهلة الحجوزات غير المستخدمة."
               }
@@ -3173,40 +3171,40 @@
           },
           {
             "id": "goethe-b2-m01-59",
-            "prompt": "Was wird in Abschnitt 7 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 7 im Mittelpunkt?",
             "options": [
-              "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
-              "Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.",
-              "Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an."
+              "fehlende Nutzungsdaten",
+              "steigende Nachfrage",
+              "Folgen einer Verspätung"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
             "evidence": "Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 7 ?",
+                "prompt": "Quel aspect est central dans la section 7 ?",
                 "options": [
-                  "Désormais, après dix minutes de retard la réservation est perdue.",
-                  "Mais il ne montrait pas combien de places étaient réellement utilisées.",
-                  "Au début, beaucoup de personnes ont demandé une place."
+                  "données d’usage manquantes",
+                  "demande croissante",
+                  "conséquences du retard"
                 ],
                 "why": "Désormais, après dix minutes de retard la réservation est perdue."
               },
               "en": {
-                "prompt": "What does section 7 explain?",
+                "prompt": "Which aspect is central in section 7?",
                 "options": [
-                  "Anyone over ten minutes late now loses the reservation.",
-                  "However, it did not show how many booked desks were actually used.",
-                  "Initially, unusually many people applied for a desk."
+                  "missing usage data",
+                  "rising demand",
+                  "effect of lateness"
                 ],
                 "why": "Anyone over ten minutes late now loses the reservation."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 7؟",
+                "prompt": "ما الجانب الأساسي في القسم 7؟",
                 "options": [
-                  "يفقد المتأخر أكثر من عشر دقائق حجزه الآن.",
-                  "لكنه لم يبين عدد الأماكن المستخدمة فعليا.",
-                  "في البداية طلب كثيرون مكانا للعمل."
+                  "غياب بيانات الاستخدام",
+                  "تزايد الطلب",
+                  "أثر التأخر"
                 ],
                 "why": "يفقد المتأخر أكثر من عشر دقائق حجزه الآن."
               }
@@ -3214,40 +3212,40 @@
           },
           {
             "id": "goethe-b2-m01-60",
-            "prompt": "Was wird in Abschnitt 8 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 8 im Mittelpunkt?",
             "options": [
-              "Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.",
-              "Seitdem lassen sich freie Plätze kurzfristig vergeben.",
-              "Deshalb führte die Leitung ein Buchungssystem ein."
+              "Buchungssystem",
+              "rasche Neuvergabe",
+              "Zählung der Gäste"
             ],
             "answer": 1,
             "why": "Seitdem lassen sich freie Plätze kurzfristig vergeben.",
             "evidence": "Seitdem lassen sich freie Plätze kurzfristig vergeben.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 8 ?",
+                "prompt": "Quel aspect est central dans la section 8 ?",
                 "options": [
-                  "Pour le savoir, l’équipe a compté les présents durant deux semaines.",
-                  "Depuis, les places libres peuvent être attribuées rapidement.",
-                  "La direction a donc introduit un système de réservation."
+                  "système de réservation",
+                  "réattribution rapide",
+                  "comptage des visiteurs"
                 ],
                 "why": "Depuis, les places libres peuvent être attribuées rapidement."
               },
               "en": {
-                "prompt": "What does section 8 explain?",
+                "prompt": "Which aspect is central in section 8?",
                 "options": [
-                  "To find out, staff counted visitors for two weeks.",
-                  "Since then, free desks can be reassigned at short notice.",
-                  "Management therefore introduced a booking system."
+                  "booking system",
+                  "rapid reassignment",
+                  "visitor counts"
                 ],
                 "why": "Since then, free desks can be reassigned at short notice."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 8؟",
+                "prompt": "ما الجانب الأساسي في القسم 8؟",
                 "options": [
-                  "لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.",
-                  "ومنذ ذلك الحين يمكن تخصيص الأماكن الحرة بسرعة.",
-                  "لذلك أدخلت الإدارة نظام حجز."
+                  "نظام الحجز",
+                  "إعادة تخصيص سريعة",
+                  "عد الزوار"
                 ],
                 "why": "ومنذ ذلك الحين يمكن تخصيص الأماكن الحرة بسرعة."
               }
@@ -3265,11 +3263,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Abschnitt 1: Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an.\nAbschnitt 2: Deshalb führte die Leitung ein Buchungssystem ein.\nAbschnitt 3: Das System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.\nAbschnitt 4: Um das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.\nAbschnitt 5: Dabei blieb am Abend fast ein Drittel der reservierten Plätze frei.\nAbschnitt 6: Daraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.\nAbschnitt 7: Wer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.\nAbschnitt 8: Seitdem lassen sich freie Plätze kurzfristig vergeben.",
+        "audio_transcript": "Zunächst meldeten sich auffallend viele Menschen für einen Arbeitsplatz an.\nDeshalb führte die Leitung ein Buchungssystem ein.\nDas System zeigte allerdings nicht, wie viele gebuchte Plätze tatsächlich genutzt wurden.\nUm das zu ermitteln, zählte das Team zwei Wochen lang die Anwesenden.\nDabei blieb am Abend fast ein Drittel der reservierten Plätze frei.\nDaraufhin verkürzte die Leitung die Frist für ungenutzte Buchungen.\nWer nun mehr als zehn Minuten verspätet ist, verliert die Reservierung.\nSeitdem lassen sich freie Plätze kurzfristig vergeben.",
         "audio_translations": {
-          "fr": "Section 1: Au début, beaucoup de personnes ont demandé une place.\nSection 2: La direction a donc introduit un système de réservation.\nSection 3: Mais il ne montrait pas combien de places étaient réellement utilisées.\nSection 4: Pour le savoir, l’équipe a compté les présents durant deux semaines.\nSection 5: Le soir, près d’un tiers des places réservées restait libre.\nSection 6: La direction a alors raccourci le délai des réservations inutilisées.\nSection 7: Désormais, après dix minutes de retard la réservation est perdue.\nSection 8: Depuis, les places libres peuvent être attribuées rapidement.",
-          "en": "Section 1: Initially, unusually many people applied for a desk.\nSection 2: Management therefore introduced a booking system.\nSection 3: However, it did not show how many booked desks were actually used.\nSection 4: To find out, staff counted visitors for two weeks.\nSection 5: In the evenings almost a third of reserved desks were empty.\nSection 6: Management then shortened the deadline for unused bookings.\nSection 7: Anyone over ten minutes late now loses the reservation.\nSection 8: Since then, free desks can be reassigned at short notice.",
-          "ar": "القسم 1: في البداية طلب كثيرون مكانا للعمل.\nالقسم 2: لذلك أدخلت الإدارة نظام حجز.\nالقسم 3: لكنه لم يبين عدد الأماكن المستخدمة فعليا.\nالقسم 4: لمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.\nالقسم 5: بقي نحو ثلث الأماكن المحجوزة فارغا مساء.\nالقسم 6: فقصرت الإدارة مهلة الحجوزات غير المستخدمة.\nالقسم 7: يفقد المتأخر أكثر من عشر دقائق حجزه الآن.\nالقسم 8: ومنذ ذلك الحين يمكن تخصيص الأماكن الحرة بسرعة."
+          "fr": "Au début, beaucoup de personnes ont demandé une place.\nLa direction a donc introduit un système de réservation.\nMais il ne montrait pas combien de places étaient réellement utilisées.\nPour le savoir, l’équipe a compté les présents durant deux semaines.\nLe soir, près d’un tiers des places réservées restait libre.\nLa direction a alors raccourci le délai des réservations inutilisées.\nDésormais, après dix minutes de retard la réservation est perdue.\nDepuis, les places libres peuvent être attribuées rapidement.",
+          "en": "Initially, unusually many people applied for a desk.\nManagement therefore introduced a booking system.\nHowever, it did not show how many booked desks were actually used.\nTo find out, staff counted visitors for two weeks.\nIn the evenings almost a third of reserved desks were empty.\nManagement then shortened the deadline for unused bookings.\nAnyone over ten minutes late now loses the reservation.\nSince then, free desks can be reassigned at short notice.",
+          "ar": "في البداية طلب كثيرون مكانا للعمل.\nلذلك أدخلت الإدارة نظام حجز.\nلكنه لم يبين عدد الأماكن المستخدمة فعليا.\nلمعرفة ذلك أحصى الفريق الحاضرين أسبوعين.\nبقي نحو ثلث الأماكن المحجوزة فارغا مساء.\nفقصرت الإدارة مهلة الحجوزات غير المستخدمة.\nيفقد المتأخر أكثر من عشر دقائق حجزه الآن.\nومنذ ذلك الحين يمكن تخصيص الأماكن الحرة بسرعة."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -3279,8 +3277,8 @@
     ]
   },
   "schreiben": {
-    "title": "Schreiben",
-    "skill": "Schreiben",
+    "title": "schreiben",
+    "skill": "schreiben",
     "minutes": 75,
     "parts": [
       {
@@ -3372,8 +3370,8 @@
     ]
   },
   "sprechen": {
-    "title": "Sprechen",
-    "skill": "Sprechen",
+    "title": "sprechen",
+    "skill": "sprechen",
     "minutes": 15,
     "parts": [
       {
@@ -3382,7 +3380,7 @@
         "questions": [
           {
             "id": "goethe-b2-m01-speak-0",
-            "prompt": "Wie lässt sich Weiterbildung im Beruf organisieren?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.",
+            "prompt": "Wie lässt sich Weiterbildung im Beruf organisieren?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.\n\nOder Thema B\nWählen Sie eines der beiden Themen für Ihre Präsentation.\nSollten Betriebe Lernzeiten bezahlen?\n• Äußern Sie Ihre Meinung.\n• Nennen Sie Gründe für bezahlte Lernzeit.\n• Beschreiben Sie eine Alternative.\n• Bewerten Sie deren Folgen.",
             "options": [],
             "response_type": "audio",
             "rubric": [
@@ -3393,15 +3391,15 @@
             ],
             "translations": {
               "fr": {
-                "prompt": "Comment organiser la formation au travail ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.",
+                "prompt": "Comment organiser la formation au travail ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.\n\nOu sujet B\nChoisissez un des deux sujets.\nLes entreprises doivent-elles payer le temps d’étude ?\n• Donnez votre avis.\n• Expliquez les raisons.\n• Décrivez une alternative.\n• Évaluez ses effets.",
                 "options": []
               },
               "en": {
-                "prompt": "How can workplace training be organised?\nDescribe several options, explain advantages and disadvantages and evaluate them.",
+                "prompt": "How can workplace training be organised?\nDescribe several options, explain advantages and disadvantages and evaluate them.\n\nOr topic B\nChoose one of the two presentation topics.\nShould employers pay for learning time?\n• State your opinion.\n• Give reasons for paid learning time.\n• Describe an alternative.\n• Evaluate its effects.",
                 "options": []
               },
               "ar": {
-                "prompt": "كيف ينظم التدريب في العمل؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.",
+                "prompt": "كيف ينظم التدريب في العمل؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.\n\nأو الموضوع ب\nاختر أحد الموضوعين للعرض.\nهل تدفع الشركات وقت التعلم؟\n• أبد رأيك.\n• اذكر أسباب الوقت المدفوع.\n• صف بديلا.\n• قيّم آثاره.",
                 "options": []
               }
             }

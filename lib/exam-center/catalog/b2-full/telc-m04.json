@@ -1,0 +1,4105 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Globalverstehen",
+        "instruction": "Ordnen Sie jedem Text eine Überschrift zu.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-1",
+            "prompt": "Text 1",
+            "options": [
+              "Reinigung",
+              "Stornierungen sind bis zum Vortag kostenlos.",
+              "Bühnenbeginn",
+              "Technikbuchung",
+              "Rabatt",
+              "Gebühren",
+              "Gruppendauer",
+              "Lärmproben enden um zwanzig Uhr.",
+              "Die Bühnenfläche darf nicht beklebt werden.",
+              "Die Schlüssel liegen am Empfang."
+            ],
+            "answer": 2,
+            "why": "Beleg: Drei Stunden sind für große Gruppen wenig.",
+            "evidence": "Drei Stunden sind für große Gruppen wenig.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "nettoyage",
+                  "Annulation gratuite jusqu’à la veille.",
+                  "début disponibilité",
+                  "réservation matériel",
+                  "remise",
+                  "tarifs",
+                  "durée par groupe",
+                  "Les répétitions bruyantes finissent à vingt heures.",
+                  "Il est interdit de coller au sol.",
+                  "Les clés sont à l’accueil."
+                ],
+                "why": "Passage justificatif : Trois heures sont courtes pour un grand groupe."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "cleaning",
+                  "Cancellation is free until the day before.",
+                  "stage availability",
+                  "equipment booking",
+                  "discount",
+                  "fees",
+                  "group duration",
+                  "Loud rehearsals end at eight pm.",
+                  "Nothing may be taped to the stage.",
+                  "Keys are at reception."
+                ],
+                "why": "Evidence: Three hours is short for large groups."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "التنظيف",
+                  "الإلغاء مجاني حتى اليوم السابق.",
+                  "بدء الإتاحة",
+                  "حجز المعدات",
+                  "الخصم",
+                  "الرسوم",
+                  "مدة المجموعة",
+                  "تنتهي التدريبات الصاخبة الثامنة مساء.",
+                  "يمنع اللصق على الخشبة.",
+                  "المفاتيح عند الاستقبال."
+                ],
+                "why": "الدليل: ثلاث ساعات قليلة للمجموعات الكبيرة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-2",
+            "prompt": "Text 2",
+            "options": [
+              "Gebühren",
+              "Gruppendauer",
+              "Reinigung",
+              "Bühnenbeginn",
+              "Rabatt",
+              "Die Schlüssel liegen am Empfang.",
+              "Technikbuchung",
+              "Die Bühnenfläche darf nicht beklebt werden.",
+              "Stornierungen sind bis zum Vortag kostenlos.",
+              "Lärmproben enden um zwanzig Uhr."
+            ],
+            "answer": 1,
+            "why": "Beleg: Getrennte Technikbuchung ist transparent.",
+            "evidence": "Getrennte Technikbuchung ist transparent.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "tarifs",
+                  "durée par groupe",
+                  "nettoyage",
+                  "début disponibilité",
+                  "remise",
+                  "Les clés sont à l’accueil.",
+                  "réservation matériel",
+                  "Il est interdit de coller au sol.",
+                  "Annulation gratuite jusqu’à la veille.",
+                  "Les répétitions bruyantes finissent à vingt heures."
+                ],
+                "why": "Passage justificatif : Séparer le matériel clarifie les coûts."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "fees",
+                  "group duration",
+                  "cleaning",
+                  "stage availability",
+                  "discount",
+                  "Keys are at reception.",
+                  "equipment booking",
+                  "Nothing may be taped to the stage.",
+                  "Cancellation is free until the day before.",
+                  "Loud rehearsals end at eight pm."
+                ],
+                "why": "Evidence: Separate equipment booking is transparent."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "الرسوم",
+                  "مدة المجموعة",
+                  "التنظيف",
+                  "بدء الإتاحة",
+                  "الخصم",
+                  "المفاتيح عند الاستقبال.",
+                  "حجز المعدات",
+                  "يمنع اللصق على الخشبة.",
+                  "الإلغاء مجاني حتى اليوم السابق.",
+                  "تنتهي التدريبات الصاخبة الثامنة مساء."
+                ],
+                "why": "الدليل: فصل حجز التقنية واضح."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-3",
+            "prompt": "Text 3",
+            "options": [
+              "Bühnenbeginn",
+              "Gruppendauer",
+              "Lärmproben enden um zwanzig Uhr.",
+              "Stornierungen sind bis zum Vortag kostenlos.",
+              "Rabatt",
+              "Gebühren",
+              "Technikbuchung",
+              "Die Schlüssel liegen am Empfang.",
+              "Reinigung",
+              "Die Bühnenfläche darf nicht beklebt werden."
+            ],
+            "answer": 6,
+            "why": "Beleg: Rabatte sollten auch für Jugendgruppen gelten.",
+            "evidence": "Rabatte sollten auch für Jugendgruppen gelten.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "début disponibilité",
+                  "durée par groupe",
+                  "Les répétitions bruyantes finissent à vingt heures.",
+                  "Annulation gratuite jusqu’à la veille.",
+                  "remise",
+                  "tarifs",
+                  "réservation matériel",
+                  "Les clés sont à l’accueil.",
+                  "nettoyage",
+                  "Il est interdit de coller au sol."
+                ],
+                "why": "Passage justificatif : Les jeunes devraient aussi avoir une remise."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "stage availability",
+                  "group duration",
+                  "Loud rehearsals end at eight pm.",
+                  "Cancellation is free until the day before.",
+                  "discount",
+                  "fees",
+                  "equipment booking",
+                  "Keys are at reception.",
+                  "cleaning",
+                  "Nothing may be taped to the stage."
+                ],
+                "why": "Evidence: Youth groups should also get discounts."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "بدء الإتاحة",
+                  "مدة المجموعة",
+                  "تنتهي التدريبات الصاخبة الثامنة مساء.",
+                  "الإلغاء مجاني حتى اليوم السابق.",
+                  "الخصم",
+                  "الرسوم",
+                  "حجز المعدات",
+                  "المفاتيح عند الاستقبال.",
+                  "التنظيف",
+                  "يمنع اللصق على الخشبة."
+                ],
+                "why": "الدليل: ينبغي خصم للشباب أيضا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-4",
+            "prompt": "Text 4",
+            "options": [
+              "Stornierungen sind bis zum Vortag kostenlos.",
+              "Reinigung",
+              "Lärmproben enden um zwanzig Uhr.",
+              "Gruppendauer",
+              "Gebühren",
+              "Rabatt",
+              "Die Bühnenfläche darf nicht beklebt werden.",
+              "Technikbuchung",
+              "Bühnenbeginn",
+              "Die Schlüssel liegen am Empfang."
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Lärmgrenze schützt Anwohner.",
+            "evidence": "Die Lärmgrenze schützt Anwohner.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "Annulation gratuite jusqu’à la veille.",
+                  "nettoyage",
+                  "Les répétitions bruyantes finissent à vingt heures.",
+                  "durée par groupe",
+                  "tarifs",
+                  "remise",
+                  "Il est interdit de coller au sol.",
+                  "réservation matériel",
+                  "début disponibilité",
+                  "Les clés sont à l’accueil."
+                ],
+                "why": "Passage justificatif : La limite protège les riverains."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "Cancellation is free until the day before.",
+                  "cleaning",
+                  "Loud rehearsals end at eight pm.",
+                  "group duration",
+                  "fees",
+                  "discount",
+                  "Nothing may be taped to the stage.",
+                  "equipment booking",
+                  "stage availability",
+                  "Keys are at reception."
+                ],
+                "why": "Evidence: The noise cutoff protects residents."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "الإلغاء مجاني حتى اليوم السابق.",
+                  "التنظيف",
+                  "تنتهي التدريبات الصاخبة الثامنة مساء.",
+                  "مدة المجموعة",
+                  "الرسوم",
+                  "الخصم",
+                  "يمنع اللصق على الخشبة.",
+                  "حجز المعدات",
+                  "بدء الإتاحة",
+                  "المفاتيح عند الاستقبال."
+                ],
+                "why": "الدليل: تحمي حدود الضجيج السكان."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-5",
+            "prompt": "Text 5",
+            "options": [
+              "Die Schlüssel liegen am Empfang.",
+              "Rabatt",
+              "Die Bühnenfläche darf nicht beklebt werden.",
+              "Technikbuchung",
+              "Lärmproben enden um zwanzig Uhr.",
+              "Gruppendauer",
+              "Stornierungen sind bis zum Vortag kostenlos.",
+              "Reinigung",
+              "Bühnenbeginn",
+              "Gebühren"
+            ],
+            "answer": 9,
+            "why": "Beleg: Reinigung gehört in die Grundgebühr.",
+            "evidence": "Reinigung gehört in die Grundgebühr.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "Les clés sont à l’accueil.",
+                  "remise",
+                  "Il est interdit de coller au sol.",
+                  "réservation matériel",
+                  "Les répétitions bruyantes finissent à vingt heures.",
+                  "durée par groupe",
+                  "Annulation gratuite jusqu’à la veille.",
+                  "nettoyage",
+                  "début disponibilité",
+                  "tarifs"
+                ],
+                "why": "Passage justificatif : Le nettoyage devrait être compris."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "Keys are at reception.",
+                  "discount",
+                  "Nothing may be taped to the stage.",
+                  "equipment booking",
+                  "Loud rehearsals end at eight pm.",
+                  "group duration",
+                  "Cancellation is free until the day before.",
+                  "cleaning",
+                  "stage availability",
+                  "fees"
+                ],
+                "why": "Evidence: Cleaning should be included."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "المفاتيح عند الاستقبال.",
+                  "الخصم",
+                  "يمنع اللصق على الخشبة.",
+                  "حجز المعدات",
+                  "تنتهي التدريبات الصاخبة الثامنة مساء.",
+                  "مدة المجموعة",
+                  "الإلغاء مجاني حتى اليوم السابق.",
+                  "التنظيف",
+                  "بدء الإتاحة",
+                  "الرسوم"
+                ],
+                "why": "الدليل: ينبغي شمول التنظيف بالرسم."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez un titre à chaque texte.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "début disponibilité",
+              "durée par groupe",
+              "réservation matériel",
+              "nettoyage",
+              "tarifs",
+              "remise",
+              "Annulation gratuite jusqu’à la veille.",
+              "Les clés sont à l’accueil.",
+              "Les répétitions bruyantes finissent à vingt heures.",
+              "Il est interdit de coller au sol.",
+              "Trois heures sont courtes pour un grand groupe.\nSéparer le matériel clarifie les coûts.\nLes jeunes devraient aussi avoir une remise.\nLa limite protège les riverains.\nLe nettoyage devrait être compris."
+            ]
+          },
+          "en": {
+            "instruction": "Match each text to a heading.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "stage availability",
+              "group duration",
+              "equipment booking",
+              "cleaning",
+              "fees",
+              "discount",
+              "Cancellation is free until the day before.",
+              "Keys are at reception.",
+              "Loud rehearsals end at eight pm.",
+              "Nothing may be taped to the stage.",
+              "Three hours is short for large groups.\nSeparate equipment booking is transparent.\nYouth groups should also get discounts.\nThe noise cutoff protects residents.\nCleaning should be included."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق كل نص بعنوان.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "بدء الإتاحة",
+              "مدة المجموعة",
+              "حجز المعدات",
+              "التنظيف",
+              "الرسوم",
+              "الخصم",
+              "الإلغاء مجاني حتى اليوم السابق.",
+              "المفاتيح عند الاستقبال.",
+              "تنتهي التدريبات الصاخبة الثامنة مساء.",
+              "يمنع اللصق على الخشبة.",
+              "ثلاث ساعات قليلة للمجموعات الكبيرة.\nفصل حجز التقنية واضح.\nينبغي خصم للشباب أيضا.\nتحمي حدود الضجيج السكان.\nينبغي شمول التنظيف بالرسم."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Bühnenbeginn"
+          },
+          {
+            "title": "B",
+            "body": "Gruppendauer"
+          },
+          {
+            "title": "C",
+            "body": "Technikbuchung"
+          },
+          {
+            "title": "D",
+            "body": "Reinigung"
+          },
+          {
+            "title": "E",
+            "body": "Gebühren"
+          },
+          {
+            "title": "F",
+            "body": "Rabatt"
+          },
+          {
+            "title": "G",
+            "body": "Stornierungen sind bis zum Vortag kostenlos."
+          },
+          {
+            "title": "H",
+            "body": "Die Schlüssel liegen am Empfang."
+          },
+          {
+            "title": "I",
+            "body": "Lärmproben enden um zwanzig Uhr."
+          },
+          {
+            "title": "J",
+            "body": "Die Bühnenfläche darf nicht beklebt werden."
+          },
+          {
+            "title": "Texte 1–5",
+            "body": "Drei Stunden sind für große Gruppen wenig.\nGetrennte Technikbuchung ist transparent.\nRabatte sollten auch für Jugendgruppen gelten.\nDie Lärmgrenze schützt Anwohner.\nReinigung gehört in die Grundgebühr."
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Detailverstehen",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-6",
+            "prompt": "Bühnenbeginn",
+            "options": [
+              "Technik wird extra gebucht.",
+              "Die Bühne ist ab acht Uhr buchbar.",
+              "Die Gebühr richtet sich nach der Dauer."
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Bühne ist ab acht Uhr buchbar.",
+            "evidence": "Die Bühne ist ab acht Uhr buchbar.",
+            "translations": {
+              "fr": {
+                "prompt": "début disponibilité",
+                "options": [
+                  "La technique se réserve séparément.",
+                  "La scène se réserve dès huit heures.",
+                  "Le tarif dépend de la durée."
+                ],
+                "why": "Passage justificatif : La scène se réserve dès huit heures."
+              },
+              "en": {
+                "prompt": "stage availability",
+                "options": [
+                  "Equipment is booked separately.",
+                  "The stage is bookable from eight.",
+                  "Fees depend on duration."
+                ],
+                "why": "Evidence: The stage is bookable from eight."
+              },
+              "ar": {
+                "prompt": "بدء الإتاحة",
+                "options": [
+                  "تحجز التقنية منفصلة.",
+                  "تحجز الخشبة من الثامنة.",
+                  "تعتمد الرسوم على المدة."
+                ],
+                "why": "الدليل: تحجز الخشبة من الثامنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-7",
+            "prompt": "Gruppendauer",
+            "options": [
+              "Nach Proben wird der Raum gereinigt.",
+              "Vereine erhalten zehn Prozent Rabatt.",
+              "Pro Gruppe gelten höchstens drei Stunden."
+            ],
+            "answer": 2,
+            "why": "Beleg: Pro Gruppe gelten höchstens drei Stunden.",
+            "evidence": "Pro Gruppe gelten höchstens drei Stunden.",
+            "translations": {
+              "fr": {
+                "prompt": "durée par groupe",
+                "options": [
+                  "La salle est nettoyée après répétition.",
+                  "Les associations ont dix pour cent de remise.",
+                  "Chaque groupe dispose de trois heures au plus."
+                ],
+                "why": "Passage justificatif : Chaque groupe dispose de trois heures au plus."
+              },
+              "en": {
+                "prompt": "group duration",
+                "options": [
+                  "The room is cleaned after rehearsal.",
+                  "Clubs get ten percent off.",
+                  "Groups get at most three hours."
+                ],
+                "why": "Evidence: Groups get at most three hours."
+              },
+              "ar": {
+                "prompt": "مدة المجموعة",
+                "options": [
+                  "تنظف القاعة بعد التدريب.",
+                  "تحصل الجمعيات على خصم عشرة بالمئة.",
+                  "لكل مجموعة ثلاث ساعات كحد أقصى."
+                ],
+                "why": "الدليل: لكل مجموعة ثلاث ساعات كحد أقصى."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-8",
+            "prompt": "Technikbuchung",
+            "options": [
+              "Die Gebühr richtet sich nach der Dauer.",
+              "Technik wird extra gebucht.",
+              "Die Bühne ist ab acht Uhr buchbar."
+            ],
+            "answer": 1,
+            "why": "Beleg: Technik wird extra gebucht.",
+            "evidence": "Technik wird extra gebucht.",
+            "translations": {
+              "fr": {
+                "prompt": "réservation matériel",
+                "options": [
+                  "Le tarif dépend de la durée.",
+                  "La technique se réserve séparément.",
+                  "La scène se réserve dès huit heures."
+                ],
+                "why": "Passage justificatif : La technique se réserve séparément."
+              },
+              "en": {
+                "prompt": "equipment booking",
+                "options": [
+                  "Fees depend on duration.",
+                  "Equipment is booked separately.",
+                  "The stage is bookable from eight."
+                ],
+                "why": "Evidence: Equipment is booked separately."
+              },
+              "ar": {
+                "prompt": "حجز المعدات",
+                "options": [
+                  "تعتمد الرسوم على المدة.",
+                  "تحجز التقنية منفصلة.",
+                  "تحجز الخشبة من الثامنة."
+                ],
+                "why": "الدليل: تحجز التقنية منفصلة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-9",
+            "prompt": "Reinigung",
+            "options": [
+              "Vereine erhalten zehn Prozent Rabatt.",
+              "Pro Gruppe gelten höchstens drei Stunden.",
+              "Nach Proben wird der Raum gereinigt."
+            ],
+            "answer": 2,
+            "why": "Beleg: Nach Proben wird der Raum gereinigt.",
+            "evidence": "Nach Proben wird der Raum gereinigt.",
+            "translations": {
+              "fr": {
+                "prompt": "nettoyage",
+                "options": [
+                  "Les associations ont dix pour cent de remise.",
+                  "Chaque groupe dispose de trois heures au plus.",
+                  "La salle est nettoyée après répétition."
+                ],
+                "why": "Passage justificatif : La salle est nettoyée après répétition."
+              },
+              "en": {
+                "prompt": "cleaning",
+                "options": [
+                  "Clubs get ten percent off.",
+                  "Groups get at most three hours.",
+                  "The room is cleaned after rehearsal."
+                ],
+                "why": "Evidence: The room is cleaned after rehearsal."
+              },
+              "ar": {
+                "prompt": "التنظيف",
+                "options": [
+                  "تحصل الجمعيات على خصم عشرة بالمئة.",
+                  "لكل مجموعة ثلاث ساعات كحد أقصى.",
+                  "تنظف القاعة بعد التدريب."
+                ],
+                "why": "الدليل: تنظف القاعة بعد التدريب."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-10",
+            "prompt": "Gebühren",
+            "options": [
+              "Technik wird extra gebucht.",
+              "Die Gebühr richtet sich nach der Dauer.",
+              "Die Bühne ist ab acht Uhr buchbar."
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Gebühr richtet sich nach der Dauer.",
+            "evidence": "Die Gebühr richtet sich nach der Dauer.",
+            "translations": {
+              "fr": {
+                "prompt": "tarifs",
+                "options": [
+                  "La technique se réserve séparément.",
+                  "Le tarif dépend de la durée.",
+                  "La scène se réserve dès huit heures."
+                ],
+                "why": "Passage justificatif : Le tarif dépend de la durée."
+              },
+              "en": {
+                "prompt": "fees",
+                "options": [
+                  "Equipment is booked separately.",
+                  "Fees depend on duration.",
+                  "The stage is bookable from eight."
+                ],
+                "why": "Evidence: Fees depend on duration."
+              },
+              "ar": {
+                "prompt": "الرسوم",
+                "options": [
+                  "تحجز التقنية منفصلة.",
+                  "تعتمد الرسوم على المدة.",
+                  "تحجز الخشبة من الثامنة."
+                ],
+                "why": "الدليل: تعتمد الرسوم على المدة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le rapport et choisissez A, B ou C.",
+            "titles": [
+              "Scène de répétition commune"
+            ],
+            "texts": [
+              "Plusieurs groupes partagent une scène. Le gestionnaire a fixé des horaires pour le voisinage. La scène se réserve dès huit heures. Chaque groupe dispose de trois heures au plus. La technique se réserve séparément. La salle est nettoyée après répétition. Le tarif dépend de la durée. Les associations ont dix pour cent de remise."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Shared rehearsal stage"
+            ],
+            "texts": [
+              "Several groups share a rehearsal stage. The operator set hours to avoid disturbing neighbours. The stage is bookable from eight. Groups get at most three hours. Equipment is booked separately. The room is cleaned after rehearsal. Fees depend on duration. Clubs get ten percent off."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "خشبة تدريب مشتركة"
+            ],
+            "texts": [
+              "تتقاسم مجموعات خشبة تدريب. حدد المشغل أوقات الاستخدام لتجنب إزعاج الجيران. تحجز الخشبة من الثامنة. لكل مجموعة ثلاث ساعات كحد أقصى. تحجز التقنية منفصلة. تنظف القاعة بعد التدريب. تعتمد الرسوم على المدة. تحصل الجمعيات على خصم عشرة بالمئة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Gemeinschaftliche Probebühne",
+            "body": "Mehrere Gruppen teilen sich eine Probebühne. Damit die Nachbarschaft nicht gestört wird, hat der Betreiber Nutzungszeiten festgelegt. Die Bühne ist ab acht Uhr buchbar. Pro Gruppe gelten höchstens drei Stunden. Technik wird extra gebucht. Nach Proben wird der Raum gereinigt. Die Gebühr richtet sich nach der Dauer. Vereine erhalten zehn Prozent Rabatt."
+          }
+        ]
+      },
+      {
+        "title": "Teil 3 · Selektives Verstehen",
+        "instruction": "Ordnen Sie die Situationen den Anzeigen A–L zu. Wenn keine passt, wählen Sie X.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-11",
+            "prompt": "Stornierungen sind bis zum Vortag kostenlos.",
+            "options": [
+              "F",
+              "X",
+              "C",
+              "H",
+              "J",
+              "E",
+              "L",
+              "D",
+              "K",
+              "G",
+              "B",
+              "I",
+              "A"
+            ],
+            "answer": 0,
+            "why": "Beleg: Stornierungen sind bis zum Vortag kostenlos.",
+            "evidence": "Stornierungen sind bis zum Vortag kostenlos.",
+            "translations": {
+              "fr": {
+                "prompt": "Annulation gratuite jusqu’à la veille.",
+                "options": [
+                  "F",
+                  "X",
+                  "C",
+                  "H",
+                  "J",
+                  "E",
+                  "L",
+                  "D",
+                  "K",
+                  "G",
+                  "B",
+                  "I",
+                  "A"
+                ],
+                "why": "Passage justificatif : Annulation gratuite jusqu’à la veille."
+              },
+              "en": {
+                "prompt": "Cancellation is free until the day before.",
+                "options": [
+                  "F",
+                  "X",
+                  "C",
+                  "H",
+                  "J",
+                  "E",
+                  "L",
+                  "D",
+                  "K",
+                  "G",
+                  "B",
+                  "I",
+                  "A"
+                ],
+                "why": "Evidence: Cancellation is free until the day before."
+              },
+              "ar": {
+                "prompt": "الإلغاء مجاني حتى اليوم السابق.",
+                "options": [
+                  "F",
+                  "X",
+                  "C",
+                  "H",
+                  "J",
+                  "E",
+                  "L",
+                  "D",
+                  "K",
+                  "G",
+                  "B",
+                  "I",
+                  "A"
+                ],
+                "why": "الدليل: الإلغاء مجاني حتى اليوم السابق."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-12",
+            "prompt": "Die Schlüssel liegen am Empfang.",
+            "options": [
+              "H",
+              "F",
+              "K",
+              "E",
+              "J",
+              "A",
+              "X",
+              "G",
+              "L",
+              "C",
+              "D",
+              "I",
+              "B"
+            ],
+            "answer": 7,
+            "why": "Beleg: Die Schlüssel liegen am Empfang.",
+            "evidence": "Die Schlüssel liegen am Empfang.",
+            "translations": {
+              "fr": {
+                "prompt": "Les clés sont à l’accueil.",
+                "options": [
+                  "H",
+                  "F",
+                  "K",
+                  "E",
+                  "J",
+                  "A",
+                  "X",
+                  "G",
+                  "L",
+                  "C",
+                  "D",
+                  "I",
+                  "B"
+                ],
+                "why": "Passage justificatif : Les clés sont à l’accueil."
+              },
+              "en": {
+                "prompt": "Keys are at reception.",
+                "options": [
+                  "H",
+                  "F",
+                  "K",
+                  "E",
+                  "J",
+                  "A",
+                  "X",
+                  "G",
+                  "L",
+                  "C",
+                  "D",
+                  "I",
+                  "B"
+                ],
+                "why": "Evidence: Keys are at reception."
+              },
+              "ar": {
+                "prompt": "المفاتيح عند الاستقبال.",
+                "options": [
+                  "H",
+                  "F",
+                  "K",
+                  "E",
+                  "J",
+                  "A",
+                  "X",
+                  "G",
+                  "L",
+                  "C",
+                  "D",
+                  "I",
+                  "B"
+                ],
+                "why": "الدليل: المفاتيح عند الاستقبال."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-13",
+            "prompt": "Reinigung",
+            "options": [
+              "B",
+              "X",
+              "A",
+              "J",
+              "I",
+              "C",
+              "L",
+              "D",
+              "H",
+              "E",
+              "F",
+              "G",
+              "K"
+            ],
+            "answer": 12,
+            "why": "Beleg: Nach Proben wird der Raum gereinigt.",
+            "evidence": "Nach Proben wird der Raum gereinigt.",
+            "translations": {
+              "fr": {
+                "prompt": "nettoyage",
+                "options": [
+                  "B",
+                  "X",
+                  "A",
+                  "J",
+                  "I",
+                  "C",
+                  "L",
+                  "D",
+                  "H",
+                  "E",
+                  "F",
+                  "G",
+                  "K"
+                ],
+                "why": "Passage justificatif : La salle est nettoyée après répétition."
+              },
+              "en": {
+                "prompt": "cleaning",
+                "options": [
+                  "B",
+                  "X",
+                  "A",
+                  "J",
+                  "I",
+                  "C",
+                  "L",
+                  "D",
+                  "H",
+                  "E",
+                  "F",
+                  "G",
+                  "K"
+                ],
+                "why": "Evidence: The room is cleaned after rehearsal."
+              },
+              "ar": {
+                "prompt": "التنظيف",
+                "options": [
+                  "B",
+                  "X",
+                  "A",
+                  "J",
+                  "I",
+                  "C",
+                  "L",
+                  "D",
+                  "H",
+                  "E",
+                  "F",
+                  "G",
+                  "K"
+                ],
+                "why": "الدليل: تنظف القاعة بعد التدريب."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-14",
+            "prompt": "Lärmproben enden um zwanzig Uhr.",
+            "options": [
+              "L",
+              "F",
+              "H",
+              "B",
+              "E",
+              "K",
+              "A",
+              "G",
+              "J",
+              "C",
+              "X",
+              "D",
+              "I"
+            ],
+            "answer": 0,
+            "why": "Beleg: Lärmproben enden um zwanzig Uhr.",
+            "evidence": "Lärmproben enden um zwanzig Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Les répétitions bruyantes finissent à vingt heures.",
+                "options": [
+                  "L",
+                  "F",
+                  "H",
+                  "B",
+                  "E",
+                  "K",
+                  "A",
+                  "G",
+                  "J",
+                  "C",
+                  "X",
+                  "D",
+                  "I"
+                ],
+                "why": "Passage justificatif : Les répétitions bruyantes finissent à vingt heures."
+              },
+              "en": {
+                "prompt": "Loud rehearsals end at eight pm.",
+                "options": [
+                  "L",
+                  "F",
+                  "H",
+                  "B",
+                  "E",
+                  "K",
+                  "A",
+                  "G",
+                  "J",
+                  "C",
+                  "X",
+                  "D",
+                  "I"
+                ],
+                "why": "Evidence: Loud rehearsals end at eight pm."
+              },
+              "ar": {
+                "prompt": "تنتهي التدريبات الصاخبة الثامنة مساء.",
+                "options": [
+                  "L",
+                  "F",
+                  "H",
+                  "B",
+                  "E",
+                  "K",
+                  "A",
+                  "G",
+                  "J",
+                  "C",
+                  "X",
+                  "D",
+                  "I"
+                ],
+                "why": "الدليل: تنتهي التدريبات الصاخبة الثامنة مساء."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-15",
+            "prompt": "Gruppendauer",
+            "options": [
+              "G",
+              "C",
+              "K",
+              "F",
+              "I",
+              "H",
+              "A",
+              "B",
+              "J",
+              "E",
+              "D",
+              "L",
+              "X"
+            ],
+            "answer": 4,
+            "why": "Beleg: Pro Gruppe gelten höchstens drei Stunden.",
+            "evidence": "Pro Gruppe gelten höchstens drei Stunden.",
+            "translations": {
+              "fr": {
+                "prompt": "durée par groupe",
+                "options": [
+                  "G",
+                  "C",
+                  "K",
+                  "F",
+                  "I",
+                  "H",
+                  "A",
+                  "B",
+                  "J",
+                  "E",
+                  "D",
+                  "L",
+                  "X"
+                ],
+                "why": "Passage justificatif : Chaque groupe dispose de trois heures au plus."
+              },
+              "en": {
+                "prompt": "group duration",
+                "options": [
+                  "G",
+                  "C",
+                  "K",
+                  "F",
+                  "I",
+                  "H",
+                  "A",
+                  "B",
+                  "J",
+                  "E",
+                  "D",
+                  "L",
+                  "X"
+                ],
+                "why": "Evidence: Groups get at most three hours."
+              },
+              "ar": {
+                "prompt": "مدة المجموعة",
+                "options": [
+                  "G",
+                  "C",
+                  "K",
+                  "F",
+                  "I",
+                  "H",
+                  "A",
+                  "B",
+                  "J",
+                  "E",
+                  "D",
+                  "L",
+                  "X"
+                ],
+                "why": "الدليل: لكل مجموعة ثلاث ساعات كحد أقصى."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-16",
+            "prompt": "Gebühren",
+            "options": [
+              "B",
+              "I",
+              "J",
+              "F",
+              "L",
+              "C",
+              "X",
+              "E",
+              "H",
+              "D",
+              "K",
+              "G",
+              "A"
+            ],
+            "answer": 7,
+            "why": "Beleg: Die Gebühr richtet sich nach der Dauer.",
+            "evidence": "Die Gebühr richtet sich nach der Dauer.",
+            "translations": {
+              "fr": {
+                "prompt": "tarifs",
+                "options": [
+                  "B",
+                  "I",
+                  "J",
+                  "F",
+                  "L",
+                  "C",
+                  "X",
+                  "E",
+                  "H",
+                  "D",
+                  "K",
+                  "G",
+                  "A"
+                ],
+                "why": "Passage justificatif : Le tarif dépend de la durée."
+              },
+              "en": {
+                "prompt": "fees",
+                "options": [
+                  "B",
+                  "I",
+                  "J",
+                  "F",
+                  "L",
+                  "C",
+                  "X",
+                  "E",
+                  "H",
+                  "D",
+                  "K",
+                  "G",
+                  "A"
+                ],
+                "why": "Evidence: Fees depend on duration."
+              },
+              "ar": {
+                "prompt": "الرسوم",
+                "options": [
+                  "B",
+                  "I",
+                  "J",
+                  "F",
+                  "L",
+                  "C",
+                  "X",
+                  "E",
+                  "H",
+                  "D",
+                  "K",
+                  "G",
+                  "A"
+                ],
+                "why": "الدليل: تعتمد الرسوم على المدة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-17",
+            "prompt": "Bühnenbeginn",
+            "options": [
+              "J",
+              "H",
+              "D",
+              "I",
+              "E",
+              "L",
+              "A",
+              "X",
+              "B",
+              "C",
+              "F",
+              "G",
+              "K"
+            ],
+            "answer": 6,
+            "why": "Beleg: Die Bühne ist ab acht Uhr buchbar.",
+            "evidence": "Die Bühne ist ab acht Uhr buchbar.",
+            "translations": {
+              "fr": {
+                "prompt": "début disponibilité",
+                "options": [
+                  "J",
+                  "H",
+                  "D",
+                  "I",
+                  "E",
+                  "L",
+                  "A",
+                  "X",
+                  "B",
+                  "C",
+                  "F",
+                  "G",
+                  "K"
+                ],
+                "why": "Passage justificatif : La scène se réserve dès huit heures."
+              },
+              "en": {
+                "prompt": "stage availability",
+                "options": [
+                  "J",
+                  "H",
+                  "D",
+                  "I",
+                  "E",
+                  "L",
+                  "A",
+                  "X",
+                  "B",
+                  "C",
+                  "F",
+                  "G",
+                  "K"
+                ],
+                "why": "Evidence: The stage is bookable from eight."
+              },
+              "ar": {
+                "prompt": "بدء الإتاحة",
+                "options": [
+                  "J",
+                  "H",
+                  "D",
+                  "I",
+                  "E",
+                  "L",
+                  "A",
+                  "X",
+                  "B",
+                  "C",
+                  "F",
+                  "G",
+                  "K"
+                ],
+                "why": "الدليل: تحجز الخشبة من الثامنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-18",
+            "prompt": "Ich suche Karten für ein Konzert im Freien.",
+            "options": [
+              "G",
+              "L",
+              "B",
+              "C",
+              "F",
+              "H",
+              "X",
+              "J",
+              "D",
+              "I",
+              "E",
+              "A",
+              "K"
+            ],
+            "answer": 6,
+            "why": "Beleg: Stornierungen sind bis zum Vortag kostenlos. Die Schlüssel liegen am Empfang. Lärmproben enden um zwanzig Uhr. Die Bühnenfläche darf nicht beklebt werden. Die Bühne ist ab acht Uhr buchbar. Pro Gruppe gelten höchstens drei Stunden. Technik wird extra gebucht. Nach Proben wird der Raum gereinigt. Die Gebühr richtet sich nach der Dauer. Vereine erhalten zehn Prozent Rabatt. Die Umkleide befindet sich neben der Bühne. Notenständer können kostenlos ausgeliehen werden.",
+            "evidence": "Stornierungen sind bis zum Vortag kostenlos. Die Schlüssel liegen am Empfang. Lärmproben enden um zwanzig Uhr. Die Bühnenfläche darf nicht beklebt werden. Die Bühne ist ab acht Uhr buchbar. Pro Gruppe gelten höchstens drei Stunden. Technik wird extra gebucht. Nach Proben wird der Raum gereinigt. Die Gebühr richtet sich nach der Dauer. Vereine erhalten zehn Prozent Rabatt. Die Umkleide befindet sich neben der Bühne. Notenständer können kostenlos ausgeliehen werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Je cherche des billets pour un concert en plein air.",
+                "options": [
+                  "G",
+                  "L",
+                  "B",
+                  "C",
+                  "F",
+                  "H",
+                  "X",
+                  "J",
+                  "D",
+                  "I",
+                  "E",
+                  "A",
+                  "K"
+                ],
+                "why": "Passage justificatif : Annulation gratuite jusqu’à la veille. Les clés sont à l’accueil. Les répétitions bruyantes finissent à vingt heures. Il est interdit de coller au sol. La scène se réserve dès huit heures. Chaque groupe dispose de trois heures au plus. La technique se réserve séparément. La salle est nettoyée après répétition. Le tarif dépend de la durée. Les associations ont dix pour cent de remise. Le vestiaire est près de la scène. Les pupitres sont prêtés gratuitement."
+              },
+              "en": {
+                "prompt": "I need tickets for an outdoor concert.",
+                "options": [
+                  "G",
+                  "L",
+                  "B",
+                  "C",
+                  "F",
+                  "H",
+                  "X",
+                  "J",
+                  "D",
+                  "I",
+                  "E",
+                  "A",
+                  "K"
+                ],
+                "why": "Evidence: Cancellation is free until the day before. Keys are at reception. Loud rehearsals end at eight pm. Nothing may be taped to the stage. The stage is bookable from eight. Groups get at most three hours. Equipment is booked separately. The room is cleaned after rehearsal. Fees depend on duration. Clubs get ten percent off. The changing room is next to the stage. Music stands can be borrowed free."
+              },
+              "ar": {
+                "prompt": "أبحث عن تذاكر لحفل في الهواء الطلق.",
+                "options": [
+                  "G",
+                  "L",
+                  "B",
+                  "C",
+                  "F",
+                  "H",
+                  "X",
+                  "J",
+                  "D",
+                  "I",
+                  "E",
+                  "A",
+                  "K"
+                ],
+                "why": "الدليل: الإلغاء مجاني حتى اليوم السابق. المفاتيح عند الاستقبال. تنتهي التدريبات الصاخبة الثامنة مساء. يمنع اللصق على الخشبة. تحجز الخشبة من الثامنة. لكل مجموعة ثلاث ساعات كحد أقصى. تحجز التقنية منفصلة. تنظف القاعة بعد التدريب. تعتمد الرسوم على المدة. تحصل الجمعيات على خصم عشرة بالمئة. غرفة تبديل الملابس بجانب المسرح. يمكن استعارة حوامل النوتات مجانا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-19",
+            "prompt": "Technikbuchung",
+            "options": [
+              "X",
+              "F",
+              "G",
+              "B",
+              "H",
+              "L",
+              "D",
+              "C",
+              "E",
+              "J",
+              "A",
+              "K",
+              "I"
+            ],
+            "answer": 9,
+            "why": "Beleg: Technik wird extra gebucht.",
+            "evidence": "Technik wird extra gebucht.",
+            "translations": {
+              "fr": {
+                "prompt": "réservation matériel",
+                "options": [
+                  "X",
+                  "F",
+                  "G",
+                  "B",
+                  "H",
+                  "L",
+                  "D",
+                  "C",
+                  "E",
+                  "J",
+                  "A",
+                  "K",
+                  "I"
+                ],
+                "why": "Passage justificatif : La technique se réserve séparément."
+              },
+              "en": {
+                "prompt": "equipment booking",
+                "options": [
+                  "X",
+                  "F",
+                  "G",
+                  "B",
+                  "H",
+                  "L",
+                  "D",
+                  "C",
+                  "E",
+                  "J",
+                  "A",
+                  "K",
+                  "I"
+                ],
+                "why": "Evidence: Equipment is booked separately."
+              },
+              "ar": {
+                "prompt": "حجز المعدات",
+                "options": [
+                  "X",
+                  "F",
+                  "G",
+                  "B",
+                  "H",
+                  "L",
+                  "D",
+                  "C",
+                  "E",
+                  "J",
+                  "A",
+                  "K",
+                  "I"
+                ],
+                "why": "الدليل: تحجز التقنية منفصلة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-20",
+            "prompt": "Ich möchte einen Gesangslehrer finden.",
+            "options": [
+              "D",
+              "J",
+              "F",
+              "G",
+              "K",
+              "A",
+              "C",
+              "I",
+              "H",
+              "L",
+              "B",
+              "X",
+              "E"
+            ],
+            "answer": 11,
+            "why": "Beleg: Stornierungen sind bis zum Vortag kostenlos. Die Schlüssel liegen am Empfang. Lärmproben enden um zwanzig Uhr. Die Bühnenfläche darf nicht beklebt werden. Die Bühne ist ab acht Uhr buchbar. Pro Gruppe gelten höchstens drei Stunden. Technik wird extra gebucht. Nach Proben wird der Raum gereinigt. Die Gebühr richtet sich nach der Dauer. Vereine erhalten zehn Prozent Rabatt. Die Umkleide befindet sich neben der Bühne. Notenständer können kostenlos ausgeliehen werden.",
+            "evidence": "Stornierungen sind bis zum Vortag kostenlos. Die Schlüssel liegen am Empfang. Lärmproben enden um zwanzig Uhr. Die Bühnenfläche darf nicht beklebt werden. Die Bühne ist ab acht Uhr buchbar. Pro Gruppe gelten höchstens drei Stunden. Technik wird extra gebucht. Nach Proben wird der Raum gereinigt. Die Gebühr richtet sich nach der Dauer. Vereine erhalten zehn Prozent Rabatt. Die Umkleide befindet sich neben der Bühne. Notenständer können kostenlos ausgeliehen werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Je cherche un professeur de chant.",
+                "options": [
+                  "D",
+                  "J",
+                  "F",
+                  "G",
+                  "K",
+                  "A",
+                  "C",
+                  "I",
+                  "H",
+                  "L",
+                  "B",
+                  "X",
+                  "E"
+                ],
+                "why": "Passage justificatif : Annulation gratuite jusqu’à la veille. Les clés sont à l’accueil. Les répétitions bruyantes finissent à vingt heures. Il est interdit de coller au sol. La scène se réserve dès huit heures. Chaque groupe dispose de trois heures au plus. La technique se réserve séparément. La salle est nettoyée après répétition. Le tarif dépend de la durée. Les associations ont dix pour cent de remise. Le vestiaire est près de la scène. Les pupitres sont prêtés gratuitement."
+              },
+              "en": {
+                "prompt": "I need a singing teacher.",
+                "options": [
+                  "D",
+                  "J",
+                  "F",
+                  "G",
+                  "K",
+                  "A",
+                  "C",
+                  "I",
+                  "H",
+                  "L",
+                  "B",
+                  "X",
+                  "E"
+                ],
+                "why": "Evidence: Cancellation is free until the day before. Keys are at reception. Loud rehearsals end at eight pm. Nothing may be taped to the stage. The stage is bookable from eight. Groups get at most three hours. Equipment is booked separately. The room is cleaned after rehearsal. Fees depend on duration. Clubs get ten percent off. The changing room is next to the stage. Music stands can be borrowed free."
+              },
+              "ar": {
+                "prompt": "أبحث عن معلم غناء.",
+                "options": [
+                  "D",
+                  "J",
+                  "F",
+                  "G",
+                  "K",
+                  "A",
+                  "C",
+                  "I",
+                  "H",
+                  "L",
+                  "B",
+                  "X",
+                  "E"
+                ],
+                "why": "الدليل: الإلغاء مجاني حتى اليوم السابق. المفاتيح عند الاستقبال. تنتهي التدريبات الصاخبة الثامنة مساء. يمنع اللصق على الخشبة. تحجز الخشبة من الثامنة. لكل مجموعة ثلاث ساعات كحد أقصى. تحجز التقنية منفصلة. تنظف القاعة بعد التدريب. تعتمد الرسوم على المدة. تحصل الجمعيات على خصم عشرة بالمئة. غرفة تبديل الملابس بجانب المسرح. يمكن استعارة حوامل النوتات مجانا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les situations aux annonces A–L ou choisissez X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "La scène se réserve dès huit heures.",
+              "Les pupitres sont prêtés gratuitement.",
+              "Les associations ont dix pour cent de remise.",
+              "Il est interdit de coller au sol.",
+              "Le tarif dépend de la durée.",
+              "Annulation gratuite jusqu’à la veille.",
+              "Les clés sont à l’accueil.",
+              "Le vestiaire est près de la scène.",
+              "Chaque groupe dispose de trois heures au plus.",
+              "La technique se réserve séparément.",
+              "La salle est nettoyée après répétition.",
+              "Les répétitions bruyantes finissent à vingt heures."
+            ]
+          },
+          "en": {
+            "instruction": "Match situations to notices A–L or choose X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "The stage is bookable from eight.",
+              "Music stands can be borrowed free.",
+              "Clubs get ten percent off.",
+              "Nothing may be taped to the stage.",
+              "Fees depend on duration.",
+              "Cancellation is free until the day before.",
+              "Keys are at reception.",
+              "The changing room is next to the stage.",
+              "Groups get at most three hours.",
+              "Equipment is booked separately.",
+              "The room is cleaned after rehearsal.",
+              "Loud rehearsals end at eight pm."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق المواقف مع الإعلانات A–L أو اختر X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "تحجز الخشبة من الثامنة.",
+              "يمكن استعارة حوامل النوتات مجانا.",
+              "تحصل الجمعيات على خصم عشرة بالمئة.",
+              "يمنع اللصق على الخشبة.",
+              "تعتمد الرسوم على المدة.",
+              "الإلغاء مجاني حتى اليوم السابق.",
+              "المفاتيح عند الاستقبال.",
+              "غرفة تبديل الملابس بجانب المسرح.",
+              "لكل مجموعة ثلاث ساعات كحد أقصى.",
+              "تحجز التقنية منفصلة.",
+              "تنظف القاعة بعد التدريب.",
+              "تنتهي التدريبات الصاخبة الثامنة مساء."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Die Bühne ist ab acht Uhr buchbar."
+          },
+          {
+            "title": "B",
+            "body": "Notenständer können kostenlos ausgeliehen werden."
+          },
+          {
+            "title": "C",
+            "body": "Vereine erhalten zehn Prozent Rabatt."
+          },
+          {
+            "title": "D",
+            "body": "Die Bühnenfläche darf nicht beklebt werden."
+          },
+          {
+            "title": "E",
+            "body": "Die Gebühr richtet sich nach der Dauer."
+          },
+          {
+            "title": "F",
+            "body": "Stornierungen sind bis zum Vortag kostenlos."
+          },
+          {
+            "title": "G",
+            "body": "Die Schlüssel liegen am Empfang."
+          },
+          {
+            "title": "H",
+            "body": "Die Umkleide befindet sich neben der Bühne."
+          },
+          {
+            "title": "I",
+            "body": "Pro Gruppe gelten höchstens drei Stunden."
+          },
+          {
+            "title": "J",
+            "body": "Technik wird extra gebucht."
+          },
+          {
+            "title": "K",
+            "body": "Nach Proben wird der Raum gereinigt."
+          },
+          {
+            "title": "L",
+            "body": "Lärmproben enden um zwanzig Uhr."
+          }
+        ]
+      }
+    ]
+  },
+  "sprachbausteine": {
+    "skill": "sprachbausteine",
+    "title": "sprachbausteine",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Grammatik",
+        "instruction": "Ergänzen Sie die zehn Lücken.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-21",
+            "prompt": "Der Garten wird gepflegt, ___ alle etwas davon haben.",
+            "options": [
+              "damit",
+              "währenddessen",
+              "obwohl"
+            ],
+            "answer": 0,
+            "why": "Beleg: Damit leitet einen Zwecksatz mit eigenem Subjekt ein.",
+            "evidence": "Damit leitet einen Zwecksatz mit eigenem Subjekt ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Garten wird gepflegt, ___ alle etwas davon haben.",
+                "options": [
+                  "damit",
+                  "währenddessen",
+                  "obwohl"
+                ],
+                "why": "Passage justificatif : Damit introduit une proposition de but avec son propre sujet."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Garten wird gepflegt, ___ alle etwas davon haben.",
+                "options": [
+                  "damit",
+                  "währenddessen",
+                  "obwohl"
+                ],
+                "why": "Evidence: Damit introduces a purpose clause with its own subject."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Garten wird gepflegt, ___ alle etwas davon haben.",
+                "options": [
+                  "damit",
+                  "währenddessen",
+                  "obwohl"
+                ],
+                "why": "الدليل: تقدم damit جملة غاية لها فاعلها الخاص."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-22",
+            "prompt": "Die Beete, ___ wir Gemüse anbauen, liegen hinten.",
+            "options": [
+              "auf deren",
+              "auf denen",
+              "auf die"
+            ],
+            "answer": 1,
+            "why": "Beleg: Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "evidence": "Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Beete, ___ wir Gemüse anbauen, liegen hinten.",
+                "options": [
+                  "auf deren",
+                  "auf denen",
+                  "auf die"
+                ],
+                "why": "Passage justificatif : Le cas du relatif dépend de sa fonction dans la relative."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Beete, ___ wir Gemüse anbauen, liegen hinten.",
+                "options": [
+                  "auf deren",
+                  "auf denen",
+                  "auf die"
+                ],
+                "why": "Evidence: The relative pronoun’s case depends on its role in the relative clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Beete, ___ wir Gemüse anbauen, liegen hinten.",
+                "options": [
+                  "auf deren",
+                  "auf denen",
+                  "auf die"
+                ],
+                "why": "الدليل: تتحدد حالة ضمير الوصل حسب وظيفته في جملة الوصل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-23",
+            "prompt": "Wenn wir mehr Wasser hätten, ___ wir mehr pflanzen.",
+            "options": [
+              "konnten",
+              "können",
+              "könnten"
+            ],
+            "answer": 2,
+            "why": "Beleg: Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "evidence": "Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Wenn wir mehr Wasser hätten, ___ wir mehr pflanzen.",
+                "options": [
+                  "konnten",
+                  "können",
+                  "könnten"
+                ],
+                "why": "Passage justificatif : La condition irréelle appelle ici le subjonctif allemand II dans la principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Wenn wir mehr Wasser hätten, ___ wir mehr pflanzen.",
+                "options": [
+                  "konnten",
+                  "können",
+                  "könnten"
+                ],
+                "why": "Evidence: The unreal condition requires the subjunctive II in the main clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Wenn wir mehr Wasser hätten, ___ wir mehr pflanzen.",
+                "options": [
+                  "konnten",
+                  "können",
+                  "könnten"
+                ],
+                "why": "الدليل: يتطلب الشرط غير الواقعي صيغة Konjunktiv II في الجملة الرئيسية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-24",
+            "prompt": "Die Samen sind gestern verteilt ___.",
+            "options": [
+              "gewesen",
+              "worden",
+              "werden"
+            ],
+            "answer": 1,
+            "why": "Beleg: Das Perfekt des Vorgangspassivs wird mit worden gebildet.",
+            "evidence": "Das Perfekt des Vorgangspassivs wird mit worden gebildet.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Samen sind gestern verteilt ___.",
+                "options": [
+                  "gewesen",
+                  "worden",
+                  "werden"
+                ],
+                "why": "Passage justificatif : Le parfait du passif d’action se forme avec worden."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Samen sind gestern verteilt ___.",
+                "options": [
+                  "gewesen",
+                  "worden",
+                  "werden"
+                ],
+                "why": "Evidence: The perfect event passive is formed with worden."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Samen sind gestern verteilt ___.",
+                "options": [
+                  "gewesen",
+                  "worden",
+                  "werden"
+                ],
+                "why": "الدليل: يتكون الماضي التام للمبني للمجهول مع worden."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-25",
+            "prompt": "Wegen ___ Frosts bleibt das Beet leer.",
+            "options": [
+              "den",
+              "dem",
+              "des"
+            ],
+            "answer": 2,
+            "why": "Beleg: Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "evidence": "Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Wegen ___ Frosts bleibt das Beet leer.",
+                "options": [
+                  "den",
+                  "dem",
+                  "des"
+                ],
+                "why": "Passage justificatif : La préposition régit ici le génitif en allemand standard."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Wegen ___ Frosts bleibt das Beet leer.",
+                "options": [
+                  "den",
+                  "dem",
+                  "des"
+                ],
+                "why": "Evidence: The preposition takes the genitive in standard German here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Wegen ___ Frosts bleibt das Beet leer.",
+                "options": [
+                  "den",
+                  "dem",
+                  "des"
+                ],
+                "why": "الدليل: تتطلب أداة الجر المضاف إليه في الألمانية المعيارية هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-26",
+            "prompt": "Es lohnt sich, den Boden vorher ___.",
+            "options": [
+              "gelockert",
+              "lockern zu",
+              "zu lockern"
+            ],
+            "answer": 2,
+            "why": "Beleg: Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "evidence": "Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Es lohnt sich, den Boden vorher ___.",
+                "options": [
+                  "gelockert",
+                  "lockern zu",
+                  "zu lockern"
+                ],
+                "why": "Passage justificatif : L’infinitif avec zu complète ici la construction principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Es lohnt sich, den Boden vorher ___.",
+                "options": [
+                  "gelockert",
+                  "lockern zu",
+                  "zu lockern"
+                ],
+                "why": "Evidence: The zu-infinitive completes the governing construction here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Es lohnt sich, den Boden vorher ___.",
+                "options": [
+                  "gelockert",
+                  "lockern zu",
+                  "zu lockern"
+                ],
+                "why": "الدليل: يكمل المصدر مع zu التركيب الرئيسي هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-27",
+            "prompt": "Wir warten, ___ die Lieferung eintrifft.",
+            "options": [
+              "bis",
+              "obwohl",
+              "seitdem nicht"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Konjunktion bezeichnet hier einen zeitlichen Zusammenhang.",
+            "evidence": "Die Konjunktion bezeichnet hier einen zeitlichen Zusammenhang.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Wir warten, ___ die Lieferung eintrifft.",
+                "options": [
+                  "bis",
+                  "obwohl",
+                  "seitdem nicht"
+                ],
+                "why": "Passage justificatif : La conjonction indique ici un rapport temporel."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Wir warten, ___ die Lieferung eintrifft.",
+                "options": [
+                  "bis",
+                  "obwohl",
+                  "seitdem nicht"
+                ],
+                "why": "Evidence: The conjunction expresses a time relationship here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Wir warten, ___ die Lieferung eintrifft.",
+                "options": [
+                  "bis",
+                  "obwohl",
+                  "seitdem nicht"
+                ],
+                "why": "الدليل: تدل أداة الربط هنا على علاقة زمنية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-28",
+            "prompt": "Die Ernte war größer, ___ wir gedacht hatten.",
+            "options": [
+              "wenn",
+              "wie",
+              "als"
+            ],
+            "answer": 2,
+            "why": "Beleg: Nach einem Komparativ leitet als den Vergleich ein.",
+            "evidence": "Nach einem Komparativ leitet als den Vergleich ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Ernte war größer, ___ wir gedacht hatten.",
+                "options": [
+                  "wenn",
+                  "wie",
+                  "als"
+                ],
+                "why": "Passage justificatif : Après un comparatif, als introduit la comparaison."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Ernte war größer, ___ wir gedacht hatten.",
+                "options": [
+                  "wenn",
+                  "wie",
+                  "als"
+                ],
+                "why": "Evidence: After a comparative, als introduces the comparison."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Ernte war größer, ___ wir gedacht hatten.",
+                "options": [
+                  "wenn",
+                  "wie",
+                  "als"
+                ],
+                "why": "الدليل: بعد صيغة المقارنة تقدم als المقارنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-29",
+            "prompt": "Die Gruppe hat sich ___ den Schutz der Bäume eingesetzt.",
+            "options": [
+              "gegenüber",
+              "über",
+              "für"
+            ],
+            "answer": 2,
+            "why": "Beleg: Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "evidence": "Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Gruppe hat sich ___ den Schutz der Bäume eingesetzt.",
+                "options": [
+                  "gegenüber",
+                  "über",
+                  "für"
+                ],
+                "why": "Passage justificatif : Le verbe ou l’adjectif exige ici une préposition fixe et le cas qui suit."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Gruppe hat sich ___ den Schutz der Bäume eingesetzt.",
+                "options": [
+                  "gegenüber",
+                  "über",
+                  "für"
+                ],
+                "why": "Evidence: The verb or adjective requires a fixed preposition here; note the following case."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Gruppe hat sich ___ den Schutz der Bäume eingesetzt.",
+                "options": [
+                  "gegenüber",
+                  "über",
+                  "für"
+                ],
+                "why": "الدليل: يتطلب الفعل أو الصفة حرف جر ثابتا، مع الانتباه للحالة التالية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-30",
+            "prompt": "Die Leitung fragt, ___ noch jemand mitarbeiten möchte.",
+            "options": [
+              "ob",
+              "weil",
+              "obwohl"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ob leitet eine indirekte Ja-Nein-Frage ein.",
+            "evidence": "Ob leitet eine indirekte Ja-Nein-Frage ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Leitung fragt, ___ noch jemand mitarbeiten möchte.",
+                "options": [
+                  "ob",
+                  "weil",
+                  "obwohl"
+                ],
+                "why": "Passage justificatif : Ob introduit une question indirecte fermée."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Leitung fragt, ___ noch jemand mitarbeiten möchte.",
+                "options": [
+                  "ob",
+                  "weil",
+                  "obwohl"
+                ],
+                "why": "Evidence: Ob introduces an indirect yes/no question."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Leitung fragt, ___ noch jemand mitarbeiten möchte.",
+                "options": [
+                  "ob",
+                  "weil",
+                  "obwohl"
+                ],
+                "why": "الدليل: تقدم ob سؤالا غير مباشر بنعم أو لا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les dix lacunes.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "Le jardin est entretenu pour que tous en profitent.\nLes parcelles où nous cultivons des légumes sont derrière.\nAvec plus d’eau, nous pourrions planter davantage.\nLes graines ont été distribuées hier.\nLa parcelle reste vide à cause du gel.\nIl vaut la peine d’ameublir le sol avant.\nNous attendons que la livraison arrive.\nLa récolte était plus importante que prévu.\nLe groupe s’est engagé pour la protection des arbres.\nLa direction demande si quelqu’un souhaite participer."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the ten gaps.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "The garden is maintained so everyone benefits.\nThe beds where we grow vegetables are at the back.\nWith more water, we could plant more.\nThe seeds were distributed yesterday.\nThe plot remains empty because of frost.\nIt is worth loosening the soil first.\nWe are waiting until the delivery arrives.\nThe harvest was larger than we thought.\nThe group advocated for protecting trees.\nManagement asks whether anyone wants to help."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الفراغات العشرة.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "تعتنى الحديقة ليستفيد الجميع.\nتقع الأحواض التي نزرع فيها الخضار في الخلف.\nلو توفر ماء أكثر لزرعنا أكثر.\nوزعت البذور أمس.\nتبقى القطعة فارغة بسبب الصقيع.\nيستحق تفكيك التربة أولا.\nننتظر حتى تصل الشحنة.\nكان الحصاد أكبر مما توقعنا.\nدافعت المجموعة عن حماية الأشجار.\nتسأل الإدارة إن كان أحد يريد المشاركة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "E-Mail · Grammatik",
+            "body": "Guten Tag,\nDer Garten wird gepflegt, ___ (1) alle etwas davon haben.\nDie Beete, ___ (2) wir Gemüse anbauen, liegen hinten.\nWenn wir mehr Wasser hätten, ___ (3) wir mehr pflanzen.\nDie Samen sind gestern verteilt ___ (4).\nWegen ___ (5) Frosts bleibt das Beet leer.\nEs lohnt sich, den Boden vorher ___ (6).\nWir warten, ___ (7) die Lieferung eintrifft.\nDie Ernte war größer, ___ (8) wir gedacht hatten.\nDie Gruppe hat sich ___ (9) den Schutz der Bäume eingesetzt.\nDie Leitung fragt, ___ (10) noch jemand mitarbeiten möchte.\nMit freundlichen Grüßen"
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Lexik",
+        "instruction": "Ordnen Sie die Wörter den Lücken zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-31",
+            "prompt": "Die Beete wurden im Frühjahr ___.",
+            "options": [
+              "verschickt",
+              "verteilt",
+              "angelegt",
+              "schützen",
+              "aus",
+              "gelockert werden",
+              "abgeschlossen",
+              "abgeholt",
+              "genehmigt",
+              "gekürzt",
+              "bleiben",
+              "eingesetzt",
+              "gefunden",
+              "erweitert",
+              "ermittelt"
+            ],
+            "answer": 2,
+            "why": "Beleg: Im Satz passt „angelegt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „angelegt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Beete wurden im Frühjahr ___.",
+                "options": [
+                  "verschickt",
+                  "verteilt",
+                  "angelegt",
+                  "schützen",
+                  "aus",
+                  "gelockert werden",
+                  "abgeschlossen",
+                  "abgeholt",
+                  "genehmigt",
+                  "gekürzt",
+                  "bleiben",
+                  "eingesetzt",
+                  "gefunden",
+                  "erweitert",
+                  "ermittelt"
+                ],
+                "why": "Passage justificatif : La forme « angelegt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Beete wurden im Frühjahr ___.",
+                "options": [
+                  "verschickt",
+                  "verteilt",
+                  "angelegt",
+                  "schützen",
+                  "aus",
+                  "gelockert werden",
+                  "abgeschlossen",
+                  "abgeholt",
+                  "genehmigt",
+                  "gekürzt",
+                  "bleiben",
+                  "eingesetzt",
+                  "gefunden",
+                  "erweitert",
+                  "ermittelt"
+                ],
+                "why": "Evidence: “angelegt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Beete wurden im Frühjahr ___.",
+                "options": [
+                  "verschickt",
+                  "verteilt",
+                  "angelegt",
+                  "schützen",
+                  "aus",
+                  "gelockert werden",
+                  "abgeschlossen",
+                  "abgeholt",
+                  "genehmigt",
+                  "gekürzt",
+                  "bleiben",
+                  "eingesetzt",
+                  "gefunden",
+                  "erweitert",
+                  "ermittelt"
+                ],
+                "why": "الدليل: تناسب «angelegt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-32",
+            "prompt": "Der Boden muss zuerst ___.",
+            "options": [
+              "aus",
+              "abgeholt",
+              "genehmigt",
+              "eingesetzt",
+              "angelegt",
+              "ermittelt",
+              "verteilt",
+              "erweitert",
+              "gefunden",
+              "abgeschlossen",
+              "gekürzt",
+              "schützen",
+              "gelockert werden",
+              "verschickt",
+              "bleiben"
+            ],
+            "answer": 12,
+            "why": "Beleg: Im Satz passt „gelockert werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „gelockert werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Boden muss zuerst ___.",
+                "options": [
+                  "aus",
+                  "abgeholt",
+                  "genehmigt",
+                  "eingesetzt",
+                  "angelegt",
+                  "ermittelt",
+                  "verteilt",
+                  "erweitert",
+                  "gefunden",
+                  "abgeschlossen",
+                  "gekürzt",
+                  "schützen",
+                  "gelockert werden",
+                  "verschickt",
+                  "bleiben"
+                ],
+                "why": "Passage justificatif : La forme « gelockert werden » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Boden muss zuerst ___.",
+                "options": [
+                  "aus",
+                  "abgeholt",
+                  "genehmigt",
+                  "eingesetzt",
+                  "angelegt",
+                  "ermittelt",
+                  "verteilt",
+                  "erweitert",
+                  "gefunden",
+                  "abgeschlossen",
+                  "gekürzt",
+                  "schützen",
+                  "gelockert werden",
+                  "verschickt",
+                  "bleiben"
+                ],
+                "why": "Evidence: “gelockert werden” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Boden muss zuerst ___.",
+                "options": [
+                  "aus",
+                  "abgeholt",
+                  "genehmigt",
+                  "eingesetzt",
+                  "angelegt",
+                  "ermittelt",
+                  "verteilt",
+                  "erweitert",
+                  "gefunden",
+                  "abgeschlossen",
+                  "gekürzt",
+                  "schützen",
+                  "gelockert werden",
+                  "verschickt",
+                  "bleiben"
+                ],
+                "why": "الدليل: تناسب «gelockert werden» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-33",
+            "prompt": "Das Wasser wird sparsam ___.",
+            "options": [
+              "gekürzt",
+              "eingesetzt",
+              "verteilt",
+              "ermittelt",
+              "erweitert",
+              "gefunden",
+              "abgeschlossen",
+              "gelockert werden",
+              "schützen",
+              "bleiben",
+              "angelegt",
+              "abgeholt",
+              "aus",
+              "verschickt",
+              "genehmigt"
+            ],
+            "answer": 1,
+            "why": "Beleg: Im Satz passt „eingesetzt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „eingesetzt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Das Wasser wird sparsam ___.",
+                "options": [
+                  "gekürzt",
+                  "eingesetzt",
+                  "verteilt",
+                  "ermittelt",
+                  "erweitert",
+                  "gefunden",
+                  "abgeschlossen",
+                  "gelockert werden",
+                  "schützen",
+                  "bleiben",
+                  "angelegt",
+                  "abgeholt",
+                  "aus",
+                  "verschickt",
+                  "genehmigt"
+                ],
+                "why": "Passage justificatif : La forme « eingesetzt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Das Wasser wird sparsam ___.",
+                "options": [
+                  "gekürzt",
+                  "eingesetzt",
+                  "verteilt",
+                  "ermittelt",
+                  "erweitert",
+                  "gefunden",
+                  "abgeschlossen",
+                  "gelockert werden",
+                  "schützen",
+                  "bleiben",
+                  "angelegt",
+                  "abgeholt",
+                  "aus",
+                  "verschickt",
+                  "genehmigt"
+                ],
+                "why": "Evidence: “eingesetzt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Das Wasser wird sparsam ___.",
+                "options": [
+                  "gekürzt",
+                  "eingesetzt",
+                  "verteilt",
+                  "ermittelt",
+                  "erweitert",
+                  "gefunden",
+                  "abgeschlossen",
+                  "gelockert werden",
+                  "schützen",
+                  "bleiben",
+                  "angelegt",
+                  "abgeholt",
+                  "aus",
+                  "verschickt",
+                  "genehmigt"
+                ],
+                "why": "الدليل: تناسب «eingesetzt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-34",
+            "prompt": "Die Samen wurden an alle ___.",
+            "options": [
+              "gekürzt",
+              "gelockert werden",
+              "abgeholt",
+              "schützen",
+              "bleiben",
+              "ermittelt",
+              "verschickt",
+              "genehmigt",
+              "angelegt",
+              "aus",
+              "verteilt",
+              "eingesetzt",
+              "gefunden",
+              "abgeschlossen",
+              "erweitert"
+            ],
+            "answer": 10,
+            "why": "Beleg: Im Satz passt „verteilt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „verteilt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Samen wurden an alle ___.",
+                "options": [
+                  "gekürzt",
+                  "gelockert werden",
+                  "abgeholt",
+                  "schützen",
+                  "bleiben",
+                  "ermittelt",
+                  "verschickt",
+                  "genehmigt",
+                  "angelegt",
+                  "aus",
+                  "verteilt",
+                  "eingesetzt",
+                  "gefunden",
+                  "abgeschlossen",
+                  "erweitert"
+                ],
+                "why": "Passage justificatif : La forme « verteilt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Samen wurden an alle ___.",
+                "options": [
+                  "gekürzt",
+                  "gelockert werden",
+                  "abgeholt",
+                  "schützen",
+                  "bleiben",
+                  "ermittelt",
+                  "verschickt",
+                  "genehmigt",
+                  "angelegt",
+                  "aus",
+                  "verteilt",
+                  "eingesetzt",
+                  "gefunden",
+                  "abgeschlossen",
+                  "erweitert"
+                ],
+                "why": "Evidence: “verteilt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Samen wurden an alle ___.",
+                "options": [
+                  "gekürzt",
+                  "gelockert werden",
+                  "abgeholt",
+                  "schützen",
+                  "bleiben",
+                  "ermittelt",
+                  "verschickt",
+                  "genehmigt",
+                  "angelegt",
+                  "aus",
+                  "verteilt",
+                  "eingesetzt",
+                  "gefunden",
+                  "abgeschlossen",
+                  "erweitert"
+                ],
+                "why": "الدليل: تناسب «verteilt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-35",
+            "prompt": "Die Ernte fiel höher ___.",
+            "options": [
+              "gekürzt",
+              "abgeholt",
+              "gefunden",
+              "eingesetzt",
+              "schützen",
+              "angelegt",
+              "ermittelt",
+              "aus",
+              "genehmigt",
+              "verteilt",
+              "bleiben",
+              "abgeschlossen",
+              "gelockert werden",
+              "verschickt",
+              "erweitert"
+            ],
+            "answer": 7,
+            "why": "Beleg: Im Satz passt „aus“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „aus“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Ernte fiel höher ___.",
+                "options": [
+                  "gekürzt",
+                  "abgeholt",
+                  "gefunden",
+                  "eingesetzt",
+                  "schützen",
+                  "angelegt",
+                  "ermittelt",
+                  "aus",
+                  "genehmigt",
+                  "verteilt",
+                  "bleiben",
+                  "abgeschlossen",
+                  "gelockert werden",
+                  "verschickt",
+                  "erweitert"
+                ],
+                "why": "Passage justificatif : La forme « aus » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Ernte fiel höher ___.",
+                "options": [
+                  "gekürzt",
+                  "abgeholt",
+                  "gefunden",
+                  "eingesetzt",
+                  "schützen",
+                  "angelegt",
+                  "ermittelt",
+                  "aus",
+                  "genehmigt",
+                  "verteilt",
+                  "bleiben",
+                  "abgeschlossen",
+                  "gelockert werden",
+                  "verschickt",
+                  "erweitert"
+                ],
+                "why": "Evidence: “aus” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Ernte fiel höher ___.",
+                "options": [
+                  "gekürzt",
+                  "abgeholt",
+                  "gefunden",
+                  "eingesetzt",
+                  "schützen",
+                  "angelegt",
+                  "ermittelt",
+                  "aus",
+                  "genehmigt",
+                  "verteilt",
+                  "bleiben",
+                  "abgeschlossen",
+                  "gelockert werden",
+                  "verschickt",
+                  "erweitert"
+                ],
+                "why": "الدليل: تناسب «aus» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-36",
+            "prompt": "Der Schuppen wird nachts ___.",
+            "options": [
+              "abgeholt",
+              "aus",
+              "verteilt",
+              "genehmigt",
+              "gefunden",
+              "gekürzt",
+              "abgeschlossen",
+              "erweitert",
+              "schützen",
+              "bleiben",
+              "ermittelt",
+              "angelegt",
+              "verschickt",
+              "eingesetzt",
+              "gelockert werden"
+            ],
+            "answer": 6,
+            "why": "Beleg: Im Satz passt „abgeschlossen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „abgeschlossen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Schuppen wird nachts ___.",
+                "options": [
+                  "abgeholt",
+                  "aus",
+                  "verteilt",
+                  "genehmigt",
+                  "gefunden",
+                  "gekürzt",
+                  "abgeschlossen",
+                  "erweitert",
+                  "schützen",
+                  "bleiben",
+                  "ermittelt",
+                  "angelegt",
+                  "verschickt",
+                  "eingesetzt",
+                  "gelockert werden"
+                ],
+                "why": "Passage justificatif : La forme « abgeschlossen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Schuppen wird nachts ___.",
+                "options": [
+                  "abgeholt",
+                  "aus",
+                  "verteilt",
+                  "genehmigt",
+                  "gefunden",
+                  "gekürzt",
+                  "abgeschlossen",
+                  "erweitert",
+                  "schützen",
+                  "bleiben",
+                  "ermittelt",
+                  "angelegt",
+                  "verschickt",
+                  "eingesetzt",
+                  "gelockert werden"
+                ],
+                "why": "Evidence: “abgeschlossen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Schuppen wird nachts ___.",
+                "options": [
+                  "abgeholt",
+                  "aus",
+                  "verteilt",
+                  "genehmigt",
+                  "gefunden",
+                  "gekürzt",
+                  "abgeschlossen",
+                  "erweitert",
+                  "schützen",
+                  "bleiben",
+                  "ermittelt",
+                  "angelegt",
+                  "verschickt",
+                  "eingesetzt",
+                  "gelockert werden"
+                ],
+                "why": "الدليل: تناسب «abgeschlossen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-37",
+            "prompt": "Die Leitung möchte Bäume ___.",
+            "options": [
+              "genehmigt",
+              "ermittelt",
+              "gefunden",
+              "bleiben",
+              "gekürzt",
+              "abgeschlossen",
+              "aus",
+              "verteilt",
+              "eingesetzt",
+              "abgeholt",
+              "angelegt",
+              "erweitert",
+              "gelockert werden",
+              "verschickt",
+              "schützen"
+            ],
+            "answer": 14,
+            "why": "Beleg: Im Satz passt „schützen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „schützen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Leitung möchte Bäume ___.",
+                "options": [
+                  "genehmigt",
+                  "ermittelt",
+                  "gefunden",
+                  "bleiben",
+                  "gekürzt",
+                  "abgeschlossen",
+                  "aus",
+                  "verteilt",
+                  "eingesetzt",
+                  "abgeholt",
+                  "angelegt",
+                  "erweitert",
+                  "gelockert werden",
+                  "verschickt",
+                  "schützen"
+                ],
+                "why": "Passage justificatif : La forme « schützen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Leitung möchte Bäume ___.",
+                "options": [
+                  "genehmigt",
+                  "ermittelt",
+                  "gefunden",
+                  "bleiben",
+                  "gekürzt",
+                  "abgeschlossen",
+                  "aus",
+                  "verteilt",
+                  "eingesetzt",
+                  "abgeholt",
+                  "angelegt",
+                  "erweitert",
+                  "gelockert werden",
+                  "verschickt",
+                  "schützen"
+                ],
+                "why": "Evidence: “schützen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Leitung möchte Bäume ___.",
+                "options": [
+                  "genehmigt",
+                  "ermittelt",
+                  "gefunden",
+                  "bleiben",
+                  "gekürzt",
+                  "abgeschlossen",
+                  "aus",
+                  "verteilt",
+                  "eingesetzt",
+                  "abgeholt",
+                  "angelegt",
+                  "erweitert",
+                  "gelockert werden",
+                  "verschickt",
+                  "schützen"
+                ],
+                "why": "الدليل: تناسب «schützen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-38",
+            "prompt": "Die Gruppe hat eine Lösung ___.",
+            "options": [
+              "verteilt",
+              "aus",
+              "gelockert werden",
+              "verschickt",
+              "abgeholt",
+              "schützen",
+              "erweitert",
+              "ermittelt",
+              "genehmigt",
+              "bleiben",
+              "gekürzt",
+              "angelegt",
+              "abgeschlossen",
+              "gefunden",
+              "eingesetzt"
+            ],
+            "answer": 13,
+            "why": "Beleg: Im Satz passt „gefunden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „gefunden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Gruppe hat eine Lösung ___.",
+                "options": [
+                  "verteilt",
+                  "aus",
+                  "gelockert werden",
+                  "verschickt",
+                  "abgeholt",
+                  "schützen",
+                  "erweitert",
+                  "ermittelt",
+                  "genehmigt",
+                  "bleiben",
+                  "gekürzt",
+                  "angelegt",
+                  "abgeschlossen",
+                  "gefunden",
+                  "eingesetzt"
+                ],
+                "why": "Passage justificatif : La forme « gefunden » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Gruppe hat eine Lösung ___.",
+                "options": [
+                  "verteilt",
+                  "aus",
+                  "gelockert werden",
+                  "verschickt",
+                  "abgeholt",
+                  "schützen",
+                  "erweitert",
+                  "ermittelt",
+                  "genehmigt",
+                  "bleiben",
+                  "gekürzt",
+                  "angelegt",
+                  "abgeschlossen",
+                  "gefunden",
+                  "eingesetzt"
+                ],
+                "why": "Evidence: “gefunden” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Gruppe hat eine Lösung ___.",
+                "options": [
+                  "verteilt",
+                  "aus",
+                  "gelockert werden",
+                  "verschickt",
+                  "abgeholt",
+                  "schützen",
+                  "erweitert",
+                  "ermittelt",
+                  "genehmigt",
+                  "bleiben",
+                  "gekürzt",
+                  "angelegt",
+                  "abgeschlossen",
+                  "gefunden",
+                  "eingesetzt"
+                ],
+                "why": "الدليل: تناسب «gefunden» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-39",
+            "prompt": "Der Bedarf wird monatlich ___.",
+            "options": [
+              "eingesetzt",
+              "gefunden",
+              "aus",
+              "abgeholt",
+              "abgeschlossen",
+              "verteilt",
+              "genehmigt",
+              "angelegt",
+              "ermittelt",
+              "verschickt",
+              "gekürzt",
+              "erweitert",
+              "schützen",
+              "bleiben",
+              "gelockert werden"
+            ],
+            "answer": 8,
+            "why": "Beleg: Im Satz passt „ermittelt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „ermittelt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Bedarf wird monatlich ___.",
+                "options": [
+                  "eingesetzt",
+                  "gefunden",
+                  "aus",
+                  "abgeholt",
+                  "abgeschlossen",
+                  "verteilt",
+                  "genehmigt",
+                  "angelegt",
+                  "ermittelt",
+                  "verschickt",
+                  "gekürzt",
+                  "erweitert",
+                  "schützen",
+                  "bleiben",
+                  "gelockert werden"
+                ],
+                "why": "Passage justificatif : La forme « ermittelt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Bedarf wird monatlich ___.",
+                "options": [
+                  "eingesetzt",
+                  "gefunden",
+                  "aus",
+                  "abgeholt",
+                  "abgeschlossen",
+                  "verteilt",
+                  "genehmigt",
+                  "angelegt",
+                  "ermittelt",
+                  "verschickt",
+                  "gekürzt",
+                  "erweitert",
+                  "schützen",
+                  "bleiben",
+                  "gelockert werden"
+                ],
+                "why": "Evidence: “ermittelt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Bedarf wird monatlich ___.",
+                "options": [
+                  "eingesetzt",
+                  "gefunden",
+                  "aus",
+                  "abgeholt",
+                  "abgeschlossen",
+                  "verteilt",
+                  "genehmigt",
+                  "angelegt",
+                  "ermittelt",
+                  "verschickt",
+                  "gekürzt",
+                  "erweitert",
+                  "schützen",
+                  "bleiben",
+                  "gelockert werden"
+                ],
+                "why": "الدليل: تناسب «ermittelt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-40",
+            "prompt": "Die Wege müssen frei ___.",
+            "options": [
+              "eingesetzt",
+              "gefunden",
+              "abgeschlossen",
+              "genehmigt",
+              "ermittelt",
+              "bleiben",
+              "schützen",
+              "abgeholt",
+              "aus",
+              "erweitert",
+              "verteilt",
+              "gekürzt",
+              "gelockert werden",
+              "verschickt",
+              "angelegt"
+            ],
+            "answer": 5,
+            "why": "Beleg: Im Satz passt „bleiben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „bleiben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Wege müssen frei ___.",
+                "options": [
+                  "eingesetzt",
+                  "gefunden",
+                  "abgeschlossen",
+                  "genehmigt",
+                  "ermittelt",
+                  "bleiben",
+                  "schützen",
+                  "abgeholt",
+                  "aus",
+                  "erweitert",
+                  "verteilt",
+                  "gekürzt",
+                  "gelockert werden",
+                  "verschickt",
+                  "angelegt"
+                ],
+                "why": "Passage justificatif : La forme « bleiben » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Wege müssen frei ___.",
+                "options": [
+                  "eingesetzt",
+                  "gefunden",
+                  "abgeschlossen",
+                  "genehmigt",
+                  "ermittelt",
+                  "bleiben",
+                  "schützen",
+                  "abgeholt",
+                  "aus",
+                  "erweitert",
+                  "verteilt",
+                  "gekürzt",
+                  "gelockert werden",
+                  "verschickt",
+                  "angelegt"
+                ],
+                "why": "Evidence: “bleiben” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Wege müssen frei ___.",
+                "options": [
+                  "eingesetzt",
+                  "gefunden",
+                  "abgeschlossen",
+                  "genehmigt",
+                  "ermittelt",
+                  "bleiben",
+                  "schützen",
+                  "abgeholt",
+                  "aus",
+                  "erweitert",
+                  "verteilt",
+                  "gekürzt",
+                  "gelockert werden",
+                  "verschickt",
+                  "angelegt"
+                ],
+                "why": "الدليل: تناسب «bleiben» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les mots aux lacunes. Cinq restent.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "Les parcelles ont été aménagées au printemps.\nLe sol doit d’abord être ameubli.\nL’eau est utilisée avec parcimonie.\nLes graines ont été distribuées à tous.\nLa récolte a été plus abondante.\nLe hangar est fermé à clé la nuit.\nLa direction souhaite protéger les arbres.\nLe groupe a trouvé une solution.\nLes besoins sont déterminés chaque mois.\nLes chemins doivent rester dégagés."
+            ]
+          },
+          "en": {
+            "instruction": "Match words to gaps. Five remain unused.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "The beds were laid out in spring.\nThe soil must be loosened first.\nWater is used sparingly.\nThe seeds were distributed to everyone.\nThe harvest turned out larger.\nThe shed is locked at night.\nManagement wants to protect the trees.\nThe group found a solution.\nDemand is determined monthly.\nThe paths must remain clear."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق الكلمات بالفراغات وتبقى خمس كلمات.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "جهزت الأحواض في الربيع.\nيجب تفكيك التربة أولا.\nتستخدم المياه باعتدال.\nوزعت البذور على الجميع.\nكان المحصول أوفر.\nيقفل المخزن ليلا.\nتريد الإدارة حماية الأشجار.\nوجدت المجموعة حلا.\nتحدد الحاجة شهريا.\nيجب أن تبقى الممرات خالية."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Text · Lexik",
+            "body": "Die Beete wurden im Frühjahr ___ (1).\nDer Boden muss zuerst ___ (2).\nDas Wasser wird sparsam ___ (3).\nDie Samen wurden an alle ___ (4).\nDie Ernte fiel höher ___ (5).\nDer Schuppen wird nachts ___ (6).\nDie Leitung möchte Bäume ___ (7).\nDie Gruppe hat eine Lösung ___ (8).\nDer Bedarf wird monatlich ___ (9).\nDie Wege müssen frei ___ (10)."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 20,
+    "parts": [
+      {
+        "title": "Teil 1 · Nachrichten",
+        "instruction": "Hören Sie sechs Meldungen einmal. Entscheiden Sie zu den fünf Aussagen richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-41",
+            "prompt": "Das Bürgerbüro öffnet am ersten Samstag des Monats. Termine können telefonisch gebucht werden.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Das Bürgerbüro öffnet am ersten Samstag des Monats. Termine können telefonisch gebucht werden.",
+            "evidence": "Das Bürgerbüro öffnet am ersten Samstag des Monats. Termine können telefonisch gebucht werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Le bureau municipal ouvre le premier samedi du mois sur rendez-vous téléphonique.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le bureau municipal ouvre le premier samedi du mois sur rendez-vous téléphonique."
+              },
+              "en": {
+                "prompt": "The civic office opens the first Saturday each month. Book by phone.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The civic office opens the first Saturday each month. Book by phone."
+              },
+              "ar": {
+                "prompt": "يفتح المكتب البلدي أول سبت شهريا ويمكن الحجز هاتفيا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يفتح المكتب البلدي أول سبت شهريا ويمكن الحجز هاتفيا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-42",
+            "prompt": "Das Eröffnungskonzert findet weiterhin am alten Ort statt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Ein Jazzfestival verlegt das Eröffnungskonzert in die Stadthalle. Die Eintrittskarten bleiben gültig.",
+            "evidence": "Ein Jazzfestival verlegt das Eröffnungskonzert in die Stadthalle. Die Eintrittskarten bleiben gültig.",
+            "translations": {
+              "fr": {
+                "prompt": "Le concert reste au lieu initial.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le festival de jazz déplace l’ouverture à la halle municipale. Les billets restent valables."
+              },
+              "en": {
+                "prompt": "The opening concert stays at the original venue.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The jazz festival moves its opening concert to the town hall. Tickets remain valid."
+              },
+              "ar": {
+                "prompt": "يبقى الحفل في المكان الأصلي.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ينقل مهرجان الجاز حفل الافتتاح إلى القاعة البلدية وتظل التذاكر صالحة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-43",
+            "prompt": "Ein Lehrgarten bietet Kurse zur Kompostierung an. Die Teilnahme ist für Vereinsmitglieder kostenlos.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ein Lehrgarten bietet Kurse zur Kompostierung an. Die Teilnahme ist für Vereinsmitglieder kostenlos.",
+            "evidence": "Ein Lehrgarten bietet Kurse zur Kompostierung an. Die Teilnahme ist für Vereinsmitglieder kostenlos.",
+            "translations": {
+              "fr": {
+                "prompt": "Le jardin pédagogique propose des cours de compostage gratuits pour les adhérents.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le jardin pédagogique propose des cours de compostage gratuits pour les adhérents."
+              },
+              "en": {
+                "prompt": "The teaching garden offers compost courses free to members.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The teaching garden offers compost courses free to members."
+              },
+              "ar": {
+                "prompt": "تقدم الحديقة دورات سماد مجانية للأعضاء.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تقدم الحديقة دورات سماد مجانية للأعضاء."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-44",
+            "prompt": "Die Öffnungszeiten werden dauerhaft verlängert.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Stadt testet für sechs Wochen längere Öffnungszeiten im Schwimmbad. Danach werden die Besucherzahlen ausgewertet.",
+            "evidence": "Die Stadt testet für sechs Wochen längere Öffnungszeiten im Schwimmbad. Danach werden die Besucherzahlen ausgewertet.",
+            "translations": {
+              "fr": {
+                "prompt": "Les horaires sont prolongés définitivement.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La piscine teste des horaires prolongés six semaines puis compte les visiteurs."
+              },
+              "en": {
+                "prompt": "Opening hours are extended permanently.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The pool tests longer hours for six weeks, then reviews attendance."
+              },
+              "ar": {
+                "prompt": "تمدد ساعات الفتح بصورة دائمة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يجرب المسبح ساعات أطول ستة أسابيع ثم يراجع عدد الزوار."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-45",
+            "prompt": "Ein Hilfstelefon für Fahrgäste ist auch sonntags erreichbar. Es vermittelt jedoch keine Tickets.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ein Hilfstelefon für Fahrgäste ist auch sonntags erreichbar. Es vermittelt jedoch keine Tickets.",
+            "evidence": "Ein Hilfstelefon für Fahrgäste ist auch sonntags erreichbar. Es vermittelt jedoch keine Tickets.",
+            "translations": {
+              "fr": {
+                "prompt": "Le téléphone d’aide fonctionne aussi le dimanche sans vendre de billets.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le téléphone d’aide fonctionne aussi le dimanche sans vendre de billets."
+              },
+              "en": {
+                "prompt": "The passenger helpline opens Sundays too but does not sell tickets.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The passenger helpline opens Sundays too but does not sell tickets."
+              },
+              "ar": {
+                "prompt": "يعمل هاتف مساعدة الركاب الأحد أيضا ولا يبيع التذاكر.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يعمل هاتف مساعدة الركاب الأحد أيضا ولا يبيع التذاكر."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez six nouvelles une fois. Choisissez vrai ou faux pour les cinq affirmations."
+          },
+          "en": {
+            "instruction": "Listen to six news items once. Mark the five statements true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى ستة أخبار مرة وحدد صحة العبارات الخمس."
+          }
+        },
+        "audio_transcript": "Das Bürgerbüro öffnet am ersten Samstag des Monats. Termine können telefonisch gebucht werden.\nEin Jazzfestival verlegt das Eröffnungskonzert in die Stadthalle. Die Eintrittskarten bleiben gültig.\nEin Lehrgarten bietet Kurse zur Kompostierung an. Die Teilnahme ist für Vereinsmitglieder kostenlos.\nDie Stadt testet für sechs Wochen längere Öffnungszeiten im Schwimmbad. Danach werden die Besucherzahlen ausgewertet.\nEin Hilfstelefon für Fahrgäste ist auch sonntags erreichbar. Es vermittelt jedoch keine Tickets.\nDie Stadt schenkt zwei Partnerschulen gebrauchte Musikinstrumente.",
+        "audio_translations": {
+          "fr": "Le bureau municipal ouvre le premier samedi du mois sur rendez-vous téléphonique.\nLe festival de jazz déplace l’ouverture à la halle municipale. Les billets restent valables.\nLe jardin pédagogique propose des cours de compostage gratuits pour les adhérents.\nLa piscine teste des horaires prolongés six semaines puis compte les visiteurs.\nLe téléphone d’aide fonctionne aussi le dimanche sans vendre de billets.\nLa ville donne des instruments usagés à deux écoles partenaires.",
+          "en": "The civic office opens the first Saturday each month. Book by phone.\nThe jazz festival moves its opening concert to the town hall. Tickets remain valid.\nThe teaching garden offers compost courses free to members.\nThe pool tests longer hours for six weeks, then reviews attendance.\nThe passenger helpline opens Sundays too but does not sell tickets.\nThe town donates used instruments to two partner schools.",
+          "ar": "يفتح المكتب البلدي أول سبت شهريا ويمكن الحجز هاتفيا.\nينقل مهرجان الجاز حفل الافتتاح إلى القاعة البلدية وتظل التذاكر صالحة.\nتقدم الحديقة دورات سماد مجانية للأعضاء.\nيجرب المسبح ساعات أطول ستة أسابيع ثم يراجع عدد الزوار.\nيعمل هاتف مساعدة الركاب الأحد أيضا ولا يبيع التذاكر.\nتهدي المدينة آلات مستعملة لمدرستين شريكتين."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 2 · Interview",
+        "instruction": "Hören Sie das Interview einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-46",
+            "prompt": "Die Bühne ist ab acht Uhr buchbar.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Bühne ist ab acht Uhr buchbar.",
+            "evidence": "Die Bühne ist ab acht Uhr buchbar.",
+            "translations": {
+              "fr": {
+                "prompt": "La scène se réserve dès huit heures.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La scène se réserve dès huit heures."
+              },
+              "en": {
+                "prompt": "The stage is bookable from eight.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The stage is bookable from eight."
+              },
+              "ar": {
+                "prompt": "تحجز الخشبة من الثامنة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تحجز الخشبة من الثامنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-47",
+            "prompt": "Pro Gruppe sind vier Stunden möglich.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Pro Gruppe gelten höchstens drei Stunden.",
+            "evidence": "Pro Gruppe gelten höchstens drei Stunden.",
+            "translations": {
+              "fr": {
+                "prompt": "Chaque groupe dispose de quatre heures.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Chaque groupe dispose de trois heures au plus."
+              },
+              "en": {
+                "prompt": "Each group can use four hours.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Groups get at most three hours."
+              },
+              "ar": {
+                "prompt": "لكل مجموعة أربع ساعات.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: لكل مجموعة ثلاث ساعات كحد أقصى."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-48",
+            "prompt": "Technik wird extra gebucht.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Technik wird extra gebucht.",
+            "evidence": "Technik wird extra gebucht.",
+            "translations": {
+              "fr": {
+                "prompt": "La technique se réserve séparément.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La technique se réserve séparément."
+              },
+              "en": {
+                "prompt": "Equipment is booked separately.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Equipment is booked separately."
+              },
+              "ar": {
+                "prompt": "تحجز التقنية منفصلة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تحجز التقنية منفصلة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-49",
+            "prompt": "Technik ist ohne Zusatzbuchung enthalten.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Nach Proben wird der Raum gereinigt.",
+            "evidence": "Nach Proben wird der Raum gereinigt.",
+            "translations": {
+              "fr": {
+                "prompt": "Le matériel est compris sans réservation séparée.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La salle est nettoyée après répétition."
+              },
+              "en": {
+                "prompt": "Equipment is included without booking.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The room is cleaned after rehearsal."
+              },
+              "ar": {
+                "prompt": "المعدات مشمولة دون حجز منفصل.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تنظف القاعة بعد التدريب."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-50",
+            "prompt": "Die Gebühr richtet sich nach der Dauer.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Gebühr richtet sich nach der Dauer.",
+            "evidence": "Die Gebühr richtet sich nach der Dauer.",
+            "translations": {
+              "fr": {
+                "prompt": "Le tarif dépend de la durée.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le tarif dépend de la durée."
+              },
+              "en": {
+                "prompt": "Fees depend on duration.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Fees depend on duration."
+              },
+              "ar": {
+                "prompt": "تعتمد الرسوم على المدة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تعتمد الرسوم على المدة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-51",
+            "prompt": "Vereine erhalten keinen Rabatt.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Vereine erhalten zehn Prozent Rabatt.",
+            "evidence": "Vereine erhalten zehn Prozent Rabatt.",
+            "translations": {
+              "fr": {
+                "prompt": "Les associations n’ont aucune réduction.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les associations ont dix pour cent de remise."
+              },
+              "en": {
+                "prompt": "Clubs receive no discount.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Clubs get ten percent off."
+              },
+              "ar": {
+                "prompt": "لا تحصل الجمعيات على خصم.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تحصل الجمعيات على خصم عشرة بالمئة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-52",
+            "prompt": "Stornierungen sind bis zum Vortag kostenlos.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Stornierungen sind bis zum Vortag kostenlos.",
+            "evidence": "Stornierungen sind bis zum Vortag kostenlos.",
+            "translations": {
+              "fr": {
+                "prompt": "Annulation gratuite jusqu’à la veille.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Annulation gratuite jusqu’à la veille."
+              },
+              "en": {
+                "prompt": "Cancellation is free until the day before.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Cancellation is free until the day before."
+              },
+              "ar": {
+                "prompt": "الإلغاء مجاني حتى اليوم السابق.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: الإلغاء مجاني حتى اليوم السابق."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-53",
+            "prompt": "Die Schlüssel liegen am Empfang.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Schlüssel liegen am Empfang.",
+            "evidence": "Die Schlüssel liegen am Empfang.",
+            "translations": {
+              "fr": {
+                "prompt": "Les clés sont à l’accueil.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les clés sont à l’accueil."
+              },
+              "en": {
+                "prompt": "Keys are at reception.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Keys are at reception."
+              },
+              "ar": {
+                "prompt": "المفاتيح عند الاستقبال.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: المفاتيح عند الاستقبال."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-54",
+            "prompt": "Lärmproben enden um zwanzig Uhr.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Lärmproben enden um zwanzig Uhr.",
+            "evidence": "Lärmproben enden um zwanzig Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Les répétitions bruyantes finissent à vingt heures.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les répétitions bruyantes finissent à vingt heures."
+              },
+              "en": {
+                "prompt": "Loud rehearsals end at eight pm.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Loud rehearsals end at eight pm."
+              },
+              "ar": {
+                "prompt": "تنتهي التدريبات الصاخبة الثامنة مساء.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تنتهي التدريبات الصاخبة الثامنة مساء."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-55",
+            "prompt": "Die Bühnenfläche darf nicht beklebt werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Bühnenfläche darf nicht beklebt werden.",
+            "evidence": "Die Bühnenfläche darf nicht beklebt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Il est interdit de coller au sol.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Il est interdit de coller au sol."
+              },
+              "en": {
+                "prompt": "Nothing may be taped to the stage.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Nothing may be taped to the stage."
+              },
+              "ar": {
+                "prompt": "يمنع اللصق على الخشبة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يمنع اللصق على الخشبة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez l’entretien une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the interview once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى المقابلة مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Frage zum Bereich „Bühnenbeginn“: Was ist wichtig? Antwort: Die Bühne ist ab acht Uhr buchbar.\nFrage zum Bereich „Gruppendauer“: Was ist wichtig? Antwort: Pro Gruppe gelten höchstens drei Stunden.\nFrage zum Bereich „Technikbuchung“: Was ist wichtig? Antwort: Technik wird extra gebucht.\nFrage zum Bereich „Reinigung“: Was ist wichtig? Antwort: Nach Proben wird der Raum gereinigt.\nFrage zum Bereich „Gebühren“: Was ist wichtig? Antwort: Die Gebühr richtet sich nach der Dauer.\nFrage zum Bereich „Rabatt“: Was ist wichtig? Antwort: Vereine erhalten zehn Prozent Rabatt.\nStornierungen sind bis zum Vortag kostenlos.\nDie Schlüssel liegen am Empfang.\nLärmproben enden um zwanzig Uhr.\nDie Bühnenfläche darf nicht beklebt werden.",
+        "audio_translations": {
+          "fr": "Question sur « début disponibilité » : que faut-il savoir ? Réponse : La scène se réserve dès huit heures.\nQuestion sur « durée par groupe » : que faut-il savoir ? Réponse : Chaque groupe dispose de trois heures au plus.\nQuestion sur « réservation matériel » : que faut-il savoir ? Réponse : La technique se réserve séparément.\nQuestion sur « nettoyage » : que faut-il savoir ? Réponse : La salle est nettoyée après répétition.\nQuestion sur « tarifs » : que faut-il savoir ? Réponse : Le tarif dépend de la durée.\nQuestion sur « remise » : que faut-il savoir ? Réponse : Les associations ont dix pour cent de remise.\nAnnulation gratuite jusqu’à la veille.\nLes clés sont à l’accueil.\nLes répétitions bruyantes finissent à vingt heures.\nIl est interdit de coller au sol.",
+          "en": "Question about “stage availability”: what matters? Answer: The stage is bookable from eight.\nQuestion about “group duration”: what matters? Answer: Groups get at most three hours.\nQuestion about “equipment booking”: what matters? Answer: Equipment is booked separately.\nQuestion about “cleaning”: what matters? Answer: The room is cleaned after rehearsal.\nQuestion about “fees”: what matters? Answer: Fees depend on duration.\nQuestion about “discount”: what matters? Answer: Clubs get ten percent off.\nCancellation is free until the day before.\nKeys are at reception.\nLoud rehearsals end at eight pm.\nNothing may be taped to the stage.",
+          "ar": "سؤال عن «بدء الإتاحة»: ما المهم؟ الجواب: تحجز الخشبة من الثامنة.\nسؤال عن «مدة المجموعة»: ما المهم؟ الجواب: لكل مجموعة ثلاث ساعات كحد أقصى.\nسؤال عن «حجز المعدات»: ما المهم؟ الجواب: تحجز التقنية منفصلة.\nسؤال عن «التنظيف»: ما المهم؟ الجواب: تنظف القاعة بعد التدريب.\nسؤال عن «الرسوم»: ما المهم؟ الجواب: تعتمد الرسوم على المدة.\nسؤال عن «الخصم»: ما المهم؟ الجواب: تحصل الجمعيات على خصم عشرة بالمئة.\nالإلغاء مجاني حتى اليوم السابق.\nالمفاتيح عند الاستقبال.\nتنتهي التدريبات الصاخبة الثامنة مساء.\nيمنع اللصق على الخشبة."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 3 · Bericht",
+        "instruction": "Hören Sie den Bericht einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-56",
+            "prompt": "Drei Stunden sind für große Gruppen wenig.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Drei Stunden sind für große Gruppen wenig.",
+            "evidence": "Drei Stunden sind für große Gruppen wenig.",
+            "translations": {
+              "fr": {
+                "prompt": "Trois heures sont courtes pour un grand groupe.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Trois heures sont courtes pour un grand groupe."
+              },
+              "en": {
+                "prompt": "Three hours is short for large groups.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Three hours is short for large groups."
+              },
+              "ar": {
+                "prompt": "ثلاث ساعات قليلة للمجموعات الكبيرة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثلاث ساعات قليلة للمجموعات الكبيرة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-57",
+            "prompt": "Die Aussage „Getrennte Technikbuchung ist transparent.“ trifft nicht zu.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Getrennte Technikbuchung ist transparent.",
+            "evidence": "Getrennte Technikbuchung ist transparent.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Séparer le matériel clarifie les coûts. » est fausse.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Séparer le matériel clarifie les coûts."
+              },
+              "en": {
+                "prompt": "The statement “Separate equipment booking is transparent.” is false.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Separate equipment booking is transparent."
+              },
+              "ar": {
+                "prompt": "العبارة «فصل حجز التقنية واضح.» غير صحيحة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: فصل حجز التقنية واضح."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-58",
+            "prompt": "Rabatte sollten auch für Jugendgruppen gelten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Rabatte sollten auch für Jugendgruppen gelten.",
+            "evidence": "Rabatte sollten auch für Jugendgruppen gelten.",
+            "translations": {
+              "fr": {
+                "prompt": "Les jeunes devraient aussi avoir une remise.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les jeunes devraient aussi avoir une remise."
+              },
+              "en": {
+                "prompt": "Youth groups should also get discounts.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Youth groups should also get discounts."
+              },
+              "ar": {
+                "prompt": "ينبغي خصم للشباب أيضا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ينبغي خصم للشباب أيضا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-59",
+            "prompt": "Die Aussage „Die Lärmgrenze schützt Anwohner.“ trifft nicht zu.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Lärmgrenze schützt Anwohner.",
+            "evidence": "Die Lärmgrenze schützt Anwohner.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « La limite protège les riverains. » est fausse.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La limite protège les riverains."
+              },
+              "en": {
+                "prompt": "The statement “The noise cutoff protects residents.” is false.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The noise cutoff protects residents."
+              },
+              "ar": {
+                "prompt": "العبارة «تحمي حدود الضجيج السكان.» غير صحيحة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تحمي حدود الضجيج السكان."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m04-60",
+            "prompt": "Reinigung gehört in die Grundgebühr.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Reinigung gehört in die Grundgebühr.",
+            "evidence": "Reinigung gehört in die Grundgebühr.",
+            "translations": {
+              "fr": {
+                "prompt": "Le nettoyage devrait être compris.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le nettoyage devrait être compris."
+              },
+              "en": {
+                "prompt": "Cleaning should be included.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Cleaning should be included."
+              },
+              "ar": {
+                "prompt": "ينبغي شمول التنظيف بالرسم.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ينبغي شمول التنظيف بالرسم."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez le rapport une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the report once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى التقرير مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Mehrere Gruppen teilen sich eine Probebühne. Damit die Nachbarschaft nicht gestört wird, hat der Betreiber Nutzungszeiten festgelegt.\nDrei Stunden sind für große Gruppen wenig.\nGetrennte Technikbuchung ist transparent.\nRabatte sollten auch für Jugendgruppen gelten.\nDie Lärmgrenze schützt Anwohner.\nReinigung gehört in die Grundgebühr.",
+        "audio_translations": {
+          "fr": "Plusieurs groupes partagent une scène. Le gestionnaire a fixé des horaires pour le voisinage.\nTrois heures sont courtes pour un grand groupe.\nSéparer le matériel clarifie les coûts.\nLes jeunes devraient aussi avoir une remise.\nLa limite protège les riverains.\nLe nettoyage devrait être compris.",
+          "en": "Several groups share a rehearsal stage. The operator set hours to avoid disturbing neighbours.\nThree hours is short for large groups.\nSeparate equipment booking is transparent.\nYouth groups should also get discounts.\nThe noise cutoff protects residents.\nCleaning should be included.",
+          "ar": "تتقاسم مجموعات خشبة تدريب. حدد المشغل أوقات الاستخدام لتجنب إزعاج الجيران.\nثلاث ساعات قليلة للمجموعات الكبيرة.\nفصل حجز التقنية واضح.\nينبغي خصم للشباب أيضا.\nتحمي حدود الضجيج السكان.\nينبغي شمول التنظيف بالرسم."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Schriftlicher Ausdruck · Aufgabe A oder B",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-61",
+            "prompt": "Sie möchten ein Beet im Gemeinschaftsgarten übernehmen. Schreiben Sie an den Verein.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.\n\nOder Aufgabe B\nWählen Sie eine Aufgabe. Schreiben Sie mindestens 150 Wörter und bearbeiten Sie drei Leitpunkte oder zwei Leitpunkte und einen eigenen Aspekt.\nSollten alle Gartenbeete gleich groß sein?\nBitten Sie eine zuständige Stelle um Informationen zu diesem Thema. Formulieren Sie vier konkrete Fragen.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous souhaitez une parcelle. Écrivez à l’association.\nDécrivez la situation, justifiez votre demande et demandez une réponse.\n\nOu tâche B\nChoisissez une tâche. Écrivez au moins 150 mots et traitez trois points ou deux points et un aspect personnel.\nLes parcelles doivent-elles être égales ?\nDemandez des informations au service compétent sur ce thème. Formulez quatre questions précises.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You would like a plot in the community garden. Write to the association.\nDescribe the situation, explain your request and ask for a reply.\n\nOr task B\nChoose one task. Write at least 150 words and cover three points or two points and one of your own.\nShould all garden plots be equal?\nRequest information on this topic from the relevant office. Formulate four specific questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تريد قطعة في الحديقة المشتركة. اكتب للجمعية.\nصف الوضع وعلل طلبك واطلب ردا.\n\nأو المهمة ب\nاختر مهمة. اكتب 150 كلمة على الأقل وتناول ثلاث نقاط أو نقطتين وجانبا من اختيارك.\nهل تتساوى قطع الحديقة؟\nاطلب معلومات عن الموضوع من الجهة المختصة وصغ أربعة أسئلة محددة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Teil 1 · Erfahrungen",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-62",
+            "prompt": "Sollten Reisende bei Ausfällen sofort Ersatz bekommen?\nBerichten Sie von einer eigenen Erfahrung und beantworten Sie Rückfragen.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il un remplacement immédiat ?\nRacontez une expérience et répondez aux questions.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should travellers get immediate replacements?\nDescribe an experience and answer follow-up questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يحصل المسافرون على بديل فوري؟\nصف تجربة وأجب عن الأسئلة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 2 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-63",
+            "prompt": "Sollten alle Gartenbeete gleich groß sein?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Les parcelles doivent-elles être égales ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should all garden plots be equal?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تتساوى قطع الحديقة؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 3 · Planung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m04-64",
+            "prompt": "Sie möchten ein Beet im Gemeinschaftsgarten übernehmen. Schreiben Sie an den Verein.\nPlanen Sie gemeinsam das weitere Vorgehen. Vereinbaren Sie Aufgaben und einen Termin.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous souhaitez une parcelle. Écrivez à l’association.\nPlanifiez ensemble la suite, les tâches et un rendez-vous.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You would like a plot in the community garden. Write to the association.\nPlan the next steps together, assigning tasks and a date.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تريد قطعة في الحديقة المشتركة. اكتب للجمعية.\nخططوا للخطوات والمهام والموعد معا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

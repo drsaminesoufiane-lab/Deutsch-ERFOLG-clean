@@ -1,7 +1,7 @@
 {
   "lesen": {
-    "title": "Lesen",
-    "skill": "Lesen",
+    "title": "lesen",
+    "skill": "lesen",
     "minutes": 65,
     "parts": [
       {
@@ -190,7 +190,7 @@
           },
           {
             "id": "goethe-b2-m03-5",
-            "prompt": "Wer braucht Unterstützung bei: Beschwerden gemeinsam bearbeiten",
+            "prompt": "sofortiger Zugriff bei Beschwerden",
             "options": [
               "Person D",
               "Person A",
@@ -198,134 +198,134 @@
               "Person B"
             ],
             "answer": 1,
-            "why": "Ich bearbeite Beschwerden. Bei schwierigen Fällen brauche ich eine Kollegin, die sofort mitlesen kann.",
-            "evidence": "Ich bearbeite Beschwerden. Bei schwierigen Fällen brauche ich eine Kollegin, die sofort mitlesen kann.",
+            "why": "Bei einer Beschwerde soll eine zweite Person sofort den Verlauf sehen.",
+            "evidence": "Bei einer Beschwerde soll eine zweite Person sofort den Verlauf sehen.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Traiter les plaintes ensemble",
+                "prompt": "accès immédiat aux plaintes",
                 "options": [
                   "Personne D",
                   "Personne A",
                   "Personne C",
                   "Personne B"
                 ],
-                "why": "Je traite les réclamations et ai besoin d’une collègue qui puisse lire immédiatement les cas difficiles."
+                "why": "Pour une plainte, une collègue doit voir le dossier aussitôt."
               },
               "en": {
-                "prompt": "Who needs support for: Handle complaints together",
+                "prompt": "Immediate complaint access",
                 "options": [
                   "Person D",
                   "Person A",
                   "Person C",
                   "Person B"
                 ],
-                "why": "I handle complaints and need a colleague who can read difficult cases immediately."
+                "why": "For complaints another person should see the record immediately."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في معالجة الشكاوى معا",
+                "prompt": "وصول فوري للشكاوى",
                 "options": [
                   "الشخص D",
                   "الشخص A",
                   "الشخص C",
                   "الشخص B"
                 ],
-                "why": "أعالج الشكاوى وأحتاج زميلة تقرأ الحالات الصعبة فورا."
+                "why": "في الشكاوى ينبغي رؤية الملف فورا من زميل آخر."
               }
             }
           },
           {
             "id": "goethe-b2-m03-6",
-            "prompt": "Wer braucht Unterstützung bei: anonymisierte Schulungsfälle",
+            "prompt": "keine Telefonate übernehmen",
             "options": [
               "Person C",
               "Person B",
               "Person A",
               "Person D"
             ],
-            "answer": 0,
-            "why": "Ich leite die Schulungen und möchte anonymisierte Fälle statt echter Kundendaten verwenden.",
-            "evidence": "Ich leite die Schulungen und möchte anonymisierte Fälle statt echter Kundendaten verwenden.",
+            "answer": 1,
+            "why": "Gesprochene Anfragen nehme ich wegen meiner wechselnden Zeiten nicht an.",
+            "evidence": "Gesprochene Anfragen nehme ich wegen meiner wechselnden Zeiten nicht an.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Cas anonymisés en formation",
+                "prompt": "pas d’appels",
                 "options": [
                   "Personne C",
                   "Personne B",
                   "Personne A",
                   "Personne D"
                 ],
-                "why": "Je dirige les formations et préfère des cas anonymisés aux données réelles."
+                "why": "Je ne traite pas les appels car mes horaires changent."
               },
               "en": {
-                "prompt": "Who needs support for: Anonymised training cases",
+                "prompt": "No phone calls",
                 "options": [
                   "Person C",
                   "Person B",
                   "Person A",
                   "Person D"
                 ],
-                "why": "I lead training and want anonymised cases instead of real customer data."
+                "why": "I do not take spoken enquiries because my hours vary."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في حالات تدريب مجهولة",
+                "prompt": "عدم تلقي المكالمات",
                 "options": [
                   "الشخص C",
                   "الشخص B",
                   "الشخص A",
                   "الشخص D"
                 ],
-                "why": "أقود التدريب وأريد حالات مجهولة الهوية بدل بيانات العملاء."
+                "why": "لا أقبل الطلبات الشفهية بسبب تغير ساعاتي."
               }
             }
           },
           {
             "id": "goethe-b2-m03-7",
-            "prompt": "Wer braucht Unterstützung bei: nur schriftliche Übersetzung",
+            "prompt": "Namen aus Beispielen entfernen",
             "options": [
               "Person D",
               "Person A",
               "Person C",
               "Person B"
             ],
-            "answer": 3,
-            "why": "Ich übersetze nur schriftliche Anfragen. Telefonate passen wegen der wechselnden Arbeitszeiten nicht zu mir.",
-            "evidence": "Ich übersetze nur schriftliche Anfragen. Telefonate passen wegen der wechselnden Arbeitszeiten nicht zu mir.",
+            "answer": 2,
+            "why": "Für Übungen entferne ich Namen und Adressen aus den Fällen.",
+            "evidence": "Für Übungen entferne ich Namen und Adressen aus den Fällen.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Traduction écrite seule",
+                "prompt": "retirer les noms",
                 "options": [
                   "Personne D",
                   "Personne A",
                   "Personne C",
                   "Personne B"
                 ],
-                "why": "Je traduis les demandes écrites. Les appels ne conviennent pas à mes horaires variables."
+                "why": "Pour les exercices je retire noms et adresses."
               },
               "en": {
-                "prompt": "Who needs support for: Written translation only",
+                "prompt": "Remove names from examples",
                 "options": [
                   "Person D",
                   "Person A",
                   "Person C",
                   "Person B"
                 ],
-                "why": "I translate written enquiries only. Calls do not fit my changing hours."
+                "why": "For exercises I remove names and addresses."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في ترجمة كتابية فقط",
+                "prompt": "إزالة الأسماء",
                 "options": [
                   "الشخص D",
                   "الشخص A",
                   "الشخص C",
                   "الشخص B"
                 ],
-                "why": "أترجم الطلبات المكتوبة فقط. المكالمات لا تناسب ساعات عملي المتغيرة."
+                "why": "أزيل الأسماء والعناوين للتمارين."
               }
             }
           },
           {
             "id": "goethe-b2-m03-8",
-            "prompt": "Wer braucht Unterstützung bei: Übergabe im Nachtdienst",
+            "prompt": "offene Nachtfälle übergeben",
             "options": [
               "Person D",
               "Person B",
@@ -333,83 +333,83 @@
               "Person A"
             ],
             "answer": 0,
-            "why": "Ich koordiniere die Nachtschicht. Ein verlässlicher Übergabebericht ist mir wichtiger als eine zusätzliche Hotline.",
-            "evidence": "Ich koordiniere die Nachtschicht. Ein verlässlicher Übergabebericht ist mir wichtiger als eine zusätzliche Hotline.",
+            "why": "Mein Team muss morgens wissen, welche Fälle nachts offen blieben.",
+            "evidence": "Mein Team muss morgens wissen, welche Fälle nachts offen blieben.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Passation de nuit",
+                "prompt": "transmettre les dossiers ouverts",
                 "options": [
                   "Personne D",
                   "Personne B",
                   "Personne C",
                   "Personne A"
                 ],
-                "why": "Je coordonne l’équipe de nuit. Un rapport de passation compte plus pour moi qu’une nouvelle ligne."
+                "why": "Le matin, l’équipe doit connaître les dossiers restés ouverts."
               },
               "en": {
-                "prompt": "Who needs support for: Night handover",
+                "prompt": "Hand over open night cases",
                 "options": [
                   "Person D",
                   "Person B",
                   "Person C",
                   "Person A"
                 ],
-                "why": "I coordinate nights. A reliable handover matters more than another hotline."
+                "why": "Morning staff must know which cases remained open overnight."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في تسليم المناوبة الليلية",
+                "prompt": "تسليم الملفات المفتوحة",
                 "options": [
                   "الشخص D",
                   "الشخص B",
                   "الشخص C",
                   "الشخص A"
                 ],
-                "why": "أنسق المناوبة الليلية. تقرير التسليم الموثوق أهم لي من خط إضافي."
+                "why": "يجب أن يعرف فريق الصباح الملفات المفتوحة ليلا."
               }
             }
           },
           {
             "id": "goethe-b2-m03-9",
-            "prompt": "Wer braucht Unterstützung bei: anonymisierte Schulungsfälle",
+            "prompt": "schwierige Entscheidungen teilen",
             "options": [
               "Person C",
               "Person A",
               "Person D",
               "Person B"
             ],
-            "answer": 0,
-            "why": "Ich leite die Schulungen und möchte anonymisierte Fälle statt echter Kundendaten verwenden.",
-            "evidence": "Ich leite die Schulungen und möchte anonymisierte Fälle statt echter Kundendaten verwenden.",
+            "answer": 1,
+            "why": "Eine schwierige Reklamation möchte ich nicht allein entscheiden.",
+            "evidence": "Eine schwierige Reklamation möchte ich nicht allein entscheiden.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Cas anonymisés en formation",
+                "prompt": "décisions partagées",
                 "options": [
                   "Personne C",
                   "Personne A",
                   "Personne D",
                   "Personne B"
                 ],
-                "why": "Je dirige les formations et préfère des cas anonymisés aux données réelles."
+                "why": "Je ne veux pas décider seule d’une réclamation complexe."
               },
               "en": {
-                "prompt": "Who needs support for: Anonymised training cases",
+                "prompt": "Share difficult decisions",
                 "options": [
                   "Person C",
                   "Person A",
                   "Person D",
                   "Person B"
                 ],
-                "why": "I lead training and want anonymised cases instead of real customer data."
+                "why": "I do not want to decide a complex complaint alone."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في حالات تدريب مجهولة",
+                "prompt": "مشاركة القرارات الصعبة",
                 "options": [
                   "الشخص C",
                   "الشخص A",
                   "الشخص D",
                   "الشخص B"
                 ],
-                "why": "أقود التدريب وأريد حالات مجهولة الهوية بدل بيانات العملاء."
+                "why": "لا أريد تقرير شكوى معقدة وحدي."
               }
             }
           }
@@ -418,10 +418,10 @@
           "fr": {
             "instruction": "Associez les affirmations aux personnes A–D. Une personne peut être choisie plusieurs fois.",
             "texts": [
-              "Je traite les réclamations et ai besoin d’une collègue qui puisse lire immédiatement les cas difficiles.",
-              "Je traduis les demandes écrites. Les appels ne conviennent pas à mes horaires variables.",
-              "Je dirige les formations et préfère des cas anonymisés aux données réelles.",
-              "Je coordonne l’équipe de nuit. Un rapport de passation compte plus pour moi qu’une nouvelle ligne."
+              "Je traite les réclamations et ai besoin d’une collègue qui puisse lire immédiatement les cas difficiles. Pour une plainte, une collègue doit voir le dossier aussitôt. Je ne veux pas décider seule d’une réclamation complexe.",
+              "Je traduis les demandes écrites. Les appels ne conviennent pas à mes horaires variables. Je ne traite pas les appels car mes horaires changent.",
+              "Je dirige les formations et préfère des cas anonymisés aux données réelles. Pour les exercices je retire noms et adresses.",
+              "Je coordonne l’équipe de nuit. Un rapport de passation compte plus pour moi qu’une nouvelle ligne. Le matin, l’équipe doit connaître les dossiers restés ouverts."
             ],
             "titles": [
               "Personne A",
@@ -433,10 +433,10 @@
           "en": {
             "instruction": "Match statements to people A–D. People may be used more than once.",
             "texts": [
-              "I handle complaints and need a colleague who can read difficult cases immediately.",
-              "I translate written enquiries only. Calls do not fit my changing hours.",
-              "I lead training and want anonymised cases instead of real customer data.",
-              "I coordinate nights. A reliable handover matters more than another hotline."
+              "I handle complaints and need a colleague who can read difficult cases immediately. For complaints another person should see the record immediately. I do not want to decide a complex complaint alone.",
+              "I translate written enquiries only. Calls do not fit my changing hours. I do not take spoken enquiries because my hours vary.",
+              "I lead training and want anonymised cases instead of real customer data. For exercises I remove names and addresses.",
+              "I coordinate nights. A reliable handover matters more than another hotline. Morning staff must know which cases remained open overnight."
             ],
             "titles": [
               "Person A",
@@ -448,10 +448,10 @@
           "ar": {
             "instruction": "طابق العبارات مع الأشخاص A–D ويمكن تكرار الشخص.",
             "texts": [
-              "أعالج الشكاوى وأحتاج زميلة تقرأ الحالات الصعبة فورا.",
-              "أترجم الطلبات المكتوبة فقط. المكالمات لا تناسب ساعات عملي المتغيرة.",
-              "أقود التدريب وأريد حالات مجهولة الهوية بدل بيانات العملاء.",
-              "أنسق المناوبة الليلية. تقرير التسليم الموثوق أهم لي من خط إضافي."
+              "أعالج الشكاوى وأحتاج زميلة تقرأ الحالات الصعبة فورا. في الشكاوى ينبغي رؤية الملف فورا من زميل آخر. لا أريد تقرير شكوى معقدة وحدي.",
+              "أترجم الطلبات المكتوبة فقط. المكالمات لا تناسب ساعات عملي المتغيرة. لا أقبل الطلبات الشفهية بسبب تغير ساعاتي.",
+              "أقود التدريب وأريد حالات مجهولة الهوية بدل بيانات العملاء. أزيل الأسماء والعناوين للتمارين.",
+              "أنسق المناوبة الليلية. تقرير التسليم الموثوق أهم لي من خط إضافي. يجب أن يعرف فريق الصباح الملفات المفتوحة ليلا."
             ],
             "titles": [
               "الشخص A",
@@ -464,19 +464,19 @@
         "texts": [
           {
             "title": "Person A",
-            "body": "Ich bearbeite Beschwerden. Bei schwierigen Fällen brauche ich eine Kollegin, die sofort mitlesen kann."
+            "body": "Ich bearbeite Beschwerden. Bei schwierigen Fällen brauche ich eine Kollegin, die sofort mitlesen kann. Bei einer Beschwerde soll eine zweite Person sofort den Verlauf sehen. Eine schwierige Reklamation möchte ich nicht allein entscheiden."
           },
           {
             "title": "Person B",
-            "body": "Ich übersetze nur schriftliche Anfragen. Telefonate passen wegen der wechselnden Arbeitszeiten nicht zu mir."
+            "body": "Ich übersetze nur schriftliche Anfragen. Telefonate passen wegen der wechselnden Arbeitszeiten nicht zu mir. Gesprochene Anfragen nehme ich wegen meiner wechselnden Zeiten nicht an."
           },
           {
             "title": "Person C",
-            "body": "Ich leite die Schulungen und möchte anonymisierte Fälle statt echter Kundendaten verwenden."
+            "body": "Ich leite die Schulungen und möchte anonymisierte Fälle statt echter Kundendaten verwenden. Für Übungen entferne ich Namen und Adressen aus den Fällen."
           },
           {
             "title": "Person D",
-            "body": "Ich koordiniere die Nachtschicht. Ein verlässlicher Übergabebericht ist mir wichtiger als eine zusätzliche Hotline."
+            "body": "Ich koordiniere die Nachtschicht. Ein verlässlicher Übergabebericht ist mir wichtiger als eine zusätzliche Hotline. Mein Team muss morgens wissen, welche Fälle nachts offen blieben."
           }
         ]
       },
@@ -488,58 +488,58 @@
             "id": "goethe-b2-m03-10",
             "prompt": "Lücke 10",
             "options": [
-              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
-              "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
-              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
-              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
               "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
+              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
+              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
+              "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
               "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
-              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
-              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet."
+              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
+              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
+              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
             "evidence": "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 10",
                 "options": [
-                  "Des questions se perdaient souvent entre services.",
-                  "Les modèles sont vérifiés linguistiquement avant validation.",
-                  "La direction a donc créé un système commun de tickets.",
-                  "Seuls les employés formés accèdent aux données clients.",
                   "Les textes suggérés doivent être vérifiés avant envoi.",
+                  "Des questions se perdaient souvent entre services.",
+                  "Seuls les employés formés accèdent aux données clients.",
+                  "Les modèles sont vérifiés linguistiquement avant validation.",
                   "Chaque demande a reçu un numéro, sans responsable fixe.",
-                  "Un humain décide toujours de la réponse aux réclamations.",
-                  "Les groupes linguistiques n’ont été créés qu’après analyse."
+                  "Les groupes linguistiques n’ont été créés qu’après analyse.",
+                  "La direction a donc créé un système commun de tickets.",
+                  "Un humain décide toujours de la réponse aux réclamations."
                 ],
                 "why": "Des questions se perdaient souvent entre services."
               },
               "en": {
                 "prompt": "Gap 10",
                 "options": [
-                  "Follow-up questions often got lost between departments.",
-                  "Templates require language review before approval.",
-                  "Management therefore introduced a shared ticket system.",
-                  "Only trained staff may access customer data.",
                   "Suggested texts must be checked before sending.",
+                  "Follow-up questions often got lost between departments.",
+                  "Only trained staff may access customer data.",
+                  "Templates require language review before approval.",
                   "Each enquiry got a number but no fixed owner yet.",
-                  "A person still decides how to answer complaints.",
-                  "Language groups were created for routing only after a review."
+                  "Language groups were created for routing only after a review.",
+                  "Management therefore introduced a shared ticket system.",
+                  "A person still decides how to answer complaints."
                 ],
                 "why": "Follow-up questions often got lost between departments."
               },
               "ar": {
                 "prompt": "الفراغ 10",
                 "options": [
-                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
-                  "تراجع القوالب لغويا قبل اعتمادها.",
-                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
-                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
                   "يجب مراجعة النصوص المقترحة قبل إرسالها.",
+                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
+                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
+                  "تراجع القوالب لغويا قبل اعتمادها.",
                   "حصل كل طلب على رقم دون مسؤول محدد.",
-                  "لا يزال إنسان يقرر الرد على الشكاوى.",
-                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط."
+                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.",
+                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
+                  "لا يزال إنسان يقرر الرد على الشكاوى."
                 ],
                 "why": "كثيرا ما ضاعت الأسئلة بين الأقسام."
               }
@@ -549,58 +549,58 @@
             "id": "goethe-b2-m03-11",
             "prompt": "Lücke 11",
             "options": [
-              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
-              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
-              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
-              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
               "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
+              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
               "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
-              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
-              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende."
+              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
+              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
+              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
+              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
+              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit."
             ],
-            "answer": 3,
+            "answer": 4,
             "why": "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
             "evidence": "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 11",
                 "options": [
-                  "Un humain décide toujours de la réponse aux réclamations.",
-                  "Des questions se perdaient souvent entre services.",
-                  "Les groupes linguistiques n’ont été créés qu’après analyse.",
-                  "La direction a donc créé un système commun de tickets.",
                   "Les textes suggérés doivent être vérifiés avant envoi.",
+                  "Des questions se perdaient souvent entre services.",
                   "Les modèles sont vérifiés linguistiquement avant validation.",
-                  "Chaque demande a reçu un numéro, sans responsable fixe.",
-                  "Seuls les employés formés accèdent aux données clients."
+                  "Un humain décide toujours de la réponse aux réclamations.",
+                  "La direction a donc créé un système commun de tickets.",
+                  "Les groupes linguistiques n’ont été créés qu’après analyse.",
+                  "Seuls les employés formés accèdent aux données clients.",
+                  "Chaque demande a reçu un numéro, sans responsable fixe."
                 ],
                 "why": "La direction a donc créé un système commun de tickets."
               },
               "en": {
                 "prompt": "Gap 11",
                 "options": [
-                  "A person still decides how to answer complaints.",
-                  "Follow-up questions often got lost between departments.",
-                  "Language groups were created for routing only after a review.",
-                  "Management therefore introduced a shared ticket system.",
                   "Suggested texts must be checked before sending.",
+                  "Follow-up questions often got lost between departments.",
                   "Templates require language review before approval.",
-                  "Each enquiry got a number but no fixed owner yet.",
-                  "Only trained staff may access customer data."
+                  "A person still decides how to answer complaints.",
+                  "Management therefore introduced a shared ticket system.",
+                  "Language groups were created for routing only after a review.",
+                  "Only trained staff may access customer data.",
+                  "Each enquiry got a number but no fixed owner yet."
                 ],
                 "why": "Management therefore introduced a shared ticket system."
               },
               "ar": {
                 "prompt": "الفراغ 11",
                 "options": [
-                  "لا يزال إنسان يقرر الرد على الشكاوى.",
-                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
-                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.",
-                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
                   "يجب مراجعة النصوص المقترحة قبل إرسالها.",
+                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
                   "تراجع القوالب لغويا قبل اعتمادها.",
-                  "حصل كل طلب على رقم دون مسؤول محدد.",
-                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون."
+                  "لا يزال إنسان يقرر الرد على الشكاوى.",
+                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
+                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.",
+                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
+                  "حصل كل طلب على رقم دون مسؤول محدد."
                 ],
                 "why": "لذلك أنشأت الإدارة نظام تذاكر مشتركا."
               }
@@ -610,58 +610,58 @@
             "id": "goethe-b2-m03-12",
             "prompt": "Lücke 12",
             "options": [
-              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
-              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
-              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
-              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
+              "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
               "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
-              "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
+              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
+              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
               "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
-              "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden."
+              "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
+              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
+              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren."
             ],
-            "answer": 4,
+            "answer": 1,
             "why": "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
             "evidence": "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 12",
                 "options": [
-                  "Un humain décide toujours de la réponse aux réclamations.",
-                  "Des questions se perdaient souvent entre services.",
-                  "La direction a donc créé un système commun de tickets.",
-                  "Seuls les employés formés accèdent aux données clients.",
+                  "Les textes suggérés doivent être vérifiés avant envoi.",
                   "Chaque demande a reçu un numéro, sans responsable fixe.",
-                  "Les modèles sont vérifiés linguistiquement avant validation.",
+                  "Un humain décide toujours de la réponse aux réclamations.",
+                  "La direction a donc créé un système commun de tickets.",
                   "Les groupes linguistiques n’ont été créés qu’après analyse.",
-                  "Les textes suggérés doivent être vérifiés avant envoi."
+                  "Les modèles sont vérifiés linguistiquement avant validation.",
+                  "Seuls les employés formés accèdent aux données clients.",
+                  "Des questions se perdaient souvent entre services."
                 ],
                 "why": "Chaque demande a reçu un numéro, sans responsable fixe."
               },
               "en": {
                 "prompt": "Gap 12",
                 "options": [
-                  "A person still decides how to answer complaints.",
-                  "Follow-up questions often got lost between departments.",
-                  "Management therefore introduced a shared ticket system.",
-                  "Only trained staff may access customer data.",
+                  "Suggested texts must be checked before sending.",
                   "Each enquiry got a number but no fixed owner yet.",
-                  "Templates require language review before approval.",
+                  "A person still decides how to answer complaints.",
+                  "Management therefore introduced a shared ticket system.",
                   "Language groups were created for routing only after a review.",
-                  "Suggested texts must be checked before sending."
+                  "Templates require language review before approval.",
+                  "Only trained staff may access customer data.",
+                  "Follow-up questions often got lost between departments."
                 ],
                 "why": "Each enquiry got a number but no fixed owner yet."
               },
               "ar": {
                 "prompt": "الفراغ 12",
                 "options": [
-                  "لا يزال إنسان يقرر الرد على الشكاوى.",
-                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
-                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
-                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
+                  "يجب مراجعة النصوص المقترحة قبل إرسالها.",
                   "حصل كل طلب على رقم دون مسؤول محدد.",
-                  "تراجع القوالب لغويا قبل اعتمادها.",
+                  "لا يزال إنسان يقرر الرد على الشكاوى.",
+                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
                   "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.",
-                  "يجب مراجعة النصوص المقترحة قبل إرسالها."
+                  "تراجع القوالب لغويا قبل اعتمادها.",
+                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
+                  "كثيرا ما ضاعت الأسئلة بين الأقسام."
                 ],
                 "why": "حصل كل طلب على رقم دون مسؤول محدد."
               }
@@ -671,58 +671,58 @@
             "id": "goethe-b2-m03-13",
             "prompt": "Lücke 13",
             "options": [
-              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
-              "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
-              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
-              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
-              "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
+              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
               "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
+              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
+              "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
+              "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
               "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
-              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren."
+              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
+              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort."
             ],
-            "answer": 6,
+            "answer": 5,
             "why": "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
             "evidence": "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 13",
                 "options": [
-                  "Un humain décide toujours de la réponse aux réclamations.",
-                  "Les textes suggérés doivent être vérifiés avant envoi.",
-                  "Seuls les employés formés accèdent aux données clients.",
-                  "Chaque demande a reçu un numéro, sans responsable fixe.",
-                  "Les modèles sont vérifiés linguistiquement avant validation.",
+                  "Des questions se perdaient souvent entre services.",
                   "La direction a donc créé un système commun de tickets.",
+                  "Seuls les employés formés accèdent aux données clients.",
+                  "Les textes suggérés doivent être vérifiés avant envoi.",
+                  "Les modèles sont vérifiés linguistiquement avant validation.",
                   "Les groupes linguistiques n’ont été créés qu’après analyse.",
-                  "Des questions se perdaient souvent entre services."
+                  "Chaque demande a reçu un numéro, sans responsable fixe.",
+                  "Un humain décide toujours de la réponse aux réclamations."
                 ],
                 "why": "Les groupes linguistiques n’ont été créés qu’après analyse."
               },
               "en": {
                 "prompt": "Gap 13",
                 "options": [
-                  "A person still decides how to answer complaints.",
-                  "Suggested texts must be checked before sending.",
-                  "Only trained staff may access customer data.",
-                  "Each enquiry got a number but no fixed owner yet.",
-                  "Templates require language review before approval.",
+                  "Follow-up questions often got lost between departments.",
                   "Management therefore introduced a shared ticket system.",
+                  "Only trained staff may access customer data.",
+                  "Suggested texts must be checked before sending.",
+                  "Templates require language review before approval.",
                   "Language groups were created for routing only after a review.",
-                  "Follow-up questions often got lost between departments."
+                  "Each enquiry got a number but no fixed owner yet.",
+                  "A person still decides how to answer complaints."
                 ],
                 "why": "Language groups were created for routing only after a review."
               },
               "ar": {
                 "prompt": "الفراغ 13",
                 "options": [
-                  "لا يزال إنسان يقرر الرد على الشكاوى.",
-                  "يجب مراجعة النصوص المقترحة قبل إرسالها.",
-                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
-                  "حصل كل طلب على رقم دون مسؤول محدد.",
-                  "تراجع القوالب لغويا قبل اعتمادها.",
+                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
                   "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
+                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
+                  "يجب مراجعة النصوص المقترحة قبل إرسالها.",
+                  "تراجع القوالب لغويا قبل اعتمادها.",
                   "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.",
-                  "كثيرا ما ضاعت الأسئلة بين الأقسام."
+                  "حصل كل طلب على رقم دون مسؤول محدد.",
+                  "لا يزال إنسان يقرر الرد على الشكاوى."
                 ],
                 "why": "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط."
               }
@@ -732,58 +732,58 @@
             "id": "goethe-b2-m03-14",
             "prompt": "Lücke 14",
             "options": [
-              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
-              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
-              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
               "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
-              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
-              "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
               "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
-              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende."
+              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
+              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
+              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
+              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
+              "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
+              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet."
             ],
-            "answer": 3,
+            "answer": 0,
             "why": "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
             "evidence": "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 14",
                 "options": [
-                  "Des questions se perdaient souvent entre services.",
-                  "Chaque demande a reçu un numéro, sans responsable fixe.",
-                  "Les groupes linguistiques n’ont été créés qu’après analyse.",
                   "Un humain décide toujours de la réponse aux réclamations.",
-                  "La direction a donc créé un système commun de tickets.",
-                  "Les modèles sont vérifiés linguistiquement avant validation.",
                   "Les textes suggérés doivent être vérifiés avant envoi.",
-                  "Seuls les employés formés accèdent aux données clients."
+                  "Chaque demande a reçu un numéro, sans responsable fixe.",
+                  "Seuls les employés formés accèdent aux données clients.",
+                  "La direction a donc créé un système commun de tickets.",
+                  "Des questions se perdaient souvent entre services.",
+                  "Les modèles sont vérifiés linguistiquement avant validation.",
+                  "Les groupes linguistiques n’ont été créés qu’après analyse."
                 ],
                 "why": "Un humain décide toujours de la réponse aux réclamations."
               },
               "en": {
                 "prompt": "Gap 14",
                 "options": [
-                  "Follow-up questions often got lost between departments.",
-                  "Each enquiry got a number but no fixed owner yet.",
-                  "Language groups were created for routing only after a review.",
                   "A person still decides how to answer complaints.",
-                  "Management therefore introduced a shared ticket system.",
-                  "Templates require language review before approval.",
                   "Suggested texts must be checked before sending.",
-                  "Only trained staff may access customer data."
+                  "Each enquiry got a number but no fixed owner yet.",
+                  "Only trained staff may access customer data.",
+                  "Management therefore introduced a shared ticket system.",
+                  "Follow-up questions often got lost between departments.",
+                  "Templates require language review before approval.",
+                  "Language groups were created for routing only after a review."
                 ],
                 "why": "A person still decides how to answer complaints."
               },
               "ar": {
                 "prompt": "الفراغ 14",
                 "options": [
-                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
-                  "حصل كل طلب على رقم دون مسؤول محدد.",
-                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.",
                   "لا يزال إنسان يقرر الرد على الشكاوى.",
-                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
-                  "تراجع القوالب لغويا قبل اعتمادها.",
                   "يجب مراجعة النصوص المقترحة قبل إرسالها.",
-                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون."
+                  "حصل كل طلب على رقم دون مسؤول محدد.",
+                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
+                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
+                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
+                  "تراجع القوالب لغويا قبل اعتمادها.",
+                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط."
                 ],
                 "why": "لا يزال إنسان يقرر الرد على الشكاوى."
               }
@@ -793,58 +793,58 @@
             "id": "goethe-b2-m03-15",
             "prompt": "Lücke 15",
             "options": [
-              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
-              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
-              "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
-              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
-              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
-              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
               "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
-              "Vorlagen müssen vor der Freigabe sprachlich geprüft werden."
+              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
+              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
+              "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
+              "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
+              "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
+              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
+              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet."
             ],
-            "answer": 2,
+            "answer": 3,
             "why": "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
             "evidence": "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 15",
                 "options": [
-                  "Seuls les employés formés accèdent aux données clients.",
-                  "Un humain décide toujours de la réponse aux réclamations.",
-                  "Les textes suggérés doivent être vérifiés avant envoi.",
-                  "Les groupes linguistiques n’ont été créés qu’après analyse.",
-                  "Chaque demande a reçu un numéro, sans responsable fixe.",
-                  "Des questions se perdaient souvent entre services.",
                   "La direction a donc créé un système commun de tickets.",
-                  "Les modèles sont vérifiés linguistiquement avant validation."
+                  "Un humain décide toujours de la réponse aux réclamations.",
+                  "Des questions se perdaient souvent entre services.",
+                  "Les textes suggérés doivent être vérifiés avant envoi.",
+                  "Seuls les employés formés accèdent aux données clients.",
+                  "Les modèles sont vérifiés linguistiquement avant validation.",
+                  "Chaque demande a reçu un numéro, sans responsable fixe.",
+                  "Les groupes linguistiques n’ont été créés qu’après analyse."
                 ],
                 "why": "Les textes suggérés doivent être vérifiés avant envoi."
               },
               "en": {
                 "prompt": "Gap 15",
                 "options": [
-                  "Only trained staff may access customer data.",
-                  "A person still decides how to answer complaints.",
-                  "Suggested texts must be checked before sending.",
-                  "Language groups were created for routing only after a review.",
-                  "Each enquiry got a number but no fixed owner yet.",
-                  "Follow-up questions often got lost between departments.",
                   "Management therefore introduced a shared ticket system.",
-                  "Templates require language review before approval."
+                  "A person still decides how to answer complaints.",
+                  "Follow-up questions often got lost between departments.",
+                  "Suggested texts must be checked before sending.",
+                  "Only trained staff may access customer data.",
+                  "Templates require language review before approval.",
+                  "Each enquiry got a number but no fixed owner yet.",
+                  "Language groups were created for routing only after a review."
                 ],
                 "why": "Suggested texts must be checked before sending."
               },
               "ar": {
                 "prompt": "الفراغ 15",
                 "options": [
-                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
-                  "لا يزال إنسان يقرر الرد على الشكاوى.",
-                  "يجب مراجعة النصوص المقترحة قبل إرسالها.",
-                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.",
-                  "حصل كل طلب على رقم دون مسؤول محدد.",
-                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
                   "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
-                  "تراجع القوالب لغويا قبل اعتمادها."
+                  "لا يزال إنسان يقرر الرد على الشكاوى.",
+                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
+                  "يجب مراجعة النصوص المقترحة قبل إرسالها.",
+                  "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
+                  "تراجع القوالب لغويا قبل اعتمادها.",
+                  "حصل كل طلب على رقم دون مسؤول محدد.",
+                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط."
                 ],
                 "why": "يجب مراجعة النصوص المقترحة قبل إرسالها."
               }
@@ -855,7 +855,7 @@
           "fr": {
             "instruction": "Quels passages complètent le texte ? Deux restent inutilisés.",
             "texts": [
-              "Au départ, chaque service répondait lui-même aux demandes étrangères. [10] [11] [12] [13] [14] [15] Après trois mois, l’équipe réexamine les délais."
+              "Au départ, chaque service répondait lui-même aux demandes étrangères. [10] Les plaintes concernaient surtout les transferts. [11] Une vue centralisée devait résoudre le problème. [12] La première analyse portait sur la répartition. [13] La direction a aussi limité les réponses automatiques. [14] Un autre contrôle évaluera les règles. [15] Après trois mois, l’équipe réexamine les délais."
             ],
             "titles": [
               "Services clients multilingues"
@@ -864,7 +864,7 @@
           "en": {
             "instruction": "Which sentences fill the gaps? Two remain unused.",
             "texts": [
-              "Initially each department handled its own foreign-language enquiries. [10] [11] [12] [13] [14] [15] After three months the team will review handling times again."
+              "Initially each department handled its own foreign-language enquiries. [10] Complaints mainly concerned handovers. [11] A central overview was intended to help. [12] The first review concerned how cases were assigned. [13] Management also set limits on automatic replies. [14] A further review will assess the rules. [15] After three months the team will review handling times again."
             ],
             "titles": [
               "Multilingual customer service"
@@ -873,7 +873,7 @@
           "ar": {
             "instruction": "أي الجمل تكمل الفراغات؟ تبقى جملتان.",
             "texts": [
-              "في البداية عالج كل قسم طلباته الأجنبية بنفسه. [10] [11] [12] [13] [14] [15] بعد ثلاثة أشهر يراجع الفريق مدد المعالجة مجددا."
+              "في البداية عالج كل قسم طلباته الأجنبية بنفسه. [10] تعلقت الشكاوى خصوصا بنقل الطلبات. [11] كان يفترض أن تعالجها نظرة مركزية. [12] تناولت المراجعة الأولى توزيع الحالات. [13] وضعت الإدارة حدودا للردود الآلية أيضا. [14] ستبين مراجعة أخرى مدى نجاح القواعد. [15] بعد ثلاثة أشهر يراجع الفريق مدد المعالجة مجددا."
             ],
             "titles": [
               "خدمات العملاء متعددة اللغات"
@@ -883,7 +883,7 @@
         "texts": [
           {
             "title": "Mehrsprachige Kundendienste",
-            "body": "Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst. [10] [11] [12] [13] [14] [15] Nach drei Monaten prüft das Team die Bearbeitungszeiten erneut."
+            "body": "Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst. [10] Besonders an den Schnittstellen gab es Beschwerden. [11] Eine zentrale Übersicht sollte Abhilfe schaffen. [12] Die erste Auswertung betraf die Verteilung der Fälle. [13] Die Leitung legte auch Grenzen für automatische Antworten fest. [14] Wie sich die Regeln bewähren, soll eine weitere Prüfung zeigen. [15] Nach drei Monaten prüft das Team die Bearbeitungszeiten erneut."
           }
         ]
       },
@@ -895,38 +895,38 @@
             "id": "goethe-b2-m03-16",
             "prompt": "Werktagsbesetzung",
             "options": [
-              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
               "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag."
+              "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
+              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert."
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Die neue Stelle ist zunächst an Werktagen besetzt.",
             "evidence": "Die neue Stelle ist zunächst an Werktagen besetzt.",
             "translations": {
               "fr": {
                 "prompt": "service en semaine",
                 "options": [
-                  "Les enregistrements sont conservés quatre semaines au maximum.",
                   "Le nouveau service est d’abord ouvert en semaine.",
-                  "Pour les urgences, une réponse est prévue le jour même."
+                  "Pour les urgences, une réponse est prévue le jour même.",
+                  "Les enregistrements sont conservés quatre semaines au maximum."
                 ],
                 "why": "Le nouveau service est d’abord ouvert en semaine."
               },
               "en": {
                 "prompt": "weekday staffing",
                 "options": [
-                  "Recordings are kept at most four weeks.",
                   "The new desk is initially staffed on weekdays.",
-                  "Urgent cases receive a response that day."
+                  "Urgent cases receive a response that day.",
+                  "Recordings are kept at most four weeks."
                 ],
                 "why": "The new desk is initially staffed on weekdays."
               },
               "ar": {
                 "prompt": "دوام العمل",
                 "options": [
-                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى.",
                   "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "يرد على الحالات العاجلة في اليوم نفسه."
+                  "يرد على الحالات العاجلة في اليوم نفسه.",
+                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
                 ],
                 "why": "المكتب الجديد مأهول أولا في أيام العمل."
               }
@@ -978,10 +978,10 @@
             "prompt": "dringende Rückmeldung",
             "options": [
               "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag."
+              "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
+              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert."
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
             "evidence": "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
             "translations": {
@@ -989,8 +989,8 @@
                 "prompt": "réponse urgente",
                 "options": [
                   "Le nouveau service est d’abord ouvert en semaine.",
-                  "Les enregistrements sont conservés quatre semaines au maximum.",
-                  "Pour les urgences, une réponse est prévue le jour même."
+                  "Pour les urgences, une réponse est prévue le jour même.",
+                  "Les enregistrements sont conservés quatre semaines au maximum."
                 ],
                 "why": "Pour les urgences, une réponse est prévue le jour même."
               },
@@ -998,8 +998,8 @@
                 "prompt": "urgent reply",
                 "options": [
                   "The new desk is initially staffed on weekdays.",
-                  "Recordings are kept at most four weeks.",
-                  "Urgent cases receive a response that day."
+                  "Urgent cases receive a response that day.",
+                  "Recordings are kept at most four weeks."
                 ],
                 "why": "Urgent cases receive a response that day."
               },
@@ -1007,8 +1007,8 @@
                 "prompt": "رد عاجل",
                 "options": [
                   "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى.",
-                  "يرد على الحالات العاجلة في اليوم نفسه."
+                  "يرد على الحالات العاجلة في اليوم نفسه.",
+                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
                 ],
                 "why": "يرد على الحالات العاجلة في اليوم نفسه."
               }
@@ -1059,38 +1059,38 @@
             "id": "goethe-b2-m03-20",
             "prompt": "Speicherfrist",
             "options": [
+              "Die neue Stelle ist zunächst an Werktagen besetzt.",
               "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
-              "Die neue Stelle ist zunächst an Werktagen besetzt."
+              "Für dringende Fälle gilt eine Rückmeldung am selben Tag."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
             "evidence": "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
             "translations": {
               "fr": {
                 "prompt": "durée de conservation",
                 "options": [
+                  "Le nouveau service est d’abord ouvert en semaine.",
                   "Les enregistrements sont conservés quatre semaines au maximum.",
-                  "Pour les urgences, une réponse est prévue le jour même.",
-                  "Le nouveau service est d’abord ouvert en semaine."
+                  "Pour les urgences, une réponse est prévue le jour même."
                 ],
                 "why": "Les enregistrements sont conservés quatre semaines au maximum."
               },
               "en": {
                 "prompt": "retention period",
                 "options": [
+                  "The new desk is initially staffed on weekdays.",
                   "Recordings are kept at most four weeks.",
-                  "Urgent cases receive a response that day.",
-                  "The new desk is initially staffed on weekdays."
+                  "Urgent cases receive a response that day."
                 ],
                 "why": "Recordings are kept at most four weeks."
               },
               "ar": {
                 "prompt": "مدة الحفظ",
                 "options": [
+                  "المكتب الجديد مأهول أولا في أيام العمل.",
                   "تحفظ التسجيلات أربعة أسابيع كحد أقصى.",
-                  "يرد على الحالات العاجلة في اليوم نفسه.",
-                  "المكتب الجديد مأهول أولا في أيام العمل."
+                  "يرد على الحالات العاجلة في اليوم نفسه."
                 ],
                 "why": "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
               }
@@ -1100,38 +1100,38 @@
             "id": "goethe-b2-m03-21",
             "prompt": "Schulungsbeginn",
             "options": [
+              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
               "Schulungsdaten werden vor der Verwendung anonymisiert.",
-              "Die Einweisung beginnt am zweiten Montag im Mai.",
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet."
+              "Die Einweisung beginnt am zweiten Montag im Mai."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Die Einweisung beginnt am zweiten Montag im Mai.",
             "evidence": "Die Einweisung beginnt am zweiten Montag im Mai.",
             "translations": {
               "fr": {
                 "prompt": "début formation",
                 "options": [
+                  "Les demandes en arabe vont à une équipe spécialisée.",
                   "Les données de formation sont anonymisées avant usage.",
-                  "La formation commence le deuxième lundi de mai.",
-                  "Les demandes en arabe vont à une équipe spécialisée."
+                  "La formation commence le deuxième lundi de mai."
                 ],
                 "why": "La formation commence le deuxième lundi de mai."
               },
               "en": {
                 "prompt": "training start",
                 "options": [
+                  "Arabic enquiries go to a specialist team.",
                   "Training data is anonymised before use.",
-                  "Training starts on the second Monday in May.",
-                  "Arabic enquiries go to a specialist team."
+                  "Training starts on the second Monday in May."
                 ],
                 "why": "Training starts on the second Monday in May."
               },
               "ar": {
                 "prompt": "بدء التدريب",
                 "options": [
+                  "تحول الطلبات العربية إلى فريق متخصص.",
                   "تجهل بيانات التدريب قبل استخدامها.",
-                  "يبدأ التدريب ثاني اثنين من مايو.",
-                  "تحول الطلبات العربية إلى فريق متخصص."
+                  "يبدأ التدريب ثاني اثنين من مايو."
                 ],
                 "why": "يبدأ التدريب ثاني اثنين من مايو."
               }
@@ -1142,7 +1142,7 @@
           "fr": {
             "instruction": "Quelle proposition répond à la question selon le rapport ?",
             "texts": [
-              "Le nouveau service est d’abord ouvert en semaine. Les demandes en arabe vont à une équipe spécialisée. Pour les urgences, une réponse est prévue le jour même. Les données de formation sont anonymisées avant usage. Les enregistrements sont conservés quatre semaines au maximum. La formation commence le deuxième lundi de mai."
+              "Le service reçoit des demandes de plusieurs régions. Un groupe a étudié comment réduire l’attente sans divulguer de données. Le nouveau service est d’abord ouvert en semaine. Les demandes en arabe vont à une équipe spécialisée. Pour les urgences, une réponse est prévue le jour même. Les données de formation sont anonymisées avant usage. Les enregistrements sont conservés quatre semaines au maximum. La formation commence le deuxième lundi de mai."
             ],
             "titles": [
               "Services clients multilingues"
@@ -1151,7 +1151,7 @@
           "en": {
             "instruction": "Which statement answers the question according to the report?",
             "texts": [
-              "The new desk is initially staffed on weekdays. Arabic enquiries go to a specialist team. Urgent cases receive a response that day. Training data is anonymised before use. Recordings are kept at most four weeks. Training starts on the second Monday in May."
+              "The centre receives requests from several regions. A team studied how to cut waiting times without sharing confidential data. The new desk is initially staffed on weekdays. Arabic enquiries go to a specialist team. Urgent cases receive a response that day. Training data is anonymised before use. Recordings are kept at most four weeks. Training starts on the second Monday in May."
             ],
             "titles": [
               "Multilingual customer service"
@@ -1160,7 +1160,7 @@
           "ar": {
             "instruction": "أي عبارة تجيب عن السؤال وفق التقرير؟",
             "texts": [
-              "المكتب الجديد مأهول أولا في أيام العمل. تحول الطلبات العربية إلى فريق متخصص. يرد على الحالات العاجلة في اليوم نفسه. تجهل بيانات التدريب قبل استخدامها. تحفظ التسجيلات أربعة أسابيع كحد أقصى. يبدأ التدريب ثاني اثنين من مايو."
+              "يتلقى المركز طلبات من مناطق مختلفة. درست مجموعة تقليل الانتظار دون كشف بيانات سرية. المكتب الجديد مأهول أولا في أيام العمل. تحول الطلبات العربية إلى فريق متخصص. يرد على الحالات العاجلة في اليوم نفسه. تجهل بيانات التدريب قبل استخدامها. تحفظ التسجيلات أربعة أسابيع كحد أقصى. يبدأ التدريب ثاني اثنين من مايو."
             ],
             "titles": [
               "خدمات العملاء متعددة اللغات"
@@ -1170,7 +1170,7 @@
         "texts": [
           {
             "title": "Mehrsprachige Kundendienste",
-            "body": "Die neue Stelle ist zunächst an Werktagen besetzt. Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet. Für dringende Fälle gilt eine Rückmeldung am selben Tag. Schulungsdaten werden vor der Verwendung anonymisiert. Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert. Die Einweisung beginnt am zweiten Montag im Mai."
+            "body": "Die Zentrale erhält Anfragen aus unterschiedlichen Regionen. Eine Arbeitsgruppe untersuchte, wie sich Wartezeiten verkürzen lassen, ohne vertrauliche Daten weiterzugeben. Die neue Stelle ist zunächst an Werktagen besetzt. Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet. Für dringende Fälle gilt eine Rückmeldung am selben Tag. Schulungsdaten werden vor der Verwendung anonymisiert. Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert. Die Einweisung beginnt am zweiten Montag im Mai."
           }
         ]
       },
@@ -1182,27 +1182,27 @@
             "id": "goethe-b2-m03-22",
             "prompt": "Übersetzung prüfen",
             "options": [
-              "c",
               "f",
+              "d",
+              "b",
               "a",
               "g",
-              "b",
-              "d",
+              "c",
               "e"
             ],
-            "answer": 2,
+            "answer": 3,
             "why": "Automatische Übersetzungen sparen Zeit, müssen aber geprüft werden.",
             "evidence": "Automatische Übersetzungen sparen Zeit, müssen aber geprüft werden.",
             "translations": {
               "fr": {
                 "prompt": "vérifier les traductions",
                 "options": [
-                  "c",
                   "f",
+                  "d",
+                  "b",
                   "a",
                   "g",
-                  "b",
-                  "d",
+                  "c",
                   "e"
                 ],
                 "why": "Les traductions automatiques font gagner du temps mais doivent être vérifiées."
@@ -1210,12 +1210,12 @@
               "en": {
                 "prompt": "check translations",
                 "options": [
-                  "c",
                   "f",
+                  "d",
+                  "b",
                   "a",
                   "g",
-                  "b",
-                  "d",
+                  "c",
                   "e"
                 ],
                 "why": "Automatic translations save time but need checking."
@@ -1223,12 +1223,12 @@
               "ar": {
                 "prompt": "مراجعة الترجمة",
                 "options": [
-                  "c",
                   "f",
+                  "d",
+                  "b",
                   "a",
                   "g",
-                  "b",
-                  "d",
+                  "c",
                   "e"
                 ],
                 "why": "توفر الترجمة الآلية الوقت لكنها تحتاج مراجعة."
@@ -1239,54 +1239,54 @@
             "id": "goethe-b2-m03-23",
             "prompt": "individuelle Fälle",
             "options": [
+              "e",
+              "f",
+              "g",
               "c",
               "b",
-              "g",
-              "f",
               "d",
-              "a",
-              "e"
+              "a"
             ],
-            "answer": 1,
+            "answer": 4,
             "why": "Einheitliche Antworten dürfen individuelle Probleme nicht verdecken.",
             "evidence": "Einheitliche Antworten dürfen individuelle Probleme nicht verdecken.",
             "translations": {
               "fr": {
                 "prompt": "cas individuels",
                 "options": [
+                  "e",
+                  "f",
+                  "g",
                   "c",
                   "b",
-                  "g",
-                  "f",
                   "d",
-                  "a",
-                  "e"
+                  "a"
                 ],
                 "why": "Des réponses uniformes ne doivent pas masquer les problèmes individuels."
               },
               "en": {
                 "prompt": "individual cases",
                 "options": [
+                  "e",
+                  "f",
+                  "g",
                   "c",
                   "b",
-                  "g",
-                  "f",
                   "d",
-                  "a",
-                  "e"
+                  "a"
                 ],
                 "why": "Standard answers must not hide individual problems."
               },
               "ar": {
                 "prompt": "حالات فردية",
                 "options": [
+                  "e",
+                  "f",
+                  "g",
                   "c",
                   "b",
-                  "g",
-                  "f",
                   "d",
-                  "a",
-                  "e"
+                  "a"
                 ],
                 "why": "ينبغي ألا تخفي الردود الموحدة المشكلات الفردية."
               }
@@ -1296,54 +1296,54 @@
             "id": "goethe-b2-m03-24",
             "prompt": "Übergabe nachts",
             "options": [
-              "g",
-              "d",
-              "a",
-              "c",
-              "e",
               "b",
-              "f"
+              "g",
+              "c",
+              "a",
+              "d",
+              "f",
+              "e"
             ],
-            "answer": 3,
+            "answer": 2,
             "why": "Für Nachtschichten ist eine gute Übergabe unverzichtbar.",
             "evidence": "Für Nachtschichten ist eine gute Übergabe unverzichtbar.",
             "translations": {
               "fr": {
                 "prompt": "passation de nuit",
                 "options": [
-                  "g",
-                  "d",
-                  "a",
-                  "c",
-                  "e",
                   "b",
-                  "f"
+                  "g",
+                  "c",
+                  "a",
+                  "d",
+                  "f",
+                  "e"
                 ],
                 "why": "Une bonne passation est indispensable la nuit."
               },
               "en": {
                 "prompt": "night handover",
                 "options": [
-                  "g",
-                  "d",
-                  "a",
-                  "c",
-                  "e",
                   "b",
-                  "f"
+                  "g",
+                  "c",
+                  "a",
+                  "d",
+                  "f",
+                  "e"
                 ],
                 "why": "A good handover is essential for night shifts."
               },
               "ar": {
                 "prompt": "تسليم ليلي",
                 "options": [
-                  "g",
-                  "d",
-                  "a",
-                  "c",
-                  "e",
                   "b",
-                  "f"
+                  "g",
+                  "c",
+                  "a",
+                  "d",
+                  "f",
+                  "e"
                 ],
                 "why": "تسليم جيد ضروري للمناوبات الليلية."
               }
@@ -1353,54 +1353,54 @@
             "id": "goethe-b2-m03-25",
             "prompt": "Sprachwahl",
             "options": [
-              "b",
               "g",
-              "c",
-              "a",
-              "d",
               "f",
-              "e"
+              "d",
+              "b",
+              "e",
+              "a",
+              "c"
             ],
-            "answer": 4,
+            "answer": 2,
             "why": "Kunden sollten ihre bevorzugte Sprache jederzeit ändern können.",
             "evidence": "Kunden sollten ihre bevorzugte Sprache jederzeit ändern können.",
             "translations": {
               "fr": {
                 "prompt": "choix de langue",
                 "options": [
-                  "b",
                   "g",
-                  "c",
-                  "a",
-                  "d",
                   "f",
-                  "e"
+                  "d",
+                  "b",
+                  "e",
+                  "a",
+                  "c"
                 ],
                 "why": "Les clients devraient pouvoir changer de langue à tout moment."
               },
               "en": {
                 "prompt": "language choice",
                 "options": [
-                  "b",
                   "g",
-                  "c",
-                  "a",
-                  "d",
                   "f",
-                  "e"
+                  "d",
+                  "b",
+                  "e",
+                  "a",
+                  "c"
                 ],
                 "why": "Customers should be able to change their language anytime."
               },
               "ar": {
                 "prompt": "اختيار اللغة",
                 "options": [
-                  "b",
                   "g",
-                  "c",
-                  "a",
-                  "d",
                   "f",
-                  "e"
+                  "d",
+                  "b",
+                  "e",
+                  "a",
+                  "c"
                 ],
                 "why": "ينبغي أن يغير العملاء لغتهم متى شاؤوا."
               }
@@ -1410,13 +1410,13 @@
             "id": "goethe-b2-m03-26",
             "prompt": "Anonymisierung",
             "options": [
-              "g",
+              "c",
               "f",
-              "d",
-              "b",
-              "e",
+              "g",
               "a",
-              "c"
+              "e",
+              "b",
+              "d"
             ],
             "answer": 4,
             "why": "Schulungen mit echten Fällen wären ohne Anonymisierung riskant.",
@@ -1425,39 +1425,39 @@
               "fr": {
                 "prompt": "anonymisation",
                 "options": [
-                  "g",
+                  "c",
                   "f",
-                  "d",
-                  "b",
-                  "e",
+                  "g",
                   "a",
-                  "c"
+                  "e",
+                  "b",
+                  "d"
                 ],
                 "why": "Former sur des cas réels sans anonymisation serait risqué."
               },
               "en": {
                 "prompt": "anonymisation",
                 "options": [
-                  "g",
+                  "c",
                   "f",
-                  "d",
-                  "b",
-                  "e",
+                  "g",
                   "a",
-                  "c"
+                  "e",
+                  "b",
+                  "d"
                 ],
                 "why": "Training on real cases without anonymisation is risky."
               },
               "ar": {
                 "prompt": "إخفاء الهوية",
                 "options": [
-                  "g",
+                  "c",
                   "f",
-                  "d",
-                  "b",
-                  "e",
+                  "g",
                   "a",
-                  "c"
+                  "e",
+                  "b",
+                  "d"
                 ],
                 "why": "التدريب على حالات حقيقية دون إخفاء الهوية خطر."
               }
@@ -1467,27 +1467,27 @@
             "id": "goethe-b2-m03-27",
             "prompt": "klare Zuständigkeit",
             "options": [
+              "a",
+              "b",
+              "e",
+              "g",
               "c",
               "f",
-              "g",
-              "a",
-              "e",
-              "b",
               "d"
             ],
-            "answer": 1,
+            "answer": 5,
             "why": "Eine Hotline hilft wenig, wenn niemand Zuständigkeit übernimmt.",
             "evidence": "Eine Hotline hilft wenig, wenn niemand Zuständigkeit übernimmt.",
             "translations": {
               "fr": {
                 "prompt": "responsabilité claire",
                 "options": [
+                  "a",
+                  "b",
+                  "e",
+                  "g",
                   "c",
                   "f",
-                  "g",
-                  "a",
-                  "e",
-                  "b",
                   "d"
                 ],
                 "why": "Une ligne ne suffit pas si personne n’assume le dossier."
@@ -1495,12 +1495,12 @@
               "en": {
                 "prompt": "clear ownership",
                 "options": [
+                  "a",
+                  "b",
+                  "e",
+                  "g",
                   "c",
                   "f",
-                  "g",
-                  "a",
-                  "e",
-                  "b",
                   "d"
                 ],
                 "why": "A hotline helps little without clear ownership."
@@ -1508,12 +1508,12 @@
               "ar": {
                 "prompt": "مسؤولية واضحة",
                 "options": [
+                  "a",
+                  "b",
+                  "e",
+                  "g",
                   "c",
                   "f",
-                  "g",
-                  "a",
-                  "e",
-                  "b",
                   "d"
                 ],
                 "why": "لا يفيد الخط كثيرا دون مسؤول واضح."
@@ -1619,48 +1619,64 @@
       },
       {
         "title": "Teil 5 · Regelungen",
-        "instruction": "Welche Regel passt zur Situation? Eine Regel bleibt übrig.",
+        "instruction": "Welche Überschrift passt zum Absatz? Fünf Überschriften bleiben übrig.",
         "questions": [
           {
             "id": "goethe-b2-m03-28",
             "prompt": "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
             "options": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Schulungsdaten",
+              "Werktagsbesetzung",
+              "dringende Rückmeldung",
+              "geschulte Mitarbeitende",
+              "arabisches Team",
+              "Übersetzung prüfen",
+              "Vorgangsnummer",
+              "Sprachprüfung"
             ],
-            "answer": 0,
+            "answer": 3,
             "why": "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
             "evidence": "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende.",
             "translations": {
               "fr": {
                 "prompt": "Seuls les employés formés accèdent aux données clients.",
                 "options": [
-                  "a",
-                  "b",
-                  "c",
-                  "d"
+                  "données de formation",
+                  "service en semaine",
+                  "réponse urgente",
+                  "personnel formé",
+                  "équipe arabe",
+                  "vérifier les traductions",
+                  "numéro de dossier",
+                  "contrôle linguistique"
                 ],
                 "why": "Seuls les employés formés accèdent aux données clients."
               },
               "en": {
                 "prompt": "Only trained staff may access customer data.",
                 "options": [
-                  "a",
-                  "b",
-                  "c",
-                  "d"
+                  "training data",
+                  "weekday staffing",
+                  "urgent reply",
+                  "trained staff",
+                  "Arabic team",
+                  "check translations",
+                  "case number",
+                  "language review"
                 ],
                 "why": "Only trained staff may access customer data."
               },
               "ar": {
                 "prompt": "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
                 "options": [
-                  "a",
-                  "b",
-                  "c",
-                  "d"
+                  "بيانات التدريب",
+                  "دوام العمل",
+                  "رد عاجل",
+                  "موظفون مدربون",
+                  "فريق عربي",
+                  "مراجعة الترجمة",
+                  "رقم الحالة",
+                  "فحص لغوي"
                 ],
                 "why": "لا يصل إلى بيانات العملاء إلا الموظفون المدربون."
               }
@@ -1670,42 +1686,58 @@
             "id": "goethe-b2-m03-29",
             "prompt": "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
             "options": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Sprachprüfung",
+              "arabisches Team",
+              "Vorgangsnummer",
+              "Schulungsdaten",
+              "Werktagsbesetzung",
+              "Übersetzung prüfen",
+              "geschulte Mitarbeitende",
+              "dringende Rückmeldung"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
             "evidence": "Vorlagen müssen vor der Freigabe sprachlich geprüft werden.",
             "translations": {
               "fr": {
                 "prompt": "Les modèles sont vérifiés linguistiquement avant validation.",
                 "options": [
-                  "a",
-                  "b",
-                  "c",
-                  "d"
+                  "contrôle linguistique",
+                  "équipe arabe",
+                  "numéro de dossier",
+                  "données de formation",
+                  "service en semaine",
+                  "vérifier les traductions",
+                  "personnel formé",
+                  "réponse urgente"
                 ],
                 "why": "Les modèles sont vérifiés linguistiquement avant validation."
               },
               "en": {
                 "prompt": "Templates require language review before approval.",
                 "options": [
-                  "a",
-                  "b",
-                  "c",
-                  "d"
+                  "language review",
+                  "Arabic team",
+                  "case number",
+                  "training data",
+                  "weekday staffing",
+                  "check translations",
+                  "trained staff",
+                  "urgent reply"
                 ],
                 "why": "Templates require language review before approval."
               },
               "ar": {
                 "prompt": "تراجع القوالب لغويا قبل اعتمادها.",
                 "options": [
-                  "a",
-                  "b",
-                  "c",
-                  "d"
+                  "فحص لغوي",
+                  "فريق عربي",
+                  "رقم الحالة",
+                  "بيانات التدريب",
+                  "دوام العمل",
+                  "مراجعة الترجمة",
+                  "موظفون مدربون",
+                  "رد عاجل"
                 ],
                 "why": "تراجع القوالب لغويا قبل اعتمادها."
               }
@@ -1715,42 +1747,58 @@
             "id": "goethe-b2-m03-30",
             "prompt": "Bei Sprachwechsel bleibt die Vorgangsnummer erhalten.",
             "options": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "dringende Rückmeldung",
+              "Übersetzung prüfen",
+              "arabisches Team",
+              "Sprachprüfung",
+              "geschulte Mitarbeitende",
+              "Schulungsdaten",
+              "Werktagsbesetzung",
+              "Vorgangsnummer"
             ],
-            "answer": 2,
+            "answer": 7,
             "why": "Bei Sprachwechsel bleibt die Vorgangsnummer erhalten.",
             "evidence": "Bei Sprachwechsel bleibt die Vorgangsnummer erhalten.",
             "translations": {
               "fr": {
                 "prompt": "Le numéro de dossier reste lors du changement de langue.",
                 "options": [
-                  "a",
-                  "b",
-                  "c",
-                  "d"
+                  "réponse urgente",
+                  "vérifier les traductions",
+                  "équipe arabe",
+                  "contrôle linguistique",
+                  "personnel formé",
+                  "données de formation",
+                  "service en semaine",
+                  "numéro de dossier"
                 ],
                 "why": "Le numéro de dossier reste lors du changement de langue."
               },
               "en": {
                 "prompt": "The case number remains when language changes.",
                 "options": [
-                  "a",
-                  "b",
-                  "c",
-                  "d"
+                  "urgent reply",
+                  "check translations",
+                  "Arabic team",
+                  "language review",
+                  "trained staff",
+                  "training data",
+                  "weekday staffing",
+                  "case number"
                 ],
                 "why": "The case number remains when language changes."
               },
               "ar": {
                 "prompt": "يبقى رقم الحالة عند تغيير اللغة.",
                 "options": [
-                  "a",
-                  "b",
-                  "c",
-                  "d"
+                  "رد عاجل",
+                  "مراجعة الترجمة",
+                  "فريق عربي",
+                  "فحص لغوي",
+                  "موظفون مدربون",
+                  "بيانات التدريب",
+                  "دوام العمل",
+                  "رقم الحالة"
                 ],
                 "why": "يبقى رقم الحالة عند تغيير اللغة."
               }
@@ -1759,75 +1807,45 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Quelle règle correspond à la situation ? Une règle reste inutilisée.",
+            "instruction": "Quel titre correspond au paragraphe ? Cinq titres restent inutilisés.",
             "texts": [
-              "Seuls les employés formés accèdent aux données clients.",
-              "Les modèles sont vérifiés linguistiquement avant validation.",
-              "Le numéro de dossier reste lors du changement de langue.",
-              "Le bilan mensuel ne contient aucun nom de client."
+              "a. personnel formé\nb. réponse urgente\nc. service en semaine\nd. contrôle linguistique\ne. numéro de dossier\nf. vérifier les traductions\ng. équipe arabe\nh. données de formation"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Sommaire"
             ]
           },
           "en": {
-            "instruction": "Which rule applies to the situation? One rule remains unused.",
+            "instruction": "Which heading fits the paragraph? Five headings remain unused.",
             "texts": [
-              "Only trained staff may access customer data.",
-              "Templates require language review before approval.",
-              "The case number remains when language changes.",
-              "Monthly reports contain no customer names."
+              "a. trained staff\nb. urgent reply\nc. weekday staffing\nd. language review\ne. case number\nf. check translations\ng. Arabic team\nh. training data"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Contents"
             ]
           },
           "ar": {
-            "instruction": "أي قاعدة تناسب الموقف؟ تبقى قاعدة واحدة.",
+            "instruction": "أي عنوان يناسب الفقرة؟ تبقى خمسة عناوين دون استخدام.",
             "texts": [
-              "لا يصل إلى بيانات العملاء إلا الموظفون المدربون.",
-              "تراجع القوالب لغويا قبل اعتمادها.",
-              "يبقى رقم الحالة عند تغيير اللغة.",
-              "لا تتضمن التقارير الشهرية أسماء العملاء."
+              "a. موظفون مدربون\nb. رد عاجل\nc. دوام العمل\nd. فحص لغوي\ne. رقم الحالة\nf. مراجعة الترجمة\ng. فريق عربي\nh. بيانات التدريب"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "الفهرس"
             ]
           }
         },
         "texts": [
           {
-            "title": "a",
-            "body": "Zugang zu Kundendaten erhalten nur eingewiesene Mitarbeitende."
-          },
-          {
-            "title": "b",
-            "body": "Vorlagen müssen vor der Freigabe sprachlich geprüft werden."
-          },
-          {
-            "title": "c",
-            "body": "Bei Sprachwechsel bleibt die Vorgangsnummer erhalten."
-          },
-          {
-            "title": "d",
-            "body": "Die monatliche Auswertung enthält keine Kundennamen."
+            "title": "Inhaltsverzeichnis",
+            "body": "a. geschulte Mitarbeitende\nb. dringende Rückmeldung\nc. Werktagsbesetzung\nd. Sprachprüfung\ne. Vorgangsnummer\nf. Übersetzung prüfen\ng. arabisches Team\nh. Schulungsdaten"
           }
         ]
       }
     ]
   },
   "hoeren": {
-    "title": "Hören",
-    "skill": "Hören",
+    "title": "hoeren",
+    "skill": "hoeren",
     "minutes": 40,
     "parts": [
       {
@@ -1836,83 +1854,79 @@
         "questions": [
           {
             "id": "goethe-b2-m03-31",
-            "prompt": "Werktagsbesetzung",
+            "prompt": "Als Termin war Montag vorgesehen.",
             "options": [
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
-              "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Schulungsdaten werden vor der Verwendung anonymisiert."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 1,
-            "why": "Die neue Stelle ist zunächst an Werktagen besetzt.",
-            "evidence": "Die neue Stelle ist zunächst an Werktagen besetzt.",
+            "answer": 0,
+            "why": "Hinweis für alle: Sprachschulung ist für Montag vorgesehen. Es gilt: nur für angemeldete Teams.",
+            "evidence": "Hinweis für alle: Sprachschulung ist für Montag vorgesehen. Es gilt: nur für angemeldete Teams.",
             "translations": {
               "fr": {
-                "prompt": "service en semaine",
+                "prompt": "Le créneau prévu est lundi.",
                 "options": [
-                  "Pour les urgences, une réponse est prévue le jour même.",
-                  "Le nouveau service est d’abord ouvert en semaine.",
-                  "Les données de formation sont anonymisées avant usage."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Le nouveau service est d’abord ouvert en semaine."
+                "why": "Avis : Formation linguistique est prévu pour lundi. Condition : Pour les équipes inscrites."
               },
               "en": {
-                "prompt": "weekday staffing",
+                "prompt": "The scheduled time is Monday.",
                 "options": [
-                  "Urgent cases receive a response that day.",
-                  "The new desk is initially staffed on weekdays.",
-                  "Training data is anonymised before use."
+                  "True",
+                  "False"
                 ],
-                "why": "The new desk is initially staffed on weekdays."
+                "why": "Notice: Language training is scheduled for Monday. Condition: Registered teams only."
               },
               "ar": {
-                "prompt": "دوام العمل",
+                "prompt": "الموعد المحدد هو الاثنين.",
                 "options": [
-                  "يرد على الحالات العاجلة في اليوم نفسه.",
-                  "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "تجهل بيانات التدريب قبل استخدامها."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "المكتب الجديد مأهول أولا في أيام العمل."
+                "why": "تنبيه: تدريب اللغة في الاثنين. الشرط: للفرق المسجلة فقط."
               }
             }
           },
           {
             "id": "goethe-b2-m03-32",
-            "prompt": "arabisches Team",
+            "prompt": "Welcher Termin gilt für Sprachschulung?",
             "options": [
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
-              "Schulungsdaten werden vor der Verwendung anonymisiert.",
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag."
+              "14 Uhr",
+              "Montag",
+              "Dienstag"
             ],
-            "answer": 0,
-            "why": "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
-            "evidence": "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
+            "answer": 1,
+            "why": "Hinweis für alle: Sprachschulung ist für Montag vorgesehen. Es gilt: nur für angemeldete Teams.",
+            "evidence": "Hinweis für alle: Sprachschulung ist für Montag vorgesehen. Es gilt: nur für angemeldete Teams.",
             "translations": {
               "fr": {
-                "prompt": "équipe arabe",
+                "prompt": "Quel créneau vaut pour Formation linguistique ?",
                 "options": [
-                  "Les demandes en arabe vont à une équipe spécialisée.",
-                  "Les données de formation sont anonymisées avant usage.",
-                  "Pour les urgences, une réponse est prévue le jour même."
+                  "14 h",
+                  "lundi",
+                  "mardi"
                 ],
-                "why": "Les demandes en arabe vont à une équipe spécialisée."
+                "why": "Avis : Formation linguistique est prévu pour lundi. Condition : Pour les équipes inscrites."
               },
               "en": {
-                "prompt": "Arabic team",
+                "prompt": "When is Language training?",
                 "options": [
-                  "Arabic enquiries go to a specialist team.",
-                  "Training data is anonymised before use.",
-                  "Urgent cases receive a response that day."
+                  "2 pm",
+                  "Monday",
+                  "Tuesday"
                 ],
-                "why": "Arabic enquiries go to a specialist team."
+                "why": "Notice: Language training is scheduled for Monday. Condition: Registered teams only."
               },
               "ar": {
-                "prompt": "فريق عربي",
+                "prompt": "متى موعد تدريب اللغة؟",
                 "options": [
-                  "تحول الطلبات العربية إلى فريق متخصص.",
-                  "تجهل بيانات التدريب قبل استخدامها.",
-                  "يرد على الحالات العاجلة في اليوم نفسه."
+                  "الثانية مساء",
+                  "الاثنين",
+                  "الثلاثاء"
                 ],
-                "why": "تحول الطلبات العربية إلى فريق متخصص."
+                "why": "تنبيه: تدريب اللغة في الاثنين. الشرط: للفرق المسجلة فقط."
               }
             }
           }
@@ -1928,11 +1942,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die neue Stelle ist zunächst an Werktagen besetzt. Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
+        "audio_transcript": "Hinweis für alle: Sprachschulung ist für Montag vorgesehen. Es gilt: nur für angemeldete Teams.",
         "audio_translations": {
-          "fr": "Le nouveau service est d’abord ouvert en semaine. Les demandes en arabe vont à une équipe spécialisée.",
-          "en": "The new desk is initially staffed on weekdays. Arabic enquiries go to a specialist team.",
-          "ar": "المكتب الجديد مأهول أولا في أيام العمل. تحول الطلبات العربية إلى فريق متخصص."
+          "fr": "Avis : Formation linguistique est prévu pour lundi. Condition : Pour les équipes inscrites.",
+          "en": "Notice: Language training is scheduled for Monday. Condition: Registered teams only.",
+          "ar": "تنبيه: تدريب اللغة في الاثنين. الشرط: للفرق المسجلة فقط."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -1945,83 +1959,79 @@
         "questions": [
           {
             "id": "goethe-b2-m03-33",
-            "prompt": "arabisches Team",
+            "prompt": "Als Termin war 15 Uhr vorgesehen.",
             "options": [
-              "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Schulungsdaten werden vor der Verwendung anonymisiert.",
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 2,
-            "why": "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
-            "evidence": "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
+            "answer": 0,
+            "why": "Hinweis für alle: Fallbesprechung ist für 14 Uhr vorgesehen. Es gilt: anonymisierte Unterlagen.",
+            "evidence": "Hinweis für alle: Fallbesprechung ist für 14 Uhr vorgesehen. Es gilt: anonymisierte Unterlagen.",
             "translations": {
               "fr": {
-                "prompt": "équipe arabe",
+                "prompt": "Le créneau prévu est 15 h.",
                 "options": [
-                  "Le nouveau service est d’abord ouvert en semaine.",
-                  "Les données de formation sont anonymisées avant usage.",
-                  "Les demandes en arabe vont à une équipe spécialisée."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les demandes en arabe vont à une équipe spécialisée."
+                "why": "Avis : Étude de cas est prévu pour 14 h. Condition : Documents anonymisés."
               },
               "en": {
-                "prompt": "Arabic team",
+                "prompt": "The scheduled time is 3 pm.",
                 "options": [
-                  "The new desk is initially staffed on weekdays.",
-                  "Training data is anonymised before use.",
-                  "Arabic enquiries go to a specialist team."
+                  "False",
+                  "True"
                 ],
-                "why": "Arabic enquiries go to a specialist team."
+                "why": "Notice: Case review is scheduled for 2 pm. Condition: Anonymised documents."
               },
               "ar": {
-                "prompt": "فريق عربي",
+                "prompt": "الموعد المحدد هو الثالثة مساء.",
                 "options": [
-                  "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "تجهل بيانات التدريب قبل استخدامها.",
-                  "تحول الطلبات العربية إلى فريق متخصص."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تحول الطلبات العربية إلى فريق متخصص."
+                "why": "تنبيه: مراجعة الحالات في الثانية مساء. الشرط: وثائق مجهولة الهوية."
               }
             }
           },
           {
             "id": "goethe-b2-m03-34",
-            "prompt": "dringende Rückmeldung",
+            "prompt": "Welcher Termin gilt für Fallbesprechung?",
             "options": [
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
-              "Schulungsdaten werden vor der Verwendung anonymisiert.",
-              "Die neue Stelle ist zunächst an Werktagen besetzt."
+              "14 Uhr",
+              "Montag",
+              "15 Uhr"
             ],
             "answer": 0,
-            "why": "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
-            "evidence": "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
+            "why": "Hinweis für alle: Fallbesprechung ist für 14 Uhr vorgesehen. Es gilt: anonymisierte Unterlagen.",
+            "evidence": "Hinweis für alle: Fallbesprechung ist für 14 Uhr vorgesehen. Es gilt: anonymisierte Unterlagen.",
             "translations": {
               "fr": {
-                "prompt": "réponse urgente",
+                "prompt": "Quel créneau vaut pour Étude de cas ?",
                 "options": [
-                  "Pour les urgences, une réponse est prévue le jour même.",
-                  "Les données de formation sont anonymisées avant usage.",
-                  "Le nouveau service est d’abord ouvert en semaine."
+                  "14 h",
+                  "lundi",
+                  "15 h"
                 ],
-                "why": "Pour les urgences, une réponse est prévue le jour même."
+                "why": "Avis : Étude de cas est prévu pour 14 h. Condition : Documents anonymisés."
               },
               "en": {
-                "prompt": "urgent reply",
+                "prompt": "When is Case review?",
                 "options": [
-                  "Urgent cases receive a response that day.",
-                  "Training data is anonymised before use.",
-                  "The new desk is initially staffed on weekdays."
+                  "2 pm",
+                  "Monday",
+                  "3 pm"
                 ],
-                "why": "Urgent cases receive a response that day."
+                "why": "Notice: Case review is scheduled for 2 pm. Condition: Anonymised documents."
               },
               "ar": {
-                "prompt": "رد عاجل",
+                "prompt": "متى موعد مراجعة الحالات؟",
                 "options": [
-                  "يرد على الحالات العاجلة في اليوم نفسه.",
-                  "تجهل بيانات التدريب قبل استخدامها.",
-                  "المكتب الجديد مأهول أولا في أيام العمل."
+                  "الثانية مساء",
+                  "الاثنين",
+                  "الثالثة مساء"
                 ],
-                "why": "يرد على الحالات العاجلة في اليوم نفسه."
+                "why": "تنبيه: مراجعة الحالات في الثانية مساء. الشرط: وثائق مجهولة الهوية."
               }
             }
           }
@@ -2037,11 +2047,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet. Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
+        "audio_transcript": "Hinweis für alle: Fallbesprechung ist für 14 Uhr vorgesehen. Es gilt: anonymisierte Unterlagen.",
         "audio_translations": {
-          "fr": "Les demandes en arabe vont à une équipe spécialisée. Pour les urgences, une réponse est prévue le jour même.",
-          "en": "Arabic enquiries go to a specialist team. Urgent cases receive a response that day.",
-          "ar": "تحول الطلبات العربية إلى فريق متخصص. يرد على الحالات العاجلة في اليوم نفسه."
+          "fr": "Avis : Étude de cas est prévu pour 14 h. Condition : Documents anonymisés.",
+          "en": "Notice: Case review is scheduled for 2 pm. Condition: Anonymised documents.",
+          "ar": "تنبيه: مراجعة الحالات في الثانية مساء. الشرط: وثائق مجهولة الهوية."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2054,83 +2064,79 @@
         "questions": [
           {
             "id": "goethe-b2-m03-35",
-            "prompt": "dringende Rückmeldung",
+            "prompt": "Als Termin war Mittwoch vorgesehen.",
             "options": [
-              "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 2,
-            "why": "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
-            "evidence": "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
+            "answer": 0,
+            "why": "Hinweis für alle: Softwareeinführung ist für Mittwoch vorgesehen. Es gilt: im Raum zwei.",
+            "evidence": "Hinweis für alle: Softwareeinführung ist für Mittwoch vorgesehen. Es gilt: im Raum zwei.",
             "translations": {
               "fr": {
-                "prompt": "réponse urgente",
+                "prompt": "Le créneau prévu est mercredi.",
                 "options": [
-                  "Le nouveau service est d’abord ouvert en semaine.",
-                  "Les demandes en arabe vont à une équipe spécialisée.",
-                  "Pour les urgences, une réponse est prévue le jour même."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Pour les urgences, une réponse est prévue le jour même."
+                "why": "Avis : Présentation du logiciel est prévu pour mercredi. Condition : Salle deux."
               },
               "en": {
-                "prompt": "urgent reply",
+                "prompt": "The scheduled time is Wednesday.",
                 "options": [
-                  "The new desk is initially staffed on weekdays.",
-                  "Arabic enquiries go to a specialist team.",
-                  "Urgent cases receive a response that day."
+                  "True",
+                  "False"
                 ],
-                "why": "Urgent cases receive a response that day."
+                "why": "Notice: Software induction is scheduled for Wednesday. Condition: In room two."
               },
               "ar": {
-                "prompt": "رد عاجل",
+                "prompt": "الموعد المحدد هو الأربعاء.",
                 "options": [
-                  "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "تحول الطلبات العربية إلى فريق متخصص.",
-                  "يرد على الحالات العاجلة في اليوم نفسه."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "يرد على الحالات العاجلة في اليوم نفسه."
+                "why": "تنبيه: تعريف البرنامج في الأربعاء. الشرط: في القاعة الثانية."
               }
             }
           },
           {
             "id": "goethe-b2-m03-36",
-            "prompt": "Schulungsdaten",
+            "prompt": "Welcher Termin gilt für Softwareeinführung?",
             "options": [
-              "Schulungsdaten werden vor der Verwendung anonymisiert.",
-              "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet."
+              "Mittwoch",
+              "Donnerstag",
+              "Montag"
             ],
             "answer": 0,
-            "why": "Schulungsdaten werden vor der Verwendung anonymisiert.",
-            "evidence": "Schulungsdaten werden vor der Verwendung anonymisiert.",
+            "why": "Hinweis für alle: Softwareeinführung ist für Mittwoch vorgesehen. Es gilt: im Raum zwei.",
+            "evidence": "Hinweis für alle: Softwareeinführung ist für Mittwoch vorgesehen. Es gilt: im Raum zwei.",
             "translations": {
               "fr": {
-                "prompt": "données de formation",
+                "prompt": "Quel créneau vaut pour Présentation du logiciel ?",
                 "options": [
-                  "Les données de formation sont anonymisées avant usage.",
-                  "Le nouveau service est d’abord ouvert en semaine.",
-                  "Les demandes en arabe vont à une équipe spécialisée."
+                  "mercredi",
+                  "jeudi",
+                  "lundi"
                 ],
-                "why": "Les données de formation sont anonymisées avant usage."
+                "why": "Avis : Présentation du logiciel est prévu pour mercredi. Condition : Salle deux."
               },
               "en": {
-                "prompt": "training data",
+                "prompt": "When is Software induction?",
                 "options": [
-                  "Training data is anonymised before use.",
-                  "The new desk is initially staffed on weekdays.",
-                  "Arabic enquiries go to a specialist team."
+                  "Wednesday",
+                  "Thursday",
+                  "Monday"
                 ],
-                "why": "Training data is anonymised before use."
+                "why": "Notice: Software induction is scheduled for Wednesday. Condition: In room two."
               },
               "ar": {
-                "prompt": "بيانات التدريب",
+                "prompt": "متى موعد تعريف البرنامج؟",
                 "options": [
-                  "تجهل بيانات التدريب قبل استخدامها.",
-                  "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "تحول الطلبات العربية إلى فريق متخصص."
+                  "الأربعاء",
+                  "الخميس",
+                  "الاثنين"
                 ],
-                "why": "تجهل بيانات التدريب قبل استخدامها."
+                "why": "تنبيه: تعريف البرنامج في الأربعاء. الشرط: في القاعة الثانية."
               }
             }
           }
@@ -2146,11 +2152,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Für dringende Fälle gilt eine Rückmeldung am selben Tag. Schulungsdaten werden vor der Verwendung anonymisiert.",
+        "audio_transcript": "Hinweis für alle: Softwareeinführung ist für Mittwoch vorgesehen. Es gilt: im Raum zwei.",
         "audio_translations": {
-          "fr": "Pour les urgences, une réponse est prévue le jour même. Les données de formation sont anonymisées avant usage.",
-          "en": "Urgent cases receive a response that day. Training data is anonymised before use.",
-          "ar": "يرد على الحالات العاجلة في اليوم نفسه. تجهل بيانات التدريب قبل استخدامها."
+          "fr": "Avis : Présentation du logiciel est prévu pour mercredi. Condition : Salle deux.",
+          "en": "Notice: Software induction is scheduled for Wednesday. Condition: In room two.",
+          "ar": "تنبيه: تعريف البرنامج في الأربعاء. الشرط: في القاعة الثانية."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2163,83 +2169,79 @@
         "questions": [
           {
             "id": "goethe-b2-m03-37",
-            "prompt": "Schulungsdaten",
+            "prompt": "Als Termin war 8 Uhr vorgesehen.",
             "options": [
-              "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
-              "Schulungsdaten werden vor der Verwendung anonymisiert."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 2,
-            "why": "Schulungsdaten werden vor der Verwendung anonymisiert.",
-            "evidence": "Schulungsdaten werden vor der Verwendung anonymisiert.",
+            "answer": 0,
+            "why": "Hinweis für alle: Teamübergabe ist für 7 Uhr vorgesehen. Es gilt: schriftliche Bestätigung.",
+            "evidence": "Hinweis für alle: Teamübergabe ist für 7 Uhr vorgesehen. Es gilt: schriftliche Bestätigung.",
             "translations": {
               "fr": {
-                "prompt": "données de formation",
+                "prompt": "Le créneau prévu est 8 h.",
                 "options": [
-                  "Le nouveau service est d’abord ouvert en semaine.",
-                  "Les demandes en arabe vont à une équipe spécialisée.",
-                  "Les données de formation sont anonymisées avant usage."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les données de formation sont anonymisées avant usage."
+                "why": "Avis : Passation d’équipe est prévu pour 7 h. Condition : Confirmation écrite."
               },
               "en": {
-                "prompt": "training data",
+                "prompt": "The scheduled time is 8 am.",
                 "options": [
-                  "The new desk is initially staffed on weekdays.",
-                  "Arabic enquiries go to a specialist team.",
-                  "Training data is anonymised before use."
+                  "False",
+                  "True"
                 ],
-                "why": "Training data is anonymised before use."
+                "why": "Notice: Team handover is scheduled for 7 am. Condition: Written confirmation."
               },
               "ar": {
-                "prompt": "بيانات التدريب",
+                "prompt": "الموعد المحدد هو الثامنة صباحا.",
                 "options": [
-                  "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "تحول الطلبات العربية إلى فريق متخصص.",
-                  "تجهل بيانات التدريب قبل استخدامها."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تجهل بيانات التدريب قبل استخدامها."
+                "why": "تنبيه: تسليم الفريق في السابعة صباحا. الشرط: تأكيد خطي."
               }
             }
           },
           {
             "id": "goethe-b2-m03-38",
-            "prompt": "Speicherfrist",
+            "prompt": "Welcher Termin gilt für Teamübergabe?",
             "options": [
-              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
-              "Die neue Stelle ist zunächst an Werktagen besetzt."
+              "7 Uhr",
+              "Montag",
+              "8 Uhr"
             ],
             "answer": 0,
-            "why": "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
-            "evidence": "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
+            "why": "Hinweis für alle: Teamübergabe ist für 7 Uhr vorgesehen. Es gilt: schriftliche Bestätigung.",
+            "evidence": "Hinweis für alle: Teamübergabe ist für 7 Uhr vorgesehen. Es gilt: schriftliche Bestätigung.",
             "translations": {
               "fr": {
-                "prompt": "durée de conservation",
+                "prompt": "Quel créneau vaut pour Passation d’équipe ?",
                 "options": [
-                  "Les enregistrements sont conservés quatre semaines au maximum.",
-                  "Les demandes en arabe vont à une équipe spécialisée.",
-                  "Le nouveau service est d’abord ouvert en semaine."
+                  "7 h",
+                  "lundi",
+                  "8 h"
                 ],
-                "why": "Les enregistrements sont conservés quatre semaines au maximum."
+                "why": "Avis : Passation d’équipe est prévu pour 7 h. Condition : Confirmation écrite."
               },
               "en": {
-                "prompt": "retention period",
+                "prompt": "When is Team handover?",
                 "options": [
-                  "Recordings are kept at most four weeks.",
-                  "Arabic enquiries go to a specialist team.",
-                  "The new desk is initially staffed on weekdays."
+                  "7 am",
+                  "Monday",
+                  "8 am"
                 ],
-                "why": "Recordings are kept at most four weeks."
+                "why": "Notice: Team handover is scheduled for 7 am. Condition: Written confirmation."
               },
               "ar": {
-                "prompt": "مدة الحفظ",
+                "prompt": "متى موعد تسليم الفريق؟",
                 "options": [
-                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى.",
-                  "تحول الطلبات العربية إلى فريق متخصص.",
-                  "المكتب الجديد مأهول أولا في أيام العمل."
+                  "السابعة صباحا",
+                  "الاثنين",
+                  "الثامنة صباحا"
                 ],
-                "why": "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
+                "why": "تنبيه: تسليم الفريق في السابعة صباحا. الشرط: تأكيد خطي."
               }
             }
           }
@@ -2255,11 +2257,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Schulungsdaten werden vor der Verwendung anonymisiert. Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
+        "audio_transcript": "Hinweis für alle: Teamübergabe ist für 7 Uhr vorgesehen. Es gilt: schriftliche Bestätigung.",
         "audio_translations": {
-          "fr": "Les données de formation sont anonymisées avant usage. Les enregistrements sont conservés quatre semaines au maximum.",
-          "en": "Training data is anonymised before use. Recordings are kept at most four weeks.",
-          "ar": "تجهل بيانات التدريب قبل استخدامها. تحفظ التسجيلات أربعة أسابيع كحد أقصى."
+          "fr": "Avis : Passation d’équipe est prévu pour 7 h. Condition : Confirmation écrite.",
+          "en": "Notice: Team handover is scheduled for 7 am. Condition: Written confirmation.",
+          "ar": "تنبيه: تسليم الفريق في السابعة صباحا. الشرط: تأكيد خطي."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2272,83 +2274,79 @@
         "questions": [
           {
             "id": "goethe-b2-m03-39",
-            "prompt": "Speicherfrist",
+            "prompt": "Als Termin war Freitag vorgesehen.",
             "options": [
-              "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet."
+              "Falsch",
+              "Richtig"
             ],
             "answer": 1,
-            "why": "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
-            "evidence": "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
+            "why": "Hinweis für alle: Rückfragenrunde ist für Freitag vorgesehen. Es gilt: online per Anmeldung.",
+            "evidence": "Hinweis für alle: Rückfragenrunde ist für Freitag vorgesehen. Es gilt: online per Anmeldung.",
             "translations": {
               "fr": {
-                "prompt": "durée de conservation",
+                "prompt": "Le créneau prévu est vendredi.",
                 "options": [
-                  "Le nouveau service est d’abord ouvert en semaine.",
-                  "Les enregistrements sont conservés quatre semaines au maximum.",
-                  "Les demandes en arabe vont à une équipe spécialisée."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les enregistrements sont conservés quatre semaines au maximum."
+                "why": "Avis : Questions est prévu pour vendredi. Condition : En ligne sur inscription."
               },
               "en": {
-                "prompt": "retention period",
+                "prompt": "The scheduled time is Friday.",
                 "options": [
-                  "The new desk is initially staffed on weekdays.",
-                  "Recordings are kept at most four weeks.",
-                  "Arabic enquiries go to a specialist team."
+                  "False",
+                  "True"
                 ],
-                "why": "Recordings are kept at most four weeks."
+                "why": "Notice: Q&A session is scheduled for Friday. Condition: Online by registration."
               },
               "ar": {
-                "prompt": "مدة الحفظ",
+                "prompt": "الموعد المحدد هو الجمعة.",
                 "options": [
-                  "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى.",
-                  "تحول الطلبات العربية إلى فريق متخصص."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
+                "why": "تنبيه: جلسة أسئلة في الجمعة. الشرط: عبر الإنترنت بالتسجيل."
               }
             }
           },
           {
             "id": "goethe-b2-m03-40",
-            "prompt": "Schulungsbeginn",
+            "prompt": "Welcher Termin gilt für Rückfragenrunde?",
             "options": [
-              "Die Einweisung beginnt am zweiten Montag im Mai.",
-              "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet."
+              "Freitag",
+              "Montag",
+              "14 Uhr"
             ],
             "answer": 0,
-            "why": "Die Einweisung beginnt am zweiten Montag im Mai.",
-            "evidence": "Die Einweisung beginnt am zweiten Montag im Mai.",
+            "why": "Hinweis für alle: Rückfragenrunde ist für Freitag vorgesehen. Es gilt: online per Anmeldung.",
+            "evidence": "Hinweis für alle: Rückfragenrunde ist für Freitag vorgesehen. Es gilt: online per Anmeldung.",
             "translations": {
               "fr": {
-                "prompt": "début formation",
+                "prompt": "Quel créneau vaut pour Questions ?",
                 "options": [
-                  "La formation commence le deuxième lundi de mai.",
-                  "Le nouveau service est d’abord ouvert en semaine.",
-                  "Les demandes en arabe vont à une équipe spécialisée."
+                  "vendredi",
+                  "lundi",
+                  "14 h"
                 ],
-                "why": "La formation commence le deuxième lundi de mai."
+                "why": "Avis : Questions est prévu pour vendredi. Condition : En ligne sur inscription."
               },
               "en": {
-                "prompt": "training start",
+                "prompt": "When is Q&A session?",
                 "options": [
-                  "Training starts on the second Monday in May.",
-                  "The new desk is initially staffed on weekdays.",
-                  "Arabic enquiries go to a specialist team."
+                  "Friday",
+                  "Monday",
+                  "2 pm"
                 ],
-                "why": "Training starts on the second Monday in May."
+                "why": "Notice: Q&A session is scheduled for Friday. Condition: Online by registration."
               },
               "ar": {
-                "prompt": "بدء التدريب",
+                "prompt": "متى موعد جلسة أسئلة؟",
                 "options": [
-                  "يبدأ التدريب ثاني اثنين من مايو.",
-                  "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "تحول الطلبات العربية إلى فريق متخصص."
+                  "الجمعة",
+                  "الاثنين",
+                  "الثانية مساء"
                 ],
-                "why": "يبدأ التدريب ثاني اثنين من مايو."
+                "why": "تنبيه: جلسة أسئلة في الجمعة. الشرط: عبر الإنترنت بالتسجيل."
               }
             }
           }
@@ -2364,11 +2362,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert. Die Einweisung beginnt am zweiten Montag im Mai.",
+        "audio_transcript": "Hinweis für alle: Rückfragenrunde ist für Freitag vorgesehen. Es gilt: online per Anmeldung.",
         "audio_translations": {
-          "fr": "Les enregistrements sont conservés quatre semaines au maximum. La formation commence le deuxième lundi de mai.",
-          "en": "Recordings are kept at most four weeks. Training starts on the second Monday in May.",
-          "ar": "تحفظ التسجيلات أربعة أسابيع كحد أقصى. يبدأ التدريب ثاني اثنين من مايو."
+          "fr": "Avis : Questions est prévu pour vendredi. Condition : En ligne sur inscription.",
+          "en": "Notice: Q&A session is scheduled for Friday. Condition: Online by registration.",
+          "ar": "تنبيه: جلسة أسئلة في الجمعة. الشرط: عبر الإنترنت بالتسجيل."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2383,9 +2381,9 @@
             "id": "goethe-b2-m03-41",
             "prompt": "Werktagsbesetzung",
             "options": [
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
+              "Die Stelle ist zunächst nur am Wochenende besetzt.",
               "Die neue Stelle ist zunächst an Werktagen besetzt.",
-              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert."
+              "Für dringende Fälle gilt eine Rückmeldung am selben Tag."
             ],
             "answer": 1,
             "why": "Die neue Stelle ist zunächst an Werktagen besetzt.",
@@ -2394,27 +2392,27 @@
               "fr": {
                 "prompt": "service en semaine",
                 "options": [
-                  "Pour les urgences, une réponse est prévue le jour même.",
+                  "Le poste est occupé le week-end seulement.",
                   "Le nouveau service est d’abord ouvert en semaine.",
-                  "Les enregistrements sont conservés quatre semaines au maximum."
+                  "Pour les urgences, une réponse est prévue le jour même."
                 ],
                 "why": "Le nouveau service est d’abord ouvert en semaine."
               },
               "en": {
                 "prompt": "weekday staffing",
                 "options": [
-                  "Urgent cases receive a response that day.",
+                  "The desk is staffed only at weekends.",
                   "The new desk is initially staffed on weekdays.",
-                  "Recordings are kept at most four weeks."
+                  "Urgent cases receive a response that day."
                 ],
                 "why": "The new desk is initially staffed on weekdays."
               },
               "ar": {
                 "prompt": "دوام العمل",
                 "options": [
-                  "يرد على الحالات العاجلة في اليوم نفسه.",
+                  "يعمل المكتب في العطلة فقط.",
                   "المكتب الجديد مأهول أولا في أيام العمل.",
-                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
+                  "يرد على الحالات العاجلة في اليوم نفسه."
                 ],
                 "why": "المكتب الجديد مأهول أولا في أيام العمل."
               }
@@ -2425,8 +2423,8 @@
             "prompt": "arabisches Team",
             "options": [
               "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
-              "Die Einweisung beginnt am zweiten Montag im Mai.",
-              "Schulungsdaten werden vor der Verwendung anonymisiert."
+              "Schulungsdaten werden vor der Verwendung anonymisiert.",
+              "Arabische Anfragen gehen an das allgemeine Team."
             ],
             "answer": 0,
             "why": "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
@@ -2436,8 +2434,8 @@
                 "prompt": "équipe arabe",
                 "options": [
                   "Les demandes en arabe vont à une équipe spécialisée.",
-                  "La formation commence le deuxième lundi de mai.",
-                  "Les données de formation sont anonymisées avant usage."
+                  "Les données de formation sont anonymisées avant usage.",
+                  "Les demandes en arabe vont à l’équipe générale."
                 ],
                 "why": "Les demandes en arabe vont à une équipe spécialisée."
               },
@@ -2445,8 +2443,8 @@
                 "prompt": "Arabic team",
                 "options": [
                   "Arabic enquiries go to a specialist team.",
-                  "Training starts on the second Monday in May.",
-                  "Training data is anonymised before use."
+                  "Training data is anonymised before use.",
+                  "Arabic enquiries go to the general team."
                 ],
                 "why": "Arabic enquiries go to a specialist team."
               },
@@ -2454,8 +2452,8 @@
                 "prompt": "فريق عربي",
                 "options": [
                   "تحول الطلبات العربية إلى فريق متخصص.",
-                  "يبدأ التدريب ثاني اثنين من مايو.",
-                  "تجهل بيانات التدريب قبل استخدامها."
+                  "تجهل بيانات التدريب قبل استخدامها.",
+                  "ترسل الطلبات العربية للفريق العام."
                 ],
                 "why": "تحول الطلبات العربية إلى فريق متخصص."
               }
@@ -2466,10 +2464,10 @@
             "prompt": "dringende Rückmeldung",
             "options": [
               "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
-              "Die neue Stelle ist zunächst an Werktagen besetzt."
+              "Dringende Fälle werden erst nach drei Tagen beantwortet.",
+              "Für dringende Fälle gilt eine Rückmeldung am selben Tag."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
             "evidence": "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
             "translations": {
@@ -2477,8 +2475,8 @@
                 "prompt": "réponse urgente",
                 "options": [
                   "Les enregistrements sont conservés quatre semaines au maximum.",
-                  "Pour les urgences, une réponse est prévue le jour même.",
-                  "Le nouveau service est d’abord ouvert en semaine."
+                  "Les urgences reçoivent une réponse après trois jours.",
+                  "Pour les urgences, une réponse est prévue le jour même."
                 ],
                 "why": "Pour les urgences, une réponse est prévue le jour même."
               },
@@ -2486,8 +2484,8 @@
                 "prompt": "urgent reply",
                 "options": [
                   "Recordings are kept at most four weeks.",
-                  "Urgent cases receive a response that day.",
-                  "The new desk is initially staffed on weekdays."
+                  "Urgent cases get a reply after three days.",
+                  "Urgent cases receive a response that day."
                 ],
                 "why": "Urgent cases receive a response that day."
               },
@@ -2495,8 +2493,8 @@
                 "prompt": "رد عاجل",
                 "options": [
                   "تحفظ التسجيلات أربعة أسابيع كحد أقصى.",
-                  "يرد على الحالات العاجلة في اليوم نفسه.",
-                  "المكتب الجديد مأهول أولا في أيام العمل."
+                  "يرد على الحالات العاجلة بعد ثلاثة أيام.",
+                  "يرد على الحالات العاجلة في اليوم نفسه."
                 ],
                 "why": "يرد على الحالات العاجلة في اليوم نفسه."
               }
@@ -2506,7 +2504,7 @@
             "id": "goethe-b2-m03-44",
             "prompt": "Schulungsdaten",
             "options": [
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
+              "Schulungsdaten werden unverändert verwendet.",
               "Die Einweisung beginnt am zweiten Montag im Mai.",
               "Schulungsdaten werden vor der Verwendung anonymisiert."
             ],
@@ -2517,7 +2515,7 @@
               "fr": {
                 "prompt": "données de formation",
                 "options": [
-                  "Les demandes en arabe vont à une équipe spécialisée.",
+                  "Les données de formation restent inchangées.",
                   "La formation commence le deuxième lundi de mai.",
                   "Les données de formation sont anonymisées avant usage."
                 ],
@@ -2526,7 +2524,7 @@
               "en": {
                 "prompt": "training data",
                 "options": [
-                  "Arabic enquiries go to a specialist team.",
+                  "Training data are used unchanged.",
                   "Training starts on the second Monday in May.",
                   "Training data is anonymised before use."
                 ],
@@ -2535,7 +2533,7 @@
               "ar": {
                 "prompt": "بيانات التدريب",
                 "options": [
-                  "تحول الطلبات العربية إلى فريق متخصص.",
+                  "تستخدم بيانات التدريب دون تعديل.",
                   "يبدأ التدريب ثاني اثنين من مايو.",
                   "تجهل بيانات التدريب قبل استخدامها."
                 ],
@@ -2547,38 +2545,38 @@
             "id": "goethe-b2-m03-45",
             "prompt": "Speicherfrist",
             "options": [
-              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
-              "Für dringende Fälle gilt eine Rückmeldung am selben Tag.",
-              "Die neue Stelle ist zunächst an Werktagen besetzt."
+              "Aufzeichnungen bleiben mindestens ein Jahr gespeichert.",
+              "Die neue Stelle ist zunächst an Werktagen besetzt.",
+              "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert."
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
             "evidence": "Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.",
             "translations": {
               "fr": {
                 "prompt": "durée de conservation",
                 "options": [
-                  "Les enregistrements sont conservés quatre semaines au maximum.",
-                  "Pour les urgences, une réponse est prévue le jour même.",
-                  "Le nouveau service est d’abord ouvert en semaine."
+                  "Les enregistrements restent un an au moins.",
+                  "Le nouveau service est d’abord ouvert en semaine.",
+                  "Les enregistrements sont conservés quatre semaines au maximum."
                 ],
                 "why": "Les enregistrements sont conservés quatre semaines au maximum."
               },
               "en": {
                 "prompt": "retention period",
                 "options": [
-                  "Recordings are kept at most four weeks.",
-                  "Urgent cases receive a response that day.",
-                  "The new desk is initially staffed on weekdays."
+                  "Recordings are stored for at least a year.",
+                  "The new desk is initially staffed on weekdays.",
+                  "Recordings are kept at most four weeks."
                 ],
                 "why": "Recordings are kept at most four weeks."
               },
               "ar": {
                 "prompt": "مدة الحفظ",
                 "options": [
-                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى.",
-                  "يرد على الحالات العاجلة في اليوم نفسه.",
-                  "المكتب الجديد مأهول أولا في أيام العمل."
+                  "تحفظ التسجيلات سنة على الأقل.",
+                  "المكتب الجديد مأهول أولا في أيام العمل.",
+                  "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
                 ],
                 "why": "تحفظ التسجيلات أربعة أسابيع كحد أقصى."
               }
@@ -2588,38 +2586,38 @@
             "id": "goethe-b2-m03-46",
             "prompt": "Schulungsbeginn",
             "options": [
+              "Die Einweisung startet am ersten Montag im Juni.",
               "Die Einweisung beginnt am zweiten Montag im Mai.",
-              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.",
-              "Schulungsdaten werden vor der Verwendung anonymisiert."
+              "Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Die Einweisung beginnt am zweiten Montag im Mai.",
             "evidence": "Die Einweisung beginnt am zweiten Montag im Mai.",
             "translations": {
               "fr": {
                 "prompt": "début formation",
                 "options": [
+                  "La formation commence le premier lundi de juin.",
                   "La formation commence le deuxième lundi de mai.",
-                  "Les demandes en arabe vont à une équipe spécialisée.",
-                  "Les données de formation sont anonymisées avant usage."
+                  "Les demandes en arabe vont à une équipe spécialisée."
                 ],
                 "why": "La formation commence le deuxième lundi de mai."
               },
               "en": {
                 "prompt": "training start",
                 "options": [
+                  "Orientation starts on the first Monday in June.",
                   "Training starts on the second Monday in May.",
-                  "Arabic enquiries go to a specialist team.",
-                  "Training data is anonymised before use."
+                  "Arabic enquiries go to a specialist team."
                 ],
                 "why": "Training starts on the second Monday in May."
               },
               "ar": {
                 "prompt": "بدء التدريب",
                 "options": [
+                  "تبدأ التهيئة أول اثنين من يونيو.",
                   "يبدأ التدريب ثاني اثنين من مايو.",
-                  "تحول الطلبات العربية إلى فريق متخصص.",
-                  "تجهل بيانات التدريب قبل استخدامها."
+                  "تحول الطلبات العربية إلى فريق متخصص."
                 ],
                 "why": "يبدأ التدريب ثاني اثنين من مايو."
               }
@@ -2637,11 +2635,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst.\nDabei gingen Rückfragen zwischen den Abteilungen häufig verloren.\nDie Leitung richtete deshalb ein gemeinsames Ticketsystem ein.\nJede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.\nErst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.\nBei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.\nAutomatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.\nNach drei Monaten prüft das Team die Bearbeitungszeiten erneut.\nDie neue Stelle ist zunächst an Werktagen besetzt.\nAnfragen auf Arabisch werden an ein spezialisiertes Team geleitet.\nFür dringende Fälle gilt eine Rückmeldung am selben Tag.\nSchulungsdaten werden vor der Verwendung anonymisiert.\nDie Aufzeichnungen bleiben höchstens vier Wochen gespeichert.\nDie Einweisung beginnt am zweiten Montag im Mai.",
+        "audio_transcript": "A: Werktagsbesetzung\nB: Die neue Stelle ist zunächst an Werktagen besetzt.\nA: arabisches Team\nB: Anfragen auf Arabisch werden an ein spezialisiertes Team geleitet.\nA: dringende Rückmeldung\nB: Für dringende Fälle gilt eine Rückmeldung am selben Tag.\nA: Schulungsdaten\nB: Schulungsdaten werden vor der Verwendung anonymisiert.\nA: Speicherfrist\nB: Die Aufzeichnungen bleiben höchstens vier Wochen gespeichert.\nA: Schulungsbeginn\nB: Die Einweisung beginnt am zweiten Montag im Mai.",
         "audio_translations": {
-          "fr": "Au départ, chaque service répondait lui-même aux demandes étrangères.\nDes questions se perdaient souvent entre services.\nLa direction a donc créé un système commun de tickets.\nChaque demande a reçu un numéro, sans responsable fixe.\nLes groupes linguistiques n’ont été créés qu’après analyse.\nUn humain décide toujours de la réponse aux réclamations.\nLes textes suggérés doivent être vérifiés avant envoi.\nAprès trois mois, l’équipe réexamine les délais.\nLe nouveau service est d’abord ouvert en semaine.\nLes demandes en arabe vont à une équipe spécialisée.\nPour les urgences, une réponse est prévue le jour même.\nLes données de formation sont anonymisées avant usage.\nLes enregistrements sont conservés quatre semaines au maximum.\nLa formation commence le deuxième lundi de mai.",
-          "en": "Initially each department handled its own foreign-language enquiries.\nFollow-up questions often got lost between departments.\nManagement therefore introduced a shared ticket system.\nEach enquiry got a number but no fixed owner yet.\nLanguage groups were created for routing only after a review.\nA person still decides how to answer complaints.\nSuggested texts must be checked before sending.\nAfter three months the team will review handling times again.\nThe new desk is initially staffed on weekdays.\nArabic enquiries go to a specialist team.\nUrgent cases receive a response that day.\nTraining data is anonymised before use.\nRecordings are kept at most four weeks.\nTraining starts on the second Monday in May.",
-          "ar": "في البداية عالج كل قسم طلباته الأجنبية بنفسه.\nكثيرا ما ضاعت الأسئلة بين الأقسام.\nلذلك أنشأت الإدارة نظام تذاكر مشتركا.\nحصل كل طلب على رقم دون مسؤول محدد.\nأنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.\nلا يزال إنسان يقرر الرد على الشكاوى.\nيجب مراجعة النصوص المقترحة قبل إرسالها.\nبعد ثلاثة أشهر يراجع الفريق مدد المعالجة مجددا.\nالمكتب الجديد مأهول أولا في أيام العمل.\nتحول الطلبات العربية إلى فريق متخصص.\nيرد على الحالات العاجلة في اليوم نفسه.\nتجهل بيانات التدريب قبل استخدامها.\nتحفظ التسجيلات أربعة أسابيع كحد أقصى.\nيبدأ التدريب ثاني اثنين من مايو."
+          "fr": "A: service en semaine\nB: Le nouveau service est d’abord ouvert en semaine.\nA: équipe arabe\nB: Les demandes en arabe vont à une équipe spécialisée.\nA: réponse urgente\nB: Pour les urgences, une réponse est prévue le jour même.\nA: données de formation\nB: Les données de formation sont anonymisées avant usage.\nA: durée de conservation\nB: Les enregistrements sont conservés quatre semaines au maximum.\nA: début formation\nB: La formation commence le deuxième lundi de mai.",
+          "en": "A: weekday staffing\nB: The new desk is initially staffed on weekdays.\nA: Arabic team\nB: Arabic enquiries go to a specialist team.\nA: urgent reply\nB: Urgent cases receive a response that day.\nA: training data\nB: Training data is anonymised before use.\nA: retention period\nB: Recordings are kept at most four weeks.\nA: training start\nB: Training starts on the second Monday in May.",
+          "ar": "A: دوام العمل\nB: المكتب الجديد مأهول أولا في أيام العمل.\nA: فريق عربي\nB: تحول الطلبات العربية إلى فريق متخصص.\nA: رد عاجل\nB: يرد على الحالات العاجلة في اليوم نفسه.\nA: بيانات التدريب\nB: تجهل بيانات التدريب قبل استخدامها.\nA: مدة الحفظ\nB: تحفظ التسجيلات أربعة أسابيع كحد أقصى.\nA: بدء التدريب\nB: يبدأ التدريب ثاني اثنين من مايو."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -2656,38 +2654,38 @@
             "id": "goethe-b2-m03-47",
             "prompt": "Übersetzung prüfen",
             "options": [
+              "Person A",
               "Person C",
-              "Person B",
-              "Person A"
+              "Person B"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Automatische Übersetzungen sparen Zeit, müssen aber geprüft werden.",
             "evidence": "Automatische Übersetzungen sparen Zeit, müssen aber geprüft werden.",
             "translations": {
               "fr": {
                 "prompt": "vérifier les traductions",
                 "options": [
+                  "Personne A",
                   "Personne C",
-                  "Personne B",
-                  "Personne A"
+                  "Personne B"
                 ],
                 "why": "Les traductions automatiques font gagner du temps mais doivent être vérifiées."
               },
               "en": {
                 "prompt": "check translations",
                 "options": [
+                  "Person A",
                   "Person C",
-                  "Person B",
-                  "Person A"
+                  "Person B"
                 ],
                 "why": "Automatic translations save time but need checking."
               },
               "ar": {
                 "prompt": "مراجعة الترجمة",
                 "options": [
+                  "الشخص A",
                   "الشخص C",
-                  "الشخص B",
-                  "الشخص A"
+                  "الشخص B"
                 ],
                 "why": "توفر الترجمة الآلية الوقت لكنها تحتاج مراجعة."
               }
@@ -2697,38 +2695,38 @@
             "id": "goethe-b2-m03-48",
             "prompt": "individuelle Fälle",
             "options": [
+              "Person B",
               "Person C",
-              "Person A",
-              "Person B"
+              "Person A"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Einheitliche Antworten dürfen individuelle Probleme nicht verdecken.",
             "evidence": "Einheitliche Antworten dürfen individuelle Probleme nicht verdecken.",
             "translations": {
               "fr": {
                 "prompt": "cas individuels",
                 "options": [
+                  "Personne B",
                   "Personne C",
-                  "Personne A",
-                  "Personne B"
+                  "Personne A"
                 ],
                 "why": "Des réponses uniformes ne doivent pas masquer les problèmes individuels."
               },
               "en": {
                 "prompt": "individual cases",
                 "options": [
+                  "Person B",
                   "Person C",
-                  "Person A",
-                  "Person B"
+                  "Person A"
                 ],
                 "why": "Standard answers must not hide individual problems."
               },
               "ar": {
                 "prompt": "حالات فردية",
                 "options": [
+                  "الشخص B",
                   "الشخص C",
-                  "الشخص A",
-                  "الشخص B"
+                  "الشخص A"
                 ],
                 "why": "ينبغي ألا تخفي الردود الموحدة المشكلات الفردية."
               }
@@ -2738,38 +2736,38 @@
             "id": "goethe-b2-m03-49",
             "prompt": "Übergabe nachts",
             "options": [
-              "Person A",
+              "Person C",
               "Person B",
-              "Person C"
+              "Person A"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Für Nachtschichten ist eine gute Übergabe unverzichtbar.",
             "evidence": "Für Nachtschichten ist eine gute Übergabe unverzichtbar.",
             "translations": {
               "fr": {
                 "prompt": "passation de nuit",
                 "options": [
-                  "Personne A",
+                  "Personne C",
                   "Personne B",
-                  "Personne C"
+                  "Personne A"
                 ],
                 "why": "Une bonne passation est indispensable la nuit."
               },
               "en": {
                 "prompt": "night handover",
                 "options": [
-                  "Person A",
+                  "Person C",
                   "Person B",
-                  "Person C"
+                  "Person A"
                 ],
                 "why": "A good handover is essential for night shifts."
               },
               "ar": {
                 "prompt": "تسليم ليلي",
                 "options": [
-                  "الشخص A",
+                  "الشخص C",
                   "الشخص B",
-                  "الشخص C"
+                  "الشخص A"
                 ],
                 "why": "تسليم جيد ضروري للمناوبات الليلية."
               }
@@ -2780,10 +2778,10 @@
             "prompt": "Sprachwahl",
             "options": [
               "Person B",
-              "Person A",
-              "Person C"
+              "Person C",
+              "Person A"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Kunden sollten ihre bevorzugte Sprache jederzeit ändern können.",
             "evidence": "Kunden sollten ihre bevorzugte Sprache jederzeit ändern können.",
             "translations": {
@@ -2791,8 +2789,8 @@
                 "prompt": "choix de langue",
                 "options": [
                   "Personne B",
-                  "Personne A",
-                  "Personne C"
+                  "Personne C",
+                  "Personne A"
                 ],
                 "why": "Les clients devraient pouvoir changer de langue à tout moment."
               },
@@ -2800,8 +2798,8 @@
                 "prompt": "language choice",
                 "options": [
                   "Person B",
-                  "Person A",
-                  "Person C"
+                  "Person C",
+                  "Person A"
                 ],
                 "why": "Customers should be able to change their language anytime."
               },
@@ -2809,8 +2807,8 @@
                 "prompt": "اختيار اللغة",
                 "options": [
                   "الشخص B",
-                  "الشخص A",
-                  "الشخص C"
+                  "الشخص C",
+                  "الشخص A"
                 ],
                 "why": "ينبغي أن يغير العملاء لغتهم متى شاؤوا."
               }
@@ -2821,10 +2819,10 @@
             "prompt": "Anonymisierung",
             "options": [
               "Person A",
-              "Person C",
-              "Person B"
+              "Person B",
+              "Person C"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Schulungen mit echten Fällen wären ohne Anonymisierung riskant.",
             "evidence": "Schulungen mit echten Fällen wären ohne Anonymisierung riskant.",
             "translations": {
@@ -2832,8 +2830,8 @@
                 "prompt": "anonymisation",
                 "options": [
                   "Personne A",
-                  "Personne C",
-                  "Personne B"
+                  "Personne B",
+                  "Personne C"
                 ],
                 "why": "Former sur des cas réels sans anonymisation serait risqué."
               },
@@ -2841,8 +2839,8 @@
                 "prompt": "anonymisation",
                 "options": [
                   "Person A",
-                  "Person C",
-                  "Person B"
+                  "Person B",
+                  "Person C"
                 ],
                 "why": "Training on real cases without anonymisation is risky."
               },
@@ -2850,8 +2848,8 @@
                 "prompt": "إخفاء الهوية",
                 "options": [
                   "الشخص A",
-                  "الشخص C",
-                  "الشخص B"
+                  "الشخص B",
+                  "الشخص C"
                 ],
                 "why": "التدريب على حالات حقيقية دون إخفاء الهوية خطر."
               }
@@ -2861,19 +2859,19 @@
             "id": "goethe-b2-m03-52",
             "prompt": "klare Zuständigkeit",
             "options": [
-              "Person C",
               "Person B",
+              "Person C",
               "Person A"
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Eine Hotline hilft wenig, wenn niemand Zuständigkeit übernimmt.",
             "evidence": "Eine Hotline hilft wenig, wenn niemand Zuständigkeit übernimmt.",
             "translations": {
               "fr": {
                 "prompt": "responsabilité claire",
                 "options": [
-                  "Personne C",
                   "Personne B",
+                  "Personne C",
                   "Personne A"
                 ],
                 "why": "Une ligne ne suffit pas si personne n’assume le dossier."
@@ -2881,8 +2879,8 @@
               "en": {
                 "prompt": "clear ownership",
                 "options": [
-                  "Person C",
                   "Person B",
+                  "Person C",
                   "Person A"
                 ],
                 "why": "A hotline helps little without clear ownership."
@@ -2890,8 +2888,8 @@
               "ar": {
                 "prompt": "مسؤولية واضحة",
                 "options": [
-                  "الشخص C",
                   "الشخص B",
+                  "الشخص C",
                   "الشخص A"
                 ],
                 "why": "لا يفيد الخط كثيرا دون مسؤول واضح."
@@ -2927,40 +2925,40 @@
         "questions": [
           {
             "id": "goethe-b2-m03-53",
-            "prompt": "Was wird in Abschnitt 1 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 1 im Mittelpunkt?",
             "options": [
-              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
-              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
-              "Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst."
+              "getrennte Bearbeitung",
+              "gemeinsames Ticketsystem",
+              "Verteilung nach Sprache"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst.",
             "evidence": "Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 1 ?",
+                "prompt": "Quel aspect est central dans la section 1 ?",
                 "options": [
-                  "La direction a donc créé un système commun de tickets.",
-                  "Les groupes linguistiques n’ont été créés qu’après analyse.",
-                  "Au départ, chaque service répondait lui-même aux demandes étrangères."
+                  "traitement séparé",
+                  "système commun",
+                  "répartition par langue"
                 ],
                 "why": "Au départ, chaque service répondait lui-même aux demandes étrangères."
               },
               "en": {
-                "prompt": "What does section 1 explain?",
+                "prompt": "Which aspect is central in section 1?",
                 "options": [
-                  "Management therefore introduced a shared ticket system.",
-                  "Language groups were created for routing only after a review.",
-                  "Initially each department handled its own foreign-language enquiries."
+                  "separate handling",
+                  "shared ticket system",
+                  "language routing"
                 ],
                 "why": "Initially each department handled its own foreign-language enquiries."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 1؟",
+                "prompt": "ما الجانب الأساسي في القسم 1؟",
                 "options": [
-                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
-                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.",
-                  "في البداية عالج كل قسم طلباته الأجنبية بنفسه."
+                  "معالجة منفصلة",
+                  "نظام مشترك",
+                  "التوزيع حسب اللغة"
                 ],
                 "why": "في البداية عالج كل قسم طلباته الأجنبية بنفسه."
               }
@@ -2968,40 +2966,40 @@
           },
           {
             "id": "goethe-b2-m03-54",
-            "prompt": "Was wird in Abschnitt 2 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 2 im Mittelpunkt?",
             "options": [
-              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
-              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
-              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren."
+              "verlorene Rückfragen",
+              "Nummer ohne Zuständigkeit",
+              "menschliche Entscheidung"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
             "evidence": "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 2 ?",
+                "prompt": "Quel aspect est central dans la section 2 ?",
                 "options": [
-                  "Chaque demande a reçu un numéro, sans responsable fixe.",
-                  "Un humain décide toujours de la réponse aux réclamations.",
-                  "Des questions se perdaient souvent entre services."
+                  "questions perdues",
+                  "numéro sans responsable",
+                  "décision humaine"
                 ],
                 "why": "Des questions se perdaient souvent entre services."
               },
               "en": {
-                "prompt": "What does section 2 explain?",
+                "prompt": "Which aspect is central in section 2?",
                 "options": [
-                  "Each enquiry got a number but no fixed owner yet.",
-                  "A person still decides how to answer complaints.",
-                  "Follow-up questions often got lost between departments."
+                  "lost follow-ups",
+                  "number without ownership",
+                  "human decision"
                 ],
                 "why": "Follow-up questions often got lost between departments."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 2؟",
+                "prompt": "ما الجانب الأساسي في القسم 2؟",
                 "options": [
-                  "حصل كل طلب على رقم دون مسؤول محدد.",
-                  "لا يزال إنسان يقرر الرد على الشكاوى.",
-                  "كثيرا ما ضاعت الأسئلة بين الأقسام."
+                  "ضياع الاستفسارات",
+                  "رقم دون مسؤول",
+                  "قرار بشري"
                 ],
                 "why": "كثيرا ما ضاعت الأسئلة بين الأقسام."
               }
@@ -3009,40 +3007,40 @@
           },
           {
             "id": "goethe-b2-m03-55",
-            "prompt": "Was wird in Abschnitt 3 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 3 im Mittelpunkt?",
             "options": [
-              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
-              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
-              "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden."
+              "gemeinsames Ticketsystem",
+              "Prüfung automatischer Texte",
+              "Verteilung nach Sprache"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
             "evidence": "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 3 ?",
+                "prompt": "Quel aspect est central dans la section 3 ?",
                 "options": [
-                  "Les groupes linguistiques n’ont été créés qu’après analyse.",
-                  "La direction a donc créé un système commun de tickets.",
-                  "Les textes suggérés doivent être vérifiés avant envoi."
+                  "système commun",
+                  "contrôle des textes automatiques",
+                  "répartition par langue"
                 ],
                 "why": "La direction a donc créé un système commun de tickets."
               },
               "en": {
-                "prompt": "What does section 3 explain?",
+                "prompt": "Which aspect is central in section 3?",
                 "options": [
-                  "Language groups were created for routing only after a review.",
-                  "Management therefore introduced a shared ticket system.",
-                  "Suggested texts must be checked before sending."
+                  "shared ticket system",
+                  "review of automatic texts",
+                  "language routing"
                 ],
                 "why": "Management therefore introduced a shared ticket system."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 3؟",
+                "prompt": "ما الجانب الأساسي في القسم 3؟",
                 "options": [
-                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.",
-                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
-                  "يجب مراجعة النصوص المقترحة قبل إرسالها."
+                  "نظام مشترك",
+                  "مراجعة النصوص الآلية",
+                  "التوزيع حسب اللغة"
                 ],
                 "why": "لذلك أنشأت الإدارة نظام تذاكر مشتركا."
               }
@@ -3050,40 +3048,40 @@
           },
           {
             "id": "goethe-b2-m03-56",
-            "prompt": "Was wird in Abschnitt 4 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 4 im Mittelpunkt?",
             "options": [
-              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
-              "Nach drei Monaten prüft das Team die Bearbeitungszeiten erneut.",
-              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort."
+              "Nummer ohne Zuständigkeit",
+              "neue Zeitmessung",
+              "menschliche Entscheidung"
             ],
             "answer": 0,
             "why": "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
             "evidence": "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 4 ?",
+                "prompt": "Quel aspect est central dans la section 4 ?",
                 "options": [
-                  "Chaque demande a reçu un numéro, sans responsable fixe.",
-                  "Après trois mois, l’équipe réexamine les délais.",
-                  "Un humain décide toujours de la réponse aux réclamations."
+                  "numéro sans responsable",
+                  "nouvelle mesure des délais",
+                  "décision humaine"
                 ],
                 "why": "Chaque demande a reçu un numéro, sans responsable fixe."
               },
               "en": {
-                "prompt": "What does section 4 explain?",
+                "prompt": "Which aspect is central in section 4?",
                 "options": [
-                  "Each enquiry got a number but no fixed owner yet.",
-                  "After three months the team will review handling times again.",
-                  "A person still decides how to answer complaints."
+                  "number without ownership",
+                  "new timing review",
+                  "human decision"
                 ],
                 "why": "Each enquiry got a number but no fixed owner yet."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 4؟",
+                "prompt": "ما الجانب الأساسي في القسم 4؟",
                 "options": [
-                  "حصل كل طلب على رقم دون مسؤول محدد.",
-                  "بعد ثلاثة أشهر يراجع الفريق مدد المعالجة مجددا.",
-                  "لا يزال إنسان يقرر الرد على الشكاوى."
+                  "رقم دون مسؤول",
+                  "قياس الوقت مجددا",
+                  "قرار بشري"
                 ],
                 "why": "حصل كل طلب على رقم دون مسؤول محدد."
               }
@@ -3091,40 +3089,40 @@
           },
           {
             "id": "goethe-b2-m03-57",
-            "prompt": "Was wird in Abschnitt 5 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 5 im Mittelpunkt?",
             "options": [
-              "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
-              "Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst.",
-              "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet."
+              "getrennte Bearbeitung",
+              "Verteilung nach Sprache",
+              "Prüfung automatischer Texte"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
             "evidence": "Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 5 ?",
+                "prompt": "Quel aspect est central dans la section 5 ?",
                 "options": [
-                  "Les textes suggérés doivent être vérifiés avant envoi.",
-                  "Au départ, chaque service répondait lui-même aux demandes étrangères.",
-                  "Les groupes linguistiques n’ont été créés qu’après analyse."
+                  "traitement séparé",
+                  "répartition par langue",
+                  "contrôle des textes automatiques"
                 ],
                 "why": "Les groupes linguistiques n’ont été créés qu’après analyse."
               },
               "en": {
-                "prompt": "What does section 5 explain?",
+                "prompt": "Which aspect is central in section 5?",
                 "options": [
-                  "Suggested texts must be checked before sending.",
-                  "Initially each department handled its own foreign-language enquiries.",
-                  "Language groups were created for routing only after a review."
+                  "separate handling",
+                  "language routing",
+                  "review of automatic texts"
                 ],
                 "why": "Language groups were created for routing only after a review."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 5؟",
+                "prompt": "ما الجانب الأساسي في القسم 5؟",
                 "options": [
-                  "يجب مراجعة النصوص المقترحة قبل إرسالها.",
-                  "في البداية عالج كل قسم طلباته الأجنبية بنفسه.",
-                  "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط."
+                  "معالجة منفصلة",
+                  "التوزيع حسب اللغة",
+                  "مراجعة النصوص الآلية"
                 ],
                 "why": "أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط."
               }
@@ -3132,40 +3130,40 @@
           },
           {
             "id": "goethe-b2-m03-58",
-            "prompt": "Was wird in Abschnitt 6 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 6 im Mittelpunkt?",
             "options": [
-              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
-              "Nach drei Monaten prüft das Team die Bearbeitungszeiten erneut.",
-              "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort."
+              "neue Zeitmessung",
+              "verlorene Rückfragen",
+              "menschliche Entscheidung"
             ],
             "answer": 2,
             "why": "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
             "evidence": "Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 6 ?",
+                "prompt": "Quel aspect est central dans la section 6 ?",
                 "options": [
-                  "Des questions se perdaient souvent entre services.",
-                  "Après trois mois, l’équipe réexamine les délais.",
-                  "Un humain décide toujours de la réponse aux réclamations."
+                  "nouvelle mesure des délais",
+                  "questions perdues",
+                  "décision humaine"
                 ],
                 "why": "Un humain décide toujours de la réponse aux réclamations."
               },
               "en": {
-                "prompt": "What does section 6 explain?",
+                "prompt": "Which aspect is central in section 6?",
                 "options": [
-                  "Follow-up questions often got lost between departments.",
-                  "After three months the team will review handling times again.",
-                  "A person still decides how to answer complaints."
+                  "new timing review",
+                  "lost follow-ups",
+                  "human decision"
                 ],
                 "why": "A person still decides how to answer complaints."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 6؟",
+                "prompt": "ما الجانب الأساسي في القسم 6؟",
                 "options": [
-                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
-                  "بعد ثلاثة أشهر يراجع الفريق مدد المعالجة مجددا.",
-                  "لا يزال إنسان يقرر الرد على الشكاوى."
+                  "قياس الوقت مجددا",
+                  "ضياع الاستفسارات",
+                  "قرار بشري"
                 ],
                 "why": "لا يزال إنسان يقرر الرد على الشكاوى."
               }
@@ -3173,40 +3171,40 @@
           },
           {
             "id": "goethe-b2-m03-59",
-            "prompt": "Was wird in Abschnitt 7 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 7 im Mittelpunkt?",
             "options": [
-              "Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst.",
-              "Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.",
-              "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden."
+              "gemeinsames Ticketsystem",
+              "Prüfung automatischer Texte",
+              "getrennte Bearbeitung"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
             "evidence": "Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 7 ?",
+                "prompt": "Quel aspect est central dans la section 7 ?",
                 "options": [
-                  "Au départ, chaque service répondait lui-même aux demandes étrangères.",
-                  "La direction a donc créé un système commun de tickets.",
-                  "Les textes suggérés doivent être vérifiés avant envoi."
+                  "système commun",
+                  "contrôle des textes automatiques",
+                  "traitement séparé"
                 ],
                 "why": "Les textes suggérés doivent être vérifiés avant envoi."
               },
               "en": {
-                "prompt": "What does section 7 explain?",
+                "prompt": "Which aspect is central in section 7?",
                 "options": [
-                  "Initially each department handled its own foreign-language enquiries.",
-                  "Management therefore introduced a shared ticket system.",
-                  "Suggested texts must be checked before sending."
+                  "shared ticket system",
+                  "review of automatic texts",
+                  "separate handling"
                 ],
                 "why": "Suggested texts must be checked before sending."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 7؟",
+                "prompt": "ما الجانب الأساسي في القسم 7؟",
                 "options": [
-                  "في البداية عالج كل قسم طلباته الأجنبية بنفسه.",
-                  "لذلك أنشأت الإدارة نظام تذاكر مشتركا.",
-                  "يجب مراجعة النصوص المقترحة قبل إرسالها."
+                  "نظام مشترك",
+                  "مراجعة النصوص الآلية",
+                  "معالجة منفصلة"
                 ],
                 "why": "يجب مراجعة النصوص المقترحة قبل إرسالها."
               }
@@ -3214,40 +3212,40 @@
           },
           {
             "id": "goethe-b2-m03-60",
-            "prompt": "Was wird in Abschnitt 8 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 8 im Mittelpunkt?",
             "options": [
-              "Nach drei Monaten prüft das Team die Bearbeitungszeiten erneut.",
-              "Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.",
-              "Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit."
+              "verlorene Rückfragen",
+              "Nummer ohne Zuständigkeit",
+              "neue Zeitmessung"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Nach drei Monaten prüft das Team die Bearbeitungszeiten erneut.",
             "evidence": "Nach drei Monaten prüft das Team die Bearbeitungszeiten erneut.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 8 ?",
+                "prompt": "Quel aspect est central dans la section 8 ?",
                 "options": [
-                  "Après trois mois, l’équipe réexamine les délais.",
-                  "Des questions se perdaient souvent entre services.",
-                  "Chaque demande a reçu un numéro, sans responsable fixe."
+                  "questions perdues",
+                  "numéro sans responsable",
+                  "nouvelle mesure des délais"
                 ],
                 "why": "Après trois mois, l’équipe réexamine les délais."
               },
               "en": {
-                "prompt": "What does section 8 explain?",
+                "prompt": "Which aspect is central in section 8?",
                 "options": [
-                  "After three months the team will review handling times again.",
-                  "Follow-up questions often got lost between departments.",
-                  "Each enquiry got a number but no fixed owner yet."
+                  "lost follow-ups",
+                  "number without ownership",
+                  "new timing review"
                 ],
                 "why": "After three months the team will review handling times again."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 8؟",
+                "prompt": "ما الجانب الأساسي في القسم 8؟",
                 "options": [
-                  "بعد ثلاثة أشهر يراجع الفريق مدد المعالجة مجددا.",
-                  "كثيرا ما ضاعت الأسئلة بين الأقسام.",
-                  "حصل كل طلب على رقم دون مسؤول محدد."
+                  "ضياع الاستفسارات",
+                  "رقم دون مسؤول",
+                  "قياس الوقت مجددا"
                 ],
                 "why": "بعد ثلاثة أشهر يراجع الفريق مدد المعالجة مجددا."
               }
@@ -3265,11 +3263,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Abschnitt 1: Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst.\nAbschnitt 2: Dabei gingen Rückfragen zwischen den Abteilungen häufig verloren.\nAbschnitt 3: Die Leitung richtete deshalb ein gemeinsames Ticketsystem ein.\nAbschnitt 4: Jede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.\nAbschnitt 5: Erst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.\nAbschnitt 6: Bei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.\nAbschnitt 7: Automatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.\nAbschnitt 8: Nach drei Monaten prüft das Team die Bearbeitungszeiten erneut.",
+        "audio_transcript": "Zunächst beantwortete jede Abteilung ihre fremdsprachigen Anfragen selbst.\nDabei gingen Rückfragen zwischen den Abteilungen häufig verloren.\nDie Leitung richtete deshalb ein gemeinsames Ticketsystem ein.\nJede Anfrage erhielt eine Nummer, aber noch keine feste Zuständigkeit.\nErst nach einer Auswertung wurden Sprachgruppen für die Verteilung eingerichtet.\nBei Beschwerden entscheidet weiterhin ein Mensch über die Antwort.\nAutomatisch vorgeschlagene Texte müssen vor dem Versand geprüft werden.\nNach drei Monaten prüft das Team die Bearbeitungszeiten erneut.",
         "audio_translations": {
-          "fr": "Section 1: Au départ, chaque service répondait lui-même aux demandes étrangères.\nSection 2: Des questions se perdaient souvent entre services.\nSection 3: La direction a donc créé un système commun de tickets.\nSection 4: Chaque demande a reçu un numéro, sans responsable fixe.\nSection 5: Les groupes linguistiques n’ont été créés qu’après analyse.\nSection 6: Un humain décide toujours de la réponse aux réclamations.\nSection 7: Les textes suggérés doivent être vérifiés avant envoi.\nSection 8: Après trois mois, l’équipe réexamine les délais.",
-          "en": "Section 1: Initially each department handled its own foreign-language enquiries.\nSection 2: Follow-up questions often got lost between departments.\nSection 3: Management therefore introduced a shared ticket system.\nSection 4: Each enquiry got a number but no fixed owner yet.\nSection 5: Language groups were created for routing only after a review.\nSection 6: A person still decides how to answer complaints.\nSection 7: Suggested texts must be checked before sending.\nSection 8: After three months the team will review handling times again.",
-          "ar": "القسم 1: في البداية عالج كل قسم طلباته الأجنبية بنفسه.\nالقسم 2: كثيرا ما ضاعت الأسئلة بين الأقسام.\nالقسم 3: لذلك أنشأت الإدارة نظام تذاكر مشتركا.\nالقسم 4: حصل كل طلب على رقم دون مسؤول محدد.\nالقسم 5: أنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.\nالقسم 6: لا يزال إنسان يقرر الرد على الشكاوى.\nالقسم 7: يجب مراجعة النصوص المقترحة قبل إرسالها.\nالقسم 8: بعد ثلاثة أشهر يراجع الفريق مدد المعالجة مجددا."
+          "fr": "Au départ, chaque service répondait lui-même aux demandes étrangères.\nDes questions se perdaient souvent entre services.\nLa direction a donc créé un système commun de tickets.\nChaque demande a reçu un numéro, sans responsable fixe.\nLes groupes linguistiques n’ont été créés qu’après analyse.\nUn humain décide toujours de la réponse aux réclamations.\nLes textes suggérés doivent être vérifiés avant envoi.\nAprès trois mois, l’équipe réexamine les délais.",
+          "en": "Initially each department handled its own foreign-language enquiries.\nFollow-up questions often got lost between departments.\nManagement therefore introduced a shared ticket system.\nEach enquiry got a number but no fixed owner yet.\nLanguage groups were created for routing only after a review.\nA person still decides how to answer complaints.\nSuggested texts must be checked before sending.\nAfter three months the team will review handling times again.",
+          "ar": "في البداية عالج كل قسم طلباته الأجنبية بنفسه.\nكثيرا ما ضاعت الأسئلة بين الأقسام.\nلذلك أنشأت الإدارة نظام تذاكر مشتركا.\nحصل كل طلب على رقم دون مسؤول محدد.\nأنشئت مجموعات لغوية للتوزيع بعد التقييم فقط.\nلا يزال إنسان يقرر الرد على الشكاوى.\nيجب مراجعة النصوص المقترحة قبل إرسالها.\nبعد ثلاثة أشهر يراجع الفريق مدد المعالجة مجددا."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -3279,8 +3277,8 @@
     ]
   },
   "schreiben": {
-    "title": "Schreiben",
-    "skill": "Schreiben",
+    "title": "schreiben",
+    "skill": "schreiben",
     "minutes": 75,
     "parts": [
       {
@@ -3372,8 +3370,8 @@
     ]
   },
   "sprechen": {
-    "title": "Sprechen",
-    "skill": "Sprechen",
+    "title": "sprechen",
+    "skill": "sprechen",
     "minutes": 15,
     "parts": [
       {
@@ -3382,7 +3380,7 @@
         "questions": [
           {
             "id": "goethe-b2-m03-speak-0",
-            "prompt": "Welche Aufgaben sollte ein Kundenservice automatisieren?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.",
+            "prompt": "Welche Aufgaben sollte ein Kundenservice automatisieren?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.\n\nOder Thema B\nWählen Sie eines der beiden Themen für Ihre Präsentation.\nSind automatische Antworten im Kundenservice sinnvoll?\n• Nennen Sie Ihre Position.\n• Beschreiben Sie einen Vorteil.\n• Erklären Sie ein Risiko.\n• Schlagen Sie eine Regel vor.",
             "options": [],
             "response_type": "audio",
             "rubric": [
@@ -3393,15 +3391,15 @@
             ],
             "translations": {
               "fr": {
-                "prompt": "Quelles tâches automatiser au service client ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.",
+                "prompt": "Quelles tâches automatiser au service client ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.\n\nOu sujet B\nChoisissez un des deux sujets.\nLes réponses automatiques sont-elles utiles ?\n• Donnez votre position.\n• Décrivez un avantage.\n• Expliquez un risque.\n• Proposez une règle.",
                 "options": []
               },
               "en": {
-                "prompt": "Which service tasks should be automated?\nDescribe several options, explain advantages and disadvantages and evaluate them.",
+                "prompt": "Which service tasks should be automated?\nDescribe several options, explain advantages and disadvantages and evaluate them.\n\nOr topic B\nChoose one of the two presentation topics.\nAre automated customer replies useful?\n• State your position.\n• Describe a benefit.\n• Explain a risk.\n• Suggest a rule.",
                 "options": []
               },
               "ar": {
-                "prompt": "ما المهام التي تؤتمت في خدمة العملاء؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.",
+                "prompt": "ما المهام التي تؤتمت في خدمة العملاء؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.\n\nأو الموضوع ب\nاختر أحد الموضوعين للعرض.\nهل الردود الآلية مفيدة؟\n• اذكر موقفك.\n• صف ميزة.\n• اشرح خطرا.\n• اقترح قاعدة.",
                 "options": []
               }
             }

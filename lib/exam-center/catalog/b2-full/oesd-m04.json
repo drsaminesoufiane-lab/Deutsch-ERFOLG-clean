@@ -1,0 +1,2680 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Reportage",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-1",
+            "prompt": "Anzahl der Instrumente",
+            "options": [
+              "Die Musikschule verleiht zwölf Instrumente.",
+              "Die Ausgabe erfolgt freitags.",
+              "Die Leihdauer beträgt sechs Wochen."
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Musikschule verleiht zwölf Instrumente.",
+            "evidence": "Die Musikschule verleiht zwölf Instrumente.",
+            "translations": {
+              "fr": {
+                "prompt": "nombre d’instruments",
+                "options": [
+                  "L’école prête douze instruments.",
+                  "La remise se fait le vendredi.",
+                  "La durée est de six semaines."
+                ],
+                "why": "Passage justificatif : L’école prête douze instruments."
+              },
+              "en": {
+                "prompt": "number of instruments",
+                "options": [
+                  "The school lends twelve instruments.",
+                  "Collection is on Fridays.",
+                  "Loans last six weeks."
+                ],
+                "why": "Evidence: The school lends twelve instruments."
+              },
+              "ar": {
+                "prompt": "عدد الآلات",
+                "options": [
+                  "تعير المدرسة اثنتي عشرة آلة.",
+                  "يتم الاستلام الجمعة.",
+                  "مدة الإعارة ستة أسابيع."
+                ],
+                "why": "الدليل: تعير المدرسة اثنتي عشرة آلة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-2",
+            "prompt": "Verfügbarkeit der Geigen",
+            "options": [
+              "Eine Versicherung ist verpflichtend.",
+              "Geigen sind derzeit ausgebucht.",
+              "Defekte werden vor der Rückgabe erfasst."
+            ],
+            "answer": 1,
+            "why": "Beleg: Geigen sind derzeit ausgebucht.",
+            "evidence": "Geigen sind derzeit ausgebucht.",
+            "translations": {
+              "fr": {
+                "prompt": "disponibilité des violons",
+                "options": [
+                  "Une assurance est obligatoire.",
+                  "Les violons sont tous réservés.",
+                  "Les défauts sont notés avant le retour."
+                ],
+                "why": "Passage justificatif : Les violons sont tous réservés."
+              },
+              "en": {
+                "prompt": "violin availability",
+                "options": [
+                  "Insurance is mandatory.",
+                  "Violins are fully booked.",
+                  "Faults are recorded before return."
+                ],
+                "why": "Evidence: Violins are fully booked."
+              },
+              "ar": {
+                "prompt": "توفر الكمان",
+                "options": [
+                  "التأمين إلزامي.",
+                  "الكمان محجوز كله.",
+                  "تسجل العيوب قبل الإرجاع."
+                ],
+                "why": "الدليل: الكمان محجوز كله."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-3",
+            "prompt": "Leihdauer",
+            "options": [
+              "Die Leihdauer beträgt sechs Wochen.",
+              "Die Musikschule verleiht zwölf Instrumente.",
+              "Die Ausgabe erfolgt freitags."
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Leihdauer beträgt sechs Wochen.",
+            "evidence": "Die Leihdauer beträgt sechs Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "durée du prêt",
+                "options": [
+                  "La durée est de six semaines.",
+                  "L’école prête douze instruments.",
+                  "La remise se fait le vendredi."
+                ],
+                "why": "Passage justificatif : La durée est de six semaines."
+              },
+              "en": {
+                "prompt": "loan period",
+                "options": [
+                  "Loans last six weeks.",
+                  "The school lends twelve instruments.",
+                  "Collection is on Fridays."
+                ],
+                "why": "Evidence: Loans last six weeks."
+              },
+              "ar": {
+                "prompt": "مدة الإعارة",
+                "options": [
+                  "مدة الإعارة ستة أسابيع.",
+                  "تعير المدرسة اثنتي عشرة آلة.",
+                  "يتم الاستلام الجمعة."
+                ],
+                "why": "الدليل: مدة الإعارة ستة أسابيع."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-4",
+            "prompt": "Versicherung",
+            "options": [
+              "Eine Versicherung ist verpflichtend.",
+              "Defekte werden vor der Rückgabe erfasst.",
+              "Geigen sind derzeit ausgebucht."
+            ],
+            "answer": 0,
+            "why": "Beleg: Eine Versicherung ist verpflichtend.",
+            "evidence": "Eine Versicherung ist verpflichtend.",
+            "translations": {
+              "fr": {
+                "prompt": "assurance",
+                "options": [
+                  "Une assurance est obligatoire.",
+                  "Les défauts sont notés avant le retour.",
+                  "Les violons sont tous réservés."
+                ],
+                "why": "Passage justificatif : Une assurance est obligatoire."
+              },
+              "en": {
+                "prompt": "insurance",
+                "options": [
+                  "Insurance is mandatory.",
+                  "Faults are recorded before return.",
+                  "Violins are fully booked."
+                ],
+                "why": "Evidence: Insurance is mandatory."
+              },
+              "ar": {
+                "prompt": "التأمين",
+                "options": [
+                  "التأمين إلزامي.",
+                  "تسجل العيوب قبل الإرجاع.",
+                  "الكمان محجوز كله."
+                ],
+                "why": "الدليل: التأمين إلزامي."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-5",
+            "prompt": "Ausgabetag",
+            "options": [
+              "Die Musikschule verleiht zwölf Instrumente.",
+              "Die Ausgabe erfolgt freitags.",
+              "Die Leihdauer beträgt sechs Wochen."
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Ausgabe erfolgt freitags.",
+            "evidence": "Die Ausgabe erfolgt freitags.",
+            "translations": {
+              "fr": {
+                "prompt": "jour de remise",
+                "options": [
+                  "L’école prête douze instruments.",
+                  "La remise se fait le vendredi.",
+                  "La durée est de six semaines."
+                ],
+                "why": "Passage justificatif : La remise se fait le vendredi."
+              },
+              "en": {
+                "prompt": "collection day",
+                "options": [
+                  "The school lends twelve instruments.",
+                  "Collection is on Fridays.",
+                  "Loans last six weeks."
+                ],
+                "why": "Evidence: Collection is on Fridays."
+              },
+              "ar": {
+                "prompt": "يوم الاستلام",
+                "options": [
+                  "تعير المدرسة اثنتي عشرة آلة.",
+                  "يتم الاستلام الجمعة.",
+                  "مدة الإعارة ستة أسابيع."
+                ],
+                "why": "الدليل: يتم الاستلام الجمعة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le reportage et choisissez A, B ou C.",
+            "titles": [
+              "Prêt d’instruments en ligne"
+            ],
+            "texts": [
+              "L’école de musique teste un prêt numérique pour les familles qui veulent essayer un instrument. L’administration gère la remise. L’école prête douze instruments. Les violons sont tous réservés. La durée est de six semaines. Une assurance est obligatoire. La remise se fait le vendredi. Les défauts sont notés avant le retour."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Online instrument loans"
+            ],
+            "texts": [
+              "The music school is testing digital loans for families wanting to try an instrument. Administration still handles collection. The school lends twelve instruments. Violins are fully booked. Loans last six weeks. Insurance is mandatory. Collection is on Fridays. Faults are recorded before return."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "إعارة الآلات الموسيقية"
+            ],
+            "texts": [
+              "تجرب مدرسة الموسيقى إعارة رقمية للأسر الراغبة في تجربة آلة. تبقى الإدارة مسؤولة عن التسليم. تعير المدرسة اثنتي عشرة آلة. الكمان محجوز كله. مدة الإعارة ستة أسابيع. التأمين إلزامي. يتم الاستلام الجمعة. تسجل العيوب قبل الإرجاع."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Online-Ausleihe von Musikinstrumenten",
+            "body": "Die Musikschule erprobt eine digitale Ausleihe für Familien, die ein Instrument zunächst ausprobieren möchten. Die Verwaltung bleibt für die Ausgabe verantwortlich. Die Musikschule verleiht zwölf Instrumente. Geigen sind derzeit ausgebucht. Die Leihdauer beträgt sechs Wochen. Eine Versicherung ist verpflichtend. Die Ausgabe erfolgt freitags. Defekte werden vor der Rückgabe erfasst."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 2 · Überschriften",
+        "instruction": "Ordnen Sie den fünf Texten die passenden Überschriften zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-6",
+            "prompt": "Text 1",
+            "options": [
+              "Ausgabetag",
+              "Die Kaution wird nach Prüfung erstattet.",
+              "Versicherung",
+              "Die Warteliste wird nach Eingang geordnet.",
+              "Die Instrumente müssen trocken zurückgegeben werden.",
+              "Verfügbarkeit der Geigen",
+              "Anzahl der Instrumente",
+              "Leihdauer",
+              "Defekte",
+              "Verlängerungen sind nur ohne Warteliste möglich."
+            ],
+            "answer": 6,
+            "why": "Beleg: Die Musikschule verleiht zwölf Instrumente.",
+            "evidence": "Die Musikschule verleiht zwölf Instrumente.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "jour de remise",
+                  "La caution est rendue après contrôle.",
+                  "assurance",
+                  "La liste suit l’ordre d’arrivée.",
+                  "Les instruments doivent être rendus secs.",
+                  "disponibilité des violons",
+                  "nombre d’instruments",
+                  "durée du prêt",
+                  "défauts",
+                  "La prolongation exige une liste vide."
+                ],
+                "why": "Passage justificatif : L’école prête douze instruments."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "collection day",
+                  "Deposits are returned after inspection.",
+                  "insurance",
+                  "The list is ordered by arrival.",
+                  "Instruments must be returned dry.",
+                  "violin availability",
+                  "number of instruments",
+                  "loan period",
+                  "faults",
+                  "Extensions require an empty waiting list."
+                ],
+                "why": "Evidence: The school lends twelve instruments."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "يوم الاستلام",
+                  "يرد التأمين بعد الفحص.",
+                  "التأمين",
+                  "ترتب القائمة حسب الوصول.",
+                  "تعاد الآلات جافة.",
+                  "توفر الكمان",
+                  "عدد الآلات",
+                  "مدة الإعارة",
+                  "العيوب",
+                  "التمديد ممكن دون قائمة انتظار فقط."
+                ],
+                "why": "الدليل: تعير المدرسة اثنتي عشرة آلة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-7",
+            "prompt": "Text 2",
+            "options": [
+              "Anzahl der Instrumente",
+              "Ausgabetag",
+              "Versicherung",
+              "Leihdauer",
+              "Die Instrumente müssen trocken zurückgegeben werden.",
+              "Defekte",
+              "Verfügbarkeit der Geigen",
+              "Die Kaution wird nach Prüfung erstattet.",
+              "Die Warteliste wird nach Eingang geordnet.",
+              "Verlängerungen sind nur ohne Warteliste möglich."
+            ],
+            "answer": 6,
+            "why": "Beleg: Geigen sind derzeit ausgebucht.",
+            "evidence": "Geigen sind derzeit ausgebucht.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "nombre d’instruments",
+                  "jour de remise",
+                  "assurance",
+                  "durée du prêt",
+                  "Les instruments doivent être rendus secs.",
+                  "défauts",
+                  "disponibilité des violons",
+                  "La caution est rendue après contrôle.",
+                  "La liste suit l’ordre d’arrivée.",
+                  "La prolongation exige une liste vide."
+                ],
+                "why": "Passage justificatif : Les violons sont tous réservés."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "number of instruments",
+                  "collection day",
+                  "insurance",
+                  "loan period",
+                  "Instruments must be returned dry.",
+                  "faults",
+                  "violin availability",
+                  "Deposits are returned after inspection.",
+                  "The list is ordered by arrival.",
+                  "Extensions require an empty waiting list."
+                ],
+                "why": "Evidence: Violins are fully booked."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "عدد الآلات",
+                  "يوم الاستلام",
+                  "التأمين",
+                  "مدة الإعارة",
+                  "تعاد الآلات جافة.",
+                  "العيوب",
+                  "توفر الكمان",
+                  "يرد التأمين بعد الفحص.",
+                  "ترتب القائمة حسب الوصول.",
+                  "التمديد ممكن دون قائمة انتظار فقط."
+                ],
+                "why": "الدليل: الكمان محجوز كله."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-8",
+            "prompt": "Text 3",
+            "options": [
+              "Anzahl der Instrumente",
+              "Defekte",
+              "Verlängerungen sind nur ohne Warteliste möglich.",
+              "Verfügbarkeit der Geigen",
+              "Die Instrumente müssen trocken zurückgegeben werden.",
+              "Versicherung",
+              "Leihdauer",
+              "Die Kaution wird nach Prüfung erstattet.",
+              "Die Warteliste wird nach Eingang geordnet.",
+              "Ausgabetag"
+            ],
+            "answer": 6,
+            "why": "Beleg: Die Leihdauer beträgt sechs Wochen.",
+            "evidence": "Die Leihdauer beträgt sechs Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "nombre d’instruments",
+                  "défauts",
+                  "La prolongation exige une liste vide.",
+                  "disponibilité des violons",
+                  "Les instruments doivent être rendus secs.",
+                  "assurance",
+                  "durée du prêt",
+                  "La caution est rendue après contrôle.",
+                  "La liste suit l’ordre d’arrivée.",
+                  "jour de remise"
+                ],
+                "why": "Passage justificatif : La durée est de six semaines."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "number of instruments",
+                  "faults",
+                  "Extensions require an empty waiting list.",
+                  "violin availability",
+                  "Instruments must be returned dry.",
+                  "insurance",
+                  "loan period",
+                  "Deposits are returned after inspection.",
+                  "The list is ordered by arrival.",
+                  "collection day"
+                ],
+                "why": "Evidence: Loans last six weeks."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "عدد الآلات",
+                  "العيوب",
+                  "التمديد ممكن دون قائمة انتظار فقط.",
+                  "توفر الكمان",
+                  "تعاد الآلات جافة.",
+                  "التأمين",
+                  "مدة الإعارة",
+                  "يرد التأمين بعد الفحص.",
+                  "ترتب القائمة حسب الوصول.",
+                  "يوم الاستلام"
+                ],
+                "why": "الدليل: مدة الإعارة ستة أسابيع."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-9",
+            "prompt": "Text 4",
+            "options": [
+              "Verfügbarkeit der Geigen",
+              "Die Instrumente müssen trocken zurückgegeben werden.",
+              "Anzahl der Instrumente",
+              "Verlängerungen sind nur ohne Warteliste möglich.",
+              "Die Warteliste wird nach Eingang geordnet.",
+              "Die Kaution wird nach Prüfung erstattet.",
+              "Versicherung",
+              "Defekte",
+              "Leihdauer",
+              "Ausgabetag"
+            ],
+            "answer": 6,
+            "why": "Beleg: Eine Versicherung ist verpflichtend.",
+            "evidence": "Eine Versicherung ist verpflichtend.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "disponibilité des violons",
+                  "Les instruments doivent être rendus secs.",
+                  "nombre d’instruments",
+                  "La prolongation exige une liste vide.",
+                  "La liste suit l’ordre d’arrivée.",
+                  "La caution est rendue après contrôle.",
+                  "assurance",
+                  "défauts",
+                  "durée du prêt",
+                  "jour de remise"
+                ],
+                "why": "Passage justificatif : Une assurance est obligatoire."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "violin availability",
+                  "Instruments must be returned dry.",
+                  "number of instruments",
+                  "Extensions require an empty waiting list.",
+                  "The list is ordered by arrival.",
+                  "Deposits are returned after inspection.",
+                  "insurance",
+                  "faults",
+                  "loan period",
+                  "collection day"
+                ],
+                "why": "Evidence: Insurance is mandatory."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "توفر الكمان",
+                  "تعاد الآلات جافة.",
+                  "عدد الآلات",
+                  "التمديد ممكن دون قائمة انتظار فقط.",
+                  "ترتب القائمة حسب الوصول.",
+                  "يرد التأمين بعد الفحص.",
+                  "التأمين",
+                  "العيوب",
+                  "مدة الإعارة",
+                  "يوم الاستلام"
+                ],
+                "why": "الدليل: التأمين إلزامي."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-10",
+            "prompt": "Text 5",
+            "options": [
+              "Verfügbarkeit der Geigen",
+              "Defekte",
+              "Anzahl der Instrumente",
+              "Die Kaution wird nach Prüfung erstattet.",
+              "Verlängerungen sind nur ohne Warteliste möglich.",
+              "Versicherung",
+              "Die Warteliste wird nach Eingang geordnet.",
+              "Ausgabetag",
+              "Die Instrumente müssen trocken zurückgegeben werden.",
+              "Leihdauer"
+            ],
+            "answer": 7,
+            "why": "Beleg: Die Ausgabe erfolgt freitags.",
+            "evidence": "Die Ausgabe erfolgt freitags.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "disponibilité des violons",
+                  "défauts",
+                  "nombre d’instruments",
+                  "La caution est rendue après contrôle.",
+                  "La prolongation exige une liste vide.",
+                  "assurance",
+                  "La liste suit l’ordre d’arrivée.",
+                  "jour de remise",
+                  "Les instruments doivent être rendus secs.",
+                  "durée du prêt"
+                ],
+                "why": "Passage justificatif : La remise se fait le vendredi."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "violin availability",
+                  "faults",
+                  "number of instruments",
+                  "Deposits are returned after inspection.",
+                  "Extensions require an empty waiting list.",
+                  "insurance",
+                  "The list is ordered by arrival.",
+                  "collection day",
+                  "Instruments must be returned dry.",
+                  "loan period"
+                ],
+                "why": "Evidence: Collection is on Fridays."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "توفر الكمان",
+                  "العيوب",
+                  "عدد الآلات",
+                  "يرد التأمين بعد الفحص.",
+                  "التمديد ممكن دون قائمة انتظار فقط.",
+                  "التأمين",
+                  "ترتب القائمة حسب الوصول.",
+                  "يوم الاستلام",
+                  "تعاد الآلات جافة.",
+                  "مدة الإعارة"
+                ],
+                "why": "الدليل: يتم الاستلام الجمعة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les cinq textes aux titres. Cinq restent inutilisés.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "L’école prête douze instruments.",
+              "Les violons sont tous réservés.",
+              "La durée est de six semaines.",
+              "Une assurance est obligatoire.",
+              "La remise se fait le vendredi."
+            ]
+          },
+          "en": {
+            "instruction": "Match five texts to headings. Five remain unused.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "The school lends twelve instruments.",
+              "Violins are fully booked.",
+              "Loans last six weeks.",
+              "Insurance is mandatory.",
+              "Collection is on Fridays."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق النصوص الخمسة بالعناوين وتبقى خمسة.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "تعير المدرسة اثنتي عشرة آلة.",
+              "الكمان محجوز كله.",
+              "مدة الإعارة ستة أسابيع.",
+              "التأمين إلزامي.",
+              "يتم الاستلام الجمعة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "1",
+            "body": "Die Musikschule verleiht zwölf Instrumente."
+          },
+          {
+            "title": "2",
+            "body": "Geigen sind derzeit ausgebucht."
+          },
+          {
+            "title": "3",
+            "body": "Die Leihdauer beträgt sechs Wochen."
+          },
+          {
+            "title": "4",
+            "body": "Eine Versicherung ist verpflichtend."
+          },
+          {
+            "title": "5",
+            "body": "Die Ausgabe erfolgt freitags."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 3 · Wortteile",
+        "instruction": "Ergänzen Sie die fehlenden Buchstaben (höchstens drei).",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-11",
+            "prompt": "Ergänzen Sie das Zeilenende 1.",
+            "options": [],
+            "answer": "le",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Musikschule“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 1.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Musikschule »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 1.",
+                "options": [],
+                "why": "The word at the end of the line is “Musikschule”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 1.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Musikschule»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-12",
+            "prompt": "Ergänzen Sie das Zeilenende 2.",
+            "options": [],
+            "answer": "le",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „digitale“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 2.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « digitale »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 2.",
+                "options": [],
+                "why": "The word at the end of the line is “digitale”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 2.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «digitale»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-13",
+            "prompt": "Ergänzen Sie das Zeilenende 3.",
+            "options": [],
+            "answer": "nt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Instrument“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 3.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Instrument »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 3.",
+                "options": [],
+                "why": "The word at the end of the line is “Instrument”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 3.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Instrument»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-14",
+            "prompt": "Ergänzen Sie das Zeilenende 4.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „ausprobieren“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 4.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « ausprobieren »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 4.",
+                "options": [],
+                "why": "The word at the end of the line is “ausprobieren”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 4.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «ausprobieren»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-15",
+            "prompt": "Ergänzen Sie das Zeilenende 5.",
+            "options": [],
+            "answer": "t",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „bleibt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 5.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « bleibt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 5.",
+                "options": [],
+                "why": "The word at the end of the line is “bleibt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 5.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «bleibt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-16",
+            "prompt": "Ergänzen Sie das Zeilenende 6.",
+            "options": [],
+            "answer": "ch",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „verantwortlich“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 6.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « verantwortlich »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 6.",
+                "options": [],
+                "why": "The word at the end of the line is “verantwortlich”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 6.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «verantwortlich»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-17",
+            "prompt": "Ergänzen Sie das Zeilenende 7.",
+            "options": [],
+            "answer": "f",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „zwölf“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 7.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « zwölf »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 7.",
+                "options": [],
+                "why": "The word at the end of the line is “zwölf”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 7.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «zwölf»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-18",
+            "prompt": "Ergänzen Sie das Zeilenende 8.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Geigen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 8.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Geigen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 8.",
+                "options": [],
+                "why": "The word at the end of the line is “Geigen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 8.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Geigen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-19",
+            "prompt": "Ergänzen Sie das Zeilenende 9.",
+            "options": [],
+            "answer": "ht",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „ausgebucht“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 9.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « ausgebucht »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 9.",
+                "options": [],
+                "why": "The word at the end of the line is “ausgebucht”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 9.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «ausgebucht»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-20",
+            "prompt": "Ergänzen Sie das Zeilenende 10.",
+            "options": [],
+            "answer": "s",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „sechs“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 10.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « sechs »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 10.",
+                "options": [],
+                "why": "The word at the end of the line is “sechs”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 10.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «sechs»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-21",
+            "prompt": "Ergänzen Sie das Zeilenende 11.",
+            "options": [],
+            "answer": "ng",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Versicherung“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 11.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Versicherung »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 11.",
+                "options": [],
+                "why": "The word at the end of the line is “Versicherung”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 11.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Versicherung»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-22",
+            "prompt": "Ergänzen Sie das Zeilenende 12.",
+            "options": [],
+            "answer": "gt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „erfolgt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 12.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « erfolgt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 12.",
+                "options": [],
+                "why": "The word at the end of the line is “erfolgt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 12.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «erfolgt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-23",
+            "prompt": "Ergänzen Sie das Zeilenende 13.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Defekte“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 13.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Defekte »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 13.",
+                "options": [],
+                "why": "The word at the end of the line is “Defekte”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 13.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Defekte»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-24",
+            "prompt": "Ergänzen Sie das Zeilenende 14.",
+            "options": [],
+            "answer": "be",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Rückgabe“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 14.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Rückgabe »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 14.",
+                "options": [],
+                "why": "The word at the end of the line is “Rückgabe”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 14.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Rückgabe»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-25",
+            "prompt": "Ergänzen Sie das Zeilenende 15.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Warteliste“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 15.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Warteliste »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 15.",
+                "options": [],
+                "why": "The word at the end of the line is “Warteliste”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 15.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Warteliste»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-26",
+            "prompt": "Ergänzen Sie das Zeilenende 16.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Instrumente“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 16.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Instrumente »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 16.",
+                "options": [],
+                "why": "The word at the end of the line is “Instrumente”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 16.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Instrumente»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-27",
+            "prompt": "Ergänzen Sie das Zeilenende 17.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „zurückgegeben“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 17.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « zurückgegeben »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 17.",
+                "options": [],
+                "why": "The word at the end of the line is “zurückgegeben”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 17.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «zurückgegeben»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-28",
+            "prompt": "Ergänzen Sie das Zeilenende 18.",
+            "options": [],
+            "answer": "on",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Kaution“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 18.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Kaution »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 18.",
+                "options": [],
+                "why": "The word at the end of the line is “Kaution”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 18.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Kaution»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-29",
+            "prompt": "Ergänzen Sie das Zeilenende 19.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Warteliste“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 19.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Warteliste »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 19.",
+                "options": [],
+                "why": "The word at the end of the line is “Warteliste”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 19.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Warteliste»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-30",
+            "prompt": "Ergänzen Sie das Zeilenende 20.",
+            "options": [],
+            "answer": "et",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „geordnet“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 20.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « geordnet »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 20.",
+                "options": [],
+                "why": "The word at the end of the line is “geordnet”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 20.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «geordnet»."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les lettres manquantes (trois au maximum).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "L’école de musique teste un prêt numérique pour les familles qui veulent essayer un instrument. L’administration gère la remise. L’école prête douze instruments. Les violons sont tous réservés. La durée est de six semaines. Une assurance est obligatoire. La remise se fait le vendredi. Les défauts sont notés avant le retour. La prolongation exige une liste vide. Les instruments doivent être rendus secs. La caution est rendue après contrôle. La liste suit l’ordre d’arrivée."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the missing letters (up to three).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "The music school is testing digital loans for families wanting to try an instrument. Administration still handles collection. The school lends twelve instruments. Violins are fully booked. Loans last six weeks. Insurance is mandatory. Collection is on Fridays. Faults are recorded before return. Extensions require an empty waiting list. Instruments must be returned dry. Deposits are returned after inspection. The list is ordered by arrival."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الحروف الناقصة بحد أقصى ثلاثة.",
+            "titles": [
+              "مقال"
+            ],
+            "texts": [
+              "تجرب مدرسة الموسيقى إعارة رقمية للأسر الراغبة في تجربة آلة. تبقى الإدارة مسؤولة عن التسليم. تعير المدرسة اثنتي عشرة آلة. الكمان محجوز كله. مدة الإعارة ستة أسابيع. التأمين إلزامي. يتم الاستلام الجمعة. تسجل العيوب قبل الإرجاع. التمديد ممكن دون قائمة انتظار فقط. تعاد الآلات جافة. يرد التأمين بعد الفحص. ترتب القائمة حسب الوصول."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Zeitungsartikel",
+            "body": "Die Musikschu\nerprobt eine digita\nAusleihe für Familien, die ein Instrume\nzunächst ausprobier\nmöchten. Die Verwaltung bleib\nfür die Ausgabe verantwortli.\nDie Musikschule verleiht zwöl\nInstrumente. Geige\nsind derzeit ausgebuc.\nDie Leihdauer beträgt sech\nWochen. Eine Versicheru\nist verpflichtend. Die Ausgabe erfol\nfreitags. Defek\nwerden vor der Rückga\nerfasst. Verlängerungen sind nur ohne Wartelis\nmöglich. Die Instrumen\nmüssen trocken zurückgegeb\nwerden. Die Kauti\nwird nach Prüfung erstattet. Die Wartelis\nwird nach Eingang geordn."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 4 · Werbebrief",
+        "instruction": "Ergänzen Sie jede Lücke mit einem Wort.",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-31",
+            "prompt": "Ergänzen Sie Lücke 1 im Werbebrief.",
+            "options": [],
+            "answer": "am",
+            "response_type": "gap",
+            "why": "Im Brief passt „am“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 1 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « am » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 1 in the letter.",
+                "options": [],
+                "why": "In this letter “am” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 1 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «am» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m04-32",
+            "prompt": "Ergänzen Sie Lücke 2 im Werbebrief.",
+            "options": [],
+            "answer": "für",
+            "response_type": "gap",
+            "why": "Im Brief passt „für“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 2 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « für » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 2 in the letter.",
+                "options": [],
+                "why": "In this letter “für” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 2 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «für» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m04-33",
+            "prompt": "Ergänzen Sie Lücke 3 im Werbebrief.",
+            "options": [],
+            "answer": "eine",
+            "response_type": "gap",
+            "why": "Im Brief passt „eine“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 3 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « eine » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 3 in the letter.",
+                "options": [],
+                "why": "In this letter “eine” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 3 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «eine» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m04-34",
+            "prompt": "Ergänzen Sie Lücke 4 im Werbebrief.",
+            "options": [],
+            "answer": "ausgebucht",
+            "response_type": "gap",
+            "why": "Im Brief passt „ausgebucht“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 4 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « ausgebucht » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 4 in the letter.",
+                "options": [],
+                "why": "In this letter “ausgebucht” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 4 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «ausgebucht» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m04-35",
+            "prompt": "Ergänzen Sie Lücke 5 im Werbebrief.",
+            "options": [],
+            "answer": "wenn",
+            "response_type": "gap",
+            "why": "Im Brief passt „wenn“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 5 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « wenn » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 5 in the letter.",
+                "options": [],
+                "why": "In this letter “wenn” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 5 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «wenn» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m04-36",
+            "prompt": "Ergänzen Sie Lücke 6 im Werbebrief.",
+            "options": [],
+            "answer": "zurück",
+            "response_type": "gap",
+            "why": "Im Brief passt „zurück“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 6 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « zurück » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 6 in the letter.",
+                "options": [],
+                "why": "In this letter “zurück” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 6 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «zurück» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m04-37",
+            "prompt": "Ergänzen Sie Lücke 7 im Werbebrief.",
+            "options": [],
+            "answer": "nach",
+            "response_type": "gap",
+            "why": "Im Brief passt „nach“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 7 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « nach » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 7 in the letter.",
+                "options": [],
+                "why": "In this letter “nach” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 7 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «nach» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m04-38",
+            "prompt": "Ergänzen Sie Lücke 8 im Werbebrief.",
+            "options": [],
+            "answer": "am",
+            "response_type": "gap",
+            "why": "Im Brief passt „am“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 8 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « am » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 8 in the letter.",
+                "options": [],
+                "why": "In this letter “am” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 8 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «am» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m04-39",
+            "prompt": "Ergänzen Sie Lücke 9 im Werbebrief.",
+            "options": [],
+            "answer": "nach",
+            "response_type": "gap",
+            "why": "Im Brief passt „nach“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 9 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « nach » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 9 in the letter.",
+                "options": [],
+                "why": "In this letter “nach” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 9 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «nach» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m04-40",
+            "prompt": "Ergänzen Sie Lücke 10 im Werbebrief.",
+            "options": [],
+            "answer": "beim",
+            "response_type": "gap",
+            "why": "Im Brief passt „beim“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 10 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « beim » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 10 in the letter.",
+                "options": [],
+                "why": "In this letter “beim” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 10 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «beim» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez chaque lacune par un mot.",
+            "titles": [
+              "Lettre publicitaire"
+            ],
+            "texts": [
+              "Le prêt commence vendredi pour six semaines. Assurance obligatoire. Violons réservés. Prolongation si personne n’attend. Rendez l’instrument sec avec le reçu. La caution est rendue après contrôle. Retrait à l’entrée, liste par ordre d’arrivée."
+            ]
+          },
+          "en": {
+            "instruction": "Fill each gap with one word.",
+            "titles": [
+              "Advertising letter"
+            ],
+            "texts": [
+              "Loans start Friday for six weeks. Insurance is mandatory. Violins are booked. Extend only if nobody is waiting. Return the dry instrument with the receipt. Deposits are refunded after inspection. Collect at the entrance, waiting list in arrival order."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل كل فراغ بكلمة واحدة.",
+            "titles": [
+              "رسالة إعلانية"
+            ],
+            "texts": [
+              "تبدأ الإعارة الجمعة لستة أسابيع. التأمين إلزامي. الكمان محجوز. التمديد إن لم ينتظر أحد. أعيدوا الآلة جافة مع الإيصال. يرد التأمين بعد الفحص. الاستلام عند المدخل والقائمة حسب الوصول."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Werbebrief",
+            "body": "Liebe Musikfreunde, die Ausleihe beginnt ___ (1) Freitag. Instrumente bleiben ___ (2) sechs Wochen bei Ihnen. Eine Versicherung ist ___ (3) Voraussetzung. Geigen sind derzeit bereits ___ (4). Verlängern können Sie nur, ___ (5) niemand wartet. Geben Sie das Instrument trocken ___ (6) und legen Sie den Beleg vor. Die Kaution erhalten Sie ___ (7) der Prüfung zurück. Die Ausgabe liegt direkt ___ (8) Eingang. Die Liste richtet sich ___ (9) Eingang der Anfragen. Wir wünschen Ihnen viel Spaß ___ (10) Spielen."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Radiosendung",
+        "instruction": "Hören Sie zweimal und entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-41",
+            "prompt": "Die Musikschule verleiht zwölf Instrumente.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Musikschule verleiht zwölf Instrumente.",
+            "evidence": "Die Musikschule verleiht zwölf Instrumente.",
+            "translations": {
+              "fr": {
+                "prompt": "L’école prête douze instruments.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : L’école prête douze instruments."
+              },
+              "en": {
+                "prompt": "The school lends twelve instruments.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The school lends twelve instruments."
+              },
+              "ar": {
+                "prompt": "تعير المدرسة اثنتي عشرة آلة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تعير المدرسة اثنتي عشرة آلة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-42",
+            "prompt": "Geigen können zurzeit noch ausgeliehen werden.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Geigen sind derzeit ausgebucht.",
+            "evidence": "Geigen sind derzeit ausgebucht.",
+            "translations": {
+              "fr": {
+                "prompt": "Des violons sont encore disponibles.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les violons sont tous réservés."
+              },
+              "en": {
+                "prompt": "Violins are still available.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Violins are fully booked."
+              },
+              "ar": {
+                "prompt": "ما زال بالإمكان استعارة الكمان.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: الكمان محجوز كله."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-43",
+            "prompt": "Die Leihdauer beträgt sechs Wochen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Leihdauer beträgt sechs Wochen.",
+            "evidence": "Die Leihdauer beträgt sechs Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "La durée est de six semaines.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La durée est de six semaines."
+              },
+              "en": {
+                "prompt": "Loans last six weeks.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Loans last six weeks."
+              },
+              "ar": {
+                "prompt": "مدة الإعارة ستة أسابيع.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: مدة الإعارة ستة أسابيع."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-44",
+            "prompt": "Eine Versicherung ist freiwillig.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Eine Versicherung ist verpflichtend.",
+            "evidence": "Eine Versicherung ist verpflichtend.",
+            "translations": {
+              "fr": {
+                "prompt": "L’assurance est facultative.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Une assurance est obligatoire."
+              },
+              "en": {
+                "prompt": "Insurance is optional.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Insurance is mandatory."
+              },
+              "ar": {
+                "prompt": "التأمين اختياري.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: التأمين إلزامي."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-45",
+            "prompt": "Die Ausgabe erfolgt freitags.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Ausgabe erfolgt freitags.",
+            "evidence": "Die Ausgabe erfolgt freitags.",
+            "translations": {
+              "fr": {
+                "prompt": "La remise se fait le vendredi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La remise se fait le vendredi."
+              },
+              "en": {
+                "prompt": "Collection is on Fridays.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Collection is on Fridays."
+              },
+              "ar": {
+                "prompt": "يتم الاستلام الجمعة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يتم الاستلام الجمعة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-46",
+            "prompt": "Defekte werden erst nach der Rückgabe erfasst.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Defekte werden vor der Rückgabe erfasst.",
+            "evidence": "Defekte werden vor der Rückgabe erfasst.",
+            "translations": {
+              "fr": {
+                "prompt": "Les défauts sont relevés après le retour.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les défauts sont notés avant le retour."
+              },
+              "en": {
+                "prompt": "Faults are recorded only after return.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Faults are recorded before return."
+              },
+              "ar": {
+                "prompt": "تسجل العيوب بعد الإرجاع فقط.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تسجل العيوب قبل الإرجاع."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-47",
+            "prompt": "Zu Beginn stellte das Team den Plan vor. Die Musikschule verleiht zwölf Instrumente.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Zu Beginn stellte das Team den Plan vor. Die Musikschule verleiht zwölf Instrumente.",
+            "evidence": "Zu Beginn stellte das Team den Plan vor. Die Musikschule verleiht zwölf Instrumente.",
+            "translations": {
+              "fr": {
+                "prompt": "Au début, l’équipe présente le plan. L’école prête douze instruments.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Au début, l’équipe présente le plan. L’école prête douze instruments."
+              },
+              "en": {
+                "prompt": "First the team presented the plan. The school lends twelve instruments.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: First the team presented the plan. The school lends twelve instruments."
+              },
+              "ar": {
+                "prompt": "قدم الفريق الخطة أولا. تعير المدرسة اثنتي عشرة آلة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: قدم الفريق الخطة أولا. تعير المدرسة اثنتي عشرة آلة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-48",
+            "prompt": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Geigen sind derzeit ausgebucht.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Geigen sind derzeit ausgebucht.",
+            "evidence": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Geigen sind derzeit ausgebucht.",
+            "translations": {
+              "fr": {
+                "prompt": "Ensuite, on a vérifié le fonctionnement. Les violons sont tous réservés.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Ensuite, on a vérifié le fonctionnement. Les violons sont tous réservés."
+              },
+              "en": {
+                "prompt": "Next the process was checked. Violins are fully booked.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Next the process was checked. Violins are fully booked."
+              },
+              "ar": {
+                "prompt": "ثم فحص الفريق سير العمل. الكمان محجوز كله.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثم فحص الفريق سير العمل. الكمان محجوز كله."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-49",
+            "prompt": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "evidence": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "translations": {
+              "fr": {
+                "prompt": "Une fiche a été préparée pour tous.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Une fiche a été préparée pour tous."
+              },
+              "en": {
+                "prompt": "A sheet was prepared so everyone had the same information.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: A sheet was prepared so everyone had the same information."
+              },
+              "ar": {
+                "prompt": "أعدت ورقة ليحصل الجميع على المعلومات نفسها.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: أعدت ورقة ليحصل الجميع على المعلومات نفسها."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-50",
+            "prompt": "Anschließend wurde die Durchführung vorbereitet. Die Leihdauer beträgt sechs Wochen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Anschließend wurde die Durchführung vorbereitet. Die Leihdauer beträgt sechs Wochen.",
+            "evidence": "Anschließend wurde die Durchführung vorbereitet. Die Leihdauer beträgt sechs Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Puis la mise en œuvre a été préparée. La durée est de six semaines.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Puis la mise en œuvre a été préparée. La durée est de six semaines."
+              },
+              "en": {
+                "prompt": "Implementation was then prepared. Loans last six weeks.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Implementation was then prepared. Loans last six weeks."
+              },
+              "ar": {
+                "prompt": "ثم أعد التنفيذ. مدة الإعارة ستة أسابيع.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثم أعد التنفيذ. مدة الإعارة ستة أسابيع."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez deux fois et choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen twice and choose true or false."
+          },
+          "ar": {
+            "instruction": "استمع مرتين واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Die Musikschule erprobt eine digitale Ausleihe für Familien, die ein Instrument zunächst ausprobieren möchten. Die Verwaltung bleibt für die Ausgabe verantwortlich.\nDie Musikschule verleiht zwölf Instrumente.\nGeigen sind derzeit ausgebucht.\nDie Leihdauer beträgt sechs Wochen.\nEine Versicherung ist verpflichtend.\nDie Ausgabe erfolgt freitags.\nDefekte werden vor der Rückgabe erfasst.\nZu Beginn stellte das Team den Plan vor. Die Musikschule verleiht zwölf Instrumente.\nIm nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Geigen sind derzeit ausgebucht.\nDamit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.\nAnschließend wurde die Durchführung vorbereitet. Die Leihdauer beträgt sechs Wochen.",
+        "audio_translations": {
+          "fr": "L’école de musique teste un prêt numérique pour les familles qui veulent essayer un instrument. L’administration gère la remise.\nL’école prête douze instruments.\nLes violons sont tous réservés.\nLa durée est de six semaines.\nUne assurance est obligatoire.\nLa remise se fait le vendredi.\nLes défauts sont notés avant le retour.\nAu début, l’équipe présente le plan. L’école prête douze instruments.\nEnsuite, on a vérifié le fonctionnement. Les violons sont tous réservés.\nUne fiche a été préparée pour tous.\nPuis la mise en œuvre a été préparée. La durée est de six semaines.",
+          "en": "The music school is testing digital loans for families wanting to try an instrument. Administration still handles collection.\nThe school lends twelve instruments.\nViolins are fully booked.\nLoans last six weeks.\nInsurance is mandatory.\nCollection is on Fridays.\nFaults are recorded before return.\nFirst the team presented the plan. The school lends twelve instruments.\nNext the process was checked. Violins are fully booked.\nA sheet was prepared so everyone had the same information.\nImplementation was then prepared. Loans last six weeks.",
+          "ar": "تجرب مدرسة الموسيقى إعارة رقمية للأسر الراغبة في تجربة آلة. تبقى الإدارة مسؤولة عن التسليم.\nتعير المدرسة اثنتي عشرة آلة.\nالكمان محجوز كله.\nمدة الإعارة ستة أسابيع.\nالتأمين إلزامي.\nيتم الاستلام الجمعة.\nتسجل العيوب قبل الإرجاع.\nقدم الفريق الخطة أولا. تعير المدرسة اثنتي عشرة آلة.\nثم فحص الفريق سير العمل. الكمان محجوز كله.\nأعدت ورقة ليحصل الجميع على المعلومات نفسها.\nثم أعد التنفيذ. مدة الإعارة ستة أسابيع."
+        },
+        "audio_exam": {
+          "listen_count": 2,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Vergleichsgespräch",
+        "instruction": "Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-51",
+            "prompt": "Welche Angabe gilt für Angebot B bei Beginn?",
+            "options": [
+              "12 Uhr",
+              "9 Uhr",
+              "10 Uhr"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Beginn? B: A: 10 Uhr, B: 12 Uhr, C: 9 Uhr.",
+            "evidence": "A: Was gilt bei Beginn? B: A: 10 Uhr, B: 12 Uhr, C: 9 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : début ?",
+                "options": [
+                  "12 Uhr",
+                  "9 Uhr",
+                  "10 Uhr"
+                ],
+                "why": "Passage justificatif : A : Pour début ? B : A : 10 Uhr, B : 12 Uhr, C : 9 Uhr."
+              },
+              "en": {
+                "prompt": "What is start for offer B?",
+                "options": [
+                  "12 Uhr",
+                  "9 Uhr",
+                  "10 Uhr"
+                ],
+                "why": "Evidence: A: What about start? B: A: 10 Uhr, B: 12 Uhr, C: 9 Uhr."
+              },
+              "ar": {
+                "prompt": "ما قيمة البداية للعرض B؟",
+                "options": [
+                  "12 Uhr",
+                  "9 Uhr",
+                  "10 Uhr"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 10 Uhr، ب 12 Uhr، ج 9 Uhr."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-52",
+            "prompt": "Welche Angabe gilt für Angebot C bei Preis?",
+            "options": [
+              "30 Euro",
+              "20 Euro",
+              "10 Euro"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Preis? B: A: 30 Euro, B: 10 Euro, C: 20 Euro.",
+            "evidence": "A: Was gilt bei Preis? B: A: 30 Euro, B: 10 Euro, C: 20 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : prix ?",
+                "options": [
+                  "30 Euro",
+                  "20 Euro",
+                  "10 Euro"
+                ],
+                "why": "Passage justificatif : A : Pour prix ? B : A : 30 Euro, B : 10 Euro, C : 20 Euro."
+              },
+              "en": {
+                "prompt": "What is price for offer C?",
+                "options": [
+                  "30 Euro",
+                  "20 Euro",
+                  "10 Euro"
+                ],
+                "why": "Evidence: A: What about price? B: A: 30 Euro, B: 10 Euro, C: 20 Euro."
+              },
+              "ar": {
+                "prompt": "ما قيمة السعر للعرض C؟",
+                "options": [
+                  "30 Euro",
+                  "20 Euro",
+                  "10 Euro"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 30 Euro، ب 10 Euro، ج 20 Euro."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-53",
+            "prompt": "Welche Angabe gilt für Angebot A bei Umfang?",
+            "options": [
+              "2 Wochen",
+              "4 Wochen",
+              "6 Wochen"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Umfang? B: A: 2 Wochen, B: 4 Wochen, C: 6 Wochen.",
+            "evidence": "A: Was gilt bei Umfang? B: A: 2 Wochen, B: 4 Wochen, C: 6 Wochen.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : quantité ?",
+                "options": [
+                  "2 Wochen",
+                  "4 Wochen",
+                  "6 Wochen"
+                ],
+                "why": "Passage justificatif : A : Pour quantité ? B : A : 2 Wochen, B : 4 Wochen, C : 6 Wochen."
+              },
+              "en": {
+                "prompt": "What is quantity for offer A?",
+                "options": [
+                  "2 Wochen",
+                  "4 Wochen",
+                  "6 Wochen"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 2 Wochen, B: 4 Wochen, C: 6 Wochen."
+              },
+              "ar": {
+                "prompt": "ما قيمة الكمية للعرض A؟",
+                "options": [
+                  "2 Wochen",
+                  "4 Wochen",
+                  "6 Wochen"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 2 Wochen، ب 4 Wochen، ج 6 Wochen."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-54",
+            "prompt": "Welche Angabe gilt für Angebot B bei Dauer?",
+            "options": [
+              "50 Euro",
+              "100 Euro",
+              "80 Euro"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Dauer? B: A: 80 Euro, B: 100 Euro, C: 50 Euro.",
+            "evidence": "A: Was gilt bei Dauer? B: A: 80 Euro, B: 100 Euro, C: 50 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : durée ?",
+                "options": [
+                  "50 Euro",
+                  "100 Euro",
+                  "80 Euro"
+                ],
+                "why": "Passage justificatif : A : Pour durée ? B : A : 80 Euro, B : 100 Euro, C : 50 Euro."
+              },
+              "en": {
+                "prompt": "What is duration for offer B?",
+                "options": [
+                  "50 Euro",
+                  "100 Euro",
+                  "80 Euro"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 80 Euro, B: 100 Euro, C: 50 Euro."
+              },
+              "ar": {
+                "prompt": "ما قيمة المدة للعرض B؟",
+                "options": [
+                  "50 Euro",
+                  "100 Euro",
+                  "80 Euro"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 80 Euro، ب 100 Euro، ج 50 Euro."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-55",
+            "prompt": "Welche Angabe gilt für Angebot C bei Zusatzangabe?",
+            "options": [
+              "1 Tag",
+              "3 Tage",
+              "2 Tage"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 3 Tage, B: 1 Tag, C: 2 Tage.",
+            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 3 Tage, B: 1 Tag, C: 2 Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : précision ?",
+                "options": [
+                  "1 Tag",
+                  "3 Tage",
+                  "2 Tage"
+                ],
+                "why": "Passage justificatif : A : Pour précision ? B : A : 3 Tage, B : 1 Tag, C : 2 Tage."
+              },
+              "en": {
+                "prompt": "What is additional detail for offer C?",
+                "options": [
+                  "1 Tag",
+                  "3 Tage",
+                  "2 Tage"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 3 Tage, B: 1 Tag, C: 2 Tage."
+              },
+              "ar": {
+                "prompt": "ما قيمة تفصيل إضافي للعرض C؟",
+                "options": [
+                  "1 Tag",
+                  "3 Tage",
+                  "2 Tage"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 3 Tage، ب 1 Tag، ج 2 Tage."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-56",
+            "prompt": "Welche Angebote enthalten Versicherung?",
+            "options": [
+              "ABC",
+              "C",
+              "BC",
+              "AC",
+              "AB",
+              "A",
+              "B"
+            ],
+            "answer": 6,
+            "why": "Beleg: A: Und Versicherung? B: Das bieten B an.",
+            "evidence": "A: Und Versicherung? B: Das bieten B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent assurance ?",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "AC",
+                  "AB",
+                  "A",
+                  "B"
+                ],
+                "why": "Passage justificatif : A : Et assurance ? B : Offres B."
+              },
+              "en": {
+                "prompt": "Which offers include insurance?",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "AC",
+                  "AB",
+                  "A",
+                  "B"
+                ],
+                "why": "Evidence: A: And insurance? B: Offers B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل تأمين؟",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "AC",
+                  "AB",
+                  "A",
+                  "B"
+                ],
+                "why": "الدليل: أ: وماذا عن تأمين؟ ب: العروض B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-57",
+            "prompt": "Welche Angebote enthalten Zubehör?",
+            "options": [
+              "AC",
+              "A",
+              "C",
+              "BC",
+              "AB",
+              "B",
+              "ABC"
+            ],
+            "answer": 3,
+            "why": "Beleg: A: Und Zubehör? B: Das bieten B, C an.",
+            "evidence": "A: Und Zubehör? B: Das bieten B, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent accessoires ?",
+                "options": [
+                  "AC",
+                  "A",
+                  "C",
+                  "BC",
+                  "AB",
+                  "B",
+                  "ABC"
+                ],
+                "why": "Passage justificatif : A : Et accessoires ? B : Offres B, C."
+              },
+              "en": {
+                "prompt": "Which offers include accessories?",
+                "options": [
+                  "AC",
+                  "A",
+                  "C",
+                  "BC",
+                  "AB",
+                  "B",
+                  "ABC"
+                ],
+                "why": "Evidence: A: And accessories? B: Offers B, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل ملحقات؟",
+                "options": [
+                  "AC",
+                  "A",
+                  "C",
+                  "BC",
+                  "AB",
+                  "B",
+                  "ABC"
+                ],
+                "why": "الدليل: أ: وماذا عن ملحقات؟ ب: العروض B, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-58",
+            "prompt": "Welche Angebote enthalten Lieferung?",
+            "options": [
+              "ABC",
+              "A",
+              "AB",
+              "C",
+              "AC",
+              "B",
+              "BC"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Und Lieferung? B: Das bieten A, B an.",
+            "evidence": "A: Und Lieferung? B: Das bieten A, B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent livraison ?",
+                "options": [
+                  "ABC",
+                  "A",
+                  "AB",
+                  "C",
+                  "AC",
+                  "B",
+                  "BC"
+                ],
+                "why": "Passage justificatif : A : Et livraison ? B : Offres A, B."
+              },
+              "en": {
+                "prompt": "Which offers include delivery?",
+                "options": [
+                  "ABC",
+                  "A",
+                  "AB",
+                  "C",
+                  "AC",
+                  "B",
+                  "BC"
+                ],
+                "why": "Evidence: A: And delivery? B: Offers A, B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل توصيل؟",
+                "options": [
+                  "ABC",
+                  "A",
+                  "AB",
+                  "C",
+                  "AC",
+                  "B",
+                  "BC"
+                ],
+                "why": "الدليل: أ: وماذا عن توصيل؟ ب: العروض A, B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-59",
+            "prompt": "Welche Angebote enthalten Einweisung?",
+            "options": [
+              "ABC",
+              "C",
+              "BC",
+              "B",
+              "AC",
+              "A",
+              "AB"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Und Einweisung? B: Das bieten C an.",
+            "evidence": "A: Und Einweisung? B: Das bieten C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent initiation ?",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "B",
+                  "AC",
+                  "A",
+                  "AB"
+                ],
+                "why": "Passage justificatif : A : Et initiation ? B : Offres C."
+              },
+              "en": {
+                "prompt": "Which offers include instruction?",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "B",
+                  "AC",
+                  "A",
+                  "AB"
+                ],
+                "why": "Evidence: A: And instruction? B: Offers C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل تدريب أولي؟",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "B",
+                  "AC",
+                  "A",
+                  "AB"
+                ],
+                "why": "الدليل: أ: وماذا عن تدريب أولي؟ ب: العروض C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m04-60",
+            "prompt": "Welche Angebote enthalten Onlinebuchung?",
+            "options": [
+              "A",
+              "AB",
+              "AC",
+              "ABC",
+              "C",
+              "B",
+              "BC"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Und Onlinebuchung? B: Das bieten A, C an.",
+            "evidence": "A: Und Onlinebuchung? B: Das bieten A, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent réservation en ligne ?",
+                "options": [
+                  "A",
+                  "AB",
+                  "AC",
+                  "ABC",
+                  "C",
+                  "B",
+                  "BC"
+                ],
+                "why": "Passage justificatif : A : Et réservation en ligne ? B : Offres A, C."
+              },
+              "en": {
+                "prompt": "Which offers include online booking?",
+                "options": [
+                  "A",
+                  "AB",
+                  "AC",
+                  "ABC",
+                  "C",
+                  "B",
+                  "BC"
+                ],
+                "why": "Evidence: A: And online booking? B: Offers A, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل حجز إلكتروني؟",
+                "options": [
+                  "A",
+                  "AB",
+                  "AC",
+                  "ABC",
+                  "C",
+                  "B",
+                  "BC"
+                ],
+                "why": "الدليل: أ: وماذا عن حجز إلكتروني؟ ب: العروض A, C."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes."
+          },
+          "en": {
+            "instruction": "Listen once and compare the three offers. Select the matching information."
+          },
+          "ar": {
+            "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
+          }
+        },
+        "audio_transcript": "A: Wir vergleichen heute drei Instrumentenverleihe. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 10 Uhr, B: 12 Uhr, C: 9 Uhr.\nA: Was gilt bei Preis? B: A: 30 Euro, B: 10 Euro, C: 20 Euro.\nA: Was gilt bei Umfang? B: A: 2 Wochen, B: 4 Wochen, C: 6 Wochen.\nA: Was gilt bei Dauer? B: A: 80 Euro, B: 100 Euro, C: 50 Euro.\nA: Was gilt bei Zusatzangabe? B: A: 3 Tage, B: 1 Tag, C: 2 Tage.\nA: Und Versicherung? B: Das bieten B an.\nA: Und Zubehör? B: Das bieten B, C an.\nA: Und Lieferung? B: Das bieten A, B an.\nA: Und Einweisung? B: Das bieten C an.\nA: Und Onlinebuchung? B: Das bieten A, C an.",
+        "audio_translations": {
+          "fr": "A : Comparons trois loueurs d’instruments. B : Regardons les détails.\nA : Pour début ? B : A : 10 Uhr, B : 12 Uhr, C : 9 Uhr.\nA : Pour prix ? B : A : 30 Euro, B : 10 Euro, C : 20 Euro.\nA : Pour quantité ? B : A : 2 Wochen, B : 4 Wochen, C : 6 Wochen.\nA : Pour durée ? B : A : 80 Euro, B : 100 Euro, C : 50 Euro.\nA : Pour précision ? B : A : 3 Tage, B : 1 Tag, C : 2 Tage.\nA : Et assurance ? B : Offres B.\nA : Et accessoires ? B : Offres B, C.\nA : Et livraison ? B : Offres A, B.\nA : Et initiation ? B : Offres C.\nA : Et réservation en ligne ? B : Offres A, C.",
+          "en": "A: Let us compare three instrument loans. B: Let us check the details.\nA: What about start? B: A: 10 Uhr, B: 12 Uhr, C: 9 Uhr.\nA: What about price? B: A: 30 Euro, B: 10 Euro, C: 20 Euro.\nA: What about quantity? B: A: 2 Wochen, B: 4 Wochen, C: 6 Wochen.\nA: What about duration? B: A: 80 Euro, B: 100 Euro, C: 50 Euro.\nA: What about additional detail? B: A: 3 Tage, B: 1 Tag, C: 2 Tage.\nA: And insurance? B: Offers B.\nA: And accessories? B: Offers B, C.\nA: And delivery? B: Offers A, B.\nA: And instruction? B: Offers C.\nA: And online booking? B: Offers A, C.",
+          "ar": "أ: نقارن اليوم ثلاث خدمات لإعارة الآلات. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 10 Uhr، ب 12 Uhr، ج 9 Uhr.\nأ: ماذا عن السعر؟ ب: أ 30 Euro، ب 10 Euro، ج 20 Euro.\nأ: ماذا عن الكمية؟ ب: أ 2 Wochen، ب 4 Wochen، ج 6 Wochen.\nأ: ماذا عن المدة؟ ب: أ 80 Euro، ب 100 Euro، ج 50 Euro.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 3 Tage، ب 1 Tag، ج 2 Tage.\nأ: وماذا عن تأمين؟ ب: العروض B.\nأ: وماذا عن ملحقات؟ ب: العروض B, C.\nأ: وماذا عن توصيل؟ ب: العروض A, B.\nأ: وماذا عن تدريب أولي؟ ب: العروض C.\nأ: وماذا عن حجز إلكتروني؟ ب: العروض A, C."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-62",
+            "prompt": "Ein Gartenverein will die Wasserzeiten ändern. Schreiben Sie an die Mitglieder.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Un jardin partagé veut modifier les horaires d’arrosage. Écrivez aux membres.\nDécrivez la situation, justifiez votre demande et demandez une réponse.",
+                "options": []
+              },
+              "en": {
+                "prompt": "A garden group wants to change watering hours. Write to members.\nDescribe the situation, explain your request and ask for a reply.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تريد جمعية حديقة تغيير مواعيد الري. اكتب للأعضاء.\nصف الوضع وعلل طلبك واطلب ردا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-63",
+            "prompt": "Sollten kleine Vereine öffentliche Zuschüsse erhalten?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il soutenir les petites associations ?\nRédigez un avis avec des exemples et une conclusion.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should small clubs receive public grants?\nWrite an opinion with examples and a conclusion.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تدعم الجمعيات الصغيرة؟\nاكتب رأيا مع أمثلة وخلاصة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Informationsgespräch",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-64",
+            "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten alle Gartenbeete gleich groß sein?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous rencontrez une personne en voyage. Parlez de votre destination et conseillez-vous sur le thème :\nLes parcelles doivent-elles être égales ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "You meet someone while travelling. Discuss your destination and advise each other on:\nShould all garden plots be equal?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تلتقي شخصا أثناء السفر. تحدثا عن الوجهة وتبادلا النصائح حول:\nهل تتساوى قطع الحديقة؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Bildbesprechung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-61",
+            "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten alle Gartenbeete gleich groß sein?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Décrivez et interprétez l’image. Formulez des hypothèses et justifiez votre avis.\nLes parcelles doivent-elles être égales ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "Describe and interpret the picture. Make assumptions and justify your view.\nShould all garden plots be equal?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "صف الصورة وفسرها وقدم تخميناتك وعلل رأيك.\nهل تتساوى قطع الحديقة؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        },
+        "texts": [
+          {
+            "title": "Bild",
+            "body": ""
+          }
+        ],
+        "image": "/exam-center/b2/oesd-scenes/m04.svg"
+      },
+      {
+        "title": "Aufgabe 3 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m04-65",
+            "prompt": "Sollten alle Gartenbeete gleich groß sein?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Les parcelles doivent-elles être égales ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should all garden plots be equal?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تتساوى قطع الحديقة؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

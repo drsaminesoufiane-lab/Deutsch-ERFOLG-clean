@@ -1,0 +1,4105 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Globalverstehen",
+        "instruction": "Ordnen Sie jedem Text eine Überschrift zu.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-1",
+            "prompt": "Text 1",
+            "options": [
+              "Schadensprotokoll",
+              "Eine Verlängerung braucht eine Bestätigung.",
+              "Ausleihbeginn",
+              "Die Kaution wird nach Rückgabe erstattet.",
+              "Bei Verlust ist sofort anzurufen.",
+              "Geräte dürfen nicht weiterverliehen werden.",
+              "Abholzeit",
+              "Rückgabeort",
+              "Tagesgebühr",
+              "Ausweis"
+            ],
+            "answer": 2,
+            "why": "Beleg: Eine Tagesgebühr ist übersichtlich.",
+            "evidence": "Eine Tagesgebühr ist übersichtlich.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "constat dégâts",
+                  "Une prolongation exige confirmation.",
+                  "début prêt",
+                  "La caution est rendue au retour.",
+                  "En cas de perte il faut appeler aussitôt.",
+                  "Le matériel ne peut être reprêté.",
+                  "heure retrait",
+                  "lieu retour",
+                  "tarif journalier",
+                  "identité"
+                ],
+                "why": "Passage justificatif : Un tarif journalier est clair."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "damage record",
+                  "Extensions require confirmation.",
+                  "loan start",
+                  "Deposits are refunded on return.",
+                  "Loss must be reported by phone immediately.",
+                  "Equipment cannot be sublet.",
+                  "collection time",
+                  "return location",
+                  "daily fee",
+                  "ID"
+                ],
+                "why": "Evidence: A daily fee is clear."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "سجل الأضرار",
+                  "يتطلب التمديد تأكيدا.",
+                  "بدء الإعارة",
+                  "يرد التأمين عند الإرجاع.",
+                  "يجب الاتصال فورا عند الفقد.",
+                  "لا تعار المعدات لطرف آخر.",
+                  "وقت الاستلام",
+                  "مكان الإرجاع",
+                  "الرسم اليومي",
+                  "الهوية"
+                ],
+                "why": "الدليل: الرسم اليومي واضح."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-2",
+            "prompt": "Text 2",
+            "options": [
+              "Tagesgebühr",
+              "Schadensprotokoll",
+              "Ausleihbeginn",
+              "Geräte dürfen nicht weiterverliehen werden.",
+              "Bei Verlust ist sofort anzurufen.",
+              "Abholzeit",
+              "Rückgabeort",
+              "Ausweis",
+              "Die Kaution wird nach Rückgabe erstattet.",
+              "Eine Verlängerung braucht eine Bestätigung."
+            ],
+            "answer": 0,
+            "why": "Beleg: Vormittagsabholung benachteiligt Berufstätige.",
+            "evidence": "Vormittagsabholung benachteiligt Berufstätige.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "tarif journalier",
+                  "constat dégâts",
+                  "début prêt",
+                  "Le matériel ne peut être reprêté.",
+                  "En cas de perte il faut appeler aussitôt.",
+                  "heure retrait",
+                  "lieu retour",
+                  "identité",
+                  "La caution est rendue au retour.",
+                  "Une prolongation exige confirmation."
+                ],
+                "why": "Passage justificatif : Le retrait matinal gêne les salariés."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "daily fee",
+                  "damage record",
+                  "loan start",
+                  "Equipment cannot be sublet.",
+                  "Loss must be reported by phone immediately.",
+                  "collection time",
+                  "return location",
+                  "ID",
+                  "Deposits are refunded on return.",
+                  "Extensions require confirmation."
+                ],
+                "why": "Evidence: Morning collection disadvantages workers."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "الرسم اليومي",
+                  "سجل الأضرار",
+                  "بدء الإعارة",
+                  "لا تعار المعدات لطرف آخر.",
+                  "يجب الاتصال فورا عند الفقد.",
+                  "وقت الاستلام",
+                  "مكان الإرجاع",
+                  "الهوية",
+                  "يرد التأمين عند الإرجاع.",
+                  "يتطلب التمديد تأكيدا."
+                ],
+                "why": "الدليل: يضر الاستلام صباحا بالعاملين."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-3",
+            "prompt": "Text 3",
+            "options": [
+              "Die Kaution wird nach Rückgabe erstattet.",
+              "Bei Verlust ist sofort anzurufen.",
+              "Eine Verlängerung braucht eine Bestätigung.",
+              "Ausleihbeginn",
+              "Rückgabeort",
+              "Ausweis",
+              "Tagesgebühr",
+              "Schadensprotokoll",
+              "Abholzeit",
+              "Geräte dürfen nicht weiterverliehen werden."
+            ],
+            "answer": 8,
+            "why": "Beleg: Gemeinsame Dokumentation schützt beide Seiten.",
+            "evidence": "Gemeinsame Dokumentation schützt beide Seiten.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "La caution est rendue au retour.",
+                  "En cas de perte il faut appeler aussitôt.",
+                  "Une prolongation exige confirmation.",
+                  "début prêt",
+                  "lieu retour",
+                  "identité",
+                  "tarif journalier",
+                  "constat dégâts",
+                  "heure retrait",
+                  "Le matériel ne peut être reprêté."
+                ],
+                "why": "Passage justificatif : Un constat commun protège chacun."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "Deposits are refunded on return.",
+                  "Loss must be reported by phone immediately.",
+                  "Extensions require confirmation.",
+                  "loan start",
+                  "return location",
+                  "ID",
+                  "daily fee",
+                  "damage record",
+                  "collection time",
+                  "Equipment cannot be sublet."
+                ],
+                "why": "Evidence: Joint records protect both sides."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "يرد التأمين عند الإرجاع.",
+                  "يجب الاتصال فورا عند الفقد.",
+                  "يتطلب التمديد تأكيدا.",
+                  "بدء الإعارة",
+                  "مكان الإرجاع",
+                  "الهوية",
+                  "الرسم اليومي",
+                  "سجل الأضرار",
+                  "وقت الاستلام",
+                  "لا تعار المعدات لطرف آخر."
+                ],
+                "why": "الدليل: يحمي التوثيق المشترك الطرفين."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-4",
+            "prompt": "Text 4",
+            "options": [
+              "Rückgabeort",
+              "Eine Verlängerung braucht eine Bestätigung.",
+              "Die Kaution wird nach Rückgabe erstattet.",
+              "Ausleihbeginn",
+              "Abholzeit",
+              "Geräte dürfen nicht weiterverliehen werden.",
+              "Schadensprotokoll",
+              "Bei Verlust ist sofort anzurufen.",
+              "Ausweis",
+              "Tagesgebühr"
+            ],
+            "answer": 8,
+            "why": "Beleg: Eine Kaution ist nur bei teuren Geräten nötig.",
+            "evidence": "Eine Kaution ist nur bei teuren Geräten nötig.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "lieu retour",
+                  "Une prolongation exige confirmation.",
+                  "La caution est rendue au retour.",
+                  "début prêt",
+                  "heure retrait",
+                  "Le matériel ne peut être reprêté.",
+                  "constat dégâts",
+                  "En cas de perte il faut appeler aussitôt.",
+                  "identité",
+                  "tarif journalier"
+                ],
+                "why": "Passage justificatif : Une caution est utile pour les appareils chers."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "return location",
+                  "Extensions require confirmation.",
+                  "Deposits are refunded on return.",
+                  "loan start",
+                  "collection time",
+                  "Equipment cannot be sublet.",
+                  "damage record",
+                  "Loss must be reported by phone immediately.",
+                  "ID",
+                  "daily fee"
+                ],
+                "why": "Evidence: Deposits are needed only for expensive items."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "مكان الإرجاع",
+                  "يتطلب التمديد تأكيدا.",
+                  "يرد التأمين عند الإرجاع.",
+                  "بدء الإعارة",
+                  "وقت الاستلام",
+                  "لا تعار المعدات لطرف آخر.",
+                  "سجل الأضرار",
+                  "يجب الاتصال فورا عند الفقد.",
+                  "الهوية",
+                  "الرسم اليومي"
+                ],
+                "why": "الدليل: يلزم التأمين للأجهزة الغالية فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-5",
+            "prompt": "Text 5",
+            "options": [
+              "Geräte dürfen nicht weiterverliehen werden.",
+              "Schadensprotokoll",
+              "Ausleihbeginn",
+              "Ausweis",
+              "Rückgabeort",
+              "Eine Verlängerung braucht eine Bestätigung.",
+              "Bei Verlust ist sofort anzurufen.",
+              "Tagesgebühr",
+              "Die Kaution wird nach Rückgabe erstattet.",
+              "Abholzeit"
+            ],
+            "answer": 4,
+            "why": "Beleg: Ausweise sollten nicht kopiert werden.",
+            "evidence": "Ausweise sollten nicht kopiert werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "Le matériel ne peut être reprêté.",
+                  "constat dégâts",
+                  "début prêt",
+                  "identité",
+                  "lieu retour",
+                  "Une prolongation exige confirmation.",
+                  "En cas de perte il faut appeler aussitôt.",
+                  "tarif journalier",
+                  "La caution est rendue au retour.",
+                  "heure retrait"
+                ],
+                "why": "Passage justificatif : Les pièces d’identité ne devraient pas être copiées."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "Equipment cannot be sublet.",
+                  "damage record",
+                  "loan start",
+                  "ID",
+                  "return location",
+                  "Extensions require confirmation.",
+                  "Loss must be reported by phone immediately.",
+                  "daily fee",
+                  "Deposits are refunded on return.",
+                  "collection time"
+                ],
+                "why": "Evidence: IDs should not be copied."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "لا تعار المعدات لطرف آخر.",
+                  "سجل الأضرار",
+                  "بدء الإعارة",
+                  "الهوية",
+                  "مكان الإرجاع",
+                  "يتطلب التمديد تأكيدا.",
+                  "يجب الاتصال فورا عند الفقد.",
+                  "الرسم اليومي",
+                  "يرد التأمين عند الإرجاع.",
+                  "وقت الاستلام"
+                ],
+                "why": "الدليل: لا ينبغي نسخ الهوية."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez un titre à chaque texte.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "début prêt",
+              "tarif journalier",
+              "heure retrait",
+              "identité",
+              "lieu retour",
+              "constat dégâts",
+              "Une prolongation exige confirmation.",
+              "Le matériel ne peut être reprêté.",
+              "En cas de perte il faut appeler aussitôt.",
+              "La caution est rendue au retour.",
+              "Un tarif journalier est clair.\nLe retrait matinal gêne les salariés.\nUn constat commun protège chacun.\nUne caution est utile pour les appareils chers.\nLes pièces d’identité ne devraient pas être copiées."
+            ]
+          },
+          "en": {
+            "instruction": "Match each text to a heading.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "loan start",
+              "daily fee",
+              "collection time",
+              "ID",
+              "return location",
+              "damage record",
+              "Extensions require confirmation.",
+              "Equipment cannot be sublet.",
+              "Loss must be reported by phone immediately.",
+              "Deposits are refunded on return.",
+              "A daily fee is clear.\nMorning collection disadvantages workers.\nJoint records protect both sides.\nDeposits are needed only for expensive items.\nIDs should not be copied."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق كل نص بعنوان.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "بدء الإعارة",
+              "الرسم اليومي",
+              "وقت الاستلام",
+              "الهوية",
+              "مكان الإرجاع",
+              "سجل الأضرار",
+              "يتطلب التمديد تأكيدا.",
+              "لا تعار المعدات لطرف آخر.",
+              "يجب الاتصال فورا عند الفقد.",
+              "يرد التأمين عند الإرجاع.",
+              "الرسم اليومي واضح.\nيضر الاستلام صباحا بالعاملين.\nيحمي التوثيق المشترك الطرفين.\nيلزم التأمين للأجهزة الغالية فقط.\nلا ينبغي نسخ الهوية."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Ausleihbeginn"
+          },
+          {
+            "title": "B",
+            "body": "Tagesgebühr"
+          },
+          {
+            "title": "C",
+            "body": "Abholzeit"
+          },
+          {
+            "title": "D",
+            "body": "Ausweis"
+          },
+          {
+            "title": "E",
+            "body": "Rückgabeort"
+          },
+          {
+            "title": "F",
+            "body": "Schadensprotokoll"
+          },
+          {
+            "title": "G",
+            "body": "Eine Verlängerung braucht eine Bestätigung."
+          },
+          {
+            "title": "H",
+            "body": "Geräte dürfen nicht weiterverliehen werden."
+          },
+          {
+            "title": "I",
+            "body": "Bei Verlust ist sofort anzurufen."
+          },
+          {
+            "title": "J",
+            "body": "Die Kaution wird nach Rückgabe erstattet."
+          },
+          {
+            "title": "Texte 1–5",
+            "body": "Eine Tagesgebühr ist übersichtlich.\nVormittagsabholung benachteiligt Berufstätige.\nGemeinsame Dokumentation schützt beide Seiten.\nEine Kaution ist nur bei teuren Geräten nötig.\nAusweise sollten nicht kopiert werden."
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Detailverstehen",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-6",
+            "prompt": "Ausleihbeginn",
+            "options": [
+              "Der Verein verleiht Mikrofone ab Montag.",
+              "Die Rückgabe erfolgt im Lager.",
+              "Abholung ist nur vormittags möglich."
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Verein verleiht Mikrofone ab Montag.",
+            "evidence": "Der Verein verleiht Mikrofone ab Montag.",
+            "translations": {
+              "fr": {
+                "prompt": "début prêt",
+                "options": [
+                  "L’association prête des micros dès lundi.",
+                  "Le retour se fait au dépôt.",
+                  "Le retrait est possible le matin seulement."
+                ],
+                "why": "Passage justificatif : L’association prête des micros dès lundi."
+              },
+              "en": {
+                "prompt": "loan start",
+                "options": [
+                  "The club lends microphones from Monday.",
+                  "Returns are at the depot.",
+                  "Collection is mornings only."
+                ],
+                "why": "Evidence: The club lends microphones from Monday."
+              },
+              "ar": {
+                "prompt": "بدء الإعارة",
+                "options": [
+                  "تعير الجمعية الميكروفونات من الاثنين.",
+                  "الإرجاع في المستودع.",
+                  "الاستلام صباحا فقط."
+                ],
+                "why": "الدليل: تعير الجمعية الميكروفونات من الاثنين."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-7",
+            "prompt": "Tagesgebühr",
+            "options": [
+              "Die Leihgebühr beträgt acht Euro pro Tag.",
+              "Ein Ausweis muss vorgelegt werden.",
+              "Schäden werden gemeinsam dokumentiert."
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Leihgebühr beträgt acht Euro pro Tag.",
+            "evidence": "Die Leihgebühr beträgt acht Euro pro Tag.",
+            "translations": {
+              "fr": {
+                "prompt": "tarif journalier",
+                "options": [
+                  "Le prêt coûte huit euros par jour.",
+                  "Il faut présenter une pièce d’identité.",
+                  "Les dégâts sont documentés ensemble."
+                ],
+                "why": "Passage justificatif : Le prêt coûte huit euros par jour."
+              },
+              "en": {
+                "prompt": "daily fee",
+                "options": [
+                  "Loans cost eight euros per day.",
+                  "ID must be shown.",
+                  "Damage is documented jointly."
+                ],
+                "why": "Evidence: Loans cost eight euros per day."
+              },
+              "ar": {
+                "prompt": "الرسم اليومي",
+                "options": [
+                  "تبلغ الرسوم ثمانية يورو يوميا.",
+                  "تلزم هوية.",
+                  "توثق الأضرار معا."
+                ],
+                "why": "الدليل: تبلغ الرسوم ثمانية يورو يوميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-8",
+            "prompt": "Abholzeit",
+            "options": [
+              "Abholung ist nur vormittags möglich.",
+              "Der Verein verleiht Mikrofone ab Montag.",
+              "Die Rückgabe erfolgt im Lager."
+            ],
+            "answer": 0,
+            "why": "Beleg: Abholung ist nur vormittags möglich.",
+            "evidence": "Abholung ist nur vormittags möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "heure retrait",
+                "options": [
+                  "Le retrait est possible le matin seulement.",
+                  "L’association prête des micros dès lundi.",
+                  "Le retour se fait au dépôt."
+                ],
+                "why": "Passage justificatif : Le retrait est possible le matin seulement."
+              },
+              "en": {
+                "prompt": "collection time",
+                "options": [
+                  "Collection is mornings only.",
+                  "The club lends microphones from Monday.",
+                  "Returns are at the depot."
+                ],
+                "why": "Evidence: Collection is mornings only."
+              },
+              "ar": {
+                "prompt": "وقت الاستلام",
+                "options": [
+                  "الاستلام صباحا فقط.",
+                  "تعير الجمعية الميكروفونات من الاثنين.",
+                  "الإرجاع في المستودع."
+                ],
+                "why": "الدليل: الاستلام صباحا فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-9",
+            "prompt": "Ausweis",
+            "options": [
+              "Schäden werden gemeinsam dokumentiert.",
+              "Ein Ausweis muss vorgelegt werden.",
+              "Die Leihgebühr beträgt acht Euro pro Tag."
+            ],
+            "answer": 1,
+            "why": "Beleg: Ein Ausweis muss vorgelegt werden.",
+            "evidence": "Ein Ausweis muss vorgelegt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "identité",
+                "options": [
+                  "Les dégâts sont documentés ensemble.",
+                  "Il faut présenter une pièce d’identité.",
+                  "Le prêt coûte huit euros par jour."
+                ],
+                "why": "Passage justificatif : Il faut présenter une pièce d’identité."
+              },
+              "en": {
+                "prompt": "ID",
+                "options": [
+                  "Damage is documented jointly.",
+                  "ID must be shown.",
+                  "Loans cost eight euros per day."
+                ],
+                "why": "Evidence: ID must be shown."
+              },
+              "ar": {
+                "prompt": "الهوية",
+                "options": [
+                  "توثق الأضرار معا.",
+                  "تلزم هوية.",
+                  "تبلغ الرسوم ثمانية يورو يوميا."
+                ],
+                "why": "الدليل: تلزم هوية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-10",
+            "prompt": "Rückgabeort",
+            "options": [
+              "Die Rückgabe erfolgt im Lager.",
+              "Abholung ist nur vormittags möglich.",
+              "Der Verein verleiht Mikrofone ab Montag."
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Rückgabe erfolgt im Lager.",
+            "evidence": "Die Rückgabe erfolgt im Lager.",
+            "translations": {
+              "fr": {
+                "prompt": "lieu retour",
+                "options": [
+                  "Le retour se fait au dépôt.",
+                  "Le retrait est possible le matin seulement.",
+                  "L’association prête des micros dès lundi."
+                ],
+                "why": "Passage justificatif : Le retour se fait au dépôt."
+              },
+              "en": {
+                "prompt": "return location",
+                "options": [
+                  "Returns are at the depot.",
+                  "Collection is mornings only.",
+                  "The club lends microphones from Monday."
+                ],
+                "why": "Evidence: Returns are at the depot."
+              },
+              "ar": {
+                "prompt": "مكان الإرجاع",
+                "options": [
+                  "الإرجاع في المستودع.",
+                  "الاستلام صباحا فقط.",
+                  "تعير الجمعية الميكروفونات من الاثنين."
+                ],
+                "why": "الدليل: الإرجاع في المستودع."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le rapport et choisissez A, B ou C.",
+            "titles": [
+              "Location de matériel événementiel"
+            ],
+            "texts": [
+              "Une association a revu ses prêts après des retards. La direction explique les conditions lors d’une réunion. L’association prête des micros dès lundi. Le prêt coûte huit euros par jour. Le retrait est possible le matin seulement. Il faut présenter une pièce d’identité. Le retour se fait au dépôt. Les dégâts sont documentés ensemble."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Event equipment loans"
+            ],
+            "texts": [
+              "An arts club revised loans after late returns. Management explains the conditions at a briefing. The club lends microphones from Monday. Loans cost eight euros per day. Collection is mornings only. ID must be shown. Returns are at the depot. Damage is documented jointly."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "إعارة معدات الفعاليات"
+            ],
+            "texts": [
+              "عدلت جمعية الإعارة بعد تأخر الإرجاع. تشرح الإدارة الشروط في لقاء. تعير الجمعية الميكروفونات من الاثنين. تبلغ الرسوم ثمانية يورو يوميا. الاستلام صباحا فقط. تلزم هوية. الإرجاع في المستودع. توثق الأضرار معا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Ausleihe von Veranstaltungstechnik",
+            "body": "Ein Kulturverein hat seine Ausleihe neu geregelt, nachdem Geräte verspätet zurückkamen. Die Leitung erläutert die Bedingungen bei einer Informationsrunde. Der Verein verleiht Mikrofone ab Montag. Die Leihgebühr beträgt acht Euro pro Tag. Abholung ist nur vormittags möglich. Ein Ausweis muss vorgelegt werden. Die Rückgabe erfolgt im Lager. Schäden werden gemeinsam dokumentiert."
+          }
+        ]
+      },
+      {
+        "title": "Teil 3 · Selektives Verstehen",
+        "instruction": "Ordnen Sie die Situationen den Anzeigen A–L zu. Wenn keine passt, wählen Sie X.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-11",
+            "prompt": "Ich möchte gebrauchte Kameras kaufen.",
+            "options": [
+              "F",
+              "D",
+              "K",
+              "B",
+              "J",
+              "L",
+              "E",
+              "I",
+              "H",
+              "X",
+              "A",
+              "C",
+              "G"
+            ],
+            "answer": 9,
+            "why": "Beleg: Eine Verlängerung braucht eine Bestätigung. Geräte dürfen nicht weiterverliehen werden. Bei Verlust ist sofort anzurufen. Die Kaution wird nach Rückgabe erstattet. Der Verein verleiht Mikrofone ab Montag. Die Leihgebühr beträgt acht Euro pro Tag. Abholung ist nur vormittags möglich. Ein Ausweis muss vorgelegt werden. Die Rückgabe erfolgt im Lager. Schäden werden gemeinsam dokumentiert. Die Versicherung wird beim Vermieter abgeschlossen. Mikrofone können im Vereinsheim getestet werden.",
+            "evidence": "Eine Verlängerung braucht eine Bestätigung. Geräte dürfen nicht weiterverliehen werden. Bei Verlust ist sofort anzurufen. Die Kaution wird nach Rückgabe erstattet. Der Verein verleiht Mikrofone ab Montag. Die Leihgebühr beträgt acht Euro pro Tag. Abholung ist nur vormittags möglich. Ein Ausweis muss vorgelegt werden. Die Rückgabe erfolgt im Lager. Schäden werden gemeinsam dokumentiert. Die Versicherung wird beim Vermieter abgeschlossen. Mikrofone können im Vereinsheim getestet werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Je souhaite acheter des caméras d’occasion.",
+                "options": [
+                  "F",
+                  "D",
+                  "K",
+                  "B",
+                  "J",
+                  "L",
+                  "E",
+                  "I",
+                  "H",
+                  "X",
+                  "A",
+                  "C",
+                  "G"
+                ],
+                "why": "Passage justificatif : Une prolongation exige confirmation. Le matériel ne peut être reprêté. En cas de perte il faut appeler aussitôt. La caution est rendue au retour. L’association prête des micros dès lundi. Le prêt coûte huit euros par jour. Le retrait est possible le matin seulement. Il faut présenter une pièce d’identité. Le retour se fait au dépôt. Les dégâts sont documentés ensemble. L’assurance se conclut chez le loueur. Les micros se testent au local associatif."
+              },
+              "en": {
+                "prompt": "I want to buy used cameras.",
+                "options": [
+                  "F",
+                  "D",
+                  "K",
+                  "B",
+                  "J",
+                  "L",
+                  "E",
+                  "I",
+                  "H",
+                  "X",
+                  "A",
+                  "C",
+                  "G"
+                ],
+                "why": "Evidence: Extensions require confirmation. Equipment cannot be sublet. Loss must be reported by phone immediately. Deposits are refunded on return. The club lends microphones from Monday. Loans cost eight euros per day. Collection is mornings only. ID must be shown. Returns are at the depot. Damage is documented jointly. Insurance is arranged with the rental office. Microphones can be tested at the club house."
+              },
+              "ar": {
+                "prompt": "أريد شراء كاميرات مستعملة.",
+                "options": [
+                  "F",
+                  "D",
+                  "K",
+                  "B",
+                  "J",
+                  "L",
+                  "E",
+                  "I",
+                  "H",
+                  "X",
+                  "A",
+                  "C",
+                  "G"
+                ],
+                "why": "الدليل: يتطلب التمديد تأكيدا. لا تعار المعدات لطرف آخر. يجب الاتصال فورا عند الفقد. يرد التأمين عند الإرجاع. تعير الجمعية الميكروفونات من الاثنين. تبلغ الرسوم ثمانية يورو يوميا. الاستلام صباحا فقط. تلزم هوية. الإرجاع في المستودع. توثق الأضرار معا. يبرم التأمين لدى المؤجر. يمكن اختبار الميكروفونات في مقر الجمعية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-12",
+            "prompt": "Ich suche eine Bühne für eine Tanzprobe.",
+            "options": [
+              "J",
+              "X",
+              "B",
+              "K",
+              "H",
+              "I",
+              "G",
+              "A",
+              "F",
+              "L",
+              "C",
+              "E",
+              "D"
+            ],
+            "answer": 1,
+            "why": "Beleg: Eine Verlängerung braucht eine Bestätigung. Geräte dürfen nicht weiterverliehen werden. Bei Verlust ist sofort anzurufen. Die Kaution wird nach Rückgabe erstattet. Der Verein verleiht Mikrofone ab Montag. Die Leihgebühr beträgt acht Euro pro Tag. Abholung ist nur vormittags möglich. Ein Ausweis muss vorgelegt werden. Die Rückgabe erfolgt im Lager. Schäden werden gemeinsam dokumentiert. Die Versicherung wird beim Vermieter abgeschlossen. Mikrofone können im Vereinsheim getestet werden.",
+            "evidence": "Eine Verlängerung braucht eine Bestätigung. Geräte dürfen nicht weiterverliehen werden. Bei Verlust ist sofort anzurufen. Die Kaution wird nach Rückgabe erstattet. Der Verein verleiht Mikrofone ab Montag. Die Leihgebühr beträgt acht Euro pro Tag. Abholung ist nur vormittags möglich. Ein Ausweis muss vorgelegt werden. Die Rückgabe erfolgt im Lager. Schäden werden gemeinsam dokumentiert. Die Versicherung wird beim Vermieter abgeschlossen. Mikrofone können im Vereinsheim getestet werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Je cherche une scène pour une répétition de danse.",
+                "options": [
+                  "J",
+                  "X",
+                  "B",
+                  "K",
+                  "H",
+                  "I",
+                  "G",
+                  "A",
+                  "F",
+                  "L",
+                  "C",
+                  "E",
+                  "D"
+                ],
+                "why": "Passage justificatif : Une prolongation exige confirmation. Le matériel ne peut être reprêté. En cas de perte il faut appeler aussitôt. La caution est rendue au retour. L’association prête des micros dès lundi. Le prêt coûte huit euros par jour. Le retrait est possible le matin seulement. Il faut présenter une pièce d’identité. Le retour se fait au dépôt. Les dégâts sont documentés ensemble. L’assurance se conclut chez le loueur. Les micros se testent au local associatif."
+              },
+              "en": {
+                "prompt": "I need a stage for a dance rehearsal.",
+                "options": [
+                  "J",
+                  "X",
+                  "B",
+                  "K",
+                  "H",
+                  "I",
+                  "G",
+                  "A",
+                  "F",
+                  "L",
+                  "C",
+                  "E",
+                  "D"
+                ],
+                "why": "Evidence: Extensions require confirmation. Equipment cannot be sublet. Loss must be reported by phone immediately. Deposits are refunded on return. The club lends microphones from Monday. Loans cost eight euros per day. Collection is mornings only. ID must be shown. Returns are at the depot. Damage is documented jointly. Insurance is arranged with the rental office. Microphones can be tested at the club house."
+              },
+              "ar": {
+                "prompt": "أبحث عن مسرح لتدريب الرقص.",
+                "options": [
+                  "J",
+                  "X",
+                  "B",
+                  "K",
+                  "H",
+                  "I",
+                  "G",
+                  "A",
+                  "F",
+                  "L",
+                  "C",
+                  "E",
+                  "D"
+                ],
+                "why": "الدليل: يتطلب التمديد تأكيدا. لا تعار المعدات لطرف آخر. يجب الاتصال فورا عند الفقد. يرد التأمين عند الإرجاع. تعير الجمعية الميكروفونات من الاثنين. تبلغ الرسوم ثمانية يورو يوميا. الاستلام صباحا فقط. تلزم هوية. الإرجاع في المستودع. توثق الأضرار معا. يبرم التأمين لدى المؤجر. يمكن اختبار الميكروفونات في مقر الجمعية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-13",
+            "prompt": "Rückgabeort",
+            "options": [
+              "E",
+              "B",
+              "G",
+              "D",
+              "I",
+              "K",
+              "L",
+              "F",
+              "J",
+              "C",
+              "A",
+              "X",
+              "H"
+            ],
+            "answer": 10,
+            "why": "Beleg: Die Rückgabe erfolgt im Lager.",
+            "evidence": "Die Rückgabe erfolgt im Lager.",
+            "translations": {
+              "fr": {
+                "prompt": "lieu retour",
+                "options": [
+                  "E",
+                  "B",
+                  "G",
+                  "D",
+                  "I",
+                  "K",
+                  "L",
+                  "F",
+                  "J",
+                  "C",
+                  "A",
+                  "X",
+                  "H"
+                ],
+                "why": "Passage justificatif : Le retour se fait au dépôt."
+              },
+              "en": {
+                "prompt": "return location",
+                "options": [
+                  "E",
+                  "B",
+                  "G",
+                  "D",
+                  "I",
+                  "K",
+                  "L",
+                  "F",
+                  "J",
+                  "C",
+                  "A",
+                  "X",
+                  "H"
+                ],
+                "why": "Evidence: Returns are at the depot."
+              },
+              "ar": {
+                "prompt": "مكان الإرجاع",
+                "options": [
+                  "E",
+                  "B",
+                  "G",
+                  "D",
+                  "I",
+                  "K",
+                  "L",
+                  "F",
+                  "J",
+                  "C",
+                  "A",
+                  "X",
+                  "H"
+                ],
+                "why": "الدليل: الإرجاع في المستودع."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-14",
+            "prompt": "Ausweis",
+            "options": [
+              "G",
+              "I",
+              "X",
+              "L",
+              "F",
+              "C",
+              "K",
+              "A",
+              "H",
+              "E",
+              "J",
+              "B",
+              "D"
+            ],
+            "answer": 10,
+            "why": "Beleg: Ein Ausweis muss vorgelegt werden.",
+            "evidence": "Ein Ausweis muss vorgelegt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "identité",
+                "options": [
+                  "G",
+                  "I",
+                  "X",
+                  "L",
+                  "F",
+                  "C",
+                  "K",
+                  "A",
+                  "H",
+                  "E",
+                  "J",
+                  "B",
+                  "D"
+                ],
+                "why": "Passage justificatif : Il faut présenter une pièce d’identité."
+              },
+              "en": {
+                "prompt": "ID",
+                "options": [
+                  "G",
+                  "I",
+                  "X",
+                  "L",
+                  "F",
+                  "C",
+                  "K",
+                  "A",
+                  "H",
+                  "E",
+                  "J",
+                  "B",
+                  "D"
+                ],
+                "why": "Evidence: ID must be shown."
+              },
+              "ar": {
+                "prompt": "الهوية",
+                "options": [
+                  "G",
+                  "I",
+                  "X",
+                  "L",
+                  "F",
+                  "C",
+                  "K",
+                  "A",
+                  "H",
+                  "E",
+                  "J",
+                  "B",
+                  "D"
+                ],
+                "why": "الدليل: تلزم هوية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-15",
+            "prompt": "Abholzeit",
+            "options": [
+              "G",
+              "X",
+              "J",
+              "H",
+              "A",
+              "D",
+              "L",
+              "B",
+              "E",
+              "I",
+              "C",
+              "F",
+              "K"
+            ],
+            "answer": 5,
+            "why": "Beleg: Abholung ist nur vormittags möglich.",
+            "evidence": "Abholung ist nur vormittags möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "heure retrait",
+                "options": [
+                  "G",
+                  "X",
+                  "J",
+                  "H",
+                  "A",
+                  "D",
+                  "L",
+                  "B",
+                  "E",
+                  "I",
+                  "C",
+                  "F",
+                  "K"
+                ],
+                "why": "Passage justificatif : Le retrait est possible le matin seulement."
+              },
+              "en": {
+                "prompt": "collection time",
+                "options": [
+                  "G",
+                  "X",
+                  "J",
+                  "H",
+                  "A",
+                  "D",
+                  "L",
+                  "B",
+                  "E",
+                  "I",
+                  "C",
+                  "F",
+                  "K"
+                ],
+                "why": "Evidence: Collection is mornings only."
+              },
+              "ar": {
+                "prompt": "وقت الاستلام",
+                "options": [
+                  "G",
+                  "X",
+                  "J",
+                  "H",
+                  "A",
+                  "D",
+                  "L",
+                  "B",
+                  "E",
+                  "I",
+                  "C",
+                  "F",
+                  "K"
+                ],
+                "why": "الدليل: الاستلام صباحا فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-16",
+            "prompt": "Geräte dürfen nicht weiterverliehen werden.",
+            "options": [
+              "G",
+              "D",
+              "B",
+              "K",
+              "L",
+              "E",
+              "I",
+              "A",
+              "J",
+              "H",
+              "F",
+              "C",
+              "X"
+            ],
+            "answer": 5,
+            "why": "Beleg: Geräte dürfen nicht weiterverliehen werden.",
+            "evidence": "Geräte dürfen nicht weiterverliehen werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Le matériel ne peut être reprêté.",
+                "options": [
+                  "G",
+                  "D",
+                  "B",
+                  "K",
+                  "L",
+                  "E",
+                  "I",
+                  "A",
+                  "J",
+                  "H",
+                  "F",
+                  "C",
+                  "X"
+                ],
+                "why": "Passage justificatif : Le matériel ne peut être reprêté."
+              },
+              "en": {
+                "prompt": "Equipment cannot be sublet.",
+                "options": [
+                  "G",
+                  "D",
+                  "B",
+                  "K",
+                  "L",
+                  "E",
+                  "I",
+                  "A",
+                  "J",
+                  "H",
+                  "F",
+                  "C",
+                  "X"
+                ],
+                "why": "Evidence: Equipment cannot be sublet."
+              },
+              "ar": {
+                "prompt": "لا تعار المعدات لطرف آخر.",
+                "options": [
+                  "G",
+                  "D",
+                  "B",
+                  "K",
+                  "L",
+                  "E",
+                  "I",
+                  "A",
+                  "J",
+                  "H",
+                  "F",
+                  "C",
+                  "X"
+                ],
+                "why": "الدليل: لا تعار المعدات لطرف آخر."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-17",
+            "prompt": "Bei Verlust ist sofort anzurufen.",
+            "options": [
+              "C",
+              "J",
+              "F",
+              "A",
+              "H",
+              "G",
+              "E",
+              "B",
+              "D",
+              "K",
+              "L",
+              "X",
+              "I"
+            ],
+            "answer": 0,
+            "why": "Beleg: Bei Verlust ist sofort anzurufen.",
+            "evidence": "Bei Verlust ist sofort anzurufen.",
+            "translations": {
+              "fr": {
+                "prompt": "En cas de perte il faut appeler aussitôt.",
+                "options": [
+                  "C",
+                  "J",
+                  "F",
+                  "A",
+                  "H",
+                  "G",
+                  "E",
+                  "B",
+                  "D",
+                  "K",
+                  "L",
+                  "X",
+                  "I"
+                ],
+                "why": "Passage justificatif : En cas de perte il faut appeler aussitôt."
+              },
+              "en": {
+                "prompt": "Loss must be reported by phone immediately.",
+                "options": [
+                  "C",
+                  "J",
+                  "F",
+                  "A",
+                  "H",
+                  "G",
+                  "E",
+                  "B",
+                  "D",
+                  "K",
+                  "L",
+                  "X",
+                  "I"
+                ],
+                "why": "Evidence: Loss must be reported by phone immediately."
+              },
+              "ar": {
+                "prompt": "يجب الاتصال فورا عند الفقد.",
+                "options": [
+                  "C",
+                  "J",
+                  "F",
+                  "A",
+                  "H",
+                  "G",
+                  "E",
+                  "B",
+                  "D",
+                  "K",
+                  "L",
+                  "X",
+                  "I"
+                ],
+                "why": "الدليل: يجب الاتصال فورا عند الفقد."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-18",
+            "prompt": "Eine Verlängerung braucht eine Bestätigung.",
+            "options": [
+              "J",
+              "A",
+              "D",
+              "X",
+              "E",
+              "H",
+              "C",
+              "F",
+              "I",
+              "B",
+              "G",
+              "K",
+              "L"
+            ],
+            "answer": 10,
+            "why": "Beleg: Eine Verlängerung braucht eine Bestätigung.",
+            "evidence": "Eine Verlängerung braucht eine Bestätigung.",
+            "translations": {
+              "fr": {
+                "prompt": "Une prolongation exige confirmation.",
+                "options": [
+                  "J",
+                  "A",
+                  "D",
+                  "X",
+                  "E",
+                  "H",
+                  "C",
+                  "F",
+                  "I",
+                  "B",
+                  "G",
+                  "K",
+                  "L"
+                ],
+                "why": "Passage justificatif : Une prolongation exige confirmation."
+              },
+              "en": {
+                "prompt": "Extensions require confirmation.",
+                "options": [
+                  "J",
+                  "A",
+                  "D",
+                  "X",
+                  "E",
+                  "H",
+                  "C",
+                  "F",
+                  "I",
+                  "B",
+                  "G",
+                  "K",
+                  "L"
+                ],
+                "why": "Evidence: Extensions require confirmation."
+              },
+              "ar": {
+                "prompt": "يتطلب التمديد تأكيدا.",
+                "options": [
+                  "J",
+                  "A",
+                  "D",
+                  "X",
+                  "E",
+                  "H",
+                  "C",
+                  "F",
+                  "I",
+                  "B",
+                  "G",
+                  "K",
+                  "L"
+                ],
+                "why": "الدليل: يتطلب التمديد تأكيدا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-19",
+            "prompt": "Tagesgebühr",
+            "options": [
+              "X",
+              "A",
+              "K",
+              "G",
+              "F",
+              "D",
+              "E",
+              "B",
+              "L",
+              "H",
+              "C",
+              "I",
+              "J"
+            ],
+            "answer": 11,
+            "why": "Beleg: Die Leihgebühr beträgt acht Euro pro Tag.",
+            "evidence": "Die Leihgebühr beträgt acht Euro pro Tag.",
+            "translations": {
+              "fr": {
+                "prompt": "tarif journalier",
+                "options": [
+                  "X",
+                  "A",
+                  "K",
+                  "G",
+                  "F",
+                  "D",
+                  "E",
+                  "B",
+                  "L",
+                  "H",
+                  "C",
+                  "I",
+                  "J"
+                ],
+                "why": "Passage justificatif : Le prêt coûte huit euros par jour."
+              },
+              "en": {
+                "prompt": "daily fee",
+                "options": [
+                  "X",
+                  "A",
+                  "K",
+                  "G",
+                  "F",
+                  "D",
+                  "E",
+                  "B",
+                  "L",
+                  "H",
+                  "C",
+                  "I",
+                  "J"
+                ],
+                "why": "Evidence: Loans cost eight euros per day."
+              },
+              "ar": {
+                "prompt": "الرسم اليومي",
+                "options": [
+                  "X",
+                  "A",
+                  "K",
+                  "G",
+                  "F",
+                  "D",
+                  "E",
+                  "B",
+                  "L",
+                  "H",
+                  "C",
+                  "I",
+                  "J"
+                ],
+                "why": "الدليل: تبلغ الرسوم ثمانية يورو يوميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-20",
+            "prompt": "Ausleihbeginn",
+            "options": [
+              "F",
+              "L",
+              "E",
+              "B",
+              "A",
+              "C",
+              "I",
+              "H",
+              "K",
+              "D",
+              "G",
+              "X",
+              "J"
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Verein verleiht Mikrofone ab Montag.",
+            "evidence": "Der Verein verleiht Mikrofone ab Montag.",
+            "translations": {
+              "fr": {
+                "prompt": "début prêt",
+                "options": [
+                  "F",
+                  "L",
+                  "E",
+                  "B",
+                  "A",
+                  "C",
+                  "I",
+                  "H",
+                  "K",
+                  "D",
+                  "G",
+                  "X",
+                  "J"
+                ],
+                "why": "Passage justificatif : L’association prête des micros dès lundi."
+              },
+              "en": {
+                "prompt": "loan start",
+                "options": [
+                  "F",
+                  "L",
+                  "E",
+                  "B",
+                  "A",
+                  "C",
+                  "I",
+                  "H",
+                  "K",
+                  "D",
+                  "G",
+                  "X",
+                  "J"
+                ],
+                "why": "Evidence: The club lends microphones from Monday."
+              },
+              "ar": {
+                "prompt": "بدء الإعارة",
+                "options": [
+                  "F",
+                  "L",
+                  "E",
+                  "B",
+                  "A",
+                  "C",
+                  "I",
+                  "H",
+                  "K",
+                  "D",
+                  "G",
+                  "X",
+                  "J"
+                ],
+                "why": "الدليل: تعير الجمعية الميكروفونات من الاثنين."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les situations aux annonces A–L ou choisissez X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "Le retour se fait au dépôt.",
+              "Les dégâts sont documentés ensemble.",
+              "En cas de perte il faut appeler aussitôt.",
+              "Le retrait est possible le matin seulement.",
+              "Le matériel ne peut être reprêté.",
+              "L’association prête des micros dès lundi.",
+              "Une prolongation exige confirmation.",
+              "L’assurance se conclut chez le loueur.",
+              "Le prêt coûte huit euros par jour.",
+              "Il faut présenter une pièce d’identité.",
+              "La caution est rendue au retour.",
+              "Les micros se testent au local associatif."
+            ]
+          },
+          "en": {
+            "instruction": "Match situations to notices A–L or choose X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "Returns are at the depot.",
+              "Damage is documented jointly.",
+              "Loss must be reported by phone immediately.",
+              "Collection is mornings only.",
+              "Equipment cannot be sublet.",
+              "The club lends microphones from Monday.",
+              "Extensions require confirmation.",
+              "Insurance is arranged with the rental office.",
+              "Loans cost eight euros per day.",
+              "ID must be shown.",
+              "Deposits are refunded on return.",
+              "Microphones can be tested at the club house."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق المواقف مع الإعلانات A–L أو اختر X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "الإرجاع في المستودع.",
+              "توثق الأضرار معا.",
+              "يجب الاتصال فورا عند الفقد.",
+              "الاستلام صباحا فقط.",
+              "لا تعار المعدات لطرف آخر.",
+              "تعير الجمعية الميكروفونات من الاثنين.",
+              "يتطلب التمديد تأكيدا.",
+              "يبرم التأمين لدى المؤجر.",
+              "تبلغ الرسوم ثمانية يورو يوميا.",
+              "تلزم هوية.",
+              "يرد التأمين عند الإرجاع.",
+              "يمكن اختبار الميكروفونات في مقر الجمعية."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Die Rückgabe erfolgt im Lager."
+          },
+          {
+            "title": "B",
+            "body": "Schäden werden gemeinsam dokumentiert."
+          },
+          {
+            "title": "C",
+            "body": "Bei Verlust ist sofort anzurufen."
+          },
+          {
+            "title": "D",
+            "body": "Abholung ist nur vormittags möglich."
+          },
+          {
+            "title": "E",
+            "body": "Geräte dürfen nicht weiterverliehen werden."
+          },
+          {
+            "title": "F",
+            "body": "Der Verein verleiht Mikrofone ab Montag."
+          },
+          {
+            "title": "G",
+            "body": "Eine Verlängerung braucht eine Bestätigung."
+          },
+          {
+            "title": "H",
+            "body": "Die Versicherung wird beim Vermieter abgeschlossen."
+          },
+          {
+            "title": "I",
+            "body": "Die Leihgebühr beträgt acht Euro pro Tag."
+          },
+          {
+            "title": "J",
+            "body": "Ein Ausweis muss vorgelegt werden."
+          },
+          {
+            "title": "K",
+            "body": "Die Kaution wird nach Rückgabe erstattet."
+          },
+          {
+            "title": "L",
+            "body": "Mikrofone können im Vereinsheim getestet werden."
+          }
+        ]
+      }
+    ]
+  },
+  "sprachbausteine": {
+    "skill": "sprachbausteine",
+    "title": "sprachbausteine",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Grammatik",
+        "instruction": "Ergänzen Sie die zehn Lücken.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-21",
+            "prompt": "Obwohl die Nachfrage steigt, ___ die Bibliothek vorerst geschlossen.",
+            "options": [
+              "bleibt",
+              "bleiben",
+              "geblieben"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Hauptsatz steht das finite Verb an zweiter Stelle.",
+            "evidence": "Im Hauptsatz steht das finite Verb an zweiter Stelle.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Obwohl die Nachfrage steigt, ___ die Bibliothek vorerst geschlossen.",
+                "options": [
+                  "bleibt",
+                  "bleiben",
+                  "geblieben"
+                ],
+                "why": "Passage justificatif : Dans une principale, le verbe conjugué occupe la deuxième position."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Obwohl die Nachfrage steigt, ___ die Bibliothek vorerst geschlossen.",
+                "options": [
+                  "bleibt",
+                  "bleiben",
+                  "geblieben"
+                ],
+                "why": "Evidence: In a main clause the finite verb occupies second position."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Obwohl die Nachfrage steigt, ___ die Bibliothek vorerst geschlossen.",
+                "options": [
+                  "bleibt",
+                  "bleiben",
+                  "geblieben"
+                ],
+                "why": "الدليل: في الجملة الرئيسية يأتي الفعل المصرف في الموضع الثاني."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-22",
+            "prompt": "Die Leitung wartet darauf, ___ die Stadt den Antrag genehmigt.",
+            "options": [
+              "obwohl",
+              "dass",
+              "als"
+            ],
+            "answer": 1,
+            "why": "Beleg: Nach einem Verb des Wartens, Hoffens oder Prüfens kann ein dass-Satz den Inhalt nennen.",
+            "evidence": "Nach einem Verb des Wartens, Hoffens oder Prüfens kann ein dass-Satz den Inhalt nennen.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Leitung wartet darauf, ___ die Stadt den Antrag genehmigt.",
+                "options": [
+                  "obwohl",
+                  "dass",
+                  "als"
+                ],
+                "why": "Passage justificatif : Une subordonnée en dass précise le contenu de l’attente ou de l’espoir."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Leitung wartet darauf, ___ die Stadt den Antrag genehmigt.",
+                "options": [
+                  "obwohl",
+                  "dass",
+                  "als"
+                ],
+                "why": "Evidence: A dass-clause can state what is hoped or awaited."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Leitung wartet darauf, ___ die Stadt den Antrag genehmigt.",
+                "options": [
+                  "obwohl",
+                  "dass",
+                  "als"
+                ],
+                "why": "الدليل: توضح جملة dass مضمون الأمل أو الانتظار."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-23",
+            "prompt": "Die Bücher, ___ wir gestern bestellt haben, fehlen noch.",
+            "options": [
+              "die",
+              "denen",
+              "deren"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "evidence": "Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Bücher, ___ wir gestern bestellt haben, fehlen noch.",
+                "options": [
+                  "die",
+                  "denen",
+                  "deren"
+                ],
+                "why": "Passage justificatif : Le cas du relatif dépend de sa fonction dans la relative."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Bücher, ___ wir gestern bestellt haben, fehlen noch.",
+                "options": [
+                  "die",
+                  "denen",
+                  "deren"
+                ],
+                "why": "Evidence: The relative pronoun’s case depends on its role in the relative clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Bücher, ___ wir gestern bestellt haben, fehlen noch.",
+                "options": [
+                  "die",
+                  "denen",
+                  "deren"
+                ],
+                "why": "الدليل: تتحدد حالة ضمير الوصل حسب وظيفته في جملة الوصل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-24",
+            "prompt": "Es wäre sinnvoll, die Öffnungszeiten ___ verlängern.",
+            "options": [
+              "zu",
+              "um",
+              "damit"
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "evidence": "Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Es wäre sinnvoll, die Öffnungszeiten ___ verlängern.",
+                "options": [
+                  "zu",
+                  "um",
+                  "damit"
+                ],
+                "why": "Passage justificatif : L’infinitif avec zu complète ici la construction principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Es wäre sinnvoll, die Öffnungszeiten ___ verlängern.",
+                "options": [
+                  "zu",
+                  "um",
+                  "damit"
+                ],
+                "why": "Evidence: The zu-infinitive completes the governing construction here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Es wäre sinnvoll, die Öffnungszeiten ___ verlängern.",
+                "options": [
+                  "zu",
+                  "um",
+                  "damit"
+                ],
+                "why": "الدليل: يكمل المصدر مع zu التركيب الرئيسي هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-25",
+            "prompt": "Wir hätten länger gelesen, wenn das Haus offen gewesen ___.",
+            "options": [
+              "wird",
+              "wäre",
+              "ist"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "evidence": "Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Wir hätten länger gelesen, wenn das Haus offen gewesen ___.",
+                "options": [
+                  "wird",
+                  "wäre",
+                  "ist"
+                ],
+                "why": "Passage justificatif : La condition irréelle appelle ici le subjonctif allemand II dans la principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Wir hätten länger gelesen, wenn das Haus offen gewesen ___.",
+                "options": [
+                  "wird",
+                  "wäre",
+                  "ist"
+                ],
+                "why": "Evidence: The unreal condition requires the subjunctive II in the main clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Wir hätten länger gelesen, wenn das Haus offen gewesen ___.",
+                "options": [
+                  "wird",
+                  "wäre",
+                  "ist"
+                ],
+                "why": "الدليل: يتطلب الشرط غير الواقعي صيغة Konjunktiv II في الجملة الرئيسية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-26",
+            "prompt": "Wegen ___ Umbaus ist der Saal gesperrt.",
+            "options": [
+              "des",
+              "dem",
+              "der"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "evidence": "Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Wegen ___ Umbaus ist der Saal gesperrt.",
+                "options": [
+                  "des",
+                  "dem",
+                  "der"
+                ],
+                "why": "Passage justificatif : La préposition régit ici le génitif en allemand standard."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Wegen ___ Umbaus ist der Saal gesperrt.",
+                "options": [
+                  "des",
+                  "dem",
+                  "der"
+                ],
+                "why": "Evidence: The preposition takes the genitive in standard German here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Wegen ___ Umbaus ist der Saal gesperrt.",
+                "options": [
+                  "des",
+                  "dem",
+                  "der"
+                ],
+                "why": "الدليل: تتطلب أداة الجر المضاف إليه في الألمانية المعيارية هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-27",
+            "prompt": "Der Raum ist größer, ___ wir angenommen hatten.",
+            "options": [
+              "wie",
+              "wenn",
+              "als"
+            ],
+            "answer": 2,
+            "why": "Beleg: Nach einem Komparativ leitet als den Vergleich ein.",
+            "evidence": "Nach einem Komparativ leitet als den Vergleich ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Raum ist größer, ___ wir angenommen hatten.",
+                "options": [
+                  "wie",
+                  "wenn",
+                  "als"
+                ],
+                "why": "Passage justificatif : Après un comparatif, als introduit la comparaison."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Raum ist größer, ___ wir angenommen hatten.",
+                "options": [
+                  "wie",
+                  "wenn",
+                  "als"
+                ],
+                "why": "Evidence: After a comparative, als introduces the comparison."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Raum ist größer, ___ wir angenommen hatten.",
+                "options": [
+                  "wie",
+                  "wenn",
+                  "als"
+                ],
+                "why": "الدليل: بعد صيغة المقارنة تقدم als المقارنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-28",
+            "prompt": "Die Ausweise müssen am Eingang gezeigt ___.",
+            "options": [
+              "werden",
+              "wären",
+              "worden"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "evidence": "Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Ausweise müssen am Eingang gezeigt ___.",
+                "options": [
+                  "werden",
+                  "wären",
+                  "worden"
+                ],
+                "why": "Passage justificatif : Au passif avec un modal, le participe II s’associe à l’infinitif werden."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Ausweise müssen am Eingang gezeigt ___.",
+                "options": [
+                  "werden",
+                  "wären",
+                  "worden"
+                ],
+                "why": "Evidence: In the modal passive, the past participle is followed by infinitive werden."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Ausweise müssen am Eingang gezeigt ___.",
+                "options": [
+                  "werden",
+                  "wären",
+                  "worden"
+                ],
+                "why": "الدليل: في المبني للمجهول مع فعل ناقص يأتي اسم المفعول مع المصدر werden."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-29",
+            "prompt": "Die Nutzer können sich ___ eine Führung anmelden.",
+            "options": [
+              "für",
+              "ohne",
+              "gegen"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "evidence": "Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Nutzer können sich ___ eine Führung anmelden.",
+                "options": [
+                  "für",
+                  "ohne",
+                  "gegen"
+                ],
+                "why": "Passage justificatif : Le verbe ou l’adjectif exige ici une préposition fixe et le cas qui suit."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Nutzer können sich ___ eine Führung anmelden.",
+                "options": [
+                  "für",
+                  "ohne",
+                  "gegen"
+                ],
+                "why": "Evidence: The verb or adjective requires a fixed preposition here; note the following case."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Nutzer können sich ___ eine Führung anmelden.",
+                "options": [
+                  "für",
+                  "ohne",
+                  "gegen"
+                ],
+                "why": "الدليل: يتطلب الفعل أو الصفة حرف جر ثابتا، مع الانتباه للحالة التالية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-30",
+            "prompt": "Seit die Räume renoviert wurden, ___ sie heller.",
+            "options": [
+              "wirken",
+              "wirkte",
+              "gewirkt"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Hauptsatz steht das finite Verb an zweiter Stelle.",
+            "evidence": "Im Hauptsatz steht das finite Verb an zweiter Stelle.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Seit die Räume renoviert wurden, ___ sie heller.",
+                "options": [
+                  "wirken",
+                  "wirkte",
+                  "gewirkt"
+                ],
+                "why": "Passage justificatif : Dans une principale, le verbe conjugué occupe la deuxième position."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Seit die Räume renoviert wurden, ___ sie heller.",
+                "options": [
+                  "wirken",
+                  "wirkte",
+                  "gewirkt"
+                ],
+                "why": "Evidence: In a main clause the finite verb occupies second position."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Seit die Räume renoviert wurden, ___ sie heller.",
+                "options": [
+                  "wirken",
+                  "wirkte",
+                  "gewirkt"
+                ],
+                "why": "الدليل: في الجملة الرئيسية يأتي الفعل المصرف في الموضع الثاني."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les dix lacunes.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "Malgré la demande croissante, la bibliothèque reste provisoirement fermée.\nLa direction attend que la ville autorise la demande.\nLes livres que nous avons commandés hier manquent encore.\nIl serait judicieux de prolonger les horaires.\nNous aurions lu plus longtemps si le bâtiment était resté ouvert.\nÀ cause des travaux, la salle est fermée.\nLa salle est plus grande que nous ne le pensions.\nLes cartes doivent être présentées à l’entrée.\nLes usagers peuvent s’inscrire à une visite.\nDepuis la rénovation, les salles paraissent plus claires."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the ten gaps.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "Although demand is rising, the library remains closed for now.\nManagement is waiting for the town to approve the application.\nThe books we ordered yesterday are still missing.\nIt would be sensible to extend opening hours.\nWe would have read longer if the building had been open.\nThe hall is closed because of the alterations.\nThe room is larger than we thought.\nCards must be shown at the entrance.\nUsers can register for a tour.\nThe rooms look brighter since the renovation."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الفراغات العشرة.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "رغم تزايد الطلب تبقى المكتبة مغلقة مؤقتا.\nتنتظر الإدارة موافقة المدينة على الطلب.\nالكتب التي طلبناها أمس لا تزال مفقودة.\nسيكون تمديد ساعات العمل معقولا.\nكنا سنقرأ مدة أطول لو كان المبنى مفتوحا.\nالقاعة مغلقة بسبب الترميم.\nالغرفة أكبر مما توقعنا.\nيجب إظهار البطاقات عند المدخل.\nيمكن للمستخدمين التسجيل لجولة.\nتبدو القاعات أكثر إشراقا منذ الترميم."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "E-Mail · Grammatik",
+            "body": "Guten Tag,\nObwohl die Nachfrage steigt, ___ (1) die Bibliothek vorerst geschlossen.\nDie Leitung wartet darauf, ___ (2) die Stadt den Antrag genehmigt.\nDie Bücher, ___ (3) wir gestern bestellt haben, fehlen noch.\nEs wäre sinnvoll, die Öffnungszeiten ___ (4) verlängern.\nWir hätten länger gelesen, wenn das Haus offen gewesen ___ (5).\nWegen ___ (6) Umbaus ist der Saal gesperrt.\nDer Raum ist größer, ___ (7) wir angenommen hatten.\nDie Ausweise müssen am Eingang gezeigt ___ (8).\nDie Nutzer können sich ___ (9) eine Führung anmelden.\nSeit die Räume renoviert wurden, ___ (10) sie heller.\nMit freundlichen Grüßen"
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Lexik",
+        "instruction": "Ordnen Sie die Wörter den Lücken zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-31",
+            "prompt": "Für die neue Lernzone wurde ein Buchungssystem ___.",
+            "options": [
+              "getragen",
+              "verlängern",
+              "zurückgegeben",
+              "eingeführt",
+              "erforderlich",
+              "ausleihen",
+              "abholen",
+              "zugänglich",
+              "überprüft",
+              "verkürzt",
+              "erfasst",
+              "ersetzen",
+              "genehmigen",
+              "veröffentlichen",
+              "vergeben"
+            ],
+            "answer": 3,
+            "why": "Beleg: Im Satz passt „eingeführt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „eingeführt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Für die neue Lernzone wurde ein Buchungssystem ___.",
+                "options": [
+                  "getragen",
+                  "verlängern",
+                  "zurückgegeben",
+                  "eingeführt",
+                  "erforderlich",
+                  "ausleihen",
+                  "abholen",
+                  "zugänglich",
+                  "überprüft",
+                  "verkürzt",
+                  "erfasst",
+                  "ersetzen",
+                  "genehmigen",
+                  "veröffentlichen",
+                  "vergeben"
+                ],
+                "why": "Passage justificatif : La forme « eingeführt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Für die neue Lernzone wurde ein Buchungssystem ___.",
+                "options": [
+                  "getragen",
+                  "verlängern",
+                  "zurückgegeben",
+                  "eingeführt",
+                  "erforderlich",
+                  "ausleihen",
+                  "abholen",
+                  "zugänglich",
+                  "überprüft",
+                  "verkürzt",
+                  "erfasst",
+                  "ersetzen",
+                  "genehmigen",
+                  "veröffentlichen",
+                  "vergeben"
+                ],
+                "why": "Evidence: “eingeführt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Für die neue Lernzone wurde ein Buchungssystem ___.",
+                "options": [
+                  "getragen",
+                  "verlängern",
+                  "zurückgegeben",
+                  "eingeführt",
+                  "erforderlich",
+                  "ausleihen",
+                  "abholen",
+                  "zugänglich",
+                  "überprüft",
+                  "verkürzt",
+                  "erfasst",
+                  "ersetzen",
+                  "genehmigen",
+                  "veröffentlichen",
+                  "vergeben"
+                ],
+                "why": "الدليل: تناسب «eingeführt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-32",
+            "prompt": "Die Auslastung wurde zwei Wochen lang ___.",
+            "options": [
+              "getragen",
+              "erforderlich",
+              "verlängern",
+              "abholen",
+              "erfasst",
+              "veröffentlichen",
+              "zurückgegeben",
+              "verkürzt",
+              "vergeben",
+              "ersetzen",
+              "zugänglich",
+              "genehmigen",
+              "ausleihen",
+              "überprüft",
+              "eingeführt"
+            ],
+            "answer": 4,
+            "why": "Beleg: Im Satz passt „erfasst“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „erfasst“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Auslastung wurde zwei Wochen lang ___.",
+                "options": [
+                  "getragen",
+                  "erforderlich",
+                  "verlängern",
+                  "abholen",
+                  "erfasst",
+                  "veröffentlichen",
+                  "zurückgegeben",
+                  "verkürzt",
+                  "vergeben",
+                  "ersetzen",
+                  "zugänglich",
+                  "genehmigen",
+                  "ausleihen",
+                  "überprüft",
+                  "eingeführt"
+                ],
+                "why": "Passage justificatif : La forme « erfasst » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Auslastung wurde zwei Wochen lang ___.",
+                "options": [
+                  "getragen",
+                  "erforderlich",
+                  "verlängern",
+                  "abholen",
+                  "erfasst",
+                  "veröffentlichen",
+                  "zurückgegeben",
+                  "verkürzt",
+                  "vergeben",
+                  "ersetzen",
+                  "zugänglich",
+                  "genehmigen",
+                  "ausleihen",
+                  "überprüft",
+                  "eingeführt"
+                ],
+                "why": "Evidence: “erfasst” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Auslastung wurde zwei Wochen lang ___.",
+                "options": [
+                  "getragen",
+                  "erforderlich",
+                  "verlängern",
+                  "abholen",
+                  "erfasst",
+                  "veröffentlichen",
+                  "zurückgegeben",
+                  "verkürzt",
+                  "vergeben",
+                  "ersetzen",
+                  "zugänglich",
+                  "genehmigen",
+                  "ausleihen",
+                  "überprüft",
+                  "eingeführt"
+                ],
+                "why": "الدليل: تناسب «erfasst» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-33",
+            "prompt": "Ungenutzte Plätze können wieder ___.",
+            "options": [
+              "getragen",
+              "zurückgegeben",
+              "genehmigen",
+              "eingeführt",
+              "veröffentlichen",
+              "verkürzt",
+              "ersetzen",
+              "ausleihen",
+              "verlängern",
+              "zugänglich",
+              "überprüft",
+              "abholen",
+              "vergeben",
+              "erforderlich",
+              "erfasst"
+            ],
+            "answer": 12,
+            "why": "Beleg: Im Satz passt „vergeben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „vergeben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Ungenutzte Plätze können wieder ___.",
+                "options": [
+                  "getragen",
+                  "zurückgegeben",
+                  "genehmigen",
+                  "eingeführt",
+                  "veröffentlichen",
+                  "verkürzt",
+                  "ersetzen",
+                  "ausleihen",
+                  "verlängern",
+                  "zugänglich",
+                  "überprüft",
+                  "abholen",
+                  "vergeben",
+                  "erforderlich",
+                  "erfasst"
+                ],
+                "why": "Passage justificatif : La forme « vergeben » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Ungenutzte Plätze können wieder ___.",
+                "options": [
+                  "getragen",
+                  "zurückgegeben",
+                  "genehmigen",
+                  "eingeführt",
+                  "veröffentlichen",
+                  "verkürzt",
+                  "ersetzen",
+                  "ausleihen",
+                  "verlängern",
+                  "zugänglich",
+                  "überprüft",
+                  "abholen",
+                  "vergeben",
+                  "erforderlich",
+                  "erfasst"
+                ],
+                "why": "Evidence: “vergeben” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Ungenutzte Plätze können wieder ___.",
+                "options": [
+                  "getragen",
+                  "zurückgegeben",
+                  "genehmigen",
+                  "eingeführt",
+                  "veröffentlichen",
+                  "verkürzt",
+                  "ersetzen",
+                  "ausleihen",
+                  "verlängern",
+                  "zugänglich",
+                  "überprüft",
+                  "abholen",
+                  "vergeben",
+                  "erforderlich",
+                  "erfasst"
+                ],
+                "why": "الدليل: تناسب «vergeben» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-34",
+            "prompt": "Die Frist wurde um zehn Minuten ___.",
+            "options": [
+              "abholen",
+              "überprüft",
+              "erforderlich",
+              "eingeführt",
+              "veröffentlichen",
+              "zugänglich",
+              "zurückgegeben",
+              "verlängern",
+              "ausleihen",
+              "ersetzen",
+              "vergeben",
+              "getragen",
+              "erfasst",
+              "verkürzt",
+              "genehmigen"
+            ],
+            "answer": 13,
+            "why": "Beleg: Im Satz passt „verkürzt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „verkürzt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Frist wurde um zehn Minuten ___.",
+                "options": [
+                  "abholen",
+                  "überprüft",
+                  "erforderlich",
+                  "eingeführt",
+                  "veröffentlichen",
+                  "zugänglich",
+                  "zurückgegeben",
+                  "verlängern",
+                  "ausleihen",
+                  "ersetzen",
+                  "vergeben",
+                  "getragen",
+                  "erfasst",
+                  "verkürzt",
+                  "genehmigen"
+                ],
+                "why": "Passage justificatif : La forme « verkürzt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Frist wurde um zehn Minuten ___.",
+                "options": [
+                  "abholen",
+                  "überprüft",
+                  "erforderlich",
+                  "eingeführt",
+                  "veröffentlichen",
+                  "zugänglich",
+                  "zurückgegeben",
+                  "verlängern",
+                  "ausleihen",
+                  "ersetzen",
+                  "vergeben",
+                  "getragen",
+                  "erfasst",
+                  "verkürzt",
+                  "genehmigen"
+                ],
+                "why": "Evidence: “verkürzt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Frist wurde um zehn Minuten ___.",
+                "options": [
+                  "abholen",
+                  "überprüft",
+                  "erforderlich",
+                  "eingeführt",
+                  "veröffentlichen",
+                  "zugänglich",
+                  "zurückgegeben",
+                  "verlängern",
+                  "ausleihen",
+                  "ersetzen",
+                  "vergeben",
+                  "getragen",
+                  "erfasst",
+                  "verkürzt",
+                  "genehmigen"
+                ],
+                "why": "الدليل: تناسب «verkürzt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-35",
+            "prompt": "Die Kosten hat die Stadt ___.",
+            "options": [
+              "verlängern",
+              "vergeben",
+              "abholen",
+              "zurückgegeben",
+              "erfasst",
+              "eingeführt",
+              "überprüft",
+              "ersetzen",
+              "getragen",
+              "verkürzt",
+              "ausleihen",
+              "genehmigen",
+              "veröffentlichen",
+              "erforderlich",
+              "zugänglich"
+            ],
+            "answer": 8,
+            "why": "Beleg: Im Satz passt „getragen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „getragen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Kosten hat die Stadt ___.",
+                "options": [
+                  "verlängern",
+                  "vergeben",
+                  "abholen",
+                  "zurückgegeben",
+                  "erfasst",
+                  "eingeführt",
+                  "überprüft",
+                  "ersetzen",
+                  "getragen",
+                  "verkürzt",
+                  "ausleihen",
+                  "genehmigen",
+                  "veröffentlichen",
+                  "erforderlich",
+                  "zugänglich"
+                ],
+                "why": "Passage justificatif : La forme « getragen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Kosten hat die Stadt ___.",
+                "options": [
+                  "verlängern",
+                  "vergeben",
+                  "abholen",
+                  "zurückgegeben",
+                  "erfasst",
+                  "eingeführt",
+                  "überprüft",
+                  "ersetzen",
+                  "getragen",
+                  "verkürzt",
+                  "ausleihen",
+                  "genehmigen",
+                  "veröffentlichen",
+                  "erforderlich",
+                  "zugänglich"
+                ],
+                "why": "Evidence: “getragen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Kosten hat die Stadt ___.",
+                "options": [
+                  "verlängern",
+                  "vergeben",
+                  "abholen",
+                  "zurückgegeben",
+                  "erfasst",
+                  "eingeführt",
+                  "überprüft",
+                  "ersetzen",
+                  "getragen",
+                  "verkürzt",
+                  "ausleihen",
+                  "genehmigen",
+                  "veröffentlichen",
+                  "erforderlich",
+                  "zugänglich"
+                ],
+                "why": "الدليل: تناسب «getragen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-36",
+            "prompt": "Geräte werden am Schalter ___.",
+            "options": [
+              "überprüft",
+              "veröffentlichen",
+              "zurückgegeben",
+              "zugänglich",
+              "verlängern",
+              "erforderlich",
+              "getragen",
+              "ausleihen",
+              "erfasst",
+              "abholen",
+              "eingeführt",
+              "genehmigen",
+              "verkürzt",
+              "vergeben",
+              "ersetzen"
+            ],
+            "answer": 2,
+            "why": "Beleg: Im Satz passt „zurückgegeben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „zurückgegeben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Geräte werden am Schalter ___.",
+                "options": [
+                  "überprüft",
+                  "veröffentlichen",
+                  "zurückgegeben",
+                  "zugänglich",
+                  "verlängern",
+                  "erforderlich",
+                  "getragen",
+                  "ausleihen",
+                  "erfasst",
+                  "abholen",
+                  "eingeführt",
+                  "genehmigen",
+                  "verkürzt",
+                  "vergeben",
+                  "ersetzen"
+                ],
+                "why": "Passage justificatif : La forme « zurückgegeben » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Geräte werden am Schalter ___.",
+                "options": [
+                  "überprüft",
+                  "veröffentlichen",
+                  "zurückgegeben",
+                  "zugänglich",
+                  "verlängern",
+                  "erforderlich",
+                  "getragen",
+                  "ausleihen",
+                  "erfasst",
+                  "abholen",
+                  "eingeführt",
+                  "genehmigen",
+                  "verkürzt",
+                  "vergeben",
+                  "ersetzen"
+                ],
+                "why": "Evidence: “zurückgegeben” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Geräte werden am Schalter ___.",
+                "options": [
+                  "überprüft",
+                  "veröffentlichen",
+                  "zurückgegeben",
+                  "zugänglich",
+                  "verlängern",
+                  "erforderlich",
+                  "getragen",
+                  "ausleihen",
+                  "erfasst",
+                  "abholen",
+                  "eingeführt",
+                  "genehmigen",
+                  "verkürzt",
+                  "vergeben",
+                  "ersetzen"
+                ],
+                "why": "الدليل: تناسب «zurückgegeben» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-37",
+            "prompt": "Für Gruppenräume ist eine Anmeldung ___.",
+            "options": [
+              "erforderlich",
+              "verlängern",
+              "zugänglich",
+              "getragen",
+              "ersetzen",
+              "zurückgegeben",
+              "verkürzt",
+              "ausleihen",
+              "vergeben",
+              "veröffentlichen",
+              "genehmigen",
+              "überprüft",
+              "erfasst",
+              "abholen",
+              "eingeführt"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Satz passt „erforderlich“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „erforderlich“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Für Gruppenräume ist eine Anmeldung ___.",
+                "options": [
+                  "erforderlich",
+                  "verlängern",
+                  "zugänglich",
+                  "getragen",
+                  "ersetzen",
+                  "zurückgegeben",
+                  "verkürzt",
+                  "ausleihen",
+                  "vergeben",
+                  "veröffentlichen",
+                  "genehmigen",
+                  "überprüft",
+                  "erfasst",
+                  "abholen",
+                  "eingeführt"
+                ],
+                "why": "Passage justificatif : La forme « erforderlich » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Für Gruppenräume ist eine Anmeldung ___.",
+                "options": [
+                  "erforderlich",
+                  "verlängern",
+                  "zugänglich",
+                  "getragen",
+                  "ersetzen",
+                  "zurückgegeben",
+                  "verkürzt",
+                  "ausleihen",
+                  "vergeben",
+                  "veröffentlichen",
+                  "genehmigen",
+                  "überprüft",
+                  "erfasst",
+                  "abholen",
+                  "eingeführt"
+                ],
+                "why": "Evidence: “erforderlich” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Für Gruppenräume ist eine Anmeldung ___.",
+                "options": [
+                  "erforderlich",
+                  "verlängern",
+                  "zugänglich",
+                  "getragen",
+                  "ersetzen",
+                  "zurückgegeben",
+                  "verkürzt",
+                  "ausleihen",
+                  "vergeben",
+                  "veröffentlichen",
+                  "genehmigen",
+                  "überprüft",
+                  "erfasst",
+                  "abholen",
+                  "eingeführt"
+                ],
+                "why": "الدليل: تناسب «erforderlich» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-38",
+            "prompt": "Einzelplätze bleiben frei ___.",
+            "options": [
+              "ausleihen",
+              "erfasst",
+              "verkürzt",
+              "getragen",
+              "zurückgegeben",
+              "abholen",
+              "veröffentlichen",
+              "eingeführt",
+              "genehmigen",
+              "überprüft",
+              "zugänglich",
+              "verlängern",
+              "ersetzen",
+              "vergeben",
+              "erforderlich"
+            ],
+            "answer": 10,
+            "why": "Beleg: Im Satz passt „zugänglich“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „zugänglich“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Einzelplätze bleiben frei ___.",
+                "options": [
+                  "ausleihen",
+                  "erfasst",
+                  "verkürzt",
+                  "getragen",
+                  "zurückgegeben",
+                  "abholen",
+                  "veröffentlichen",
+                  "eingeführt",
+                  "genehmigen",
+                  "überprüft",
+                  "zugänglich",
+                  "verlängern",
+                  "ersetzen",
+                  "vergeben",
+                  "erforderlich"
+                ],
+                "why": "Passage justificatif : La forme « zugänglich » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Einzelplätze bleiben frei ___.",
+                "options": [
+                  "ausleihen",
+                  "erfasst",
+                  "verkürzt",
+                  "getragen",
+                  "zurückgegeben",
+                  "abholen",
+                  "veröffentlichen",
+                  "eingeführt",
+                  "genehmigen",
+                  "überprüft",
+                  "zugänglich",
+                  "verlängern",
+                  "ersetzen",
+                  "vergeben",
+                  "erforderlich"
+                ],
+                "why": "Evidence: “zugänglich” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Einzelplätze bleiben frei ___.",
+                "options": [
+                  "ausleihen",
+                  "erfasst",
+                  "verkürzt",
+                  "getragen",
+                  "zurückgegeben",
+                  "abholen",
+                  "veröffentlichen",
+                  "eingeführt",
+                  "genehmigen",
+                  "überprüft",
+                  "zugänglich",
+                  "verlängern",
+                  "ersetzen",
+                  "vergeben",
+                  "erforderlich"
+                ],
+                "why": "الدليل: تناسب «zugänglich» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-39",
+            "prompt": "Die Ergebnisse werden im Winter ___.",
+            "options": [
+              "getragen",
+              "überprüft",
+              "abholen",
+              "verlängern",
+              "vergeben",
+              "erfasst",
+              "ausleihen",
+              "zugänglich",
+              "ersetzen",
+              "verkürzt",
+              "genehmigen",
+              "veröffentlichen",
+              "erforderlich",
+              "zurückgegeben",
+              "eingeführt"
+            ],
+            "answer": 1,
+            "why": "Beleg: Im Satz passt „überprüft“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „überprüft“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Ergebnisse werden im Winter ___.",
+                "options": [
+                  "getragen",
+                  "überprüft",
+                  "abholen",
+                  "verlängern",
+                  "vergeben",
+                  "erfasst",
+                  "ausleihen",
+                  "zugänglich",
+                  "ersetzen",
+                  "verkürzt",
+                  "genehmigen",
+                  "veröffentlichen",
+                  "erforderlich",
+                  "zurückgegeben",
+                  "eingeführt"
+                ],
+                "why": "Passage justificatif : La forme « überprüft » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Ergebnisse werden im Winter ___.",
+                "options": [
+                  "getragen",
+                  "überprüft",
+                  "abholen",
+                  "verlängern",
+                  "vergeben",
+                  "erfasst",
+                  "ausleihen",
+                  "zugänglich",
+                  "ersetzen",
+                  "verkürzt",
+                  "genehmigen",
+                  "veröffentlichen",
+                  "erforderlich",
+                  "zurückgegeben",
+                  "eingeführt"
+                ],
+                "why": "Evidence: “überprüft” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Ergebnisse werden im Winter ___.",
+                "options": [
+                  "getragen",
+                  "überprüft",
+                  "abholen",
+                  "verlängern",
+                  "vergeben",
+                  "erfasst",
+                  "ausleihen",
+                  "zugänglich",
+                  "ersetzen",
+                  "verkürzt",
+                  "genehmigen",
+                  "veröffentlichen",
+                  "erforderlich",
+                  "zurückgegeben",
+                  "eingeführt"
+                ],
+                "why": "الدليل: تناسب «überprüft» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-40",
+            "prompt": "Die Leitung muss Lesungen schriftlich ___.",
+            "options": [
+              "veröffentlichen",
+              "zurückgegeben",
+              "zugänglich",
+              "überprüft",
+              "ersetzen",
+              "vergeben",
+              "ausleihen",
+              "verlängern",
+              "erforderlich",
+              "verkürzt",
+              "eingeführt",
+              "genehmigen",
+              "erfasst",
+              "abholen",
+              "getragen"
+            ],
+            "answer": 11,
+            "why": "Beleg: Im Satz passt „genehmigen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „genehmigen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Leitung muss Lesungen schriftlich ___.",
+                "options": [
+                  "veröffentlichen",
+                  "zurückgegeben",
+                  "zugänglich",
+                  "überprüft",
+                  "ersetzen",
+                  "vergeben",
+                  "ausleihen",
+                  "verlängern",
+                  "erforderlich",
+                  "verkürzt",
+                  "eingeführt",
+                  "genehmigen",
+                  "erfasst",
+                  "abholen",
+                  "getragen"
+                ],
+                "why": "Passage justificatif : La forme « genehmigen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Leitung muss Lesungen schriftlich ___.",
+                "options": [
+                  "veröffentlichen",
+                  "zurückgegeben",
+                  "zugänglich",
+                  "überprüft",
+                  "ersetzen",
+                  "vergeben",
+                  "ausleihen",
+                  "verlängern",
+                  "erforderlich",
+                  "verkürzt",
+                  "eingeführt",
+                  "genehmigen",
+                  "erfasst",
+                  "abholen",
+                  "getragen"
+                ],
+                "why": "Evidence: “genehmigen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Leitung muss Lesungen schriftlich ___.",
+                "options": [
+                  "veröffentlichen",
+                  "zurückgegeben",
+                  "zugänglich",
+                  "überprüft",
+                  "ersetzen",
+                  "vergeben",
+                  "ausleihen",
+                  "verlängern",
+                  "erforderlich",
+                  "verkürzt",
+                  "eingeführt",
+                  "genehmigen",
+                  "erfasst",
+                  "abholen",
+                  "getragen"
+                ],
+                "why": "الدليل: تناسب «genehmigen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les mots aux lacunes. Cinq restent.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "Un système de réservation a été introduit pour la nouvelle zone d’étude.\nLe taux d’occupation a été suivi pendant deux semaines.\nLes places inutilisées peuvent être réattribuées.\nLe délai a été raccourci de dix minutes.\nLa ville a pris les frais en charge.\nLes appareils sont rendus au guichet.\nUne inscription est nécessaire pour les salles de groupe.\nLes places individuelles restent accessibles librement.\nLes résultats seront vérifiés en hiver.\nLa direction doit autoriser les lectures par écrit."
+            ]
+          },
+          "en": {
+            "instruction": "Match words to gaps. Five remain unused.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "A booking system was introduced for the new study area.\nOccupancy was tracked for two weeks.\nUnused seats can be reassigned.\nThe deadline was shortened by ten minutes.\nThe city covered the costs.\nDevices are returned at the desk.\nGroup rooms require registration.\nIndividual seats remain freely accessible.\nThe results will be checked in winter.\nManagement must approve readings in writing."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق الكلمات بالفراغات وتبقى خمس كلمات.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "أدخل نظام حجز لمنطقة الدراسة الجديدة.\nرصد معدل الإشغال لمدة أسبوعين.\nيمكن إعادة تخصيص الأماكن غير المستخدمة.\nقلصت المهلة عشر دقائق.\nتحملت المدينة التكاليف.\nتعاد الأجهزة إلى المكتب.\nيلزم التسجيل لقاعات المجموعات.\nتبقى الأماكن الفردية متاحة بحرية.\nستراجع النتائج في الشتاء.\nيجب أن توافق الإدارة على القراءات كتابيا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Text · Lexik",
+            "body": "Für die neue Lernzone wurde ein Buchungssystem ___ (1).\nDie Auslastung wurde zwei Wochen lang ___ (2).\nUngenutzte Plätze können wieder ___ (3).\nDie Frist wurde um zehn Minuten ___ (4).\nDie Kosten hat die Stadt ___ (5).\nGeräte werden am Schalter ___ (6).\nFür Gruppenräume ist eine Anmeldung ___ (7).\nEinzelplätze bleiben frei ___ (8).\nDie Ergebnisse werden im Winter ___ (9).\nDie Leitung muss Lesungen schriftlich ___ (10)."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 20,
+    "parts": [
+      {
+        "title": "Teil 1 · Nachrichten",
+        "instruction": "Hören Sie sechs Meldungen einmal. Entscheiden Sie zu den fünf Aussagen richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-41",
+            "prompt": "Die Stadtbibliothek verlängert freitags bis zwanzig Uhr. Samstags bleibt es bei achtzehn Uhr.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Stadtbibliothek verlängert freitags bis zwanzig Uhr. Samstags bleibt es bei achtzehn Uhr.",
+            "evidence": "Die Stadtbibliothek verlängert freitags bis zwanzig Uhr. Samstags bleibt es bei achtzehn Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "La bibliothèque ferme à vingt heures le vendredi, à dix-huit heures le samedi.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La bibliothèque ferme à vingt heures le vendredi, à dix-huit heures le samedi."
+              },
+              "en": {
+                "prompt": "The library closes at eight on Fridays and six on Saturdays.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The library closes at eight on Fridays and six on Saturdays."
+              },
+              "ar": {
+                "prompt": "تغلق المكتبة الجمعة الثامنة والسبت السادسة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تغلق المكتبة الجمعة الثامنة والسبت السادسة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-42",
+            "prompt": "Fahrräder dürfen auch zur Hauptverkehrszeit mitfahren.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Eine neue Buslinie verbindet den Bahnhof mit dem Krankenhaus. Fahrräder können nur außerhalb der Hauptverkehrszeit mitfahren.",
+            "evidence": "Eine neue Buslinie verbindet den Bahnhof mit dem Krankenhaus. Fahrräder können nur außerhalb der Hauptverkehrszeit mitfahren.",
+            "translations": {
+              "fr": {
+                "prompt": "Les vélos sont aussi admis aux heures de pointe.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Un bus relie gare et hôpital. Les vélos sont admis hors heures de pointe."
+              },
+              "en": {
+                "prompt": "Bikes are allowed at peak times too.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A new bus links station and hospital. Bikes are allowed only off peak."
+              },
+              "ar": {
+                "prompt": "تسمح الدراجات أثناء الذروة أيضا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يربط خط جديد المحطة بالمستشفى وتسمح الدراجات خارج الذروة فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-43",
+            "prompt": "Das Stadtmuseum zeigt ab Dienstag Fotografien aus Privatsammlungen. Der Eintritt zur Sonderausstellung ist im normalen Ticket enthalten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Stadtmuseum zeigt ab Dienstag Fotografien aus Privatsammlungen. Der Eintritt zur Sonderausstellung ist im normalen Ticket enthalten.",
+            "evidence": "Das Stadtmuseum zeigt ab Dienstag Fotografien aus Privatsammlungen. Der Eintritt zur Sonderausstellung ist im normalen Ticket enthalten.",
+            "translations": {
+              "fr": {
+                "prompt": "Le musée expose dès mardi des photos privées. Le billet ordinaire inclut l’exposition.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le musée expose dès mardi des photos privées. Le billet ordinaire inclut l’exposition."
+              },
+              "en": {
+                "prompt": "The museum shows private photographs from Tuesday. Regular tickets include the exhibition.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The museum shows private photographs from Tuesday. Regular tickets include the exhibition."
+              },
+              "ar": {
+                "prompt": "يعرض المتحف صورا خاصة من الثلاثاء والتذكرة العادية تشمل المعرض.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يعرض المتحف صورا خاصة من الثلاثاء والتذكرة العادية تشمل المعرض."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-44",
+            "prompt": "Die Anmeldung ist noch am Jugendtag möglich.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Der örtliche Sportverein sucht Helfer für den Jugendtag. Eine Anmeldung ist bis Donnerstag erforderlich.",
+            "evidence": "Der örtliche Sportverein sucht Helfer für den Jugendtag. Eine Anmeldung ist bis Donnerstag erforderlich.",
+            "translations": {
+              "fr": {
+                "prompt": "L’inscription est possible le jour même.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le club cherche des bénévoles pour la journée des jeunes. Inscription avant jeudi."
+              },
+              "en": {
+                "prompt": "Registration is possible on youth day itself.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The sports club needs volunteers for youth day. Register by Thursday."
+              },
+              "ar": {
+                "prompt": "يمكن التسجيل في يوم الشباب نفسه.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يطلب النادي متطوعين ليوم الشباب والتسجيل حتى الخميس."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-45",
+            "prompt": "Am Fluss werden am Wochenende neue Sitzbänke montiert. Der Fußweg bleibt dabei geöffnet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Am Fluss werden am Wochenende neue Sitzbänke montiert. Der Fußweg bleibt dabei geöffnet.",
+            "evidence": "Am Fluss werden am Wochenende neue Sitzbänke montiert. Der Fußweg bleibt dabei geöffnet.",
+            "translations": {
+              "fr": {
+                "prompt": "Des bancs seront installés ce week-end. Le sentier restera ouvert.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Des bancs seront installés ce week-end. Le sentier restera ouvert."
+              },
+              "en": {
+                "prompt": "Benches will be installed by the river at the weekend. The path stays open.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Benches will be installed by the river at the weekend. The path stays open."
+              },
+              "ar": {
+                "prompt": "تركب مقاعد قرب النهر في العطلة ويبقى الممر مفتوحا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تركب مقاعد قرب النهر في العطلة ويبقى الممر مفتوحا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez six nouvelles une fois. Choisissez vrai ou faux pour les cinq affirmations."
+          },
+          "en": {
+            "instruction": "Listen to six news items once. Mark the five statements true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى ستة أخبار مرة وحدد صحة العبارات الخمس."
+          }
+        },
+        "audio_transcript": "Die Stadtbibliothek verlängert freitags bis zwanzig Uhr. Samstags bleibt es bei achtzehn Uhr.\nEine neue Buslinie verbindet den Bahnhof mit dem Krankenhaus. Fahrräder können nur außerhalb der Hauptverkehrszeit mitfahren.\nDas Stadtmuseum zeigt ab Dienstag Fotografien aus Privatsammlungen. Der Eintritt zur Sonderausstellung ist im normalen Ticket enthalten.\nDer örtliche Sportverein sucht Helfer für den Jugendtag. Eine Anmeldung ist bis Donnerstag erforderlich.\nAm Fluss werden am Wochenende neue Sitzbänke montiert. Der Fußweg bleibt dabei geöffnet.\nDer Wochenmarkt zieht wegen Bauarbeiten für zwei Wochen auf den Kirchplatz um.",
+        "audio_translations": {
+          "fr": "La bibliothèque ferme à vingt heures le vendredi, à dix-huit heures le samedi.\nUn bus relie gare et hôpital. Les vélos sont admis hors heures de pointe.\nLe musée expose dès mardi des photos privées. Le billet ordinaire inclut l’exposition.\nLe club cherche des bénévoles pour la journée des jeunes. Inscription avant jeudi.\nDes bancs seront installés ce week-end. Le sentier restera ouvert.\nLe marché déménage deux semaines sur la place de l’église.",
+          "en": "The library closes at eight on Fridays and six on Saturdays.\nA new bus links station and hospital. Bikes are allowed only off peak.\nThe museum shows private photographs from Tuesday. Regular tickets include the exhibition.\nThe sports club needs volunteers for youth day. Register by Thursday.\nBenches will be installed by the river at the weekend. The path stays open.\nThe market moves to Church Square for two weeks during building work.",
+          "ar": "تغلق المكتبة الجمعة الثامنة والسبت السادسة.\nيربط خط جديد المحطة بالمستشفى وتسمح الدراجات خارج الذروة فقط.\nيعرض المتحف صورا خاصة من الثلاثاء والتذكرة العادية تشمل المعرض.\nيطلب النادي متطوعين ليوم الشباب والتسجيل حتى الخميس.\nتركب مقاعد قرب النهر في العطلة ويبقى الممر مفتوحا.\nينتقل السوق لساحت الكنيسة أسبوعين بسبب الأشغال."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 2 · Interview",
+        "instruction": "Hören Sie das Interview einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-46",
+            "prompt": "Der Verein verleiht Mikrofone ab Montag.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Verein verleiht Mikrofone ab Montag.",
+            "evidence": "Der Verein verleiht Mikrofone ab Montag.",
+            "translations": {
+              "fr": {
+                "prompt": "L’association prête des micros dès lundi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : L’association prête des micros dès lundi."
+              },
+              "en": {
+                "prompt": "The club lends microphones from Monday.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The club lends microphones from Monday."
+              },
+              "ar": {
+                "prompt": "تعير الجمعية الميكروفونات من الاثنين.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تعير الجمعية الميكروفونات من الاثنين."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-47",
+            "prompt": "Die Leihgebühr beträgt zehn Euro pro Tag.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Leihgebühr beträgt acht Euro pro Tag.",
+            "evidence": "Die Leihgebühr beträgt acht Euro pro Tag.",
+            "translations": {
+              "fr": {
+                "prompt": "Le tarif est de dix euros par jour.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le prêt coûte huit euros par jour."
+              },
+              "en": {
+                "prompt": "The fee is ten euros per day.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Loans cost eight euros per day."
+              },
+              "ar": {
+                "prompt": "الرسم عشرة يورو يوميا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تبلغ الرسوم ثمانية يورو يوميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-48",
+            "prompt": "Abholung ist nur vormittags möglich.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Abholung ist nur vormittags möglich.",
+            "evidence": "Abholung ist nur vormittags möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "Le retrait est possible le matin seulement.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le retrait est possible le matin seulement."
+              },
+              "en": {
+                "prompt": "Collection is mornings only.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Collection is mornings only."
+              },
+              "ar": {
+                "prompt": "الاستلام صباحا فقط.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: الاستلام صباحا فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-49",
+            "prompt": "Ein Ausweis ist nicht erforderlich.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ein Ausweis muss vorgelegt werden.",
+            "evidence": "Ein Ausweis muss vorgelegt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Aucune pièce d’identité n’est nécessaire.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Il faut présenter une pièce d’identité."
+              },
+              "en": {
+                "prompt": "No ID is required.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: ID must be shown."
+              },
+              "ar": {
+                "prompt": "لا تطلب هوية.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تلزم هوية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-50",
+            "prompt": "Die Rückgabe erfolgt im Lager.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Rückgabe erfolgt im Lager.",
+            "evidence": "Die Rückgabe erfolgt im Lager.",
+            "translations": {
+              "fr": {
+                "prompt": "Le retour se fait au dépôt.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le retour se fait au dépôt."
+              },
+              "en": {
+                "prompt": "Returns are at the depot.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Returns are at the depot."
+              },
+              "ar": {
+                "prompt": "الإرجاع في المستودع.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: الإرجاع في المستودع."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-51",
+            "prompt": "Schäden werden erst nachträglich allein dokumentiert.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Schäden werden gemeinsam dokumentiert.",
+            "evidence": "Schäden werden gemeinsam dokumentiert.",
+            "translations": {
+              "fr": {
+                "prompt": "Les dégâts sont ensuite notés par une seule personne.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les dégâts sont documentés ensemble."
+              },
+              "en": {
+                "prompt": "Damage is documented later by one person.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Damage is documented jointly."
+              },
+              "ar": {
+                "prompt": "توثق الأضرار لاحقا بشكل فردي.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: توثق الأضرار معا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-52",
+            "prompt": "Eine Verlängerung braucht eine Bestätigung.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Eine Verlängerung braucht eine Bestätigung.",
+            "evidence": "Eine Verlängerung braucht eine Bestätigung.",
+            "translations": {
+              "fr": {
+                "prompt": "Une prolongation exige confirmation.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Une prolongation exige confirmation."
+              },
+              "en": {
+                "prompt": "Extensions require confirmation.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Extensions require confirmation."
+              },
+              "ar": {
+                "prompt": "يتطلب التمديد تأكيدا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يتطلب التمديد تأكيدا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-53",
+            "prompt": "Geräte dürfen nicht weiterverliehen werden.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Geräte dürfen nicht weiterverliehen werden.",
+            "evidence": "Geräte dürfen nicht weiterverliehen werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Le matériel ne peut être reprêté.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le matériel ne peut être reprêté."
+              },
+              "en": {
+                "prompt": "Equipment cannot be sublet.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Equipment cannot be sublet."
+              },
+              "ar": {
+                "prompt": "لا تعار المعدات لطرف آخر.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: لا تعار المعدات لطرف آخر."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-54",
+            "prompt": "Bei Verlust ist sofort anzurufen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Bei Verlust ist sofort anzurufen.",
+            "evidence": "Bei Verlust ist sofort anzurufen.",
+            "translations": {
+              "fr": {
+                "prompt": "En cas de perte il faut appeler aussitôt.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : En cas de perte il faut appeler aussitôt."
+              },
+              "en": {
+                "prompt": "Loss must be reported by phone immediately.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Loss must be reported by phone immediately."
+              },
+              "ar": {
+                "prompt": "يجب الاتصال فورا عند الفقد.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يجب الاتصال فورا عند الفقد."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-55",
+            "prompt": "Die Kaution wird nach Rückgabe erstattet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Kaution wird nach Rückgabe erstattet.",
+            "evidence": "Die Kaution wird nach Rückgabe erstattet.",
+            "translations": {
+              "fr": {
+                "prompt": "La caution est rendue au retour.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La caution est rendue au retour."
+              },
+              "en": {
+                "prompt": "Deposits are refunded on return.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Deposits are refunded on return."
+              },
+              "ar": {
+                "prompt": "يرد التأمين عند الإرجاع.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يرد التأمين عند الإرجاع."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez l’entretien une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the interview once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى المقابلة مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Frage zum Bereich „Ausleihbeginn“: Was ist wichtig? Antwort: Der Verein verleiht Mikrofone ab Montag.\nFrage zum Bereich „Tagesgebühr“: Was ist wichtig? Antwort: Die Leihgebühr beträgt acht Euro pro Tag.\nFrage zum Bereich „Abholzeit“: Was ist wichtig? Antwort: Abholung ist nur vormittags möglich.\nFrage zum Bereich „Ausweis“: Was ist wichtig? Antwort: Ein Ausweis muss vorgelegt werden.\nFrage zum Bereich „Rückgabeort“: Was ist wichtig? Antwort: Die Rückgabe erfolgt im Lager.\nFrage zum Bereich „Schadensprotokoll“: Was ist wichtig? Antwort: Schäden werden gemeinsam dokumentiert.\nEine Verlängerung braucht eine Bestätigung.\nGeräte dürfen nicht weiterverliehen werden.\nBei Verlust ist sofort anzurufen.\nDie Kaution wird nach Rückgabe erstattet.",
+        "audio_translations": {
+          "fr": "Question sur « début prêt » : que faut-il savoir ? Réponse : L’association prête des micros dès lundi.\nQuestion sur « tarif journalier » : que faut-il savoir ? Réponse : Le prêt coûte huit euros par jour.\nQuestion sur « heure retrait » : que faut-il savoir ? Réponse : Le retrait est possible le matin seulement.\nQuestion sur « identité » : que faut-il savoir ? Réponse : Il faut présenter une pièce d’identité.\nQuestion sur « lieu retour » : que faut-il savoir ? Réponse : Le retour se fait au dépôt.\nQuestion sur « constat dégâts » : que faut-il savoir ? Réponse : Les dégâts sont documentés ensemble.\nUne prolongation exige confirmation.\nLe matériel ne peut être reprêté.\nEn cas de perte il faut appeler aussitôt.\nLa caution est rendue au retour.",
+          "en": "Question about “loan start”: what matters? Answer: The club lends microphones from Monday.\nQuestion about “daily fee”: what matters? Answer: Loans cost eight euros per day.\nQuestion about “collection time”: what matters? Answer: Collection is mornings only.\nQuestion about “ID”: what matters? Answer: ID must be shown.\nQuestion about “return location”: what matters? Answer: Returns are at the depot.\nQuestion about “damage record”: what matters? Answer: Damage is documented jointly.\nExtensions require confirmation.\nEquipment cannot be sublet.\nLoss must be reported by phone immediately.\nDeposits are refunded on return.",
+          "ar": "سؤال عن «بدء الإعارة»: ما المهم؟ الجواب: تعير الجمعية الميكروفونات من الاثنين.\nسؤال عن «الرسم اليومي»: ما المهم؟ الجواب: تبلغ الرسوم ثمانية يورو يوميا.\nسؤال عن «وقت الاستلام»: ما المهم؟ الجواب: الاستلام صباحا فقط.\nسؤال عن «الهوية»: ما المهم؟ الجواب: تلزم هوية.\nسؤال عن «مكان الإرجاع»: ما المهم؟ الجواب: الإرجاع في المستودع.\nسؤال عن «سجل الأضرار»: ما المهم؟ الجواب: توثق الأضرار معا.\nيتطلب التمديد تأكيدا.\nلا تعار المعدات لطرف آخر.\nيجب الاتصال فورا عند الفقد.\nيرد التأمين عند الإرجاع."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 3 · Bericht",
+        "instruction": "Hören Sie den Bericht einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-56",
+            "prompt": "Eine Tagesgebühr ist übersichtlich.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Eine Tagesgebühr ist übersichtlich.",
+            "evidence": "Eine Tagesgebühr ist übersichtlich.",
+            "translations": {
+              "fr": {
+                "prompt": "Un tarif journalier est clair.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Un tarif journalier est clair."
+              },
+              "en": {
+                "prompt": "A daily fee is clear.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A daily fee is clear."
+              },
+              "ar": {
+                "prompt": "الرسم اليومي واضح.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: الرسم اليومي واضح."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-57",
+            "prompt": "Die Aussage „Vormittagsabholung benachteiligt Berufstätige.“ trifft nicht zu.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Vormittagsabholung benachteiligt Berufstätige.",
+            "evidence": "Vormittagsabholung benachteiligt Berufstätige.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Le retrait matinal gêne les salariés. » est fausse.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le retrait matinal gêne les salariés."
+              },
+              "en": {
+                "prompt": "The statement “Morning collection disadvantages workers.” is false.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Morning collection disadvantages workers."
+              },
+              "ar": {
+                "prompt": "العبارة «يضر الاستلام صباحا بالعاملين.» غير صحيحة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يضر الاستلام صباحا بالعاملين."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-58",
+            "prompt": "Gemeinsame Dokumentation schützt beide Seiten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Gemeinsame Dokumentation schützt beide Seiten.",
+            "evidence": "Gemeinsame Dokumentation schützt beide Seiten.",
+            "translations": {
+              "fr": {
+                "prompt": "Un constat commun protège chacun.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Un constat commun protège chacun."
+              },
+              "en": {
+                "prompt": "Joint records protect both sides.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Joint records protect both sides."
+              },
+              "ar": {
+                "prompt": "يحمي التوثيق المشترك الطرفين.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يحمي التوثيق المشترك الطرفين."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-59",
+            "prompt": "Die Aussage „Eine Kaution ist nur bei teuren Geräten nötig.“ trifft nicht zu.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Eine Kaution ist nur bei teuren Geräten nötig.",
+            "evidence": "Eine Kaution ist nur bei teuren Geräten nötig.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Une caution est utile pour les appareils chers. » est fausse.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Une caution est utile pour les appareils chers."
+              },
+              "en": {
+                "prompt": "The statement “Deposits are needed only for expensive items.” is false.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Deposits are needed only for expensive items."
+              },
+              "ar": {
+                "prompt": "العبارة «يلزم التأمين للأجهزة الغالية فقط.» غير صحيحة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يلزم التأمين للأجهزة الغالية فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m01-60",
+            "prompt": "Ausweise sollten nicht kopiert werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ausweise sollten nicht kopiert werden.",
+            "evidence": "Ausweise sollten nicht kopiert werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les pièces d’identité ne devraient pas être copiées.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les pièces d’identité ne devraient pas être copiées."
+              },
+              "en": {
+                "prompt": "IDs should not be copied.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: IDs should not be copied."
+              },
+              "ar": {
+                "prompt": "لا ينبغي نسخ الهوية.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: لا ينبغي نسخ الهوية."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez le rapport une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the report once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى التقرير مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Ein Kulturverein hat seine Ausleihe neu geregelt, nachdem Geräte verspätet zurückkamen. Die Leitung erläutert die Bedingungen bei einer Informationsrunde.\nEine Tagesgebühr ist übersichtlich.\nVormittagsabholung benachteiligt Berufstätige.\nGemeinsame Dokumentation schützt beide Seiten.\nEine Kaution ist nur bei teuren Geräten nötig.\nAusweise sollten nicht kopiert werden.",
+        "audio_translations": {
+          "fr": "Une association a revu ses prêts après des retards. La direction explique les conditions lors d’une réunion.\nUn tarif journalier est clair.\nLe retrait matinal gêne les salariés.\nUn constat commun protège chacun.\nUne caution est utile pour les appareils chers.\nLes pièces d’identité ne devraient pas être copiées.",
+          "en": "An arts club revised loans after late returns. Management explains the conditions at a briefing.\nA daily fee is clear.\nMorning collection disadvantages workers.\nJoint records protect both sides.\nDeposits are needed only for expensive items.\nIDs should not be copied.",
+          "ar": "عدلت جمعية الإعارة بعد تأخر الإرجاع. تشرح الإدارة الشروط في لقاء.\nالرسم اليومي واضح.\nيضر الاستلام صباحا بالعاملين.\nيحمي التوثيق المشترك الطرفين.\nيلزم التأمين للأجهزة الغالية فقط.\nلا ينبغي نسخ الهوية."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Schriftlicher Ausdruck · Aufgabe A oder B",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-61",
+            "prompt": "Sie haben in einer Bibliothek einen Gruppenraum reserviert, der geschlossen blieb. Schreiben Sie an die Leitung.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.\n\nOder Aufgabe B\nWählen Sie eine Aufgabe. Schreiben Sie mindestens 150 Wörter und bearbeiten Sie drei Leitpunkte oder zwei Leitpunkte und einen eigenen Aspekt.\nBrauchen öffentliche Lernräume längere Öffnungszeiten?\nBitten Sie eine zuständige Stelle um Informationen zu diesem Thema. Formulieren Sie vier konkrete Fragen.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "La salle réservée était fermée. Écrivez à la direction.\nDécrivez la situation, justifiez votre demande et demandez une réponse.\n\nOu tâche B\nChoisissez une tâche. Écrivez au moins 150 mots et traitez trois points ou deux points et un aspect personnel.\nFaut-il prolonger les horaires des lieux d’étude ?\nDemandez des informations au service compétent sur ce thème. Formulez quatre questions précises.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Your booked library room was closed. Write to management.\nDescribe the situation, explain your request and ask for a reply.\n\nOr task B\nChoose one task. Write at least 150 words and cover three points or two points and one of your own.\nShould study spaces open longer?\nRequest information on this topic from the relevant office. Formulate four specific questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "كانت غرفة المكتبة المحجوزة مغلقة. اكتب للإدارة.\nصف الوضع وعلل طلبك واطلب ردا.\n\nأو المهمة ب\nاختر مهمة. اكتب 150 كلمة على الأقل وتناول ثلاث نقاط أو نقطتين وجانبا من اختيارك.\nهل تمدد ساعات فتح أماكن الدراسة؟\nاطلب معلومات عن الموضوع من الجهة المختصة وصغ أربعة أسئلة محددة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Teil 1 · Erfahrungen",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-62",
+            "prompt": "Sollten Schichtkräfte gemeinsam oder getrennt lernen?\nBerichten Sie von einer eigenen Erfahrung und beantworten Sie Rückfragen.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il former ensemble les équipes postées ?\nRacontez une expérience et répondez aux questions.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should shift workers train together?\nDescribe an experience and answer follow-up questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يتدرب موظفو المناوبات معا؟\nصف تجربة وأجب عن الأسئلة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 2 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-63",
+            "prompt": "Brauchen öffentliche Lernräume längere Öffnungszeiten?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il prolonger les horaires des lieux d’étude ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should study spaces open longer?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تمدد ساعات فتح أماكن الدراسة؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 3 · Planung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m01-64",
+            "prompt": "Sie haben in einer Bibliothek einen Gruppenraum reserviert, der geschlossen blieb. Schreiben Sie an die Leitung.\nPlanen Sie gemeinsam das weitere Vorgehen. Vereinbaren Sie Aufgaben und einen Termin.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "La salle réservée était fermée. Écrivez à la direction.\nPlanifiez ensemble la suite, les tâches et un rendez-vous.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Your booked library room was closed. Write to management.\nPlan the next steps together, assigning tasks and a date.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "كانت غرفة المكتبة المحجوزة مغلقة. اكتب للإدارة.\nخططوا للخطوات والمهام والموعد معا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

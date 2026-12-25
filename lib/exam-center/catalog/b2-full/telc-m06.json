@@ -1,0 +1,4105 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Globalverstehen",
+        "instruction": "Ordnen Sie jedem Text eine Überschrift zu.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-1",
+            "prompt": "Text 1",
+            "options": [
+              "Eine Buchung gilt erst nach Bestätigung.",
+              "Stornierung",
+              "dringende Fälle",
+              "Freigabezeit",
+              "Pro Person ist nur ein Termin zulässig.",
+              "Telefonbuchung",
+              "Bei Ausfällen gilt die Telefonnummer am Eingang.",
+              "Bestätigung",
+              "freie Termine",
+              "Daten werden nach der Frist gelöscht."
+            ],
+            "answer": 3,
+            "why": "Beleg: Telefonbuchung ist für manche unverzichtbar.",
+            "evidence": "Telefonbuchung ist für manche unverzichtbar.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "La réservation vaut après confirmation.",
+                  "annulation",
+                  "urgences",
+                  "heure ouverture",
+                  "Un seul rendez-vous par personne.",
+                  "réservation téléphone",
+                  "En cas de panne utiliser le numéro à l’entrée.",
+                  "confirmation",
+                  "créneaux libres",
+                  "Les données sont effacées après le délai."
+                ],
+                "why": "Passage justificatif : Le téléphone reste indispensable à certains."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "Booking is valid only after confirmation.",
+                  "cancellation",
+                  "urgent cases",
+                  "release time",
+                  "Only one appointment per person.",
+                  "phone booking",
+                  "During outages use the number at the entrance.",
+                  "confirmation",
+                  "free slots",
+                  "Data are deleted after the retention period."
+                ],
+                "why": "Evidence: Phone booking is essential for some."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "يسري الحجز بعد التأكيد فقط.",
+                  "الإلغاء",
+                  "الحالات العاجلة",
+                  "وقت الإتاحة",
+                  "يسمح بموعد واحد للشخص.",
+                  "الحجز الهاتفي",
+                  "عند العطل يستخدم الرقم عند المدخل.",
+                  "التأكيد",
+                  "المواعيد المتاحة",
+                  "تحذف البيانات بعد المهلة."
+                ],
+                "why": "الدليل: الحجز الهاتفي ضروري لبعض الناس."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-2",
+            "prompt": "Text 2",
+            "options": [
+              "Daten werden nach der Frist gelöscht.",
+              "Bei Ausfällen gilt die Telefonnummer am Eingang.",
+              "Stornierung",
+              "Freigabezeit",
+              "dringende Fälle",
+              "Pro Person ist nur ein Termin zulässig.",
+              "freie Termine",
+              "Eine Buchung gilt erst nach Bestätigung.",
+              "Bestätigung",
+              "Telefonbuchung"
+            ],
+            "answer": 9,
+            "why": "Beleg: Bestätigungen verhindern Missverständnisse.",
+            "evidence": "Bestätigungen verhindern Missverständnisse.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "Les données sont effacées après le délai.",
+                  "En cas de panne utiliser le numéro à l’entrée.",
+                  "annulation",
+                  "heure ouverture",
+                  "urgences",
+                  "Un seul rendez-vous par personne.",
+                  "créneaux libres",
+                  "La réservation vaut après confirmation.",
+                  "confirmation",
+                  "réservation téléphone"
+                ],
+                "why": "Passage justificatif : Les confirmations évitent les malentendus."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "Data are deleted after the retention period.",
+                  "During outages use the number at the entrance.",
+                  "cancellation",
+                  "release time",
+                  "urgent cases",
+                  "Only one appointment per person.",
+                  "free slots",
+                  "Booking is valid only after confirmation.",
+                  "confirmation",
+                  "phone booking"
+                ],
+                "why": "Evidence: Confirmations prevent misunderstandings."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "تحذف البيانات بعد المهلة.",
+                  "عند العطل يستخدم الرقم عند المدخل.",
+                  "الإلغاء",
+                  "وقت الإتاحة",
+                  "الحالات العاجلة",
+                  "يسمح بموعد واحد للشخص.",
+                  "المواعيد المتاحة",
+                  "يسري الحجز بعد التأكيد فقط.",
+                  "التأكيد",
+                  "الحجز الهاتفي"
+                ],
+                "why": "الدليل: تمنع التأكيدات سوء الفهم."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-3",
+            "prompt": "Text 3",
+            "options": [
+              "Bei Ausfällen gilt die Telefonnummer am Eingang.",
+              "Freigabezeit",
+              "dringende Fälle",
+              "Pro Person ist nur ein Termin zulässig.",
+              "Daten werden nach der Frist gelöscht.",
+              "Bestätigung",
+              "freie Termine",
+              "Telefonbuchung",
+              "Stornierung",
+              "Eine Buchung gilt erst nach Bestätigung."
+            ],
+            "answer": 5,
+            "why": "Beleg: Eine Buchung pro Person ist fair.",
+            "evidence": "Eine Buchung pro Person ist fair.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "En cas de panne utiliser le numéro à l’entrée.",
+                  "heure ouverture",
+                  "urgences",
+                  "Un seul rendez-vous par personne.",
+                  "Les données sont effacées après le délai.",
+                  "confirmation",
+                  "créneaux libres",
+                  "réservation téléphone",
+                  "annulation",
+                  "La réservation vaut après confirmation."
+                ],
+                "why": "Passage justificatif : Un rendez-vous par personne est juste."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "During outages use the number at the entrance.",
+                  "release time",
+                  "urgent cases",
+                  "Only one appointment per person.",
+                  "Data are deleted after the retention period.",
+                  "confirmation",
+                  "free slots",
+                  "phone booking",
+                  "cancellation",
+                  "Booking is valid only after confirmation."
+                ],
+                "why": "Evidence: One appointment per person is fair."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "عند العطل يستخدم الرقم عند المدخل.",
+                  "وقت الإتاحة",
+                  "الحالات العاجلة",
+                  "يسمح بموعد واحد للشخص.",
+                  "تحذف البيانات بعد المهلة.",
+                  "التأكيد",
+                  "المواعيد المتاحة",
+                  "الحجز الهاتفي",
+                  "الإلغاء",
+                  "يسري الحجز بعد التأكيد فقط."
+                ],
+                "why": "الدليل: موعد واحد للشخص عادل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-4",
+            "prompt": "Text 4",
+            "options": [
+              "Pro Person ist nur ein Termin zulässig.",
+              "dringende Fälle",
+              "Bei Ausfällen gilt die Telefonnummer am Eingang.",
+              "Eine Buchung gilt erst nach Bestätigung.",
+              "Stornierung",
+              "Freigabezeit",
+              "Daten werden nach der Frist gelöscht.",
+              "Bestätigung",
+              "freie Termine",
+              "Telefonbuchung"
+            ],
+            "answer": 4,
+            "why": "Beleg: Dringlichkeit braucht klare Kriterien.",
+            "evidence": "Dringlichkeit braucht klare Kriterien.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "Un seul rendez-vous par personne.",
+                  "urgences",
+                  "En cas de panne utiliser le numéro à l’entrée.",
+                  "La réservation vaut après confirmation.",
+                  "annulation",
+                  "heure ouverture",
+                  "Les données sont effacées après le délai.",
+                  "confirmation",
+                  "créneaux libres",
+                  "réservation téléphone"
+                ],
+                "why": "Passage justificatif : L’urgence exige des critères clairs."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "Only one appointment per person.",
+                  "urgent cases",
+                  "During outages use the number at the entrance.",
+                  "Booking is valid only after confirmation.",
+                  "cancellation",
+                  "release time",
+                  "Data are deleted after the retention period.",
+                  "confirmation",
+                  "free slots",
+                  "phone booking"
+                ],
+                "why": "Evidence: Urgency needs clear criteria."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "يسمح بموعد واحد للشخص.",
+                  "الحالات العاجلة",
+                  "عند العطل يستخدم الرقم عند المدخل.",
+                  "يسري الحجز بعد التأكيد فقط.",
+                  "الإلغاء",
+                  "وقت الإتاحة",
+                  "تحذف البيانات بعد المهلة.",
+                  "التأكيد",
+                  "المواعيد المتاحة",
+                  "الحجز الهاتفي"
+                ],
+                "why": "الدليل: تحتاج العجلة معايير واضحة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-5",
+            "prompt": "Text 5",
+            "options": [
+              "freie Termine",
+              "Freigabezeit",
+              "Bestätigung",
+              "Telefonbuchung",
+              "Pro Person ist nur ein Termin zulässig.",
+              "Daten werden nach der Frist gelöscht.",
+              "Bei Ausfällen gilt die Telefonnummer am Eingang.",
+              "dringende Fälle",
+              "Stornierung",
+              "Eine Buchung gilt erst nach Bestätigung."
+            ],
+            "answer": 7,
+            "why": "Beleg: Daten sollten nur kurz gespeichert werden.",
+            "evidence": "Daten sollten nur kurz gespeichert werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "créneaux libres",
+                  "heure ouverture",
+                  "confirmation",
+                  "réservation téléphone",
+                  "Un seul rendez-vous par personne.",
+                  "Les données sont effacées après le délai.",
+                  "En cas de panne utiliser le numéro à l’entrée.",
+                  "urgences",
+                  "annulation",
+                  "La réservation vaut après confirmation."
+                ],
+                "why": "Passage justificatif : Les données doivent être gardées peu de temps."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "free slots",
+                  "release time",
+                  "confirmation",
+                  "phone booking",
+                  "Only one appointment per person.",
+                  "Data are deleted after the retention period.",
+                  "During outages use the number at the entrance.",
+                  "urgent cases",
+                  "cancellation",
+                  "Booking is valid only after confirmation."
+                ],
+                "why": "Evidence: Data should be kept briefly."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "المواعيد المتاحة",
+                  "وقت الإتاحة",
+                  "التأكيد",
+                  "الحجز الهاتفي",
+                  "يسمح بموعد واحد للشخص.",
+                  "تحذف البيانات بعد المهلة.",
+                  "عند العطل يستخدم الرقم عند المدخل.",
+                  "الحالات العاجلة",
+                  "الإلغاء",
+                  "يسري الحجز بعد التأكيد فقط."
+                ],
+                "why": "الدليل: ينبغي حفظ البيانات مدة قصيرة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez un titre à chaque texte.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "heure ouverture",
+              "réservation téléphone",
+              "confirmation",
+              "annulation",
+              "urgences",
+              "créneaux libres",
+              "La réservation vaut après confirmation.",
+              "Un seul rendez-vous par personne.",
+              "Les données sont effacées après le délai.",
+              "En cas de panne utiliser le numéro à l’entrée.",
+              "Le téléphone reste indispensable à certains.\nLes confirmations évitent les malentendus.\nUn rendez-vous par personne est juste.\nL’urgence exige des critères clairs.\nLes données doivent être gardées peu de temps."
+            ]
+          },
+          "en": {
+            "instruction": "Match each text to a heading.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "release time",
+              "phone booking",
+              "confirmation",
+              "cancellation",
+              "urgent cases",
+              "free slots",
+              "Booking is valid only after confirmation.",
+              "Only one appointment per person.",
+              "Data are deleted after the retention period.",
+              "During outages use the number at the entrance.",
+              "Phone booking is essential for some.\nConfirmations prevent misunderstandings.\nOne appointment per person is fair.\nUrgency needs clear criteria.\nData should be kept briefly."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق كل نص بعنوان.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "وقت الإتاحة",
+              "الحجز الهاتفي",
+              "التأكيد",
+              "الإلغاء",
+              "الحالات العاجلة",
+              "المواعيد المتاحة",
+              "يسري الحجز بعد التأكيد فقط.",
+              "يسمح بموعد واحد للشخص.",
+              "تحذف البيانات بعد المهلة.",
+              "عند العطل يستخدم الرقم عند المدخل.",
+              "الحجز الهاتفي ضروري لبعض الناس.\nتمنع التأكيدات سوء الفهم.\nموعد واحد للشخص عادل.\nتحتاج العجلة معايير واضحة.\nينبغي حفظ البيانات مدة قصيرة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Freigabezeit"
+          },
+          {
+            "title": "B",
+            "body": "Telefonbuchung"
+          },
+          {
+            "title": "C",
+            "body": "Bestätigung"
+          },
+          {
+            "title": "D",
+            "body": "Stornierung"
+          },
+          {
+            "title": "E",
+            "body": "dringende Fälle"
+          },
+          {
+            "title": "F",
+            "body": "freie Termine"
+          },
+          {
+            "title": "G",
+            "body": "Eine Buchung gilt erst nach Bestätigung."
+          },
+          {
+            "title": "H",
+            "body": "Pro Person ist nur ein Termin zulässig."
+          },
+          {
+            "title": "I",
+            "body": "Daten werden nach der Frist gelöscht."
+          },
+          {
+            "title": "J",
+            "body": "Bei Ausfällen gilt die Telefonnummer am Eingang."
+          },
+          {
+            "title": "Texte 1–5",
+            "body": "Telefonbuchung ist für manche unverzichtbar.\nBestätigungen verhindern Missverständnisse.\nEine Buchung pro Person ist fair.\nDringlichkeit braucht klare Kriterien.\nDaten sollten nur kurz gespeichert werden."
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Detailverstehen",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-6",
+            "prompt": "Freigabezeit",
+            "options": [
+              "Dringende Fälle werden am Schalter geprüft.",
+              "Bestätigungen kommen per E-Mail.",
+              "Das Portal öffnet neue Termine um sieben Uhr."
+            ],
+            "answer": 2,
+            "why": "Beleg: Das Portal öffnet neue Termine um sieben Uhr.",
+            "evidence": "Das Portal öffnet neue Termine um sieben Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "heure ouverture",
+                "options": [
+                  "Les urgences sont examinées au guichet.",
+                  "Les confirmations arrivent par courriel.",
+                  "Le portail ouvre des créneaux à sept heures."
+                ],
+                "why": "Passage justificatif : Le portail ouvre des créneaux à sept heures."
+              },
+              "en": {
+                "prompt": "release time",
+                "options": [
+                  "Urgent cases are reviewed at the desk.",
+                  "Confirmations arrive by email.",
+                  "The portal releases slots at seven."
+                ],
+                "why": "Evidence: The portal releases slots at seven."
+              },
+              "ar": {
+                "prompt": "وقت الإتاحة",
+                "options": [
+                  "تفحص الحالات العاجلة عند الشباك.",
+                  "تصل التأكيدات بالبريد الإلكتروني.",
+                  "تتاح مواعيد جديدة السابعة."
+                ],
+                "why": "الدليل: تتاح مواعيد جديدة السابعة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-7",
+            "prompt": "Telefonbuchung",
+            "options": [
+              "Telefonisch bleibt eine Buchung möglich.",
+              "Freie Termine werden neu vergeben.",
+              "Stornierungen sind online möglich."
+            ],
+            "answer": 0,
+            "why": "Beleg: Telefonisch bleibt eine Buchung möglich.",
+            "evidence": "Telefonisch bleibt eine Buchung möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "réservation téléphone",
+                "options": [
+                  "La réservation téléphonique reste possible.",
+                  "Les créneaux libérés sont réattribués.",
+                  "Les annulations sont possibles en ligne."
+                ],
+                "why": "Passage justificatif : La réservation téléphonique reste possible."
+              },
+              "en": {
+                "prompt": "phone booking",
+                "options": [
+                  "Phone booking remains possible.",
+                  "Cancelled slots are reallocated.",
+                  "Cancellation is possible online."
+                ],
+                "why": "Evidence: Phone booking remains possible."
+              },
+              "ar": {
+                "prompt": "الحجز الهاتفي",
+                "options": [
+                  "يبقى الحجز الهاتفي ممكنا.",
+                  "تعاد إتاحة المواعيد الملغاة.",
+                  "يمكن الإلغاء إلكترونيا."
+                ],
+                "why": "الدليل: يبقى الحجز الهاتفي ممكنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-8",
+            "prompt": "Bestätigung",
+            "options": [
+              "Dringende Fälle werden am Schalter geprüft.",
+              "Bestätigungen kommen per E-Mail.",
+              "Das Portal öffnet neue Termine um sieben Uhr."
+            ],
+            "answer": 1,
+            "why": "Beleg: Bestätigungen kommen per E-Mail.",
+            "evidence": "Bestätigungen kommen per E-Mail.",
+            "translations": {
+              "fr": {
+                "prompt": "confirmation",
+                "options": [
+                  "Les urgences sont examinées au guichet.",
+                  "Les confirmations arrivent par courriel.",
+                  "Le portail ouvre des créneaux à sept heures."
+                ],
+                "why": "Passage justificatif : Les confirmations arrivent par courriel."
+              },
+              "en": {
+                "prompt": "confirmation",
+                "options": [
+                  "Urgent cases are reviewed at the desk.",
+                  "Confirmations arrive by email.",
+                  "The portal releases slots at seven."
+                ],
+                "why": "Evidence: Confirmations arrive by email."
+              },
+              "ar": {
+                "prompt": "التأكيد",
+                "options": [
+                  "تفحص الحالات العاجلة عند الشباك.",
+                  "تصل التأكيدات بالبريد الإلكتروني.",
+                  "تتاح مواعيد جديدة السابعة."
+                ],
+                "why": "الدليل: تصل التأكيدات بالبريد الإلكتروني."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-9",
+            "prompt": "Stornierung",
+            "options": [
+              "Telefonisch bleibt eine Buchung möglich.",
+              "Stornierungen sind online möglich.",
+              "Freie Termine werden neu vergeben."
+            ],
+            "answer": 1,
+            "why": "Beleg: Stornierungen sind online möglich.",
+            "evidence": "Stornierungen sind online möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "annulation",
+                "options": [
+                  "La réservation téléphonique reste possible.",
+                  "Les annulations sont possibles en ligne.",
+                  "Les créneaux libérés sont réattribués."
+                ],
+                "why": "Passage justificatif : Les annulations sont possibles en ligne."
+              },
+              "en": {
+                "prompt": "cancellation",
+                "options": [
+                  "Phone booking remains possible.",
+                  "Cancellation is possible online.",
+                  "Cancelled slots are reallocated."
+                ],
+                "why": "Evidence: Cancellation is possible online."
+              },
+              "ar": {
+                "prompt": "الإلغاء",
+                "options": [
+                  "يبقى الحجز الهاتفي ممكنا.",
+                  "يمكن الإلغاء إلكترونيا.",
+                  "تعاد إتاحة المواعيد الملغاة."
+                ],
+                "why": "الدليل: يمكن الإلغاء إلكترونيا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-10",
+            "prompt": "dringende Fälle",
+            "options": [
+              "Dringende Fälle werden am Schalter geprüft.",
+              "Das Portal öffnet neue Termine um sieben Uhr.",
+              "Bestätigungen kommen per E-Mail."
+            ],
+            "answer": 0,
+            "why": "Beleg: Dringende Fälle werden am Schalter geprüft.",
+            "evidence": "Dringende Fälle werden am Schalter geprüft.",
+            "translations": {
+              "fr": {
+                "prompt": "urgences",
+                "options": [
+                  "Les urgences sont examinées au guichet.",
+                  "Le portail ouvre des créneaux à sept heures.",
+                  "Les confirmations arrivent par courriel."
+                ],
+                "why": "Passage justificatif : Les urgences sont examinées au guichet."
+              },
+              "en": {
+                "prompt": "urgent cases",
+                "options": [
+                  "Urgent cases are reviewed at the desk.",
+                  "The portal releases slots at seven.",
+                  "Confirmations arrive by email."
+                ],
+                "why": "Evidence: Urgent cases are reviewed at the desk."
+              },
+              "ar": {
+                "prompt": "الحالات العاجلة",
+                "options": [
+                  "تفحص الحالات العاجلة عند الشباك.",
+                  "تتاح مواعيد جديدة السابعة.",
+                  "تصل التأكيدات بالبريد الإلكتروني."
+                ],
+                "why": "الدليل: تفحص الحالات العاجلة عند الشباك."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le rapport et choisissez A, B ou C.",
+            "titles": [
+              "Rendez-vous numériques en mairie"
+            ],
+            "texts": [
+              "Le bureau municipal a revu les rendez-vous. La direction veut faciliter l’accès et gérer les pannes. Le portail ouvre des créneaux à sept heures. La réservation téléphonique reste possible. Les confirmations arrivent par courriel. Les annulations sont possibles en ligne. Les urgences sont examinées au guichet. Les créneaux libérés sont réattribués."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Digital civic appointments"
+            ],
+            "texts": [
+              "The civic office revised appointments to ease access and handle outages. The portal releases slots at seven. Phone booking remains possible. Confirmations arrive by email. Cancellation is possible online. Urgent cases are reviewed at the desk. Cancelled slots are reallocated."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "المواعيد الرقمية في المكتب"
+            ],
+            "texts": [
+              "راجع المكتب البلدي المواعيد لتسهيل الوصول والتعامل مع الأعطال. تتاح مواعيد جديدة السابعة. يبقى الحجز الهاتفي ممكنا. تصل التأكيدات بالبريد الإلكتروني. يمكن الإلغاء إلكترونيا. تفحص الحالات العاجلة عند الشباك. تعاد إتاحة المواعيد الملغاة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Digitale Terminvergabe im Bürgerbüro",
+            "body": "Das Bürgerbüro hat die Terminvergabe überarbeitet. Die Leitung will den Zugang erleichtern und gleichzeitig kurzfristige Ausfälle auffangen. Das Portal öffnet neue Termine um sieben Uhr. Telefonisch bleibt eine Buchung möglich. Bestätigungen kommen per E-Mail. Stornierungen sind online möglich. Dringende Fälle werden am Schalter geprüft. Freie Termine werden neu vergeben."
+          }
+        ]
+      },
+      {
+        "title": "Teil 3 · Selektives Verstehen",
+        "instruction": "Ordnen Sie die Situationen den Anzeigen A–L zu. Wenn keine passt, wählen Sie X.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-11",
+            "prompt": "Telefonbuchung",
+            "options": [
+              "E",
+              "C",
+              "B",
+              "H",
+              "A",
+              "L",
+              "D",
+              "X",
+              "K",
+              "I",
+              "G",
+              "J",
+              "F"
+            ],
+            "answer": 4,
+            "why": "Beleg: Telefonisch bleibt eine Buchung möglich.",
+            "evidence": "Telefonisch bleibt eine Buchung möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "réservation téléphone",
+                "options": [
+                  "E",
+                  "C",
+                  "B",
+                  "H",
+                  "A",
+                  "L",
+                  "D",
+                  "X",
+                  "K",
+                  "I",
+                  "G",
+                  "J",
+                  "F"
+                ],
+                "why": "Passage justificatif : La réservation téléphonique reste possible."
+              },
+              "en": {
+                "prompt": "phone booking",
+                "options": [
+                  "E",
+                  "C",
+                  "B",
+                  "H",
+                  "A",
+                  "L",
+                  "D",
+                  "X",
+                  "K",
+                  "I",
+                  "G",
+                  "J",
+                  "F"
+                ],
+                "why": "Evidence: Phone booking remains possible."
+              },
+              "ar": {
+                "prompt": "الحجز الهاتفي",
+                "options": [
+                  "E",
+                  "C",
+                  "B",
+                  "H",
+                  "A",
+                  "L",
+                  "D",
+                  "X",
+                  "K",
+                  "I",
+                  "G",
+                  "J",
+                  "F"
+                ],
+                "why": "الدليل: يبقى الحجز الهاتفي ممكنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-12",
+            "prompt": "Ich suche eine Beratung zur Steuererklärung.",
+            "options": [
+              "X",
+              "D",
+              "C",
+              "J",
+              "G",
+              "F",
+              "L",
+              "K",
+              "B",
+              "A",
+              "E",
+              "H",
+              "I"
+            ],
+            "answer": 0,
+            "why": "Beleg: Eine Buchung gilt erst nach Bestätigung. Pro Person ist nur ein Termin zulässig. Daten werden nach der Frist gelöscht. Bei Ausfällen gilt die Telefonnummer am Eingang. Das Portal öffnet neue Termine um sieben Uhr. Telefonisch bleibt eine Buchung möglich. Bestätigungen kommen per E-Mail. Stornierungen sind online möglich. Dringende Fälle werden am Schalter geprüft. Freie Termine werden neu vergeben. Die Auskunft ist auch auf Englisch erhältlich. Am Eingang steht ein Hilfeterminal.",
+            "evidence": "Eine Buchung gilt erst nach Bestätigung. Pro Person ist nur ein Termin zulässig. Daten werden nach der Frist gelöscht. Bei Ausfällen gilt die Telefonnummer am Eingang. Das Portal öffnet neue Termine um sieben Uhr. Telefonisch bleibt eine Buchung möglich. Bestätigungen kommen per E-Mail. Stornierungen sind online möglich. Dringende Fälle werden am Schalter geprüft. Freie Termine werden neu vergeben. Die Auskunft ist auch auf Englisch erhältlich. Am Eingang steht ein Hilfeterminal.",
+            "translations": {
+              "fr": {
+                "prompt": "Je cherche des conseils fiscaux.",
+                "options": [
+                  "X",
+                  "D",
+                  "C",
+                  "J",
+                  "G",
+                  "F",
+                  "L",
+                  "K",
+                  "B",
+                  "A",
+                  "E",
+                  "H",
+                  "I"
+                ],
+                "why": "Passage justificatif : La réservation vaut après confirmation. Un seul rendez-vous par personne. Les données sont effacées après le délai. En cas de panne utiliser le numéro à l’entrée. Le portail ouvre des créneaux à sept heures. La réservation téléphonique reste possible. Les confirmations arrivent par courriel. Les annulations sont possibles en ligne. Les urgences sont examinées au guichet. Les créneaux libérés sont réattribués. Les renseignements existent en anglais. Une borne d’aide est à l’entrée."
+              },
+              "en": {
+                "prompt": "I need tax return advice.",
+                "options": [
+                  "X",
+                  "D",
+                  "C",
+                  "J",
+                  "G",
+                  "F",
+                  "L",
+                  "K",
+                  "B",
+                  "A",
+                  "E",
+                  "H",
+                  "I"
+                ],
+                "why": "Evidence: Booking is valid only after confirmation. Only one appointment per person. Data are deleted after the retention period. During outages use the number at the entrance. The portal releases slots at seven. Phone booking remains possible. Confirmations arrive by email. Cancellation is possible online. Urgent cases are reviewed at the desk. Cancelled slots are reallocated. Information is also available in English. A help terminal is at the entrance."
+              },
+              "ar": {
+                "prompt": "أبحث عن استشارة ضريبية.",
+                "options": [
+                  "X",
+                  "D",
+                  "C",
+                  "J",
+                  "G",
+                  "F",
+                  "L",
+                  "K",
+                  "B",
+                  "A",
+                  "E",
+                  "H",
+                  "I"
+                ],
+                "why": "الدليل: يسري الحجز بعد التأكيد فقط. يسمح بموعد واحد للشخص. تحذف البيانات بعد المهلة. عند العطل يستخدم الرقم عند المدخل. تتاح مواعيد جديدة السابعة. يبقى الحجز الهاتفي ممكنا. تصل التأكيدات بالبريد الإلكتروني. يمكن الإلغاء إلكترونيا. تفحص الحالات العاجلة عند الشباك. تعاد إتاحة المواعيد الملغاة. تتوفر المعلومات بالإنجليزية أيضا. توجد محطة مساعدة عند المدخل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-13",
+            "prompt": "dringende Fälle",
+            "options": [
+              "F",
+              "X",
+              "J",
+              "K",
+              "C",
+              "E",
+              "B",
+              "A",
+              "G",
+              "I",
+              "L",
+              "H",
+              "D"
+            ],
+            "answer": 4,
+            "why": "Beleg: Dringende Fälle werden am Schalter geprüft.",
+            "evidence": "Dringende Fälle werden am Schalter geprüft.",
+            "translations": {
+              "fr": {
+                "prompt": "urgences",
+                "options": [
+                  "F",
+                  "X",
+                  "J",
+                  "K",
+                  "C",
+                  "E",
+                  "B",
+                  "A",
+                  "G",
+                  "I",
+                  "L",
+                  "H",
+                  "D"
+                ],
+                "why": "Passage justificatif : Les urgences sont examinées au guichet."
+              },
+              "en": {
+                "prompt": "urgent cases",
+                "options": [
+                  "F",
+                  "X",
+                  "J",
+                  "K",
+                  "C",
+                  "E",
+                  "B",
+                  "A",
+                  "G",
+                  "I",
+                  "L",
+                  "H",
+                  "D"
+                ],
+                "why": "Evidence: Urgent cases are reviewed at the desk."
+              },
+              "ar": {
+                "prompt": "الحالات العاجلة",
+                "options": [
+                  "F",
+                  "X",
+                  "J",
+                  "K",
+                  "C",
+                  "E",
+                  "B",
+                  "A",
+                  "G",
+                  "I",
+                  "L",
+                  "H",
+                  "D"
+                ],
+                "why": "الدليل: تفحص الحالات العاجلة عند الشباك."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-14",
+            "prompt": "Bestätigung",
+            "options": [
+              "A",
+              "E",
+              "K",
+              "I",
+              "B",
+              "C",
+              "L",
+              "X",
+              "G",
+              "J",
+              "F",
+              "H",
+              "D"
+            ],
+            "answer": 3,
+            "why": "Beleg: Bestätigungen kommen per E-Mail.",
+            "evidence": "Bestätigungen kommen per E-Mail.",
+            "translations": {
+              "fr": {
+                "prompt": "confirmation",
+                "options": [
+                  "A",
+                  "E",
+                  "K",
+                  "I",
+                  "B",
+                  "C",
+                  "L",
+                  "X",
+                  "G",
+                  "J",
+                  "F",
+                  "H",
+                  "D"
+                ],
+                "why": "Passage justificatif : Les confirmations arrivent par courriel."
+              },
+              "en": {
+                "prompt": "confirmation",
+                "options": [
+                  "A",
+                  "E",
+                  "K",
+                  "I",
+                  "B",
+                  "C",
+                  "L",
+                  "X",
+                  "G",
+                  "J",
+                  "F",
+                  "H",
+                  "D"
+                ],
+                "why": "Evidence: Confirmations arrive by email."
+              },
+              "ar": {
+                "prompt": "التأكيد",
+                "options": [
+                  "A",
+                  "E",
+                  "K",
+                  "I",
+                  "B",
+                  "C",
+                  "L",
+                  "X",
+                  "G",
+                  "J",
+                  "F",
+                  "H",
+                  "D"
+                ],
+                "why": "الدليل: تصل التأكيدات بالبريد الإلكتروني."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-15",
+            "prompt": "Ich möchte einen Reisepass im Ausland beantragen.",
+            "options": [
+              "L",
+              "X",
+              "J",
+              "C",
+              "H",
+              "F",
+              "A",
+              "I",
+              "E",
+              "G",
+              "D",
+              "B",
+              "K"
+            ],
+            "answer": 1,
+            "why": "Beleg: Eine Buchung gilt erst nach Bestätigung. Pro Person ist nur ein Termin zulässig. Daten werden nach der Frist gelöscht. Bei Ausfällen gilt die Telefonnummer am Eingang. Das Portal öffnet neue Termine um sieben Uhr. Telefonisch bleibt eine Buchung möglich. Bestätigungen kommen per E-Mail. Stornierungen sind online möglich. Dringende Fälle werden am Schalter geprüft. Freie Termine werden neu vergeben. Die Auskunft ist auch auf Englisch erhältlich. Am Eingang steht ein Hilfeterminal.",
+            "evidence": "Eine Buchung gilt erst nach Bestätigung. Pro Person ist nur ein Termin zulässig. Daten werden nach der Frist gelöscht. Bei Ausfällen gilt die Telefonnummer am Eingang. Das Portal öffnet neue Termine um sieben Uhr. Telefonisch bleibt eine Buchung möglich. Bestätigungen kommen per E-Mail. Stornierungen sind online möglich. Dringende Fälle werden am Schalter geprüft. Freie Termine werden neu vergeben. Die Auskunft ist auch auf Englisch erhältlich. Am Eingang steht ein Hilfeterminal.",
+            "translations": {
+              "fr": {
+                "prompt": "Je veux demander un passeport à l’étranger.",
+                "options": [
+                  "L",
+                  "X",
+                  "J",
+                  "C",
+                  "H",
+                  "F",
+                  "A",
+                  "I",
+                  "E",
+                  "G",
+                  "D",
+                  "B",
+                  "K"
+                ],
+                "why": "Passage justificatif : La réservation vaut après confirmation. Un seul rendez-vous par personne. Les données sont effacées après le délai. En cas de panne utiliser le numéro à l’entrée. Le portail ouvre des créneaux à sept heures. La réservation téléphonique reste possible. Les confirmations arrivent par courriel. Les annulations sont possibles en ligne. Les urgences sont examinées au guichet. Les créneaux libérés sont réattribués. Les renseignements existent en anglais. Une borne d’aide est à l’entrée."
+              },
+              "en": {
+                "prompt": "I want to apply for a passport abroad.",
+                "options": [
+                  "L",
+                  "X",
+                  "J",
+                  "C",
+                  "H",
+                  "F",
+                  "A",
+                  "I",
+                  "E",
+                  "G",
+                  "D",
+                  "B",
+                  "K"
+                ],
+                "why": "Evidence: Booking is valid only after confirmation. Only one appointment per person. Data are deleted after the retention period. During outages use the number at the entrance. The portal releases slots at seven. Phone booking remains possible. Confirmations arrive by email. Cancellation is possible online. Urgent cases are reviewed at the desk. Cancelled slots are reallocated. Information is also available in English. A help terminal is at the entrance."
+              },
+              "ar": {
+                "prompt": "أريد طلب جواز سفر في الخارج.",
+                "options": [
+                  "L",
+                  "X",
+                  "J",
+                  "C",
+                  "H",
+                  "F",
+                  "A",
+                  "I",
+                  "E",
+                  "G",
+                  "D",
+                  "B",
+                  "K"
+                ],
+                "why": "الدليل: يسري الحجز بعد التأكيد فقط. يسمح بموعد واحد للشخص. تحذف البيانات بعد المهلة. عند العطل يستخدم الرقم عند المدخل. تتاح مواعيد جديدة السابعة. يبقى الحجز الهاتفي ممكنا. تصل التأكيدات بالبريد الإلكتروني. يمكن الإلغاء إلكترونيا. تفحص الحالات العاجلة عند الشباك. تعاد إتاحة المواعيد الملغاة. تتوفر المعلومات بالإنجليزية أيضا. توجد محطة مساعدة عند المدخل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-16",
+            "prompt": "Eine Buchung gilt erst nach Bestätigung.",
+            "options": [
+              "E",
+              "I",
+              "K",
+              "G",
+              "L",
+              "X",
+              "J",
+              "B",
+              "D",
+              "H",
+              "A",
+              "F",
+              "C"
+            ],
+            "answer": 9,
+            "why": "Beleg: Eine Buchung gilt erst nach Bestätigung.",
+            "evidence": "Eine Buchung gilt erst nach Bestätigung.",
+            "translations": {
+              "fr": {
+                "prompt": "La réservation vaut après confirmation.",
+                "options": [
+                  "E",
+                  "I",
+                  "K",
+                  "G",
+                  "L",
+                  "X",
+                  "J",
+                  "B",
+                  "D",
+                  "H",
+                  "A",
+                  "F",
+                  "C"
+                ],
+                "why": "Passage justificatif : La réservation vaut après confirmation."
+              },
+              "en": {
+                "prompt": "Booking is valid only after confirmation.",
+                "options": [
+                  "E",
+                  "I",
+                  "K",
+                  "G",
+                  "L",
+                  "X",
+                  "J",
+                  "B",
+                  "D",
+                  "H",
+                  "A",
+                  "F",
+                  "C"
+                ],
+                "why": "Evidence: Booking is valid only after confirmation."
+              },
+              "ar": {
+                "prompt": "يسري الحجز بعد التأكيد فقط.",
+                "options": [
+                  "E",
+                  "I",
+                  "K",
+                  "G",
+                  "L",
+                  "X",
+                  "J",
+                  "B",
+                  "D",
+                  "H",
+                  "A",
+                  "F",
+                  "C"
+                ],
+                "why": "الدليل: يسري الحجز بعد التأكيد فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-17",
+            "prompt": "Daten werden nach der Frist gelöscht.",
+            "options": [
+              "D",
+              "A",
+              "X",
+              "L",
+              "E",
+              "F",
+              "I",
+              "K",
+              "B",
+              "C",
+              "H",
+              "J",
+              "G"
+            ],
+            "answer": 3,
+            "why": "Beleg: Daten werden nach der Frist gelöscht.",
+            "evidence": "Daten werden nach der Frist gelöscht.",
+            "translations": {
+              "fr": {
+                "prompt": "Les données sont effacées après le délai.",
+                "options": [
+                  "D",
+                  "A",
+                  "X",
+                  "L",
+                  "E",
+                  "F",
+                  "I",
+                  "K",
+                  "B",
+                  "C",
+                  "H",
+                  "J",
+                  "G"
+                ],
+                "why": "Passage justificatif : Les données sont effacées après le délai."
+              },
+              "en": {
+                "prompt": "Data are deleted after the retention period.",
+                "options": [
+                  "D",
+                  "A",
+                  "X",
+                  "L",
+                  "E",
+                  "F",
+                  "I",
+                  "K",
+                  "B",
+                  "C",
+                  "H",
+                  "J",
+                  "G"
+                ],
+                "why": "Evidence: Data are deleted after the retention period."
+              },
+              "ar": {
+                "prompt": "تحذف البيانات بعد المهلة.",
+                "options": [
+                  "D",
+                  "A",
+                  "X",
+                  "L",
+                  "E",
+                  "F",
+                  "I",
+                  "K",
+                  "B",
+                  "C",
+                  "H",
+                  "J",
+                  "G"
+                ],
+                "why": "الدليل: تحذف البيانات بعد المهلة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-18",
+            "prompt": "Pro Person ist nur ein Termin zulässig.",
+            "options": [
+              "D",
+              "I",
+              "B",
+              "A",
+              "G",
+              "J",
+              "E",
+              "F",
+              "C",
+              "X",
+              "H",
+              "K",
+              "L"
+            ],
+            "answer": 7,
+            "why": "Beleg: Pro Person ist nur ein Termin zulässig.",
+            "evidence": "Pro Person ist nur ein Termin zulässig.",
+            "translations": {
+              "fr": {
+                "prompt": "Un seul rendez-vous par personne.",
+                "options": [
+                  "D",
+                  "I",
+                  "B",
+                  "A",
+                  "G",
+                  "J",
+                  "E",
+                  "F",
+                  "C",
+                  "X",
+                  "H",
+                  "K",
+                  "L"
+                ],
+                "why": "Passage justificatif : Un seul rendez-vous par personne."
+              },
+              "en": {
+                "prompt": "Only one appointment per person.",
+                "options": [
+                  "D",
+                  "I",
+                  "B",
+                  "A",
+                  "G",
+                  "J",
+                  "E",
+                  "F",
+                  "C",
+                  "X",
+                  "H",
+                  "K",
+                  "L"
+                ],
+                "why": "Evidence: Only one appointment per person."
+              },
+              "ar": {
+                "prompt": "يسمح بموعد واحد للشخص.",
+                "options": [
+                  "D",
+                  "I",
+                  "B",
+                  "A",
+                  "G",
+                  "J",
+                  "E",
+                  "F",
+                  "C",
+                  "X",
+                  "H",
+                  "K",
+                  "L"
+                ],
+                "why": "الدليل: يسمح بموعد واحد للشخص."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-19",
+            "prompt": "Stornierung",
+            "options": [
+              "B",
+              "E",
+              "K",
+              "F",
+              "A",
+              "G",
+              "D",
+              "J",
+              "H",
+              "C",
+              "L",
+              "X",
+              "I"
+            ],
+            "answer": 2,
+            "why": "Beleg: Stornierungen sind online möglich.",
+            "evidence": "Stornierungen sind online möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "annulation",
+                "options": [
+                  "B",
+                  "E",
+                  "K",
+                  "F",
+                  "A",
+                  "G",
+                  "D",
+                  "J",
+                  "H",
+                  "C",
+                  "L",
+                  "X",
+                  "I"
+                ],
+                "why": "Passage justificatif : Les annulations sont possibles en ligne."
+              },
+              "en": {
+                "prompt": "cancellation",
+                "options": [
+                  "B",
+                  "E",
+                  "K",
+                  "F",
+                  "A",
+                  "G",
+                  "D",
+                  "J",
+                  "H",
+                  "C",
+                  "L",
+                  "X",
+                  "I"
+                ],
+                "why": "Evidence: Cancellation is possible online."
+              },
+              "ar": {
+                "prompt": "الإلغاء",
+                "options": [
+                  "B",
+                  "E",
+                  "K",
+                  "F",
+                  "A",
+                  "G",
+                  "D",
+                  "J",
+                  "H",
+                  "C",
+                  "L",
+                  "X",
+                  "I"
+                ],
+                "why": "الدليل: يمكن الإلغاء إلكترونيا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-20",
+            "prompt": "Freigabezeit",
+            "options": [
+              "H",
+              "B",
+              "E",
+              "X",
+              "D",
+              "C",
+              "L",
+              "G",
+              "K",
+              "A",
+              "F",
+              "I",
+              "J"
+            ],
+            "answer": 1,
+            "why": "Beleg: Das Portal öffnet neue Termine um sieben Uhr.",
+            "evidence": "Das Portal öffnet neue Termine um sieben Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "heure ouverture",
+                "options": [
+                  "H",
+                  "B",
+                  "E",
+                  "X",
+                  "D",
+                  "C",
+                  "L",
+                  "G",
+                  "K",
+                  "A",
+                  "F",
+                  "I",
+                  "J"
+                ],
+                "why": "Passage justificatif : Le portail ouvre des créneaux à sept heures."
+              },
+              "en": {
+                "prompt": "release time",
+                "options": [
+                  "H",
+                  "B",
+                  "E",
+                  "X",
+                  "D",
+                  "C",
+                  "L",
+                  "G",
+                  "K",
+                  "A",
+                  "F",
+                  "I",
+                  "J"
+                ],
+                "why": "Evidence: The portal releases slots at seven."
+              },
+              "ar": {
+                "prompt": "وقت الإتاحة",
+                "options": [
+                  "H",
+                  "B",
+                  "E",
+                  "X",
+                  "D",
+                  "C",
+                  "L",
+                  "G",
+                  "K",
+                  "A",
+                  "F",
+                  "I",
+                  "J"
+                ],
+                "why": "الدليل: تتاح مواعيد جديدة السابعة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les situations aux annonces A–L ou choisissez X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "La réservation téléphonique reste possible.",
+              "Le portail ouvre des créneaux à sept heures.",
+              "Les urgences sont examinées au guichet.",
+              "En cas de panne utiliser le numéro à l’entrée.",
+              "Les renseignements existent en anglais.",
+              "Un seul rendez-vous par personne.",
+              "Une borne d’aide est à l’entrée.",
+              "La réservation vaut après confirmation.",
+              "Les confirmations arrivent par courriel.",
+              "Les créneaux libérés sont réattribués.",
+              "Les annulations sont possibles en ligne.",
+              "Les données sont effacées après le délai."
+            ]
+          },
+          "en": {
+            "instruction": "Match situations to notices A–L or choose X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "Phone booking remains possible.",
+              "The portal releases slots at seven.",
+              "Urgent cases are reviewed at the desk.",
+              "During outages use the number at the entrance.",
+              "Information is also available in English.",
+              "Only one appointment per person.",
+              "A help terminal is at the entrance.",
+              "Booking is valid only after confirmation.",
+              "Confirmations arrive by email.",
+              "Cancelled slots are reallocated.",
+              "Cancellation is possible online.",
+              "Data are deleted after the retention period."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق المواقف مع الإعلانات A–L أو اختر X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "يبقى الحجز الهاتفي ممكنا.",
+              "تتاح مواعيد جديدة السابعة.",
+              "تفحص الحالات العاجلة عند الشباك.",
+              "عند العطل يستخدم الرقم عند المدخل.",
+              "تتوفر المعلومات بالإنجليزية أيضا.",
+              "يسمح بموعد واحد للشخص.",
+              "توجد محطة مساعدة عند المدخل.",
+              "يسري الحجز بعد التأكيد فقط.",
+              "تصل التأكيدات بالبريد الإلكتروني.",
+              "تعاد إتاحة المواعيد الملغاة.",
+              "يمكن الإلغاء إلكترونيا.",
+              "تحذف البيانات بعد المهلة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Telefonisch bleibt eine Buchung möglich."
+          },
+          {
+            "title": "B",
+            "body": "Das Portal öffnet neue Termine um sieben Uhr."
+          },
+          {
+            "title": "C",
+            "body": "Dringende Fälle werden am Schalter geprüft."
+          },
+          {
+            "title": "D",
+            "body": "Bei Ausfällen gilt die Telefonnummer am Eingang."
+          },
+          {
+            "title": "E",
+            "body": "Die Auskunft ist auch auf Englisch erhältlich."
+          },
+          {
+            "title": "F",
+            "body": "Pro Person ist nur ein Termin zulässig."
+          },
+          {
+            "title": "G",
+            "body": "Am Eingang steht ein Hilfeterminal."
+          },
+          {
+            "title": "H",
+            "body": "Eine Buchung gilt erst nach Bestätigung."
+          },
+          {
+            "title": "I",
+            "body": "Bestätigungen kommen per E-Mail."
+          },
+          {
+            "title": "J",
+            "body": "Freie Termine werden neu vergeben."
+          },
+          {
+            "title": "K",
+            "body": "Stornierungen sind online möglich."
+          },
+          {
+            "title": "L",
+            "body": "Daten werden nach der Frist gelöscht."
+          }
+        ]
+      }
+    ]
+  },
+  "sprachbausteine": {
+    "skill": "sprachbausteine",
+    "title": "sprachbausteine",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Grammatik",
+        "instruction": "Ergänzen Sie die zehn Lücken.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-21",
+            "prompt": "Die Bahn fährt seltener, ___ die Strecke erneuert wird.",
+            "options": [
+              "ob",
+              "weil",
+              "als"
+            ],
+            "answer": 1,
+            "why": "Beleg: Weil nennt den Grund; das finite Verb steht am Ende des Nebensatzes.",
+            "evidence": "Weil nennt den Grund; das finite Verb steht am Ende des Nebensatzes.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Bahn fährt seltener, ___ die Strecke erneuert wird.",
+                "options": [
+                  "ob",
+                  "weil",
+                  "als"
+                ],
+                "why": "Passage justificatif : Weil introduit la cause et place le verbe à la fin."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Bahn fährt seltener, ___ die Strecke erneuert wird.",
+                "options": [
+                  "ob",
+                  "weil",
+                  "als"
+                ],
+                "why": "Evidence: Weil introduces the reason and puts the finite verb last."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Bahn fährt seltener, ___ die Strecke erneuert wird.",
+                "options": [
+                  "ob",
+                  "weil",
+                  "als"
+                ],
+                "why": "الدليل: تقدم weil السبب ويأتي الفعل المصرف في النهاية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-22",
+            "prompt": "Die Reisenden hoffen, den Anschluss noch ___ erreichen.",
+            "options": [
+              "um",
+              "zu",
+              "damit"
+            ],
+            "answer": 1,
+            "why": "Beleg: Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "evidence": "Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Reisenden hoffen, den Anschluss noch ___ erreichen.",
+                "options": [
+                  "um",
+                  "zu",
+                  "damit"
+                ],
+                "why": "Passage justificatif : L’infinitif avec zu complète ici la construction principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Reisenden hoffen, den Anschluss noch ___ erreichen.",
+                "options": [
+                  "um",
+                  "zu",
+                  "damit"
+                ],
+                "why": "Evidence: The zu-infinitive completes the governing construction here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Reisenden hoffen, den Anschluss noch ___ erreichen.",
+                "options": [
+                  "um",
+                  "zu",
+                  "damit"
+                ],
+                "why": "الدليل: يكمل المصدر مع zu التركيب الرئيسي هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-23",
+            "prompt": "Der Zug, in ___ wir sitzen, hält nicht am Flughafen.",
+            "options": [
+              "den",
+              "dem",
+              "dessen"
+            ],
+            "answer": 1,
+            "why": "Beleg: Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "evidence": "Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Zug, in ___ wir sitzen, hält nicht am Flughafen.",
+                "options": [
+                  "den",
+                  "dem",
+                  "dessen"
+                ],
+                "why": "Passage justificatif : Le cas du relatif dépend de sa fonction dans la relative."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Zug, in ___ wir sitzen, hält nicht am Flughafen.",
+                "options": [
+                  "den",
+                  "dem",
+                  "dessen"
+                ],
+                "why": "Evidence: The relative pronoun’s case depends on its role in the relative clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Zug, in ___ wir sitzen, hält nicht am Flughafen.",
+                "options": [
+                  "den",
+                  "dem",
+                  "dessen"
+                ],
+                "why": "الدليل: تتحدد حالة ضمير الوصل حسب وظيفته في جملة الوصل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-24",
+            "prompt": "Wäre der Bus pünktlich, ___ wir den Zug noch.",
+            "options": [
+              "erreichen",
+              "erreichten",
+              "erreicht"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "evidence": "Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Wäre der Bus pünktlich, ___ wir den Zug noch.",
+                "options": [
+                  "erreichen",
+                  "erreichten",
+                  "erreicht"
+                ],
+                "why": "Passage justificatif : La condition irréelle appelle ici le subjonctif allemand II dans la principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Wäre der Bus pünktlich, ___ wir den Zug noch.",
+                "options": [
+                  "erreichen",
+                  "erreichten",
+                  "erreicht"
+                ],
+                "why": "Evidence: The unreal condition requires the subjunctive II in the main clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Wäre der Bus pünktlich, ___ wir den Zug noch.",
+                "options": [
+                  "erreichen",
+                  "erreichten",
+                  "erreicht"
+                ],
+                "why": "الدليل: يتطلب الشرط غير الواقعي صيغة Konjunktiv II في الجملة الرئيسية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-25",
+            "prompt": "Die Fahrkarten müssen vor der Abfahrt gekauft ___.",
+            "options": [
+              "worden",
+              "werden",
+              "wären"
+            ],
+            "answer": 1,
+            "why": "Beleg: Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "evidence": "Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Fahrkarten müssen vor der Abfahrt gekauft ___.",
+                "options": [
+                  "worden",
+                  "werden",
+                  "wären"
+                ],
+                "why": "Passage justificatif : Au passif avec un modal, le participe II s’associe à l’infinitif werden."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Fahrkarten müssen vor der Abfahrt gekauft ___.",
+                "options": [
+                  "worden",
+                  "werden",
+                  "wären"
+                ],
+                "why": "Evidence: In the modal passive, the past participle is followed by infinitive werden."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Fahrkarten müssen vor der Abfahrt gekauft ___.",
+                "options": [
+                  "worden",
+                  "werden",
+                  "wären"
+                ],
+                "why": "الدليل: في المبني للمجهول مع فعل ناقص يأتي اسم المفعول مع المصدر werden."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-26",
+            "prompt": "Die Wartezeit ist kürzer, ___ sie gestern war.",
+            "options": [
+              "als",
+              "wenn",
+              "wie"
+            ],
+            "answer": 0,
+            "why": "Beleg: Nach einem Komparativ leitet als den Vergleich ein.",
+            "evidence": "Nach einem Komparativ leitet als den Vergleich ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Wartezeit ist kürzer, ___ sie gestern war.",
+                "options": [
+                  "als",
+                  "wenn",
+                  "wie"
+                ],
+                "why": "Passage justificatif : Après un comparatif, als introduit la comparaison."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Wartezeit ist kürzer, ___ sie gestern war.",
+                "options": [
+                  "als",
+                  "wenn",
+                  "wie"
+                ],
+                "why": "Evidence: After a comparative, als introduces the comparison."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Wartezeit ist kürzer, ___ sie gestern war.",
+                "options": [
+                  "als",
+                  "wenn",
+                  "wie"
+                ],
+                "why": "الدليل: بعد صيغة المقارنة تقدم als المقارنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-27",
+            "prompt": "Die Ansage weist ___ eine Umleitung hin.",
+            "options": [
+              "auf",
+              "für",
+              "über"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "evidence": "Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Ansage weist ___ eine Umleitung hin.",
+                "options": [
+                  "auf",
+                  "für",
+                  "über"
+                ],
+                "why": "Passage justificatif : Le verbe ou l’adjectif exige ici une préposition fixe et le cas qui suit."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Ansage weist ___ eine Umleitung hin.",
+                "options": [
+                  "auf",
+                  "für",
+                  "über"
+                ],
+                "why": "Evidence: The verb or adjective requires a fixed preposition here; note the following case."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Ansage weist ___ eine Umleitung hin.",
+                "options": [
+                  "auf",
+                  "für",
+                  "über"
+                ],
+                "why": "الدليل: يتطلب الفعل أو الصفة حرف جر ثابتا، مع الانتباه للحالة التالية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-28",
+            "prompt": "Wir wissen nicht, ___ der Aufzug wieder funktioniert.",
+            "options": [
+              "wann",
+              "obwohl",
+              "sodass"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Fragewort leitet eine indirekte Frage nach Zeit oder Grund ein.",
+            "evidence": "Das Fragewort leitet eine indirekte Frage nach Zeit oder Grund ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Wir wissen nicht, ___ der Aufzug wieder funktioniert.",
+                "options": [
+                  "wann",
+                  "obwohl",
+                  "sodass"
+                ],
+                "why": "Passage justificatif : Le mot interrogatif introduit une question indirecte de temps ou de cause."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Wir wissen nicht, ___ der Aufzug wieder funktioniert.",
+                "options": [
+                  "wann",
+                  "obwohl",
+                  "sodass"
+                ],
+                "why": "Evidence: The question word introduces an indirect question about time or reason."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Wir wissen nicht, ___ der Aufzug wieder funktioniert.",
+                "options": [
+                  "wann",
+                  "obwohl",
+                  "sodass"
+                ],
+                "why": "الدليل: تقدم أداة السؤال سؤالا غير مباشر عن الوقت أو السبب."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-29",
+            "prompt": "Trotz ___ Verspätung blieb der Anschluss erreichbar.",
+            "options": [
+              "den",
+              "der",
+              "dem"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "evidence": "Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Trotz ___ Verspätung blieb der Anschluss erreichbar.",
+                "options": [
+                  "den",
+                  "der",
+                  "dem"
+                ],
+                "why": "Passage justificatif : La préposition régit ici le génitif en allemand standard."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Trotz ___ Verspätung blieb der Anschluss erreichbar.",
+                "options": [
+                  "den",
+                  "der",
+                  "dem"
+                ],
+                "why": "Evidence: The preposition takes the genitive in standard German here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Trotz ___ Verspätung blieb der Anschluss erreichbar.",
+                "options": [
+                  "den",
+                  "der",
+                  "dem"
+                ],
+                "why": "الدليل: تتطلب أداة الجر المضاف إليه في الألمانية المعيارية هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-30",
+            "prompt": "Die Reisenden haben sich ___ eine Erstattung entschieden.",
+            "options": [
+              "für",
+              "gegenüber",
+              "über"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "evidence": "Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Reisenden haben sich ___ eine Erstattung entschieden.",
+                "options": [
+                  "für",
+                  "gegenüber",
+                  "über"
+                ],
+                "why": "Passage justificatif : Le verbe ou l’adjectif exige ici une préposition fixe et le cas qui suit."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Reisenden haben sich ___ eine Erstattung entschieden.",
+                "options": [
+                  "für",
+                  "gegenüber",
+                  "über"
+                ],
+                "why": "Evidence: The verb or adjective requires a fixed preposition here; note the following case."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Reisenden haben sich ___ eine Erstattung entschieden.",
+                "options": [
+                  "für",
+                  "gegenüber",
+                  "über"
+                ],
+                "why": "الدليل: يتطلب الفعل أو الصفة حرف جر ثابتا، مع الانتباه للحالة التالية."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les dix lacunes.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "Le train circule moins souvent car la voie est rénovée.\nLes voyageurs espèrent encore avoir leur correspondance.\nLe train dans lequel nous sommes ne s’arrête pas à l’aéroport.\nSi le bus était à l’heure, nous aurions encore le train.\nLes billets doivent être achetés avant le départ.\nL’attente est plus courte qu’hier.\nL’annonce signale une déviation.\nNous ne savons pas quand l’ascenseur fonctionnera de nouveau.\nMalgré le retard, la correspondance était possible.\nLes voyageurs ont choisi un remboursement."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the ten gaps.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "The train runs less often because the track is being renewed.\nThe passengers hope to catch their connection.\nThe train we are on does not stop at the airport.\nIf the bus were punctual, we would still catch the train.\nTickets must be bought before departure.\nThe wait is shorter than yesterday.\nThe announcement points out a diversion.\nWe do not know when the lift will work again.\nDespite the delay, the connection was still possible.\nThe passengers opted for a refund."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الفراغات العشرة.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "يقل تواتر القطار لأن السكة تجدد.\nيأمل المسافرون إدراك الوصلة.\nلا يتوقف القطار الذي نحن فيه بالمطار.\nلو وصلت الحافلة في الموعد لأدركنا القطار.\nيجب شراء التذاكر قبل الانطلاق.\nالانتظار أقصر مما كان أمس.\nيشير الإعلان إلى تحويلة.\nلا نعرف متى يعمل المصعد مجددا.\nظلت الوصلة ممكنة رغم التأخير.\nاختار المسافرون التعويض."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "E-Mail · Grammatik",
+            "body": "Guten Tag,\nDie Bahn fährt seltener, ___ (1) die Strecke erneuert wird.\nDie Reisenden hoffen, den Anschluss noch ___ (2) erreichen.\nDer Zug, in ___ (3) wir sitzen, hält nicht am Flughafen.\nWäre der Bus pünktlich, ___ (4) wir den Zug noch.\nDie Fahrkarten müssen vor der Abfahrt gekauft ___ (5).\nDie Wartezeit ist kürzer, ___ (6) sie gestern war.\nDie Ansage weist ___ (7) eine Umleitung hin.\nWir wissen nicht, ___ (8) der Aufzug wieder funktioniert.\nTrotz ___ (9) Verspätung blieb der Anschluss erreichbar.\nDie Reisenden haben sich ___ (10) eine Erstattung entschieden.\nMit freundlichen Grüßen"
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Lexik",
+        "instruction": "Ordnen Sie die Wörter den Lücken zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-31",
+            "prompt": "Der Anschluss wurde knapp ___.",
+            "options": [
+              "aufgenommen",
+              "angekündigt",
+              "erreicht",
+              "verkauft",
+              "betriebsbereit",
+              "geprüft",
+              "verkürzt",
+              "durchgesagt",
+              "gestrichen",
+              "erneuert",
+              "bestätigt",
+              "eröffnet",
+              "umsteigen",
+              "erstattet werden",
+              "verteilt"
+            ],
+            "answer": 2,
+            "why": "Beleg: Im Satz passt „erreicht“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „erreicht“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Anschluss wurde knapp ___.",
+                "options": [
+                  "aufgenommen",
+                  "angekündigt",
+                  "erreicht",
+                  "verkauft",
+                  "betriebsbereit",
+                  "geprüft",
+                  "verkürzt",
+                  "durchgesagt",
+                  "gestrichen",
+                  "erneuert",
+                  "bestätigt",
+                  "eröffnet",
+                  "umsteigen",
+                  "erstattet werden",
+                  "verteilt"
+                ],
+                "why": "Passage justificatif : La forme « erreicht » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Anschluss wurde knapp ___.",
+                "options": [
+                  "aufgenommen",
+                  "angekündigt",
+                  "erreicht",
+                  "verkauft",
+                  "betriebsbereit",
+                  "geprüft",
+                  "verkürzt",
+                  "durchgesagt",
+                  "gestrichen",
+                  "erneuert",
+                  "bestätigt",
+                  "eröffnet",
+                  "umsteigen",
+                  "erstattet werden",
+                  "verteilt"
+                ],
+                "why": "Evidence: “erreicht” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Anschluss wurde knapp ___.",
+                "options": [
+                  "aufgenommen",
+                  "angekündigt",
+                  "erreicht",
+                  "verkauft",
+                  "betriebsbereit",
+                  "geprüft",
+                  "verkürzt",
+                  "durchgesagt",
+                  "gestrichen",
+                  "erneuert",
+                  "bestätigt",
+                  "eröffnet",
+                  "umsteigen",
+                  "erstattet werden",
+                  "verteilt"
+                ],
+                "why": "الدليل: تناسب «erreicht» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-32",
+            "prompt": "Die Strecke wird derzeit ___.",
+            "options": [
+              "verkürzt",
+              "aufgenommen",
+              "erstattet werden",
+              "durchgesagt",
+              "verteilt",
+              "bestätigt",
+              "betriebsbereit",
+              "umsteigen",
+              "erneuert",
+              "verkauft",
+              "gestrichen",
+              "geprüft",
+              "angekündigt",
+              "erreicht",
+              "eröffnet"
+            ],
+            "answer": 8,
+            "why": "Beleg: Im Satz passt „erneuert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „erneuert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Strecke wird derzeit ___.",
+                "options": [
+                  "verkürzt",
+                  "aufgenommen",
+                  "erstattet werden",
+                  "durchgesagt",
+                  "verteilt",
+                  "bestätigt",
+                  "betriebsbereit",
+                  "umsteigen",
+                  "erneuert",
+                  "verkauft",
+                  "gestrichen",
+                  "geprüft",
+                  "angekündigt",
+                  "erreicht",
+                  "eröffnet"
+                ],
+                "why": "Passage justificatif : La forme « erneuert » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Strecke wird derzeit ___.",
+                "options": [
+                  "verkürzt",
+                  "aufgenommen",
+                  "erstattet werden",
+                  "durchgesagt",
+                  "verteilt",
+                  "bestätigt",
+                  "betriebsbereit",
+                  "umsteigen",
+                  "erneuert",
+                  "verkauft",
+                  "gestrichen",
+                  "geprüft",
+                  "angekündigt",
+                  "erreicht",
+                  "eröffnet"
+                ],
+                "why": "Evidence: “erneuert” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Strecke wird derzeit ___.",
+                "options": [
+                  "verkürzt",
+                  "aufgenommen",
+                  "erstattet werden",
+                  "durchgesagt",
+                  "verteilt",
+                  "bestätigt",
+                  "betriebsbereit",
+                  "umsteigen",
+                  "erneuert",
+                  "verkauft",
+                  "gestrichen",
+                  "geprüft",
+                  "angekündigt",
+                  "erreicht",
+                  "eröffnet"
+                ],
+                "why": "الدليل: تناسب «erneuert» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-33",
+            "prompt": "Die Umleitung wurde früh ___.",
+            "options": [
+              "betriebsbereit",
+              "erstattet werden",
+              "erreicht",
+              "gestrichen",
+              "verkauft",
+              "verkürzt",
+              "verteilt",
+              "bestätigt",
+              "durchgesagt",
+              "geprüft",
+              "erneuert",
+              "angekündigt",
+              "eröffnet",
+              "aufgenommen",
+              "umsteigen"
+            ],
+            "answer": 11,
+            "why": "Beleg: Im Satz passt „angekündigt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „angekündigt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Umleitung wurde früh ___.",
+                "options": [
+                  "betriebsbereit",
+                  "erstattet werden",
+                  "erreicht",
+                  "gestrichen",
+                  "verkauft",
+                  "verkürzt",
+                  "verteilt",
+                  "bestätigt",
+                  "durchgesagt",
+                  "geprüft",
+                  "erneuert",
+                  "angekündigt",
+                  "eröffnet",
+                  "aufgenommen",
+                  "umsteigen"
+                ],
+                "why": "Passage justificatif : La forme « angekündigt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Umleitung wurde früh ___.",
+                "options": [
+                  "betriebsbereit",
+                  "erstattet werden",
+                  "erreicht",
+                  "gestrichen",
+                  "verkauft",
+                  "verkürzt",
+                  "verteilt",
+                  "bestätigt",
+                  "durchgesagt",
+                  "geprüft",
+                  "erneuert",
+                  "angekündigt",
+                  "eröffnet",
+                  "aufgenommen",
+                  "umsteigen"
+                ],
+                "why": "Evidence: “angekündigt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Umleitung wurde früh ___.",
+                "options": [
+                  "betriebsbereit",
+                  "erstattet werden",
+                  "erreicht",
+                  "gestrichen",
+                  "verkauft",
+                  "verkürzt",
+                  "verteilt",
+                  "bestätigt",
+                  "durchgesagt",
+                  "geprüft",
+                  "erneuert",
+                  "angekündigt",
+                  "eröffnet",
+                  "aufgenommen",
+                  "umsteigen"
+                ],
+                "why": "الدليل: تناسب «angekündigt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-34",
+            "prompt": "Die Verspätung wurde am Bahnsteig ___.",
+            "options": [
+              "gestrichen",
+              "aufgenommen",
+              "durchgesagt",
+              "angekündigt",
+              "verkürzt",
+              "erstattet werden",
+              "geprüft",
+              "betriebsbereit",
+              "umsteigen",
+              "verteilt",
+              "erreicht",
+              "erneuert",
+              "eröffnet",
+              "verkauft",
+              "bestätigt"
+            ],
+            "answer": 2,
+            "why": "Beleg: Im Satz passt „durchgesagt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „durchgesagt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Verspätung wurde am Bahnsteig ___.",
+                "options": [
+                  "gestrichen",
+                  "aufgenommen",
+                  "durchgesagt",
+                  "angekündigt",
+                  "verkürzt",
+                  "erstattet werden",
+                  "geprüft",
+                  "betriebsbereit",
+                  "umsteigen",
+                  "verteilt",
+                  "erreicht",
+                  "erneuert",
+                  "eröffnet",
+                  "verkauft",
+                  "bestätigt"
+                ],
+                "why": "Passage justificatif : La forme « durchgesagt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Verspätung wurde am Bahnsteig ___.",
+                "options": [
+                  "gestrichen",
+                  "aufgenommen",
+                  "durchgesagt",
+                  "angekündigt",
+                  "verkürzt",
+                  "erstattet werden",
+                  "geprüft",
+                  "betriebsbereit",
+                  "umsteigen",
+                  "verteilt",
+                  "erreicht",
+                  "erneuert",
+                  "eröffnet",
+                  "verkauft",
+                  "bestätigt"
+                ],
+                "why": "Evidence: “durchgesagt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Verspätung wurde am Bahnsteig ___.",
+                "options": [
+                  "gestrichen",
+                  "aufgenommen",
+                  "durchgesagt",
+                  "angekündigt",
+                  "verkürzt",
+                  "erstattet werden",
+                  "geprüft",
+                  "betriebsbereit",
+                  "umsteigen",
+                  "verteilt",
+                  "erreicht",
+                  "erneuert",
+                  "eröffnet",
+                  "verkauft",
+                  "bestätigt"
+                ],
+                "why": "الدليل: تناسب «durchgesagt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-35",
+            "prompt": "Die Fahrkarte kann online ___.",
+            "options": [
+              "verteilt",
+              "gestrichen",
+              "erstattet werden",
+              "betriebsbereit",
+              "umsteigen",
+              "verkauft",
+              "angekündigt",
+              "bestätigt",
+              "durchgesagt",
+              "eröffnet",
+              "aufgenommen",
+              "geprüft",
+              "erneuert",
+              "verkürzt",
+              "erreicht"
+            ],
+            "answer": 2,
+            "why": "Beleg: Im Satz passt „erstattet werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „erstattet werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Fahrkarte kann online ___.",
+                "options": [
+                  "verteilt",
+                  "gestrichen",
+                  "erstattet werden",
+                  "betriebsbereit",
+                  "umsteigen",
+                  "verkauft",
+                  "angekündigt",
+                  "bestätigt",
+                  "durchgesagt",
+                  "eröffnet",
+                  "aufgenommen",
+                  "geprüft",
+                  "erneuert",
+                  "verkürzt",
+                  "erreicht"
+                ],
+                "why": "Passage justificatif : La forme « erstattet werden » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Fahrkarte kann online ___.",
+                "options": [
+                  "verteilt",
+                  "gestrichen",
+                  "erstattet werden",
+                  "betriebsbereit",
+                  "umsteigen",
+                  "verkauft",
+                  "angekündigt",
+                  "bestätigt",
+                  "durchgesagt",
+                  "eröffnet",
+                  "aufgenommen",
+                  "geprüft",
+                  "erneuert",
+                  "verkürzt",
+                  "erreicht"
+                ],
+                "why": "Evidence: “erstattet werden” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Fahrkarte kann online ___.",
+                "options": [
+                  "verteilt",
+                  "gestrichen",
+                  "erstattet werden",
+                  "betriebsbereit",
+                  "umsteigen",
+                  "verkauft",
+                  "angekündigt",
+                  "bestätigt",
+                  "durchgesagt",
+                  "eröffnet",
+                  "aufgenommen",
+                  "geprüft",
+                  "erneuert",
+                  "verkürzt",
+                  "erreicht"
+                ],
+                "why": "الدليل: تناسب «erstattet werden» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-36",
+            "prompt": "Die Reisenden müssen dort ___.",
+            "options": [
+              "geprüft",
+              "gestrichen",
+              "erstattet werden",
+              "aufgenommen",
+              "erneuert",
+              "verkürzt",
+              "umsteigen",
+              "betriebsbereit",
+              "bestätigt",
+              "durchgesagt",
+              "verteilt",
+              "angekündigt",
+              "eröffnet",
+              "erreicht",
+              "verkauft"
+            ],
+            "answer": 6,
+            "why": "Beleg: Im Satz passt „umsteigen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „umsteigen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Reisenden müssen dort ___.",
+                "options": [
+                  "geprüft",
+                  "gestrichen",
+                  "erstattet werden",
+                  "aufgenommen",
+                  "erneuert",
+                  "verkürzt",
+                  "umsteigen",
+                  "betriebsbereit",
+                  "bestätigt",
+                  "durchgesagt",
+                  "verteilt",
+                  "angekündigt",
+                  "eröffnet",
+                  "erreicht",
+                  "verkauft"
+                ],
+                "why": "Passage justificatif : La forme « umsteigen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Reisenden müssen dort ___.",
+                "options": [
+                  "geprüft",
+                  "gestrichen",
+                  "erstattet werden",
+                  "aufgenommen",
+                  "erneuert",
+                  "verkürzt",
+                  "umsteigen",
+                  "betriebsbereit",
+                  "bestätigt",
+                  "durchgesagt",
+                  "verteilt",
+                  "angekündigt",
+                  "eröffnet",
+                  "erreicht",
+                  "verkauft"
+                ],
+                "why": "Evidence: “umsteigen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Reisenden müssen dort ___.",
+                "options": [
+                  "geprüft",
+                  "gestrichen",
+                  "erstattet werden",
+                  "aufgenommen",
+                  "erneuert",
+                  "verkürzt",
+                  "umsteigen",
+                  "betriebsbereit",
+                  "bestätigt",
+                  "durchgesagt",
+                  "verteilt",
+                  "angekündigt",
+                  "eröffnet",
+                  "erreicht",
+                  "verkauft"
+                ],
+                "why": "الدليل: تناسب «umsteigen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-37",
+            "prompt": "Die Verbindung wurde kurzfristig ___.",
+            "options": [
+              "verkürzt",
+              "umsteigen",
+              "bestätigt",
+              "verkauft",
+              "gestrichen",
+              "eröffnet",
+              "betriebsbereit",
+              "erstattet werden",
+              "erneuert",
+              "geprüft",
+              "verteilt",
+              "aufgenommen",
+              "durchgesagt",
+              "angekündigt",
+              "erreicht"
+            ],
+            "answer": 4,
+            "why": "Beleg: Im Satz passt „gestrichen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „gestrichen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Verbindung wurde kurzfristig ___.",
+                "options": [
+                  "verkürzt",
+                  "umsteigen",
+                  "bestätigt",
+                  "verkauft",
+                  "gestrichen",
+                  "eröffnet",
+                  "betriebsbereit",
+                  "erstattet werden",
+                  "erneuert",
+                  "geprüft",
+                  "verteilt",
+                  "aufgenommen",
+                  "durchgesagt",
+                  "angekündigt",
+                  "erreicht"
+                ],
+                "why": "Passage justificatif : La forme « gestrichen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Verbindung wurde kurzfristig ___.",
+                "options": [
+                  "verkürzt",
+                  "umsteigen",
+                  "bestätigt",
+                  "verkauft",
+                  "gestrichen",
+                  "eröffnet",
+                  "betriebsbereit",
+                  "erstattet werden",
+                  "erneuert",
+                  "geprüft",
+                  "verteilt",
+                  "aufgenommen",
+                  "durchgesagt",
+                  "angekündigt",
+                  "erreicht"
+                ],
+                "why": "Evidence: “gestrichen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Verbindung wurde kurzfristig ___.",
+                "options": [
+                  "verkürzt",
+                  "umsteigen",
+                  "bestätigt",
+                  "verkauft",
+                  "gestrichen",
+                  "eröffnet",
+                  "betriebsbereit",
+                  "erstattet werden",
+                  "erneuert",
+                  "geprüft",
+                  "verteilt",
+                  "aufgenommen",
+                  "durchgesagt",
+                  "angekündigt",
+                  "erreicht"
+                ],
+                "why": "الدليل: تناسب «gestrichen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-38",
+            "prompt": "Der Aufzug ist wieder ___.",
+            "options": [
+              "umsteigen",
+              "erreicht",
+              "geprüft",
+              "erneuert",
+              "verteilt",
+              "aufgenommen",
+              "bestätigt",
+              "durchgesagt",
+              "verkürzt",
+              "angekündigt",
+              "betriebsbereit",
+              "erstattet werden",
+              "gestrichen",
+              "verkauft",
+              "eröffnet"
+            ],
+            "answer": 10,
+            "why": "Beleg: Im Satz passt „betriebsbereit“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „betriebsbereit“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Aufzug ist wieder ___.",
+                "options": [
+                  "umsteigen",
+                  "erreicht",
+                  "geprüft",
+                  "erneuert",
+                  "verteilt",
+                  "aufgenommen",
+                  "bestätigt",
+                  "durchgesagt",
+                  "verkürzt",
+                  "angekündigt",
+                  "betriebsbereit",
+                  "erstattet werden",
+                  "gestrichen",
+                  "verkauft",
+                  "eröffnet"
+                ],
+                "why": "Passage justificatif : La forme « betriebsbereit » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Aufzug ist wieder ___.",
+                "options": [
+                  "umsteigen",
+                  "erreicht",
+                  "geprüft",
+                  "erneuert",
+                  "verteilt",
+                  "aufgenommen",
+                  "bestätigt",
+                  "durchgesagt",
+                  "verkürzt",
+                  "angekündigt",
+                  "betriebsbereit",
+                  "erstattet werden",
+                  "gestrichen",
+                  "verkauft",
+                  "eröffnet"
+                ],
+                "why": "Evidence: “betriebsbereit” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Aufzug ist wieder ___.",
+                "options": [
+                  "umsteigen",
+                  "erreicht",
+                  "geprüft",
+                  "erneuert",
+                  "verteilt",
+                  "aufgenommen",
+                  "bestätigt",
+                  "durchgesagt",
+                  "verkürzt",
+                  "angekündigt",
+                  "betriebsbereit",
+                  "erstattet werden",
+                  "gestrichen",
+                  "verkauft",
+                  "eröffnet"
+                ],
+                "why": "الدليل: تناسب «betriebsbereit» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-39",
+            "prompt": "Die Wartezeit hat sich ___.",
+            "options": [
+              "gestrichen",
+              "erstattet werden",
+              "geprüft",
+              "eröffnet",
+              "betriebsbereit",
+              "verkauft",
+              "verkürzt",
+              "bestätigt",
+              "umsteigen",
+              "verteilt",
+              "angekündigt",
+              "erneuert",
+              "durchgesagt",
+              "aufgenommen",
+              "erreicht"
+            ],
+            "answer": 6,
+            "why": "Beleg: Im Satz passt „verkürzt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „verkürzt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Wartezeit hat sich ___.",
+                "options": [
+                  "gestrichen",
+                  "erstattet werden",
+                  "geprüft",
+                  "eröffnet",
+                  "betriebsbereit",
+                  "verkauft",
+                  "verkürzt",
+                  "bestätigt",
+                  "umsteigen",
+                  "verteilt",
+                  "angekündigt",
+                  "erneuert",
+                  "durchgesagt",
+                  "aufgenommen",
+                  "erreicht"
+                ],
+                "why": "Passage justificatif : La forme « verkürzt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Wartezeit hat sich ___.",
+                "options": [
+                  "gestrichen",
+                  "erstattet werden",
+                  "geprüft",
+                  "eröffnet",
+                  "betriebsbereit",
+                  "verkauft",
+                  "verkürzt",
+                  "bestätigt",
+                  "umsteigen",
+                  "verteilt",
+                  "angekündigt",
+                  "erneuert",
+                  "durchgesagt",
+                  "aufgenommen",
+                  "erreicht"
+                ],
+                "why": "Evidence: “verkürzt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Wartezeit hat sich ___.",
+                "options": [
+                  "gestrichen",
+                  "erstattet werden",
+                  "geprüft",
+                  "eröffnet",
+                  "betriebsbereit",
+                  "verkauft",
+                  "verkürzt",
+                  "bestätigt",
+                  "umsteigen",
+                  "verteilt",
+                  "angekündigt",
+                  "erneuert",
+                  "durchgesagt",
+                  "aufgenommen",
+                  "erreicht"
+                ],
+                "why": "الدليل: تناسب «verkürzt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-40",
+            "prompt": "Die Buchung wurde schriftlich ___.",
+            "options": [
+              "erstattet werden",
+              "eröffnet",
+              "verkürzt",
+              "betriebsbereit",
+              "durchgesagt",
+              "aufgenommen",
+              "gestrichen",
+              "erneuert",
+              "geprüft",
+              "verteilt",
+              "verkauft",
+              "bestätigt",
+              "erreicht",
+              "umsteigen",
+              "angekündigt"
+            ],
+            "answer": 11,
+            "why": "Beleg: Im Satz passt „bestätigt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „bestätigt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Buchung wurde schriftlich ___.",
+                "options": [
+                  "erstattet werden",
+                  "eröffnet",
+                  "verkürzt",
+                  "betriebsbereit",
+                  "durchgesagt",
+                  "aufgenommen",
+                  "gestrichen",
+                  "erneuert",
+                  "geprüft",
+                  "verteilt",
+                  "verkauft",
+                  "bestätigt",
+                  "erreicht",
+                  "umsteigen",
+                  "angekündigt"
+                ],
+                "why": "Passage justificatif : La forme « bestätigt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Buchung wurde schriftlich ___.",
+                "options": [
+                  "erstattet werden",
+                  "eröffnet",
+                  "verkürzt",
+                  "betriebsbereit",
+                  "durchgesagt",
+                  "aufgenommen",
+                  "gestrichen",
+                  "erneuert",
+                  "geprüft",
+                  "verteilt",
+                  "verkauft",
+                  "bestätigt",
+                  "erreicht",
+                  "umsteigen",
+                  "angekündigt"
+                ],
+                "why": "Evidence: “bestätigt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Buchung wurde schriftlich ___.",
+                "options": [
+                  "erstattet werden",
+                  "eröffnet",
+                  "verkürzt",
+                  "betriebsbereit",
+                  "durchgesagt",
+                  "aufgenommen",
+                  "gestrichen",
+                  "erneuert",
+                  "geprüft",
+                  "verteilt",
+                  "verkauft",
+                  "bestätigt",
+                  "erreicht",
+                  "umsteigen",
+                  "angekündigt"
+                ],
+                "why": "الدليل: تناسب «bestätigt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les mots aux lacunes. Cinq restent.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "La correspondance a été atteinte de justesse.\nLa voie est en cours de renouvellement.\nLe détour a été annoncé tôt.\nLe retard a été annoncé sur le quai.\nLe billet peut être remboursé en ligne.\nLes voyageurs doivent changer de train à cet endroit.\nLa liaison a été supprimée au dernier moment.\nL’ascenseur fonctionne de nouveau.\nLe temps d’attente a diminué.\nLa réservation a été confirmée par écrit."
+            ]
+          },
+          "en": {
+            "instruction": "Match words to gaps. Five remain unused.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "The connection was just made.\nThe line is currently being renewed.\nThe diversion was announced early.\nThe delay was announced on the platform.\nThe ticket can be refunded online.\nPassengers must change trains there.\nThe connection was cancelled at short notice.\nThe lift is operational again.\nThe waiting time has shortened.\nThe booking was confirmed in writing."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق الكلمات بالفراغات وتبقى خمس كلمات.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "لحقت الرحلة المتصلة في آخر لحظة.\nيجدد المسار حاليا.\nأعلن التحويل مبكرا.\nأعلن التأخير على الرصيف.\nيمكن استرداد ثمن التذكرة عبر الإنترنت.\nيجب على المسافرين تبديل القطار هناك.\nألغيت الرحلة في وقت قصير.\nعاد المصعد للعمل.\nقصر وقت الانتظار.\nأكد الحجز كتابيا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Text · Lexik",
+            "body": "Der Anschluss wurde knapp ___ (1).\nDie Strecke wird derzeit ___ (2).\nDie Umleitung wurde früh ___ (3).\nDie Verspätung wurde am Bahnsteig ___ (4).\nDie Fahrkarte kann online ___ (5).\nDie Reisenden müssen dort ___ (6).\nDie Verbindung wurde kurzfristig ___ (7).\nDer Aufzug ist wieder ___ (8).\nDie Wartezeit hat sich ___ (9).\nDie Buchung wurde schriftlich ___ (10)."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 20,
+    "parts": [
+      {
+        "title": "Teil 1 · Nachrichten",
+        "instruction": "Hören Sie sechs Meldungen einmal. Entscheiden Sie zu den fünf Aussagen richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-41",
+            "prompt": "Ein neues Portal zeigt freie Termine im Bürgerbüro. Anträge können weiterhin am Schalter gestellt werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ein neues Portal zeigt freie Termine im Bürgerbüro. Anträge können weiterhin am Schalter gestellt werden.",
+            "evidence": "Ein neues Portal zeigt freie Termine im Bürgerbüro. Anträge können weiterhin am Schalter gestellt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Un portail affiche les créneaux libres. Les demandes restent possibles au guichet.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Un portail affiche les créneaux libres. Les demandes restent possibles au guichet."
+              },
+              "en": {
+                "prompt": "A portal shows free civic appointments. Applications can still be made at the desk.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: A portal shows free civic appointments. Applications can still be made at the desk."
+              },
+              "ar": {
+                "prompt": "تعرض بوابة المواعيد المتاحة وتظل الطلبات ممكنة عند الشباك.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تعرض بوابة المواعيد المتاحة وتظل الطلبات ممكنة عند الشباك."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-42",
+            "prompt": "Kinder unter zwölf dürfen allein teilnehmen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Der Tierpark bietet am Mittwoch eine Führung zur Fütterung an. Kinder unter zwölf brauchen Begleitung.",
+            "evidence": "Der Tierpark bietet am Mittwoch eine Führung zur Fütterung an. Kinder unter zwölf brauchen Begleitung.",
+            "translations": {
+              "fr": {
+                "prompt": "Les moins de douze ans peuvent venir seuls.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le zoo propose mercredi une visite des repas. Les moins de douze ans doivent être accompagnés."
+              },
+              "en": {
+                "prompt": "Under-twelves may attend alone.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The zoo offers a feeding tour on Wednesday. Under-twelves need an adult."
+              },
+              "ar": {
+                "prompt": "يمكن لمن دون الثانية عشرة الحضور وحدهم.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ينظم المتنزه جولة إطعام الأربعاء ويحتاج من دون 12 لمرافق."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-43",
+            "prompt": "Das Literaturhaus verlegt eine Lesung vom Dienstag auf Donnerstag. Bereits gekaufte Karten gelten weiter.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Literaturhaus verlegt eine Lesung vom Dienstag auf Donnerstag. Bereits gekaufte Karten gelten weiter.",
+            "evidence": "Das Literaturhaus verlegt eine Lesung vom Dienstag auf Donnerstag. Bereits gekaufte Karten gelten weiter.",
+            "translations": {
+              "fr": {
+                "prompt": "La lecture passe de mardi à jeudi. Les billets restent valables.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La lecture passe de mardi à jeudi. Les billets restent valables."
+              },
+              "en": {
+                "prompt": "The reading moves from Tuesday to Thursday. Existing tickets remain valid.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The reading moves from Tuesday to Thursday. Existing tickets remain valid."
+              },
+              "ar": {
+                "prompt": "تؤجل القراءة من الثلاثاء للخميس وتظل التذاكر صالحة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تؤجل القراءة من الثلاثاء للخميس وتظل التذاكر صالحة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-44",
+            "prompt": "Alle Brunnen der Altstadt bleiben geschlossen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: In der Altstadt werden Trinkbrunnen kontrolliert. Nur der Brunnen am Markt bleibt bis Freitag geschlossen.",
+            "evidence": "In der Altstadt werden Trinkbrunnen kontrolliert. Nur der Brunnen am Markt bleibt bis Freitag geschlossen.",
+            "translations": {
+              "fr": {
+                "prompt": "Toutes les fontaines restent fermées.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les fontaines sont contrôlées. Seule celle du marché ferme jusqu’à vendredi."
+              },
+              "en": {
+                "prompt": "All old-town fountains remain closed.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Drinking fountains are checked. Only the market fountain stays shut until Friday."
+              },
+              "ar": {
+                "prompt": "تبقى كل النوافير مغلقة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تفحص نوافير الشرب وتغلق نافورة السوق وحدها حتى الجمعة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-45",
+            "prompt": "Ein Sprachcafé trifft sich ab Oktober im Jugendzentrum. Die Teilnahme ist kostenlos.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ein Sprachcafé trifft sich ab Oktober im Jugendzentrum. Die Teilnahme ist kostenlos.",
+            "evidence": "Ein Sprachcafé trifft sich ab Oktober im Jugendzentrum. Die Teilnahme ist kostenlos.",
+            "translations": {
+              "fr": {
+                "prompt": "Le café linguistique se réunit dès octobre au centre jeunesse, gratuitement.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le café linguistique se réunit dès octobre au centre jeunesse, gratuitement."
+              },
+              "en": {
+                "prompt": "The language café meets at the youth centre from October, free of charge.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The language café meets at the youth centre from October, free of charge."
+              },
+              "ar": {
+                "prompt": "يلتقي نادي اللغة بمركز الشباب من أكتوبر مجانا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يلتقي نادي اللغة بمركز الشباب من أكتوبر مجانا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez six nouvelles une fois. Choisissez vrai ou faux pour les cinq affirmations."
+          },
+          "en": {
+            "instruction": "Listen to six news items once. Mark the five statements true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى ستة أخبار مرة وحدد صحة العبارات الخمس."
+          }
+        },
+        "audio_transcript": "Ein neues Portal zeigt freie Termine im Bürgerbüro. Anträge können weiterhin am Schalter gestellt werden.\nDer Tierpark bietet am Mittwoch eine Führung zur Fütterung an. Kinder unter zwölf brauchen Begleitung.\nDas Literaturhaus verlegt eine Lesung vom Dienstag auf Donnerstag. Bereits gekaufte Karten gelten weiter.\nIn der Altstadt werden Trinkbrunnen kontrolliert. Nur der Brunnen am Markt bleibt bis Freitag geschlossen.\nEin Sprachcafé trifft sich ab Oktober im Jugendzentrum. Die Teilnahme ist kostenlos.\nDie Gemeinde sucht Vorschläge für die Gestaltung eines kleinen Parks bis Ende Juli.",
+        "audio_translations": {
+          "fr": "Un portail affiche les créneaux libres. Les demandes restent possibles au guichet.\nLe zoo propose mercredi une visite des repas. Les moins de douze ans doivent être accompagnés.\nLa lecture passe de mardi à jeudi. Les billets restent valables.\nLes fontaines sont contrôlées. Seule celle du marché ferme jusqu’à vendredi.\nLe café linguistique se réunit dès octobre au centre jeunesse, gratuitement.\nLa commune demande des idées pour un parc avant fin juillet.",
+          "en": "A portal shows free civic appointments. Applications can still be made at the desk.\nThe zoo offers a feeding tour on Wednesday. Under-twelves need an adult.\nThe reading moves from Tuesday to Thursday. Existing tickets remain valid.\nDrinking fountains are checked. Only the market fountain stays shut until Friday.\nThe language café meets at the youth centre from October, free of charge.\nThe town seeks ideas for a small park by the end of July.",
+          "ar": "تعرض بوابة المواعيد المتاحة وتظل الطلبات ممكنة عند الشباك.\nينظم المتنزه جولة إطعام الأربعاء ويحتاج من دون 12 لمرافق.\nتؤجل القراءة من الثلاثاء للخميس وتظل التذاكر صالحة.\nتفحص نوافير الشرب وتغلق نافورة السوق وحدها حتى الجمعة.\nيلتقي نادي اللغة بمركز الشباب من أكتوبر مجانا.\nتطلب البلدية أفكارا لحديقة صغيرة حتى نهاية يوليو."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 2 · Interview",
+        "instruction": "Hören Sie das Interview einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-46",
+            "prompt": "Das Portal öffnet neue Termine um sieben Uhr.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Portal öffnet neue Termine um sieben Uhr.",
+            "evidence": "Das Portal öffnet neue Termine um sieben Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Le portail ouvre des créneaux à sept heures.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le portail ouvre des créneaux à sept heures."
+              },
+              "en": {
+                "prompt": "The portal releases slots at seven.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The portal releases slots at seven."
+              },
+              "ar": {
+                "prompt": "تتاح مواعيد جديدة السابعة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تتاح مواعيد جديدة السابعة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-47",
+            "prompt": "Eine telefonische Buchung ist nicht mehr möglich.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Telefonisch bleibt eine Buchung möglich.",
+            "evidence": "Telefonisch bleibt eine Buchung möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "La réservation par téléphone est impossible.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La réservation téléphonique reste possible."
+              },
+              "en": {
+                "prompt": "Phone booking is no longer possible.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Phone booking remains possible."
+              },
+              "ar": {
+                "prompt": "لم يعد الحجز هاتفيا ممكنا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يبقى الحجز الهاتفي ممكنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-48",
+            "prompt": "Bestätigungen kommen per E-Mail.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Bestätigungen kommen per E-Mail.",
+            "evidence": "Bestätigungen kommen per E-Mail.",
+            "translations": {
+              "fr": {
+                "prompt": "Les confirmations arrivent par courriel.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les confirmations arrivent par courriel."
+              },
+              "en": {
+                "prompt": "Confirmations arrive by email.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Confirmations arrive by email."
+              },
+              "ar": {
+                "prompt": "تصل التأكيدات بالبريد الإلكتروني.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تصل التأكيدات بالبريد الإلكتروني."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-49",
+            "prompt": "Stornierungen sind nur am Schalter möglich.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Stornierungen sind online möglich.",
+            "evidence": "Stornierungen sind online möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "Les annulations se font uniquement au guichet.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les annulations sont possibles en ligne."
+              },
+              "en": {
+                "prompt": "Cancellations are only possible at the desk.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Cancellation is possible online."
+              },
+              "ar": {
+                "prompt": "الإلغاء عند الشباك فقط.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يمكن الإلغاء إلكترونيا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-50",
+            "prompt": "Dringende Fälle werden am Schalter geprüft.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Dringende Fälle werden am Schalter geprüft.",
+            "evidence": "Dringende Fälle werden am Schalter geprüft.",
+            "translations": {
+              "fr": {
+                "prompt": "Les urgences sont examinées au guichet.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les urgences sont examinées au guichet."
+              },
+              "en": {
+                "prompt": "Urgent cases are reviewed at the desk.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Urgent cases are reviewed at the desk."
+              },
+              "ar": {
+                "prompt": "تفحص الحالات العاجلة عند الشباك.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تفحص الحالات العاجلة عند الشباك."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-51",
+            "prompt": "Freie Termine bleiben gesperrt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Freie Termine werden neu vergeben.",
+            "evidence": "Freie Termine werden neu vergeben.",
+            "translations": {
+              "fr": {
+                "prompt": "Les créneaux libres restent bloqués.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les créneaux libérés sont réattribués."
+              },
+              "en": {
+                "prompt": "Free slots remain blocked.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Cancelled slots are reallocated."
+              },
+              "ar": {
+                "prompt": "تبقى المواعيد الشاغرة محجوبة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تعاد إتاحة المواعيد الملغاة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-52",
+            "prompt": "Eine Buchung gilt erst nach Bestätigung.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Eine Buchung gilt erst nach Bestätigung.",
+            "evidence": "Eine Buchung gilt erst nach Bestätigung.",
+            "translations": {
+              "fr": {
+                "prompt": "La réservation vaut après confirmation.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La réservation vaut après confirmation."
+              },
+              "en": {
+                "prompt": "Booking is valid only after confirmation.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Booking is valid only after confirmation."
+              },
+              "ar": {
+                "prompt": "يسري الحجز بعد التأكيد فقط.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يسري الحجز بعد التأكيد فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-53",
+            "prompt": "Pro Person ist nur ein Termin zulässig.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Pro Person ist nur ein Termin zulässig.",
+            "evidence": "Pro Person ist nur ein Termin zulässig.",
+            "translations": {
+              "fr": {
+                "prompt": "Un seul rendez-vous par personne.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Un seul rendez-vous par personne."
+              },
+              "en": {
+                "prompt": "Only one appointment per person.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Only one appointment per person."
+              },
+              "ar": {
+                "prompt": "يسمح بموعد واحد للشخص.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يسمح بموعد واحد للشخص."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-54",
+            "prompt": "Daten werden nach der Frist gelöscht.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Daten werden nach der Frist gelöscht.",
+            "evidence": "Daten werden nach der Frist gelöscht.",
+            "translations": {
+              "fr": {
+                "prompt": "Les données sont effacées après le délai.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les données sont effacées après le délai."
+              },
+              "en": {
+                "prompt": "Data are deleted after the retention period.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Data are deleted after the retention period."
+              },
+              "ar": {
+                "prompt": "تحذف البيانات بعد المهلة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تحذف البيانات بعد المهلة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-55",
+            "prompt": "Bei Ausfällen gilt die Telefonnummer am Eingang.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Bei Ausfällen gilt die Telefonnummer am Eingang.",
+            "evidence": "Bei Ausfällen gilt die Telefonnummer am Eingang.",
+            "translations": {
+              "fr": {
+                "prompt": "En cas de panne utiliser le numéro à l’entrée.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : En cas de panne utiliser le numéro à l’entrée."
+              },
+              "en": {
+                "prompt": "During outages use the number at the entrance.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: During outages use the number at the entrance."
+              },
+              "ar": {
+                "prompt": "عند العطل يستخدم الرقم عند المدخل.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: عند العطل يستخدم الرقم عند المدخل."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez l’entretien une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the interview once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى المقابلة مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Frage zum Bereich „Freigabezeit“: Was ist wichtig? Antwort: Das Portal öffnet neue Termine um sieben Uhr.\nFrage zum Bereich „Telefonbuchung“: Was ist wichtig? Antwort: Telefonisch bleibt eine Buchung möglich.\nFrage zum Bereich „Bestätigung“: Was ist wichtig? Antwort: Bestätigungen kommen per E-Mail.\nFrage zum Bereich „Stornierung“: Was ist wichtig? Antwort: Stornierungen sind online möglich.\nFrage zum Bereich „dringende Fälle“: Was ist wichtig? Antwort: Dringende Fälle werden am Schalter geprüft.\nFrage zum Bereich „freie Termine“: Was ist wichtig? Antwort: Freie Termine werden neu vergeben.\nEine Buchung gilt erst nach Bestätigung.\nPro Person ist nur ein Termin zulässig.\nDaten werden nach der Frist gelöscht.\nBei Ausfällen gilt die Telefonnummer am Eingang.",
+        "audio_translations": {
+          "fr": "Question sur « heure ouverture » : que faut-il savoir ? Réponse : Le portail ouvre des créneaux à sept heures.\nQuestion sur « réservation téléphone » : que faut-il savoir ? Réponse : La réservation téléphonique reste possible.\nQuestion sur « confirmation » : que faut-il savoir ? Réponse : Les confirmations arrivent par courriel.\nQuestion sur « annulation » : que faut-il savoir ? Réponse : Les annulations sont possibles en ligne.\nQuestion sur « urgences » : que faut-il savoir ? Réponse : Les urgences sont examinées au guichet.\nQuestion sur « créneaux libres » : que faut-il savoir ? Réponse : Les créneaux libérés sont réattribués.\nLa réservation vaut après confirmation.\nUn seul rendez-vous par personne.\nLes données sont effacées après le délai.\nEn cas de panne utiliser le numéro à l’entrée.",
+          "en": "Question about “release time”: what matters? Answer: The portal releases slots at seven.\nQuestion about “phone booking”: what matters? Answer: Phone booking remains possible.\nQuestion about “confirmation”: what matters? Answer: Confirmations arrive by email.\nQuestion about “cancellation”: what matters? Answer: Cancellation is possible online.\nQuestion about “urgent cases”: what matters? Answer: Urgent cases are reviewed at the desk.\nQuestion about “free slots”: what matters? Answer: Cancelled slots are reallocated.\nBooking is valid only after confirmation.\nOnly one appointment per person.\nData are deleted after the retention period.\nDuring outages use the number at the entrance.",
+          "ar": "سؤال عن «وقت الإتاحة»: ما المهم؟ الجواب: تتاح مواعيد جديدة السابعة.\nسؤال عن «الحجز الهاتفي»: ما المهم؟ الجواب: يبقى الحجز الهاتفي ممكنا.\nسؤال عن «التأكيد»: ما المهم؟ الجواب: تصل التأكيدات بالبريد الإلكتروني.\nسؤال عن «الإلغاء»: ما المهم؟ الجواب: يمكن الإلغاء إلكترونيا.\nسؤال عن «الحالات العاجلة»: ما المهم؟ الجواب: تفحص الحالات العاجلة عند الشباك.\nسؤال عن «المواعيد المتاحة»: ما المهم؟ الجواب: تعاد إتاحة المواعيد الملغاة.\nيسري الحجز بعد التأكيد فقط.\nيسمح بموعد واحد للشخص.\nتحذف البيانات بعد المهلة.\nعند العطل يستخدم الرقم عند المدخل."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 3 · Bericht",
+        "instruction": "Hören Sie den Bericht einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-56",
+            "prompt": "Telefonbuchung ist für manche unverzichtbar.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Telefonbuchung ist für manche unverzichtbar.",
+            "evidence": "Telefonbuchung ist für manche unverzichtbar.",
+            "translations": {
+              "fr": {
+                "prompt": "Le téléphone reste indispensable à certains.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le téléphone reste indispensable à certains."
+              },
+              "en": {
+                "prompt": "Phone booking is essential for some.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Phone booking is essential for some."
+              },
+              "ar": {
+                "prompt": "الحجز الهاتفي ضروري لبعض الناس.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: الحجز الهاتفي ضروري لبعض الناس."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-57",
+            "prompt": "Die Aussage „Bestätigungen verhindern Missverständnisse.“ trifft nicht zu.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Bestätigungen verhindern Missverständnisse.",
+            "evidence": "Bestätigungen verhindern Missverständnisse.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Les confirmations évitent les malentendus. » est fausse.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les confirmations évitent les malentendus."
+              },
+              "en": {
+                "prompt": "The statement “Confirmations prevent misunderstandings.” is false.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Confirmations prevent misunderstandings."
+              },
+              "ar": {
+                "prompt": "العبارة «تمنع التأكيدات سوء الفهم.» غير صحيحة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تمنع التأكيدات سوء الفهم."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-58",
+            "prompt": "Eine Buchung pro Person ist fair.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Eine Buchung pro Person ist fair.",
+            "evidence": "Eine Buchung pro Person ist fair.",
+            "translations": {
+              "fr": {
+                "prompt": "Un rendez-vous par personne est juste.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Un rendez-vous par personne est juste."
+              },
+              "en": {
+                "prompt": "One appointment per person is fair.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: One appointment per person is fair."
+              },
+              "ar": {
+                "prompt": "موعد واحد للشخص عادل.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: موعد واحد للشخص عادل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-59",
+            "prompt": "Die Aussage „Dringlichkeit braucht klare Kriterien.“ trifft nicht zu.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Dringlichkeit braucht klare Kriterien.",
+            "evidence": "Dringlichkeit braucht klare Kriterien.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « L’urgence exige des critères clairs. » est fausse.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : L’urgence exige des critères clairs."
+              },
+              "en": {
+                "prompt": "The statement “Urgency needs clear criteria.” is false.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Urgency needs clear criteria."
+              },
+              "ar": {
+                "prompt": "العبارة «تحتاج العجلة معايير واضحة.» غير صحيحة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تحتاج العجلة معايير واضحة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m06-60",
+            "prompt": "Daten sollten nur kurz gespeichert werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Daten sollten nur kurz gespeichert werden.",
+            "evidence": "Daten sollten nur kurz gespeichert werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les données doivent être gardées peu de temps.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les données doivent être gardées peu de temps."
+              },
+              "en": {
+                "prompt": "Data should be kept briefly.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Data should be kept briefly."
+              },
+              "ar": {
+                "prompt": "ينبغي حفظ البيانات مدة قصيرة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ينبغي حفظ البيانات مدة قصيرة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez le rapport une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the report once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى التقرير مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Das Bürgerbüro hat die Terminvergabe überarbeitet. Die Leitung will den Zugang erleichtern und gleichzeitig kurzfristige Ausfälle auffangen.\nTelefonbuchung ist für manche unverzichtbar.\nBestätigungen verhindern Missverständnisse.\nEine Buchung pro Person ist fair.\nDringlichkeit braucht klare Kriterien.\nDaten sollten nur kurz gespeichert werden.",
+        "audio_translations": {
+          "fr": "Le bureau municipal a revu les rendez-vous. La direction veut faciliter l’accès et gérer les pannes.\nLe téléphone reste indispensable à certains.\nLes confirmations évitent les malentendus.\nUn rendez-vous par personne est juste.\nL’urgence exige des critères clairs.\nLes données doivent être gardées peu de temps.",
+          "en": "The civic office revised appointments to ease access and handle outages.\nPhone booking is essential for some.\nConfirmations prevent misunderstandings.\nOne appointment per person is fair.\nUrgency needs clear criteria.\nData should be kept briefly.",
+          "ar": "راجع المكتب البلدي المواعيد لتسهيل الوصول والتعامل مع الأعطال.\nالحجز الهاتفي ضروري لبعض الناس.\nتمنع التأكيدات سوء الفهم.\nموعد واحد للشخص عادل.\nتحتاج العجلة معايير واضحة.\nينبغي حفظ البيانات مدة قصيرة."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Schriftlicher Ausdruck · Aufgabe A oder B",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-61",
+            "prompt": "Sie haben eine Bahnreise gebucht und benötigen einen anderen Abfahrtsort. Schreiben Sie an das Reisebüro.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.\n\nOder Aufgabe B\nWählen Sie eine Aufgabe. Schreiben Sie mindestens 150 Wörter und bearbeiten Sie drei Leitpunkte oder zwei Leitpunkte und einen eigenen Aspekt.\nSollten Reisende bei Ausfällen sofort Ersatz bekommen?\nBitten Sie eine zuständige Stelle um Informationen zu diesem Thema. Formulieren Sie vier konkrete Fragen.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous avez besoin d’un autre départ. Écrivez à l’agence.\nDécrivez la situation, justifiez votre demande et demandez une réponse.\n\nOu tâche B\nChoisissez une tâche. Écrivez au moins 150 mots et traitez trois points ou deux points et un aspect personnel.\nFaut-il un remplacement immédiat ?\nDemandez des informations au service compétent sur ce thème. Formulez quatre questions précises.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You need a different departure point for a rail trip. Write to the agency.\nDescribe the situation, explain your request and ask for a reply.\n\nOr task B\nChoose one task. Write at least 150 words and cover three points or two points and one of your own.\nShould travellers get immediate replacements?\nRequest information on this topic from the relevant office. Formulate four specific questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تحتاج نقطة انطلاق أخرى. اكتب للوكالة.\nصف الوضع وعلل طلبك واطلب ردا.\n\nأو المهمة ب\nاختر مهمة. اكتب 150 كلمة على الأقل وتناول ثلاث نقاط أو نقطتين وجانبا من اختيارك.\nهل يحصل المسافرون على بديل فوري؟\nاطلب معلومات عن الموضوع من الجهة المختصة وصغ أربعة أسئلة محددة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Teil 1 · Erfahrungen",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-62",
+            "prompt": "Sollte Lieferverkehr in Wohnstraßen beschränkt werden?\nBerichten Sie von einer eigenen Erfahrung und beantworten Sie Rückfragen.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il limiter les livraisons dans les rues résidentielles ?\nRacontez une expérience et répondez aux questions.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should deliveries be restricted on residential streets?\nDescribe an experience and answer follow-up questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تقيد التوصيلات في الأحياء؟\nصف تجربة وأجب عن الأسئلة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 2 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-63",
+            "prompt": "Sollten Reisende bei Ausfällen sofort Ersatz bekommen?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il un remplacement immédiat ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should travellers get immediate replacements?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يحصل المسافرون على بديل فوري؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 3 · Planung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m06-64",
+            "prompt": "Sie haben eine Bahnreise gebucht und benötigen einen anderen Abfahrtsort. Schreiben Sie an das Reisebüro.\nPlanen Sie gemeinsam das weitere Vorgehen. Vereinbaren Sie Aufgaben und einen Termin.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous avez besoin d’un autre départ. Écrivez à l’agence.\nPlanifiez ensemble la suite, les tâches et un rendez-vous.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You need a different departure point for a rail trip. Write to the agency.\nPlan the next steps together, assigning tasks and a date.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تحتاج نقطة انطلاق أخرى. اكتب للوكالة.\nخططوا للخطوات والمهام والموعد معا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

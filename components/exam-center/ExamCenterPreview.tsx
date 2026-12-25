@@ -2,7 +2,7 @@
 import {useEffect,useMemo,useRef,useState} from 'react'
 import {useLanguage} from '@/contexts/LanguageContext'
 import {BookOpen,Headphones,PenLine,Mic,Languages,GraduationCap,ChevronLeft,ChevronRight,Flag,Check,RotateCcw,ShieldCheck} from 'lucide-react'
-import {duration,skillOrder,names,providerNames,providers,skills,remaining,storageKey,isSession,questionKey,score,sharedBlock,type Provider,type Skill,type Level,type Mode,type Language,type Content,type Session} from '@/lib/exam-center/engine'
+import {duration,skillOrder,names,providerNames,providers,skills,remaining,storageKey,isSession,questionKey,score,isCorrect,sharedBlock,type Provider,type Skill,type Level,type Mode,type Language,type Content,type Session} from '@/lib/exam-center/engine'
 import {ExamHeader} from './ExamHeader'
 import Anzeigen,{isAnzeigenPart} from './Anzeigen'
 import {PreviewAudio} from './PreviewAudio'
@@ -33,7 +33,7 @@ const words={
  feedback:['Explication','Erklärung','Explanation','التفسير'], words:['mots','Wörter','words','كلمة'],
  answer:['Votre réponse en allemand','Ihre Antwort auf Deutsch','Your answer in German','إجابتك بالألمانية'],
  oral:['Préparation orale','Mündliche Vorbereitung','Speaking preparation','التحضير الشفهي'],
- demo:['Démonstration B2 partielle · sans audio','Teilweise B2-Vorschau · ohne Audio','Partial B2 preview · no audio','معاينة B2 جزئية · دون صوت'],
+ demo:['Aperçu B2 local · sans audio','Lokale B2-Vorschau · ohne Audio','Local B2 preview · no audio','معاينة B2 محلية · دون صوت'],
  noAudio:['Audio non disponible dans cet aperçu. Le chronomètre reste arrêté.','Audio nicht verfügbar. Die Zeit bleibt angehalten.','Audio unavailable. The timer is paused.','الصوت غير متاح. المؤقت متوقف.'],
  reset:['Nouvelle session','Neue Sitzung','New session','جلسة جديدة'],
 } satisfies Record<string,string[]>
@@ -53,6 +53,7 @@ export default function ExamCenterPreview(){
   return()=>controller.abort()
  },[model,mode,level])
  const [session,setSession]=useState<Session|null>(null),[saved,setSaved]=useState(false),[translate,setTranslate]=useState(false)
+ const [checkedGap,setCheckedGap]=useState('')
  const [readyAudio,setReadyAudio]=useState(false),[reviewing,setReviewing]=useState(false)
  const [solutionsReady,setSolutionsReady]=useState(false)
  useEffect(()=>{
@@ -81,7 +82,7 @@ export default function ExamCenterPreview(){
  const paused=!!session&&!session.finished&&session.position.skill==='hoeren'&&(!part?.preview_audio||!readyAudio)
  const hasAudio=!!catalog[provider].hoeren?.parts.every(p=>!!p.preview_audio)
  const needsAudio=mode==='exam'&&(scope==='all'||scope==='hoeren')
- const available=!(level==='b2'&&mode==='exam')&&(!needsAudio||hasAudio)&&(scope==='all'?order.every(k=>!!catalog[provider][k]):!!catalog[provider][scope])
+ const available=(!needsAudio||hasAudio)&&(scope==='all'?order.every(k=>!!catalog[provider][k]):!!catalog[provider][scope])
  useEffect(()=>{
   const listen=(event:Event)=>{
    const payload=(event as CustomEvent<AdlerReactionPayload>).detail
@@ -144,7 +145,7 @@ export default function ExamCenterPreview(){
   if(!session||!content||!part)return
   const {skill,part:pi,question:qi}=session.position
   if(delta>0&&qi+1<part.questions.length)return move(skill,pi,qi+1)
-  if(delta<0&&qi===0&&pi===0&&session.mode==='exam')return
+  if(delta<0&&qi===0&&pi===0&&session.mode==='exam'&&!['lesen','sprachbausteine'].includes(skill))return
   if(delta<0&&qi>0)return move(skill,pi,qi-1)
   if(delta>0&&pi+1<content.parts.length)return move(skill,pi+1,0)
   if(delta<0&&pi>0)return move(skill,pi-1,content.parts[pi-1].questions.length-1)
@@ -169,7 +170,8 @@ export default function ExamCenterPreview(){
  }
  function toggleMark(){setSession(old=>old?{...old,marked:old.marked.includes(key)?old.marked.filter(k=>k!==key):[...old.marked,key]}:old)}
  async function toggleFull(){try{if(document.fullscreenElement)await document.exitFullscreen();else await frame.current?.requestFullscreen()}catch{}}
- const isReview=!!session?.finished&&!reviewing, feedback=!!session&&(session.mode==='practice'||!!session.finished)&&answer!==undefined&&typeof q?.answer==='number'
+ const freeNavigation=!!session&&['lesen','sprachbausteine'].includes(session.position.skill)
+ const isReview=!!session?.finished&&!reviewing, feedback=!!session&&(session.mode==='practice'||!!session.finished)&&answer!==undefined&&(typeof q?.answer==='number'||typeof q?.answer==='string'&&(checkedGap===key||!!session.finished))
  const currentIndex=session?allQuestions.findIndex(x=>x.skill===session.position.skill&&x.q.id===q?.id):0
  return <div className={s.app} dir={lang==='ar'?'rtl':'ltr'}>
   <div className={s.main}>
@@ -191,25 +193,25 @@ export default function ExamCenterPreview(){
       {reviewing&&<button className={s.secondary} onClick={()=>setReviewing(false)}>{t('result')}</button>}
       <nav className={s.tabs}>{activeSkills.map(k=><button key={k} aria-current={k===session.position.skill?'step':undefined} disabled={session.mode==='exam'&&!reviewing&&!sharedBlock(session.provider,k,session.position.skill)} onClick={()=>move(k,0,0)}>{names[k]}</button>)}</nav>
       {content&&part&&q&&<>
-       <nav className={s.tabs} aria-label="Teil">{content.parts.map((p,i)=><button key={i} aria-current={i===session.position.part?'step':undefined} disabled={session.mode==='exam'&&!reviewing&&i!==session.position.part} onClick={()=>move(session.position.skill,i,0)}>Teil {i+1}</button>)}</nav>
+       <nav className={s.tabs} aria-label="Teil">{content.parts.map((p,i)=><button key={i} aria-current={i===session.position.part?'step':undefined} disabled={session.mode==='exam'&&!reviewing&&!freeNavigation&&i!==session.position.part} onClick={()=>move(session.position.skill,i,0)}>Teil {i+1}</button>)}</nav>
        <div className={s.instruction}><BookOpen size={18}/><div lang={translate&&lang!=='de'?lang:'de'} dir="auto">{translate&&part.translations?.[lang]?.instruction||part.instruction}</div>{(session.mode==='practice'||reviewing)&&part.translations?.[lang]?.instruction&&<button className={s.squareButton} onClick={()=>setTranslate(!translate)} aria-label={t('translate')}><Languages size={17}/></button>}</div>
        <div className={s.readerGrid}>
         <section className={s.panel} lang="de" dir="ltr">
          {session.position.skill==='hoeren'?<><PreviewAudio key={session.position.part} src={part.preview_audio} limit={part.audio_exam?.listen_count??1} prepSeconds={part.audio_exam?.preparation_seconds??0} autoPlay={part.audio_exam?.auto_play} onReady={audioReady} onUnavailable={()=>{setReadyAudio(false);setSession(old=>old&&old.mode==='exam'&&old.deadline!==null?{...old,pausedRemaining:Math.max(0,old.deadline-Date.now()),deadline:null}:old)}} exam={session.mode==='exam'&&!reviewing} label="Tempo" unavailable={t('noAudio')}/>{(session.mode==='practice'||reviewing)&&<details><summary>Transkription</summary><p>{part.audio_transcript||t('pending')}</p>{part.audio_translations?.[lang]&&<p dir="auto">{part.audio_translations[lang]}</p>}</details>}</>:
-          session.position.skill==='lesen'&&part.texts?.length?(isAnzeigenPart(session.provider,session.level,'lesen',{title:part.title,instruction:part.instruction,texts:part.texts})||part.texts.length>2?<Anzeigen texts={part.texts} simulation={session.mode==='exam'&&!reviewing} corrected={feedback} evidence={feedback?q.evidence:undefined} translation={()=>null}/>:part.texts.map((text,i)=><article className={s.article} key={i}><h3>{text.title}</h3><p>{text.body}</p></article>)):
-          <article className={s.article}><div className={s.kicker}>{names[session.position.skill]} · Aufgabe {session.position.part+1}</div><h3>{part.title}</h3><p>{part.instruction}</p>{session.position.skill==='sprechen'&&<p>Herr Müller · Frau Zvenia</p>}{q.rubric&&session.mode==='practice'&&<details><summary>Bewertungskriterien</summary>{q.rubric.map((r,i)=><p key={i}>{r}</p>)}</details>}</article>}
+          ['lesen','sprachbausteine'].includes(session.position.skill)&&part.texts?.length?(isAnzeigenPart(session.provider,session.level,'lesen',{title:part.title,instruction:part.instruction,texts:part.texts})||part.texts.length>2?<Anzeigen texts={part.texts} simulation={session.mode==='exam'&&!reviewing} corrected={feedback} evidence={feedback?q.evidence:undefined} translation={()=>null}/>:part.texts.map((text,i)=><article className={s.article} key={i}><h3>{text.title}</h3><p style={{whiteSpace:'pre-line'}}>{text.body}</p></article>)):
+          <article className={s.article}><div className={s.kicker}>{names[session.position.skill]} · Aufgabe {session.position.part+1}</div><h3>{part.title}</h3><p>{part.instruction}</p>{session.position.skill==='sprechen'&&<p>Herr Müller · Frau Zvenia</p>}{part.image&&<img src={part.image} alt="Bild zur Beschreibung" style={{width:'100%',height:'auto',borderRadius:12}}/>}{q.rubric&&session.mode==='practice'&&<details><summary>Bewertungskriterien</summary>{q.rubric.map((r,i)=><p key={i}>{r}</p>)}</details>}</article>}
         </section>
         <section className={s.panel}><div className={s.questionTop}><span>Frage {currentIndex+1} / {allQuestions.length}</span><button className={s.squareButton} aria-pressed={session.marked.includes(key)} onClick={toggleMark} title={t('mark')} aria-label={t('mark')}><Flag size={17}/></button></div>
          <h2 className={s.prompt} lang="de" dir="ltr">{q.prompt}</h2>
          {(session.mode==='practice'||reviewing)&&q.translations?.[lang]?.prompt&&<><button className={s.textButton} onClick={()=>setTranslate(!translate)}><Languages size={15}/>{t('translate')}</button>{translate&&<p dir="auto">{q.translations[lang]?.prompt}</p>}</>}
-         {q.response_type==='audio'?<SpeakingPreview key={key} readOnly={!!session.finished} task={q.prompt} exam={session.mode==='exam'} value={typeof answer==='string'?answer:''} onAnswer={updateAnswer}/>:q.response_type==='text'?<><label className={s.inputLabel}>{t('answer')}<textarea value={typeof answer==='string'?answer:''} onChange={e=>updateAnswer(e.target.value)} readOnly={!!session.finished} placeholder={t('answer')}/></label><small>{typeof answer==='string'&&answer.trim()?answer.trim().split(/\s+/).length:0} {t('words')}</small></>:
+         {q.response_type==='gap'?<><label className={s.inputLabel}>{t('answer')}<input value={typeof answer==='string'?answer:''} onChange={e=>{setCheckedGap('');updateAnswer(e.target.value)}} readOnly={!!session.finished} autoComplete="off" spellCheck={false}/></label>{session.mode==='practice'&&<button className={s.secondary} onClick={()=>setCheckedGap(key)} disabled={!answer}>✓ {t('feedback')}</button>}</>:q.response_type==='audio'?<SpeakingPreview key={key} readOnly={!!session.finished} task={q.prompt} exam={session.mode==='exam'} value={typeof answer==='string'?answer:''} onAnswer={updateAnswer}/>:q.response_type==='text'?<><label className={s.inputLabel}>{t('answer')}<textarea value={typeof answer==='string'?answer:''} onChange={e=>updateAnswer(e.target.value)} readOnly={!!session.finished} placeholder={t('answer')}/></label><small>{typeof answer==='string'&&answer.trim()?answer.trim().split(/\s+/).length:0} {t('words')}</small></>:
           <div className={s.options}>{q.options.map((o,i)=><button key={i} className={answer===i?s.chosen:s.option} aria-pressed={answer===i} disabled={session.finished} onClick={()=>updateAnswer(i)}><b>{String.fromCharCode(65+i)}</b><span>{o}</span>{answer===i&&<Check size={16}/>}</button>)}</div>}
          {session.mode==='practice'&&translate&&part.translations?.[lang]?.texts?.length&&<div className={s.feedback}>{part.translations[lang]?.texts?.map((text,i)=><p key={i} dir="auto">{text}</p>)}</div>}
-         {feedback&&<div className={s.feedback}><strong>{t(answer===q.answer?'correct':'wrong')}</strong><p>{q.why}</p>{translate&&q.translations?.[lang]?.why&&<p dir="auto">{q.translations[lang]?.why}</p>}</div>}
-         <div className={s.questionNav}>{part.questions.map((item,i)=><button key={item.id} aria-current={i===session.position.question?'step':undefined} disabled={session.mode==='exam'&&!reviewing&&i!==session.position.question} onClick={()=>move(session.position.skill,session.position.part,i)}>{i+1}{session.marked.includes(questionKey(session.position.skill,item.id))?' ·':''}</button>)}</div>
+         {feedback&&<div className={s.feedback}><strong>{t(isCorrect(q,answer)?'correct':'wrong')}</strong><p>{q.why}</p>{translate&&q.translations?.[lang]?.why&&<p dir="auto">{q.translations[lang]?.why}</p>}</div>}
+         <div className={s.questionNav}>{part.questions.map((item,i)=><button key={item.id} aria-current={i===session.position.question?'step':undefined} disabled={session.mode==='exam'&&!reviewing&&!freeNavigation&&i!==session.position.question} onClick={()=>move(session.position.skill,session.position.part,i)}>{i+1}{session.marked.includes(questionKey(session.position.skill,item.id))?' ·':''}</button>)}</div>
         </section>
        </div>
-       <div className={s.controls}><button className={s.secondary} disabled={currentIndex<=0||session.mode==='exam'&&!reviewing} onClick={()=>navigate(-1)}><ChevronLeft size={16}/>{t('prev')}</button><span>{t('saved')}</span><button className={s.primary} onClick={()=>reviewing&&currentIndex===allQuestions.length-1?setReviewing(false):navigate(1)}>{currentIndex===allQuestions.length-1?t('finish'):t('next')}<ChevronRight size={16}/></button></div>
+       <div className={s.controls}><button className={s.secondary} disabled={currentIndex<=0||session.mode==='exam'&&!reviewing&&!freeNavigation} onClick={()=>navigate(-1)}><ChevronLeft size={16}/>{t('prev')}</button><span>{t('saved')}</span><button className={s.primary} onClick={()=>reviewing&&currentIndex===allQuestions.length-1?setReviewing(false):navigate(1)}>{currentIndex===allQuestions.length-1?t('finish'):t('next')}<ChevronRight size={16}/></button></div>
       </>}
      </>}
     </>}

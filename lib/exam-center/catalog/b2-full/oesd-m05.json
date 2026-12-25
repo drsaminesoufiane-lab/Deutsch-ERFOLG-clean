@@ -1,0 +1,2682 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Reportage",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-1",
+            "prompt": "Probentag",
+            "options": [
+              "Freiwillige messen die Wassertemperatur.",
+              "Nach Regen wird eine Zusatzprobe entnommen.",
+              "Die Proben werden montags genommen."
+            ],
+            "answer": 2,
+            "why": "Beleg: Die Proben werden montags genommen.",
+            "evidence": "Die Proben werden montags genommen.",
+            "translations": {
+              "fr": {
+                "prompt": "jour de prélèvement",
+                "options": [
+                  "Les bénévoles mesurent la température.",
+                  "Après la pluie un prélèvement supplémentaire est fait.",
+                  "Les prélèvements ont lieu le lundi."
+                ],
+                "why": "Passage justificatif : Les prélèvements ont lieu le lundi."
+              },
+              "en": {
+                "prompt": "sampling day",
+                "options": [
+                  "Volunteers measure water temperature.",
+                  "An extra sample is taken after rain.",
+                  "Samples are taken on Mondays."
+                ],
+                "why": "Evidence: Samples are taken on Mondays."
+              },
+              "ar": {
+                "prompt": "يوم أخذ العينات",
+                "options": [
+                  "يقيس المتطوعون حرارة الماء.",
+                  "تؤخذ عينة إضافية بعد المطر.",
+                  "تؤخذ العينات الاثنين."
+                ],
+                "why": "الدليل: تؤخذ العينات الاثنين."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-2",
+            "prompt": "Sauerstoff",
+            "options": [
+              "Das Labor misst den Sauerstoffgehalt.",
+              "Die Stadt bezahlt die Laborarbeit.",
+              "Die Ergebnisse erscheinen monatlich."
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Labor misst den Sauerstoffgehalt.",
+            "evidence": "Das Labor misst den Sauerstoffgehalt.",
+            "translations": {
+              "fr": {
+                "prompt": "oxygène",
+                "options": [
+                  "Le laboratoire mesure l’oxygène.",
+                  "La ville paie le laboratoire.",
+                  "Les résultats paraissent chaque mois."
+                ],
+                "why": "Passage justificatif : Le laboratoire mesure l’oxygène."
+              },
+              "en": {
+                "prompt": "oxygen",
+                "options": [
+                  "The lab measures oxygen levels.",
+                  "The town pays for lab work.",
+                  "Results are published monthly."
+                ],
+                "why": "Evidence: The lab measures oxygen levels."
+              },
+              "ar": {
+                "prompt": "الأكسجين",
+                "options": [
+                  "يقيس المختبر الأكسجين.",
+                  "تدفع المدينة تكلفة المختبر.",
+                  "تنشر النتائج شهريا."
+                ],
+                "why": "الدليل: يقيس المختبر الأكسجين."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-3",
+            "prompt": "Zusatzproben",
+            "options": [
+              "Freiwillige messen die Wassertemperatur.",
+              "Die Proben werden montags genommen.",
+              "Nach Regen wird eine Zusatzprobe entnommen."
+            ],
+            "answer": 2,
+            "why": "Beleg: Nach Regen wird eine Zusatzprobe entnommen.",
+            "evidence": "Nach Regen wird eine Zusatzprobe entnommen.",
+            "translations": {
+              "fr": {
+                "prompt": "prélèvements supplémentaires",
+                "options": [
+                  "Les bénévoles mesurent la température.",
+                  "Les prélèvements ont lieu le lundi.",
+                  "Après la pluie un prélèvement supplémentaire est fait."
+                ],
+                "why": "Passage justificatif : Après la pluie un prélèvement supplémentaire est fait."
+              },
+              "en": {
+                "prompt": "extra samples",
+                "options": [
+                  "Volunteers measure water temperature.",
+                  "Samples are taken on Mondays.",
+                  "An extra sample is taken after rain."
+                ],
+                "why": "Evidence: An extra sample is taken after rain."
+              },
+              "ar": {
+                "prompt": "عينات إضافية",
+                "options": [
+                  "يقيس المتطوعون حرارة الماء.",
+                  "تؤخذ العينات الاثنين.",
+                  "تؤخذ عينة إضافية بعد المطر."
+                ],
+                "why": "الدليل: تؤخذ عينة إضافية بعد المطر."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-4",
+            "prompt": "Berichte",
+            "options": [
+              "Das Labor misst den Sauerstoffgehalt.",
+              "Die Stadt bezahlt die Laborarbeit.",
+              "Die Ergebnisse erscheinen monatlich."
+            ],
+            "answer": 2,
+            "why": "Beleg: Die Ergebnisse erscheinen monatlich.",
+            "evidence": "Die Ergebnisse erscheinen monatlich.",
+            "translations": {
+              "fr": {
+                "prompt": "rapports",
+                "options": [
+                  "Le laboratoire mesure l’oxygène.",
+                  "La ville paie le laboratoire.",
+                  "Les résultats paraissent chaque mois."
+                ],
+                "why": "Passage justificatif : Les résultats paraissent chaque mois."
+              },
+              "en": {
+                "prompt": "reports",
+                "options": [
+                  "The lab measures oxygen levels.",
+                  "The town pays for lab work.",
+                  "Results are published monthly."
+                ],
+                "why": "Evidence: Results are published monthly."
+              },
+              "ar": {
+                "prompt": "تقارير",
+                "options": [
+                  "يقيس المختبر الأكسجين.",
+                  "تدفع المدينة تكلفة المختبر.",
+                  "تنشر النتائج شهريا."
+                ],
+                "why": "الدليل: تنشر النتائج شهريا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-5",
+            "prompt": "Freiwillige",
+            "options": [
+              "Nach Regen wird eine Zusatzprobe entnommen.",
+              "Freiwillige messen die Wassertemperatur.",
+              "Die Proben werden montags genommen."
+            ],
+            "answer": 1,
+            "why": "Beleg: Freiwillige messen die Wassertemperatur.",
+            "evidence": "Freiwillige messen die Wassertemperatur.",
+            "translations": {
+              "fr": {
+                "prompt": "bénévoles",
+                "options": [
+                  "Après la pluie un prélèvement supplémentaire est fait.",
+                  "Les bénévoles mesurent la température.",
+                  "Les prélèvements ont lieu le lundi."
+                ],
+                "why": "Passage justificatif : Les bénévoles mesurent la température."
+              },
+              "en": {
+                "prompt": "volunteers",
+                "options": [
+                  "An extra sample is taken after rain.",
+                  "Volunteers measure water temperature.",
+                  "Samples are taken on Mondays."
+                ],
+                "why": "Evidence: Volunteers measure water temperature."
+              },
+              "ar": {
+                "prompt": "متطوعون",
+                "options": [
+                  "تؤخذ عينة إضافية بعد المطر.",
+                  "يقيس المتطوعون حرارة الماء.",
+                  "تؤخذ العينات الاثنين."
+                ],
+                "why": "الدليل: يقيس المتطوعون حرارة الماء."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le reportage et choisissez A, B ou C.",
+            "titles": [
+              "Mesures dans le ruisseau urbain"
+            ],
+            "texts": [
+              "Une association surveille le ruisseau avec la ville. Les données doivent montrer si la qualité change après la pluie. Les prélèvements ont lieu le lundi. Le laboratoire mesure l’oxygène. Après la pluie un prélèvement supplémentaire est fait. Les résultats paraissent chaque mois. Les bénévoles mesurent la température. La ville paie le laboratoire."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Urban stream monitoring"
+            ],
+            "texts": [
+              "A group monitors the stream with the town. Long-term data should show whether quality changes after rain. Samples are taken on Mondays. The lab measures oxygen levels. An extra sample is taken after rain. Results are published monthly. Volunteers measure water temperature. The town pays for lab work."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "قياسات جدول المدينة"
+            ],
+            "texts": [
+              "تراقب جمعية الجدول مع المدينة. تبين البيانات على المدى الطويل تغير الجودة بعد المطر. تؤخذ العينات الاثنين. يقيس المختبر الأكسجين. تؤخذ عينة إضافية بعد المطر. تنشر النتائج شهريا. يقيس المتطوعون حرارة الماء. تدفع المدينة تكلفة المختبر."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Messungen am Stadtbach",
+            "body": "Ein Verein beobachtet den Bach gemeinsam mit der Stadt. Die Daten sollen über längere Zeit zeigen, ob sich die Wasserqualität nach Regen verändert. Die Proben werden montags genommen. Das Labor misst den Sauerstoffgehalt. Nach Regen wird eine Zusatzprobe entnommen. Die Ergebnisse erscheinen monatlich. Freiwillige messen die Wassertemperatur. Die Stadt bezahlt die Laborarbeit."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 2 · Überschriften",
+        "instruction": "Ordnen Sie den fünf Texten die passenden Überschriften zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-6",
+            "prompt": "Text 1",
+            "options": [
+              "Zusatzproben",
+              "Laborkosten",
+              "Probentag",
+              "Freiwillige",
+              "Fehlende Werte werden ausdrücklich markiert.",
+              "Proben müssen gekühlt transportiert werden.",
+              "Sauerstoff",
+              "Berichte",
+              "Messgeräte werden vor jedem Einsatz geprüft.",
+              "Nur Fachkräfte dürfen das Labor betreten."
+            ],
+            "answer": 2,
+            "why": "Beleg: Die Proben werden montags genommen.",
+            "evidence": "Die Proben werden montags genommen.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "prélèvements supplémentaires",
+                  "coût du laboratoire",
+                  "jour de prélèvement",
+                  "bénévoles",
+                  "Les valeurs manquantes sont signalées.",
+                  "Les échantillons voyagent au frais.",
+                  "oxygène",
+                  "rapports",
+                  "Les appareils sont vérifiés avant usage.",
+                  "Seuls les experts entrent au laboratoire."
+                ],
+                "why": "Passage justificatif : Les prélèvements ont lieu le lundi."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "extra samples",
+                  "lab costs",
+                  "sampling day",
+                  "volunteers",
+                  "Missing values are explicitly marked.",
+                  "Samples must travel chilled.",
+                  "oxygen",
+                  "reports",
+                  "Meters are checked before use.",
+                  "Only specialists may enter the lab."
+                ],
+                "why": "Evidence: Samples are taken on Mondays."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "عينات إضافية",
+                  "تكلفة المختبر",
+                  "يوم أخذ العينات",
+                  "متطوعون",
+                  "تميز القيم الناقصة بوضوح.",
+                  "تنقل العينات مبردة.",
+                  "الأكسجين",
+                  "تقارير",
+                  "تفحص الأجهزة قبل الاستخدام.",
+                  "يدخل المختبر المختصون فقط."
+                ],
+                "why": "الدليل: تؤخذ العينات الاثنين."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-7",
+            "prompt": "Text 2",
+            "options": [
+              "Fehlende Werte werden ausdrücklich markiert.",
+              "Freiwillige",
+              "Sauerstoff",
+              "Messgeräte werden vor jedem Einsatz geprüft.",
+              "Zusatzproben",
+              "Nur Fachkräfte dürfen das Labor betreten.",
+              "Berichte",
+              "Probentag",
+              "Laborkosten",
+              "Proben müssen gekühlt transportiert werden."
+            ],
+            "answer": 2,
+            "why": "Beleg: Das Labor misst den Sauerstoffgehalt.",
+            "evidence": "Das Labor misst den Sauerstoffgehalt.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "Les valeurs manquantes sont signalées.",
+                  "bénévoles",
+                  "oxygène",
+                  "Les appareils sont vérifiés avant usage.",
+                  "prélèvements supplémentaires",
+                  "Seuls les experts entrent au laboratoire.",
+                  "rapports",
+                  "jour de prélèvement",
+                  "coût du laboratoire",
+                  "Les échantillons voyagent au frais."
+                ],
+                "why": "Passage justificatif : Le laboratoire mesure l’oxygène."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "Missing values are explicitly marked.",
+                  "volunteers",
+                  "oxygen",
+                  "Meters are checked before use.",
+                  "extra samples",
+                  "Only specialists may enter the lab.",
+                  "reports",
+                  "sampling day",
+                  "lab costs",
+                  "Samples must travel chilled."
+                ],
+                "why": "Evidence: The lab measures oxygen levels."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "تميز القيم الناقصة بوضوح.",
+                  "متطوعون",
+                  "الأكسجين",
+                  "تفحص الأجهزة قبل الاستخدام.",
+                  "عينات إضافية",
+                  "يدخل المختبر المختصون فقط.",
+                  "تقارير",
+                  "يوم أخذ العينات",
+                  "تكلفة المختبر",
+                  "تنقل العينات مبردة."
+                ],
+                "why": "الدليل: يقيس المختبر الأكسجين."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-8",
+            "prompt": "Text 3",
+            "options": [
+              "Sauerstoff",
+              "Messgeräte werden vor jedem Einsatz geprüft.",
+              "Berichte",
+              "Probentag",
+              "Nur Fachkräfte dürfen das Labor betreten.",
+              "Fehlende Werte werden ausdrücklich markiert.",
+              "Freiwillige",
+              "Laborkosten",
+              "Proben müssen gekühlt transportiert werden.",
+              "Zusatzproben"
+            ],
+            "answer": 9,
+            "why": "Beleg: Nach Regen wird eine Zusatzprobe entnommen.",
+            "evidence": "Nach Regen wird eine Zusatzprobe entnommen.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "oxygène",
+                  "Les appareils sont vérifiés avant usage.",
+                  "rapports",
+                  "jour de prélèvement",
+                  "Seuls les experts entrent au laboratoire.",
+                  "Les valeurs manquantes sont signalées.",
+                  "bénévoles",
+                  "coût du laboratoire",
+                  "Les échantillons voyagent au frais.",
+                  "prélèvements supplémentaires"
+                ],
+                "why": "Passage justificatif : Après la pluie un prélèvement supplémentaire est fait."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "oxygen",
+                  "Meters are checked before use.",
+                  "reports",
+                  "sampling day",
+                  "Only specialists may enter the lab.",
+                  "Missing values are explicitly marked.",
+                  "volunteers",
+                  "lab costs",
+                  "Samples must travel chilled.",
+                  "extra samples"
+                ],
+                "why": "Evidence: An extra sample is taken after rain."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "الأكسجين",
+                  "تفحص الأجهزة قبل الاستخدام.",
+                  "تقارير",
+                  "يوم أخذ العينات",
+                  "يدخل المختبر المختصون فقط.",
+                  "تميز القيم الناقصة بوضوح.",
+                  "متطوعون",
+                  "تكلفة المختبر",
+                  "تنقل العينات مبردة.",
+                  "عينات إضافية"
+                ],
+                "why": "الدليل: تؤخذ عينة إضافية بعد المطر."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-9",
+            "prompt": "Text 4",
+            "options": [
+              "Proben müssen gekühlt transportiert werden.",
+              "Laborkosten",
+              "Probentag",
+              "Freiwillige",
+              "Nur Fachkräfte dürfen das Labor betreten.",
+              "Berichte",
+              "Fehlende Werte werden ausdrücklich markiert.",
+              "Zusatzproben",
+              "Sauerstoff",
+              "Messgeräte werden vor jedem Einsatz geprüft."
+            ],
+            "answer": 5,
+            "why": "Beleg: Die Ergebnisse erscheinen monatlich.",
+            "evidence": "Die Ergebnisse erscheinen monatlich.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "Les échantillons voyagent au frais.",
+                  "coût du laboratoire",
+                  "jour de prélèvement",
+                  "bénévoles",
+                  "Seuls les experts entrent au laboratoire.",
+                  "rapports",
+                  "Les valeurs manquantes sont signalées.",
+                  "prélèvements supplémentaires",
+                  "oxygène",
+                  "Les appareils sont vérifiés avant usage."
+                ],
+                "why": "Passage justificatif : Les résultats paraissent chaque mois."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "Samples must travel chilled.",
+                  "lab costs",
+                  "sampling day",
+                  "volunteers",
+                  "Only specialists may enter the lab.",
+                  "reports",
+                  "Missing values are explicitly marked.",
+                  "extra samples",
+                  "oxygen",
+                  "Meters are checked before use."
+                ],
+                "why": "Evidence: Results are published monthly."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "تنقل العينات مبردة.",
+                  "تكلفة المختبر",
+                  "يوم أخذ العينات",
+                  "متطوعون",
+                  "يدخل المختبر المختصون فقط.",
+                  "تقارير",
+                  "تميز القيم الناقصة بوضوح.",
+                  "عينات إضافية",
+                  "الأكسجين",
+                  "تفحص الأجهزة قبل الاستخدام."
+                ],
+                "why": "الدليل: تنشر النتائج شهريا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-10",
+            "prompt": "Text 5",
+            "options": [
+              "Laborkosten",
+              "Proben müssen gekühlt transportiert werden.",
+              "Sauerstoff",
+              "Zusatzproben",
+              "Probentag",
+              "Fehlende Werte werden ausdrücklich markiert.",
+              "Freiwillige",
+              "Messgeräte werden vor jedem Einsatz geprüft.",
+              "Berichte",
+              "Nur Fachkräfte dürfen das Labor betreten."
+            ],
+            "answer": 6,
+            "why": "Beleg: Freiwillige messen die Wassertemperatur.",
+            "evidence": "Freiwillige messen die Wassertemperatur.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "coût du laboratoire",
+                  "Les échantillons voyagent au frais.",
+                  "oxygène",
+                  "prélèvements supplémentaires",
+                  "jour de prélèvement",
+                  "Les valeurs manquantes sont signalées.",
+                  "bénévoles",
+                  "Les appareils sont vérifiés avant usage.",
+                  "rapports",
+                  "Seuls les experts entrent au laboratoire."
+                ],
+                "why": "Passage justificatif : Les bénévoles mesurent la température."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "lab costs",
+                  "Samples must travel chilled.",
+                  "oxygen",
+                  "extra samples",
+                  "sampling day",
+                  "Missing values are explicitly marked.",
+                  "volunteers",
+                  "Meters are checked before use.",
+                  "reports",
+                  "Only specialists may enter the lab."
+                ],
+                "why": "Evidence: Volunteers measure water temperature."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "تكلفة المختبر",
+                  "تنقل العينات مبردة.",
+                  "الأكسجين",
+                  "عينات إضافية",
+                  "يوم أخذ العينات",
+                  "تميز القيم الناقصة بوضوح.",
+                  "متطوعون",
+                  "تفحص الأجهزة قبل الاستخدام.",
+                  "تقارير",
+                  "يدخل المختبر المختصون فقط."
+                ],
+                "why": "الدليل: يقيس المتطوعون حرارة الماء."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les cinq textes aux titres. Cinq restent inutilisés.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Les prélèvements ont lieu le lundi.",
+              "Le laboratoire mesure l’oxygène.",
+              "Après la pluie un prélèvement supplémentaire est fait.",
+              "Les résultats paraissent chaque mois.",
+              "Les bénévoles mesurent la température."
+            ]
+          },
+          "en": {
+            "instruction": "Match five texts to headings. Five remain unused.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Samples are taken on Mondays.",
+              "The lab measures oxygen levels.",
+              "An extra sample is taken after rain.",
+              "Results are published monthly.",
+              "Volunteers measure water temperature."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق النصوص الخمسة بالعناوين وتبقى خمسة.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "تؤخذ العينات الاثنين.",
+              "يقيس المختبر الأكسجين.",
+              "تؤخذ عينة إضافية بعد المطر.",
+              "تنشر النتائج شهريا.",
+              "يقيس المتطوعون حرارة الماء."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "1",
+            "body": "Die Proben werden montags genommen."
+          },
+          {
+            "title": "2",
+            "body": "Das Labor misst den Sauerstoffgehalt."
+          },
+          {
+            "title": "3",
+            "body": "Nach Regen wird eine Zusatzprobe entnommen."
+          },
+          {
+            "title": "4",
+            "body": "Die Ergebnisse erscheinen monatlich."
+          },
+          {
+            "title": "5",
+            "body": "Freiwillige messen die Wassertemperatur."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 3 · Wortteile",
+        "instruction": "Ergänzen Sie die fehlenden Buchstaben (höchstens drei).",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-11",
+            "prompt": "Ergänzen Sie das Zeilenende 1.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Verein“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 1.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Verein »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 1.",
+                "options": [],
+                "why": "The word at the end of the line is “Verein”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 1.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Verein»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-12",
+            "prompt": "Ergänzen Sie das Zeilenende 2.",
+            "options": [],
+            "answer": "t",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Stadt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 2.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Stadt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 2.",
+                "options": [],
+                "why": "The word at the end of the line is “Stadt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 2.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Stadt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-13",
+            "prompt": "Ergänzen Sie das Zeilenende 3.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „sollen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 3.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « sollen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 3.",
+                "options": [],
+                "why": "The word at the end of the line is “sollen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 3.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «sollen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-14",
+            "prompt": "Ergänzen Sie das Zeilenende 4.",
+            "options": [],
+            "answer": "ät",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Wasserqualität“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 4.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Wasserqualität »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 4.",
+                "options": [],
+                "why": "The word at the end of the line is “Wasserqualität”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 4.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Wasserqualität»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-15",
+            "prompt": "Ergänzen Sie das Zeilenende 5.",
+            "options": [],
+            "answer": "rt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „verändert“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 5.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « verändert »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 5.",
+                "options": [],
+                "why": "The word at the end of the line is “verändert”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 5.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «verändert»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-16",
+            "prompt": "Ergänzen Sie das Zeilenende 6.",
+            "options": [],
+            "answer": "gs",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „montags“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 6.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « montags »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 6.",
+                "options": [],
+                "why": "The word at the end of the line is “montags”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 6.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «montags»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-17",
+            "prompt": "Ergänzen Sie das Zeilenende 7.",
+            "options": [],
+            "answer": "r",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Labor“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 7.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Labor »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 7.",
+                "options": [],
+                "why": "The word at the end of the line is “Labor”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 7.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Labor»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-18",
+            "prompt": "Ergänzen Sie das Zeilenende 8.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Regen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 8.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Regen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 8.",
+                "options": [],
+                "why": "The word at the end of the line is “Regen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 8.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Regen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-19",
+            "prompt": "Ergänzen Sie das Zeilenende 9.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „entnommen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 9.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « entnommen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 9.",
+                "options": [],
+                "why": "The word at the end of the line is “entnommen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 9.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «entnommen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-20",
+            "prompt": "Ergänzen Sie das Zeilenende 10.",
+            "options": [],
+            "answer": "ch",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „monatlich“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 10.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « monatlich »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 10.",
+                "options": [],
+                "why": "The word at the end of the line is “monatlich”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 10.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «monatlich»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-21",
+            "prompt": "Ergänzen Sie das Zeilenende 11.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „messen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 11.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « messen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 11.",
+                "options": [],
+                "why": "The word at the end of the line is “messen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 11.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «messen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-22",
+            "prompt": "Ergänzen Sie das Zeilenende 12.",
+            "options": [],
+            "answer": "lt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „bezahlt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 12.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « bezahlt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 12.",
+                "options": [],
+                "why": "The word at the end of the line is “bezahlt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 12.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «bezahlt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-23",
+            "prompt": "Ergänzen Sie das Zeilenende 13.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Proben“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 13.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Proben »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 13.",
+                "options": [],
+                "why": "The word at the end of the line is “Proben”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 13.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Proben»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-24",
+            "prompt": "Ergänzen Sie das Zeilenende 14.",
+            "options": [],
+            "answer": "rt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „transportiert“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 14.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « transportiert »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 14.",
+                "options": [],
+                "why": "The word at the end of the line is “transportiert”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 14.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «transportiert»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-25",
+            "prompt": "Ergänzen Sie das Zeilenende 15.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Messgeräte“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 15.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Messgeräte »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 15.",
+                "options": [],
+                "why": "The word at the end of the line is “Messgeräte”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 15.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Messgeräte»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-26",
+            "prompt": "Ergänzen Sie das Zeilenende 16.",
+            "options": [],
+            "answer": "tz",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Einsatz“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 16.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Einsatz »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 16.",
+                "options": [],
+                "why": "The word at the end of the line is “Einsatz”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 16.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Einsatz»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-27",
+            "prompt": "Ergänzen Sie das Zeilenende 17.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Fachkräfte“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 17.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Fachkräfte »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 17.",
+                "options": [],
+                "why": "The word at the end of the line is “Fachkräfte”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 17.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Fachkräfte»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-28",
+            "prompt": "Ergänzen Sie das Zeilenende 18.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „betreten“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 18.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « betreten »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 18.",
+                "options": [],
+                "why": "The word at the end of the line is “betreten”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 18.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «betreten»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-29",
+            "prompt": "Ergänzen Sie das Zeilenende 19.",
+            "options": [],
+            "answer": "e",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Werte“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 19.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Werte »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 19.",
+                "options": [],
+                "why": "The word at the end of the line is “Werte”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 19.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Werte»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-30",
+            "prompt": "Ergänzen Sie das Zeilenende 20.",
+            "options": [],
+            "answer": "rt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „markiert“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 20.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « markiert »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 20.",
+                "options": [],
+                "why": "The word at the end of the line is “markiert”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 20.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «markiert»."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les lettres manquantes (trois au maximum).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Une association surveille le ruisseau avec la ville. Les données doivent montrer si la qualité change après la pluie. Les prélèvements ont lieu le lundi. Le laboratoire mesure l’oxygène. Après la pluie un prélèvement supplémentaire est fait. Les résultats paraissent chaque mois. Les bénévoles mesurent la température. La ville paie le laboratoire. Les échantillons voyagent au frais. Les appareils sont vérifiés avant usage. Seuls les experts entrent au laboratoire. Les valeurs manquantes sont signalées."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the missing letters (up to three).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "A group monitors the stream with the town. Long-term data should show whether quality changes after rain. Samples are taken on Mondays. The lab measures oxygen levels. An extra sample is taken after rain. Results are published monthly. Volunteers measure water temperature. The town pays for lab work. Samples must travel chilled. Meters are checked before use. Only specialists may enter the lab. Missing values are explicitly marked."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الحروف الناقصة بحد أقصى ثلاثة.",
+            "titles": [
+              "مقال"
+            ],
+            "texts": [
+              "تراقب جمعية الجدول مع المدينة. تبين البيانات على المدى الطويل تغير الجودة بعد المطر. تؤخذ العينات الاثنين. يقيس المختبر الأكسجين. تؤخذ عينة إضافية بعد المطر. تنشر النتائج شهريا. يقيس المتطوعون حرارة الماء. تدفع المدينة تكلفة المختبر. تنقل العينات مبردة. تفحص الأجهزة قبل الاستخدام. يدخل المختبر المختصون فقط. تميز القيم الناقصة بوضوح."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Zeitungsartikel",
+            "body": "Ein Verei\nbeobachtet den Bach gemeinsam mit der Stad.\nDie Daten solle\nüber längere Zeit zeigen, ob sich die Wasserqualit\nnach Regen verände.\nDie Proben werden monta\ngenommen. Das Labo\nmisst den Sauerstoffgehalt. Nach Rege\nwird eine Zusatzprobe entnomm.\nDie Ergebnisse erscheinen monatli.\nFreiwillige messe\ndie Wassertemperatur. Die Stadt bezah\ndie Laborarbeit. Probe\nmüssen gekühlt transportie\nwerden. Messgerä\nwerden vor jedem Einsa\ngeprüft. Nur Fachkräf\ndürfen das Labor betret.\nFehlende Wert\nwerden ausdrücklich markie."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 4 · Werbebrief",
+        "instruction": "Ergänzen Sie jede Lücke mit einem Wort.",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-31",
+            "prompt": "Ergänzen Sie Lücke 1 im Werbebrief.",
+            "options": [],
+            "answer": "noch",
+            "response_type": "gap",
+            "why": "Im Brief passt „noch“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 1 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « noch » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 1 in the letter.",
+                "options": [],
+                "why": "In this letter “noch” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 1 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «noch» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m05-32",
+            "prompt": "Ergänzen Sie Lücke 2 im Werbebrief.",
+            "options": [],
+            "answer": "im",
+            "response_type": "gap",
+            "why": "Im Brief passt „im“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 2 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « im » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 2 in the letter.",
+                "options": [],
+                "why": "In this letter “im” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 2 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «im» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m05-33",
+            "prompt": "Ergänzen Sie Lücke 3 im Werbebrief.",
+            "options": [],
+            "answer": "bevor",
+            "response_type": "gap",
+            "why": "Im Brief passt „bevor“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 3 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « bevor » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 3 in the letter.",
+                "options": [],
+                "why": "In this letter “bevor” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 3 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «bevor» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m05-34",
+            "prompt": "Ergänzen Sie Lücke 4 im Werbebrief.",
+            "options": [],
+            "answer": "der",
+            "response_type": "gap",
+            "why": "Im Brief passt „der“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 4 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « der » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 4 in the letter.",
+                "options": [],
+                "why": "In this letter “der” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 4 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «der» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m05-35",
+            "prompt": "Ergänzen Sie Lücke 5 im Werbebrief.",
+            "options": [],
+            "answer": "transportiert",
+            "response_type": "gap",
+            "why": "Im Brief passt „transportiert“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 5 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « transportiert » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 5 in the letter.",
+                "options": [],
+                "why": "In this letter “transportiert” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 5 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «transportiert» مع هذا الفراغ."
+              }
+            },
+            "accepted": [
+              "zurückgebracht"
+            ]
+          },
+          {
+            "id": "oesd-b2-m05-36",
+            "prompt": "Ergänzen Sie Lücke 6 im Werbebrief.",
+            "options": [],
+            "answer": "zum",
+            "response_type": "gap",
+            "why": "Im Brief passt „zum“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 6 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « zum » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 6 in the letter.",
+                "options": [],
+                "why": "In this letter “zum” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 6 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «zum» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m05-37",
+            "prompt": "Ergänzen Sie Lücke 7 im Werbebrief.",
+            "options": [],
+            "answer": "deutlich",
+            "response_type": "gap",
+            "why": "Im Brief passt „deutlich“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 7 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « deutlich » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 7 in the letter.",
+                "options": [],
+                "why": "In this letter “deutlich” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 7 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «deutlich» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m05-38",
+            "prompt": "Ergänzen Sie Lücke 8 im Werbebrief.",
+            "options": [],
+            "answer": "an",
+            "response_type": "gap",
+            "why": "Im Brief passt „an“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 8 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « an » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 8 in the letter.",
+                "options": [],
+                "why": "In this letter “an” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 8 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «an» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m05-39",
+            "prompt": "Ergänzen Sie Lücke 9 im Werbebrief.",
+            "options": [],
+            "answer": "für",
+            "response_type": "gap",
+            "why": "Im Brief passt „für“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 9 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « für » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 9 in the letter.",
+                "options": [],
+                "why": "In this letter “für” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 9 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «für» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m05-40",
+            "prompt": "Ergänzen Sie Lücke 10 im Werbebrief.",
+            "options": [],
+            "answer": "einen",
+            "response_type": "gap",
+            "why": "Im Brief passt „einen“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 10 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « einen » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 10 in the letter.",
+                "options": [],
+                "why": "In this letter “einen” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 10 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «einen» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez chaque lacune par un mot.",
+            "titles": [
+              "Lettre publicitaire"
+            ],
+            "texts": [
+              "Mesures chaque lundi et prélèvement supplémentaire après la pluie. Résultats mensuels. Les bénévoles mesurent la température. La ville paie le laboratoire. Transport au frais. Seuls les spécialistes entrent au laboratoire. Les valeurs manquantes sont signalées."
+            ]
+          },
+          "en": {
+            "instruction": "Fill each gap with one word.",
+            "titles": [
+              "Advertising letter"
+            ],
+            "texts": [
+              "Measurements every Monday and an extra sample after rain. Monthly results. Volunteers measure temperature. The town pays for the lab. Transport samples chilled. Only specialists enter the lab. Missing values are marked."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل كل فراغ بكلمة واحدة.",
+            "titles": [
+              "رسالة إعلانية"
+            ],
+            "texts": [
+              "قياسات كل اثنين وعينة إضافية بعد المطر. نتائج شهرية. يقيس المتطوعون الحرارة. تدفع المدينة تكلفة المختبر. تنقل العينات مبردة. يدخل المختصون المختبر فقط. تميز القيم الناقصة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Werbebrief",
+            "body": "Sehr geehrte Anwohner, wir messen jeden Montag die Wasserqualität. Nach Regen kommt eine Probe ___ (1) hinzu. Die Ergebnisse erscheinen einmal ___ (2) Monat. Freiwillige messen die Temperatur ___ (3) die Probe ins Labor kommt. Die Stadt trägt die Kosten ___ (4) Laborarbeit. Die Proben müssen gekühlt ___ (5) werden. Nur Fachkräfte haben Zugang ___ (6) Labor. Fehlende Werte werden ___ (7) markiert. Fragen richten Sie bitte ___ (8) die Leitung. Wir danken Ihnen ___ (9) Ihre Unterstützung und wünschen Ihnen ___ (10) schönen Tag."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Radiosendung",
+        "instruction": "Hören Sie zweimal und entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-41",
+            "prompt": "Die Proben werden montags genommen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Proben werden montags genommen.",
+            "evidence": "Die Proben werden montags genommen.",
+            "translations": {
+              "fr": {
+                "prompt": "Les prélèvements ont lieu le lundi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les prélèvements ont lieu le lundi."
+              },
+              "en": {
+                "prompt": "Samples are taken on Mondays.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Samples are taken on Mondays."
+              },
+              "ar": {
+                "prompt": "تؤخذ العينات الاثنين.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تؤخذ العينات الاثنين."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-42",
+            "prompt": "Das Labor misst ausschließlich die Wassertemperatur.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Labor misst den Sauerstoffgehalt.",
+            "evidence": "Das Labor misst den Sauerstoffgehalt.",
+            "translations": {
+              "fr": {
+                "prompt": "Le laboratoire mesure uniquement la température.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le laboratoire mesure l’oxygène."
+              },
+              "en": {
+                "prompt": "The lab measures only water temperature.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The lab measures oxygen levels."
+              },
+              "ar": {
+                "prompt": "يقيس المختبر الحرارة فقط.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يقيس المختبر الأكسجين."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-43",
+            "prompt": "Nach Regen wird eine Zusatzprobe entnommen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Nach Regen wird eine Zusatzprobe entnommen.",
+            "evidence": "Nach Regen wird eine Zusatzprobe entnommen.",
+            "translations": {
+              "fr": {
+                "prompt": "Après la pluie un prélèvement supplémentaire est fait.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Après la pluie un prélèvement supplémentaire est fait."
+              },
+              "en": {
+                "prompt": "An extra sample is taken after rain.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: An extra sample is taken after rain."
+              },
+              "ar": {
+                "prompt": "تؤخذ عينة إضافية بعد المطر.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تؤخذ عينة إضافية بعد المطر."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-44",
+            "prompt": "Die Ergebnisse erscheinen wöchentlich.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Ergebnisse erscheinen monatlich.",
+            "evidence": "Die Ergebnisse erscheinen monatlich.",
+            "translations": {
+              "fr": {
+                "prompt": "Les résultats paraissent chaque semaine.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les résultats paraissent chaque mois."
+              },
+              "en": {
+                "prompt": "Results are published weekly.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Results are published monthly."
+              },
+              "ar": {
+                "prompt": "تنشر النتائج أسبوعيا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تنشر النتائج شهريا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-45",
+            "prompt": "Freiwillige messen die Wassertemperatur.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Freiwillige messen die Wassertemperatur.",
+            "evidence": "Freiwillige messen die Wassertemperatur.",
+            "translations": {
+              "fr": {
+                "prompt": "Les bénévoles mesurent la température.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les bénévoles mesurent la température."
+              },
+              "en": {
+                "prompt": "Volunteers measure water temperature.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Volunteers measure water temperature."
+              },
+              "ar": {
+                "prompt": "يقيس المتطوعون حرارة الماء.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يقيس المتطوعون حرارة الماء."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-46",
+            "prompt": "Die Freiwilligen bezahlen die Laborarbeit.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Stadt bezahlt die Laborarbeit.",
+            "evidence": "Die Stadt bezahlt die Laborarbeit.",
+            "translations": {
+              "fr": {
+                "prompt": "Les bénévoles paient le laboratoire.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La ville paie le laboratoire."
+              },
+              "en": {
+                "prompt": "Volunteers pay for the lab work.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The town pays for lab work."
+              },
+              "ar": {
+                "prompt": "يدفع المتطوعون تكلفة المختبر.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تدفع المدينة تكلفة المختبر."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-47",
+            "prompt": "Zu Beginn stellte das Team den Plan vor. Die Proben werden montags genommen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Zu Beginn stellte das Team den Plan vor. Die Proben werden montags genommen.",
+            "evidence": "Zu Beginn stellte das Team den Plan vor. Die Proben werden montags genommen.",
+            "translations": {
+              "fr": {
+                "prompt": "Au début, l’équipe présente le plan. Les prélèvements ont lieu le lundi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Au début, l’équipe présente le plan. Les prélèvements ont lieu le lundi."
+              },
+              "en": {
+                "prompt": "First the team presented the plan. Samples are taken on Mondays.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: First the team presented the plan. Samples are taken on Mondays."
+              },
+              "ar": {
+                "prompt": "قدم الفريق الخطة أولا. تؤخذ العينات الاثنين.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: قدم الفريق الخطة أولا. تؤخذ العينات الاثنين."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-48",
+            "prompt": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Das Labor misst den Sauerstoffgehalt.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Das Labor misst den Sauerstoffgehalt.",
+            "evidence": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Das Labor misst den Sauerstoffgehalt.",
+            "translations": {
+              "fr": {
+                "prompt": "Ensuite, on a vérifié le fonctionnement. Le laboratoire mesure l’oxygène.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Ensuite, on a vérifié le fonctionnement. Le laboratoire mesure l’oxygène."
+              },
+              "en": {
+                "prompt": "Next the process was checked. The lab measures oxygen levels.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Next the process was checked. The lab measures oxygen levels."
+              },
+              "ar": {
+                "prompt": "ثم فحص الفريق سير العمل. يقيس المختبر الأكسجين.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثم فحص الفريق سير العمل. يقيس المختبر الأكسجين."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-49",
+            "prompt": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "evidence": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "translations": {
+              "fr": {
+                "prompt": "Une fiche a été préparée pour tous.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Une fiche a été préparée pour tous."
+              },
+              "en": {
+                "prompt": "A sheet was prepared so everyone had the same information.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A sheet was prepared so everyone had the same information."
+              },
+              "ar": {
+                "prompt": "أعدت ورقة ليحصل الجميع على المعلومات نفسها.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: أعدت ورقة ليحصل الجميع على المعلومات نفسها."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-50",
+            "prompt": "Anschließend wurde die Durchführung vorbereitet. Nach Regen wird eine Zusatzprobe entnommen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Anschließend wurde die Durchführung vorbereitet. Nach Regen wird eine Zusatzprobe entnommen.",
+            "evidence": "Anschließend wurde die Durchführung vorbereitet. Nach Regen wird eine Zusatzprobe entnommen.",
+            "translations": {
+              "fr": {
+                "prompt": "Puis la mise en œuvre a été préparée. Après la pluie un prélèvement supplémentaire est fait.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Puis la mise en œuvre a été préparée. Après la pluie un prélèvement supplémentaire est fait."
+              },
+              "en": {
+                "prompt": "Implementation was then prepared. An extra sample is taken after rain.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Implementation was then prepared. An extra sample is taken after rain."
+              },
+              "ar": {
+                "prompt": "ثم أعد التنفيذ. تؤخذ عينة إضافية بعد المطر.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثم أعد التنفيذ. تؤخذ عينة إضافية بعد المطر."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez deux fois et choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen twice and choose true or false."
+          },
+          "ar": {
+            "instruction": "استمع مرتين واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Ein Verein beobachtet den Bach gemeinsam mit der Stadt. Die Daten sollen über längere Zeit zeigen, ob sich die Wasserqualität nach Regen verändert.\nDie Proben werden montags genommen.\nDas Labor misst den Sauerstoffgehalt.\nNach Regen wird eine Zusatzprobe entnommen.\nDie Ergebnisse erscheinen monatlich.\nFreiwillige messen die Wassertemperatur.\nDie Stadt bezahlt die Laborarbeit.\nZu Beginn stellte das Team den Plan vor. Die Proben werden montags genommen.\nIm nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Das Labor misst den Sauerstoffgehalt.\nDamit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.\nAnschließend wurde die Durchführung vorbereitet. Nach Regen wird eine Zusatzprobe entnommen.",
+        "audio_translations": {
+          "fr": "Une association surveille le ruisseau avec la ville. Les données doivent montrer si la qualité change après la pluie.\nLes prélèvements ont lieu le lundi.\nLe laboratoire mesure l’oxygène.\nAprès la pluie un prélèvement supplémentaire est fait.\nLes résultats paraissent chaque mois.\nLes bénévoles mesurent la température.\nLa ville paie le laboratoire.\nAu début, l’équipe présente le plan. Les prélèvements ont lieu le lundi.\nEnsuite, on a vérifié le fonctionnement. Le laboratoire mesure l’oxygène.\nUne fiche a été préparée pour tous.\nPuis la mise en œuvre a été préparée. Après la pluie un prélèvement supplémentaire est fait.",
+          "en": "A group monitors the stream with the town. Long-term data should show whether quality changes after rain.\nSamples are taken on Mondays.\nThe lab measures oxygen levels.\nAn extra sample is taken after rain.\nResults are published monthly.\nVolunteers measure water temperature.\nThe town pays for lab work.\nFirst the team presented the plan. Samples are taken on Mondays.\nNext the process was checked. The lab measures oxygen levels.\nA sheet was prepared so everyone had the same information.\nImplementation was then prepared. An extra sample is taken after rain.",
+          "ar": "تراقب جمعية الجدول مع المدينة. تبين البيانات على المدى الطويل تغير الجودة بعد المطر.\nتؤخذ العينات الاثنين.\nيقيس المختبر الأكسجين.\nتؤخذ عينة إضافية بعد المطر.\nتنشر النتائج شهريا.\nيقيس المتطوعون حرارة الماء.\nتدفع المدينة تكلفة المختبر.\nقدم الفريق الخطة أولا. تؤخذ العينات الاثنين.\nثم فحص الفريق سير العمل. يقيس المختبر الأكسجين.\nأعدت ورقة ليحصل الجميع على المعلومات نفسها.\nثم أعد التنفيذ. تؤخذ عينة إضافية بعد المطر."
+        },
+        "audio_exam": {
+          "listen_count": 2,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Vergleichsgespräch",
+        "instruction": "Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-51",
+            "prompt": "Welche Angabe gilt für Angebot C bei Beginn?",
+            "options": [
+              "Montag",
+              "Freitag",
+              "Mittwoch"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Beginn? B: A: Freitag, B: Montag, C: Mittwoch.",
+            "evidence": "A: Was gilt bei Beginn? B: A: Freitag, B: Montag, C: Mittwoch.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : début ?",
+                "options": [
+                  "Montag",
+                  "Freitag",
+                  "Mittwoch"
+                ],
+                "why": "Passage justificatif : A : Pour début ? B : A : Freitag, B : Montag, C : Mittwoch."
+              },
+              "en": {
+                "prompt": "What is start for offer C?",
+                "options": [
+                  "Montag",
+                  "Freitag",
+                  "Mittwoch"
+                ],
+                "why": "Evidence: A: What about start? B: A: Freitag, B: Montag, C: Mittwoch."
+              },
+              "ar": {
+                "prompt": "ما قيمة البداية للعرض C؟",
+                "options": [
+                  "Montag",
+                  "Freitag",
+                  "Mittwoch"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ Freitag، ب Montag، ج Mittwoch."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-52",
+            "prompt": "Welche Angabe gilt für Angebot A bei Preis?",
+            "options": [
+              "15 Euro",
+              "35 Euro",
+              "25 Euro"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.",
+            "evidence": "A: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : prix ?",
+                "options": [
+                  "15 Euro",
+                  "35 Euro",
+                  "25 Euro"
+                ],
+                "why": "Passage justificatif : A : Pour prix ? B : A : 15 Euro, B : 25 Euro, C : 35 Euro."
+              },
+              "en": {
+                "prompt": "What is price for offer A?",
+                "options": [
+                  "15 Euro",
+                  "35 Euro",
+                  "25 Euro"
+                ],
+                "why": "Evidence: A: What about price? B: A: 15 Euro, B: 25 Euro, C: 35 Euro."
+              },
+              "ar": {
+                "prompt": "ما قيمة السعر للعرض A؟",
+                "options": [
+                  "15 Euro",
+                  "35 Euro",
+                  "25 Euro"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 15 Euro، ب 25 Euro، ج 35 Euro."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-53",
+            "prompt": "Welche Angabe gilt für Angebot B bei Umfang?",
+            "options": [
+              "2 Proben",
+              "4 Proben",
+              "6 Proben"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Umfang? B: A: 4 Proben, B: 6 Proben, C: 2 Proben.",
+            "evidence": "A: Was gilt bei Umfang? B: A: 4 Proben, B: 6 Proben, C: 2 Proben.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : quantité ?",
+                "options": [
+                  "2 Proben",
+                  "4 Proben",
+                  "6 Proben"
+                ],
+                "why": "Passage justificatif : A : Pour quantité ? B : A : 4 Proben, B : 6 Proben, C : 2 Proben."
+              },
+              "en": {
+                "prompt": "What is quantity for offer B?",
+                "options": [
+                  "2 Proben",
+                  "4 Proben",
+                  "6 Proben"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 4 Proben, B: 6 Proben, C: 2 Proben."
+              },
+              "ar": {
+                "prompt": "ما قيمة الكمية للعرض B؟",
+                "options": [
+                  "2 Proben",
+                  "4 Proben",
+                  "6 Proben"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 4 Proben، ب 6 Proben، ج 2 Proben."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-54",
+            "prompt": "Welche Angabe gilt für Angebot C bei Dauer?",
+            "options": [
+              "60 Minuten",
+              "20 Minuten",
+              "40 Minuten"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Dauer? B: A: 60 Minuten, B: 20 Minuten, C: 40 Minuten.",
+            "evidence": "A: Was gilt bei Dauer? B: A: 60 Minuten, B: 20 Minuten, C: 40 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : durée ?",
+                "options": [
+                  "60 Minuten",
+                  "20 Minuten",
+                  "40 Minuten"
+                ],
+                "why": "Passage justificatif : A : Pour durée ? B : A : 60 Minuten, B : 20 Minuten, C : 40 Minuten."
+              },
+              "en": {
+                "prompt": "What is duration for offer C?",
+                "options": [
+                  "60 Minuten",
+                  "20 Minuten",
+                  "40 Minuten"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 60 Minuten, B: 20 Minuten, C: 40 Minuten."
+              },
+              "ar": {
+                "prompt": "ما قيمة المدة للعرض C؟",
+                "options": [
+                  "60 Minuten",
+                  "20 Minuten",
+                  "40 Minuten"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 60 Minuten، ب 20 Minuten، ج 40 Minuten."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-55",
+            "prompt": "Welche Angabe gilt für Angebot A bei Zusatzangabe?",
+            "options": [
+              "3 Monate",
+              "2 Monate",
+              "1 Monat"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 1 Monat, B: 2 Monate, C: 3 Monate.",
+            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 1 Monat, B: 2 Monate, C: 3 Monate.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : précision ?",
+                "options": [
+                  "3 Monate",
+                  "2 Monate",
+                  "1 Monat"
+                ],
+                "why": "Passage justificatif : A : Pour précision ? B : A : 1 Monat, B : 2 Monate, C : 3 Monate."
+              },
+              "en": {
+                "prompt": "What is additional detail for offer A?",
+                "options": [
+                  "3 Monate",
+                  "2 Monate",
+                  "1 Monat"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 1 Monat, B: 2 Monate, C: 3 Monate."
+              },
+              "ar": {
+                "prompt": "ما قيمة تفصيل إضافي للعرض A؟",
+                "options": [
+                  "3 Monate",
+                  "2 Monate",
+                  "1 Monat"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 1 Monat، ب 2 Monate، ج 3 Monate."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-56",
+            "prompt": "Welche Angebote enthalten Rohdaten?",
+            "options": [
+              "A",
+              "ABC",
+              "B",
+              "C",
+              "AB",
+              "AC",
+              "BC"
+            ],
+            "answer": 6,
+            "why": "Beleg: A: Und Rohdaten? B: Das bieten B, C an.",
+            "evidence": "A: Und Rohdaten? B: Das bieten B, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent données brutes ?",
+                "options": [
+                  "A",
+                  "ABC",
+                  "B",
+                  "C",
+                  "AB",
+                  "AC",
+                  "BC"
+                ],
+                "why": "Passage justificatif : A : Et données brutes ? B : Offres B, C."
+              },
+              "en": {
+                "prompt": "Which offers include raw data?",
+                "options": [
+                  "A",
+                  "ABC",
+                  "B",
+                  "C",
+                  "AB",
+                  "AC",
+                  "BC"
+                ],
+                "why": "Evidence: A: And raw data? B: Offers B, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل بيانات خام؟",
+                "options": [
+                  "A",
+                  "ABC",
+                  "B",
+                  "C",
+                  "AB",
+                  "AC",
+                  "BC"
+                ],
+                "why": "الدليل: أ: وماذا عن بيانات خام؟ ب: العروض B, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-57",
+            "prompt": "Welche Angebote enthalten Laborprüfung?",
+            "options": [
+              "AB",
+              "AC",
+              "BC",
+              "A",
+              "ABC",
+              "B",
+              "C"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Und Laborprüfung? B: Das bieten A, B an.",
+            "evidence": "A: Und Laborprüfung? B: Das bieten A, B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent analyse en laboratoire ?",
+                "options": [
+                  "AB",
+                  "AC",
+                  "BC",
+                  "A",
+                  "ABC",
+                  "B",
+                  "C"
+                ],
+                "why": "Passage justificatif : A : Et analyse en laboratoire ? B : Offres A, B."
+              },
+              "en": {
+                "prompt": "Which offers include lab test?",
+                "options": [
+                  "AB",
+                  "AC",
+                  "BC",
+                  "A",
+                  "ABC",
+                  "B",
+                  "C"
+                ],
+                "why": "Evidence: A: And lab test? B: Offers A, B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل فحص مختبري؟",
+                "options": [
+                  "AB",
+                  "AC",
+                  "BC",
+                  "A",
+                  "ABC",
+                  "B",
+                  "C"
+                ],
+                "why": "الدليل: أ: وماذا عن فحص مختبري؟ ب: العروض A, B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-58",
+            "prompt": "Welche Angebote enthalten Schulung?",
+            "options": [
+              "BC",
+              "AB",
+              "ABC",
+              "AC",
+              "A",
+              "C",
+              "B"
+            ],
+            "answer": 5,
+            "why": "Beleg: A: Und Schulung? B: Das bieten C an.",
+            "evidence": "A: Und Schulung? B: Das bieten C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent formation ?",
+                "options": [
+                  "BC",
+                  "AB",
+                  "ABC",
+                  "AC",
+                  "A",
+                  "C",
+                  "B"
+                ],
+                "why": "Passage justificatif : A : Et formation ? B : Offres C."
+              },
+              "en": {
+                "prompt": "Which offers include training?",
+                "options": [
+                  "BC",
+                  "AB",
+                  "ABC",
+                  "AC",
+                  "A",
+                  "C",
+                  "B"
+                ],
+                "why": "Evidence: A: And training? B: Offers C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل تدريب؟",
+                "options": [
+                  "BC",
+                  "AB",
+                  "ABC",
+                  "AC",
+                  "A",
+                  "C",
+                  "B"
+                ],
+                "why": "الدليل: أ: وماذا عن تدريب؟ ب: العروض C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-59",
+            "prompt": "Welche Angebote enthalten Warnmeldung?",
+            "options": [
+              "ABC",
+              "AC",
+              "C",
+              "AB",
+              "BC",
+              "A",
+              "B"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Und Warnmeldung? B: Das bieten A, C an.",
+            "evidence": "A: Und Warnmeldung? B: Das bieten A, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent alerte ?",
+                "options": [
+                  "ABC",
+                  "AC",
+                  "C",
+                  "AB",
+                  "BC",
+                  "A",
+                  "B"
+                ],
+                "why": "Passage justificatif : A : Et alerte ? B : Offres A, C."
+              },
+              "en": {
+                "prompt": "Which offers include alert?",
+                "options": [
+                  "ABC",
+                  "AC",
+                  "C",
+                  "AB",
+                  "BC",
+                  "A",
+                  "B"
+                ],
+                "why": "Evidence: A: And alert? B: Offers A, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل تنبيه؟",
+                "options": [
+                  "ABC",
+                  "AC",
+                  "C",
+                  "AB",
+                  "BC",
+                  "A",
+                  "B"
+                ],
+                "why": "الدليل: أ: وماذا عن تنبيه؟ ب: العروض A, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m05-60",
+            "prompt": "Welche Angebote enthalten Vor-Ort-Termin?",
+            "options": [
+              "B",
+              "C",
+              "ABC",
+              "A",
+              "AC",
+              "AB",
+              "BC"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Und Vor-Ort-Termin? B: Das bieten B an.",
+            "evidence": "A: Und Vor-Ort-Termin? B: Das bieten B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent visite sur place ?",
+                "options": [
+                  "B",
+                  "C",
+                  "ABC",
+                  "A",
+                  "AC",
+                  "AB",
+                  "BC"
+                ],
+                "why": "Passage justificatif : A : Et visite sur place ? B : Offres B."
+              },
+              "en": {
+                "prompt": "Which offers include site visit?",
+                "options": [
+                  "B",
+                  "C",
+                  "ABC",
+                  "A",
+                  "AC",
+                  "AB",
+                  "BC"
+                ],
+                "why": "Evidence: A: And site visit? B: Offers B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل زيارة ميدانية؟",
+                "options": [
+                  "B",
+                  "C",
+                  "ABC",
+                  "A",
+                  "AC",
+                  "AB",
+                  "BC"
+                ],
+                "why": "الدليل: أ: وماذا عن زيارة ميدانية؟ ب: العروض B."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes."
+          },
+          "en": {
+            "instruction": "Listen once and compare the three offers. Select the matching information."
+          },
+          "ar": {
+            "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
+          }
+        },
+        "audio_transcript": "A: Wir vergleichen heute drei Messprogramme. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: Freitag, B: Montag, C: Mittwoch.\nA: Was gilt bei Preis? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.\nA: Was gilt bei Umfang? B: A: 4 Proben, B: 6 Proben, C: 2 Proben.\nA: Was gilt bei Dauer? B: A: 60 Minuten, B: 20 Minuten, C: 40 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 1 Monat, B: 2 Monate, C: 3 Monate.\nA: Und Rohdaten? B: Das bieten B, C an.\nA: Und Laborprüfung? B: Das bieten A, B an.\nA: Und Schulung? B: Das bieten C an.\nA: Und Warnmeldung? B: Das bieten A, C an.\nA: Und Vor-Ort-Termin? B: Das bieten B an.",
+        "audio_translations": {
+          "fr": "A : Comparons trois programmes de mesure. B : Regardons les détails.\nA : Pour début ? B : A : Freitag, B : Montag, C : Mittwoch.\nA : Pour prix ? B : A : 15 Euro, B : 25 Euro, C : 35 Euro.\nA : Pour quantité ? B : A : 4 Proben, B : 6 Proben, C : 2 Proben.\nA : Pour durée ? B : A : 60 Minuten, B : 20 Minuten, C : 40 Minuten.\nA : Pour précision ? B : A : 1 Monat, B : 2 Monate, C : 3 Monate.\nA : Et données brutes ? B : Offres B, C.\nA : Et analyse en laboratoire ? B : Offres A, B.\nA : Et formation ? B : Offres C.\nA : Et alerte ? B : Offres A, C.\nA : Et visite sur place ? B : Offres B.",
+          "en": "A: Let us compare three monitoring programmes. B: Let us check the details.\nA: What about start? B: A: Freitag, B: Montag, C: Mittwoch.\nA: What about price? B: A: 15 Euro, B: 25 Euro, C: 35 Euro.\nA: What about quantity? B: A: 4 Proben, B: 6 Proben, C: 2 Proben.\nA: What about duration? B: A: 60 Minuten, B: 20 Minuten, C: 40 Minuten.\nA: What about additional detail? B: A: 1 Monat, B: 2 Monate, C: 3 Monate.\nA: And raw data? B: Offers B, C.\nA: And lab test? B: Offers A, B.\nA: And training? B: Offers C.\nA: And alert? B: Offers A, C.\nA: And site visit? B: Offers B.",
+          "ar": "أ: نقارن اليوم ثلاثة برامج قياس. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ Freitag، ب Montag، ج Mittwoch.\nأ: ماذا عن السعر؟ ب: أ 15 Euro، ب 25 Euro، ج 35 Euro.\nأ: ماذا عن الكمية؟ ب: أ 4 Proben، ب 6 Proben، ج 2 Proben.\nأ: ماذا عن المدة؟ ب: أ 60 Minuten، ب 20 Minuten، ج 40 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 1 Monat، ب 2 Monate، ج 3 Monate.\nأ: وماذا عن بيانات خام؟ ب: العروض B, C.\nأ: وماذا عن فحص مختبري؟ ب: العروض A, B.\nأ: وماذا عن تدريب؟ ب: العروض C.\nأ: وماذا عن تنبيه؟ ب: العروض A, C.\nأ: وماذا عن زيارة ميدانية؟ ب: العروض B."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-62",
+            "prompt": "Sie haben ein Gerät ausgeliehen, dessen Anleitung fehlt. Schreiben Sie an die Werkstatt.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Il manque la notice de l’appareil emprunté. Écrivez à l’atelier.\nDécrivez la situation, justifiez votre demande et demandez une réponse.",
+                "options": []
+              },
+              "en": {
+                "prompt": "The borrowed device lacks its manual. Write to the workshop.\nDescribe the situation, explain your request and ask for a reply.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "يفتقد الجهاز المستعار دليله. اكتب للورشة.\nصف الوضع وعلل طلبك واطلب ردا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-63",
+            "prompt": "Sollte Lieferverkehr in Wohnstraßen beschränkt werden?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il limiter les livraisons dans les rues résidentielles ?\nRédigez un avis avec des exemples et une conclusion.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should deliveries be restricted on residential streets?\nWrite an opinion with examples and a conclusion.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تقيد التوصيلات في الأحياء؟\nاكتب رأيا مع أمثلة وخلاصة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Informationsgespräch",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-64",
+            "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten Geräte ausgeliehen oder verkauft werden?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous rencontrez une personne en voyage. Parlez de votre destination et conseillez-vous sur le thème :\nFaut-il prêter ou vendre les appareils ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "You meet someone while travelling. Discuss your destination and advise each other on:\nShould devices be lent or sold?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تلتقي شخصا أثناء السفر. تحدثا عن الوجهة وتبادلا النصائح حول:\nهل تعار الأجهزة أم تباع؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Bildbesprechung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-61",
+            "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten Geräte ausgeliehen oder verkauft werden?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Décrivez et interprétez l’image. Formulez des hypothèses et justifiez votre avis.\nFaut-il prêter ou vendre les appareils ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "Describe and interpret the picture. Make assumptions and justify your view.\nShould devices be lent or sold?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "صف الصورة وفسرها وقدم تخميناتك وعلل رأيك.\nهل تعار الأجهزة أم تباع؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        },
+        "texts": [
+          {
+            "title": "Bild",
+            "body": ""
+          }
+        ],
+        "image": "/exam-center/b2/oesd-scenes/m05.svg"
+      },
+      {
+        "title": "Aufgabe 3 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m05-65",
+            "prompt": "Sollten Geräte ausgeliehen oder verkauft werden?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il prêter ou vendre les appareils ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should devices be lent or sold?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تعار الأجهزة أم تباع؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2680 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Reportage",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-1",
+            "prompt": "Öffnungstag",
+            "options": [
+              "Der Transport kostet fünfzehn Euro.",
+              "Das städtische Lager öffnet dienstags.",
+              "Die Abholung muss online gebucht werden."
+            ],
+            "answer": 1,
+            "why": "Beleg: Das städtische Lager öffnet dienstags.",
+            "evidence": "Das städtische Lager öffnet dienstags.",
+            "translations": {
+              "fr": {
+                "prompt": "jour d’ouverture",
+                "options": [
+                  "Le transport coûte quinze euros.",
+                  "Le dépôt ouvre le mardi.",
+                  "Le retrait se réserve en ligne."
+                ],
+                "why": "Passage justificatif : Le dépôt ouvre le mardi."
+              },
+              "en": {
+                "prompt": "opening day",
+                "options": [
+                  "Transport costs fifteen euros.",
+                  "The depot opens on Tuesdays.",
+                  "Collection must be booked online."
+                ],
+                "why": "Evidence: The depot opens on Tuesdays."
+              },
+              "ar": {
+                "prompt": "يوم الفتح",
+                "options": [
+                  "يكلف النقل خمسة عشر يورو.",
+                  "يفتح المستودع الثلاثاء.",
+                  "يحجز الاستلام عبر الإنترنت."
+                ],
+                "why": "الدليل: يفتح المستودع الثلاثاء."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-2",
+            "prompt": "Ziegelprüfung",
+            "options": [
+              "Im Herbst wird ein zweites Lager eröffnet.",
+              "Holz wird getrennt gelagert.",
+              "Nur geprüfte Ziegel werden angenommen."
+            ],
+            "answer": 2,
+            "why": "Beleg: Nur geprüfte Ziegel werden angenommen.",
+            "evidence": "Nur geprüfte Ziegel werden angenommen.",
+            "translations": {
+              "fr": {
+                "prompt": "contrôle des briques",
+                "options": [
+                  "Un second dépôt ouvrira à l’automne.",
+                  "Le bois est stocké séparément.",
+                  "Seules les briques contrôlées sont acceptées."
+                ],
+                "why": "Passage justificatif : Seules les briques contrôlées sont acceptées."
+              },
+              "en": {
+                "prompt": "brick testing",
+                "options": [
+                  "A second depot opens in autumn.",
+                  "Wood is stored separately.",
+                  "Only tested bricks are accepted."
+                ],
+                "why": "Evidence: Only tested bricks are accepted."
+              },
+              "ar": {
+                "prompt": "فحص الطوب",
+                "options": [
+                  "يفتح مستودع ثان في الخريف.",
+                  "يخزن الخشب منفصلا.",
+                  "تقبل الطوب المفحوصة فقط."
+                ],
+                "why": "الدليل: تقبل الطوب المفحوصة فقط."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-3",
+            "prompt": "Abholung buchen",
+            "options": [
+              "Das städtische Lager öffnet dienstags.",
+              "Die Abholung muss online gebucht werden.",
+              "Der Transport kostet fünfzehn Euro."
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Abholung muss online gebucht werden.",
+            "evidence": "Die Abholung muss online gebucht werden.",
+            "translations": {
+              "fr": {
+                "prompt": "réserver le retrait",
+                "options": [
+                  "Le dépôt ouvre le mardi.",
+                  "Le retrait se réserve en ligne.",
+                  "Le transport coûte quinze euros."
+                ],
+                "why": "Passage justificatif : Le retrait se réserve en ligne."
+              },
+              "en": {
+                "prompt": "booking collection",
+                "options": [
+                  "The depot opens on Tuesdays.",
+                  "Collection must be booked online.",
+                  "Transport costs fifteen euros."
+                ],
+                "why": "Evidence: Collection must be booked online."
+              },
+              "ar": {
+                "prompt": "حجز الاستلام",
+                "options": [
+                  "يفتح المستودع الثلاثاء.",
+                  "يحجز الاستلام عبر الإنترنت.",
+                  "يكلف النقل خمسة عشر يورو."
+                ],
+                "why": "الدليل: يحجز الاستلام عبر الإنترنت."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-4",
+            "prompt": "Holzlagerung",
+            "options": [
+              "Im Herbst wird ein zweites Lager eröffnet.",
+              "Holz wird getrennt gelagert.",
+              "Nur geprüfte Ziegel werden angenommen."
+            ],
+            "answer": 1,
+            "why": "Beleg: Holz wird getrennt gelagert.",
+            "evidence": "Holz wird getrennt gelagert.",
+            "translations": {
+              "fr": {
+                "prompt": "stockage du bois",
+                "options": [
+                  "Un second dépôt ouvrira à l’automne.",
+                  "Le bois est stocké séparément.",
+                  "Seules les briques contrôlées sont acceptées."
+                ],
+                "why": "Passage justificatif : Le bois est stocké séparément."
+              },
+              "en": {
+                "prompt": "wood storage",
+                "options": [
+                  "A second depot opens in autumn.",
+                  "Wood is stored separately.",
+                  "Only tested bricks are accepted."
+                ],
+                "why": "Evidence: Wood is stored separately."
+              },
+              "ar": {
+                "prompt": "تخزين الخشب",
+                "options": [
+                  "يفتح مستودع ثان في الخريف.",
+                  "يخزن الخشب منفصلا.",
+                  "تقبل الطوب المفحوصة فقط."
+                ],
+                "why": "الدليل: يخزن الخشب منفصلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-5",
+            "prompt": "Transportpreis",
+            "options": [
+              "Die Abholung muss online gebucht werden.",
+              "Der Transport kostet fünfzehn Euro.",
+              "Das städtische Lager öffnet dienstags."
+            ],
+            "answer": 1,
+            "why": "Beleg: Der Transport kostet fünfzehn Euro.",
+            "evidence": "Der Transport kostet fünfzehn Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "prix du transport",
+                "options": [
+                  "Le retrait se réserve en ligne.",
+                  "Le transport coûte quinze euros.",
+                  "Le dépôt ouvre le mardi."
+                ],
+                "why": "Passage justificatif : Le transport coûte quinze euros."
+              },
+              "en": {
+                "prompt": "transport price",
+                "options": [
+                  "Collection must be booked online.",
+                  "Transport costs fifteen euros.",
+                  "The depot opens on Tuesdays."
+                ],
+                "why": "Evidence: Transport costs fifteen euros."
+              },
+              "ar": {
+                "prompt": "سعر النقل",
+                "options": [
+                  "يحجز الاستلام عبر الإنترنت.",
+                  "يكلف النقل خمسة عشر يورو.",
+                  "يفتح المستودع الثلاثاء."
+                ],
+                "why": "الدليل: يكلف النقل خمسة عشر يورو."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le reportage et choisissez A, B ou C.",
+            "titles": [
+              "Réemploi des matériaux"
+            ],
+            "texts": [
+              "Le dépôt municipal a présenté une méthode de réemploi des matériaux. Les contrôles doivent éviter l’utilisation de substances inadaptées. Le dépôt ouvre le mardi. Seules les briques contrôlées sont acceptées. Le retrait se réserve en ligne. Le bois est stocké séparément. Le transport coûte quinze euros. Un second dépôt ouvrira à l’automne."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Reuse of building materials"
+            ],
+            "texts": [
+              "The municipal yard presented a method for reusing renovation materials. Testing prevents unsuitable materials entering new buildings. The depot opens on Tuesdays. Only tested bricks are accepted. Collection must be booked online. Wood is stored separately. Transport costs fifteen euros. A second depot opens in autumn."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "إعادة استخدام مواد البناء"
+            ],
+            "texts": [
+              "عرض المستودع البلدي طريقة لإعادة استخدام مواد الترميم. يمنع الفحص دخول المواد غير المناسبة إلى المباني. يفتح المستودع الثلاثاء. تقبل الطوب المفحوصة فقط. يحجز الاستلام عبر الإنترنت. يخزن الخشب منفصلا. يكلف النقل خمسة عشر يورو. يفتح مستودع ثان في الخريف."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Wiederverwendung von Baustoffen",
+            "body": "Der Bauhof stellte ein neues Verfahren vor, mit dem brauchbares Material aus Umbauten erneut genutzt werden soll. Die Prüfungen sollen verhindern, dass ungeeignete Stoffe in neue Gebäude gelangen. Das städtische Lager öffnet dienstags. Nur geprüfte Ziegel werden angenommen. Die Abholung muss online gebucht werden. Holz wird getrennt gelagert. Der Transport kostet fünfzehn Euro. Im Herbst wird ein zweites Lager eröffnet."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 2 · Überschriften",
+        "instruction": "Ordnen Sie den fünf Texten die passenden Überschriften zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-6",
+            "prompt": "Text 1",
+            "options": [
+              "Für Privatkunden gilt eine Mengenbegrenzung.",
+              "Gefährliche Stoffe sind ausgeschlossen.",
+              "Die Prüfung erfolgt vor der Annahme.",
+              "Rechnungen werden per E-Mail versandt.",
+              "zweites Lager",
+              "Holzlagerung",
+              "Ziegelprüfung",
+              "Abholung buchen",
+              "Öffnungstag",
+              "Transportpreis"
+            ],
+            "answer": 8,
+            "why": "Beleg: Das städtische Lager öffnet dienstags.",
+            "evidence": "Das städtische Lager öffnet dienstags.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "Les particuliers ont une limite de quantité.",
+                  "Les substances dangereuses sont exclues.",
+                  "Le contrôle précède l’acceptation.",
+                  "Les factures sont envoyées par courriel.",
+                  "second dépôt",
+                  "stockage du bois",
+                  "contrôle des briques",
+                  "réserver le retrait",
+                  "jour d’ouverture",
+                  "prix du transport"
+                ],
+                "why": "Passage justificatif : Le dépôt ouvre le mardi."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "Private customers have a quantity limit.",
+                  "Hazardous materials are excluded.",
+                  "Testing precedes acceptance.",
+                  "Invoices are emailed.",
+                  "second depot",
+                  "wood storage",
+                  "brick testing",
+                  "booking collection",
+                  "opening day",
+                  "transport price"
+                ],
+                "why": "Evidence: The depot opens on Tuesdays."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "هناك حد للكمية للأفراد.",
+                  "تستثنى المواد الخطرة.",
+                  "يسبق الفحص القبول.",
+                  "ترسل الفواتير بالبريد الإلكتروني.",
+                  "مستودع ثان",
+                  "تخزين الخشب",
+                  "فحص الطوب",
+                  "حجز الاستلام",
+                  "يوم الفتح",
+                  "سعر النقل"
+                ],
+                "why": "الدليل: يفتح المستودع الثلاثاء."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-7",
+            "prompt": "Text 2",
+            "options": [
+              "Ziegelprüfung",
+              "Öffnungstag",
+              "Transportpreis",
+              "zweites Lager",
+              "Gefährliche Stoffe sind ausgeschlossen.",
+              "Die Prüfung erfolgt vor der Annahme.",
+              "Holzlagerung",
+              "Abholung buchen",
+              "Für Privatkunden gilt eine Mengenbegrenzung.",
+              "Rechnungen werden per E-Mail versandt."
+            ],
+            "answer": 0,
+            "why": "Beleg: Nur geprüfte Ziegel werden angenommen.",
+            "evidence": "Nur geprüfte Ziegel werden angenommen.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "contrôle des briques",
+                  "jour d’ouverture",
+                  "prix du transport",
+                  "second dépôt",
+                  "Les substances dangereuses sont exclues.",
+                  "Le contrôle précède l’acceptation.",
+                  "stockage du bois",
+                  "réserver le retrait",
+                  "Les particuliers ont une limite de quantité.",
+                  "Les factures sont envoyées par courriel."
+                ],
+                "why": "Passage justificatif : Seules les briques contrôlées sont acceptées."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "brick testing",
+                  "opening day",
+                  "transport price",
+                  "second depot",
+                  "Hazardous materials are excluded.",
+                  "Testing precedes acceptance.",
+                  "wood storage",
+                  "booking collection",
+                  "Private customers have a quantity limit.",
+                  "Invoices are emailed."
+                ],
+                "why": "Evidence: Only tested bricks are accepted."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "فحص الطوب",
+                  "يوم الفتح",
+                  "سعر النقل",
+                  "مستودع ثان",
+                  "تستثنى المواد الخطرة.",
+                  "يسبق الفحص القبول.",
+                  "تخزين الخشب",
+                  "حجز الاستلام",
+                  "هناك حد للكمية للأفراد.",
+                  "ترسل الفواتير بالبريد الإلكتروني."
+                ],
+                "why": "الدليل: تقبل الطوب المفحوصة فقط."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-8",
+            "prompt": "Text 3",
+            "options": [
+              "Transportpreis",
+              "Öffnungstag",
+              "Für Privatkunden gilt eine Mengenbegrenzung.",
+              "Gefährliche Stoffe sind ausgeschlossen.",
+              "Ziegelprüfung",
+              "Holzlagerung",
+              "Rechnungen werden per E-Mail versandt.",
+              "Die Prüfung erfolgt vor der Annahme.",
+              "zweites Lager",
+              "Abholung buchen"
+            ],
+            "answer": 9,
+            "why": "Beleg: Die Abholung muss online gebucht werden.",
+            "evidence": "Die Abholung muss online gebucht werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "prix du transport",
+                  "jour d’ouverture",
+                  "Les particuliers ont une limite de quantité.",
+                  "Les substances dangereuses sont exclues.",
+                  "contrôle des briques",
+                  "stockage du bois",
+                  "Les factures sont envoyées par courriel.",
+                  "Le contrôle précède l’acceptation.",
+                  "second dépôt",
+                  "réserver le retrait"
+                ],
+                "why": "Passage justificatif : Le retrait se réserve en ligne."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "transport price",
+                  "opening day",
+                  "Private customers have a quantity limit.",
+                  "Hazardous materials are excluded.",
+                  "brick testing",
+                  "wood storage",
+                  "Invoices are emailed.",
+                  "Testing precedes acceptance.",
+                  "second depot",
+                  "booking collection"
+                ],
+                "why": "Evidence: Collection must be booked online."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "سعر النقل",
+                  "يوم الفتح",
+                  "هناك حد للكمية للأفراد.",
+                  "تستثنى المواد الخطرة.",
+                  "فحص الطوب",
+                  "تخزين الخشب",
+                  "ترسل الفواتير بالبريد الإلكتروني.",
+                  "يسبق الفحص القبول.",
+                  "مستودع ثان",
+                  "حجز الاستلام"
+                ],
+                "why": "الدليل: يحجز الاستلام عبر الإنترنت."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-9",
+            "prompt": "Text 4",
+            "options": [
+              "Holzlagerung",
+              "Öffnungstag",
+              "Gefährliche Stoffe sind ausgeschlossen.",
+              "Für Privatkunden gilt eine Mengenbegrenzung.",
+              "Ziegelprüfung",
+              "Abholung buchen",
+              "zweites Lager",
+              "Transportpreis",
+              "Die Prüfung erfolgt vor der Annahme.",
+              "Rechnungen werden per E-Mail versandt."
+            ],
+            "answer": 0,
+            "why": "Beleg: Holz wird getrennt gelagert.",
+            "evidence": "Holz wird getrennt gelagert.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "stockage du bois",
+                  "jour d’ouverture",
+                  "Les substances dangereuses sont exclues.",
+                  "Les particuliers ont une limite de quantité.",
+                  "contrôle des briques",
+                  "réserver le retrait",
+                  "second dépôt",
+                  "prix du transport",
+                  "Le contrôle précède l’acceptation.",
+                  "Les factures sont envoyées par courriel."
+                ],
+                "why": "Passage justificatif : Le bois est stocké séparément."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "wood storage",
+                  "opening day",
+                  "Hazardous materials are excluded.",
+                  "Private customers have a quantity limit.",
+                  "brick testing",
+                  "booking collection",
+                  "second depot",
+                  "transport price",
+                  "Testing precedes acceptance.",
+                  "Invoices are emailed."
+                ],
+                "why": "Evidence: Wood is stored separately."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "تخزين الخشب",
+                  "يوم الفتح",
+                  "تستثنى المواد الخطرة.",
+                  "هناك حد للكمية للأفراد.",
+                  "فحص الطوب",
+                  "حجز الاستلام",
+                  "مستودع ثان",
+                  "سعر النقل",
+                  "يسبق الفحص القبول.",
+                  "ترسل الفواتير بالبريد الإلكتروني."
+                ],
+                "why": "الدليل: يخزن الخشب منفصلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-10",
+            "prompt": "Text 5",
+            "options": [
+              "Für Privatkunden gilt eine Mengenbegrenzung.",
+              "Die Prüfung erfolgt vor der Annahme.",
+              "zweites Lager",
+              "Gefährliche Stoffe sind ausgeschlossen.",
+              "Ziegelprüfung",
+              "Transportpreis",
+              "Öffnungstag",
+              "Holzlagerung",
+              "Abholung buchen",
+              "Rechnungen werden per E-Mail versandt."
+            ],
+            "answer": 5,
+            "why": "Beleg: Der Transport kostet fünfzehn Euro.",
+            "evidence": "Der Transport kostet fünfzehn Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "Les particuliers ont une limite de quantité.",
+                  "Le contrôle précède l’acceptation.",
+                  "second dépôt",
+                  "Les substances dangereuses sont exclues.",
+                  "contrôle des briques",
+                  "prix du transport",
+                  "jour d’ouverture",
+                  "stockage du bois",
+                  "réserver le retrait",
+                  "Les factures sont envoyées par courriel."
+                ],
+                "why": "Passage justificatif : Le transport coûte quinze euros."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "Private customers have a quantity limit.",
+                  "Testing precedes acceptance.",
+                  "second depot",
+                  "Hazardous materials are excluded.",
+                  "brick testing",
+                  "transport price",
+                  "opening day",
+                  "wood storage",
+                  "booking collection",
+                  "Invoices are emailed."
+                ],
+                "why": "Evidence: Transport costs fifteen euros."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "هناك حد للكمية للأفراد.",
+                  "يسبق الفحص القبول.",
+                  "مستودع ثان",
+                  "تستثنى المواد الخطرة.",
+                  "فحص الطوب",
+                  "سعر النقل",
+                  "يوم الفتح",
+                  "تخزين الخشب",
+                  "حجز الاستلام",
+                  "ترسل الفواتير بالبريد الإلكتروني."
+                ],
+                "why": "الدليل: يكلف النقل خمسة عشر يورو."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les cinq textes aux titres. Cinq restent inutilisés.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Le dépôt ouvre le mardi.",
+              "Seules les briques contrôlées sont acceptées.",
+              "Le retrait se réserve en ligne.",
+              "Le bois est stocké séparément.",
+              "Le transport coûte quinze euros."
+            ]
+          },
+          "en": {
+            "instruction": "Match five texts to headings. Five remain unused.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "The depot opens on Tuesdays.",
+              "Only tested bricks are accepted.",
+              "Collection must be booked online.",
+              "Wood is stored separately.",
+              "Transport costs fifteen euros."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق النصوص الخمسة بالعناوين وتبقى خمسة.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "يفتح المستودع الثلاثاء.",
+              "تقبل الطوب المفحوصة فقط.",
+              "يحجز الاستلام عبر الإنترنت.",
+              "يخزن الخشب منفصلا.",
+              "يكلف النقل خمسة عشر يورو."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "1",
+            "body": "Das städtische Lager öffnet dienstags."
+          },
+          {
+            "title": "2",
+            "body": "Nur geprüfte Ziegel werden angenommen."
+          },
+          {
+            "title": "3",
+            "body": "Die Abholung muss online gebucht werden."
+          },
+          {
+            "title": "4",
+            "body": "Holz wird getrennt gelagert."
+          },
+          {
+            "title": "5",
+            "body": "Der Transport kostet fünfzehn Euro."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 3 · Wortteile",
+        "instruction": "Ergänzen Sie die fehlenden Buchstaben (höchstens drei).",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-11",
+            "prompt": "Ergänzen Sie das Zeilenende 1.",
+            "options": [],
+            "answer": "f",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Bauhof“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 1.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Bauhof »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 1.",
+                "options": [],
+                "why": "The word at the end of the line is “Bauhof”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 1.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Bauhof»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-12",
+            "prompt": "Ergänzen Sie das Zeilenende 2.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Verfahren“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 2.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Verfahren »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 2.",
+                "options": [],
+                "why": "The word at the end of the line is “Verfahren”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 2.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Verfahren»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-13",
+            "prompt": "Ergänzen Sie das Zeilenende 3.",
+            "options": [],
+            "answer": "al",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Material“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 3.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Material »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 3.",
+                "options": [],
+                "why": "The word at the end of the line is “Material”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 3.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Material»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-14",
+            "prompt": "Ergänzen Sie das Zeilenende 4.",
+            "options": [],
+            "answer": "zt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „genutzt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 4.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « genutzt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 4.",
+                "options": [],
+                "why": "The word at the end of the line is “genutzt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 4.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «genutzt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-15",
+            "prompt": "Ergänzen Sie das Zeilenende 5.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Prüfungen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 5.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Prüfungen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 5.",
+                "options": [],
+                "why": "The word at the end of the line is “Prüfungen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 5.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Prüfungen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-16",
+            "prompt": "Ergänzen Sie das Zeilenende 6.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „ungeeignete“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 6.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « ungeeignete »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 6.",
+                "options": [],
+                "why": "The word at the end of the line is “ungeeignete”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 6.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «ungeeignete»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-17",
+            "prompt": "Ergänzen Sie das Zeilenende 7.",
+            "options": [],
+            "answer": "de",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Gebäude“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 7.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Gebäude »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 7.",
+                "options": [],
+                "why": "The word at the end of the line is “Gebäude”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 7.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Gebäude»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-18",
+            "prompt": "Ergänzen Sie das Zeilenende 8.",
+            "options": [],
+            "answer": "r",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Lager“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 8.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Lager »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 8.",
+                "options": [],
+                "why": "The word at the end of the line is “Lager”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 8.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Lager»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-19",
+            "prompt": "Ergänzen Sie das Zeilenende 9.",
+            "options": [],
+            "answer": "te",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „geprüfte“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 9.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « geprüfte »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 9.",
+                "options": [],
+                "why": "The word at the end of the line is “geprüfte”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 9.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «geprüfte»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-20",
+            "prompt": "Ergänzen Sie das Zeilenende 10.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 10.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 10.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 10.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-21",
+            "prompt": "Ergänzen Sie das Zeilenende 11.",
+            "options": [],
+            "answer": "e",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „online“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 11.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « online »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 11.",
+                "options": [],
+                "why": "The word at the end of the line is “online”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 11.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «online»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-22",
+            "prompt": "Ergänzen Sie das Zeilenende 12.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 12.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 12.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 12.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-23",
+            "prompt": "Ergänzen Sie das Zeilenende 13.",
+            "options": [],
+            "answer": "rt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Transport“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 13.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Transport »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 13.",
+                "options": [],
+                "why": "The word at the end of the line is “Transport”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 13.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Transport»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-24",
+            "prompt": "Ergänzen Sie das Zeilenende 14.",
+            "options": [],
+            "answer": "t",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Herbst“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 14.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Herbst »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 14.",
+                "options": [],
+                "why": "The word at the end of the line is “Herbst”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 14.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Herbst»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-25",
+            "prompt": "Ergänzen Sie das Zeilenende 15.",
+            "options": [],
+            "answer": "r",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Lager“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 15.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Lager »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 15.",
+                "options": [],
+                "why": "The word at the end of the line is “Lager”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 15.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Lager»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-26",
+            "prompt": "Ergänzen Sie das Zeilenende 16.",
+            "options": [],
+            "answer": "gt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „erfolgt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 16.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « erfolgt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 16.",
+                "options": [],
+                "why": "The word at the end of the line is “erfolgt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 16.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «erfolgt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-27",
+            "prompt": "Ergänzen Sie das Zeilenende 17.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Privatkunden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 17.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Privatkunden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 17.",
+                "options": [],
+                "why": "The word at the end of the line is “Privatkunden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 17.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Privatkunden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-28",
+            "prompt": "Ergänzen Sie das Zeilenende 18.",
+            "options": [],
+            "answer": "e",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Stoffe“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 18.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Stoffe »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 18.",
+                "options": [],
+                "why": "The word at the end of the line is “Stoffe”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 18.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Stoffe»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-29",
+            "prompt": "Ergänzen Sie das Zeilenende 19.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Rechnungen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 19.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Rechnungen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 19.",
+                "options": [],
+                "why": "The word at the end of the line is “Rechnungen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 19.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Rechnungen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-30",
+            "prompt": "Ergänzen Sie das Zeilenende 20.",
+            "options": [],
+            "answer": "dt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „versandt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 20.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « versandt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 20.",
+                "options": [],
+                "why": "The word at the end of the line is “versandt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 20.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «versandt»."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les lettres manquantes (trois au maximum).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Le dépôt municipal a présenté une méthode de réemploi des matériaux. Les contrôles doivent éviter l’utilisation de substances inadaptées. Le dépôt ouvre le mardi. Seules les briques contrôlées sont acceptées. Le retrait se réserve en ligne. Le bois est stocké séparément. Le transport coûte quinze euros. Un second dépôt ouvrira à l’automne. Le contrôle précède l’acceptation. Les particuliers ont une limite de quantité. Les substances dangereuses sont exclues. Les factures sont envoyées par courriel."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the missing letters (up to three).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "The municipal yard presented a method for reusing renovation materials. Testing prevents unsuitable materials entering new buildings. The depot opens on Tuesdays. Only tested bricks are accepted. Collection must be booked online. Wood is stored separately. Transport costs fifteen euros. A second depot opens in autumn. Testing precedes acceptance. Private customers have a quantity limit. Hazardous materials are excluded. Invoices are emailed."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الحروف الناقصة بحد أقصى ثلاثة.",
+            "titles": [
+              "مقال"
+            ],
+            "texts": [
+              "عرض المستودع البلدي طريقة لإعادة استخدام مواد الترميم. يمنع الفحص دخول المواد غير المناسبة إلى المباني. يفتح المستودع الثلاثاء. تقبل الطوب المفحوصة فقط. يحجز الاستلام عبر الإنترنت. يخزن الخشب منفصلا. يكلف النقل خمسة عشر يورو. يفتح مستودع ثان في الخريف. يسبق الفحص القبول. هناك حد للكمية للأفراد. تستثنى المواد الخطرة. ترسل الفواتير بالبريد الإلكتروني."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Zeitungsartikel",
+            "body": "Der Bauho\nstellte ein neues Verfahr\nvor, mit dem brauchbares Materi\naus Umbauten erneut genut\nwerden soll. Die Prüfung\nsollen verhindern, dass ungeeigne\nStoffe in neue Gebäu\ngelangen. Das städtische Lage\nöffnet dienstags. Nur geprüf\nZiegel werde\nangenommen. Die Abholung muss onlin\ngebucht werde.\nHolz wird getrennt gelagert. Der Transpo\nkostet fünfzehn Euro. Im Herbs\nwird ein zweites Lage\neröffnet. Die Prüfung erfol\nvor der Annahme. Für Privatkund\ngilt eine Mengenbegrenzung. Gefährliche Stoff\nsind ausgeschlossen. Rechnung\nwerden per E-Mail versan."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 4 · Werbebrief",
+        "instruction": "Ergänzen Sie jede Lücke mit einem Wort.",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-31",
+            "prompt": "Ergänzen Sie Lücke 1 im Werbebrief.",
+            "options": [],
+            "answer": "über",
+            "response_type": "gap",
+            "why": "Im Brief passt „über“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 1 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « über » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 1 in the letter.",
+                "options": [],
+                "why": "In this letter “über” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 1 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «über» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m01-32",
+            "prompt": "Ergänzen Sie Lücke 2 im Werbebrief.",
+            "options": [],
+            "answer": "am",
+            "response_type": "gap",
+            "why": "Im Brief passt „am“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 2 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « am » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 2 in the letter.",
+                "options": [],
+                "why": "In this letter “am” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 2 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «am» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m01-33",
+            "prompt": "Ergänzen Sie Lücke 3 im Werbebrief.",
+            "options": [],
+            "answer": "vor",
+            "response_type": "gap",
+            "why": "Im Brief passt „vor“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 3 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « vor » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 3 in the letter.",
+                "options": [],
+                "why": "In this letter “vor” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 3 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «vor» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m01-34",
+            "prompt": "Ergänzen Sie Lücke 4 im Werbebrief.",
+            "options": [],
+            "answer": "im",
+            "response_type": "gap",
+            "why": "Im Brief passt „im“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 4 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « im » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 4 in the letter.",
+                "options": [],
+                "why": "In this letter “im” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 4 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «im» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m01-35",
+            "prompt": "Ergänzen Sie Lücke 5 im Werbebrief.",
+            "options": [],
+            "answer": "an",
+            "response_type": "gap",
+            "why": "Im Brief passt „an“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 5 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « an » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 5 in the letter.",
+                "options": [],
+                "why": "In this letter “an” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 5 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «an» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m01-36",
+            "prompt": "Ergänzen Sie Lücke 6 im Werbebrief.",
+            "options": [],
+            "answer": "und",
+            "response_type": "gap",
+            "why": "Im Brief passt „und“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 6 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « und » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 6 in the letter.",
+                "options": [],
+                "why": "In this letter “und” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 6 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «und» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m01-37",
+            "prompt": "Ergänzen Sie Lücke 7 im Werbebrief.",
+            "options": [],
+            "answer": "per",
+            "response_type": "gap",
+            "why": "Im Brief passt „per“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 7 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « per » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 7 in the letter.",
+                "options": [],
+                "why": "In this letter “per” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 7 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «per» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m01-38",
+            "prompt": "Ergänzen Sie Lücke 8 im Werbebrief.",
+            "options": [],
+            "answer": "nur",
+            "response_type": "gap",
+            "why": "Im Brief passt „nur“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 8 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « nur » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 8 in the letter.",
+                "options": [],
+                "why": "In this letter “nur” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 8 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «nur» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m01-39",
+            "prompt": "Ergänzen Sie Lücke 9 im Werbebrief.",
+            "options": [],
+            "answer": "zweites",
+            "response_type": "gap",
+            "why": "Im Brief passt „zweites“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 9 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « zweites » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 9 in the letter.",
+                "options": [],
+                "why": "In this letter “zweites” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 9 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «zweites» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m01-40",
+            "prompt": "Ergänzen Sie Lücke 10 im Werbebrief.",
+            "options": [],
+            "answer": "auf",
+            "response_type": "gap",
+            "why": "Im Brief passt „auf“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 10 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « auf » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 10 in the letter.",
+                "options": [],
+                "why": "In this letter “auf” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 10 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «auf» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez chaque lacune par un mot.",
+            "titles": [
+              "Lettre publicitaire"
+            ],
+            "texts": [
+              "Renseignez-vous sur notre dépôt de matériaux ouvert le mardi. Les briques sont contrôlées avant acceptation. Réservez le retrait en ligne. Le transport coûte quinze euros. Le bois est stocké séparément et les substances dangereuses sont exclues. La facture arrive par courriel. Les quantités privées sont limitées. Un second dépôt ouvre en automne."
+            ]
+          },
+          "en": {
+            "instruction": "Fill each gap with one word.",
+            "titles": [
+              "Advertising letter"
+            ],
+            "texts": [
+              "Learn about our building materials depot, open Tuesdays. Bricks are checked before acceptance. Book collection online. Transport costs fifteen euros. Wood is stored separately and hazardous materials are excluded. Invoices arrive by email. Private quantities are limited. A second depot opens in autumn."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل كل فراغ بكلمة واحدة.",
+            "titles": [
+              "رسالة إعلانية"
+            ],
+            "texts": [
+              "تعرفوا على مستودع مواد البناء المفتوح الثلاثاء. تفحص الطوب قبل القبول. احجزوا الاستلام إلكترونيا. النقل خمسة عشر يورو. يخزن الخشب منفصلا وتستثنى المواد الخطرة. تصل الفاتورة بالبريد. الكميات الخاصة محدودة. يفتح مستودع ثان في الخريف."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Werbebrief",
+            "body": "Sehr geehrte Damen und Herren, informieren Sie sich ___ (1) unser neues Baustofflager. Es öffnet jeweils ___ (2) Dienstag. Die Ziegel werden ___ (3) der Annahme geprüft. Bitte buchen Sie die Abholung ___ (4) Internet. Für den Transport fallen fünfzehn Euro ___ (5). Holz wird getrennt gelagert, ___ (6) gefährliche Stoffe sind ausgeschlossen. Die Rechnung erhalten Sie ___ (7) E-Mail. Privatkunden dürfen ___ (8) eine begrenzte Menge abgeben. Im Herbst eröffnet ein ___ (9) Lager. Wir freuen uns ___ (10) Ihren Besuch."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Radiosendung",
+        "instruction": "Hören Sie zweimal und entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-41",
+            "prompt": "Das städtische Lager öffnet dienstags.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das städtische Lager öffnet dienstags.",
+            "evidence": "Das städtische Lager öffnet dienstags.",
+            "translations": {
+              "fr": {
+                "prompt": "Le dépôt ouvre le mardi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le dépôt ouvre le mardi."
+              },
+              "en": {
+                "prompt": "The depot opens on Tuesdays.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The depot opens on Tuesdays."
+              },
+              "ar": {
+                "prompt": "يفتح المستودع الثلاثاء.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يفتح المستودع الثلاثاء."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-42",
+            "prompt": "Auch ungeprüfte Ziegel werden angenommen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Nur geprüfte Ziegel werden angenommen.",
+            "evidence": "Nur geprüfte Ziegel werden angenommen.",
+            "translations": {
+              "fr": {
+                "prompt": "Les briques non contrôlées sont aussi acceptées.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Seules les briques contrôlées sont acceptées."
+              },
+              "en": {
+                "prompt": "Untested bricks are also accepted.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Only tested bricks are accepted."
+              },
+              "ar": {
+                "prompt": "تقبل الطوب غير المفحوصة أيضا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تقبل الطوب المفحوصة فقط."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-43",
+            "prompt": "Die Abholung muss online gebucht werden.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Abholung muss online gebucht werden.",
+            "evidence": "Die Abholung muss online gebucht werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Le retrait se réserve en ligne.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le retrait se réserve en ligne."
+              },
+              "en": {
+                "prompt": "Collection must be booked online.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Collection must be booked online."
+              },
+              "ar": {
+                "prompt": "يحجز الاستلام عبر الإنترنت.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يحجز الاستلام عبر الإنترنت."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-44",
+            "prompt": "Holz und Ziegel lagern zusammen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Holz wird getrennt gelagert.",
+            "evidence": "Holz wird getrennt gelagert.",
+            "translations": {
+              "fr": {
+                "prompt": "Le bois et les briques sont stockés ensemble.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le bois est stocké séparément."
+              },
+              "en": {
+                "prompt": "Wood and bricks are stored together.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Wood is stored separately."
+              },
+              "ar": {
+                "prompt": "يخزن الخشب والطوب معا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يخزن الخشب منفصلا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-45",
+            "prompt": "Der Transport kostet fünfzehn Euro.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Transport kostet fünfzehn Euro.",
+            "evidence": "Der Transport kostet fünfzehn Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Le transport coûte quinze euros.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le transport coûte quinze euros."
+              },
+              "en": {
+                "prompt": "Transport costs fifteen euros.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Transport costs fifteen euros."
+              },
+              "ar": {
+                "prompt": "يكلف النقل خمسة عشر يورو.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يكلف النقل خمسة عشر يورو."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-46",
+            "prompt": "Ein zweites Lager ist erst für den Winter geplant.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Herbst wird ein zweites Lager eröffnet.",
+            "evidence": "Im Herbst wird ein zweites Lager eröffnet.",
+            "translations": {
+              "fr": {
+                "prompt": "Un second dépôt est prévu seulement en hiver.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Un second dépôt ouvrira à l’automne."
+              },
+              "en": {
+                "prompt": "A second depot is planned only for winter.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: A second depot opens in autumn."
+              },
+              "ar": {
+                "prompt": "المستودع الثاني مقرر للشتاء فقط.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يفتح مستودع ثان في الخريف."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-47",
+            "prompt": "Zu Beginn stellte das Team den Plan vor. Das städtische Lager öffnet dienstags.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Zu Beginn stellte das Team den Plan vor. Das städtische Lager öffnet dienstags.",
+            "evidence": "Zu Beginn stellte das Team den Plan vor. Das städtische Lager öffnet dienstags.",
+            "translations": {
+              "fr": {
+                "prompt": "Au début, l’équipe présente le plan. Le dépôt ouvre le mardi.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Au début, l’équipe présente le plan. Le dépôt ouvre le mardi."
+              },
+              "en": {
+                "prompt": "First the team presented the plan. The depot opens on Tuesdays.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: First the team presented the plan. The depot opens on Tuesdays."
+              },
+              "ar": {
+                "prompt": "قدم الفريق الخطة أولا. يفتح المستودع الثلاثاء.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: قدم الفريق الخطة أولا. يفتح المستودع الثلاثاء."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-48",
+            "prompt": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Nur geprüfte Ziegel werden angenommen.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Nur geprüfte Ziegel werden angenommen.",
+            "evidence": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Nur geprüfte Ziegel werden angenommen.",
+            "translations": {
+              "fr": {
+                "prompt": "Ensuite, on a vérifié le fonctionnement. Seules les briques contrôlées sont acceptées.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Ensuite, on a vérifié le fonctionnement. Seules les briques contrôlées sont acceptées."
+              },
+              "en": {
+                "prompt": "Next the process was checked. Only tested bricks are accepted.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Next the process was checked. Only tested bricks are accepted."
+              },
+              "ar": {
+                "prompt": "ثم فحص الفريق سير العمل. تقبل الطوب المفحوصة فقط.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ثم فحص الفريق سير العمل. تقبل الطوب المفحوصة فقط."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-49",
+            "prompt": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "evidence": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "translations": {
+              "fr": {
+                "prompt": "Une fiche a été préparée pour tous.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Une fiche a été préparée pour tous."
+              },
+              "en": {
+                "prompt": "A sheet was prepared so everyone had the same information.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: A sheet was prepared so everyone had the same information."
+              },
+              "ar": {
+                "prompt": "أعدت ورقة ليحصل الجميع على المعلومات نفسها.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: أعدت ورقة ليحصل الجميع على المعلومات نفسها."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-50",
+            "prompt": "Anschließend wurde die Durchführung vorbereitet. Die Abholung muss online gebucht werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Anschließend wurde die Durchführung vorbereitet. Die Abholung muss online gebucht werden.",
+            "evidence": "Anschließend wurde die Durchführung vorbereitet. Die Abholung muss online gebucht werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Puis la mise en œuvre a été préparée. Le retrait se réserve en ligne.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Puis la mise en œuvre a été préparée. Le retrait se réserve en ligne."
+              },
+              "en": {
+                "prompt": "Implementation was then prepared. Collection must be booked online.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Implementation was then prepared. Collection must be booked online."
+              },
+              "ar": {
+                "prompt": "ثم أعد التنفيذ. يحجز الاستلام عبر الإنترنت.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ثم أعد التنفيذ. يحجز الاستلام عبر الإنترنت."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez deux fois et choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen twice and choose true or false."
+          },
+          "ar": {
+            "instruction": "استمع مرتين واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Der Bauhof stellte ein neues Verfahren vor, mit dem brauchbares Material aus Umbauten erneut genutzt werden soll. Die Prüfungen sollen verhindern, dass ungeeignete Stoffe in neue Gebäude gelangen.\nDas städtische Lager öffnet dienstags.\nNur geprüfte Ziegel werden angenommen.\nDie Abholung muss online gebucht werden.\nHolz wird getrennt gelagert.\nDer Transport kostet fünfzehn Euro.\nIm Herbst wird ein zweites Lager eröffnet.\nZu Beginn stellte das Team den Plan vor. Das städtische Lager öffnet dienstags.\nIm nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Nur geprüfte Ziegel werden angenommen.\nDamit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.\nAnschließend wurde die Durchführung vorbereitet. Die Abholung muss online gebucht werden.",
+        "audio_translations": {
+          "fr": "Le dépôt municipal a présenté une méthode de réemploi des matériaux. Les contrôles doivent éviter l’utilisation de substances inadaptées.\nLe dépôt ouvre le mardi.\nSeules les briques contrôlées sont acceptées.\nLe retrait se réserve en ligne.\nLe bois est stocké séparément.\nLe transport coûte quinze euros.\nUn second dépôt ouvrira à l’automne.\nAu début, l’équipe présente le plan. Le dépôt ouvre le mardi.\nEnsuite, on a vérifié le fonctionnement. Seules les briques contrôlées sont acceptées.\nUne fiche a été préparée pour tous.\nPuis la mise en œuvre a été préparée. Le retrait se réserve en ligne.",
+          "en": "The municipal yard presented a method for reusing renovation materials. Testing prevents unsuitable materials entering new buildings.\nThe depot opens on Tuesdays.\nOnly tested bricks are accepted.\nCollection must be booked online.\nWood is stored separately.\nTransport costs fifteen euros.\nA second depot opens in autumn.\nFirst the team presented the plan. The depot opens on Tuesdays.\nNext the process was checked. Only tested bricks are accepted.\nA sheet was prepared so everyone had the same information.\nImplementation was then prepared. Collection must be booked online.",
+          "ar": "عرض المستودع البلدي طريقة لإعادة استخدام مواد الترميم. يمنع الفحص دخول المواد غير المناسبة إلى المباني.\nيفتح المستودع الثلاثاء.\nتقبل الطوب المفحوصة فقط.\nيحجز الاستلام عبر الإنترنت.\nيخزن الخشب منفصلا.\nيكلف النقل خمسة عشر يورو.\nيفتح مستودع ثان في الخريف.\nقدم الفريق الخطة أولا. يفتح المستودع الثلاثاء.\nثم فحص الفريق سير العمل. تقبل الطوب المفحوصة فقط.\nأعدت ورقة ليحصل الجميع على المعلومات نفسها.\nثم أعد التنفيذ. يحجز الاستلام عبر الإنترنت."
+        },
+        "audio_exam": {
+          "listen_count": 2,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Vergleichsgespräch",
+        "instruction": "Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-51",
+            "prompt": "Welche Angabe gilt für Angebot B bei Beginn?",
+            "options": [
+              "8 Uhr",
+              "9 Uhr",
+              "7 Uhr"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Beginn? B: A: 8 Uhr, B: 9 Uhr, C: 7 Uhr.",
+            "evidence": "A: Was gilt bei Beginn? B: A: 8 Uhr, B: 9 Uhr, C: 7 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : début ?",
+                "options": [
+                  "8 Uhr",
+                  "9 Uhr",
+                  "7 Uhr"
+                ],
+                "why": "Passage justificatif : A : Pour début ? B : A : 8 Uhr, B : 9 Uhr, C : 7 Uhr."
+              },
+              "en": {
+                "prompt": "What is start for offer B?",
+                "options": [
+                  "8 Uhr",
+                  "9 Uhr",
+                  "7 Uhr"
+                ],
+                "why": "Evidence: A: What about start? B: A: 8 Uhr, B: 9 Uhr, C: 7 Uhr."
+              },
+              "ar": {
+                "prompt": "ما قيمة البداية للعرض B؟",
+                "options": [
+                  "8 Uhr",
+                  "9 Uhr",
+                  "7 Uhr"
+                ],
+                "why": "الدليل: أ: ماذا عن البداية؟ ب: أ 8 Uhr، ب 9 Uhr، ج 7 Uhr."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-52",
+            "prompt": "Welche Angabe gilt für Angebot C bei Preis?",
+            "options": [
+              "12 Euro",
+              "18 Euro",
+              "15 Euro"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Was gilt bei Preis? B: A: 18 Euro, B: 12 Euro, C: 15 Euro.",
+            "evidence": "A: Was gilt bei Preis? B: A: 18 Euro, B: 12 Euro, C: 15 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : prix ?",
+                "options": [
+                  "12 Euro",
+                  "18 Euro",
+                  "15 Euro"
+                ],
+                "why": "Passage justificatif : A : Pour prix ? B : A : 18 Euro, B : 12 Euro, C : 15 Euro."
+              },
+              "en": {
+                "prompt": "What is price for offer C?",
+                "options": [
+                  "12 Euro",
+                  "18 Euro",
+                  "15 Euro"
+                ],
+                "why": "Evidence: A: What about price? B: A: 18 Euro, B: 12 Euro, C: 15 Euro."
+              },
+              "ar": {
+                "prompt": "ما قيمة السعر للعرض C؟",
+                "options": [
+                  "12 Euro",
+                  "18 Euro",
+                  "15 Euro"
+                ],
+                "why": "الدليل: أ: ماذا عن السعر؟ ب: أ 18 Euro، ب 12 Euro، ج 15 Euro."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-53",
+            "prompt": "Welche Angabe gilt für Angebot A bei Umfang?",
+            "options": [
+              "10 Plätze",
+              "6 Plätze",
+              "14 Plätze"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Umfang? B: A: 6 Plätze, B: 10 Plätze, C: 14 Plätze.",
+            "evidence": "A: Was gilt bei Umfang? B: A: 6 Plätze, B: 10 Plätze, C: 14 Plätze.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre A : quantité ?",
+                "options": [
+                  "10 Plätze",
+                  "6 Plätze",
+                  "14 Plätze"
+                ],
+                "why": "Passage justificatif : A : Pour quantité ? B : A : 6 Plätze, B : 10 Plätze, C : 14 Plätze."
+              },
+              "en": {
+                "prompt": "What is quantity for offer A?",
+                "options": [
+                  "10 Plätze",
+                  "6 Plätze",
+                  "14 Plätze"
+                ],
+                "why": "Evidence: A: What about quantity? B: A: 6 Plätze, B: 10 Plätze, C: 14 Plätze."
+              },
+              "ar": {
+                "prompt": "ما قيمة الكمية للعرض A؟",
+                "options": [
+                  "10 Plätze",
+                  "6 Plätze",
+                  "14 Plätze"
+                ],
+                "why": "الدليل: أ: ماذا عن الكمية؟ ب: أ 6 Plätze، ب 10 Plätze، ج 14 Plätze."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-54",
+            "prompt": "Welche Angabe gilt für Angebot B bei Dauer?",
+            "options": [
+              "60 Minuten",
+              "45 Minuten",
+              "30 Minuten"
+            ],
+            "answer": 0,
+            "why": "Beleg: A: Was gilt bei Dauer? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.",
+            "evidence": "A: Was gilt bei Dauer? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre B : durée ?",
+                "options": [
+                  "60 Minuten",
+                  "45 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "Passage justificatif : A : Pour durée ? B : A : 45 Minuten, B : 60 Minuten, C : 30 Minuten."
+              },
+              "en": {
+                "prompt": "What is duration for offer B?",
+                "options": [
+                  "60 Minuten",
+                  "45 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "Evidence: A: What about duration? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten."
+              },
+              "ar": {
+                "prompt": "ما قيمة المدة للعرض B؟",
+                "options": [
+                  "60 Minuten",
+                  "45 Minuten",
+                  "30 Minuten"
+                ],
+                "why": "الدليل: أ: ماذا عن المدة؟ ب: أ 45 Minuten، ب 60 Minuten، ج 30 Minuten."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-55",
+            "prompt": "Welche Angabe gilt für Angebot C bei Zusatzangabe?",
+            "options": [
+              "5 Tage",
+              "3 Tage",
+              "2 Tage"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Was gilt bei Zusatzangabe? B: A: 5 Tage, B: 2 Tage, C: 3 Tage.",
+            "evidence": "A: Was gilt bei Zusatzangabe? B: A: 5 Tage, B: 2 Tage, C: 3 Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelle valeur pour l’offre C : précision ?",
+                "options": [
+                  "5 Tage",
+                  "3 Tage",
+                  "2 Tage"
+                ],
+                "why": "Passage justificatif : A : Pour précision ? B : A : 5 Tage, B : 2 Tage, C : 3 Tage."
+              },
+              "en": {
+                "prompt": "What is additional detail for offer C?",
+                "options": [
+                  "5 Tage",
+                  "3 Tage",
+                  "2 Tage"
+                ],
+                "why": "Evidence: A: What about additional detail? B: A: 5 Tage, B: 2 Tage, C: 3 Tage."
+              },
+              "ar": {
+                "prompt": "ما قيمة تفصيل إضافي للعرض C؟",
+                "options": [
+                  "5 Tage",
+                  "3 Tage",
+                  "2 Tage"
+                ],
+                "why": "الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 5 Tage، ب 2 Tage، ج 3 Tage."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-56",
+            "prompt": "Welche Angebote enthalten WLAN?",
+            "options": [
+              "B",
+              "A",
+              "AC",
+              "C",
+              "AB",
+              "ABC",
+              "BC"
+            ],
+            "answer": 4,
+            "why": "Beleg: A: Und WLAN? B: Das bieten A, B an.",
+            "evidence": "A: Und WLAN? B: Das bieten A, B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent wifi ?",
+                "options": [
+                  "B",
+                  "A",
+                  "AC",
+                  "C",
+                  "AB",
+                  "ABC",
+                  "BC"
+                ],
+                "why": "Passage justificatif : A : Et wifi ? B : Offres A, B."
+              },
+              "en": {
+                "prompt": "Which offers include Wi-Fi?",
+                "options": [
+                  "B",
+                  "A",
+                  "AC",
+                  "C",
+                  "AB",
+                  "ABC",
+                  "BC"
+                ],
+                "why": "Evidence: A: And Wi-Fi? B: Offers A, B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل واي فاي؟",
+                "options": [
+                  "B",
+                  "A",
+                  "AC",
+                  "C",
+                  "AB",
+                  "ABC",
+                  "BC"
+                ],
+                "why": "الدليل: أ: وماذا عن واي فاي؟ ب: العروض A, B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-57",
+            "prompt": "Welche Angebote enthalten Beamer?",
+            "options": [
+              "B",
+              "C",
+              "A",
+              "AC",
+              "AB",
+              "ABC",
+              "BC"
+            ],
+            "answer": 1,
+            "why": "Beleg: A: Und Beamer? B: Das bieten C an.",
+            "evidence": "A: Und Beamer? B: Das bieten C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent vidéoprojecteur ?",
+                "options": [
+                  "B",
+                  "C",
+                  "A",
+                  "AC",
+                  "AB",
+                  "ABC",
+                  "BC"
+                ],
+                "why": "Passage justificatif : A : Et vidéoprojecteur ? B : Offres C."
+              },
+              "en": {
+                "prompt": "Which offers include projector?",
+                "options": [
+                  "B",
+                  "C",
+                  "A",
+                  "AC",
+                  "AB",
+                  "ABC",
+                  "BC"
+                ],
+                "why": "Evidence: A: And projector? B: Offers C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل جهاز عرض؟",
+                "options": [
+                  "B",
+                  "C",
+                  "A",
+                  "AC",
+                  "AB",
+                  "ABC",
+                  "BC"
+                ],
+                "why": "الدليل: أ: وماذا عن جهاز عرض؟ ب: العروض C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-58",
+            "prompt": "Welche Angebote enthalten Küche?",
+            "options": [
+              "C",
+              "B",
+              "ABC",
+              "A",
+              "AC",
+              "AB",
+              "BC"
+            ],
+            "answer": 4,
+            "why": "Beleg: A: Und Küche? B: Das bieten A, C an.",
+            "evidence": "A: Und Küche? B: Das bieten A, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent cuisine ?",
+                "options": [
+                  "C",
+                  "B",
+                  "ABC",
+                  "A",
+                  "AC",
+                  "AB",
+                  "BC"
+                ],
+                "why": "Passage justificatif : A : Et cuisine ? B : Offres A, C."
+              },
+              "en": {
+                "prompt": "Which offers include kitchen?",
+                "options": [
+                  "C",
+                  "B",
+                  "ABC",
+                  "A",
+                  "AC",
+                  "AB",
+                  "BC"
+                ],
+                "why": "Evidence: A: And kitchen? B: Offers A, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل مطبخ؟",
+                "options": [
+                  "C",
+                  "B",
+                  "ABC",
+                  "A",
+                  "AC",
+                  "AB",
+                  "BC"
+                ],
+                "why": "الدليل: أ: وماذا عن مطبخ؟ ب: العروض A, C."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-59",
+            "prompt": "Welche Angebote enthalten Schließfächer?",
+            "options": [
+              "AC",
+              "C",
+              "BC",
+              "AB",
+              "ABC",
+              "A",
+              "B"
+            ],
+            "answer": 6,
+            "why": "Beleg: A: Und Schließfächer? B: Das bieten B an.",
+            "evidence": "A: Und Schließfächer? B: Das bieten B an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent casiers ?",
+                "options": [
+                  "AC",
+                  "C",
+                  "BC",
+                  "AB",
+                  "ABC",
+                  "A",
+                  "B"
+                ],
+                "why": "Passage justificatif : A : Et casiers ? B : Offres B."
+              },
+              "en": {
+                "prompt": "Which offers include lockers?",
+                "options": [
+                  "AC",
+                  "C",
+                  "BC",
+                  "AB",
+                  "ABC",
+                  "A",
+                  "B"
+                ],
+                "why": "Evidence: A: And lockers? B: Offers B."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل خزائن؟",
+                "options": [
+                  "AC",
+                  "C",
+                  "BC",
+                  "AB",
+                  "ABC",
+                  "A",
+                  "B"
+                ],
+                "why": "الدليل: أ: وماذا عن خزائن؟ ب: العروض B."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m01-60",
+            "prompt": "Welche Angebote enthalten barrierefreier Zugang?",
+            "options": [
+              "ABC",
+              "C",
+              "BC",
+              "AB",
+              "B",
+              "A",
+              "AC"
+            ],
+            "answer": 2,
+            "why": "Beleg: A: Und barrierefreier Zugang? B: Das bieten B, C an.",
+            "evidence": "A: Und barrierefreier Zugang? B: Das bieten B, C an.",
+            "translations": {
+              "fr": {
+                "prompt": "Quelles offres incluent accès sans marche ?",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "AB",
+                  "B",
+                  "A",
+                  "AC"
+                ],
+                "why": "Passage justificatif : A : Et accès sans marche ? B : Offres B, C."
+              },
+              "en": {
+                "prompt": "Which offers include step-free access?",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "AB",
+                  "B",
+                  "A",
+                  "AC"
+                ],
+                "why": "Evidence: A: And step-free access? B: Offers B, C."
+              },
+              "ar": {
+                "prompt": "أي عروض تشمل وصول ميسر؟",
+                "options": [
+                  "ABC",
+                  "C",
+                  "BC",
+                  "AB",
+                  "B",
+                  "A",
+                  "AC"
+                ],
+                "why": "الدليل: أ: وماذا عن وصول ميسر؟ ب: العروض B, C."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes."
+          },
+          "en": {
+            "instruction": "Listen once and compare the three offers. Select the matching information."
+          },
+          "ar": {
+            "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
+          }
+        },
+        "audio_transcript": "A: Wir vergleichen heute drei Lernräume. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt bei Beginn? B: A: 8 Uhr, B: 9 Uhr, C: 7 Uhr.\nA: Was gilt bei Preis? B: A: 18 Euro, B: 12 Euro, C: 15 Euro.\nA: Was gilt bei Umfang? B: A: 6 Plätze, B: 10 Plätze, C: 14 Plätze.\nA: Was gilt bei Dauer? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.\nA: Was gilt bei Zusatzangabe? B: A: 5 Tage, B: 2 Tage, C: 3 Tage.\nA: Und WLAN? B: Das bieten A, B an.\nA: Und Beamer? B: Das bieten C an.\nA: Und Küche? B: Das bieten A, C an.\nA: Und Schließfächer? B: Das bieten B an.\nA: Und barrierefreier Zugang? B: Das bieten B, C an.",
+        "audio_translations": {
+          "fr": "A : Comparons trois salles d’étude. B : Regardons les détails.\nA : Pour début ? B : A : 8 Uhr, B : 9 Uhr, C : 7 Uhr.\nA : Pour prix ? B : A : 18 Euro, B : 12 Euro, C : 15 Euro.\nA : Pour quantité ? B : A : 6 Plätze, B : 10 Plätze, C : 14 Plätze.\nA : Pour durée ? B : A : 45 Minuten, B : 60 Minuten, C : 30 Minuten.\nA : Pour précision ? B : A : 5 Tage, B : 2 Tage, C : 3 Tage.\nA : Et wifi ? B : Offres A, B.\nA : Et vidéoprojecteur ? B : Offres C.\nA : Et cuisine ? B : Offres A, C.\nA : Et casiers ? B : Offres B.\nA : Et accès sans marche ? B : Offres B, C.",
+          "en": "A: Let us compare three study rooms. B: Let us check the details.\nA: What about start? B: A: 8 Uhr, B: 9 Uhr, C: 7 Uhr.\nA: What about price? B: A: 18 Euro, B: 12 Euro, C: 15 Euro.\nA: What about quantity? B: A: 6 Plätze, B: 10 Plätze, C: 14 Plätze.\nA: What about duration? B: A: 45 Minuten, B: 60 Minuten, C: 30 Minuten.\nA: What about additional detail? B: A: 5 Tage, B: 2 Tage, C: 3 Tage.\nA: And Wi-Fi? B: Offers A, B.\nA: And projector? B: Offers C.\nA: And kitchen? B: Offers A, C.\nA: And lockers? B: Offers B.\nA: And step-free access? B: Offers B, C.",
+          "ar": "أ: نقارن اليوم ثلاث قاعات دراسة. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ 8 Uhr، ب 9 Uhr، ج 7 Uhr.\nأ: ماذا عن السعر؟ ب: أ 18 Euro، ب 12 Euro، ج 15 Euro.\nأ: ماذا عن الكمية؟ ب: أ 6 Plätze، ب 10 Plätze، ج 14 Plätze.\nأ: ماذا عن المدة؟ ب: أ 45 Minuten، ب 60 Minuten، ج 30 Minuten.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 5 Tage، ب 2 Tage، ج 3 Tage.\nأ: وماذا عن واي فاي؟ ب: العروض A, B.\nأ: وماذا عن جهاز عرض؟ ب: العروض C.\nأ: وماذا عن مطبخ؟ ب: العروض A, C.\nأ: وماذا عن خزائن؟ ب: العروض B.\nأ: وماذا عن وصول ميسر؟ ب: العروض B, C."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-62",
+            "prompt": "Sie organisieren einen Lernraum im Wohnviertel. Eine Anwohnerin fragt nach Ruhezeiten. Schreiben Sie ihr eine Antwort.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous organisez un espace d’étude. Une voisine demande les heures de calme. Répondez-lui.\nDécrivez la situation, justifiez votre demande et demandez une réponse.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You organise a study room. A neighbour asks about quiet hours. Reply.\nDescribe the situation, explain your request and ask for a reply.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تنظم غرفة دراسة وتسأل جارة عن أوقات الهدوء. أجبها.\nصف الوضع وعلل طلبك واطلب ردا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-63",
+            "prompt": "Sollten alle Gartenbeete gleich groß sein?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Les parcelles doivent-elles être égales ?\nRédigez un avis avec des exemples et une conclusion.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should all garden plots be equal?\nWrite an opinion with examples and a conclusion.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تتساوى قطع الحديقة؟\nاكتب رأيا مع أمثلة وخلاصة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Informationsgespräch",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-64",
+            "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nBrauchen öffentliche Lernräume längere Öffnungszeiten?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous rencontrez une personne en voyage. Parlez de votre destination et conseillez-vous sur le thème :\nFaut-il prolonger les horaires des lieux d’étude ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "You meet someone while travelling. Discuss your destination and advise each other on:\nShould study spaces open longer?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تلتقي شخصا أثناء السفر. تحدثا عن الوجهة وتبادلا النصائح حول:\nهل تمدد ساعات فتح أماكن الدراسة؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Bildbesprechung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-61",
+            "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nBrauchen öffentliche Lernräume längere Öffnungszeiten?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Décrivez et interprétez l’image. Formulez des hypothèses et justifiez votre avis.\nFaut-il prolonger les horaires des lieux d’étude ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "Describe and interpret the picture. Make assumptions and justify your view.\nShould study spaces open longer?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "صف الصورة وفسرها وقدم تخميناتك وعلل رأيك.\nهل تمدد ساعات فتح أماكن الدراسة؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        },
+        "texts": [
+          {
+            "title": "Bild",
+            "body": ""
+          }
+        ],
+        "image": "/exam-center/b2/oesd-scenes/m01.svg"
+      },
+      {
+        "title": "Aufgabe 3 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m01-65",
+            "prompt": "Brauchen öffentliche Lernräume längere Öffnungszeiten?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il prolonger les horaires des lieux d’étude ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should study spaces open longer?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تمدد ساعات فتح أماكن الدراسة؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

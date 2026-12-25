@@ -39,6 +39,8 @@ def task(id,prompt,kind):
 def content(skill,minutes,parts):return dict(title=skill,skill=skill,minutes=minutes,parts=parts)
 # Labels identify the focus without repeating the evidence verbatim.
 LABELS=runpy.run_path(str(HERE/'goethe-labels.py'))['LABELS']
+CLUES=runpy.run_path(str(HERE/'goethe-voice-clues.py'))['load']()
+CONTEXT=runpy.run_path(str(HERE/'context_cards.py'))['load']('goethe')
 PRODUCTION=runpy.run_path(str(HERE/'goethe-production.py'))['PRODUCTION']
 audio_factory=runpy.run_path(str(HERE/'goethe-audio.py'))['make']
 out=Path('lib/exam-center/catalog/b2-full');out.mkdir(exist_ok=True,parents=True)
@@ -53,18 +55,26 @@ for m,p in enumerate(packs,1):
     people=[L('Person '+c,'Personne '+c,'Person '+c,'الشخص '+c) for c in 'ABCD']
     read=[]
     # 9 statements matched to four people, with repeated choices permitted.
-    qs=[Q(lab,people,idx,p['voices'][idx]) for lab,idx in labels['voices']]
+    extra=CLUES[m]
+    voices=[join([v]+[text for idx,text,_ in extra if idx==i],' ') for i,v in enumerate(p['voices'])]
+    qs=[Q(lab,people,idx,p['voices'][idx]) for lab,idx in labels['voices'][:4]]
+    qs += [Q(heading,people,idx,text) for idx,text,heading in extra]
     read.append(part('Teil 1 · Forum',tr('Ordnen Sie die Aussagen den Personen A–D zu. Personen können mehrfach gewählt werden.',
       'Associez les affirmations aux personnes A–D. Une personne peut être choisie plusieurs fois.',
       'Match statements to people A–D. People may be used more than once.','طابق العبارات مع الأشخاص A–D ويمكن تكرار الشخص.'),qs,
-      [(people[i],v) for i,v in enumerate(p['voices'])]))
-    # Six gaps, eight candidate sentences.
-    seq=p['sequence']; missing=list(range(1,7)); choices=[seq[i] for i in missing]+p['rules'][:2]
-    body=[]
-    for i,s in enumerate(seq):body.append(('['+str(10+i-1)+']') if i in missing else s)
-    # Render placeholders in every language.
+      [(people[i],v) for i,v in enumerate(voices)]))
+    # Keep connective context between the six missing sentences.
+    links=runpy.run_path(str(HERE/'goethe_linking.py'))['load']()[m-1]
+    seq=p['sequence']; choices=seq[1:7]+p['rules'][:2]
+    order=list(range(8));rng.shuffle(order)
+    options=[choices[i] for i in order]
+    body=[seq[0]]
+    for i in range(6):
+        body.append('['+str(10+i)+']')
+        if i<5:body.append(links[i])
+    body.append(seq[7])
     body={l:' '.join(x if isinstance(x,str) else x[l] for x in body) for l in ('de',)+LANGS}
-    qs=[Q(tr('Lücke '+str(9+i),'Lacune '+str(9+i),'Gap '+str(9+i),'الفراغ '+str(9+i)),choices,i-1,seq[i]) for i in missing]
+    qs=[Q(tr('Lücke '+str(10+i),'Lacune '+str(10+i),'Gap '+str(10+i),'الفراغ '+str(10+i)),options,order.index(i),seq[i+1]) for i in range(6)]
     read.append(part('Teil 2 · Text ergänzen',tr('Welche Sätze passen in die Lücken? Zwei Sätze bleiben übrig.',
       'Quels passages complètent le texte ? Deux restent inutilisés.','Which sentences fill the gaps? Two remain unused.','أي الجمل تكمل الفراغات؟ تبقى جملتان.'),qs,
       [(p['topic'],body)]))
@@ -72,15 +82,21 @@ for m,p in enumerate(packs,1):
          for idx,lab in enumerate(labels['findings'])]
     read.append(part('Teil 3 · Bericht',tr('Welche Aussage beantwortet die jeweilige Frage anhand des Berichts?',
       'Quelle proposition répond à la question selon le rapport ?','Which statement answers the question according to the report?','أي عبارة تجيب عن السؤال وفق التقرير؟'),qs,
-      [(p['topic'],join(p['findings']))]))
+      [(p['topic'],join([CONTEXT[m-1]]+p['findings']))]))
     qs=[Q(lab,[L(c,c,c,c) for c in 'abcdefg'],idx,p['views'][idx]) for idx,lab in enumerate(labels['views'])]
     read.append(part('Teil 4 · Meinungen',tr('Ordnen Sie den Überschriften die passenden Meinungen zu. Eine Meinung bleibt übrig.',
       'Associez les titres aux opinions. Une opinion reste inutilisée.','Match headings to opinions. One opinion remains unused.','طابق العناوين مع الآراء ويبقى رأي واحد.'),qs,
       [(L(c,c,c,c),v) for c,v in zip('abcdefg',p['views'])]))
-    qs=[Q(p['rules'][idx],[L(c,c,c,c) for c in 'abcd'],idx,p['rules'][idx]) for idx in range(3)]
-    read.append(part('Teil 5 · Regelungen',tr('Welche Regel passt zur Situation? Eine Regel bleibt übrig.',
-      'Quelle règle correspond à la situation ? Une règle reste inutilisée.','Which rule applies to the situation? One rule remains unused.','أي قاعدة تناسب الموقف؟ تبقى قاعدة واحدة.'),qs,
-      [(L(c,c,c,c),v) for c,v in zip('abcd',p['rules'])]))
+    # The regulation paragraphs are matched to headings in a table of contents.
+    headings=labels['rules']+labels['findings'][:4]+[labels['views'][0]]
+    order=list(range(8));rng.shuffle(order)
+    options=[headings[i] for i in order]
+    qs=[Q(p['rules'][idx],options,order.index(idx),p['rules'][idx]) for idx in range(3)]
+    read.append(part('Teil 5 · Regelungen',tr('Welche Überschrift passt zum Absatz? Fünf Überschriften bleiben übrig.',
+      'Quel titre correspond au paragraphe ? Cinq titres restent inutilisés.',
+      'Which heading fits the paragraph? Five headings remain unused.',
+      'أي عنوان يناسب الفقرة؟ تبقى خمسة عناوين دون استخدام.'),
+      qs,[(L('Inhaltsverzeichnis','Sommaire','Contents','الفهرس'),{l:'\n'.join(chr(97+j)+'. '+o[l] for j,o in enumerate(options)) for l in ('de',)+LANGS})]))
     # Audio source records contain independently authored scripts and question sets.
     aud=audio_factory(p,m,L,join,labels); listening=[]
     for j,entry in enumerate(aud):
@@ -96,6 +112,6 @@ for m,p in enumerate(packs,1):
         [task(f'goethe-b2-m{m:02}-write-{i}',t,'text')]) for i,t in enumerate(writing)]
     speakparts=[part('Teil '+str(i+1),tr('Bearbeiten Sie die mündliche Aufgabe.','Réalisez la tâche orale.','Complete the speaking task.','أنجز المهمة الشفهية.'),
         [task(f'goethe-b2-m{m:02}-speak-{i}',t,'audio')]) for i,t in enumerate(speaking)]
-    catalog=dict(lesen=content('Lesen',65,read),hoeren=content('Hören',40,listening),
-        schreiben=content('Schreiben',75,writeparts),sprechen=content('Sprechen',15,speakparts))
+    catalog=dict(lesen=content('lesen',65,read),hoeren=content('hoeren',40,listening),
+        schreiben=content('schreiben',75,writeparts),sprechen=content('sprechen',15,speakparts))
     (out/f'goethe-m{m:02}.json').write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n')

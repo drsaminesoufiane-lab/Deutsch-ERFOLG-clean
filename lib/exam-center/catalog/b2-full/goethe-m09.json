@@ -1,7 +1,7 @@
 {
   "lesen": {
-    "title": "Lesen",
-    "skill": "Lesen",
+    "title": "lesen",
+    "skill": "lesen",
     "minutes": 65,
     "parts": [
       {
@@ -190,7 +190,7 @@
           },
           {
             "id": "goethe-b2-m09-5",
-            "prompt": "Wer braucht Unterstützung bei: telefonische Buchung",
+            "prompt": "Telefonzugang",
             "options": [
               "Person A",
               "Person D",
@@ -198,134 +198,134 @@
               "Person B"
             ],
             "answer": 0,
-            "why": "Ich vergebe Termine. Eine Online-Anfrage darf den Anruf für Menschen ohne Internet nicht ersetzen.",
-            "evidence": "Ich vergebe Termine. Eine Online-Anfrage darf den Anruf für Menschen ohne Internet nicht ersetzen.",
+            "why": "Menschen ohne Internet müssen weiterhin anrufen können.",
+            "evidence": "Menschen ohne Internet müssen weiterhin anrufen können.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Réservation téléphonique",
+                "prompt": "accès téléphonique",
                 "options": [
                   "Personne A",
                   "Personne D",
                   "Personne C",
                   "Personne B"
                 ],
-                "why": "Je fixe les rendez-vous. Une demande en ligne ne doit pas remplacer le téléphone pour ceux sans Internet."
+                "why": "Sans Internet il faut pouvoir appeler."
               },
               "en": {
-                "prompt": "Who needs support for: Telephone booking",
+                "prompt": "phone access",
                 "options": [
                   "Person A",
                   "Person D",
                   "Person C",
                   "Person B"
                 ],
-                "why": "I schedule appointments. Online requests must not replace calls for people without internet."
+                "why": "People without internet must still be able to call."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في حجز هاتفي",
+                "prompt": "اتصال هاتفي",
                 "options": [
                   "الشخص A",
                   "الشخص D",
                   "الشخص C",
                   "الشخص B"
                 ],
-                "why": "أحدد المواعيد. يجب ألا تحل الطلبات الإلكترونية محل الهاتف لمن لا يملك الإنترنت."
+                "why": "يجب أن يتمكن من لا يملك الإنترنت من الاتصال."
               }
             }
           },
           {
             "id": "goethe-b2-m09-6",
-            "prompt": "Wer braucht Unterstützung bei: Vollmacht am Schalter",
+            "prompt": "Daten löschen",
             "options": [
               "Person D",
               "Person A",
               "Person C",
               "Person B"
             ],
-            "answer": 2,
-            "why": "Ich betreue meine Mutter. Eine Vollmacht sollte auch am Schalter eingereicht werden können.",
-            "evidence": "Ich betreue meine Mutter. Eine Vollmacht sollte auch am Schalter eingereicht werden können.",
+            "answer": 3,
+            "why": "Nach Abschluss der Behandlung sollen die Daten verschwinden.",
+            "evidence": "Nach Abschluss der Behandlung sollen die Daten verschwinden.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Procuration au guichet",
+                "prompt": "effacer les données",
                 "options": [
                   "Personne D",
                   "Personne A",
                   "Personne C",
                   "Personne B"
                 ],
-                "why": "Je m’occupe de ma mère. Une procuration devrait aussi être acceptée au guichet."
+                "why": "Les données doivent disparaître après le traitement."
               },
               "en": {
-                "prompt": "Who needs support for: Authorisation at desk",
+                "prompt": "delete data",
                 "options": [
                   "Person D",
                   "Person A",
                   "Person C",
                   "Person B"
                 ],
-                "why": "I care for my mother. Authorisation should also be accepted at the desk."
+                "why": "Data should be deleted after treatment."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في تفويض عند الشباك",
+                "prompt": "حذف البيانات",
                 "options": [
                   "الشخص D",
                   "الشخص A",
                   "الشخص C",
                   "الشخص B"
                 ],
-                "why": "أعتني بأمي. ينبغي قبول التفويض عند الشباك أيضا."
+                "why": "تحذف البيانات بعد انتهاء العلاج."
               }
             }
           },
           {
             "id": "goethe-b2-m09-7",
-            "prompt": "Wer braucht Unterstützung bei: Datenlöschung",
+            "prompt": "Vollmacht persönlich",
             "options": [
               "Person A",
               "Person C",
               "Person D",
               "Person B"
             ],
-            "answer": 3,
-            "why": "Ich entwickle das Portal. Mir ist wichtig, dass Daten nach Ende der Behandlung gelöscht werden.",
-            "evidence": "Ich entwickle das Portal. Mir ist wichtig, dass Daten nach Ende der Behandlung gelöscht werden.",
+            "answer": 1,
+            "why": "Für meine Mutter bringe ich die Vollmacht lieber persönlich vorbei.",
+            "evidence": "Für meine Mutter bringe ich die Vollmacht lieber persönlich vorbei.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Effacement des données",
+                "prompt": "procuration sur place",
                 "options": [
                   "Personne A",
                   "Personne C",
                   "Personne D",
                   "Personne B"
                 ],
-                "why": "Je développe le portail. L’effacement des données après le traitement compte pour moi."
+                "why": "Je préfère apporter la procuration au guichet."
               },
               "en": {
-                "prompt": "Who needs support for: Data deletion",
+                "prompt": "in-person authorisation",
                 "options": [
                   "Person A",
                   "Person C",
                   "Person D",
                   "Person B"
                 ],
-                "why": "I develop the portal. Deleting data after treatment matters to me."
+                "why": "I prefer to bring my mother’s authorisation in person."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في حذف البيانات",
+                "prompt": "تفويض حضوري",
                 "options": [
                   "الشخص A",
                   "الشخص C",
                   "الشخص D",
                   "الشخص B"
                 ],
-                "why": "أطور البوابة. يهمني حذف البيانات بعد انتهاء العلاج."
+                "why": "أفضل تسليم تفويض أمي شخصيا."
               }
             }
           },
           {
             "id": "goethe-b2-m09-8",
-            "prompt": "Wer braucht Unterstützung bei: Hinweis auf Notdienst",
+            "prompt": "telefonische Hilfe",
             "options": [
               "Person B",
               "Person A",
@@ -333,83 +333,83 @@
               "Person C"
             ],
             "answer": 2,
-            "why": "Ich leite die Beratung. Bei akuten Beschwerden muss das Portal auf telefonische Hilfe verweisen.",
-            "evidence": "Ich leite die Beratung. Bei akuten Beschwerden muss das Portal auf telefonische Hilfe verweisen.",
+            "why": "Bei akuten Beschwerden muss der Hinweis auf die telefonische Hilfe sichtbar sein.",
+            "evidence": "Bei akuten Beschwerden muss der Hinweis auf die telefonische Hilfe sichtbar sein.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Avis de garde",
+                "prompt": "aide téléphonique",
                 "options": [
                   "Personne B",
                   "Personne A",
                   "Personne D",
                   "Personne C"
                 ],
-                "why": "Je dirige le conseil. En cas de symptômes aigus le portail doit renvoyer au téléphone."
+                "why": "En cas d’urgence l’aide téléphonique doit être visible."
               },
               "en": {
-                "prompt": "Who needs support for: Emergency service notice",
+                "prompt": "phone help",
                 "options": [
                   "Person B",
                   "Person A",
                   "Person D",
                   "Person C"
                 ],
-                "why": "I lead the service. For acute symptoms the portal must direct users to telephone help."
+                "why": "For acute symptoms phone help must be visible."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في تنبيه الطوارئ",
+                "prompt": "مساعدة هاتفية",
                 "options": [
                   "الشخص B",
                   "الشخص A",
                   "الشخص D",
                   "الشخص C"
                 ],
-                "why": "أدير الاستشارة. عند الأعراض الحادة يجب أن تحيل البوابة إلى المساعدة الهاتفية."
+                "why": "عند الأعراض الحادة يجب إظهار المساعدة الهاتفية."
               }
             }
           },
           {
             "id": "goethe-b2-m09-9",
-            "prompt": "Wer braucht Unterstützung bei: Vollmacht am Schalter",
+            "prompt": "Menschen ohne Netz",
             "options": [
               "Person B",
               "Person A",
               "Person C",
               "Person D"
             ],
-            "answer": 2,
-            "why": "Ich betreue meine Mutter. Eine Vollmacht sollte auch am Schalter eingereicht werden können.",
-            "evidence": "Ich betreue meine Mutter. Eine Vollmacht sollte auch am Schalter eingereicht werden können.",
+            "answer": 1,
+            "why": "Ein Formular allein erreicht Menschen ohne Netz nicht.",
+            "evidence": "Ein Formular allein erreicht Menschen ohne Netz nicht.",
             "translations": {
               "fr": {
-                "prompt": "Qui a besoin de soutien pour : Procuration au guichet",
+                "prompt": "sans internet",
                 "options": [
                   "Personne B",
                   "Personne A",
                   "Personne C",
                   "Personne D"
                 ],
-                "why": "Je m’occupe de ma mère. Une procuration devrait aussi être acceptée au guichet."
+                "why": "Un formulaire seul ne touche pas les personnes sans réseau."
               },
               "en": {
-                "prompt": "Who needs support for: Authorisation at desk",
+                "prompt": "without internet",
                 "options": [
                   "Person B",
                   "Person A",
                   "Person C",
                   "Person D"
                 ],
-                "why": "I care for my mother. Authorisation should also be accepted at the desk."
+                "why": "A form alone cannot reach people without internet."
               },
               "ar": {
-                "prompt": "من يحتاج دعما في تفويض عند الشباك",
+                "prompt": "دون إنترنت",
                 "options": [
                   "الشخص B",
                   "الشخص A",
                   "الشخص C",
                   "الشخص D"
                 ],
-                "why": "أعتني بأمي. ينبغي قبول التفويض عند الشباك أيضا."
+                "why": "الاستمارة وحدها لا تصل لمن دون إنترنت."
               }
             }
           }
@@ -418,10 +418,10 @@
           "fr": {
             "instruction": "Associez les affirmations aux personnes A–D. Une personne peut être choisie plusieurs fois.",
             "texts": [
-              "Je fixe les rendez-vous. Une demande en ligne ne doit pas remplacer le téléphone pour ceux sans Internet.",
-              "Je développe le portail. L’effacement des données après le traitement compte pour moi.",
-              "Je m’occupe de ma mère. Une procuration devrait aussi être acceptée au guichet.",
-              "Je dirige le conseil. En cas de symptômes aigus le portail doit renvoyer au téléphone."
+              "Je fixe les rendez-vous. Une demande en ligne ne doit pas remplacer le téléphone pour ceux sans Internet. Sans Internet il faut pouvoir appeler. Un formulaire seul ne touche pas les personnes sans réseau.",
+              "Je développe le portail. L’effacement des données après le traitement compte pour moi. Les données doivent disparaître après le traitement.",
+              "Je m’occupe de ma mère. Une procuration devrait aussi être acceptée au guichet. Je préfère apporter la procuration au guichet.",
+              "Je dirige le conseil. En cas de symptômes aigus le portail doit renvoyer au téléphone. En cas d’urgence l’aide téléphonique doit être visible."
             ],
             "titles": [
               "Personne A",
@@ -433,10 +433,10 @@
           "en": {
             "instruction": "Match statements to people A–D. People may be used more than once.",
             "texts": [
-              "I schedule appointments. Online requests must not replace calls for people without internet.",
-              "I develop the portal. Deleting data after treatment matters to me.",
-              "I care for my mother. Authorisation should also be accepted at the desk.",
-              "I lead the service. For acute symptoms the portal must direct users to telephone help."
+              "I schedule appointments. Online requests must not replace calls for people without internet. People without internet must still be able to call. A form alone cannot reach people without internet.",
+              "I develop the portal. Deleting data after treatment matters to me. Data should be deleted after treatment.",
+              "I care for my mother. Authorisation should also be accepted at the desk. I prefer to bring my mother’s authorisation in person.",
+              "I lead the service. For acute symptoms the portal must direct users to telephone help. For acute symptoms phone help must be visible."
             ],
             "titles": [
               "Person A",
@@ -448,10 +448,10 @@
           "ar": {
             "instruction": "طابق العبارات مع الأشخاص A–D ويمكن تكرار الشخص.",
             "texts": [
-              "أحدد المواعيد. يجب ألا تحل الطلبات الإلكترونية محل الهاتف لمن لا يملك الإنترنت.",
-              "أطور البوابة. يهمني حذف البيانات بعد انتهاء العلاج.",
-              "أعتني بأمي. ينبغي قبول التفويض عند الشباك أيضا.",
-              "أدير الاستشارة. عند الأعراض الحادة يجب أن تحيل البوابة إلى المساعدة الهاتفية."
+              "أحدد المواعيد. يجب ألا تحل الطلبات الإلكترونية محل الهاتف لمن لا يملك الإنترنت. يجب أن يتمكن من لا يملك الإنترنت من الاتصال. الاستمارة وحدها لا تصل لمن دون إنترنت.",
+              "أطور البوابة. يهمني حذف البيانات بعد انتهاء العلاج. تحذف البيانات بعد انتهاء العلاج.",
+              "أعتني بأمي. ينبغي قبول التفويض عند الشباك أيضا. أفضل تسليم تفويض أمي شخصيا.",
+              "أدير الاستشارة. عند الأعراض الحادة يجب أن تحيل البوابة إلى المساعدة الهاتفية. عند الأعراض الحادة يجب إظهار المساعدة الهاتفية."
             ],
             "titles": [
               "الشخص A",
@@ -464,19 +464,19 @@
         "texts": [
           {
             "title": "Person A",
-            "body": "Ich vergebe Termine. Eine Online-Anfrage darf den Anruf für Menschen ohne Internet nicht ersetzen."
+            "body": "Ich vergebe Termine. Eine Online-Anfrage darf den Anruf für Menschen ohne Internet nicht ersetzen. Menschen ohne Internet müssen weiterhin anrufen können. Ein Formular allein erreicht Menschen ohne Netz nicht."
           },
           {
             "title": "Person B",
-            "body": "Ich entwickle das Portal. Mir ist wichtig, dass Daten nach Ende der Behandlung gelöscht werden."
+            "body": "Ich entwickle das Portal. Mir ist wichtig, dass Daten nach Ende der Behandlung gelöscht werden. Nach Abschluss der Behandlung sollen die Daten verschwinden."
           },
           {
             "title": "Person C",
-            "body": "Ich betreue meine Mutter. Eine Vollmacht sollte auch am Schalter eingereicht werden können."
+            "body": "Ich betreue meine Mutter. Eine Vollmacht sollte auch am Schalter eingereicht werden können. Für meine Mutter bringe ich die Vollmacht lieber persönlich vorbei."
           },
           {
             "title": "Person D",
-            "body": "Ich leite die Beratung. Bei akuten Beschwerden muss das Portal auf telefonische Hilfe verweisen."
+            "body": "Ich leite die Beratung. Bei akuten Beschwerden muss das Portal auf telefonische Hilfe verweisen. Bei akuten Beschwerden muss der Hinweis auf die telefonische Hilfe sichtbar sein."
           }
         ]
       },
@@ -488,29 +488,29 @@
             "id": "goethe-b2-m09-10",
             "prompt": "Lücke 10",
             "options": [
-              "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
-              "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
               "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
-              "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
-              "Die Anfragen gingen schneller ein als erwartet.",
-              "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
+              "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
               "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
+              "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
+              "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
+              "Die Anfragen gingen schneller ein als erwartet.",
+              "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
               "Nach vier Wochen sank die Zahl der Rückfragen."
             ],
-            "answer": 4,
+            "answer": 5,
             "why": "Die Anfragen gingen schneller ein als erwartet.",
             "evidence": "Die Anfragen gingen schneller ein als erwartet.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 10",
                 "options": [
-                  "Modifier une procuration exige un justificatif.",
-                  "Pour les symptômes urgents un avis indiquait le service de garde.",
                   "Le personnel continuait à vérifier chaque demande.",
-                  "Seul un message du cabinet confirme le rendez-vous.",
-                  "Les demandes sont arrivées plus vite que prévu.",
-                  "Il manquait souvent les coordonnées.",
+                  "Modifier une procuration exige un justificatif.",
                   "Un champ obligatoire pour les rappels a donc été ajouté.",
+                  "Il manquait souvent les coordonnées.",
+                  "Pour les symptômes urgents un avis indiquait le service de garde.",
+                  "Les demandes sont arrivées plus vite que prévu.",
+                  "Seul un message du cabinet confirme le rendez-vous.",
                   "Après quatre semaines les questions ont diminué."
                 ],
                 "why": "Les demandes sont arrivées plus vite que prévu."
@@ -518,13 +518,13 @@
               "en": {
                 "prompt": "Gap 10",
                 "options": [
-                  "Changing authorisation requires proof.",
-                  "Urgent symptoms triggered a notice about emergency services.",
                   "Staff still checked every request personally.",
-                  "Appointments become binding only on confirmation from the practice.",
-                  "Requests arrived faster than expected.",
-                  "Contact details were often missing.",
+                  "Changing authorisation requires proof.",
                   "A required callback-time field was therefore added.",
+                  "Contact details were often missing.",
+                  "Urgent symptoms triggered a notice about emergency services.",
+                  "Requests arrived faster than expected.",
+                  "Appointments become binding only on confirmation from the practice.",
                   "After four weeks follow-up questions fell."
                 ],
                 "why": "Requests arrived faster than expected."
@@ -532,13 +532,13 @@
               "ar": {
                 "prompt": "الفراغ 10",
                 "options": [
-                  "يتطلب تعديل التفويض إثباتا.",
-                  "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.",
                   "ظل الموظفون يراجعون كل طلب شخصيا.",
-                  "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
-                  "وصلت الطلبات أسرع من المتوقع.",
-                  "غابت غالبا معلومات الاتصال.",
+                  "يتطلب تعديل التفويض إثباتا.",
                   "لذلك أضيف حقل إلزامي لمواعيد الاتصال.",
+                  "غابت غالبا معلومات الاتصال.",
+                  "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.",
+                  "وصلت الطلبات أسرع من المتوقع.",
+                  "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
                   "بعد أربعة أسابيع قلت الاستفسارات."
                 ],
                 "why": "وصلت الطلبات أسرع من المتوقع."
@@ -549,58 +549,58 @@
             "id": "goethe-b2-m09-11",
             "prompt": "Lücke 11",
             "options": [
-              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
-              "Die Anfragen gingen schneller ein als erwartet.",
-              "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
-              "Nach vier Wochen sank die Zahl der Rückfragen.",
               "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
               "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
+              "Nach vier Wochen sank die Zahl der Rückfragen.",
+              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
+              "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
               "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
-              "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich."
+              "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
+              "Die Anfragen gingen schneller ein als erwartet."
             ],
-            "answer": 4,
+            "answer": 0,
             "why": "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
             "evidence": "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 11",
                 "options": [
-                  "Un champ obligatoire pour les rappels a donc été ajouté.",
-                  "Les demandes sont arrivées plus vite que prévu.",
-                  "Seul un message du cabinet confirme le rendez-vous.",
-                  "Après quatre semaines les questions ont diminué.",
                   "Il manquait souvent les coordonnées.",
                   "Pour les symptômes urgents un avis indiquait le service de garde.",
+                  "Après quatre semaines les questions ont diminué.",
+                  "Un champ obligatoire pour les rappels a donc été ajouté.",
+                  "Modifier une procuration exige un justificatif.",
                   "Le personnel continuait à vérifier chaque demande.",
-                  "Modifier une procuration exige un justificatif."
+                  "Seul un message du cabinet confirme le rendez-vous.",
+                  "Les demandes sont arrivées plus vite que prévu."
                 ],
                 "why": "Il manquait souvent les coordonnées."
               },
               "en": {
                 "prompt": "Gap 11",
                 "options": [
-                  "A required callback-time field was therefore added.",
-                  "Requests arrived faster than expected.",
-                  "Appointments become binding only on confirmation from the practice.",
-                  "After four weeks follow-up questions fell.",
                   "Contact details were often missing.",
                   "Urgent symptoms triggered a notice about emergency services.",
+                  "After four weeks follow-up questions fell.",
+                  "A required callback-time field was therefore added.",
+                  "Changing authorisation requires proof.",
                   "Staff still checked every request personally.",
-                  "Changing authorisation requires proof."
+                  "Appointments become binding only on confirmation from the practice.",
+                  "Requests arrived faster than expected."
                 ],
                 "why": "Contact details were often missing."
               },
               "ar": {
                 "prompt": "الفراغ 11",
                 "options": [
-                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال.",
-                  "وصلت الطلبات أسرع من المتوقع.",
-                  "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
-                  "بعد أربعة أسابيع قلت الاستفسارات.",
                   "غابت غالبا معلومات الاتصال.",
                   "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.",
+                  "بعد أربعة أسابيع قلت الاستفسارات.",
+                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال.",
+                  "يتطلب تعديل التفويض إثباتا.",
                   "ظل الموظفون يراجعون كل طلب شخصيا.",
-                  "يتطلب تعديل التفويض إثباتا."
+                  "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
+                  "وصلت الطلبات أسرع من المتوقع."
                 ],
                 "why": "غابت غالبا معلومات الاتصال."
               }
@@ -610,58 +610,58 @@
             "id": "goethe-b2-m09-12",
             "prompt": "Lücke 12",
             "options": [
-              "Nach vier Wochen sank die Zahl der Rückfragen.",
-              "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
-              "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
               "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
-              "Die Anfragen gingen schneller ein als erwartet.",
-              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
+              "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
+              "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
+              "Nach vier Wochen sank die Zahl der Rückfragen.",
               "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
-              "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst."
+              "Die Anfragen gingen schneller ein als erwartet.",
+              "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
+              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt."
             ],
-            "answer": 5,
+            "answer": 7,
             "why": "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
             "evidence": "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 12",
                 "options": [
-                  "Après quatre semaines les questions ont diminué.",
-                  "Il manquait souvent les coordonnées.",
-                  "Modifier une procuration exige un justificatif.",
                   "Seul un message du cabinet confirme le rendez-vous.",
-                  "Les demandes sont arrivées plus vite que prévu.",
-                  "Un champ obligatoire pour les rappels a donc été ajouté.",
+                  "Il manquait souvent les coordonnées.",
+                  "Pour les symptômes urgents un avis indiquait le service de garde.",
+                  "Après quatre semaines les questions ont diminué.",
                   "Le personnel continuait à vérifier chaque demande.",
-                  "Pour les symptômes urgents un avis indiquait le service de garde."
+                  "Les demandes sont arrivées plus vite que prévu.",
+                  "Modifier une procuration exige un justificatif.",
+                  "Un champ obligatoire pour les rappels a donc été ajouté."
                 ],
                 "why": "Un champ obligatoire pour les rappels a donc été ajouté."
               },
               "en": {
                 "prompt": "Gap 12",
                 "options": [
-                  "After four weeks follow-up questions fell.",
-                  "Contact details were often missing.",
-                  "Changing authorisation requires proof.",
                   "Appointments become binding only on confirmation from the practice.",
-                  "Requests arrived faster than expected.",
-                  "A required callback-time field was therefore added.",
+                  "Contact details were often missing.",
+                  "Urgent symptoms triggered a notice about emergency services.",
+                  "After four weeks follow-up questions fell.",
                   "Staff still checked every request personally.",
-                  "Urgent symptoms triggered a notice about emergency services."
+                  "Requests arrived faster than expected.",
+                  "Changing authorisation requires proof.",
+                  "A required callback-time field was therefore added."
                 ],
                 "why": "A required callback-time field was therefore added."
               },
               "ar": {
                 "prompt": "الفراغ 12",
                 "options": [
-                  "بعد أربعة أسابيع قلت الاستفسارات.",
-                  "غابت غالبا معلومات الاتصال.",
-                  "يتطلب تعديل التفويض إثباتا.",
                   "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
-                  "وصلت الطلبات أسرع من المتوقع.",
-                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال.",
+                  "غابت غالبا معلومات الاتصال.",
+                  "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.",
+                  "بعد أربعة أسابيع قلت الاستفسارات.",
                   "ظل الموظفون يراجعون كل طلب شخصيا.",
-                  "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ."
+                  "وصلت الطلبات أسرع من المتوقع.",
+                  "يتطلب تعديل التفويض إثباتا.",
+                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال."
                 ],
                 "why": "لذلك أضيف حقل إلزامي لمواعيد الاتصال."
               }
@@ -671,58 +671,58 @@
             "id": "goethe-b2-m09-13",
             "prompt": "Lücke 13",
             "options": [
-              "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
-              "Nach vier Wochen sank die Zahl der Rückfragen.",
-              "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
               "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
-              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
               "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
+              "Nach vier Wochen sank die Zahl der Rückfragen.",
               "Die Anfragen gingen schneller ein als erwartet.",
-              "Termine werden erst durch eine Nachricht der Praxis verbindlich."
+              "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
+              "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
+              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
+              "Allerdings fehlten oft Angaben zur Erreichbarkeit."
             ],
-            "answer": 0,
+            "answer": 4,
             "why": "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
             "evidence": "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
             "translations": {
               "fr": {
                 "prompt": "Lacune 13",
                 "options": [
-                  "Le personnel continuait à vérifier chaque demande.",
-                  "Après quatre semaines les questions ont diminué.",
-                  "Il manquait souvent les coordonnées.",
                   "Modifier une procuration exige un justificatif.",
-                  "Un champ obligatoire pour les rappels a donc été ajouté.",
                   "Pour les symptômes urgents un avis indiquait le service de garde.",
+                  "Après quatre semaines les questions ont diminué.",
                   "Les demandes sont arrivées plus vite que prévu.",
-                  "Seul un message du cabinet confirme le rendez-vous."
+                  "Le personnel continuait à vérifier chaque demande.",
+                  "Seul un message du cabinet confirme le rendez-vous.",
+                  "Un champ obligatoire pour les rappels a donc été ajouté.",
+                  "Il manquait souvent les coordonnées."
                 ],
                 "why": "Le personnel continuait à vérifier chaque demande."
               },
               "en": {
                 "prompt": "Gap 13",
                 "options": [
-                  "Staff still checked every request personally.",
-                  "After four weeks follow-up questions fell.",
-                  "Contact details were often missing.",
                   "Changing authorisation requires proof.",
-                  "A required callback-time field was therefore added.",
                   "Urgent symptoms triggered a notice about emergency services.",
+                  "After four weeks follow-up questions fell.",
                   "Requests arrived faster than expected.",
-                  "Appointments become binding only on confirmation from the practice."
+                  "Staff still checked every request personally.",
+                  "Appointments become binding only on confirmation from the practice.",
+                  "A required callback-time field was therefore added.",
+                  "Contact details were often missing."
                 ],
                 "why": "Staff still checked every request personally."
               },
               "ar": {
                 "prompt": "الفراغ 13",
                 "options": [
-                  "ظل الموظفون يراجعون كل طلب شخصيا.",
-                  "بعد أربعة أسابيع قلت الاستفسارات.",
-                  "غابت غالبا معلومات الاتصال.",
                   "يتطلب تعديل التفويض إثباتا.",
-                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال.",
                   "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.",
+                  "بعد أربعة أسابيع قلت الاستفسارات.",
                   "وصلت الطلبات أسرع من المتوقع.",
-                  "لا يصبح الموعد ملزما إلا برسالة من العيادة."
+                  "ظل الموظفون يراجعون كل طلب شخصيا.",
+                  "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
+                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال.",
+                  "غابت غالبا معلومات الاتصال."
                 ],
                 "why": "ظل الموظفون يراجعون كل طلب شخصيا."
               }
@@ -733,15 +733,15 @@
             "prompt": "Lücke 14",
             "options": [
               "Die Anfragen gingen schneller ein als erwartet.",
-              "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
-              "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
-              "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
+              "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
               "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
               "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
-              "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
-              "Nach vier Wochen sank die Zahl der Rückfragen."
+              "Nach vier Wochen sank die Zahl der Rückfragen.",
+              "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
+              "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
+              "Allerdings fehlten oft Angaben zur Erreichbarkeit."
             ],
-            "answer": 3,
+            "answer": 6,
             "why": "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
             "evidence": "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
             "translations": {
@@ -749,13 +749,13 @@
                 "prompt": "Lacune 14",
                 "options": [
                   "Les demandes sont arrivées plus vite que prévu.",
-                  "Il manquait souvent les coordonnées.",
-                  "Modifier une procuration exige un justificatif.",
-                  "Pour les symptômes urgents un avis indiquait le service de garde.",
+                  "Seul un message du cabinet confirme le rendez-vous.",
                   "Un champ obligatoire pour les rappels a donc été ajouté.",
                   "Le personnel continuait à vérifier chaque demande.",
-                  "Seul un message du cabinet confirme le rendez-vous.",
-                  "Après quatre semaines les questions ont diminué."
+                  "Après quatre semaines les questions ont diminué.",
+                  "Modifier une procuration exige un justificatif.",
+                  "Pour les symptômes urgents un avis indiquait le service de garde.",
+                  "Il manquait souvent les coordonnées."
                 ],
                 "why": "Pour les symptômes urgents un avis indiquait le service de garde."
               },
@@ -763,13 +763,13 @@
                 "prompt": "Gap 14",
                 "options": [
                   "Requests arrived faster than expected.",
-                  "Contact details were often missing.",
-                  "Changing authorisation requires proof.",
-                  "Urgent symptoms triggered a notice about emergency services.",
+                  "Appointments become binding only on confirmation from the practice.",
                   "A required callback-time field was therefore added.",
                   "Staff still checked every request personally.",
-                  "Appointments become binding only on confirmation from the practice.",
-                  "After four weeks follow-up questions fell."
+                  "After four weeks follow-up questions fell.",
+                  "Changing authorisation requires proof.",
+                  "Urgent symptoms triggered a notice about emergency services.",
+                  "Contact details were often missing."
                 ],
                 "why": "Urgent symptoms triggered a notice about emergency services."
               },
@@ -777,13 +777,13 @@
                 "prompt": "الفراغ 14",
                 "options": [
                   "وصلت الطلبات أسرع من المتوقع.",
-                  "غابت غالبا معلومات الاتصال.",
-                  "يتطلب تعديل التفويض إثباتا.",
-                  "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.",
+                  "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
                   "لذلك أضيف حقل إلزامي لمواعيد الاتصال.",
                   "ظل الموظفون يراجعون كل طلب شخصيا.",
-                  "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
-                  "بعد أربعة أسابيع قلت الاستفسارات."
+                  "بعد أربعة أسابيع قلت الاستفسارات.",
+                  "يتطلب تعديل التفويض إثباتا.",
+                  "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.",
+                  "غابت غالبا معلومات الاتصال."
                 ],
                 "why": "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ."
               }
@@ -794,15 +794,15 @@
             "prompt": "Lücke 15",
             "options": [
               "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
-              "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
               "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
-              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
-              "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
+              "Nach vier Wochen sank die Zahl der Rückfragen.",
               "Die Anfragen gingen schneller ein als erwartet.",
               "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
-              "Nach vier Wochen sank die Zahl der Rückfragen."
+              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
+              "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
+              "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich."
             ],
-            "answer": 7,
+            "answer": 2,
             "why": "Nach vier Wochen sank die Zahl der Rückfragen.",
             "evidence": "Nach vier Wochen sank die Zahl der Rückfragen.",
             "translations": {
@@ -810,13 +810,13 @@
                 "prompt": "Lacune 15",
                 "options": [
                   "Pour les symptômes urgents un avis indiquait le service de garde.",
-                  "Le personnel continuait à vérifier chaque demande.",
                   "Seul un message du cabinet confirme le rendez-vous.",
-                  "Un champ obligatoire pour les rappels a donc été ajouté.",
-                  "Modifier une procuration exige un justificatif.",
+                  "Après quatre semaines les questions ont diminué.",
                   "Les demandes sont arrivées plus vite que prévu.",
                   "Il manquait souvent les coordonnées.",
-                  "Après quatre semaines les questions ont diminué."
+                  "Un champ obligatoire pour les rappels a donc été ajouté.",
+                  "Le personnel continuait à vérifier chaque demande.",
+                  "Modifier une procuration exige un justificatif."
                 ],
                 "why": "Après quatre semaines les questions ont diminué."
               },
@@ -824,13 +824,13 @@
                 "prompt": "Gap 15",
                 "options": [
                   "Urgent symptoms triggered a notice about emergency services.",
-                  "Staff still checked every request personally.",
                   "Appointments become binding only on confirmation from the practice.",
-                  "A required callback-time field was therefore added.",
-                  "Changing authorisation requires proof.",
+                  "After four weeks follow-up questions fell.",
                   "Requests arrived faster than expected.",
                   "Contact details were often missing.",
-                  "After four weeks follow-up questions fell."
+                  "A required callback-time field was therefore added.",
+                  "Staff still checked every request personally.",
+                  "Changing authorisation requires proof."
                 ],
                 "why": "After four weeks follow-up questions fell."
               },
@@ -838,13 +838,13 @@
                 "prompt": "الفراغ 15",
                 "options": [
                   "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.",
-                  "ظل الموظفون يراجعون كل طلب شخصيا.",
                   "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
-                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال.",
-                  "يتطلب تعديل التفويض إثباتا.",
+                  "بعد أربعة أسابيع قلت الاستفسارات.",
                   "وصلت الطلبات أسرع من المتوقع.",
                   "غابت غالبا معلومات الاتصال.",
-                  "بعد أربعة أسابيع قلت الاستفسارات."
+                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال.",
+                  "ظل الموظفون يراجعون كل طلب شخصيا.",
+                  "يتطلب تعديل التفويض إثباتا."
                 ],
                 "why": "بعد أربعة أسابيع قلت الاستفسارات."
               }
@@ -855,7 +855,7 @@
           "fr": {
             "instruction": "Quels passages complètent le texte ? Deux restent inutilisés.",
             "texts": [
-              "Le cabinet a d’abord testé un formulaire de rendez-vous. [10] [11] [12] [13] [14] [15] Le cabinet décidera à l’automne de le garder."
+              "Le cabinet a d’abord testé un formulaire de rendez-vous. [10] L’accès numérique ne garantissait pas des données complètes. [11] Des informations manquaient surtout pour les rappels. [12] Le formulaire aide sans remplacer le contrôle humain. [13] Un avis particulier était nécessaire en cas d’urgence. [14] La première analyse a montré un allègement. [15] Le cabinet décidera à l’automne de le garder."
             ],
             "titles": [
               "Conseil de santé numérique"
@@ -864,7 +864,7 @@
           "en": {
             "instruction": "Which sentences fill the gaps? Two remain unused.",
             "texts": [
-              "The practice first tested an appointment request form. [10] [11] [12] [13] [14] [15] The practice will decide in autumn whether to keep it."
+              "The practice first tested an appointment request form. [10] Digital access alone did not guarantee complete details. [11] Important callback details were often missing. [12] The form was to help without replacing personal review. [13] Urgent cases needed a special notice. [14] The first review showed reduced workload. [15] The practice will decide in autumn whether to keep it."
             ],
             "titles": [
               "Digital health advice"
@@ -873,7 +873,7 @@
           "ar": {
             "instruction": "أي الجمل تكمل الفراغات؟ تبقى جملتان.",
             "texts": [
-              "اختبر العيادة أولا استمارة لطلب موعد. [10] [11] [12] [13] [14] [15] تقرر العيادة خريفا إن كانت ستبقي الاستمارة."
+              "اختبر العيادة أولا استمارة لطلب موعد. [10] لم يضمن الوصول الرقمي اكتمال البيانات. [11] افتقدت معلومات مهمة للاتصالات الراجعة. [12] كان الغرض المساعدة دون استبدال المراجعة الشخصية. [13] احتاجت الحالات العاجلة تنبيها خاصا. [14] أظهرت المراجعة الأولى انخفاض العبء. [15] تقرر العيادة خريفا إن كانت ستبقي الاستمارة."
             ],
             "titles": [
               "الاستشارة الصحية الرقمية"
@@ -883,7 +883,7 @@
         "texts": [
           {
             "title": "Digitale Gesundheitsberatung",
-            "body": "Die Praxis testete zunächst ein Formular für Terminwünsche. [10] [11] [12] [13] [14] [15] Ob das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst."
+            "body": "Die Praxis testete zunächst ein Formular für Terminwünsche. [10] Der digitale Zugang allein garantierte noch keine vollständigen Angaben. [11] Besonders für Rückrufe fehlten wichtige Informationen. [12] Das Formular sollte helfen, ohne die persönliche Prüfung zu ersetzen. [13] Für dringende Fälle war ein besonderer Hinweis nötig. [14] Die erste Auswertung zeigte eine Entlastung. [15] Ob das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst."
           }
         ]
       },
@@ -895,38 +895,38 @@
             "id": "goethe-b2-m09-16",
             "prompt": "verbindliche Termine",
             "options": [
-              "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
+              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
               "Nachrichten enthalten keine Diagnosen.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung."
+              "Die Praxis antwortet werktags innerhalb von zwei Tagen."
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
             "evidence": "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
             "translations": {
               "fr": {
                 "prompt": "rendez-vous valides",
                 "options": [
-                  "Le cabinet répond sous deux jours ouvrés.",
+                  "Le portail ne confirme aucun rendez-vous sans validation.",
                   "Les messages ne contiennent pas de diagnostics.",
-                  "Le portail ne confirme aucun rendez-vous sans validation."
+                  "Le cabinet répond sous deux jours ouvrés."
                 ],
                 "why": "Le portail ne confirme aucun rendez-vous sans validation."
               },
               "en": {
                 "prompt": "binding appointments",
                 "options": [
-                  "The practice replies within two working days.",
+                  "The portal gives no binding appointment without confirmation.",
                   "Messages contain no diagnoses.",
-                  "The portal gives no binding appointment without confirmation."
+                  "The practice replies within two working days."
                 ],
                 "why": "The portal gives no binding appointment without confirmation."
               },
               "ar": {
                 "prompt": "مواعيد ملزمة",
                 "options": [
-                  "ترد العيادة خلال يومي عمل.",
+                  "لا تمنح البوابة موعدا ملزما دون تأكيد.",
                   "لا تتضمن الرسائل تشخيصات.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد."
+                  "ترد العيادة خلال يومي عمل."
                 ],
                 "why": "لا تمنح البوابة موعدا ملزما دون تأكيد."
               }
@@ -977,38 +977,38 @@
             "id": "goethe-b2-m09-18",
             "prompt": "Nachrichteninhalt",
             "options": [
+              "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
               "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Nachrichten enthalten keine Diagnosen.",
-              "Die Praxis antwortet werktags innerhalb von zwei Tagen."
+              "Nachrichten enthalten keine Diagnosen."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Nachrichten enthalten keine Diagnosen.",
             "evidence": "Nachrichten enthalten keine Diagnosen.",
             "translations": {
               "fr": {
                 "prompt": "contenu messages",
                 "options": [
+                  "Le cabinet répond sous deux jours ouvrés.",
                   "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "Les messages ne contiennent pas de diagnostics.",
-                  "Le cabinet répond sous deux jours ouvrés."
+                  "Les messages ne contiennent pas de diagnostics."
                 ],
                 "why": "Les messages ne contiennent pas de diagnostics."
               },
               "en": {
                 "prompt": "message content",
                 "options": [
+                  "The practice replies within two working days.",
                   "The portal gives no binding appointment without confirmation.",
-                  "Messages contain no diagnoses.",
-                  "The practice replies within two working days."
+                  "Messages contain no diagnoses."
                 ],
                 "why": "Messages contain no diagnoses."
               },
               "ar": {
                 "prompt": "محتوى الرسائل",
                 "options": [
+                  "ترد العيادة خلال يومي عمل.",
                   "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "لا تتضمن الرسائل تشخيصات.",
-                  "ترد العيادة خلال يومي عمل."
+                  "لا تتضمن الرسائل تشخيصات."
                 ],
                 "why": "لا تتضمن الرسائل تشخيصات."
               }
@@ -1018,38 +1018,38 @@
             "id": "goethe-b2-m09-19",
             "prompt": "Vollmachtenprüfung",
             "options": [
-              "Eine telefonische Buchung bleibt möglich.",
+              "Vollmachten müssen vorab geprüft werden.",
               "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
-              "Vollmachten müssen vorab geprüft werden."
+              "Eine telefonische Buchung bleibt möglich."
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Vollmachten müssen vorab geprüft werden.",
             "evidence": "Vollmachten müssen vorab geprüft werden.",
             "translations": {
               "fr": {
                 "prompt": "contrôle procurations",
                 "options": [
-                  "La réservation téléphonique reste possible.",
+                  "Les procurations sont vérifiées à l’avance.",
                   "En cas de panne le numéro du site fait foi.",
-                  "Les procurations sont vérifiées à l’avance."
+                  "La réservation téléphonique reste possible."
                 ],
                 "why": "Les procurations sont vérifiées à l’avance."
               },
               "en": {
                 "prompt": "authorisation checks",
                 "options": [
-                  "Telephone booking remains possible.",
+                  "Authorisations must be checked in advance.",
                   "If the system fails use the number on the website.",
-                  "Authorisations must be checked in advance."
+                  "Telephone booking remains possible."
                 ],
                 "why": "Authorisations must be checked in advance."
               },
               "ar": {
                 "prompt": "فحص التفويض",
                 "options": [
-                  "يبقى الحجز الهاتفي متاحا.",
+                  "تراجع التفويضات مسبقا.",
                   "عند العطل يستخدم رقم الموقع.",
-                  "تراجع التفويضات مسبقا."
+                  "يبقى الحجز الهاتفي متاحا."
                 ],
                 "why": "تراجع التفويضات مسبقا."
               }
@@ -1100,38 +1100,38 @@
             "id": "goethe-b2-m09-21",
             "prompt": "Systemausfall",
             "options": [
-              "Eine telefonische Buchung bleibt möglich.",
+              "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
               "Vollmachten müssen vorab geprüft werden.",
-              "Bei einem Systemausfall gilt die Telefonnummer auf der Website."
+              "Eine telefonische Buchung bleibt möglich."
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
             "evidence": "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
             "translations": {
               "fr": {
                 "prompt": "panne",
                 "options": [
-                  "La réservation téléphonique reste possible.",
+                  "En cas de panne le numéro du site fait foi.",
                   "Les procurations sont vérifiées à l’avance.",
-                  "En cas de panne le numéro du site fait foi."
+                  "La réservation téléphonique reste possible."
                 ],
                 "why": "En cas de panne le numéro du site fait foi."
               },
               "en": {
                 "prompt": "system failure",
                 "options": [
-                  "Telephone booking remains possible.",
+                  "If the system fails use the number on the website.",
                   "Authorisations must be checked in advance.",
-                  "If the system fails use the number on the website."
+                  "Telephone booking remains possible."
                 ],
                 "why": "If the system fails use the number on the website."
               },
               "ar": {
                 "prompt": "عطل النظام",
                 "options": [
-                  "يبقى الحجز الهاتفي متاحا.",
+                  "عند العطل يستخدم رقم الموقع.",
                   "تراجع التفويضات مسبقا.",
-                  "عند العطل يستخدم رقم الموقع."
+                  "يبقى الحجز الهاتفي متاحا."
                 ],
                 "why": "عند العطل يستخدم رقم الموقع."
               }
@@ -1142,7 +1142,7 @@
           "fr": {
             "instruction": "Quelle proposition répond à la question selon le rapport ?",
             "texts": [
-              "Le portail ne confirme aucun rendez-vous sans validation. La réservation téléphonique reste possible. Les messages ne contiennent pas de diagnostics. Les procurations sont vérifiées à l’avance. Le cabinet répond sous deux jours ouvrés. En cas de panne le numéro du site fait foi."
+              "Le cabinet veut traiter les demandes courantes en ligne tout en gardant un accueil humain. L’équipe a discuté des procédures. Le portail ne confirme aucun rendez-vous sans validation. La réservation téléphonique reste possible. Les messages ne contiennent pas de diagnostics. Les procurations sont vérifiées à l’avance. Le cabinet répond sous deux jours ouvrés. En cas de panne le numéro du site fait foi."
             ],
             "titles": [
               "Conseil de santé numérique"
@@ -1151,7 +1151,7 @@
           "en": {
             "instruction": "Which statement answers the question according to the report?",
             "texts": [
-              "The portal gives no binding appointment without confirmation. Telephone booking remains possible. Messages contain no diagnoses. Authorisations must be checked in advance. The practice replies within two working days. If the system fails use the number on the website."
+              "The practice wants routine enquiries online while keeping personal advice available. Staff discussed procedures before launch. The portal gives no binding appointment without confirmation. Telephone booking remains possible. Messages contain no diagnoses. Authorisations must be checked in advance. The practice replies within two working days. If the system fails use the number on the website."
             ],
             "titles": [
               "Digital health advice"
@@ -1160,7 +1160,7 @@
           "ar": {
             "instruction": "أي عبارة تجيب عن السؤال وفق التقرير؟",
             "texts": [
-              "لا تمنح البوابة موعدا ملزما دون تأكيد. يبقى الحجز الهاتفي متاحا. لا تتضمن الرسائل تشخيصات. تراجع التفويضات مسبقا. ترد العيادة خلال يومي عمل. عند العطل يستخدم رقم الموقع."
+              "تريد العيادة معالجة الطلبات الروتينية رقميا مع إبقاء الاستشارة الشخصية. ناقش الفريق الإجراءات قبل البدء. لا تمنح البوابة موعدا ملزما دون تأكيد. يبقى الحجز الهاتفي متاحا. لا تتضمن الرسائل تشخيصات. تراجع التفويضات مسبقا. ترد العيادة خلال يومي عمل. عند العطل يستخدم رقم الموقع."
             ],
             "titles": [
               "الاستشارة الصحية الرقمية"
@@ -1170,7 +1170,7 @@
         "texts": [
           {
             "title": "Digitale Gesundheitsberatung",
-            "body": "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung. Eine telefonische Buchung bleibt möglich. Nachrichten enthalten keine Diagnosen. Vollmachten müssen vorab geprüft werden. Die Praxis antwortet werktags innerhalb von zwei Tagen. Bei einem Systemausfall gilt die Telefonnummer auf der Website."
+            "body": "Die Praxis möchte Routineanfragen digital bearbeiten, während persönliche Beratung erreichbar bleibt. Vor dem Start wurden die Abläufe mit dem Team besprochen. Das Portal vergibt keine verbindlichen Termine ohne Bestätigung. Eine telefonische Buchung bleibt möglich. Nachrichten enthalten keine Diagnosen. Vollmachten müssen vorab geprüft werden. Die Praxis antwortet werktags innerhalb von zwei Tagen. Bei einem Systemausfall gilt die Telefonnummer auf der Website."
           }
         ]
       },
@@ -1183,12 +1183,12 @@
             "prompt": "persönlicher Kontakt",
             "options": [
               "a",
+              "f",
+              "g",
+              "d",
               "c",
               "b",
-              "d",
-              "g",
-              "e",
-              "f"
+              "e"
             ],
             "answer": 0,
             "why": "Ein Portal darf persönliche Beratung nicht verdrängen.",
@@ -1198,12 +1198,12 @@
                 "prompt": "contact personnel",
                 "options": [
                   "a",
+                  "f",
+                  "g",
+                  "d",
                   "c",
                   "b",
-                  "d",
-                  "g",
-                  "e",
-                  "f"
+                  "e"
                 ],
                 "why": "Le portail ne doit pas remplacer le conseil personnel."
               },
@@ -1211,12 +1211,12 @@
                 "prompt": "personal contact",
                 "options": [
                   "a",
+                  "f",
+                  "g",
+                  "d",
                   "c",
                   "b",
-                  "d",
-                  "g",
-                  "e",
-                  "f"
+                  "e"
                 ],
                 "why": "A portal must not displace personal advice."
               },
@@ -1224,12 +1224,12 @@
                 "prompt": "تواصل شخصي",
                 "options": [
                   "a",
+                  "f",
+                  "g",
+                  "d",
                   "c",
                   "b",
-                  "d",
-                  "g",
-                  "e",
-                  "f"
+                  "e"
                 ],
                 "why": "لا ينبغي أن تزيح البوابة المشورة الشخصية."
               }
@@ -1239,54 +1239,54 @@
             "id": "goethe-b2-m09-23",
             "prompt": "Speicherfristen",
             "options": [
-              "a",
               "d",
               "e",
               "b",
               "g",
+              "c",
               "f",
-              "c"
+              "a"
             ],
-            "answer": 3,
+            "answer": 2,
             "why": "Kurze Speicherfristen stärken das Vertrauen.",
             "evidence": "Kurze Speicherfristen stärken das Vertrauen.",
             "translations": {
               "fr": {
                 "prompt": "durées de stockage",
                 "options": [
-                  "a",
                   "d",
                   "e",
                   "b",
                   "g",
+                  "c",
                   "f",
-                  "c"
+                  "a"
                 ],
                 "why": "Des délais courts renforcent la confiance."
               },
               "en": {
                 "prompt": "retention",
                 "options": [
-                  "a",
                   "d",
                   "e",
                   "b",
                   "g",
+                  "c",
                   "f",
-                  "c"
+                  "a"
                 ],
                 "why": "Short retention periods build trust."
               },
               "ar": {
                 "prompt": "مدة الحفظ",
                 "options": [
-                  "a",
                   "d",
                   "e",
                   "b",
                   "g",
+                  "c",
                   "f",
-                  "c"
+                  "a"
                 ],
                 "why": "تعزز مدد الحفظ القصيرة الثقة."
               }
@@ -1296,54 +1296,54 @@
             "id": "goethe-b2-m09-24",
             "prompt": "Pflichtfelder",
             "options": [
+              "d",
               "e",
-              "b",
-              "c",
               "a",
+              "c",
+              "b",
               "g",
-              "f",
-              "d"
+              "f"
             ],
-            "answer": 2,
+            "answer": 3,
             "why": "Ein Pflichtfeld kann Rückfragen reduzieren.",
             "evidence": "Ein Pflichtfeld kann Rückfragen reduzieren.",
             "translations": {
               "fr": {
                 "prompt": "champs obligatoires",
                 "options": [
+                  "d",
                   "e",
-                  "b",
-                  "c",
                   "a",
+                  "c",
+                  "b",
                   "g",
-                  "f",
-                  "d"
+                  "f"
                 ],
                 "why": "Un champ obligatoire réduit les relances."
               },
               "en": {
                 "prompt": "required fields",
                 "options": [
+                  "d",
                   "e",
-                  "b",
-                  "c",
                   "a",
+                  "c",
+                  "b",
                   "g",
-                  "f",
-                  "d"
+                  "f"
                 ],
                 "why": "A required field can reduce follow-ups."
               },
               "ar": {
                 "prompt": "حقول إلزامية",
                 "options": [
+                  "d",
                   "e",
-                  "b",
-                  "c",
                   "a",
+                  "c",
+                  "b",
                   "g",
-                  "f",
-                  "d"
+                  "f"
                 ],
                 "why": "قد يقلل الحقل الإلزامي الاستفسارات."
               }
@@ -1354,14 +1354,14 @@
             "prompt": "Vollmachten",
             "options": [
               "b",
-              "g",
-              "d",
+              "f",
               "e",
+              "d",
+              "g",
               "c",
-              "a",
-              "f"
+              "a"
             ],
-            "answer": 2,
+            "answer": 3,
             "why": "Angehörige brauchen klare Regeln für Vollmachten.",
             "evidence": "Angehörige brauchen klare Regeln für Vollmachten.",
             "translations": {
@@ -1369,12 +1369,12 @@
                 "prompt": "procurations",
                 "options": [
                   "b",
-                  "g",
-                  "d",
+                  "f",
                   "e",
+                  "d",
+                  "g",
                   "c",
-                  "a",
-                  "f"
+                  "a"
                 ],
                 "why": "Les proches ont besoin de règles claires sur les procurations."
               },
@@ -1382,12 +1382,12 @@
                 "prompt": "authorisations",
                 "options": [
                   "b",
-                  "g",
-                  "d",
+                  "f",
                   "e",
+                  "d",
+                  "g",
                   "c",
-                  "a",
-                  "f"
+                  "a"
                 ],
                 "why": "Relatives need clear authorisation rules."
               },
@@ -1395,12 +1395,12 @@
                 "prompt": "تفويضات",
                 "options": [
                   "b",
-                  "g",
-                  "d",
+                  "f",
                   "e",
+                  "d",
+                  "g",
                   "c",
-                  "a",
-                  "f"
+                  "a"
                 ],
                 "why": "يحتاج الأقارب قواعد تفويض واضحة."
               }
@@ -1410,54 +1410,54 @@
             "id": "goethe-b2-m09-26",
             "prompt": "dringende Fälle",
             "options": [
-              "f",
-              "e",
+              "g",
               "a",
-              "d",
-              "b",
               "c",
-              "g"
+              "f",
+              "d",
+              "e",
+              "b"
             ],
-            "answer": 1,
+            "answer": 5,
             "why": "Dringende Fälle gehören nicht in eine normale Warteschlange.",
             "evidence": "Dringende Fälle gehören nicht in eine normale Warteschlange.",
             "translations": {
               "fr": {
                 "prompt": "urgences",
                 "options": [
-                  "f",
-                  "e",
+                  "g",
                   "a",
-                  "d",
-                  "b",
                   "c",
-                  "g"
+                  "f",
+                  "d",
+                  "e",
+                  "b"
                 ],
                 "why": "Les urgences ne vont pas dans une file ordinaire."
               },
               "en": {
                 "prompt": "urgent cases",
                 "options": [
-                  "f",
-                  "e",
+                  "g",
                   "a",
-                  "d",
-                  "b",
                   "c",
-                  "g"
+                  "f",
+                  "d",
+                  "e",
+                  "b"
                 ],
                 "why": "Urgent cases do not belong in a normal queue."
               },
               "ar": {
                 "prompt": "حالات عاجلة",
                 "options": [
-                  "f",
-                  "e",
+                  "g",
                   "a",
-                  "d",
-                  "b",
                   "c",
-                  "g"
+                  "f",
+                  "d",
+                  "e",
+                  "b"
                 ],
                 "why": "لا توضع الحالات العاجلة في طابور عادي."
               }
@@ -1467,54 +1467,54 @@
             "id": "goethe-b2-m09-27",
             "prompt": "ältere Geräte",
             "options": [
-              "f",
-              "c",
-              "g",
               "b",
               "d",
+              "a",
+              "f",
+              "g",
               "e",
-              "a"
+              "c"
             ],
-            "answer": 0,
+            "answer": 3,
             "why": "Eine App sollte auch mit älteren Geräten funktionieren.",
             "evidence": "Eine App sollte auch mit älteren Geräten funktionieren.",
             "translations": {
               "fr": {
                 "prompt": "anciens appareils",
                 "options": [
-                  "f",
-                  "c",
-                  "g",
                   "b",
                   "d",
+                  "a",
+                  "f",
+                  "g",
                   "e",
-                  "a"
+                  "c"
                 ],
                 "why": "Une application devrait fonctionner sur les anciens appareils."
               },
               "en": {
                 "prompt": "older devices",
                 "options": [
-                  "f",
-                  "c",
-                  "g",
                   "b",
                   "d",
+                  "a",
+                  "f",
+                  "g",
                   "e",
-                  "a"
+                  "c"
                 ],
                 "why": "An app should work on older devices."
               },
               "ar": {
                 "prompt": "أجهزة قديمة",
                 "options": [
-                  "f",
-                  "c",
-                  "g",
                   "b",
                   "d",
+                  "a",
+                  "f",
+                  "g",
                   "e",
-                  "a"
+                  "c"
                 ],
                 "why": "ينبغي أن يعمل التطبيق على الأجهزة القديمة."
               }
@@ -1619,48 +1619,64 @@
       },
       {
         "title": "Teil 5 · Regelungen",
-        "instruction": "Welche Regel passt zur Situation? Eine Regel bleibt übrig.",
+        "instruction": "Welche Überschrift passt zum Absatz? Fünf Überschriften bleiben übrig.",
         "questions": [
           {
             "id": "goethe-b2-m09-28",
             "prompt": "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
             "options": [
-              "c",
-              "a",
-              "b",
-              "d"
+              "Vollmachtenprüfung",
+              "Notdienst",
+              "Vollmachtsänderung",
+              "Telefonbuchung",
+              "persönlicher Kontakt",
+              "Terminbestätigung",
+              "verbindliche Termine",
+              "Nachrichteninhalt"
             ],
-            "answer": 1,
+            "answer": 5,
             "why": "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
             "evidence": "Termine werden erst durch eine Nachricht der Praxis verbindlich.",
             "translations": {
               "fr": {
                 "prompt": "Seul un message du cabinet confirme le rendez-vous.",
                 "options": [
-                  "c",
-                  "a",
-                  "b",
-                  "d"
+                  "contrôle procurations",
+                  "garde",
+                  "modification procuration",
+                  "réservation téléphone",
+                  "contact personnel",
+                  "confirmation rendez-vous",
+                  "rendez-vous valides",
+                  "contenu messages"
                 ],
                 "why": "Seul un message du cabinet confirme le rendez-vous."
               },
               "en": {
                 "prompt": "Appointments become binding only on confirmation from the practice.",
                 "options": [
-                  "c",
-                  "a",
-                  "b",
-                  "d"
+                  "authorisation checks",
+                  "emergency service",
+                  "authorisation change",
+                  "phone booking",
+                  "personal contact",
+                  "appointment confirmation",
+                  "binding appointments",
+                  "message content"
                 ],
                 "why": "Appointments become binding only on confirmation from the practice."
               },
               "ar": {
                 "prompt": "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
                 "options": [
-                  "c",
-                  "a",
-                  "b",
-                  "d"
+                  "فحص التفويض",
+                  "الطوارئ",
+                  "تغيير التفويض",
+                  "حجز هاتفي",
+                  "تواصل شخصي",
+                  "تأكيد الموعد",
+                  "مواعيد ملزمة",
+                  "محتوى الرسائل"
                 ],
                 "why": "لا يصبح الموعد ملزما إلا برسالة من العيادة."
               }
@@ -1670,42 +1686,58 @@
             "id": "goethe-b2-m09-29",
             "prompt": "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
             "options": [
-              "a",
-              "b",
-              "d",
-              "c"
+              "Vollmachtsänderung",
+              "Notdienst",
+              "Terminbestätigung",
+              "verbindliche Termine",
+              "Nachrichteninhalt",
+              "Telefonbuchung",
+              "persönlicher Kontakt",
+              "Vollmachtenprüfung"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
             "evidence": "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich.",
             "translations": {
               "fr": {
                 "prompt": "Modifier une procuration exige un justificatif.",
                 "options": [
-                  "a",
-                  "b",
-                  "d",
-                  "c"
+                  "modification procuration",
+                  "garde",
+                  "confirmation rendez-vous",
+                  "rendez-vous valides",
+                  "contenu messages",
+                  "réservation téléphone",
+                  "contact personnel",
+                  "contrôle procurations"
                 ],
                 "why": "Modifier une procuration exige un justificatif."
               },
               "en": {
                 "prompt": "Changing authorisation requires proof.",
                 "options": [
-                  "a",
-                  "b",
-                  "d",
-                  "c"
+                  "authorisation change",
+                  "emergency service",
+                  "appointment confirmation",
+                  "binding appointments",
+                  "message content",
+                  "phone booking",
+                  "personal contact",
+                  "authorisation checks"
                 ],
                 "why": "Changing authorisation requires proof."
               },
               "ar": {
                 "prompt": "يتطلب تعديل التفويض إثباتا.",
                 "options": [
-                  "a",
-                  "b",
-                  "d",
-                  "c"
+                  "تغيير التفويض",
+                  "الطوارئ",
+                  "تأكيد الموعد",
+                  "مواعيد ملزمة",
+                  "محتوى الرسائل",
+                  "حجز هاتفي",
+                  "تواصل شخصي",
+                  "فحص التفويض"
                 ],
                 "why": "يتطلب تعديل التفويض إثباتا."
               }
@@ -1715,42 +1747,58 @@
             "id": "goethe-b2-m09-30",
             "prompt": "Bei akuten Beschwerden ist der telefonische Notdienst zu kontaktieren.",
             "options": [
-              "b",
-              "d",
-              "a",
-              "c"
+              "Nachrichteninhalt",
+              "Vollmachtenprüfung",
+              "verbindliche Termine",
+              "Terminbestätigung",
+              "Telefonbuchung",
+              "persönlicher Kontakt",
+              "Vollmachtsänderung",
+              "Notdienst"
             ],
-            "answer": 3,
+            "answer": 7,
             "why": "Bei akuten Beschwerden ist der telefonische Notdienst zu kontaktieren.",
             "evidence": "Bei akuten Beschwerden ist der telefonische Notdienst zu kontaktieren.",
             "translations": {
               "fr": {
                 "prompt": "Pour les symptômes aigus, appeler le service de garde.",
                 "options": [
-                  "b",
-                  "d",
-                  "a",
-                  "c"
+                  "contenu messages",
+                  "contrôle procurations",
+                  "rendez-vous valides",
+                  "confirmation rendez-vous",
+                  "réservation téléphone",
+                  "contact personnel",
+                  "modification procuration",
+                  "garde"
                 ],
                 "why": "Pour les symptômes aigus, appeler le service de garde."
               },
               "en": {
                 "prompt": "For acute symptoms contact the emergency service by phone.",
                 "options": [
-                  "b",
-                  "d",
-                  "a",
-                  "c"
+                  "message content",
+                  "authorisation checks",
+                  "binding appointments",
+                  "appointment confirmation",
+                  "phone booking",
+                  "personal contact",
+                  "authorisation change",
+                  "emergency service"
                 ],
                 "why": "For acute symptoms contact the emergency service by phone."
               },
               "ar": {
                 "prompt": "عند الأعراض الحادة اتصل بخدمة الطوارئ هاتفيا.",
                 "options": [
-                  "b",
-                  "d",
-                  "a",
-                  "c"
+                  "محتوى الرسائل",
+                  "فحص التفويض",
+                  "مواعيد ملزمة",
+                  "تأكيد الموعد",
+                  "حجز هاتفي",
+                  "تواصل شخصي",
+                  "تغيير التفويض",
+                  "الطوارئ"
                 ],
                 "why": "عند الأعراض الحادة اتصل بخدمة الطوارئ هاتفيا."
               }
@@ -1759,75 +1807,45 @@
         ],
         "translations": {
           "fr": {
-            "instruction": "Quelle règle correspond à la situation ? Une règle reste inutilisée.",
+            "instruction": "Quel titre correspond au paragraphe ? Cinq titres restent inutilisés.",
             "texts": [
-              "Seul un message du cabinet confirme le rendez-vous.",
-              "Modifier une procuration exige un justificatif.",
-              "Pour les symptômes aigus, appeler le service de garde.",
-              "Les demandes inachevées sont effacées après sept jours."
+              "a. garde\nb. contrôle procurations\nc. réservation téléphone\nd. rendez-vous valides\ne. modification procuration\nf. confirmation rendez-vous\ng. contact personnel\nh. contenu messages"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Sommaire"
             ]
           },
           "en": {
-            "instruction": "Which rule applies to the situation? One rule remains unused.",
+            "instruction": "Which heading fits the paragraph? Five headings remain unused.",
             "texts": [
-              "Appointments become binding only on confirmation from the practice.",
-              "Changing authorisation requires proof.",
-              "For acute symptoms contact the emergency service by phone.",
-              "Unfinished requests are deleted after seven days."
+              "a. emergency service\nb. authorisation checks\nc. phone booking\nd. binding appointments\ne. authorisation change\nf. appointment confirmation\ng. personal contact\nh. message content"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "Contents"
             ]
           },
           "ar": {
-            "instruction": "أي قاعدة تناسب الموقف؟ تبقى قاعدة واحدة.",
+            "instruction": "أي عنوان يناسب الفقرة؟ تبقى خمسة عناوين دون استخدام.",
             "texts": [
-              "لا يصبح الموعد ملزما إلا برسالة من العيادة.",
-              "يتطلب تعديل التفويض إثباتا.",
-              "عند الأعراض الحادة اتصل بخدمة الطوارئ هاتفيا.",
-              "تحذف الطلبات غير المكتملة بعد سبعة أيام."
+              "a. الطوارئ\nb. فحص التفويض\nc. حجز هاتفي\nd. مواعيد ملزمة\ne. تغيير التفويض\nf. تأكيد الموعد\ng. تواصل شخصي\nh. محتوى الرسائل"
             ],
             "titles": [
-              "a",
-              "b",
-              "c",
-              "d"
+              "الفهرس"
             ]
           }
         },
         "texts": [
           {
-            "title": "a",
-            "body": "Termine werden erst durch eine Nachricht der Praxis verbindlich."
-          },
-          {
-            "title": "b",
-            "body": "Für die Änderung einer Vollmacht ist ein Nachweis erforderlich."
-          },
-          {
-            "title": "c",
-            "body": "Bei akuten Beschwerden ist der telefonische Notdienst zu kontaktieren."
-          },
-          {
-            "title": "d",
-            "body": "Nicht abgeschlossene Anfragen werden nach sieben Tagen gelöscht."
+            "title": "Inhaltsverzeichnis",
+            "body": "a. Notdienst\nb. Vollmachtenprüfung\nc. Telefonbuchung\nd. verbindliche Termine\ne. Vollmachtsänderung\nf. Terminbestätigung\ng. persönlicher Kontakt\nh. Nachrichteninhalt"
           }
         ]
       }
     ]
   },
   "hoeren": {
-    "title": "Hören",
-    "skill": "Hören",
+    "title": "hoeren",
+    "skill": "hoeren",
     "minutes": 40,
     "parts": [
       {
@@ -1836,83 +1854,79 @@
         "questions": [
           {
             "id": "goethe-b2-m09-31",
-            "prompt": "verbindliche Termine",
+            "prompt": "Als Termin war Montag vorgesehen.",
             "options": [
-              "Vollmachten müssen vorab geprüft werden.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Nachrichten enthalten keine Diagnosen."
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 1,
-            "why": "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-            "evidence": "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
+            "answer": 0,
+            "why": "Hinweis für alle: Portalberatung ist für Montag vorgesehen. Es gilt: Bestätigung erforderlich.",
+            "evidence": "Hinweis für alle: Portalberatung ist für Montag vorgesehen. Es gilt: Bestätigung erforderlich.",
             "translations": {
               "fr": {
-                "prompt": "rendez-vous valides",
+                "prompt": "Le créneau prévu est lundi.",
                 "options": [
-                  "Les procurations sont vérifiées à l’avance.",
-                  "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "Les messages ne contiennent pas de diagnostics."
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Le portail ne confirme aucun rendez-vous sans validation."
+                "why": "Avis : Conseil portail est prévu pour lundi. Condition : Confirmation requise."
               },
               "en": {
-                "prompt": "binding appointments",
+                "prompt": "The scheduled time is Monday.",
                 "options": [
-                  "Authorisations must be checked in advance.",
-                  "The portal gives no binding appointment without confirmation.",
-                  "Messages contain no diagnoses."
+                  "True",
+                  "False"
                 ],
-                "why": "The portal gives no binding appointment without confirmation."
+                "why": "Notice: Portal advice is scheduled for Monday. Condition: Confirmation required."
               },
               "ar": {
-                "prompt": "مواعيد ملزمة",
+                "prompt": "الموعد المحدد هو الاثنين.",
                 "options": [
-                  "تراجع التفويضات مسبقا.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "لا تتضمن الرسائل تشخيصات."
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "لا تمنح البوابة موعدا ملزما دون تأكيد."
+                "why": "تنبيه: استشارة البوابة في الاثنين. الشرط: يلزم تأكيد."
               }
             }
           },
           {
             "id": "goethe-b2-m09-32",
-            "prompt": "Telefonbuchung",
+            "prompt": "Welcher Termin gilt für Portalberatung?",
             "options": [
-              "Vollmachten müssen vorab geprüft werden.",
-              "Nachrichten enthalten keine Diagnosen.",
-              "Eine telefonische Buchung bleibt möglich."
+              "14 Uhr",
+              "Montag",
+              "Dienstag"
             ],
-            "answer": 2,
-            "why": "Eine telefonische Buchung bleibt möglich.",
-            "evidence": "Eine telefonische Buchung bleibt möglich.",
+            "answer": 1,
+            "why": "Hinweis für alle: Portalberatung ist für Montag vorgesehen. Es gilt: Bestätigung erforderlich.",
+            "evidence": "Hinweis für alle: Portalberatung ist für Montag vorgesehen. Es gilt: Bestätigung erforderlich.",
             "translations": {
               "fr": {
-                "prompt": "réservation téléphone",
+                "prompt": "Quel créneau vaut pour Conseil portail ?",
                 "options": [
-                  "Les procurations sont vérifiées à l’avance.",
-                  "Les messages ne contiennent pas de diagnostics.",
-                  "La réservation téléphonique reste possible."
+                  "14 h",
+                  "lundi",
+                  "mardi"
                 ],
-                "why": "La réservation téléphonique reste possible."
+                "why": "Avis : Conseil portail est prévu pour lundi. Condition : Confirmation requise."
               },
               "en": {
-                "prompt": "phone booking",
+                "prompt": "When is Portal advice?",
                 "options": [
-                  "Authorisations must be checked in advance.",
-                  "Messages contain no diagnoses.",
-                  "Telephone booking remains possible."
+                  "2 pm",
+                  "Monday",
+                  "Tuesday"
                 ],
-                "why": "Telephone booking remains possible."
+                "why": "Notice: Portal advice is scheduled for Monday. Condition: Confirmation required."
               },
               "ar": {
-                "prompt": "حجز هاتفي",
+                "prompt": "متى موعد استشارة البوابة؟",
                 "options": [
-                  "تراجع التفويضات مسبقا.",
-                  "لا تتضمن الرسائل تشخيصات.",
-                  "يبقى الحجز الهاتفي متاحا."
+                  "الثانية مساء",
+                  "الاثنين",
+                  "الثلاثاء"
                 ],
-                "why": "يبقى الحجز الهاتفي متاحا."
+                "why": "تنبيه: استشارة البوابة في الاثنين. الشرط: يلزم تأكيد."
               }
             }
           }
@@ -1928,11 +1942,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung. Eine telefonische Buchung bleibt möglich.",
+        "audio_transcript": "Hinweis für alle: Portalberatung ist für Montag vorgesehen. Es gilt: Bestätigung erforderlich.",
         "audio_translations": {
-          "fr": "Le portail ne confirme aucun rendez-vous sans validation. La réservation téléphonique reste possible.",
-          "en": "The portal gives no binding appointment without confirmation. Telephone booking remains possible.",
-          "ar": "لا تمنح البوابة موعدا ملزما دون تأكيد. يبقى الحجز الهاتفي متاحا."
+          "fr": "Avis : Conseil portail est prévu pour lundi. Condition : Confirmation requise.",
+          "en": "Notice: Portal advice is scheduled for Monday. Condition: Confirmation required.",
+          "ar": "تنبيه: استشارة البوابة في الاثنين. الشرط: يلزم تأكيد."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -1945,83 +1959,79 @@
         "questions": [
           {
             "id": "goethe-b2-m09-33",
-            "prompt": "Telefonbuchung",
+            "prompt": "Als Termin war 15 Uhr vorgesehen.",
             "options": [
-              "Vollmachten müssen vorab geprüft werden.",
-              "Eine telefonische Buchung bleibt möglich.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 1,
-            "why": "Eine telefonische Buchung bleibt möglich.",
-            "evidence": "Eine telefonische Buchung bleibt möglich.",
+            "answer": 0,
+            "why": "Hinweis für alle: Telefonsprechstunde ist für 14 Uhr vorgesehen. Es gilt: Buchung möglich.",
+            "evidence": "Hinweis für alle: Telefonsprechstunde ist für 14 Uhr vorgesehen. Es gilt: Buchung möglich.",
             "translations": {
               "fr": {
-                "prompt": "réservation téléphone",
+                "prompt": "Le créneau prévu est 15 h.",
                 "options": [
-                  "Les procurations sont vérifiées à l’avance.",
-                  "La réservation téléphonique reste possible.",
-                  "Le portail ne confirme aucun rendez-vous sans validation."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "La réservation téléphonique reste possible."
+                "why": "Avis : Consultation téléphonique est prévu pour 14 h. Condition : Réservation possible."
               },
               "en": {
-                "prompt": "phone booking",
+                "prompt": "The scheduled time is 3 pm.",
                 "options": [
-                  "Authorisations must be checked in advance.",
-                  "Telephone booking remains possible.",
-                  "The portal gives no binding appointment without confirmation."
+                  "False",
+                  "True"
                 ],
-                "why": "Telephone booking remains possible."
+                "why": "Notice: Phone consultation is scheduled for 2 pm. Condition: Booking available."
               },
               "ar": {
-                "prompt": "حجز هاتفي",
+                "prompt": "الموعد المحدد هو الثالثة مساء.",
                 "options": [
-                  "تراجع التفويضات مسبقا.",
-                  "يبقى الحجز الهاتفي متاحا.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "يبقى الحجز الهاتفي متاحا."
+                "why": "تنبيه: استشارة هاتفية في الثانية مساء. الشرط: الحجز متاح."
               }
             }
           },
           {
             "id": "goethe-b2-m09-34",
-            "prompt": "Nachrichteninhalt",
+            "prompt": "Welcher Termin gilt für Telefonsprechstunde?",
             "options": [
-              "Nachrichten enthalten keine Diagnosen.",
-              "Vollmachten müssen vorab geprüft werden.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung."
+              "14 Uhr",
+              "Montag",
+              "15 Uhr"
             ],
             "answer": 0,
-            "why": "Nachrichten enthalten keine Diagnosen.",
-            "evidence": "Nachrichten enthalten keine Diagnosen.",
+            "why": "Hinweis für alle: Telefonsprechstunde ist für 14 Uhr vorgesehen. Es gilt: Buchung möglich.",
+            "evidence": "Hinweis für alle: Telefonsprechstunde ist für 14 Uhr vorgesehen. Es gilt: Buchung möglich.",
             "translations": {
               "fr": {
-                "prompt": "contenu messages",
+                "prompt": "Quel créneau vaut pour Consultation téléphonique ?",
                 "options": [
-                  "Les messages ne contiennent pas de diagnostics.",
-                  "Les procurations sont vérifiées à l’avance.",
-                  "Le portail ne confirme aucun rendez-vous sans validation."
+                  "14 h",
+                  "lundi",
+                  "15 h"
                 ],
-                "why": "Les messages ne contiennent pas de diagnostics."
+                "why": "Avis : Consultation téléphonique est prévu pour 14 h. Condition : Réservation possible."
               },
               "en": {
-                "prompt": "message content",
+                "prompt": "When is Phone consultation?",
                 "options": [
-                  "Messages contain no diagnoses.",
-                  "Authorisations must be checked in advance.",
-                  "The portal gives no binding appointment without confirmation."
+                  "2 pm",
+                  "Monday",
+                  "3 pm"
                 ],
-                "why": "Messages contain no diagnoses."
+                "why": "Notice: Phone consultation is scheduled for 2 pm. Condition: Booking available."
               },
               "ar": {
-                "prompt": "محتوى الرسائل",
+                "prompt": "متى موعد استشارة هاتفية؟",
                 "options": [
-                  "لا تتضمن الرسائل تشخيصات.",
-                  "تراجع التفويضات مسبقا.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد."
+                  "الثانية مساء",
+                  "الاثنين",
+                  "الثالثة مساء"
                 ],
-                "why": "لا تتضمن الرسائل تشخيصات."
+                "why": "تنبيه: استشارة هاتفية في الثانية مساء. الشرط: الحجز متاح."
               }
             }
           }
@@ -2037,11 +2047,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Eine telefonische Buchung bleibt möglich. Nachrichten enthalten keine Diagnosen.",
+        "audio_transcript": "Hinweis für alle: Telefonsprechstunde ist für 14 Uhr vorgesehen. Es gilt: Buchung möglich.",
         "audio_translations": {
-          "fr": "La réservation téléphonique reste possible. Les messages ne contiennent pas de diagnostics.",
-          "en": "Telephone booking remains possible. Messages contain no diagnoses.",
-          "ar": "يبقى الحجز الهاتفي متاحا. لا تتضمن الرسائل تشخيصات."
+          "fr": "Avis : Consultation téléphonique est prévu pour 14 h. Condition : Réservation possible.",
+          "en": "Notice: Phone consultation is scheduled for 2 pm. Condition: Booking available.",
+          "ar": "تنبيه: استشارة هاتفية في الثانية مساء. الشرط: الحجز متاح."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2054,83 +2064,79 @@
         "questions": [
           {
             "id": "goethe-b2-m09-35",
-            "prompt": "Nachrichteninhalt",
+            "prompt": "Als Termin war Mittwoch vorgesehen.",
             "options": [
-              "Nachrichten enthalten keine Diagnosen.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Eine telefonische Buchung bleibt möglich."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 0,
-            "why": "Nachrichten enthalten keine Diagnosen.",
-            "evidence": "Nachrichten enthalten keine Diagnosen.",
+            "answer": 1,
+            "why": "Hinweis für alle: Nachrichtenprüfung ist für Mittwoch vorgesehen. Es gilt: keine Diagnosen im Text.",
+            "evidence": "Hinweis für alle: Nachrichtenprüfung ist für Mittwoch vorgesehen. Es gilt: keine Diagnosen im Text.",
             "translations": {
               "fr": {
-                "prompt": "contenu messages",
+                "prompt": "Le créneau prévu est mercredi.",
                 "options": [
-                  "Les messages ne contiennent pas de diagnostics.",
-                  "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "La réservation téléphonique reste possible."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les messages ne contiennent pas de diagnostics."
+                "why": "Avis : Vérification messages est prévu pour mercredi. Condition : Aucun diagnostic écrit."
               },
               "en": {
-                "prompt": "message content",
+                "prompt": "The scheduled time is Wednesday.",
                 "options": [
-                  "Messages contain no diagnoses.",
-                  "The portal gives no binding appointment without confirmation.",
-                  "Telephone booking remains possible."
+                  "False",
+                  "True"
                 ],
-                "why": "Messages contain no diagnoses."
+                "why": "Notice: Message review is scheduled for Wednesday. Condition: No diagnoses in text."
               },
               "ar": {
-                "prompt": "محتوى الرسائل",
+                "prompt": "الموعد المحدد هو الأربعاء.",
                 "options": [
-                  "لا تتضمن الرسائل تشخيصات.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "يبقى الحجز الهاتفي متاحا."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "لا تتضمن الرسائل تشخيصات."
+                "why": "تنبيه: فحص الرسائل في الأربعاء. الشرط: لا تشخيص في النص."
               }
             }
           },
           {
             "id": "goethe-b2-m09-36",
-            "prompt": "Vollmachtenprüfung",
+            "prompt": "Welcher Termin gilt für Nachrichtenprüfung?",
             "options": [
-              "Eine telefonische Buchung bleibt möglich.",
-              "Vollmachten müssen vorab geprüft werden.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung."
+              "Donnerstag",
+              "Montag",
+              "Mittwoch"
             ],
-            "answer": 1,
-            "why": "Vollmachten müssen vorab geprüft werden.",
-            "evidence": "Vollmachten müssen vorab geprüft werden.",
+            "answer": 2,
+            "why": "Hinweis für alle: Nachrichtenprüfung ist für Mittwoch vorgesehen. Es gilt: keine Diagnosen im Text.",
+            "evidence": "Hinweis für alle: Nachrichtenprüfung ist für Mittwoch vorgesehen. Es gilt: keine Diagnosen im Text.",
             "translations": {
               "fr": {
-                "prompt": "contrôle procurations",
+                "prompt": "Quel créneau vaut pour Vérification messages ?",
                 "options": [
-                  "La réservation téléphonique reste possible.",
-                  "Les procurations sont vérifiées à l’avance.",
-                  "Le portail ne confirme aucun rendez-vous sans validation."
+                  "jeudi",
+                  "lundi",
+                  "mercredi"
                 ],
-                "why": "Les procurations sont vérifiées à l’avance."
+                "why": "Avis : Vérification messages est prévu pour mercredi. Condition : Aucun diagnostic écrit."
               },
               "en": {
-                "prompt": "authorisation checks",
+                "prompt": "When is Message review?",
                 "options": [
-                  "Telephone booking remains possible.",
-                  "Authorisations must be checked in advance.",
-                  "The portal gives no binding appointment without confirmation."
+                  "Thursday",
+                  "Monday",
+                  "Wednesday"
                 ],
-                "why": "Authorisations must be checked in advance."
+                "why": "Notice: Message review is scheduled for Wednesday. Condition: No diagnoses in text."
               },
               "ar": {
-                "prompt": "فحص التفويض",
+                "prompt": "متى موعد فحص الرسائل؟",
                 "options": [
-                  "يبقى الحجز الهاتفي متاحا.",
-                  "تراجع التفويضات مسبقا.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد."
+                  "الخميس",
+                  "الاثنين",
+                  "الأربعاء"
                 ],
-                "why": "تراجع التفويضات مسبقا."
+                "why": "تنبيه: فحص الرسائل في الأربعاء. الشرط: لا تشخيص في النص."
               }
             }
           }
@@ -2146,11 +2152,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Nachrichten enthalten keine Diagnosen. Vollmachten müssen vorab geprüft werden.",
+        "audio_transcript": "Hinweis für alle: Nachrichtenprüfung ist für Mittwoch vorgesehen. Es gilt: keine Diagnosen im Text.",
         "audio_translations": {
-          "fr": "Les messages ne contiennent pas de diagnostics. Les procurations sont vérifiées à l’avance.",
-          "en": "Messages contain no diagnoses. Authorisations must be checked in advance.",
-          "ar": "لا تتضمن الرسائل تشخيصات. تراجع التفويضات مسبقا."
+          "fr": "Avis : Vérification messages est prévu pour mercredi. Condition : Aucun diagnostic écrit.",
+          "en": "Notice: Message review is scheduled for Wednesday. Condition: No diagnoses in text.",
+          "ar": "تنبيه: فحص الرسائل في الأربعاء. الشرط: لا تشخيص في النص."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2163,83 +2169,79 @@
         "questions": [
           {
             "id": "goethe-b2-m09-37",
-            "prompt": "Vollmachtenprüfung",
+            "prompt": "Als Termin war 11 Uhr vorgesehen.",
             "options": [
-              "Eine telefonische Buchung bleibt möglich.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Vollmachten müssen vorab geprüft werden."
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 2,
-            "why": "Vollmachten müssen vorab geprüft werden.",
-            "evidence": "Vollmachten müssen vorab geprüft werden.",
+            "answer": 0,
+            "why": "Hinweis für alle: Vollmachtsprüfung ist für 10 Uhr vorgesehen. Es gilt: vor dem Termin.",
+            "evidence": "Hinweis für alle: Vollmachtsprüfung ist für 10 Uhr vorgesehen. Es gilt: vor dem Termin.",
             "translations": {
               "fr": {
-                "prompt": "contrôle procurations",
+                "prompt": "Le créneau prévu est 11 h.",
                 "options": [
-                  "La réservation téléphonique reste possible.",
-                  "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "Les procurations sont vérifiées à l’avance."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Les procurations sont vérifiées à l’avance."
+                "why": "Avis : Contrôle procuration est prévu pour 10 h. Condition : Avant le rendez-vous."
               },
               "en": {
-                "prompt": "authorisation checks",
+                "prompt": "The scheduled time is 11 am.",
                 "options": [
-                  "Telephone booking remains possible.",
-                  "The portal gives no binding appointment without confirmation.",
-                  "Authorisations must be checked in advance."
+                  "False",
+                  "True"
                 ],
-                "why": "Authorisations must be checked in advance."
+                "why": "Notice: Authorisation review is scheduled for 10 am. Condition: Before appointment."
               },
               "ar": {
-                "prompt": "فحص التفويض",
+                "prompt": "الموعد المحدد هو الحادية عشرة صباحا.",
                 "options": [
-                  "يبقى الحجز الهاتفي متاحا.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "تراجع التفويضات مسبقا."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "تراجع التفويضات مسبقا."
+                "why": "تنبيه: فحص التفويض في العاشرة صباحا. الشرط: قبل الموعد."
               }
             }
           },
           {
             "id": "goethe-b2-m09-38",
-            "prompt": "Antwortfrist",
+            "prompt": "Welcher Termin gilt für Vollmachtsprüfung?",
             "options": [
-              "Eine telefonische Buchung bleibt möglich.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Die Praxis antwortet werktags innerhalb von zwei Tagen."
+              "10 Uhr",
+              "Montag",
+              "11 Uhr"
             ],
-            "answer": 2,
-            "why": "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
-            "evidence": "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
+            "answer": 0,
+            "why": "Hinweis für alle: Vollmachtsprüfung ist für 10 Uhr vorgesehen. Es gilt: vor dem Termin.",
+            "evidence": "Hinweis für alle: Vollmachtsprüfung ist für 10 Uhr vorgesehen. Es gilt: vor dem Termin.",
             "translations": {
               "fr": {
-                "prompt": "délai réponse",
+                "prompt": "Quel créneau vaut pour Contrôle procuration ?",
                 "options": [
-                  "La réservation téléphonique reste possible.",
-                  "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "Le cabinet répond sous deux jours ouvrés."
+                  "10 h",
+                  "lundi",
+                  "11 h"
                 ],
-                "why": "Le cabinet répond sous deux jours ouvrés."
+                "why": "Avis : Contrôle procuration est prévu pour 10 h. Condition : Avant le rendez-vous."
               },
               "en": {
-                "prompt": "reply time",
+                "prompt": "When is Authorisation review?",
                 "options": [
-                  "Telephone booking remains possible.",
-                  "The portal gives no binding appointment without confirmation.",
-                  "The practice replies within two working days."
+                  "10 am",
+                  "Monday",
+                  "11 am"
                 ],
-                "why": "The practice replies within two working days."
+                "why": "Notice: Authorisation review is scheduled for 10 am. Condition: Before appointment."
               },
               "ar": {
-                "prompt": "مهلة الرد",
+                "prompt": "متى موعد فحص التفويض؟",
                 "options": [
-                  "يبقى الحجز الهاتفي متاحا.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "ترد العيادة خلال يومي عمل."
+                  "العاشرة صباحا",
+                  "الاثنين",
+                  "الحادية عشرة صباحا"
                 ],
-                "why": "ترد العيادة خلال يومي عمل."
+                "why": "تنبيه: فحص التفويض في العاشرة صباحا. الشرط: قبل الموعد."
               }
             }
           }
@@ -2255,11 +2257,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Vollmachten müssen vorab geprüft werden. Die Praxis antwortet werktags innerhalb von zwei Tagen.",
+        "audio_transcript": "Hinweis für alle: Vollmachtsprüfung ist für 10 Uhr vorgesehen. Es gilt: vor dem Termin.",
         "audio_translations": {
-          "fr": "Les procurations sont vérifiées à l’avance. Le cabinet répond sous deux jours ouvrés.",
-          "en": "Authorisations must be checked in advance. The practice replies within two working days.",
-          "ar": "تراجع التفويضات مسبقا. ترد العيادة خلال يومي عمل."
+          "fr": "Avis : Contrôle procuration est prévu pour 10 h. Condition : Avant le rendez-vous.",
+          "en": "Notice: Authorisation review is scheduled for 10 am. Condition: Before appointment.",
+          "ar": "تنبيه: فحص التفويض في العاشرة صباحا. الشرط: قبل الموعد."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2272,83 +2274,79 @@
         "questions": [
           {
             "id": "goethe-b2-m09-39",
-            "prompt": "Antwortfrist",
+            "prompt": "Als Termin war Freitag vorgesehen.",
             "options": [
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
-              "Eine telefonische Buchung bleibt möglich."
+              "Falsch",
+              "Richtig"
             ],
             "answer": 1,
-            "why": "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
-            "evidence": "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
+            "why": "Hinweis für alle: Ausfallservice ist für Freitag vorgesehen. Es gilt: Telefonnummer auf der Website.",
+            "evidence": "Hinweis für alle: Ausfallservice ist für Freitag vorgesehen. Es gilt: Telefonnummer auf der Website.",
             "translations": {
               "fr": {
-                "prompt": "délai réponse",
+                "prompt": "Le créneau prévu est vendredi.",
                 "options": [
-                  "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "Le cabinet répond sous deux jours ouvrés.",
-                  "La réservation téléphonique reste possible."
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Le cabinet répond sous deux jours ouvrés."
+                "why": "Avis : Service en cas de panne est prévu pour vendredi. Condition : Numéro sur le site."
               },
               "en": {
-                "prompt": "reply time",
+                "prompt": "The scheduled time is Friday.",
                 "options": [
-                  "The portal gives no binding appointment without confirmation.",
-                  "The practice replies within two working days.",
-                  "Telephone booking remains possible."
+                  "False",
+                  "True"
                 ],
-                "why": "The practice replies within two working days."
+                "why": "Notice: Outage service is scheduled for Friday. Condition: Number on website."
               },
               "ar": {
-                "prompt": "مهلة الرد",
+                "prompt": "الموعد المحدد هو الجمعة.",
                 "options": [
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "ترد العيادة خلال يومي عمل.",
-                  "يبقى الحجز الهاتفي متاحا."
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "ترد العيادة خلال يومي عمل."
+                "why": "تنبيه: خدمة الأعطال في الجمعة. الشرط: الرقم في الموقع."
               }
             }
           },
           {
             "id": "goethe-b2-m09-40",
-            "prompt": "Systemausfall",
+            "prompt": "Welcher Termin gilt für Ausfallservice?",
             "options": [
-              "Eine telefonische Buchung bleibt möglich.",
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Bei einem Systemausfall gilt die Telefonnummer auf der Website."
+              "Montag",
+              "14 Uhr",
+              "Freitag"
             ],
             "answer": 2,
-            "why": "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
-            "evidence": "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
+            "why": "Hinweis für alle: Ausfallservice ist für Freitag vorgesehen. Es gilt: Telefonnummer auf der Website.",
+            "evidence": "Hinweis für alle: Ausfallservice ist für Freitag vorgesehen. Es gilt: Telefonnummer auf der Website.",
             "translations": {
               "fr": {
-                "prompt": "panne",
+                "prompt": "Quel créneau vaut pour Service en cas de panne ?",
                 "options": [
-                  "La réservation téléphonique reste possible.",
-                  "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "En cas de panne le numéro du site fait foi."
+                  "lundi",
+                  "14 h",
+                  "vendredi"
                 ],
-                "why": "En cas de panne le numéro du site fait foi."
+                "why": "Avis : Service en cas de panne est prévu pour vendredi. Condition : Numéro sur le site."
               },
               "en": {
-                "prompt": "system failure",
+                "prompt": "When is Outage service?",
                 "options": [
-                  "Telephone booking remains possible.",
-                  "The portal gives no binding appointment without confirmation.",
-                  "If the system fails use the number on the website."
+                  "Monday",
+                  "2 pm",
+                  "Friday"
                 ],
-                "why": "If the system fails use the number on the website."
+                "why": "Notice: Outage service is scheduled for Friday. Condition: Number on website."
               },
               "ar": {
-                "prompt": "عطل النظام",
+                "prompt": "متى موعد خدمة الأعطال؟",
                 "options": [
-                  "يبقى الحجز الهاتفي متاحا.",
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "عند العطل يستخدم رقم الموقع."
+                  "الاثنين",
+                  "الثانية مساء",
+                  "الجمعة"
                 ],
-                "why": "عند العطل يستخدم رقم الموقع."
+                "why": "تنبيه: خدمة الأعطال في الجمعة. الشرط: الرقم في الموقع."
               }
             }
           }
@@ -2364,11 +2362,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Praxis antwortet werktags innerhalb von zwei Tagen. Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
+        "audio_transcript": "Hinweis für alle: Ausfallservice ist für Freitag vorgesehen. Es gilt: Telefonnummer auf der Website.",
         "audio_translations": {
-          "fr": "Le cabinet répond sous deux jours ouvrés. En cas de panne le numéro du site fait foi.",
-          "en": "The practice replies within two working days. If the system fails use the number on the website.",
-          "ar": "ترد العيادة خلال يومي عمل. عند العطل يستخدم رقم الموقع."
+          "fr": "Avis : Service en cas de panne est prévu pour vendredi. Condition : Numéro sur le site.",
+          "en": "Notice: Outage service is scheduled for Friday. Condition: Number on website.",
+          "ar": "تنبيه: خدمة الأعطال في الجمعة. الشرط: الرقم في الموقع."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -2384,8 +2382,8 @@
             "prompt": "verbindliche Termine",
             "options": [
               "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
-              "Nachrichten enthalten keine Diagnosen."
+              "Nachrichten enthalten keine Diagnosen.",
+              "Das Portal vergibt ohne Bestätigung verbindliche Termine."
             ],
             "answer": 0,
             "why": "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
@@ -2395,8 +2393,8 @@
                 "prompt": "rendez-vous valides",
                 "options": [
                   "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "Le cabinet répond sous deux jours ouvrés.",
-                  "Les messages ne contiennent pas de diagnostics."
+                  "Les messages ne contiennent pas de diagnostics.",
+                  "Le portail fixe les rendez-vous sans confirmation."
                 ],
                 "why": "Le portail ne confirme aucun rendez-vous sans validation."
               },
@@ -2404,8 +2402,8 @@
                 "prompt": "binding appointments",
                 "options": [
                   "The portal gives no binding appointment without confirmation.",
-                  "The practice replies within two working days.",
-                  "Messages contain no diagnoses."
+                  "Messages contain no diagnoses.",
+                  "The portal books binding appointments without confirmation."
                 ],
                 "why": "The portal gives no binding appointment without confirmation."
               },
@@ -2413,8 +2411,8 @@
                 "prompt": "مواعيد ملزمة",
                 "options": [
                   "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "ترد العيادة خلال يومي عمل.",
-                  "لا تتضمن الرسائل تشخيصات."
+                  "لا تتضمن الرسائل تشخيصات.",
+                  "يحجز الموقع مواعيد ملزمة دون تأكيد."
                 ],
                 "why": "لا تمنح البوابة موعدا ملزما دون تأكيد."
               }
@@ -2424,38 +2422,38 @@
             "id": "goethe-b2-m09-42",
             "prompt": "Telefonbuchung",
             "options": [
-              "Eine telefonische Buchung bleibt möglich.",
               "Vollmachten müssen vorab geprüft werden.",
-              "Bei einem Systemausfall gilt die Telefonnummer auf der Website."
+              "Eine telefonische Buchung bleibt möglich.",
+              "Telefonische Buchungen sind nicht mehr möglich."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Eine telefonische Buchung bleibt möglich.",
             "evidence": "Eine telefonische Buchung bleibt möglich.",
             "translations": {
               "fr": {
                 "prompt": "réservation téléphone",
                 "options": [
-                  "La réservation téléphonique reste possible.",
                   "Les procurations sont vérifiées à l’avance.",
-                  "En cas de panne le numéro du site fait foi."
+                  "La réservation téléphonique reste possible.",
+                  "La réservation téléphonique est supprimée."
                 ],
                 "why": "La réservation téléphonique reste possible."
               },
               "en": {
                 "prompt": "phone booking",
                 "options": [
-                  "Telephone booking remains possible.",
                   "Authorisations must be checked in advance.",
-                  "If the system fails use the number on the website."
+                  "Telephone booking remains possible.",
+                  "Telephone booking is no longer possible."
                 ],
                 "why": "Telephone booking remains possible."
               },
               "ar": {
                 "prompt": "حجز هاتفي",
                 "options": [
-                  "يبقى الحجز الهاتفي متاحا.",
                   "تراجع التفويضات مسبقا.",
-                  "عند العطل يستخدم رقم الموقع."
+                  "يبقى الحجز الهاتفي متاحا.",
+                  "لم يعد الحجز الهاتفي ممكنا."
                 ],
                 "why": "يبقى الحجز الهاتفي متاحا."
               }
@@ -2465,38 +2463,38 @@
             "id": "goethe-b2-m09-43",
             "prompt": "Nachrichteninhalt",
             "options": [
-              "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Nachrichten enthalten keine Diagnosen.",
-              "Die Praxis antwortet werktags innerhalb von zwei Tagen."
+              "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
+              "Nachrichten enthalten immer Diagnosen.",
+              "Nachrichten enthalten keine Diagnosen."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Nachrichten enthalten keine Diagnosen.",
             "evidence": "Nachrichten enthalten keine Diagnosen.",
             "translations": {
               "fr": {
                 "prompt": "contenu messages",
                 "options": [
-                  "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "Les messages ne contiennent pas de diagnostics.",
-                  "Le cabinet répond sous deux jours ouvrés."
+                  "Le cabinet répond sous deux jours ouvrés.",
+                  "Les messages contiennent toujours des diagnostics.",
+                  "Les messages ne contiennent pas de diagnostics."
                 ],
                 "why": "Les messages ne contiennent pas de diagnostics."
               },
               "en": {
                 "prompt": "message content",
                 "options": [
-                  "The portal gives no binding appointment without confirmation.",
-                  "Messages contain no diagnoses.",
-                  "The practice replies within two working days."
+                  "The practice replies within two working days.",
+                  "Messages always contain diagnoses.",
+                  "Messages contain no diagnoses."
                 ],
                 "why": "Messages contain no diagnoses."
               },
               "ar": {
                 "prompt": "محتوى الرسائل",
                 "options": [
-                  "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "لا تتضمن الرسائل تشخيصات.",
-                  "ترد العيادة خلال يومي عمل."
+                  "ترد العيادة خلال يومي عمل.",
+                  "تتضمن الرسائل التشخيص دائما.",
+                  "لا تتضمن الرسائل تشخيصات."
                 ],
                 "why": "لا تتضمن الرسائل تشخيصات."
               }
@@ -2506,38 +2504,38 @@
             "id": "goethe-b2-m09-44",
             "prompt": "Vollmachtenprüfung",
             "options": [
-              "Eine telefonische Buchung bleibt möglich.",
+              "Vollmachten müssen vorab geprüft werden.",
               "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
-              "Vollmachten müssen vorab geprüft werden."
+              "Vollmachten werden erst nach dem Termin geprüft."
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Vollmachten müssen vorab geprüft werden.",
             "evidence": "Vollmachten müssen vorab geprüft werden.",
             "translations": {
               "fr": {
                 "prompt": "contrôle procurations",
                 "options": [
-                  "La réservation téléphonique reste possible.",
+                  "Les procurations sont vérifiées à l’avance.",
                   "En cas de panne le numéro du site fait foi.",
-                  "Les procurations sont vérifiées à l’avance."
+                  "Les procurations sont vérifiées après le rendez-vous."
                 ],
                 "why": "Les procurations sont vérifiées à l’avance."
               },
               "en": {
                 "prompt": "authorisation checks",
                 "options": [
-                  "Telephone booking remains possible.",
+                  "Authorisations must be checked in advance.",
                   "If the system fails use the number on the website.",
-                  "Authorisations must be checked in advance."
+                  "Authorisations are checked after appointments."
                 ],
                 "why": "Authorisations must be checked in advance."
               },
               "ar": {
                 "prompt": "فحص التفويض",
                 "options": [
-                  "يبقى الحجز الهاتفي متاحا.",
+                  "تراجع التفويضات مسبقا.",
                   "عند العطل يستخدم رقم الموقع.",
-                  "تراجع التفويضات مسبقا."
+                  "تفحص التفويضات بعد الموعد."
                 ],
                 "why": "تراجع التفويضات مسبقا."
               }
@@ -2547,38 +2545,38 @@
             "id": "goethe-b2-m09-45",
             "prompt": "Antwortfrist",
             "options": [
-              "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
               "Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.",
-              "Nachrichten enthalten keine Diagnosen."
+              "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
+              "Die Praxis antwortet innerhalb einer Woche."
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
             "evidence": "Die Praxis antwortet werktags innerhalb von zwei Tagen.",
             "translations": {
               "fr": {
                 "prompt": "délai réponse",
                 "options": [
-                  "Le cabinet répond sous deux jours ouvrés.",
                   "Le portail ne confirme aucun rendez-vous sans validation.",
-                  "Les messages ne contiennent pas de diagnostics."
+                  "Le cabinet répond sous deux jours ouvrés.",
+                  "Le cabinet répond sous une semaine."
                 ],
                 "why": "Le cabinet répond sous deux jours ouvrés."
               },
               "en": {
                 "prompt": "reply time",
                 "options": [
-                  "The practice replies within two working days.",
                   "The portal gives no binding appointment without confirmation.",
-                  "Messages contain no diagnoses."
+                  "The practice replies within two working days.",
+                  "The practice replies within a week."
                 ],
                 "why": "The practice replies within two working days."
               },
               "ar": {
                 "prompt": "مهلة الرد",
                 "options": [
-                  "ترد العيادة خلال يومي عمل.",
                   "لا تمنح البوابة موعدا ملزما دون تأكيد.",
-                  "لا تتضمن الرسائل تشخيصات."
+                  "ترد العيادة خلال يومي عمل.",
+                  "يرد العيادة خلال أسبوع."
                 ],
                 "why": "ترد العيادة خلال يومي عمل."
               }
@@ -2589,10 +2587,10 @@
             "prompt": "Systemausfall",
             "options": [
               "Eine telefonische Buchung bleibt möglich.",
-              "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
-              "Vollmachten müssen vorab geprüft werden."
+              "Bei Ausfall gibt es keine Telefonnummer.",
+              "Bei einem Systemausfall gilt die Telefonnummer auf der Website."
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
             "evidence": "Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
             "translations": {
@@ -2600,8 +2598,8 @@
                 "prompt": "panne",
                 "options": [
                   "La réservation téléphonique reste possible.",
-                  "En cas de panne le numéro du site fait foi.",
-                  "Les procurations sont vérifiées à l’avance."
+                  "En cas de panne, aucun numéro n’est disponible.",
+                  "En cas de panne le numéro du site fait foi."
                 ],
                 "why": "En cas de panne le numéro du site fait foi."
               },
@@ -2609,8 +2607,8 @@
                 "prompt": "system failure",
                 "options": [
                   "Telephone booking remains possible.",
-                  "If the system fails use the number on the website.",
-                  "Authorisations must be checked in advance."
+                  "There is no phone number during outages.",
+                  "If the system fails use the number on the website."
                 ],
                 "why": "If the system fails use the number on the website."
               },
@@ -2618,8 +2616,8 @@
                 "prompt": "عطل النظام",
                 "options": [
                   "يبقى الحجز الهاتفي متاحا.",
-                  "عند العطل يستخدم رقم الموقع.",
-                  "تراجع التفويضات مسبقا."
+                  "لا يوجد رقم هاتفي عند العطل.",
+                  "عند العطل يستخدم رقم الموقع."
                 ],
                 "why": "عند العطل يستخدم رقم الموقع."
               }
@@ -2637,11 +2635,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Die Praxis testete zunächst ein Formular für Terminwünsche.\nDie Anfragen gingen schneller ein als erwartet.\nAllerdings fehlten oft Angaben zur Erreichbarkeit.\nDeshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.\nDie Mitarbeitenden prüften weiterhin jeden Antrag persönlich.\nBei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.\nNach vier Wochen sank die Zahl der Rückfragen.\nOb das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst.\nDas Portal vergibt keine verbindlichen Termine ohne Bestätigung.\nEine telefonische Buchung bleibt möglich.\nNachrichten enthalten keine Diagnosen.\nVollmachten müssen vorab geprüft werden.\nDie Praxis antwortet werktags innerhalb von zwei Tagen.\nBei einem Systemausfall gilt die Telefonnummer auf der Website.",
+        "audio_transcript": "A: verbindliche Termine\nB: Das Portal vergibt keine verbindlichen Termine ohne Bestätigung.\nA: Telefonbuchung\nB: Eine telefonische Buchung bleibt möglich.\nA: Nachrichteninhalt\nB: Nachrichten enthalten keine Diagnosen.\nA: Vollmachtenprüfung\nB: Vollmachten müssen vorab geprüft werden.\nA: Antwortfrist\nB: Die Praxis antwortet werktags innerhalb von zwei Tagen.\nA: Systemausfall\nB: Bei einem Systemausfall gilt die Telefonnummer auf der Website.",
         "audio_translations": {
-          "fr": "Le cabinet a d’abord testé un formulaire de rendez-vous.\nLes demandes sont arrivées plus vite que prévu.\nIl manquait souvent les coordonnées.\nUn champ obligatoire pour les rappels a donc été ajouté.\nLe personnel continuait à vérifier chaque demande.\nPour les symptômes urgents un avis indiquait le service de garde.\nAprès quatre semaines les questions ont diminué.\nLe cabinet décidera à l’automne de le garder.\nLe portail ne confirme aucun rendez-vous sans validation.\nLa réservation téléphonique reste possible.\nLes messages ne contiennent pas de diagnostics.\nLes procurations sont vérifiées à l’avance.\nLe cabinet répond sous deux jours ouvrés.\nEn cas de panne le numéro du site fait foi.",
-          "en": "The practice first tested an appointment request form.\nRequests arrived faster than expected.\nContact details were often missing.\nA required callback-time field was therefore added.\nStaff still checked every request personally.\nUrgent symptoms triggered a notice about emergency services.\nAfter four weeks follow-up questions fell.\nThe practice will decide in autumn whether to keep it.\nThe portal gives no binding appointment without confirmation.\nTelephone booking remains possible.\nMessages contain no diagnoses.\nAuthorisations must be checked in advance.\nThe practice replies within two working days.\nIf the system fails use the number on the website.",
-          "ar": "اختبر العيادة أولا استمارة لطلب موعد.\nوصلت الطلبات أسرع من المتوقع.\nغابت غالبا معلومات الاتصال.\nلذلك أضيف حقل إلزامي لمواعيد الاتصال.\nظل الموظفون يراجعون كل طلب شخصيا.\nعند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.\nبعد أربعة أسابيع قلت الاستفسارات.\nتقرر العيادة خريفا إن كانت ستبقي الاستمارة.\nلا تمنح البوابة موعدا ملزما دون تأكيد.\nيبقى الحجز الهاتفي متاحا.\nلا تتضمن الرسائل تشخيصات.\nتراجع التفويضات مسبقا.\nترد العيادة خلال يومي عمل.\nعند العطل يستخدم رقم الموقع."
+          "fr": "A: rendez-vous valides\nB: Le portail ne confirme aucun rendez-vous sans validation.\nA: réservation téléphone\nB: La réservation téléphonique reste possible.\nA: contenu messages\nB: Les messages ne contiennent pas de diagnostics.\nA: contrôle procurations\nB: Les procurations sont vérifiées à l’avance.\nA: délai réponse\nB: Le cabinet répond sous deux jours ouvrés.\nA: panne\nB: En cas de panne le numéro du site fait foi.",
+          "en": "A: binding appointments\nB: The portal gives no binding appointment without confirmation.\nA: phone booking\nB: Telephone booking remains possible.\nA: message content\nB: Messages contain no diagnoses.\nA: authorisation checks\nB: Authorisations must be checked in advance.\nA: reply time\nB: The practice replies within two working days.\nA: system failure\nB: If the system fails use the number on the website.",
+          "ar": "A: مواعيد ملزمة\nB: لا تمنح البوابة موعدا ملزما دون تأكيد.\nA: حجز هاتفي\nB: يبقى الحجز الهاتفي متاحا.\nA: محتوى الرسائل\nB: لا تتضمن الرسائل تشخيصات.\nA: فحص التفويض\nB: تراجع التفويضات مسبقا.\nA: مهلة الرد\nB: ترد العيادة خلال يومي عمل.\nA: عطل النظام\nB: عند العطل يستخدم رقم الموقع."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -2657,10 +2655,10 @@
             "prompt": "persönlicher Kontakt",
             "options": [
               "Person B",
-              "Person C",
-              "Person A"
+              "Person A",
+              "Person C"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Ein Portal darf persönliche Beratung nicht verdrängen.",
             "evidence": "Ein Portal darf persönliche Beratung nicht verdrängen.",
             "translations": {
@@ -2668,8 +2666,8 @@
                 "prompt": "contact personnel",
                 "options": [
                   "Personne B",
-                  "Personne C",
-                  "Personne A"
+                  "Personne A",
+                  "Personne C"
                 ],
                 "why": "Le portail ne doit pas remplacer le conseil personnel."
               },
@@ -2677,8 +2675,8 @@
                 "prompt": "personal contact",
                 "options": [
                   "Person B",
-                  "Person C",
-                  "Person A"
+                  "Person A",
+                  "Person C"
                 ],
                 "why": "A portal must not displace personal advice."
               },
@@ -2686,8 +2684,8 @@
                 "prompt": "تواصل شخصي",
                 "options": [
                   "الشخص B",
-                  "الشخص C",
-                  "الشخص A"
+                  "الشخص A",
+                  "الشخص C"
                 ],
                 "why": "لا ينبغي أن تزيح البوابة المشورة الشخصية."
               }
@@ -2697,19 +2695,19 @@
             "id": "goethe-b2-m09-48",
             "prompt": "Speicherfristen",
             "options": [
-              "Person C",
               "Person B",
+              "Person C",
               "Person A"
             ],
-            "answer": 1,
+            "answer": 0,
             "why": "Kurze Speicherfristen stärken das Vertrauen.",
             "evidence": "Kurze Speicherfristen stärken das Vertrauen.",
             "translations": {
               "fr": {
                 "prompt": "durées de stockage",
                 "options": [
-                  "Personne C",
                   "Personne B",
+                  "Personne C",
                   "Personne A"
                 ],
                 "why": "Des délais courts renforcent la confiance."
@@ -2717,8 +2715,8 @@
               "en": {
                 "prompt": "retention",
                 "options": [
-                  "Person C",
                   "Person B",
+                  "Person C",
                   "Person A"
                 ],
                 "why": "Short retention periods build trust."
@@ -2726,8 +2724,8 @@
               "ar": {
                 "prompt": "مدة الحفظ",
                 "options": [
-                  "الشخص C",
                   "الشخص B",
+                  "الشخص C",
                   "الشخص A"
                 ],
                 "why": "تعزز مدد الحفظ القصيرة الثقة."
@@ -2738,19 +2736,19 @@
             "id": "goethe-b2-m09-49",
             "prompt": "Pflichtfelder",
             "options": [
-              "Person C",
               "Person A",
+              "Person C",
               "Person B"
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Ein Pflichtfeld kann Rückfragen reduzieren.",
             "evidence": "Ein Pflichtfeld kann Rückfragen reduzieren.",
             "translations": {
               "fr": {
                 "prompt": "champs obligatoires",
                 "options": [
-                  "Personne C",
                   "Personne A",
+                  "Personne C",
                   "Personne B"
                 ],
                 "why": "Un champ obligatoire réduit les relances."
@@ -2758,8 +2756,8 @@
               "en": {
                 "prompt": "required fields",
                 "options": [
-                  "Person C",
                   "Person A",
+                  "Person C",
                   "Person B"
                 ],
                 "why": "A required field can reduce follow-ups."
@@ -2767,8 +2765,8 @@
               "ar": {
                 "prompt": "حقول إلزامية",
                 "options": [
-                  "الشخص C",
                   "الشخص A",
+                  "الشخص C",
                   "الشخص B"
                 ],
                 "why": "قد يقلل الحقل الإلزامي الاستفسارات."
@@ -2779,38 +2777,38 @@
             "id": "goethe-b2-m09-50",
             "prompt": "Vollmachten",
             "options": [
-              "Person B",
+              "Person A",
               "Person C",
-              "Person A"
+              "Person B"
             ],
-            "answer": 2,
+            "answer": 0,
             "why": "Angehörige brauchen klare Regeln für Vollmachten.",
             "evidence": "Angehörige brauchen klare Regeln für Vollmachten.",
             "translations": {
               "fr": {
                 "prompt": "procurations",
                 "options": [
-                  "Personne B",
+                  "Personne A",
                   "Personne C",
-                  "Personne A"
+                  "Personne B"
                 ],
                 "why": "Les proches ont besoin de règles claires sur les procurations."
               },
               "en": {
                 "prompt": "authorisations",
                 "options": [
-                  "Person B",
+                  "Person A",
                   "Person C",
-                  "Person A"
+                  "Person B"
                 ],
                 "why": "Relatives need clear authorisation rules."
               },
               "ar": {
                 "prompt": "تفويضات",
                 "options": [
-                  "الشخص B",
+                  "الشخص A",
                   "الشخص C",
-                  "الشخص A"
+                  "الشخص B"
                 ],
                 "why": "يحتاج الأقارب قواعد تفويض واضحة."
               }
@@ -2821,10 +2819,10 @@
             "prompt": "dringende Fälle",
             "options": [
               "Person A",
-              "Person C",
-              "Person B"
+              "Person B",
+              "Person C"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Dringende Fälle gehören nicht in eine normale Warteschlange.",
             "evidence": "Dringende Fälle gehören nicht in eine normale Warteschlange.",
             "translations": {
@@ -2832,8 +2830,8 @@
                 "prompt": "urgences",
                 "options": [
                   "Personne A",
-                  "Personne C",
-                  "Personne B"
+                  "Personne B",
+                  "Personne C"
                 ],
                 "why": "Les urgences ne vont pas dans une file ordinaire."
               },
@@ -2841,8 +2839,8 @@
                 "prompt": "urgent cases",
                 "options": [
                   "Person A",
-                  "Person C",
-                  "Person B"
+                  "Person B",
+                  "Person C"
                 ],
                 "why": "Urgent cases do not belong in a normal queue."
               },
@@ -2850,8 +2848,8 @@
                 "prompt": "حالات عاجلة",
                 "options": [
                   "الشخص A",
-                  "الشخص C",
-                  "الشخص B"
+                  "الشخص B",
+                  "الشخص C"
                 ],
                 "why": "لا توضع الحالات العاجلة في طابور عادي."
               }
@@ -2862,8 +2860,8 @@
             "prompt": "ältere Geräte",
             "options": [
               "Person C",
-              "Person A",
-              "Person B"
+              "Person B",
+              "Person A"
             ],
             "answer": 0,
             "why": "Eine App sollte auch mit älteren Geräten funktionieren.",
@@ -2873,8 +2871,8 @@
                 "prompt": "anciens appareils",
                 "options": [
                   "Personne C",
-                  "Personne A",
-                  "Personne B"
+                  "Personne B",
+                  "Personne A"
                 ],
                 "why": "Une application devrait fonctionner sur les anciens appareils."
               },
@@ -2882,8 +2880,8 @@
                 "prompt": "older devices",
                 "options": [
                   "Person C",
-                  "Person A",
-                  "Person B"
+                  "Person B",
+                  "Person A"
                 ],
                 "why": "An app should work on older devices."
               },
@@ -2891,8 +2889,8 @@
                 "prompt": "أجهزة قديمة",
                 "options": [
                   "الشخص C",
-                  "الشخص A",
-                  "الشخص B"
+                  "الشخص B",
+                  "الشخص A"
                 ],
                 "why": "ينبغي أن يعمل التطبيق على الأجهزة القديمة."
               }
@@ -2927,40 +2925,40 @@
         "questions": [
           {
             "id": "goethe-b2-m09-53",
-            "prompt": "Was wird in Abschnitt 1 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 1 im Mittelpunkt?",
             "options": [
-              "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
-              "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
-              "Die Praxis testete zunächst ein Formular für Terminwünsche."
+              "persönliche Prüfung",
+              "fehlende Rückrufdaten",
+              "Test des Formulars"
             ],
             "answer": 2,
             "why": "Die Praxis testete zunächst ein Formular für Terminwünsche.",
             "evidence": "Die Praxis testete zunächst ein Formular für Terminwünsche.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 1 ?",
+                "prompt": "Quel aspect est central dans la section 1 ?",
                 "options": [
-                  "Le personnel continuait à vérifier chaque demande.",
-                  "Il manquait souvent les coordonnées.",
-                  "Le cabinet a d’abord testé un formulaire de rendez-vous."
+                  "contrôle humain",
+                  "coordonnées manquantes",
+                  "test du formulaire"
                 ],
                 "why": "Le cabinet a d’abord testé un formulaire de rendez-vous."
               },
               "en": {
-                "prompt": "What does section 1 explain?",
+                "prompt": "Which aspect is central in section 1?",
                 "options": [
-                  "Staff still checked every request personally.",
-                  "Contact details were often missing.",
-                  "The practice first tested an appointment request form."
+                  "human review",
+                  "missing callback details",
+                  "form trial"
                 ],
                 "why": "The practice first tested an appointment request form."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 1؟",
+                "prompt": "ما الجانب الأساسي في القسم 1؟",
                 "options": [
-                  "ظل الموظفون يراجعون كل طلب شخصيا.",
-                  "غابت غالبا معلومات الاتصال.",
-                  "اختبر العيادة أولا استمارة لطلب موعد."
+                  "مراجعة بشرية",
+                  "نقص بيانات الاتصال",
+                  "تجربة الاستمارة"
                 ],
                 "why": "اختبر العيادة أولا استمارة لطلب موعد."
               }
@@ -2968,40 +2966,40 @@
           },
           {
             "id": "goethe-b2-m09-54",
-            "prompt": "Was wird in Abschnitt 2 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 2 im Mittelpunkt?",
             "options": [
-              "Die Anfragen gingen schneller ein als erwartet.",
-              "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
-              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt."
+              "Pflichtfeld Rückrufzeit",
+              "schneller Eingang",
+              "Hinweis bei Dringlichkeit"
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Die Anfragen gingen schneller ein als erwartet.",
             "evidence": "Die Anfragen gingen schneller ein als erwartet.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 2 ?",
+                "prompt": "Quel aspect est central dans la section 2 ?",
                 "options": [
-                  "Les demandes sont arrivées plus vite que prévu.",
-                  "Pour les symptômes urgents un avis indiquait le service de garde.",
-                  "Un champ obligatoire pour les rappels a donc été ajouté."
+                  "heure de rappel obligatoire",
+                  "arrivée rapide",
+                  "avis d’urgence"
                 ],
                 "why": "Les demandes sont arrivées plus vite que prévu."
               },
               "en": {
-                "prompt": "What does section 2 explain?",
+                "prompt": "Which aspect is central in section 2?",
                 "options": [
-                  "Requests arrived faster than expected.",
-                  "Urgent symptoms triggered a notice about emergency services.",
-                  "A required callback-time field was therefore added."
+                  "required callback time",
+                  "rapid uptake",
+                  "urgent notice"
                 ],
                 "why": "Requests arrived faster than expected."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 2؟",
+                "prompt": "ما الجانب الأساسي في القسم 2؟",
                 "options": [
-                  "وصلت الطلبات أسرع من المتوقع.",
-                  "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.",
-                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال."
+                  "وقت اتصال إلزامي",
+                  "وصول سريع",
+                  "تنبيه العجلة"
                 ],
                 "why": "وصلت الطلبات أسرع من المتوقع."
               }
@@ -3009,40 +3007,40 @@
           },
           {
             "id": "goethe-b2-m09-55",
-            "prompt": "Was wird in Abschnitt 3 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 3 im Mittelpunkt?",
             "options": [
-              "Nach vier Wochen sank die Zahl der Rückfragen.",
-              "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
-              "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich."
+              "persönliche Prüfung",
+              "weniger Rückfragen",
+              "fehlende Rückrufdaten"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
             "evidence": "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 3 ?",
+                "prompt": "Quel aspect est central dans la section 3 ?",
                 "options": [
-                  "Après quatre semaines les questions ont diminué.",
-                  "Il manquait souvent les coordonnées.",
-                  "Le personnel continuait à vérifier chaque demande."
+                  "contrôle humain",
+                  "moins de questions",
+                  "coordonnées manquantes"
                 ],
                 "why": "Il manquait souvent les coordonnées."
               },
               "en": {
-                "prompt": "What does section 3 explain?",
+                "prompt": "Which aspect is central in section 3?",
                 "options": [
-                  "After four weeks follow-up questions fell.",
-                  "Contact details were often missing.",
-                  "Staff still checked every request personally."
+                  "human review",
+                  "fewer follow-ups",
+                  "missing callback details"
                 ],
                 "why": "Contact details were often missing."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 3؟",
+                "prompt": "ما الجانب الأساسي في القسم 3؟",
                 "options": [
-                  "بعد أربعة أسابيع قلت الاستفسارات.",
-                  "غابت غالبا معلومات الاتصال.",
-                  "ظل الموظفون يراجعون كل طلب شخصيا."
+                  "مراجعة بشرية",
+                  "استفسارات أقل",
+                  "نقص بيانات الاتصال"
                 ],
                 "why": "غابت غالبا معلومات الاتصال."
               }
@@ -3050,40 +3048,40 @@
           },
           {
             "id": "goethe-b2-m09-56",
-            "prompt": "Was wird in Abschnitt 4 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 4 im Mittelpunkt?",
             "options": [
-              "Ob das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst.",
-              "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
-              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt."
+              "Entscheidung im Herbst",
+              "Pflichtfeld Rückrufzeit",
+              "Hinweis bei Dringlichkeit"
             ],
-            "answer": 2,
+            "answer": 1,
             "why": "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
             "evidence": "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 4 ?",
+                "prompt": "Quel aspect est central dans la section 4 ?",
                 "options": [
-                  "Le cabinet décidera à l’automne de le garder.",
-                  "Pour les symptômes urgents un avis indiquait le service de garde.",
-                  "Un champ obligatoire pour les rappels a donc été ajouté."
+                  "décision en automne",
+                  "heure de rappel obligatoire",
+                  "avis d’urgence"
                 ],
                 "why": "Un champ obligatoire pour les rappels a donc été ajouté."
               },
               "en": {
-                "prompt": "What does section 4 explain?",
+                "prompt": "Which aspect is central in section 4?",
                 "options": [
-                  "The practice will decide in autumn whether to keep it.",
-                  "Urgent symptoms triggered a notice about emergency services.",
-                  "A required callback-time field was therefore added."
+                  "autumn decision",
+                  "required callback time",
+                  "urgent notice"
                 ],
                 "why": "A required callback-time field was therefore added."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 4؟",
+                "prompt": "ما الجانب الأساسي في القسم 4؟",
                 "options": [
-                  "تقرر العيادة خريفا إن كانت ستبقي الاستمارة.",
-                  "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.",
-                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال."
+                  "قرار الخريف",
+                  "وقت اتصال إلزامي",
+                  "تنبيه العجلة"
                 ],
                 "why": "لذلك أضيف حقل إلزامي لمواعيد الاتصال."
               }
@@ -3091,40 +3089,40 @@
           },
           {
             "id": "goethe-b2-m09-57",
-            "prompt": "Was wird in Abschnitt 5 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 5 im Mittelpunkt?",
             "options": [
-              "Nach vier Wochen sank die Zahl der Rückfragen.",
-              "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
-              "Die Praxis testete zunächst ein Formular für Terminwünsche."
+              "weniger Rückfragen",
+              "Test des Formulars",
+              "persönliche Prüfung"
             ],
-            "answer": 1,
+            "answer": 2,
             "why": "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
             "evidence": "Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 5 ?",
+                "prompt": "Quel aspect est central dans la section 5 ?",
                 "options": [
-                  "Après quatre semaines les questions ont diminué.",
-                  "Le personnel continuait à vérifier chaque demande.",
-                  "Le cabinet a d’abord testé un formulaire de rendez-vous."
+                  "moins de questions",
+                  "test du formulaire",
+                  "contrôle humain"
                 ],
                 "why": "Le personnel continuait à vérifier chaque demande."
               },
               "en": {
-                "prompt": "What does section 5 explain?",
+                "prompt": "Which aspect is central in section 5?",
                 "options": [
-                  "After four weeks follow-up questions fell.",
-                  "Staff still checked every request personally.",
-                  "The practice first tested an appointment request form."
+                  "fewer follow-ups",
+                  "form trial",
+                  "human review"
                 ],
                 "why": "Staff still checked every request personally."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 5؟",
+                "prompt": "ما الجانب الأساسي في القسم 5؟",
                 "options": [
-                  "بعد أربعة أسابيع قلت الاستفسارات.",
-                  "ظل الموظفون يراجعون كل طلب شخصيا.",
-                  "اختبر العيادة أولا استمارة لطلب موعد."
+                  "استفسارات أقل",
+                  "تجربة الاستمارة",
+                  "مراجعة بشرية"
                 ],
                 "why": "ظل الموظفون يراجعون كل طلب شخصيا."
               }
@@ -3132,40 +3130,40 @@
           },
           {
             "id": "goethe-b2-m09-58",
-            "prompt": "Was wird in Abschnitt 6 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 6 im Mittelpunkt?",
             "options": [
-              "Ob das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst.",
-              "Die Anfragen gingen schneller ein als erwartet.",
-              "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst."
+              "schneller Eingang",
+              "Entscheidung im Herbst",
+              "Hinweis bei Dringlichkeit"
             ],
             "answer": 2,
             "why": "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
             "evidence": "Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 6 ?",
+                "prompt": "Quel aspect est central dans la section 6 ?",
                 "options": [
-                  "Le cabinet décidera à l’automne de le garder.",
-                  "Les demandes sont arrivées plus vite que prévu.",
-                  "Pour les symptômes urgents un avis indiquait le service de garde."
+                  "arrivée rapide",
+                  "décision en automne",
+                  "avis d’urgence"
                 ],
                 "why": "Pour les symptômes urgents un avis indiquait le service de garde."
               },
               "en": {
-                "prompt": "What does section 6 explain?",
+                "prompt": "Which aspect is central in section 6?",
                 "options": [
-                  "The practice will decide in autumn whether to keep it.",
-                  "Requests arrived faster than expected.",
-                  "Urgent symptoms triggered a notice about emergency services."
+                  "rapid uptake",
+                  "autumn decision",
+                  "urgent notice"
                 ],
                 "why": "Urgent symptoms triggered a notice about emergency services."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 6؟",
+                "prompt": "ما الجانب الأساسي في القسم 6؟",
                 "options": [
-                  "تقرر العيادة خريفا إن كانت ستبقي الاستمارة.",
-                  "وصلت الطلبات أسرع من المتوقع.",
-                  "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ."
+                  "وصول سريع",
+                  "قرار الخريف",
+                  "تنبيه العجلة"
                 ],
                 "why": "عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ."
               }
@@ -3173,40 +3171,40 @@
           },
           {
             "id": "goethe-b2-m09-59",
-            "prompt": "Was wird in Abschnitt 7 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 7 im Mittelpunkt?",
             "options": [
-              "Nach vier Wochen sank die Zahl der Rückfragen.",
-              "Allerdings fehlten oft Angaben zur Erreichbarkeit.",
-              "Die Praxis testete zunächst ein Formular für Terminwünsche."
+              "Test des Formulars",
+              "weniger Rückfragen",
+              "fehlende Rückrufdaten"
             ],
-            "answer": 0,
+            "answer": 1,
             "why": "Nach vier Wochen sank die Zahl der Rückfragen.",
             "evidence": "Nach vier Wochen sank die Zahl der Rückfragen.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 7 ?",
+                "prompt": "Quel aspect est central dans la section 7 ?",
                 "options": [
-                  "Après quatre semaines les questions ont diminué.",
-                  "Il manquait souvent les coordonnées.",
-                  "Le cabinet a d’abord testé un formulaire de rendez-vous."
+                  "test du formulaire",
+                  "moins de questions",
+                  "coordonnées manquantes"
                 ],
                 "why": "Après quatre semaines les questions ont diminué."
               },
               "en": {
-                "prompt": "What does section 7 explain?",
+                "prompt": "Which aspect is central in section 7?",
                 "options": [
-                  "After four weeks follow-up questions fell.",
-                  "Contact details were often missing.",
-                  "The practice first tested an appointment request form."
+                  "form trial",
+                  "fewer follow-ups",
+                  "missing callback details"
                 ],
                 "why": "After four weeks follow-up questions fell."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 7؟",
+                "prompt": "ما الجانب الأساسي في القسم 7؟",
                 "options": [
-                  "بعد أربعة أسابيع قلت الاستفسارات.",
-                  "غابت غالبا معلومات الاتصال.",
-                  "اختبر العيادة أولا استمارة لطلب موعد."
+                  "تجربة الاستمارة",
+                  "استفسارات أقل",
+                  "نقص بيانات الاتصال"
                 ],
                 "why": "بعد أربعة أسابيع قلت الاستفسارات."
               }
@@ -3214,40 +3212,40 @@
           },
           {
             "id": "goethe-b2-m09-60",
-            "prompt": "Was wird in Abschnitt 8 erklärt?",
+            "prompt": "Welcher Aspekt steht im Abschnitt 8 im Mittelpunkt?",
             "options": [
-              "Ob das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst.",
-              "Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.",
-              "Die Anfragen gingen schneller ein als erwartet."
+              "schneller Eingang",
+              "Pflichtfeld Rückrufzeit",
+              "Entscheidung im Herbst"
             ],
-            "answer": 0,
+            "answer": 2,
             "why": "Ob das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst.",
             "evidence": "Ob das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst.",
             "translations": {
               "fr": {
-                "prompt": "Que dit la section 8 ?",
+                "prompt": "Quel aspect est central dans la section 8 ?",
                 "options": [
-                  "Le cabinet décidera à l’automne de le garder.",
-                  "Un champ obligatoire pour les rappels a donc été ajouté.",
-                  "Les demandes sont arrivées plus vite que prévu."
+                  "arrivée rapide",
+                  "heure de rappel obligatoire",
+                  "décision en automne"
                 ],
                 "why": "Le cabinet décidera à l’automne de le garder."
               },
               "en": {
-                "prompt": "What does section 8 explain?",
+                "prompt": "Which aspect is central in section 8?",
                 "options": [
-                  "The practice will decide in autumn whether to keep it.",
-                  "A required callback-time field was therefore added.",
-                  "Requests arrived faster than expected."
+                  "rapid uptake",
+                  "required callback time",
+                  "autumn decision"
                 ],
                 "why": "The practice will decide in autumn whether to keep it."
               },
               "ar": {
-                "prompt": "ماذا يشرح القسم 8؟",
+                "prompt": "ما الجانب الأساسي في القسم 8؟",
                 "options": [
-                  "تقرر العيادة خريفا إن كانت ستبقي الاستمارة.",
-                  "لذلك أضيف حقل إلزامي لمواعيد الاتصال.",
-                  "وصلت الطلبات أسرع من المتوقع."
+                  "وصول سريع",
+                  "وقت اتصال إلزامي",
+                  "قرار الخريف"
                 ],
                 "why": "تقرر العيادة خريفا إن كانت ستبقي الاستمارة."
               }
@@ -3265,11 +3263,11 @@
             "instruction": "استمع واختر الإجابة المناسبة."
           }
         },
-        "audio_transcript": "Abschnitt 1: Die Praxis testete zunächst ein Formular für Terminwünsche.\nAbschnitt 2: Die Anfragen gingen schneller ein als erwartet.\nAbschnitt 3: Allerdings fehlten oft Angaben zur Erreichbarkeit.\nAbschnitt 4: Deshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.\nAbschnitt 5: Die Mitarbeitenden prüften weiterhin jeden Antrag persönlich.\nAbschnitt 6: Bei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.\nAbschnitt 7: Nach vier Wochen sank die Zahl der Rückfragen.\nAbschnitt 8: Ob das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst.",
+        "audio_transcript": "Die Praxis testete zunächst ein Formular für Terminwünsche.\nDie Anfragen gingen schneller ein als erwartet.\nAllerdings fehlten oft Angaben zur Erreichbarkeit.\nDeshalb wurde ein Pflichtfeld für Rückrufzeiten ergänzt.\nDie Mitarbeitenden prüften weiterhin jeden Antrag persönlich.\nBei dringenden Beschwerden erschien ein Hinweis auf den Notdienst.\nNach vier Wochen sank die Zahl der Rückfragen.\nOb das Formular dauerhaft bleibt, entscheidet die Praxis im Herbst.",
         "audio_translations": {
-          "fr": "Section 1: Le cabinet a d’abord testé un formulaire de rendez-vous.\nSection 2: Les demandes sont arrivées plus vite que prévu.\nSection 3: Il manquait souvent les coordonnées.\nSection 4: Un champ obligatoire pour les rappels a donc été ajouté.\nSection 5: Le personnel continuait à vérifier chaque demande.\nSection 6: Pour les symptômes urgents un avis indiquait le service de garde.\nSection 7: Après quatre semaines les questions ont diminué.\nSection 8: Le cabinet décidera à l’automne de le garder.",
-          "en": "Section 1: The practice first tested an appointment request form.\nSection 2: Requests arrived faster than expected.\nSection 3: Contact details were often missing.\nSection 4: A required callback-time field was therefore added.\nSection 5: Staff still checked every request personally.\nSection 6: Urgent symptoms triggered a notice about emergency services.\nSection 7: After four weeks follow-up questions fell.\nSection 8: The practice will decide in autumn whether to keep it.",
-          "ar": "القسم 1: اختبر العيادة أولا استمارة لطلب موعد.\nالقسم 2: وصلت الطلبات أسرع من المتوقع.\nالقسم 3: غابت غالبا معلومات الاتصال.\nالقسم 4: لذلك أضيف حقل إلزامي لمواعيد الاتصال.\nالقسم 5: ظل الموظفون يراجعون كل طلب شخصيا.\nالقسم 6: عند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.\nالقسم 7: بعد أربعة أسابيع قلت الاستفسارات.\nالقسم 8: تقرر العيادة خريفا إن كانت ستبقي الاستمارة."
+          "fr": "Le cabinet a d’abord testé un formulaire de rendez-vous.\nLes demandes sont arrivées plus vite que prévu.\nIl manquait souvent les coordonnées.\nUn champ obligatoire pour les rappels a donc été ajouté.\nLe personnel continuait à vérifier chaque demande.\nPour les symptômes urgents un avis indiquait le service de garde.\nAprès quatre semaines les questions ont diminué.\nLe cabinet décidera à l’automne de le garder.",
+          "en": "The practice first tested an appointment request form.\nRequests arrived faster than expected.\nContact details were often missing.\nA required callback-time field was therefore added.\nStaff still checked every request personally.\nUrgent symptoms triggered a notice about emergency services.\nAfter four weeks follow-up questions fell.\nThe practice will decide in autumn whether to keep it.",
+          "ar": "اختبر العيادة أولا استمارة لطلب موعد.\nوصلت الطلبات أسرع من المتوقع.\nغابت غالبا معلومات الاتصال.\nلذلك أضيف حقل إلزامي لمواعيد الاتصال.\nظل الموظفون يراجعون كل طلب شخصيا.\nعند الأعراض العاجلة ظهر تنبيه لخدمة الطوارئ.\nبعد أربعة أسابيع قلت الاستفسارات.\nتقرر العيادة خريفا إن كانت ستبقي الاستمارة."
         },
         "audio_exam": {
           "listen_count": 2,
@@ -3279,8 +3277,8 @@
     ]
   },
   "schreiben": {
-    "title": "Schreiben",
-    "skill": "Schreiben",
+    "title": "schreiben",
+    "skill": "schreiben",
     "minutes": 75,
     "parts": [
       {
@@ -3372,8 +3370,8 @@
     ]
   },
   "sprechen": {
-    "title": "Sprechen",
-    "skill": "Sprechen",
+    "title": "sprechen",
+    "skill": "sprechen",
     "minutes": 15,
     "parts": [
       {
@@ -3382,7 +3380,7 @@
         "questions": [
           {
             "id": "goethe-b2-m09-speak-0",
-            "prompt": "Wie verbindet man digitale und persönliche Beratung?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.",
+            "prompt": "Wie verbindet man digitale und persönliche Beratung?\nBeschreiben Sie mehrere Möglichkeiten, erläutern Sie Vor- und Nachteile und bewerten Sie diese.\n\nOder Thema B\nWählen Sie eines der beiden Themen für Ihre Präsentation.\nSollten Arztpraxen digitale Termine anbieten?\n• Nennen Sie Ihre Ansicht.\n• Beschreiben Sie einen Vorteil.\n• Nennen Sie ein Datenschutzproblem.\n• Schlagen Sie eine Lösung vor.",
             "options": [],
             "response_type": "audio",
             "rubric": [
@@ -3393,15 +3391,15 @@
             ],
             "translations": {
               "fr": {
-                "prompt": "Comment associer conseil numérique et humain ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.",
+                "prompt": "Comment associer conseil numérique et humain ?\nPrésentez plusieurs options, leurs avantages et inconvénients et évaluez-les.\n\nOu sujet B\nChoisissez un des deux sujets.\nFaut-il proposer des rendez-vous médicaux en ligne ?\n• Donnez votre avis.\n• Décrivez un avantage.\n• Citez un risque pour les données.\n• Proposez une solution.",
                 "options": []
               },
               "en": {
-                "prompt": "How can digital and personal advice be combined?\nDescribe several options, explain advantages and disadvantages and evaluate them.",
+                "prompt": "How can digital and personal advice be combined?\nDescribe several options, explain advantages and disadvantages and evaluate them.\n\nOr topic B\nChoose one of the two presentation topics.\nShould practices offer online booking?\n• State your view.\n• Describe a benefit.\n• Name a privacy issue.\n• Suggest a solution.",
                 "options": []
               },
               "ar": {
-                "prompt": "كيف تجمع الاستشارة الرقمية والشخصية؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.",
+                "prompt": "كيف تجمع الاستشارة الرقمية والشخصية؟\nصف عدة خيارات ومزاياها وعيوبها وقيّمها.\n\nأو الموضوع ب\nاختر أحد الموضوعين للعرض.\nهل تقدم العيادات حجزا رقميا؟\n• اذكر رأيك.\n• صف ميزة.\n• اذكر مشكلة خصوصية.\n• اقترح حلا.",
                 "options": []
               }
             }

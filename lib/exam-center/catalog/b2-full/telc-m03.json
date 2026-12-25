@@ -1,0 +1,4105 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Globalverstehen",
+        "instruction": "Ordnen Sie jedem Text eine Überschrift zu.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-1",
+            "prompt": "Text 1",
+            "options": [
+              "Schäden sind binnen zwei Tagen zu melden.",
+              "Reklamationen",
+              "Die Rechnung liegt digital vor.",
+              "Bestellfrist",
+              "Rücksendungen werden beim Eingang geprüft.",
+              "Sendungsverfolgung",
+              "Glasverpackung",
+              "Kistenpreis",
+              "Versandtag",
+              "Leere Kisten können zurückgesandt werden."
+            ],
+            "answer": 3,
+            "why": "Beleg: Mehrwegkisten lohnen sich bei Rückgabe.",
+            "evidence": "Mehrwegkisten lohnen sich bei Rückgabe.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "Les dégâts se signalent sous deux jours.",
+                  "réclamations",
+                  "La facture est numérique.",
+                  "limite commande",
+                  "Les retours sont contrôlés à réception.",
+                  "suivi",
+                  "emballage verre",
+                  "prix caisses",
+                  "jour expédition",
+                  "Les caisses vides peuvent être renvoyées."
+                ],
+                "why": "Passage justificatif : Le réemploi vaut la peine avec retour."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "Damage must be reported within two days.",
+                  "complaints",
+                  "The invoice is digital.",
+                  "order cutoff",
+                  "Returns are checked on arrival.",
+                  "tracking",
+                  "glass packaging",
+                  "crate price",
+                  "shipping day",
+                  "Empty crates can be returned."
+                ],
+                "why": "Evidence: Reusable crates pay off when returned."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "يبلغ عن الضرر خلال يومين.",
+                  "الشكاوى",
+                  "الفاتورة رقمية.",
+                  "مهلة الطلب",
+                  "تفحص المرتجعات عند الوصول.",
+                  "التتبع",
+                  "تغليف الزجاج",
+                  "سعر الصناديق",
+                  "يوم الشحن",
+                  "يمكن إعادة الصناديق الفارغة."
+                ],
+                "why": "الدليل: تجدي الصناديق عند إرجاعها."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-2",
+            "prompt": "Text 2",
+            "options": [
+              "Rücksendungen werden beim Eingang geprüft.",
+              "Bestellfrist",
+              "Schäden sind binnen zwei Tagen zu melden.",
+              "Versandtag",
+              "Leere Kisten können zurückgesandt werden.",
+              "Sendungsverfolgung",
+              "Reklamationen",
+              "Glasverpackung",
+              "Kistenpreis",
+              "Die Rechnung liegt digital vor."
+            ],
+            "answer": 3,
+            "why": "Beleg: Eine feste Bestellfrist erleichtert den Versand.",
+            "evidence": "Eine feste Bestellfrist erleichtert den Versand.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "Les retours sont contrôlés à réception.",
+                  "limite commande",
+                  "Les dégâts se signalent sous deux jours.",
+                  "jour expédition",
+                  "Les caisses vides peuvent être renvoyées.",
+                  "suivi",
+                  "réclamations",
+                  "emballage verre",
+                  "prix caisses",
+                  "La facture est numérique."
+                ],
+                "why": "Passage justificatif : Une échéance fixe facilite l’envoi."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "Returns are checked on arrival.",
+                  "order cutoff",
+                  "Damage must be reported within two days.",
+                  "shipping day",
+                  "Empty crates can be returned.",
+                  "tracking",
+                  "complaints",
+                  "glass packaging",
+                  "crate price",
+                  "The invoice is digital."
+                ],
+                "why": "Evidence: A fixed cutoff helps shipping."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "تفحص المرتجعات عند الوصول.",
+                  "مهلة الطلب",
+                  "يبلغ عن الضرر خلال يومين.",
+                  "يوم الشحن",
+                  "يمكن إعادة الصناديق الفارغة.",
+                  "التتبع",
+                  "الشكاوى",
+                  "تغليف الزجاج",
+                  "سعر الصناديق",
+                  "الفاتورة رقمية."
+                ],
+                "why": "الدليل: يسهل الموعد الثابت الشحن."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-3",
+            "prompt": "Text 3",
+            "options": [
+              "Leere Kisten können zurückgesandt werden.",
+              "Die Rechnung liegt digital vor.",
+              "Rücksendungen werden beim Eingang geprüft.",
+              "Bestellfrist",
+              "Versandtag",
+              "Kistenpreis",
+              "Glasverpackung",
+              "Sendungsverfolgung",
+              "Reklamationen",
+              "Schäden sind binnen zwei Tagen zu melden."
+            ],
+            "answer": 6,
+            "why": "Beleg: Zwei Tage für Reklamationen sind knapp.",
+            "evidence": "Zwei Tage für Reklamationen sind knapp.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "Les caisses vides peuvent être renvoyées.",
+                  "La facture est numérique.",
+                  "Les retours sont contrôlés à réception.",
+                  "limite commande",
+                  "jour expédition",
+                  "prix caisses",
+                  "emballage verre",
+                  "suivi",
+                  "réclamations",
+                  "Les dégâts se signalent sous deux jours."
+                ],
+                "why": "Passage justificatif : Deux jours pour réclamer sont courts."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "Empty crates can be returned.",
+                  "The invoice is digital.",
+                  "Returns are checked on arrival.",
+                  "order cutoff",
+                  "shipping day",
+                  "crate price",
+                  "glass packaging",
+                  "tracking",
+                  "complaints",
+                  "Damage must be reported within two days."
+                ],
+                "why": "Evidence: Two days for claims is short."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "يمكن إعادة الصناديق الفارغة.",
+                  "الفاتورة رقمية.",
+                  "تفحص المرتجعات عند الوصول.",
+                  "مهلة الطلب",
+                  "يوم الشحن",
+                  "سعر الصناديق",
+                  "تغليف الزجاج",
+                  "التتبع",
+                  "الشكاوى",
+                  "يبلغ عن الضرر خلال يومين."
+                ],
+                "why": "الدليل: يومان للشكاوى مدة قصيرة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-4",
+            "prompt": "Text 4",
+            "options": [
+              "Leere Kisten können zurückgesandt werden.",
+              "Reklamationen",
+              "Rücksendungen werden beim Eingang geprüft.",
+              "Kistenpreis",
+              "Die Rechnung liegt digital vor.",
+              "Sendungsverfolgung",
+              "Schäden sind binnen zwei Tagen zu melden.",
+              "Glasverpackung",
+              "Bestellfrist",
+              "Versandtag"
+            ],
+            "answer": 3,
+            "why": "Beleg: Tracking ersetzt keine Zustellbestätigung.",
+            "evidence": "Tracking ersetzt keine Zustellbestätigung.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "Les caisses vides peuvent être renvoyées.",
+                  "réclamations",
+                  "Les retours sont contrôlés à réception.",
+                  "prix caisses",
+                  "La facture est numérique.",
+                  "suivi",
+                  "Les dégâts se signalent sous deux jours.",
+                  "emballage verre",
+                  "limite commande",
+                  "jour expédition"
+                ],
+                "why": "Passage justificatif : Le suivi ne remplace pas la preuve de livraison."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "Empty crates can be returned.",
+                  "complaints",
+                  "Returns are checked on arrival.",
+                  "crate price",
+                  "The invoice is digital.",
+                  "tracking",
+                  "Damage must be reported within two days.",
+                  "glass packaging",
+                  "order cutoff",
+                  "shipping day"
+                ],
+                "why": "Evidence: Tracking does not replace proof of delivery."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "يمكن إعادة الصناديق الفارغة.",
+                  "الشكاوى",
+                  "تفحص المرتجعات عند الوصول.",
+                  "سعر الصناديق",
+                  "الفاتورة رقمية.",
+                  "التتبع",
+                  "يبلغ عن الضرر خلال يومين.",
+                  "تغليف الزجاج",
+                  "مهلة الطلب",
+                  "يوم الشحن"
+                ],
+                "why": "الدليل: التتبع لا يعوض إثبات التسليم."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-5",
+            "prompt": "Text 5",
+            "options": [
+              "Die Rechnung liegt digital vor.",
+              "Versandtag",
+              "Rücksendungen werden beim Eingang geprüft.",
+              "Reklamationen",
+              "Sendungsverfolgung",
+              "Leere Kisten können zurückgesandt werden.",
+              "Bestellfrist",
+              "Glasverpackung",
+              "Kistenpreis",
+              "Schäden sind binnen zwei Tagen zu melden."
+            ],
+            "answer": 4,
+            "why": "Beleg: Digitale Rechnungen sollten herunterladbar sein.",
+            "evidence": "Digitale Rechnungen sollten herunterladbar sein.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "La facture est numérique.",
+                  "jour expédition",
+                  "Les retours sont contrôlés à réception.",
+                  "réclamations",
+                  "suivi",
+                  "Les caisses vides peuvent être renvoyées.",
+                  "limite commande",
+                  "emballage verre",
+                  "prix caisses",
+                  "Les dégâts se signalent sous deux jours."
+                ],
+                "why": "Passage justificatif : Les factures doivent être téléchargeables."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "The invoice is digital.",
+                  "shipping day",
+                  "Returns are checked on arrival.",
+                  "complaints",
+                  "tracking",
+                  "Empty crates can be returned.",
+                  "order cutoff",
+                  "glass packaging",
+                  "crate price",
+                  "Damage must be reported within two days."
+                ],
+                "why": "Evidence: Digital invoices should be downloadable."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "الفاتورة رقمية.",
+                  "يوم الشحن",
+                  "تفحص المرتجعات عند الوصول.",
+                  "الشكاوى",
+                  "التتبع",
+                  "يمكن إعادة الصناديق الفارغة.",
+                  "مهلة الطلب",
+                  "تغليف الزجاج",
+                  "سعر الصناديق",
+                  "يبلغ عن الضرر خلال يومين."
+                ],
+                "why": "الدليل: ينبغي إتاحة تنزيل الفواتير."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez un titre à chaque texte.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "limite commande",
+              "jour expédition",
+              "emballage verre",
+              "prix caisses",
+              "suivi",
+              "réclamations",
+              "Les dégâts se signalent sous deux jours.",
+              "Les caisses vides peuvent être renvoyées.",
+              "La facture est numérique.",
+              "Les retours sont contrôlés à réception.",
+              "Le réemploi vaut la peine avec retour.\nUne échéance fixe facilite l’envoi.\nDeux jours pour réclamer sont courts.\nLe suivi ne remplace pas la preuve de livraison.\nLes factures doivent être téléchargeables."
+            ]
+          },
+          "en": {
+            "instruction": "Match each text to a heading.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "order cutoff",
+              "shipping day",
+              "glass packaging",
+              "crate price",
+              "tracking",
+              "complaints",
+              "Damage must be reported within two days.",
+              "Empty crates can be returned.",
+              "The invoice is digital.",
+              "Returns are checked on arrival.",
+              "Reusable crates pay off when returned.\nA fixed cutoff helps shipping.\nTwo days for claims is short.\nTracking does not replace proof of delivery.\nDigital invoices should be downloadable."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق كل نص بعنوان.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "Texte 1–5"
+            ],
+            "texts": [
+              "مهلة الطلب",
+              "يوم الشحن",
+              "تغليف الزجاج",
+              "سعر الصناديق",
+              "التتبع",
+              "الشكاوى",
+              "يبلغ عن الضرر خلال يومين.",
+              "يمكن إعادة الصناديق الفارغة.",
+              "الفاتورة رقمية.",
+              "تفحص المرتجعات عند الوصول.",
+              "تجدي الصناديق عند إرجاعها.\nيسهل الموعد الثابت الشحن.\nيومان للشكاوى مدة قصيرة.\nالتتبع لا يعوض إثبات التسليم.\nينبغي إتاحة تنزيل الفواتير."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Bestellfrist"
+          },
+          {
+            "title": "B",
+            "body": "Versandtag"
+          },
+          {
+            "title": "C",
+            "body": "Glasverpackung"
+          },
+          {
+            "title": "D",
+            "body": "Kistenpreis"
+          },
+          {
+            "title": "E",
+            "body": "Sendungsverfolgung"
+          },
+          {
+            "title": "F",
+            "body": "Reklamationen"
+          },
+          {
+            "title": "G",
+            "body": "Schäden sind binnen zwei Tagen zu melden."
+          },
+          {
+            "title": "H",
+            "body": "Leere Kisten können zurückgesandt werden."
+          },
+          {
+            "title": "I",
+            "body": "Die Rechnung liegt digital vor."
+          },
+          {
+            "title": "J",
+            "body": "Rücksendungen werden beim Eingang geprüft."
+          },
+          {
+            "title": "Texte 1–5",
+            "body": "Mehrwegkisten lohnen sich bei Rückgabe.\nEine feste Bestellfrist erleichtert den Versand.\nZwei Tage für Reklamationen sind knapp.\nTracking ersetzt keine Zustellbestätigung.\nDigitale Rechnungen sollten herunterladbar sein."
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Detailverstehen",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-6",
+            "prompt": "Bestellfrist",
+            "options": [
+              "Glas wird in Mehrwegkisten verpackt.",
+              "Bestellungen werden bis zwölf Uhr gesammelt.",
+              "Sendungen lassen sich online verfolgen."
+            ],
+            "answer": 1,
+            "why": "Beleg: Bestellungen werden bis zwölf Uhr gesammelt.",
+            "evidence": "Bestellungen werden bis zwölf Uhr gesammelt.",
+            "translations": {
+              "fr": {
+                "prompt": "limite commande",
+                "options": [
+                  "Le verre est emballé en caisses réutilisables.",
+                  "Les commandes sont réunies avant midi.",
+                  "Les envois sont suivis en ligne."
+                ],
+                "why": "Passage justificatif : Les commandes sont réunies avant midi."
+              },
+              "en": {
+                "prompt": "order cutoff",
+                "options": [
+                  "Glass goes in reusable crates.",
+                  "Orders are collected until noon.",
+                  "Shipments can be tracked online."
+                ],
+                "why": "Evidence: Orders are collected until noon."
+              },
+              "ar": {
+                "prompt": "مهلة الطلب",
+                "options": [
+                  "يوضع الزجاج في صناديق معادة.",
+                  "تجمع الطلبات حتى الظهر.",
+                  "تتبع الشحنات إلكترونيا."
+                ],
+                "why": "الدليل: تجمع الطلبات حتى الظهر."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-7",
+            "prompt": "Versandtag",
+            "options": [
+              "Die Kisten werden separat berechnet.",
+              "Der Versand erfolgt am nächsten Tag.",
+              "Reklamationen gehen an den Vertrieb."
+            ],
+            "answer": 1,
+            "why": "Beleg: Der Versand erfolgt am nächsten Tag.",
+            "evidence": "Der Versand erfolgt am nächsten Tag.",
+            "translations": {
+              "fr": {
+                "prompt": "jour expédition",
+                "options": [
+                  "Les caisses sont facturées séparément.",
+                  "L’envoi se fait le lendemain.",
+                  "Les réclamations vont au service commercial."
+                ],
+                "why": "Passage justificatif : L’envoi se fait le lendemain."
+              },
+              "en": {
+                "prompt": "shipping day",
+                "options": [
+                  "Crates are charged separately.",
+                  "Shipping takes place the next day.",
+                  "Complaints go to sales."
+                ],
+                "why": "Evidence: Shipping takes place the next day."
+              },
+              "ar": {
+                "prompt": "يوم الشحن",
+                "options": [
+                  "تحاسب الصناديق منفصلة.",
+                  "يتم الشحن في اليوم التالي.",
+                  "ترسل الشكاوى للمبيعات."
+                ],
+                "why": "الدليل: يتم الشحن في اليوم التالي."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-8",
+            "prompt": "Glasverpackung",
+            "options": [
+              "Sendungen lassen sich online verfolgen.",
+              "Glas wird in Mehrwegkisten verpackt.",
+              "Bestellungen werden bis zwölf Uhr gesammelt."
+            ],
+            "answer": 1,
+            "why": "Beleg: Glas wird in Mehrwegkisten verpackt.",
+            "evidence": "Glas wird in Mehrwegkisten verpackt.",
+            "translations": {
+              "fr": {
+                "prompt": "emballage verre",
+                "options": [
+                  "Les envois sont suivis en ligne.",
+                  "Le verre est emballé en caisses réutilisables.",
+                  "Les commandes sont réunies avant midi."
+                ],
+                "why": "Passage justificatif : Le verre est emballé en caisses réutilisables."
+              },
+              "en": {
+                "prompt": "glass packaging",
+                "options": [
+                  "Shipments can be tracked online.",
+                  "Glass goes in reusable crates.",
+                  "Orders are collected until noon."
+                ],
+                "why": "Evidence: Glass goes in reusable crates."
+              },
+              "ar": {
+                "prompt": "تغليف الزجاج",
+                "options": [
+                  "تتبع الشحنات إلكترونيا.",
+                  "يوضع الزجاج في صناديق معادة.",
+                  "تجمع الطلبات حتى الظهر."
+                ],
+                "why": "الدليل: يوضع الزجاج في صناديق معادة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-9",
+            "prompt": "Kistenpreis",
+            "options": [
+              "Die Kisten werden separat berechnet.",
+              "Reklamationen gehen an den Vertrieb.",
+              "Der Versand erfolgt am nächsten Tag."
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Kisten werden separat berechnet.",
+            "evidence": "Die Kisten werden separat berechnet.",
+            "translations": {
+              "fr": {
+                "prompt": "prix caisses",
+                "options": [
+                  "Les caisses sont facturées séparément.",
+                  "Les réclamations vont au service commercial.",
+                  "L’envoi se fait le lendemain."
+                ],
+                "why": "Passage justificatif : Les caisses sont facturées séparément."
+              },
+              "en": {
+                "prompt": "crate price",
+                "options": [
+                  "Crates are charged separately.",
+                  "Complaints go to sales.",
+                  "Shipping takes place the next day."
+                ],
+                "why": "Evidence: Crates are charged separately."
+              },
+              "ar": {
+                "prompt": "سعر الصناديق",
+                "options": [
+                  "تحاسب الصناديق منفصلة.",
+                  "ترسل الشكاوى للمبيعات.",
+                  "يتم الشحن في اليوم التالي."
+                ],
+                "why": "الدليل: تحاسب الصناديق منفصلة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-10",
+            "prompt": "Sendungsverfolgung",
+            "options": [
+              "Glas wird in Mehrwegkisten verpackt.",
+              "Sendungen lassen sich online verfolgen.",
+              "Bestellungen werden bis zwölf Uhr gesammelt."
+            ],
+            "answer": 1,
+            "why": "Beleg: Sendungen lassen sich online verfolgen.",
+            "evidence": "Sendungen lassen sich online verfolgen.",
+            "translations": {
+              "fr": {
+                "prompt": "suivi",
+                "options": [
+                  "Le verre est emballé en caisses réutilisables.",
+                  "Les envois sont suivis en ligne.",
+                  "Les commandes sont réunies avant midi."
+                ],
+                "why": "Passage justificatif : Les envois sont suivis en ligne."
+              },
+              "en": {
+                "prompt": "tracking",
+                "options": [
+                  "Glass goes in reusable crates.",
+                  "Shipments can be tracked online.",
+                  "Orders are collected until noon."
+                ],
+                "why": "Evidence: Shipments can be tracked online."
+              },
+              "ar": {
+                "prompt": "التتبع",
+                "options": [
+                  "يوضع الزجاج في صناديق معادة.",
+                  "تتبع الشحنات إلكترونيا.",
+                  "تجمع الطلبات حتى الظهر."
+                ],
+                "why": "الدليل: تتبع الشحنات إلكترونيا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le rapport et choisissez A, B ou C.",
+            "titles": [
+              "Expédition coopérative"
+            ],
+            "texts": [
+              "La coopérative veut mieux suivre les livraisons, notamment le verre et les colis endommagés. Les commandes sont réunies avant midi. L’envoi se fait le lendemain. Le verre est emballé en caisses réutilisables. Les caisses sont facturées séparément. Les envois sont suivis en ligne. Les réclamations vont au service commercial."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Cooperative shipping"
+            ],
+            "texts": [
+              "The cooperative wants to trace shipments better, particularly glass and damaged parcels. Orders are collected until noon. Shipping takes place the next day. Glass goes in reusable crates. Crates are charged separately. Shipments can be tracked online. Complaints go to sales."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "الشحن التعاوني"
+            ],
+            "texts": [
+              "تريد التعاونية تتبع الشحنات أفضل، خصوصا الزجاج والطرود التالفة. تجمع الطلبات حتى الظهر. يتم الشحن في اليوم التالي. يوضع الزجاج في صناديق معادة. تحاسب الصناديق منفصلة. تتبع الشحنات إلكترونيا. ترسل الشكاوى للمبيعات."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Versand in einer Genossenschaft",
+            "body": "Die Genossenschaft möchte Lieferungen besser nachvollziehbar machen. Neue Regeln betreffen besonders Glaswaren und beschädigte Sendungen. Bestellungen werden bis zwölf Uhr gesammelt. Der Versand erfolgt am nächsten Tag. Glas wird in Mehrwegkisten verpackt. Die Kisten werden separat berechnet. Sendungen lassen sich online verfolgen. Reklamationen gehen an den Vertrieb."
+          }
+        ]
+      },
+      {
+        "title": "Teil 3 · Selektives Verstehen",
+        "instruction": "Ordnen Sie die Situationen den Anzeigen A–L zu. Wenn keine passt, wählen Sie X.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-11",
+            "prompt": "Glasverpackung",
+            "options": [
+              "F",
+              "D",
+              "C",
+              "K",
+              "E",
+              "H",
+              "G",
+              "A",
+              "J",
+              "I",
+              "B",
+              "X",
+              "L"
+            ],
+            "answer": 4,
+            "why": "Beleg: Glas wird in Mehrwegkisten verpackt.",
+            "evidence": "Glas wird in Mehrwegkisten verpackt.",
+            "translations": {
+              "fr": {
+                "prompt": "emballage verre",
+                "options": [
+                  "F",
+                  "D",
+                  "C",
+                  "K",
+                  "E",
+                  "H",
+                  "G",
+                  "A",
+                  "J",
+                  "I",
+                  "B",
+                  "X",
+                  "L"
+                ],
+                "why": "Passage justificatif : Le verre est emballé en caisses réutilisables."
+              },
+              "en": {
+                "prompt": "glass packaging",
+                "options": [
+                  "F",
+                  "D",
+                  "C",
+                  "K",
+                  "E",
+                  "H",
+                  "G",
+                  "A",
+                  "J",
+                  "I",
+                  "B",
+                  "X",
+                  "L"
+                ],
+                "why": "Evidence: Glass goes in reusable crates."
+              },
+              "ar": {
+                "prompt": "تغليف الزجاج",
+                "options": [
+                  "F",
+                  "D",
+                  "C",
+                  "K",
+                  "E",
+                  "H",
+                  "G",
+                  "A",
+                  "J",
+                  "I",
+                  "B",
+                  "X",
+                  "L"
+                ],
+                "why": "الدليل: يوضع الزجاج في صناديق معادة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-12",
+            "prompt": "Sendungsverfolgung",
+            "options": [
+              "L",
+              "F",
+              "E",
+              "G",
+              "A",
+              "H",
+              "D",
+              "X",
+              "C",
+              "J",
+              "I",
+              "B",
+              "K"
+            ],
+            "answer": 0,
+            "why": "Beleg: Sendungen lassen sich online verfolgen.",
+            "evidence": "Sendungen lassen sich online verfolgen.",
+            "translations": {
+              "fr": {
+                "prompt": "suivi",
+                "options": [
+                  "L",
+                  "F",
+                  "E",
+                  "G",
+                  "A",
+                  "H",
+                  "D",
+                  "X",
+                  "C",
+                  "J",
+                  "I",
+                  "B",
+                  "K"
+                ],
+                "why": "Passage justificatif : Les envois sont suivis en ligne."
+              },
+              "en": {
+                "prompt": "tracking",
+                "options": [
+                  "L",
+                  "F",
+                  "E",
+                  "G",
+                  "A",
+                  "H",
+                  "D",
+                  "X",
+                  "C",
+                  "J",
+                  "I",
+                  "B",
+                  "K"
+                ],
+                "why": "Evidence: Shipments can be tracked online."
+              },
+              "ar": {
+                "prompt": "التتبع",
+                "options": [
+                  "L",
+                  "F",
+                  "E",
+                  "G",
+                  "A",
+                  "H",
+                  "D",
+                  "X",
+                  "C",
+                  "J",
+                  "I",
+                  "B",
+                  "K"
+                ],
+                "why": "الدليل: تتبع الشحنات إلكترونيا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-13",
+            "prompt": "Die Rechnung liegt digital vor.",
+            "options": [
+              "E",
+              "G",
+              "I",
+              "C",
+              "J",
+              "L",
+              "B",
+              "H",
+              "X",
+              "K",
+              "D",
+              "F",
+              "A"
+            ],
+            "answer": 3,
+            "why": "Beleg: Die Rechnung liegt digital vor.",
+            "evidence": "Die Rechnung liegt digital vor.",
+            "translations": {
+              "fr": {
+                "prompt": "La facture est numérique.",
+                "options": [
+                  "E",
+                  "G",
+                  "I",
+                  "C",
+                  "J",
+                  "L",
+                  "B",
+                  "H",
+                  "X",
+                  "K",
+                  "D",
+                  "F",
+                  "A"
+                ],
+                "why": "Passage justificatif : La facture est numérique."
+              },
+              "en": {
+                "prompt": "The invoice is digital.",
+                "options": [
+                  "E",
+                  "G",
+                  "I",
+                  "C",
+                  "J",
+                  "L",
+                  "B",
+                  "H",
+                  "X",
+                  "K",
+                  "D",
+                  "F",
+                  "A"
+                ],
+                "why": "Evidence: The invoice is digital."
+              },
+              "ar": {
+                "prompt": "الفاتورة رقمية.",
+                "options": [
+                  "E",
+                  "G",
+                  "I",
+                  "C",
+                  "J",
+                  "L",
+                  "B",
+                  "H",
+                  "X",
+                  "K",
+                  "D",
+                  "F",
+                  "A"
+                ],
+                "why": "الدليل: الفاتورة رقمية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-14",
+            "prompt": "Versandtag",
+            "options": [
+              "K",
+              "J",
+              "D",
+              "X",
+              "G",
+              "C",
+              "L",
+              "F",
+              "B",
+              "H",
+              "A",
+              "I",
+              "E"
+            ],
+            "answer": 4,
+            "why": "Beleg: Der Versand erfolgt am nächsten Tag.",
+            "evidence": "Der Versand erfolgt am nächsten Tag.",
+            "translations": {
+              "fr": {
+                "prompt": "jour expédition",
+                "options": [
+                  "K",
+                  "J",
+                  "D",
+                  "X",
+                  "G",
+                  "C",
+                  "L",
+                  "F",
+                  "B",
+                  "H",
+                  "A",
+                  "I",
+                  "E"
+                ],
+                "why": "Passage justificatif : L’envoi se fait le lendemain."
+              },
+              "en": {
+                "prompt": "shipping day",
+                "options": [
+                  "K",
+                  "J",
+                  "D",
+                  "X",
+                  "G",
+                  "C",
+                  "L",
+                  "F",
+                  "B",
+                  "H",
+                  "A",
+                  "I",
+                  "E"
+                ],
+                "why": "Evidence: Shipping takes place the next day."
+              },
+              "ar": {
+                "prompt": "يوم الشحن",
+                "options": [
+                  "K",
+                  "J",
+                  "D",
+                  "X",
+                  "G",
+                  "C",
+                  "L",
+                  "F",
+                  "B",
+                  "H",
+                  "A",
+                  "I",
+                  "E"
+                ],
+                "why": "الدليل: يتم الشحن في اليوم التالي."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-15",
+            "prompt": "Leere Kisten können zurückgesandt werden.",
+            "options": [
+              "D",
+              "L",
+              "C",
+              "H",
+              "A",
+              "X",
+              "E",
+              "B",
+              "I",
+              "K",
+              "G",
+              "J",
+              "F"
+            ],
+            "answer": 7,
+            "why": "Beleg: Leere Kisten können zurückgesandt werden.",
+            "evidence": "Leere Kisten können zurückgesandt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les caisses vides peuvent être renvoyées.",
+                "options": [
+                  "D",
+                  "L",
+                  "C",
+                  "H",
+                  "A",
+                  "X",
+                  "E",
+                  "B",
+                  "I",
+                  "K",
+                  "G",
+                  "J",
+                  "F"
+                ],
+                "why": "Passage justificatif : Les caisses vides peuvent être renvoyées."
+              },
+              "en": {
+                "prompt": "Empty crates can be returned.",
+                "options": [
+                  "D",
+                  "L",
+                  "C",
+                  "H",
+                  "A",
+                  "X",
+                  "E",
+                  "B",
+                  "I",
+                  "K",
+                  "G",
+                  "J",
+                  "F"
+                ],
+                "why": "Evidence: Empty crates can be returned."
+              },
+              "ar": {
+                "prompt": "يمكن إعادة الصناديق الفارغة.",
+                "options": [
+                  "D",
+                  "L",
+                  "C",
+                  "H",
+                  "A",
+                  "X",
+                  "E",
+                  "B",
+                  "I",
+                  "K",
+                  "G",
+                  "J",
+                  "F"
+                ],
+                "why": "الدليل: يمكن إعادة الصناديق الفارغة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-16",
+            "prompt": "Ich möchte Obst direkt vom Hof kaufen.",
+            "options": [
+              "E",
+              "L",
+              "X",
+              "D",
+              "G",
+              "I",
+              "A",
+              "J",
+              "B",
+              "C",
+              "K",
+              "H",
+              "F"
+            ],
+            "answer": 2,
+            "why": "Beleg: Schäden sind binnen zwei Tagen zu melden. Leere Kisten können zurückgesandt werden. Die Rechnung liegt digital vor. Rücksendungen werden beim Eingang geprüft. Bestellungen werden bis zwölf Uhr gesammelt. Der Versand erfolgt am nächsten Tag. Glas wird in Mehrwegkisten verpackt. Die Kisten werden separat berechnet. Sendungen lassen sich online verfolgen. Reklamationen gehen an den Vertrieb. Die Genossenschaft bietet eine Abholung am Lager an. Für Großaufträge gibt es eine persönliche Beratung.",
+            "evidence": "Schäden sind binnen zwei Tagen zu melden. Leere Kisten können zurückgesandt werden. Die Rechnung liegt digital vor. Rücksendungen werden beim Eingang geprüft. Bestellungen werden bis zwölf Uhr gesammelt. Der Versand erfolgt am nächsten Tag. Glas wird in Mehrwegkisten verpackt. Die Kisten werden separat berechnet. Sendungen lassen sich online verfolgen. Reklamationen gehen an den Vertrieb. Die Genossenschaft bietet eine Abholung am Lager an. Für Großaufträge gibt es eine persönliche Beratung.",
+            "translations": {
+              "fr": {
+                "prompt": "Je veux acheter des fruits à la ferme.",
+                "options": [
+                  "E",
+                  "L",
+                  "X",
+                  "D",
+                  "G",
+                  "I",
+                  "A",
+                  "J",
+                  "B",
+                  "C",
+                  "K",
+                  "H",
+                  "F"
+                ],
+                "why": "Passage justificatif : Les dégâts se signalent sous deux jours. Les caisses vides peuvent être renvoyées. La facture est numérique. Les retours sont contrôlés à réception. Les commandes sont réunies avant midi. L’envoi se fait le lendemain. Le verre est emballé en caisses réutilisables. Les caisses sont facturées séparément. Les envois sont suivis en ligne. Les réclamations vont au service commercial. La coopérative propose un retrait au dépôt. Les commandes importantes bénéficient de conseils."
+              },
+              "en": {
+                "prompt": "I want to buy fruit at the farm.",
+                "options": [
+                  "E",
+                  "L",
+                  "X",
+                  "D",
+                  "G",
+                  "I",
+                  "A",
+                  "J",
+                  "B",
+                  "C",
+                  "K",
+                  "H",
+                  "F"
+                ],
+                "why": "Evidence: Damage must be reported within two days. Empty crates can be returned. The invoice is digital. Returns are checked on arrival. Orders are collected until noon. Shipping takes place the next day. Glass goes in reusable crates. Crates are charged separately. Shipments can be tracked online. Complaints go to sales. Collection at the depot is offered. Large orders receive personal advice."
+              },
+              "ar": {
+                "prompt": "أريد شراء الفاكهة من المزرعة.",
+                "options": [
+                  "E",
+                  "L",
+                  "X",
+                  "D",
+                  "G",
+                  "I",
+                  "A",
+                  "J",
+                  "B",
+                  "C",
+                  "K",
+                  "H",
+                  "F"
+                ],
+                "why": "الدليل: يبلغ عن الضرر خلال يومين. يمكن إعادة الصناديق الفارغة. الفاتورة رقمية. تفحص المرتجعات عند الوصول. تجمع الطلبات حتى الظهر. يتم الشحن في اليوم التالي. يوضع الزجاج في صناديق معادة. تحاسب الصناديق منفصلة. تتبع الشحنات إلكترونيا. ترسل الشكاوى للمبيعات. توفر التعاونية الاستلام من المستودع. تتوفر استشارة للطلبات الكبيرة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-17",
+            "prompt": "Ich suche einen Kurs zur Glasherstellung.",
+            "options": [
+              "I",
+              "C",
+              "G",
+              "X",
+              "A",
+              "K",
+              "L",
+              "H",
+              "D",
+              "B",
+              "J",
+              "F",
+              "E"
+            ],
+            "answer": 3,
+            "why": "Beleg: Schäden sind binnen zwei Tagen zu melden. Leere Kisten können zurückgesandt werden. Die Rechnung liegt digital vor. Rücksendungen werden beim Eingang geprüft. Bestellungen werden bis zwölf Uhr gesammelt. Der Versand erfolgt am nächsten Tag. Glas wird in Mehrwegkisten verpackt. Die Kisten werden separat berechnet. Sendungen lassen sich online verfolgen. Reklamationen gehen an den Vertrieb. Die Genossenschaft bietet eine Abholung am Lager an. Für Großaufträge gibt es eine persönliche Beratung.",
+            "evidence": "Schäden sind binnen zwei Tagen zu melden. Leere Kisten können zurückgesandt werden. Die Rechnung liegt digital vor. Rücksendungen werden beim Eingang geprüft. Bestellungen werden bis zwölf Uhr gesammelt. Der Versand erfolgt am nächsten Tag. Glas wird in Mehrwegkisten verpackt. Die Kisten werden separat berechnet. Sendungen lassen sich online verfolgen. Reklamationen gehen an den Vertrieb. Die Genossenschaft bietet eine Abholung am Lager an. Für Großaufträge gibt es eine persönliche Beratung.",
+            "translations": {
+              "fr": {
+                "prompt": "Je cherche un cours sur le verre.",
+                "options": [
+                  "I",
+                  "C",
+                  "G",
+                  "X",
+                  "A",
+                  "K",
+                  "L",
+                  "H",
+                  "D",
+                  "B",
+                  "J",
+                  "F",
+                  "E"
+                ],
+                "why": "Passage justificatif : Les dégâts se signalent sous deux jours. Les caisses vides peuvent être renvoyées. La facture est numérique. Les retours sont contrôlés à réception. Les commandes sont réunies avant midi. L’envoi se fait le lendemain. Le verre est emballé en caisses réutilisables. Les caisses sont facturées séparément. Les envois sont suivis en ligne. Les réclamations vont au service commercial. La coopérative propose un retrait au dépôt. Les commandes importantes bénéficient de conseils."
+              },
+              "en": {
+                "prompt": "I seek a glassmaking course.",
+                "options": [
+                  "I",
+                  "C",
+                  "G",
+                  "X",
+                  "A",
+                  "K",
+                  "L",
+                  "H",
+                  "D",
+                  "B",
+                  "J",
+                  "F",
+                  "E"
+                ],
+                "why": "Evidence: Damage must be reported within two days. Empty crates can be returned. The invoice is digital. Returns are checked on arrival. Orders are collected until noon. Shipping takes place the next day. Glass goes in reusable crates. Crates are charged separately. Shipments can be tracked online. Complaints go to sales. Collection at the depot is offered. Large orders receive personal advice."
+              },
+              "ar": {
+                "prompt": "أبحث عن دورة لصناعة الزجاج.",
+                "options": [
+                  "I",
+                  "C",
+                  "G",
+                  "X",
+                  "A",
+                  "K",
+                  "L",
+                  "H",
+                  "D",
+                  "B",
+                  "J",
+                  "F",
+                  "E"
+                ],
+                "why": "الدليل: يبلغ عن الضرر خلال يومين. يمكن إعادة الصناديق الفارغة. الفاتورة رقمية. تفحص المرتجعات عند الوصول. تجمع الطلبات حتى الظهر. يتم الشحن في اليوم التالي. يوضع الزجاج في صناديق معادة. تحاسب الصناديق منفصلة. تتبع الشحنات إلكترونيا. ترسل الشكاوى للمبيعات. توفر التعاونية الاستلام من المستودع. تتوفر استشارة للطلبات الكبيرة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-18",
+            "prompt": "Schäden sind binnen zwei Tagen zu melden.",
+            "options": [
+              "F",
+              "X",
+              "I",
+              "K",
+              "D",
+              "C",
+              "A",
+              "B",
+              "E",
+              "G",
+              "J",
+              "L",
+              "H"
+            ],
+            "answer": 12,
+            "why": "Beleg: Schäden sind binnen zwei Tagen zu melden.",
+            "evidence": "Schäden sind binnen zwei Tagen zu melden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les dégâts se signalent sous deux jours.",
+                "options": [
+                  "F",
+                  "X",
+                  "I",
+                  "K",
+                  "D",
+                  "C",
+                  "A",
+                  "B",
+                  "E",
+                  "G",
+                  "J",
+                  "L",
+                  "H"
+                ],
+                "why": "Passage justificatif : Les dégâts se signalent sous deux jours."
+              },
+              "en": {
+                "prompt": "Damage must be reported within two days.",
+                "options": [
+                  "F",
+                  "X",
+                  "I",
+                  "K",
+                  "D",
+                  "C",
+                  "A",
+                  "B",
+                  "E",
+                  "G",
+                  "J",
+                  "L",
+                  "H"
+                ],
+                "why": "Evidence: Damage must be reported within two days."
+              },
+              "ar": {
+                "prompt": "يبلغ عن الضرر خلال يومين.",
+                "options": [
+                  "F",
+                  "X",
+                  "I",
+                  "K",
+                  "D",
+                  "C",
+                  "A",
+                  "B",
+                  "E",
+                  "G",
+                  "J",
+                  "L",
+                  "H"
+                ],
+                "why": "الدليل: يبلغ عن الضرر خلال يومين."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-19",
+            "prompt": "Bestellfrist",
+            "options": [
+              "J",
+              "X",
+              "E",
+              "F",
+              "A",
+              "C",
+              "G",
+              "I",
+              "D",
+              "B",
+              "H",
+              "L",
+              "K"
+            ],
+            "answer": 12,
+            "why": "Beleg: Bestellungen werden bis zwölf Uhr gesammelt.",
+            "evidence": "Bestellungen werden bis zwölf Uhr gesammelt.",
+            "translations": {
+              "fr": {
+                "prompt": "limite commande",
+                "options": [
+                  "J",
+                  "X",
+                  "E",
+                  "F",
+                  "A",
+                  "C",
+                  "G",
+                  "I",
+                  "D",
+                  "B",
+                  "H",
+                  "L",
+                  "K"
+                ],
+                "why": "Passage justificatif : Les commandes sont réunies avant midi."
+              },
+              "en": {
+                "prompt": "order cutoff",
+                "options": [
+                  "J",
+                  "X",
+                  "E",
+                  "F",
+                  "A",
+                  "C",
+                  "G",
+                  "I",
+                  "D",
+                  "B",
+                  "H",
+                  "L",
+                  "K"
+                ],
+                "why": "Evidence: Orders are collected until noon."
+              },
+              "ar": {
+                "prompt": "مهلة الطلب",
+                "options": [
+                  "J",
+                  "X",
+                  "E",
+                  "F",
+                  "A",
+                  "C",
+                  "G",
+                  "I",
+                  "D",
+                  "B",
+                  "H",
+                  "L",
+                  "K"
+                ],
+                "why": "الدليل: تجمع الطلبات حتى الظهر."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-20",
+            "prompt": "Kistenpreis",
+            "options": [
+              "L",
+              "A",
+              "I",
+              "E",
+              "H",
+              "G",
+              "F",
+              "J",
+              "B",
+              "X",
+              "D",
+              "C",
+              "K"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Kisten werden separat berechnet.",
+            "evidence": "Die Kisten werden separat berechnet.",
+            "translations": {
+              "fr": {
+                "prompt": "prix caisses",
+                "options": [
+                  "L",
+                  "A",
+                  "I",
+                  "E",
+                  "H",
+                  "G",
+                  "F",
+                  "J",
+                  "B",
+                  "X",
+                  "D",
+                  "C",
+                  "K"
+                ],
+                "why": "Passage justificatif : Les caisses sont facturées séparément."
+              },
+              "en": {
+                "prompt": "crate price",
+                "options": [
+                  "L",
+                  "A",
+                  "I",
+                  "E",
+                  "H",
+                  "G",
+                  "F",
+                  "J",
+                  "B",
+                  "X",
+                  "D",
+                  "C",
+                  "K"
+                ],
+                "why": "Evidence: Crates are charged separately."
+              },
+              "ar": {
+                "prompt": "سعر الصناديق",
+                "options": [
+                  "L",
+                  "A",
+                  "I",
+                  "E",
+                  "H",
+                  "G",
+                  "F",
+                  "J",
+                  "B",
+                  "X",
+                  "D",
+                  "C",
+                  "K"
+                ],
+                "why": "الدليل: تحاسب الصناديق منفصلة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les situations aux annonces A–L ou choisissez X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "Les caisses sont facturées séparément.",
+              "Les caisses vides peuvent être renvoyées.",
+              "La facture est numérique.",
+              "Les retours sont contrôlés à réception.",
+              "Le verre est emballé en caisses réutilisables.",
+              "Les réclamations vont au service commercial.",
+              "L’envoi se fait le lendemain.",
+              "Les dégâts se signalent sous deux jours.",
+              "La coopérative propose un retrait au dépôt.",
+              "Les commandes importantes bénéficient de conseils.",
+              "Les commandes sont réunies avant midi.",
+              "Les envois sont suivis en ligne."
+            ]
+          },
+          "en": {
+            "instruction": "Match situations to notices A–L or choose X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "Crates are charged separately.",
+              "Empty crates can be returned.",
+              "The invoice is digital.",
+              "Returns are checked on arrival.",
+              "Glass goes in reusable crates.",
+              "Complaints go to sales.",
+              "Shipping takes place the next day.",
+              "Damage must be reported within two days.",
+              "Collection at the depot is offered.",
+              "Large orders receive personal advice.",
+              "Orders are collected until noon.",
+              "Shipments can be tracked online."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق المواقف مع الإعلانات A–L أو اختر X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "تحاسب الصناديق منفصلة.",
+              "يمكن إعادة الصناديق الفارغة.",
+              "الفاتورة رقمية.",
+              "تفحص المرتجعات عند الوصول.",
+              "يوضع الزجاج في صناديق معادة.",
+              "ترسل الشكاوى للمبيعات.",
+              "يتم الشحن في اليوم التالي.",
+              "يبلغ عن الضرر خلال يومين.",
+              "توفر التعاونية الاستلام من المستودع.",
+              "تتوفر استشارة للطلبات الكبيرة.",
+              "تجمع الطلبات حتى الظهر.",
+              "تتبع الشحنات إلكترونيا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Die Kisten werden separat berechnet."
+          },
+          {
+            "title": "B",
+            "body": "Leere Kisten können zurückgesandt werden."
+          },
+          {
+            "title": "C",
+            "body": "Die Rechnung liegt digital vor."
+          },
+          {
+            "title": "D",
+            "body": "Rücksendungen werden beim Eingang geprüft."
+          },
+          {
+            "title": "E",
+            "body": "Glas wird in Mehrwegkisten verpackt."
+          },
+          {
+            "title": "F",
+            "body": "Reklamationen gehen an den Vertrieb."
+          },
+          {
+            "title": "G",
+            "body": "Der Versand erfolgt am nächsten Tag."
+          },
+          {
+            "title": "H",
+            "body": "Schäden sind binnen zwei Tagen zu melden."
+          },
+          {
+            "title": "I",
+            "body": "Die Genossenschaft bietet eine Abholung am Lager an."
+          },
+          {
+            "title": "J",
+            "body": "Für Großaufträge gibt es eine persönliche Beratung."
+          },
+          {
+            "title": "K",
+            "body": "Bestellungen werden bis zwölf Uhr gesammelt."
+          },
+          {
+            "title": "L",
+            "body": "Sendungen lassen sich online verfolgen."
+          }
+        ]
+      }
+    ]
+  },
+  "sprachbausteine": {
+    "skill": "sprachbausteine",
+    "title": "sprachbausteine",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Grammatik",
+        "instruction": "Ergänzen Sie die zehn Lücken.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-21",
+            "prompt": "Die Fachkräfte haben sich darauf geeinigt, Fälle ___ anonymisieren.",
+            "options": [
+              "zu",
+              "um",
+              "damit"
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "evidence": "Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Fachkräfte haben sich darauf geeinigt, Fälle ___ anonymisieren.",
+                "options": [
+                  "zu",
+                  "um",
+                  "damit"
+                ],
+                "why": "Passage justificatif : L’infinitif avec zu complète ici la construction principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Fachkräfte haben sich darauf geeinigt, Fälle ___ anonymisieren.",
+                "options": [
+                  "zu",
+                  "um",
+                  "damit"
+                ],
+                "why": "Evidence: The zu-infinitive completes the governing construction here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Fachkräfte haben sich darauf geeinigt, Fälle ___ anonymisieren.",
+                "options": [
+                  "zu",
+                  "um",
+                  "damit"
+                ],
+                "why": "الدليل: يكمل المصدر مع zu التركيب الرئيسي هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-22",
+            "prompt": "Der Bericht wurde erstellt, ___ die Übergabe sicherer wird.",
+            "options": [
+              "obwohl",
+              "damit",
+              "währenddessen"
+            ],
+            "answer": 1,
+            "why": "Beleg: Damit leitet einen Zwecksatz mit eigenem Subjekt ein.",
+            "evidence": "Damit leitet einen Zwecksatz mit eigenem Subjekt ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Der Bericht wurde erstellt, ___ die Übergabe sicherer wird.",
+                "options": [
+                  "obwohl",
+                  "damit",
+                  "währenddessen"
+                ],
+                "why": "Passage justificatif : Damit introduit une proposition de but avec son propre sujet."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Der Bericht wurde erstellt, ___ die Übergabe sicherer wird.",
+                "options": [
+                  "obwohl",
+                  "damit",
+                  "währenddessen"
+                ],
+                "why": "Evidence: Damit introduces a purpose clause with its own subject."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Der Bericht wurde erstellt, ___ die Übergabe sicherer wird.",
+                "options": [
+                  "obwohl",
+                  "damit",
+                  "währenddessen"
+                ],
+                "why": "الدليل: تقدم damit جملة غاية لها فاعلها الخاص."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-23",
+            "prompt": "Die Kollegin, ___ wir gestern gesprochen haben, leitet die Gruppe.",
+            "options": [
+              "mit die",
+              "mit deren",
+              "mit der"
+            ],
+            "answer": 2,
+            "why": "Beleg: Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "evidence": "Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Kollegin, ___ wir gestern gesprochen haben, leitet die Gruppe.",
+                "options": [
+                  "mit die",
+                  "mit deren",
+                  "mit der"
+                ],
+                "why": "Passage justificatif : Le cas du relatif dépend de sa fonction dans la relative."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Kollegin, ___ wir gestern gesprochen haben, leitet die Gruppe.",
+                "options": [
+                  "mit die",
+                  "mit deren",
+                  "mit der"
+                ],
+                "why": "Evidence: The relative pronoun’s case depends on its role in the relative clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Kollegin, ___ wir gestern gesprochen haben, leitet die Gruppe.",
+                "options": [
+                  "mit die",
+                  "mit deren",
+                  "mit der"
+                ],
+                "why": "الدليل: تتحدد حالة ضمير الوصل حسب وظيفته في جملة الوصل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-24",
+            "prompt": "Hätte man die Angaben geprüft, ___ der Fehler aufgefallen.",
+            "options": [
+              "wäre",
+              "wird",
+              "ist"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "evidence": "Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Hätte man die Angaben geprüft, ___ der Fehler aufgefallen.",
+                "options": [
+                  "wäre",
+                  "wird",
+                  "ist"
+                ],
+                "why": "Passage justificatif : La condition irréelle appelle ici le subjonctif allemand II dans la principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Hätte man die Angaben geprüft, ___ der Fehler aufgefallen.",
+                "options": [
+                  "wäre",
+                  "wird",
+                  "ist"
+                ],
+                "why": "Evidence: The unreal condition requires the subjunctive II in the main clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Hätte man die Angaben geprüft, ___ der Fehler aufgefallen.",
+                "options": [
+                  "wäre",
+                  "wird",
+                  "ist"
+                ],
+                "why": "الدليل: يتطلب الشرط غير الواقعي صيغة Konjunktiv II في الجملة الرئيسية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-25",
+            "prompt": "Auf die Frage hin wurde das Verfahren genauer ___.",
+            "options": [
+              "erläutert",
+              "erläuterte",
+              "erläutern"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "evidence": "Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Auf die Frage hin wurde das Verfahren genauer ___.",
+                "options": [
+                  "erläutert",
+                  "erläuterte",
+                  "erläutern"
+                ],
+                "why": "Passage justificatif : Au passif avec un modal, le participe II s’associe à l’infinitif werden."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Auf die Frage hin wurde das Verfahren genauer ___.",
+                "options": [
+                  "erläutert",
+                  "erläuterte",
+                  "erläutern"
+                ],
+                "why": "Evidence: In the modal passive, the past participle is followed by infinitive werden."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Auf die Frage hin wurde das Verfahren genauer ___.",
+                "options": [
+                  "erläutert",
+                  "erläuterte",
+                  "erläutern"
+                ],
+                "why": "الدليل: في المبني للمجهول مع فعل ناقص يأتي اسم المفعول مع المصدر werden."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-26",
+            "prompt": "Die Übergabe dauert länger, ___ vorgesehen war.",
+            "options": [
+              "als",
+              "ob",
+              "wie"
+            ],
+            "answer": 0,
+            "why": "Beleg: Nach einem Komparativ leitet als den Vergleich ein.",
+            "evidence": "Nach einem Komparativ leitet als den Vergleich ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Übergabe dauert länger, ___ vorgesehen war.",
+                "options": [
+                  "als",
+                  "ob",
+                  "wie"
+                ],
+                "why": "Passage justificatif : Après un comparatif, als introduit la comparaison."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Übergabe dauert länger, ___ vorgesehen war.",
+                "options": [
+                  "als",
+                  "ob",
+                  "wie"
+                ],
+                "why": "Evidence: After a comparative, als introduces the comparison."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Übergabe dauert länger, ___ vorgesehen war.",
+                "options": [
+                  "als",
+                  "ob",
+                  "wie"
+                ],
+                "why": "الدليل: بعد صيغة المقارنة تقدم als المقارنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-27",
+            "prompt": "Die Akten dürfen nur von Befugten ___ werden.",
+            "options": [
+              "eingesehen",
+              "einsahen",
+              "einsehen"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "evidence": "Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Akten dürfen nur von Befugten ___ werden.",
+                "options": [
+                  "eingesehen",
+                  "einsahen",
+                  "einsehen"
+                ],
+                "why": "Passage justificatif : Au passif avec un modal, le participe II s’associe à l’infinitif werden."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Akten dürfen nur von Befugten ___ werden.",
+                "options": [
+                  "eingesehen",
+                  "einsahen",
+                  "einsehen"
+                ],
+                "why": "Evidence: In the modal passive, the past participle is followed by infinitive werden."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Akten dürfen nur von Befugten ___ werden.",
+                "options": [
+                  "eingesehen",
+                  "einsahen",
+                  "einsehen"
+                ],
+                "why": "الدليل: في المبني للمجهول مع فعل ناقص يأتي اسم المفعول مع المصدر werden."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-28",
+            "prompt": "Niemand kann sagen, ___ die Schulung stattfindet.",
+            "options": [
+              "sodass",
+              "obwohl",
+              "wann"
+            ],
+            "answer": 2,
+            "why": "Beleg: Das Fragewort leitet eine indirekte Frage nach Zeit oder Grund ein.",
+            "evidence": "Das Fragewort leitet eine indirekte Frage nach Zeit oder Grund ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Niemand kann sagen, ___ die Schulung stattfindet.",
+                "options": [
+                  "sodass",
+                  "obwohl",
+                  "wann"
+                ],
+                "why": "Passage justificatif : Le mot interrogatif introduit une question indirecte de temps ou de cause."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Niemand kann sagen, ___ die Schulung stattfindet.",
+                "options": [
+                  "sodass",
+                  "obwohl",
+                  "wann"
+                ],
+                "why": "Evidence: The question word introduces an indirect question about time or reason."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Niemand kann sagen, ___ die Schulung stattfindet.",
+                "options": [
+                  "sodass",
+                  "obwohl",
+                  "wann"
+                ],
+                "why": "الدليل: تقدم أداة السؤال سؤالا غير مباشر عن الوقت أو السبب."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-29",
+            "prompt": "Die Änderung gilt, ___ sie schriftlich bestätigt wurde.",
+            "options": [
+              "wegen",
+              "sobald",
+              "trotz"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Konjunktion bezeichnet hier einen zeitlichen Zusammenhang.",
+            "evidence": "Die Konjunktion bezeichnet hier einen zeitlichen Zusammenhang.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Änderung gilt, ___ sie schriftlich bestätigt wurde.",
+                "options": [
+                  "wegen",
+                  "sobald",
+                  "trotz"
+                ],
+                "why": "Passage justificatif : La conjonction indique ici un rapport temporel."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Änderung gilt, ___ sie schriftlich bestätigt wurde.",
+                "options": [
+                  "wegen",
+                  "sobald",
+                  "trotz"
+                ],
+                "why": "Evidence: The conjunction expresses a time relationship here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Änderung gilt, ___ sie schriftlich bestätigt wurde.",
+                "options": [
+                  "wegen",
+                  "sobald",
+                  "trotz"
+                ],
+                "why": "الدليل: تدل أداة الربط هنا على علاقة زمنية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-30",
+            "prompt": "Die Leitung besteht ___ einer klaren Dokumentation.",
+            "options": [
+              "auf",
+              "für",
+              "über"
+            ],
+            "answer": 0,
+            "why": "Beleg: Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "evidence": "Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Leitung besteht ___ einer klaren Dokumentation.",
+                "options": [
+                  "auf",
+                  "für",
+                  "über"
+                ],
+                "why": "Passage justificatif : Le verbe ou l’adjectif exige ici une préposition fixe et le cas qui suit."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Leitung besteht ___ einer klaren Dokumentation.",
+                "options": [
+                  "auf",
+                  "für",
+                  "über"
+                ],
+                "why": "Evidence: The verb or adjective requires a fixed preposition here; note the following case."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Leitung besteht ___ einer klaren Dokumentation.",
+                "options": [
+                  "auf",
+                  "für",
+                  "über"
+                ],
+                "why": "الدليل: يتطلب الفعل أو الصفة حرف جر ثابتا، مع الانتباه للحالة التالية."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les dix lacunes.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "Les spécialistes ont convenu d’anonymiser les cas.\nLe rapport a été rédigé pour rendre la passation plus sûre.\nLa collègue avec qui nous avons parlé dirige le groupe.\nSi on avait vérifié les données, l’erreur aurait été remarquée.\nLa procédure a été expliquée plus précisément.\nLa passation a duré plus longtemps que prévu.\nLes dossiers ne peuvent être consultés que par les personnes autorisées.\nPersonne ne sait quand la formation aura lieu.\nLe changement s’applique dès sa confirmation écrite.\nLa direction insiste sur une documentation claire."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the ten gaps.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "The specialists agreed to anonymise cases.\nThe report was written to make handover safer.\nThe colleague we spoke to leads the group.\nHad the details been checked, the error would have been noticed.\nThe procedure was explained in more detail.\nHandover took longer than planned.\nOnly authorised people may inspect the files.\nNobody can say when training takes place.\nThe change applies once it is confirmed in writing.\nManagement insists on clear documentation."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الفراغات العشرة.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "اتفق المختصون على إخفاء هوية الحالات.\nكتب التقرير لجعل تسليم العمل أكثر أمانا.\nالزميلة التي تحدثنا معها تقود المجموعة.\nلو فحصت البيانات لظهر الخطأ.\nشرحت الإجراءات بمزيد من التفصيل.\nاستغرق التسليم وقتا أطول من المخطط.\nلا يطلع على الملفات إلا المخولون.\nلا يعرف أحد موعد التدريب.\nيسري التغيير بمجرد تأكيده خطيا.\nتصر الإدارة على توثيق واضح."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "E-Mail · Grammatik",
+            "body": "Guten Tag,\nDie Fachkräfte haben sich darauf geeinigt, Fälle ___ (1) anonymisieren.\nDer Bericht wurde erstellt, ___ (2) die Übergabe sicherer wird.\nDie Kollegin, ___ (3) wir gestern gesprochen haben, leitet die Gruppe.\nHätte man die Angaben geprüft, ___ (4) der Fehler aufgefallen.\nAuf die Frage hin wurde das Verfahren genauer ___ (5).\nDie Übergabe dauert länger, ___ (6) vorgesehen war.\nDie Akten dürfen nur von Befugten ___ (7) werden.\nNiemand kann sagen, ___ (8) die Schulung stattfindet.\nDie Änderung gilt, ___ (9) sie schriftlich bestätigt wurde.\nDie Leitung besteht ___ (10) einer klaren Dokumentation.\nMit freundlichen Grüßen"
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Lexik",
+        "instruction": "Ordnen Sie die Wörter den Lücken zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-31",
+            "prompt": "Die Fälle wurden vor der Schulung ___.",
+            "options": [
+              "versandt",
+              "verbindlich",
+              "gekürzt",
+              "verschoben",
+              "eingeführt",
+              "geprüft werden",
+              "dokumentiert werden",
+              "entdeckt",
+              "anonymisiert",
+              "eingesehen werden",
+              "gelöscht",
+              "bearbeitet",
+              "geregelt",
+              "erläutert",
+              "verteilt"
+            ],
+            "answer": 8,
+            "why": "Beleg: Im Satz passt „anonymisiert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „anonymisiert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Fälle wurden vor der Schulung ___.",
+                "options": [
+                  "versandt",
+                  "verbindlich",
+                  "gekürzt",
+                  "verschoben",
+                  "eingeführt",
+                  "geprüft werden",
+                  "dokumentiert werden",
+                  "entdeckt",
+                  "anonymisiert",
+                  "eingesehen werden",
+                  "gelöscht",
+                  "bearbeitet",
+                  "geregelt",
+                  "erläutert",
+                  "verteilt"
+                ],
+                "why": "Passage justificatif : La forme « anonymisiert » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Fälle wurden vor der Schulung ___.",
+                "options": [
+                  "versandt",
+                  "verbindlich",
+                  "gekürzt",
+                  "verschoben",
+                  "eingeführt",
+                  "geprüft werden",
+                  "dokumentiert werden",
+                  "entdeckt",
+                  "anonymisiert",
+                  "eingesehen werden",
+                  "gelöscht",
+                  "bearbeitet",
+                  "geregelt",
+                  "erläutert",
+                  "verteilt"
+                ],
+                "why": "Evidence: “anonymisiert” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Fälle wurden vor der Schulung ___.",
+                "options": [
+                  "versandt",
+                  "verbindlich",
+                  "gekürzt",
+                  "verschoben",
+                  "eingeführt",
+                  "geprüft werden",
+                  "dokumentiert werden",
+                  "entdeckt",
+                  "anonymisiert",
+                  "eingesehen werden",
+                  "gelöscht",
+                  "bearbeitet",
+                  "geregelt",
+                  "erläutert",
+                  "verteilt"
+                ],
+                "why": "الدليل: تناسب «anonymisiert» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-32",
+            "prompt": "Die Übergabe muss schriftlich ___.",
+            "options": [
+              "entdeckt",
+              "gekürzt",
+              "anonymisiert",
+              "verschoben",
+              "bearbeitet",
+              "verteilt",
+              "geregelt",
+              "gelöscht",
+              "eingesehen werden",
+              "dokumentiert werden",
+              "geprüft werden",
+              "verbindlich",
+              "versandt",
+              "erläutert",
+              "eingeführt"
+            ],
+            "answer": 9,
+            "why": "Beleg: Im Satz passt „dokumentiert werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „dokumentiert werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Übergabe muss schriftlich ___.",
+                "options": [
+                  "entdeckt",
+                  "gekürzt",
+                  "anonymisiert",
+                  "verschoben",
+                  "bearbeitet",
+                  "verteilt",
+                  "geregelt",
+                  "gelöscht",
+                  "eingesehen werden",
+                  "dokumentiert werden",
+                  "geprüft werden",
+                  "verbindlich",
+                  "versandt",
+                  "erläutert",
+                  "eingeführt"
+                ],
+                "why": "Passage justificatif : La forme « dokumentiert werden » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Übergabe muss schriftlich ___.",
+                "options": [
+                  "entdeckt",
+                  "gekürzt",
+                  "anonymisiert",
+                  "verschoben",
+                  "bearbeitet",
+                  "verteilt",
+                  "geregelt",
+                  "gelöscht",
+                  "eingesehen werden",
+                  "dokumentiert werden",
+                  "geprüft werden",
+                  "verbindlich",
+                  "versandt",
+                  "erläutert",
+                  "eingeführt"
+                ],
+                "why": "Evidence: “dokumentiert werden” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Übergabe muss schriftlich ___.",
+                "options": [
+                  "entdeckt",
+                  "gekürzt",
+                  "anonymisiert",
+                  "verschoben",
+                  "bearbeitet",
+                  "verteilt",
+                  "geregelt",
+                  "gelöscht",
+                  "eingesehen werden",
+                  "dokumentiert werden",
+                  "geprüft werden",
+                  "verbindlich",
+                  "versandt",
+                  "erläutert",
+                  "eingeführt"
+                ],
+                "why": "الدليل: تناسب «dokumentiert werden» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-33",
+            "prompt": "Die Leitung hat das Verfahren ___.",
+            "options": [
+              "geprüft werden",
+              "geregelt",
+              "versandt",
+              "gekürzt",
+              "bearbeitet",
+              "erläutert",
+              "dokumentiert werden",
+              "eingeführt",
+              "entdeckt",
+              "anonymisiert",
+              "eingesehen werden",
+              "verteilt",
+              "gelöscht",
+              "verbindlich",
+              "verschoben"
+            ],
+            "answer": 5,
+            "why": "Beleg: Im Satz passt „erläutert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „erläutert“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Leitung hat das Verfahren ___.",
+                "options": [
+                  "geprüft werden",
+                  "geregelt",
+                  "versandt",
+                  "gekürzt",
+                  "bearbeitet",
+                  "erläutert",
+                  "dokumentiert werden",
+                  "eingeführt",
+                  "entdeckt",
+                  "anonymisiert",
+                  "eingesehen werden",
+                  "verteilt",
+                  "gelöscht",
+                  "verbindlich",
+                  "verschoben"
+                ],
+                "why": "Passage justificatif : La forme « erläutert » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Leitung hat das Verfahren ___.",
+                "options": [
+                  "geprüft werden",
+                  "geregelt",
+                  "versandt",
+                  "gekürzt",
+                  "bearbeitet",
+                  "erläutert",
+                  "dokumentiert werden",
+                  "eingeführt",
+                  "entdeckt",
+                  "anonymisiert",
+                  "eingesehen werden",
+                  "verteilt",
+                  "gelöscht",
+                  "verbindlich",
+                  "verschoben"
+                ],
+                "why": "Evidence: “erläutert” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Leitung hat das Verfahren ___.",
+                "options": [
+                  "geprüft werden",
+                  "geregelt",
+                  "versandt",
+                  "gekürzt",
+                  "bearbeitet",
+                  "erläutert",
+                  "dokumentiert werden",
+                  "eingeführt",
+                  "entdeckt",
+                  "anonymisiert",
+                  "eingesehen werden",
+                  "verteilt",
+                  "gelöscht",
+                  "verbindlich",
+                  "verschoben"
+                ],
+                "why": "الدليل: تناسب «erläutert» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-34",
+            "prompt": "Die Angaben müssen zuerst ___.",
+            "options": [
+              "versandt",
+              "verschoben",
+              "gelöscht",
+              "dokumentiert werden",
+              "verbindlich",
+              "anonymisiert",
+              "geregelt",
+              "entdeckt",
+              "bearbeitet",
+              "gekürzt",
+              "erläutert",
+              "eingeführt",
+              "verteilt",
+              "eingesehen werden",
+              "geprüft werden"
+            ],
+            "answer": 14,
+            "why": "Beleg: Im Satz passt „geprüft werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „geprüft werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Angaben müssen zuerst ___.",
+                "options": [
+                  "versandt",
+                  "verschoben",
+                  "gelöscht",
+                  "dokumentiert werden",
+                  "verbindlich",
+                  "anonymisiert",
+                  "geregelt",
+                  "entdeckt",
+                  "bearbeitet",
+                  "gekürzt",
+                  "erläutert",
+                  "eingeführt",
+                  "verteilt",
+                  "eingesehen werden",
+                  "geprüft werden"
+                ],
+                "why": "Passage justificatif : La forme « geprüft werden » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Angaben müssen zuerst ___.",
+                "options": [
+                  "versandt",
+                  "verschoben",
+                  "gelöscht",
+                  "dokumentiert werden",
+                  "verbindlich",
+                  "anonymisiert",
+                  "geregelt",
+                  "entdeckt",
+                  "bearbeitet",
+                  "gekürzt",
+                  "erläutert",
+                  "eingeführt",
+                  "verteilt",
+                  "eingesehen werden",
+                  "geprüft werden"
+                ],
+                "why": "Evidence: “geprüft werden” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Angaben müssen zuerst ___.",
+                "options": [
+                  "versandt",
+                  "verschoben",
+                  "gelöscht",
+                  "dokumentiert werden",
+                  "verbindlich",
+                  "anonymisiert",
+                  "geregelt",
+                  "entdeckt",
+                  "bearbeitet",
+                  "gekürzt",
+                  "erläutert",
+                  "eingeführt",
+                  "verteilt",
+                  "eingesehen werden",
+                  "geprüft werden"
+                ],
+                "why": "الدليل: تناسب «geprüft werden» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-35",
+            "prompt": "Ein Fehler wurde rechtzeitig ___.",
+            "options": [
+              "dokumentiert werden",
+              "bearbeitet",
+              "geprüft werden",
+              "gelöscht",
+              "verbindlich",
+              "geregelt",
+              "gekürzt",
+              "verschoben",
+              "eingesehen werden",
+              "eingeführt",
+              "erläutert",
+              "verteilt",
+              "versandt",
+              "entdeckt",
+              "anonymisiert"
+            ],
+            "answer": 13,
+            "why": "Beleg: Im Satz passt „entdeckt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „entdeckt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Ein Fehler wurde rechtzeitig ___.",
+                "options": [
+                  "dokumentiert werden",
+                  "bearbeitet",
+                  "geprüft werden",
+                  "gelöscht",
+                  "verbindlich",
+                  "geregelt",
+                  "gekürzt",
+                  "verschoben",
+                  "eingesehen werden",
+                  "eingeführt",
+                  "erläutert",
+                  "verteilt",
+                  "versandt",
+                  "entdeckt",
+                  "anonymisiert"
+                ],
+                "why": "Passage justificatif : La forme « entdeckt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Ein Fehler wurde rechtzeitig ___.",
+                "options": [
+                  "dokumentiert werden",
+                  "bearbeitet",
+                  "geprüft werden",
+                  "gelöscht",
+                  "verbindlich",
+                  "geregelt",
+                  "gekürzt",
+                  "verschoben",
+                  "eingesehen werden",
+                  "eingeführt",
+                  "erläutert",
+                  "verteilt",
+                  "versandt",
+                  "entdeckt",
+                  "anonymisiert"
+                ],
+                "why": "Evidence: “entdeckt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Ein Fehler wurde rechtzeitig ___.",
+                "options": [
+                  "dokumentiert werden",
+                  "bearbeitet",
+                  "geprüft werden",
+                  "gelöscht",
+                  "verbindlich",
+                  "geregelt",
+                  "gekürzt",
+                  "verschoben",
+                  "eingesehen werden",
+                  "eingeführt",
+                  "erläutert",
+                  "verteilt",
+                  "versandt",
+                  "entdeckt",
+                  "anonymisiert"
+                ],
+                "why": "الدليل: تناسب «entdeckt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-36",
+            "prompt": "Die Beschwerde wird gemeinsam ___.",
+            "options": [
+              "bearbeitet",
+              "versandt",
+              "verschoben",
+              "gekürzt",
+              "verteilt",
+              "dokumentiert werden",
+              "gelöscht",
+              "anonymisiert",
+              "erläutert",
+              "eingeführt",
+              "geregelt",
+              "entdeckt",
+              "eingesehen werden",
+              "geprüft werden",
+              "verbindlich"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Satz passt „bearbeitet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „bearbeitet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Beschwerde wird gemeinsam ___.",
+                "options": [
+                  "bearbeitet",
+                  "versandt",
+                  "verschoben",
+                  "gekürzt",
+                  "verteilt",
+                  "dokumentiert werden",
+                  "gelöscht",
+                  "anonymisiert",
+                  "erläutert",
+                  "eingeführt",
+                  "geregelt",
+                  "entdeckt",
+                  "eingesehen werden",
+                  "geprüft werden",
+                  "verbindlich"
+                ],
+                "why": "Passage justificatif : La forme « bearbeitet » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Beschwerde wird gemeinsam ___.",
+                "options": [
+                  "bearbeitet",
+                  "versandt",
+                  "verschoben",
+                  "gekürzt",
+                  "verteilt",
+                  "dokumentiert werden",
+                  "gelöscht",
+                  "anonymisiert",
+                  "erläutert",
+                  "eingeführt",
+                  "geregelt",
+                  "entdeckt",
+                  "eingesehen werden",
+                  "geprüft werden",
+                  "verbindlich"
+                ],
+                "why": "Evidence: “bearbeitet” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Beschwerde wird gemeinsam ___.",
+                "options": [
+                  "bearbeitet",
+                  "versandt",
+                  "verschoben",
+                  "gekürzt",
+                  "verteilt",
+                  "dokumentiert werden",
+                  "gelöscht",
+                  "anonymisiert",
+                  "erläutert",
+                  "eingeführt",
+                  "geregelt",
+                  "entdeckt",
+                  "eingesehen werden",
+                  "geprüft werden",
+                  "verbindlich"
+                ],
+                "why": "الدليل: تناسب «bearbeitet» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-37",
+            "prompt": "Die Zuständigkeit wurde klar ___.",
+            "options": [
+              "verschoben",
+              "erläutert",
+              "eingeführt",
+              "geregelt",
+              "verbindlich",
+              "eingesehen werden",
+              "gekürzt",
+              "entdeckt",
+              "geprüft werden",
+              "anonymisiert",
+              "dokumentiert werden",
+              "gelöscht",
+              "verteilt",
+              "bearbeitet",
+              "versandt"
+            ],
+            "answer": 3,
+            "why": "Beleg: Im Satz passt „geregelt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „geregelt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Zuständigkeit wurde klar ___.",
+                "options": [
+                  "verschoben",
+                  "erläutert",
+                  "eingeführt",
+                  "geregelt",
+                  "verbindlich",
+                  "eingesehen werden",
+                  "gekürzt",
+                  "entdeckt",
+                  "geprüft werden",
+                  "anonymisiert",
+                  "dokumentiert werden",
+                  "gelöscht",
+                  "verteilt",
+                  "bearbeitet",
+                  "versandt"
+                ],
+                "why": "Passage justificatif : La forme « geregelt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Zuständigkeit wurde klar ___.",
+                "options": [
+                  "verschoben",
+                  "erläutert",
+                  "eingeführt",
+                  "geregelt",
+                  "verbindlich",
+                  "eingesehen werden",
+                  "gekürzt",
+                  "entdeckt",
+                  "geprüft werden",
+                  "anonymisiert",
+                  "dokumentiert werden",
+                  "gelöscht",
+                  "verteilt",
+                  "bearbeitet",
+                  "versandt"
+                ],
+                "why": "Evidence: “geregelt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Zuständigkeit wurde klar ___.",
+                "options": [
+                  "verschoben",
+                  "erläutert",
+                  "eingeführt",
+                  "geregelt",
+                  "verbindlich",
+                  "eingesehen werden",
+                  "gekürzt",
+                  "entdeckt",
+                  "geprüft werden",
+                  "anonymisiert",
+                  "dokumentiert werden",
+                  "gelöscht",
+                  "verteilt",
+                  "bearbeitet",
+                  "versandt"
+                ],
+                "why": "الدليل: تناسب «geregelt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-38",
+            "prompt": "Die neuen Regeln werden ___.",
+            "options": [
+              "eingeführt",
+              "entdeckt",
+              "anonymisiert",
+              "gekürzt",
+              "bearbeitet",
+              "dokumentiert werden",
+              "versandt",
+              "geregelt",
+              "erläutert",
+              "geprüft werden",
+              "verbindlich",
+              "eingesehen werden",
+              "verschoben",
+              "verteilt",
+              "gelöscht"
+            ],
+            "answer": 0,
+            "why": "Beleg: Im Satz passt „eingeführt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „eingeführt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die neuen Regeln werden ___.",
+                "options": [
+                  "eingeführt",
+                  "entdeckt",
+                  "anonymisiert",
+                  "gekürzt",
+                  "bearbeitet",
+                  "dokumentiert werden",
+                  "versandt",
+                  "geregelt",
+                  "erläutert",
+                  "geprüft werden",
+                  "verbindlich",
+                  "eingesehen werden",
+                  "verschoben",
+                  "verteilt",
+                  "gelöscht"
+                ],
+                "why": "Passage justificatif : La forme « eingeführt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die neuen Regeln werden ___.",
+                "options": [
+                  "eingeführt",
+                  "entdeckt",
+                  "anonymisiert",
+                  "gekürzt",
+                  "bearbeitet",
+                  "dokumentiert werden",
+                  "versandt",
+                  "geregelt",
+                  "erläutert",
+                  "geprüft werden",
+                  "verbindlich",
+                  "eingesehen werden",
+                  "verschoben",
+                  "verteilt",
+                  "gelöscht"
+                ],
+                "why": "Evidence: “eingeführt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die neuen Regeln werden ___.",
+                "options": [
+                  "eingeführt",
+                  "entdeckt",
+                  "anonymisiert",
+                  "gekürzt",
+                  "bearbeitet",
+                  "dokumentiert werden",
+                  "versandt",
+                  "geregelt",
+                  "erläutert",
+                  "geprüft werden",
+                  "verbindlich",
+                  "eingesehen werden",
+                  "verschoben",
+                  "verteilt",
+                  "gelöscht"
+                ],
+                "why": "الدليل: تناسب «eingeführt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-39",
+            "prompt": "Die Akte darf nur intern ___.",
+            "options": [
+              "verschoben",
+              "gelöscht",
+              "eingeführt",
+              "eingesehen werden",
+              "verteilt",
+              "anonymisiert",
+              "geregelt",
+              "entdeckt",
+              "dokumentiert werden",
+              "gekürzt",
+              "bearbeitet",
+              "geprüft werden",
+              "verbindlich",
+              "erläutert",
+              "versandt"
+            ],
+            "answer": 3,
+            "why": "Beleg: Im Satz passt „eingesehen werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „eingesehen werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Akte darf nur intern ___.",
+                "options": [
+                  "verschoben",
+                  "gelöscht",
+                  "eingeführt",
+                  "eingesehen werden",
+                  "verteilt",
+                  "anonymisiert",
+                  "geregelt",
+                  "entdeckt",
+                  "dokumentiert werden",
+                  "gekürzt",
+                  "bearbeitet",
+                  "geprüft werden",
+                  "verbindlich",
+                  "erläutert",
+                  "versandt"
+                ],
+                "why": "Passage justificatif : La forme « eingesehen werden » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Akte darf nur intern ___.",
+                "options": [
+                  "verschoben",
+                  "gelöscht",
+                  "eingeführt",
+                  "eingesehen werden",
+                  "verteilt",
+                  "anonymisiert",
+                  "geregelt",
+                  "entdeckt",
+                  "dokumentiert werden",
+                  "gekürzt",
+                  "bearbeitet",
+                  "geprüft werden",
+                  "verbindlich",
+                  "erläutert",
+                  "versandt"
+                ],
+                "why": "Evidence: “eingesehen werden” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Akte darf nur intern ___.",
+                "options": [
+                  "verschoben",
+                  "gelöscht",
+                  "eingeführt",
+                  "eingesehen werden",
+                  "verteilt",
+                  "anonymisiert",
+                  "geregelt",
+                  "entdeckt",
+                  "dokumentiert werden",
+                  "gekürzt",
+                  "bearbeitet",
+                  "geprüft werden",
+                  "verbindlich",
+                  "erläutert",
+                  "versandt"
+                ],
+                "why": "الدليل: تناسب «eingesehen werden» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-40",
+            "prompt": "Die Rückmeldung erfolgt bis Freitag ___.",
+            "options": [
+              "geprüft werden",
+              "gekürzt",
+              "verbindlich",
+              "dokumentiert werden",
+              "anonymisiert",
+              "gelöscht",
+              "entdeckt",
+              "eingeführt",
+              "versandt",
+              "verteilt",
+              "erläutert",
+              "eingesehen werden",
+              "geregelt",
+              "bearbeitet",
+              "verschoben"
+            ],
+            "answer": 2,
+            "why": "Beleg: Im Satz passt „verbindlich“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „verbindlich“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Rückmeldung erfolgt bis Freitag ___.",
+                "options": [
+                  "geprüft werden",
+                  "gekürzt",
+                  "verbindlich",
+                  "dokumentiert werden",
+                  "anonymisiert",
+                  "gelöscht",
+                  "entdeckt",
+                  "eingeführt",
+                  "versandt",
+                  "verteilt",
+                  "erläutert",
+                  "eingesehen werden",
+                  "geregelt",
+                  "bearbeitet",
+                  "verschoben"
+                ],
+                "why": "Passage justificatif : La forme « verbindlich » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Rückmeldung erfolgt bis Freitag ___.",
+                "options": [
+                  "geprüft werden",
+                  "gekürzt",
+                  "verbindlich",
+                  "dokumentiert werden",
+                  "anonymisiert",
+                  "gelöscht",
+                  "entdeckt",
+                  "eingeführt",
+                  "versandt",
+                  "verteilt",
+                  "erläutert",
+                  "eingesehen werden",
+                  "geregelt",
+                  "bearbeitet",
+                  "verschoben"
+                ],
+                "why": "Evidence: “verbindlich” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Rückmeldung erfolgt bis Freitag ___.",
+                "options": [
+                  "geprüft werden",
+                  "gekürzt",
+                  "verbindlich",
+                  "dokumentiert werden",
+                  "anonymisiert",
+                  "gelöscht",
+                  "entdeckt",
+                  "eingeführt",
+                  "versandt",
+                  "verteilt",
+                  "erläutert",
+                  "eingesehen werden",
+                  "geregelt",
+                  "bearbeitet",
+                  "verschoben"
+                ],
+                "why": "الدليل: تناسب «verbindlich» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les mots aux lacunes. Cinq restent.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "Les cas ont été anonymisés avant la formation.\nLa transmission doit être documentée par écrit.\nLa direction a expliqué la procédure.\nLes données doivent d’abord être vérifiées.\nUne erreur a été découverte à temps.\nLa plainte est traitée ensemble.\nLa responsabilité a été clairement définie.\nLes nouvelles règles sont introduites.\nLe dossier ne peut être consulté qu’en interne.\nLa réponse est ferme pour vendredi."
+            ]
+          },
+          "en": {
+            "instruction": "Match words to gaps. Five remain unused.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "The cases were anonymized before training.\nThe handover must be documented in writing.\nManagement explained the procedure.\nThe details must be checked first.\nAn error was discovered in time.\nThe complaint is handled jointly.\nResponsibility was clearly assigned.\nThe new rules are being introduced.\nThe file may only be viewed internally.\nA definite response will be given by Friday."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق الكلمات بالفراغات وتبقى خمس كلمات.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "أخفيت هوية الحالات قبل التدريب.\nيجب توثيق التسليم كتابيا.\nشرحت الإدارة الإجراء.\nيجب فحص البيانات أولا.\nاكتشف خطأ في الوقت المناسب.\nتعالج الشكوى بشكل مشترك.\nحددت المسؤولية بوضوح.\nتطبق القواعد الجديدة.\nلا يجوز الاطلاع على الملف إلا داخليا.\nيرد رد مؤكد بحلول الجمعة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Text · Lexik",
+            "body": "Die Fälle wurden vor der Schulung ___ (1).\nDie Übergabe muss schriftlich ___ (2).\nDie Leitung hat das Verfahren ___ (3).\nDie Angaben müssen zuerst ___ (4).\nEin Fehler wurde rechtzeitig ___ (5).\nDie Beschwerde wird gemeinsam ___ (6).\nDie Zuständigkeit wurde klar ___ (7).\nDie neuen Regeln werden ___ (8).\nDie Akte darf nur intern ___ (9).\nDie Rückmeldung erfolgt bis Freitag ___ (10)."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 20,
+    "parts": [
+      {
+        "title": "Teil 1 · Nachrichten",
+        "instruction": "Hören Sie sechs Meldungen einmal. Entscheiden Sie zu den fünf Aussagen richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-41",
+            "prompt": "Ein Repair-Café öffnet jeden zweiten Donnerstag. Besucher bringen Kleingeräte und Ersatzteile selbst mit.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Ein Repair-Café öffnet jeden zweiten Donnerstag. Besucher bringen Kleingeräte und Ersatzteile selbst mit.",
+            "evidence": "Ein Repair-Café öffnet jeden zweiten Donnerstag. Besucher bringen Kleingeräte und Ersatzteile selbst mit.",
+            "translations": {
+              "fr": {
+                "prompt": "Le café réparation ouvre un jeudi sur deux. Apportez petits appareils et pièces.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le café réparation ouvre un jeudi sur deux. Apportez petits appareils et pièces."
+              },
+              "en": {
+                "prompt": "The repair café opens every other Thursday. Bring small devices and parts.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The repair café opens every other Thursday. Bring small devices and parts."
+              },
+              "ar": {
+                "prompt": "يفتح مقهى الإصلاح كل خميس ثان ويحضر الزوار الأجهزة والقطع.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يفتح مقهى الإصلاح كل خميس ثان ويحضر الزوار الأجهزة والقطع."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-42",
+            "prompt": "Die Säcke kosten zwei Euro pro Stück.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Stadt verteilt ab Montag kostenlose Säcke für Gartenabfälle. Sie sind im Bauhof abzuholen.",
+            "evidence": "Die Stadt verteilt ab Montag kostenlose Säcke für Gartenabfälle. Sie sind im Bauhof abzuholen.",
+            "translations": {
+              "fr": {
+                "prompt": "Les sacs coûtent deux euros pièce.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La ville distribue dès lundi des sacs gratuits au dépôt municipal."
+              },
+              "en": {
+                "prompt": "The bags cost two euros each.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The town distributes free garden waste bags from Monday at the municipal yard."
+              },
+              "ar": {
+                "prompt": "يكلف الكيس يورويين.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: توزع المدينة أكياس نفايات الحديقة مجانا من الاثنين بالمستودع."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-43",
+            "prompt": "Ein neues Leitsystem im Bahnhof zeigt auch den barrierefreien Zugang zu jedem Gleis.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Ein neues Leitsystem im Bahnhof zeigt auch den barrierefreien Zugang zu jedem Gleis.",
+            "evidence": "Ein neues Leitsystem im Bahnhof zeigt auch den barrierefreien Zugang zu jedem Gleis.",
+            "translations": {
+              "fr": {
+                "prompt": "La signalétique de la gare indique aussi l’accès sans marche à chaque voie.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La signalétique de la gare indique aussi l’accès sans marche à chaque voie."
+              },
+              "en": {
+                "prompt": "New station signs also show accessible routes to each platform.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: New station signs also show accessible routes to each platform."
+              },
+              "ar": {
+                "prompt": "توضح إشارات المحطة أيضا الوصول الميسر لكل رصيف.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: توضح إشارات المحطة أيضا الوصول الميسر لكل رصيف."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-44",
+            "prompt": "Die Theaterkasse ist am Feiertag geöffnet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Theaterkasse bleibt am Feiertag geschlossen. Online gekaufte Karten können ausgedruckt werden.",
+            "evidence": "Die Theaterkasse bleibt am Feiertag geschlossen. Online gekaufte Karten können ausgedruckt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "La billetterie ouvre le jour férié.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La billetterie ferme le jour férié. Les billets en ligne sont imprimables."
+              },
+              "en": {
+                "prompt": "The box office opens on the holiday.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The box office closes on the holiday. Online tickets can be printed."
+              },
+              "ar": {
+                "prompt": "يفتح شباك المسرح في العطلة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يغلق شباك المسرح في العطلة ويمكن طباعة التذاكر الإلكترونية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-45",
+            "prompt": "Die Stadt bietet im August kostenlose Führungen durch das Wasserwerk an. Die Plätze sind begrenzt.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Die Stadt bietet im August kostenlose Führungen durch das Wasserwerk an. Die Plätze sind begrenzt.",
+            "evidence": "Die Stadt bietet im August kostenlose Führungen durch das Wasserwerk an. Die Plätze sind begrenzt.",
+            "translations": {
+              "fr": {
+                "prompt": "La ville propose en août des visites gratuites de la station d’eau, sur places limitées.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : La ville propose en août des visites gratuites de la station d’eau, sur places limitées."
+              },
+              "en": {
+                "prompt": "The town offers free waterworks tours in August, with limited places.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: The town offers free waterworks tours in August, with limited places."
+              },
+              "ar": {
+                "prompt": "تقدم المدينة جولات مجانية لمحطة المياه في أغسطس بأماكن محدودة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تقدم المدينة جولات مجانية لمحطة المياه في أغسطس بأماكن محدودة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez six nouvelles une fois. Choisissez vrai ou faux pour les cinq affirmations."
+          },
+          "en": {
+            "instruction": "Listen to six news items once. Mark the five statements true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى ستة أخبار مرة وحدد صحة العبارات الخمس."
+          }
+        },
+        "audio_transcript": "Ein Repair-Café öffnet jeden zweiten Donnerstag. Besucher bringen Kleingeräte und Ersatzteile selbst mit.\nDie Stadt verteilt ab Montag kostenlose Säcke für Gartenabfälle. Sie sind im Bauhof abzuholen.\nEin neues Leitsystem im Bahnhof zeigt auch den barrierefreien Zugang zu jedem Gleis.\nDie Theaterkasse bleibt am Feiertag geschlossen. Online gekaufte Karten können ausgedruckt werden.\nDie Stadt bietet im August kostenlose Führungen durch das Wasserwerk an. Die Plätze sind begrenzt.\nEine Fahrradstraße wird nach einem einmonatigen Versuch dauerhaft eingerichtet.",
+        "audio_translations": {
+          "fr": "Le café réparation ouvre un jeudi sur deux. Apportez petits appareils et pièces.\nLa ville distribue dès lundi des sacs gratuits au dépôt municipal.\nLa signalétique de la gare indique aussi l’accès sans marche à chaque voie.\nLa billetterie ferme le jour férié. Les billets en ligne sont imprimables.\nLa ville propose en août des visites gratuites de la station d’eau, sur places limitées.\nUne rue cyclable devient permanente après un mois d’essai.",
+          "en": "The repair café opens every other Thursday. Bring small devices and parts.\nThe town distributes free garden waste bags from Monday at the municipal yard.\nNew station signs also show accessible routes to each platform.\nThe box office closes on the holiday. Online tickets can be printed.\nThe town offers free waterworks tours in August, with limited places.\nA cycle street becomes permanent after a month-long trial.",
+          "ar": "يفتح مقهى الإصلاح كل خميس ثان ويحضر الزوار الأجهزة والقطع.\nتوزع المدينة أكياس نفايات الحديقة مجانا من الاثنين بالمستودع.\nتوضح إشارات المحطة أيضا الوصول الميسر لكل رصيف.\nيغلق شباك المسرح في العطلة ويمكن طباعة التذاكر الإلكترونية.\nتقدم المدينة جولات مجانية لمحطة المياه في أغسطس بأماكن محدودة.\nيصبح شارع الدراجات دائما بعد تجربة شهر."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 2 · Interview",
+        "instruction": "Hören Sie das Interview einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-46",
+            "prompt": "Bestellungen werden bis zwölf Uhr gesammelt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Bestellungen werden bis zwölf Uhr gesammelt.",
+            "evidence": "Bestellungen werden bis zwölf Uhr gesammelt.",
+            "translations": {
+              "fr": {
+                "prompt": "Les commandes sont réunies avant midi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les commandes sont réunies avant midi."
+              },
+              "en": {
+                "prompt": "Orders are collected until noon.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Orders are collected until noon."
+              },
+              "ar": {
+                "prompt": "تجمع الطلبات حتى الظهر.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تجمع الطلبات حتى الظهر."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-47",
+            "prompt": "Der Versand erfolgt noch am selben Tag.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Der Versand erfolgt am nächsten Tag.",
+            "evidence": "Der Versand erfolgt am nächsten Tag.",
+            "translations": {
+              "fr": {
+                "prompt": "L’envoi a lieu le jour même.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : L’envoi se fait le lendemain."
+              },
+              "en": {
+                "prompt": "Shipping takes place the same day.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Shipping takes place the next day."
+              },
+              "ar": {
+                "prompt": "يشحن في اليوم نفسه.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يتم الشحن في اليوم التالي."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-48",
+            "prompt": "Glas wird in Mehrwegkisten verpackt.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Glas wird in Mehrwegkisten verpackt.",
+            "evidence": "Glas wird in Mehrwegkisten verpackt.",
+            "translations": {
+              "fr": {
+                "prompt": "Le verre est emballé en caisses réutilisables.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le verre est emballé en caisses réutilisables."
+              },
+              "en": {
+                "prompt": "Glass goes in reusable crates.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Glass goes in reusable crates."
+              },
+              "ar": {
+                "prompt": "يوضع الزجاج في صناديق معادة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يوضع الزجاج في صناديق معادة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-49",
+            "prompt": "Die Kisten sind im Warenpreis enthalten.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Kisten werden separat berechnet.",
+            "evidence": "Die Kisten werden separat berechnet.",
+            "translations": {
+              "fr": {
+                "prompt": "Les caisses sont comprises dans le prix.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les caisses sont facturées séparément."
+              },
+              "en": {
+                "prompt": "Crates are included in the price.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Crates are charged separately."
+              },
+              "ar": {
+                "prompt": "الصناديق مشمولة بالسعر.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تحاسب الصناديق منفصلة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-50",
+            "prompt": "Sendungen lassen sich online verfolgen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Sendungen lassen sich online verfolgen.",
+            "evidence": "Sendungen lassen sich online verfolgen.",
+            "translations": {
+              "fr": {
+                "prompt": "Les envois sont suivis en ligne.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les envois sont suivis en ligne."
+              },
+              "en": {
+                "prompt": "Shipments can be tracked online.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Shipments can be tracked online."
+              },
+              "ar": {
+                "prompt": "تتبع الشحنات إلكترونيا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تتبع الشحنات إلكترونيا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-51",
+            "prompt": "Reklamationen gehen an die Buchhaltung.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Reklamationen gehen an den Vertrieb.",
+            "evidence": "Reklamationen gehen an den Vertrieb.",
+            "translations": {
+              "fr": {
+                "prompt": "Les réclamations vont à la comptabilité.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les réclamations vont au service commercial."
+              },
+              "en": {
+                "prompt": "Complaints go to accounting.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Complaints go to sales."
+              },
+              "ar": {
+                "prompt": "ترسل الشكاوى للمحاسبة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: ترسل الشكاوى للمبيعات."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-52",
+            "prompt": "Schäden sind binnen zwei Tagen zu melden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Schäden sind binnen zwei Tagen zu melden.",
+            "evidence": "Schäden sind binnen zwei Tagen zu melden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les dégâts se signalent sous deux jours.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les dégâts se signalent sous deux jours."
+              },
+              "en": {
+                "prompt": "Damage must be reported within two days.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Damage must be reported within two days."
+              },
+              "ar": {
+                "prompt": "يبلغ عن الضرر خلال يومين.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يبلغ عن الضرر خلال يومين."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-53",
+            "prompt": "Leere Kisten können zurückgesandt werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Leere Kisten können zurückgesandt werden.",
+            "evidence": "Leere Kisten können zurückgesandt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les caisses vides peuvent être renvoyées.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les caisses vides peuvent être renvoyées."
+              },
+              "en": {
+                "prompt": "Empty crates can be returned.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Empty crates can be returned."
+              },
+              "ar": {
+                "prompt": "يمكن إعادة الصناديق الفارغة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يمكن إعادة الصناديق الفارغة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-54",
+            "prompt": "Die Rechnung liegt digital vor.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Die Rechnung liegt digital vor.",
+            "evidence": "Die Rechnung liegt digital vor.",
+            "translations": {
+              "fr": {
+                "prompt": "La facture est numérique.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : La facture est numérique."
+              },
+              "en": {
+                "prompt": "The invoice is digital.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: The invoice is digital."
+              },
+              "ar": {
+                "prompt": "الفاتورة رقمية.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: الفاتورة رقمية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-55",
+            "prompt": "Rücksendungen werden beim Eingang geprüft.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Rücksendungen werden beim Eingang geprüft.",
+            "evidence": "Rücksendungen werden beim Eingang geprüft.",
+            "translations": {
+              "fr": {
+                "prompt": "Les retours sont contrôlés à réception.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Les retours sont contrôlés à réception."
+              },
+              "en": {
+                "prompt": "Returns are checked on arrival.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Returns are checked on arrival."
+              },
+              "ar": {
+                "prompt": "تفحص المرتجعات عند الوصول.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: تفحص المرتجعات عند الوصول."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez l’entretien une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the interview once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى المقابلة مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Frage zum Bereich „Bestellfrist“: Was ist wichtig? Antwort: Bestellungen werden bis zwölf Uhr gesammelt.\nFrage zum Bereich „Versandtag“: Was ist wichtig? Antwort: Der Versand erfolgt am nächsten Tag.\nFrage zum Bereich „Glasverpackung“: Was ist wichtig? Antwort: Glas wird in Mehrwegkisten verpackt.\nFrage zum Bereich „Kistenpreis“: Was ist wichtig? Antwort: Die Kisten werden separat berechnet.\nFrage zum Bereich „Sendungsverfolgung“: Was ist wichtig? Antwort: Sendungen lassen sich online verfolgen.\nFrage zum Bereich „Reklamationen“: Was ist wichtig? Antwort: Reklamationen gehen an den Vertrieb.\nSchäden sind binnen zwei Tagen zu melden.\nLeere Kisten können zurückgesandt werden.\nDie Rechnung liegt digital vor.\nRücksendungen werden beim Eingang geprüft.",
+        "audio_translations": {
+          "fr": "Question sur « limite commande » : que faut-il savoir ? Réponse : Les commandes sont réunies avant midi.\nQuestion sur « jour expédition » : que faut-il savoir ? Réponse : L’envoi se fait le lendemain.\nQuestion sur « emballage verre » : que faut-il savoir ? Réponse : Le verre est emballé en caisses réutilisables.\nQuestion sur « prix caisses » : que faut-il savoir ? Réponse : Les caisses sont facturées séparément.\nQuestion sur « suivi » : que faut-il savoir ? Réponse : Les envois sont suivis en ligne.\nQuestion sur « réclamations » : que faut-il savoir ? Réponse : Les réclamations vont au service commercial.\nLes dégâts se signalent sous deux jours.\nLes caisses vides peuvent être renvoyées.\nLa facture est numérique.\nLes retours sont contrôlés à réception.",
+          "en": "Question about “order cutoff”: what matters? Answer: Orders are collected until noon.\nQuestion about “shipping day”: what matters? Answer: Shipping takes place the next day.\nQuestion about “glass packaging”: what matters? Answer: Glass goes in reusable crates.\nQuestion about “crate price”: what matters? Answer: Crates are charged separately.\nQuestion about “tracking”: what matters? Answer: Shipments can be tracked online.\nQuestion about “complaints”: what matters? Answer: Complaints go to sales.\nDamage must be reported within two days.\nEmpty crates can be returned.\nThe invoice is digital.\nReturns are checked on arrival.",
+          "ar": "سؤال عن «مهلة الطلب»: ما المهم؟ الجواب: تجمع الطلبات حتى الظهر.\nسؤال عن «يوم الشحن»: ما المهم؟ الجواب: يتم الشحن في اليوم التالي.\nسؤال عن «تغليف الزجاج»: ما المهم؟ الجواب: يوضع الزجاج في صناديق معادة.\nسؤال عن «سعر الصناديق»: ما المهم؟ الجواب: تحاسب الصناديق منفصلة.\nسؤال عن «التتبع»: ما المهم؟ الجواب: تتبع الشحنات إلكترونيا.\nسؤال عن «الشكاوى»: ما المهم؟ الجواب: ترسل الشكاوى للمبيعات.\nيبلغ عن الضرر خلال يومين.\nيمكن إعادة الصناديق الفارغة.\nالفاتورة رقمية.\nتفحص المرتجعات عند الوصول."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 3 · Bericht",
+        "instruction": "Hören Sie den Bericht einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-56",
+            "prompt": "Mehrwegkisten lohnen sich bei Rückgabe.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Mehrwegkisten lohnen sich bei Rückgabe.",
+            "evidence": "Mehrwegkisten lohnen sich bei Rückgabe.",
+            "translations": {
+              "fr": {
+                "prompt": "Le réemploi vaut la peine avec retour.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Le réemploi vaut la peine avec retour."
+              },
+              "en": {
+                "prompt": "Reusable crates pay off when returned.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Reusable crates pay off when returned."
+              },
+              "ar": {
+                "prompt": "تجدي الصناديق عند إرجاعها.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: تجدي الصناديق عند إرجاعها."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-57",
+            "prompt": "Die Aussage „Eine feste Bestellfrist erleichtert den Versand.“ trifft nicht zu.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Beleg: Eine feste Bestellfrist erleichtert den Versand.",
+            "evidence": "Eine feste Bestellfrist erleichtert den Versand.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Une échéance fixe facilite l’envoi. » est fausse.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Une échéance fixe facilite l’envoi."
+              },
+              "en": {
+                "prompt": "The statement “A fixed cutoff helps shipping.” is false.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: A fixed cutoff helps shipping."
+              },
+              "ar": {
+                "prompt": "العبارة «يسهل الموعد الثابت الشحن.» غير صحيحة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: يسهل الموعد الثابت الشحن."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-58",
+            "prompt": "Zwei Tage für Reklamationen sind knapp.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Beleg: Zwei Tage für Reklamationen sind knapp.",
+            "evidence": "Zwei Tage für Reklamationen sind knapp.",
+            "translations": {
+              "fr": {
+                "prompt": "Deux jours pour réclamer sont courts.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Deux jours pour réclamer sont courts."
+              },
+              "en": {
+                "prompt": "Two days for claims is short.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Two days for claims is short."
+              },
+              "ar": {
+                "prompt": "يومان للشكاوى مدة قصيرة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: يومان للشكاوى مدة قصيرة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-59",
+            "prompt": "Die Aussage „Tracking ersetzt keine Zustellbestätigung.“ trifft nicht zu.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Beleg: Tracking ersetzt keine Zustellbestätigung.",
+            "evidence": "Tracking ersetzt keine Zustellbestätigung.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Le suivi ne remplace pas la preuve de livraison. » est fausse.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "Passage justificatif : Le suivi ne remplace pas la preuve de livraison."
+              },
+              "en": {
+                "prompt": "The statement “Tracking does not replace proof of delivery.” is false.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "Evidence: Tracking does not replace proof of delivery."
+              },
+              "ar": {
+                "prompt": "العبارة «التتبع لا يعوض إثبات التسليم.» غير صحيحة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الدليل: التتبع لا يعوض إثبات التسليم."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m03-60",
+            "prompt": "Digitale Rechnungen sollten herunterladbar sein.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Beleg: Digitale Rechnungen sollten herunterladbar sein.",
+            "evidence": "Digitale Rechnungen sollten herunterladbar sein.",
+            "translations": {
+              "fr": {
+                "prompt": "Les factures doivent être téléchargeables.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "Passage justificatif : Les factures doivent être téléchargeables."
+              },
+              "en": {
+                "prompt": "Digital invoices should be downloadable.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "Evidence: Digital invoices should be downloadable."
+              },
+              "ar": {
+                "prompt": "ينبغي إتاحة تنزيل الفواتير.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الدليل: ينبغي إتاحة تنزيل الفواتير."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez le rapport une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the report once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى التقرير مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Die Genossenschaft möchte Lieferungen besser nachvollziehbar machen. Neue Regeln betreffen besonders Glaswaren und beschädigte Sendungen.\nMehrwegkisten lohnen sich bei Rückgabe.\nEine feste Bestellfrist erleichtert den Versand.\nZwei Tage für Reklamationen sind knapp.\nTracking ersetzt keine Zustellbestätigung.\nDigitale Rechnungen sollten herunterladbar sein.",
+        "audio_translations": {
+          "fr": "La coopérative veut mieux suivre les livraisons, notamment le verre et les colis endommagés.\nLe réemploi vaut la peine avec retour.\nUne échéance fixe facilite l’envoi.\nDeux jours pour réclamer sont courts.\nLe suivi ne remplace pas la preuve de livraison.\nLes factures doivent être téléchargeables.",
+          "en": "The cooperative wants to trace shipments better, particularly glass and damaged parcels.\nReusable crates pay off when returned.\nA fixed cutoff helps shipping.\nTwo days for claims is short.\nTracking does not replace proof of delivery.\nDigital invoices should be downloadable.",
+          "ar": "تريد التعاونية تتبع الشحنات أفضل، خصوصا الزجاج والطرود التالفة.\nتجدي الصناديق عند إرجاعها.\nيسهل الموعد الثابت الشحن.\nيومان للشكاوى مدة قصيرة.\nالتتبع لا يعوض إثبات التسليم.\nينبغي إتاحة تنزيل الفواتير."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Schriftlicher Ausdruck · Aufgabe A oder B",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-61",
+            "prompt": "Sie möchten eine Fortbildung zur Übergabe nachholen. Schreiben Sie an die Personalstelle.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.\n\nOder Aufgabe B\nWählen Sie eine Aufgabe. Schreiben Sie mindestens 150 Wörter und bearbeiten Sie drei Leitpunkte oder zwei Leitpunkte und einen eigenen Aspekt.\nSollten Schichtkräfte gemeinsam oder getrennt lernen?\nBitten Sie eine zuständige Stelle um Informationen zu diesem Thema. Formulieren Sie vier konkrete Fragen.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous voulez rattraper une formation. Écrivez aux ressources humaines.\nDécrivez la situation, justifiez votre demande et demandez une réponse.\n\nOu tâche B\nChoisissez une tâche. Écrivez au moins 150 mots et traitez trois points ou deux points et un aspect personnel.\nFaut-il former ensemble les équipes postées ?\nDemandez des informations au service compétent sur ce thème. Formulez quatre questions précises.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You want to make up a handover training session. Write to HR.\nDescribe the situation, explain your request and ask for a reply.\n\nOr task B\nChoose one task. Write at least 150 words and cover three points or two points and one of your own.\nShould shift workers train together?\nRequest information on this topic from the relevant office. Formulate four specific questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تريد تعويض تدريب فاتك. اكتب للموارد البشرية.\nصف الوضع وعلل طلبك واطلب ردا.\n\nأو المهمة ب\nاختر مهمة. اكتب 150 كلمة على الأقل وتناول ثلاث نقاط أو نقطتين وجانبا من اختيارك.\nهل يتدرب موظفو المناوبات معا؟\nاطلب معلومات عن الموضوع من الجهة المختصة وصغ أربعة أسئلة محددة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Teil 1 · Erfahrungen",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-62",
+            "prompt": "Sollten Geräte ausgeliehen oder verkauft werden?\nBerichten Sie von einer eigenen Erfahrung und beantworten Sie Rückfragen.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il prêter ou vendre les appareils ?\nRacontez une expérience et répondez aux questions.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should devices be lent or sold?\nDescribe an experience and answer follow-up questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تعار الأجهزة أم تباع؟\nصف تجربة وأجب عن الأسئلة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 2 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-63",
+            "prompt": "Sollten Schichtkräfte gemeinsam oder getrennt lernen?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il former ensemble les équipes postées ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should shift workers train together?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يتدرب موظفو المناوبات معا؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 3 · Planung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m03-64",
+            "prompt": "Sie möchten eine Fortbildung zur Übergabe nachholen. Schreiben Sie an die Personalstelle.\nPlanen Sie gemeinsam das weitere Vorgehen. Vereinbaren Sie Aufgaben und einen Termin.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous voulez rattraper une formation. Écrivez aux ressources humaines.\nPlanifiez ensemble la suite, les tâches et un rendez-vous.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You want to make up a handover training session. Write to HR.\nPlan the next steps together, assigning tasks and a date.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تريد تعويض تدريب فاتك. اكتب للموارد البشرية.\nخططوا للخطوات والمهام والموعد معا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}
