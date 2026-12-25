@@ -12,8 +12,8 @@ for provider in ('goethe','oesd','telc'):
    script=part['audio_transcript']
    normalized=script.replace('\r\n','\n').strip()
    digest=hashlib.sha256(normalized.encode()).hexdigest()
-   speakers=sorted(set(re.findall(r'(?<!\w)([A-Z]):\s',script)))
-   words=len(re.findall(r"\b[\wÄÖÜäöüß]+\b",re.sub(r'(?<!\w)[A-Z]:\s*','',script)))
+   speakers=sorted(set(re.findall(r'(?<!\w)([A-Z]|Moderation):\s',script)))
+   words=len(re.findall(r"\b[\wÄÖÜäöüß]+\b",re.sub(r'(?<!\w)(?:[A-Z]|Moderation):\s*','',script)))
    tracks.append(dict(id=f'{provider}-b2-m{model:02}-p{part_index:02}',
     source=str(file),part=part_index,section=part['title'],sha256=digest,
     words=words,speakers=speakers,listen_count=part.get('audio_exam',{}).get('listen_count'),

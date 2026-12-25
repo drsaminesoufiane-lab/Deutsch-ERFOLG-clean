@@ -7,6 +7,8 @@ sys.path.insert(0,str(here))
 from source_loader import PACKS
 sources=runpy.run_path(str(here/'other_sources.py'))['load']()
 assert all(len(v)==10 for v in sources.values())
+listen_edit=runpy.run_path(str(here/'listening_editorial.py'))['load']()
+editorial=runpy.run_path(str(here/'editorial_context.py'))['load']()
 contexts=runpy.run_path(str(here/'context_cards.py'))['load']
 labels=runpy.run_path(str(here/'other_labels.py'))['load']()
 langs=('de','fr','en','ar')
@@ -15,8 +17,11 @@ def lit(s):return dict.fromkeys(langs,s)
 def join(xs,sep=' '):return {l:sep.join(x[l] for x in xs) for l in langs}
 def Q(id,prompt,options,correct,why,rng):
     order=list(range(len(options)));rng.shuffle(order)
+    prefixes={'de':'Die passende Antwort lautet','fr':'La réponse correspondante est','en':'The matching answer is','ar':'الإجابة المطابقة هي'}
     return dict(id=id,prompt=prompt['de'],options=[options[i]['de'] for i in order],answer=order.index(correct),
-      why='Beleg: '+why['de'],evidence=why['de'],translations={l:dict(prompt=prompt[l],options=[options[i][l] for i in order],why={'fr':'Passage justificatif : ','en':'Evidence: ','ar':'الدليل: '}[l]+why[l]) for l in langs[1:]})
+      why=prefixes['de']+' „'+options[correct]['de']+'“. Beleg: '+why['de'],evidence=why['de'],
+      translations={l:dict(prompt=prompt[l],options=[options[i][l] for i in order],
+        why=prefixes[l]+' « '+options[correct][l]+' ». '+{'fr':'Passage : ','en':'Evidence: ','ar':'الدليل: '}[l]+why[l]) for l in langs[1:]})
 def gap(id,prompt,answer,why):
     return dict(id=id,prompt=prompt['de'],options=[],answer=answer,response_type='gap',why=why['de'],
         translations={l:dict(prompt=prompt[l],options=[],why=why[l]) for l in langs[1:]})
@@ -57,7 +62,7 @@ def generate(provider,m,p):
         # Aufgabe 1: five three-choice questions on a single report.
         labs=p['findings']
         read=[P('Aufgabe 1 · Reportage',L('Lesen Sie den Bericht und wählen Sie A, B oder C.','Lisez le reportage et choisissez A, B ou C.','Read the report and choose A, B or C.','اقرأ التقرير واختر A أو B أو C.'),
-            [q(focuses[i],[findings[i],false_claims[(i//2)%3],findings[(i+2)%6]] if i%2 else [findings[i],findings[(i+2)%6],findings[(i+4)%6]],0,findings[i]) for i in range(5)],[(topic,join([contexts(provider)[m-1]]+findings))])]
+            [q(focuses[i],[findings[i],false_claims[(i//2)%3],findings[(i+2)%6]] if i%2 else [findings[i],findings[(i+2)%6],findings[(i+4)%6]],0,findings[i]) for i in range(5)],[(topic,join([contexts(provider)[m-1],editorial[provider][m-1]]+findings,'\n'))])]
         # Five short texts are matched to ten headings; headings are not the texts.
         hs=focuses[:5]+[focuses[5]]+rules
         order=list(range(10));rng.shuffle(order)
@@ -118,7 +123,7 @@ def generate(provider,m,p):
         read.append(P('Aufgabe 4 · Werbebrief',L('Ergänzen Sie jede Lücke mit einem Wort.',
           'Complétez chaque lacune par un mot.','Fill each gap with one word.','أكمل كل فراغ بكلمة واحدة.'),
           gapqs,[(L('Werbebrief','Lettre publicitaire','Advertising letter','رسالة إعلانية'),letter)]))
-        listen=[P('Aufgabe 1 · Radiosendung',L('Hören Sie zweimal und entscheiden Sie richtig oder falsch.','Écoutez deux fois et choisissez vrai ou faux.','Listen twice and choose true or false.','استمع مرتين واختر صحيحا أو خطأ.'),[truth(findings[i] if i%2==0 else false_claims[i//2],findings[i],i%2==0) for i in range(6)]+[truth(seq[i],seq[i],True) for i in range(4)],audio=join([contexts(provider)[m-1]]+findings+seq[:4],'\n'),listen=2)]
+        listen=[P('Aufgabe 1 · Radiosendung',L('Hören Sie zweimal und entscheiden Sie richtig oder falsch.','Écoutez deux fois et choisissez vrai ou faux.','Listen twice and choose true or false.','استمع مرتين واختر صحيحا أو خطأ.'),[truth(findings[i] if i%2==0 else false_claims[i//2],findings[i],i%2==0) for i in range(6)]+[truth(seq[i],seq[i],True) for i in range(4)],audio=join([contexts(provider)[m-1],listen_edit[provider][m-1]]+findings+seq[:4],'\n'),listen=2)]
         from oesd_comparison import make as comparison
         title,rows=comparison(m)
         turns=[L('A: Wir vergleichen heute '+title['de']+'. B: Gern, sehen wir uns die Angaben einzeln an.',
@@ -177,20 +182,27 @@ def generate(provider,m,p):
           'استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة.'),qs,audio=join(turns,'\n')))
 
     else:
+        # Five separate texts with ten headings. Headings describe the focus,
+        # while the texts contain the supporting facts, not the headings.
         hs=focuses[:5]+[focuses[5]]+rules
-        read=[P('Teil 1 · Globalverstehen',L('Ordnen Sie jedem Text eine Überschrift zu.','Associez un titre à chaque texte.','Match each text to a heading.','طابق كل نص بعنوان.'),
-          [q(L('Text '+str(i+1),'Texte '+str(i+1),'Text '+str(i+1),'النص '+str(i+1)),hs,i,views[i]) for i in range(5)],
-          [(lit(chr(65+i)),v) for i,v in enumerate(hs)]+[(lit('Texte 1–5'),join(views[:5],'\n'))])]
+        order=list(range(10));rng.shuffle(order)
+        headings=[hs[i] for i in order]
+        read=[P('Teil 1 · Globalverstehen',L('Ordnen Sie jedem Text eine Überschrift zu. Fünf bleiben übrig.',
+          'Associez chaque texte à un titre. Cinq restent inutilisés.','Match each text to a heading. Five remain unused.',
+          'طابق كل نص بعنوان وتبقى خمسة.'),
+          [q(L('Text '+str(i+1),'Texte '+str(i+1),'Text '+str(i+1),'النص '+str(i+1)),headings,order.index(i),findings[i]) for i in range(5)],
+          [(L('Text '+str(i+1),'Texte '+str(i+1),'Text '+str(i+1),'النص '+str(i+1)),
+            join([contexts(provider)[m-1],editorial[provider][m-1]]) if i==0 else findings[i]) for i in range(5)])]
         read.append(P('Teil 2 · Detailverstehen',L('Lesen Sie den Bericht und wählen Sie A, B oder C.','Lisez le rapport et choisissez A, B ou C.','Read the report and choose A, B or C.','اقرأ التقرير واختر A أو B أو C.'),
-          [q(focuses[i],[findings[i],false_claims[(i//2)%3],findings[(i+2)%6]] if i%2 else [findings[i],findings[(i+2)%6],findings[(i+4)%6]],0,findings[i]) for i in range(5)],[(topic,join([contexts(provider)[m-1]]+findings))]))
+          [q(focuses[i],[findings[i],false_claims[(i//2)%3],findings[(i+2)%6]] if i%2 else [findings[i],findings[(i+2)%6],findings[(i+4)%6]],0,findings[i]) for i in range(5)],[(topic,join([contexts(provider)[m-1],editorial[provider][m-1]]+findings,'\n'))]))
         # Twelve notices for ten situations. Two situations have no matching notice.
         from telc_notices import load as extra_notices
         extra=extra_notices()[m-1]
-        notices=rules+findings+extra[:2]
+        notices=rules+views+[extra[0]]
         letters='ABCDEFGHIJKL'
         targets=[(p['rules'][i],i) for i in range(3)]
-        targets += [(focuses[i],4+i) for i in range(5)]
-        targets += [(extra[2],12),(extra[3],12)]
+        targets += [(views[i],4+i) for i in range(4)]
+        targets += [(focuses[0],11),(extra[2],12),(extra[3],12)]
         rng.shuffle(targets)
         order=list(range(12));rng.shuffle(order)
         displayed=[notices[i] for i in order]
@@ -212,21 +224,23 @@ def generate(provider,m,p):
           'Écoutez six nouvelles une fois. Choisissez vrai ou faux pour les cinq affirmations.',
           'Listen to six news items once. Mark the five statements true or false.',
           'استمع إلى ستة أخبار مرة وحدد صحة العبارات الخمس.'),briefqs,audio=join(news,'\n'))]
-        interview=[]
+        interview=[contexts(provider)[m-1],listen_edit[provider][m-1]]
         interview_facts=findings+rules
         for i,fact in enumerate(interview_facts):
             if i<6:
                 focus=focuses[i]
-                interview.append(L('Frage zum Bereich „'+focus['de']+'“: Was ist wichtig? Antwort: '+fact['de'],
-                  'Question sur « '+focus['fr']+' » : que faut-il savoir ? Réponse : '+fact['fr'],
-                  'Question about “'+focus['en']+'”: what matters? Answer: '+fact['en'],
-                  'سؤال عن «'+focus['ar']+'»: ما المهم؟ الجواب: '+fact['ar']))
+                questions=[
+                    L('A: Wie sieht es beim Thema „'+focus['de']+'“ aus?', 'A : Qu’en est-il de « '+focus['fr']+' » ?', 'A: What is the situation regarding “'+focus['en']+'”?', 'أ: ما الوضع بشأن «'+focus['ar']+'»؟'),
+                    L('A: Was sollten wir zu „'+focus['de']+'“ wissen?', 'A : Que faut-il savoir sur « '+focus['fr']+' » ?', 'A: What should we know about “'+focus['en']+'”?', 'أ: ماذا ينبغي أن نعرف عن «'+focus['ar']+'»؟'),
+                    L('A: Können Sie „'+focus['de']+'“ näher erläutern?', 'A : Pouvez-vous préciser « '+focus['fr']+' » ?', 'A: Could you explain “'+focus['en']+'” in more detail?', 'أ: هل يمكن توضيح «'+focus['ar']+'»؟')]
+                reply={l:'B: '+fact[l] for l in langs}
+                interview.extend([questions[i%3],reply])
             else: interview.append(fact)
         qs=[truth(false_claims[i//2] if i in (1,3,5) else v,v,i not in (1,3,5)) for i,v in enumerate(interview_facts)]
         listen.append(P('Teil 2 · Interview',L('Hören Sie das Interview einmal. Entscheiden Sie richtig oder falsch.',
           'Écoutez l’entretien une fois. Choisissez vrai ou faux.','Listen to the interview once. Mark true or false.',
           'استمع إلى المقابلة مرة واختر صحيحا أو خطأ.'),qs,audio=join(interview,'\n')))
-        report=[contexts(provider)[m-1]]+views[:5]
+        report=[contexts(provider)[m-1],listen_edit[provider][m-1]]+views[:5]
         qs=[truth(v if i%2==0 else negate(v),v,i%2==0) for i,v in enumerate(views[:5])]
         listen.append(P('Teil 3 · Bericht',L('Hören Sie den Bericht einmal. Entscheiden Sie richtig oder falsch.',
           'Écoutez le rapport une fois. Choisissez vrai ou faux.','Listen to the report once. Mark true or false.',

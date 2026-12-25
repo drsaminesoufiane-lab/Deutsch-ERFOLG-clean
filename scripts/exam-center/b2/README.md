@@ -14,6 +14,7 @@ python3 scripts/exam-center/b2/oesd-scenes.py
 python3 scripts/exam-center/b2/build-other.py
 python3 scripts/exam-center/b2/audio_inventory.py
 python3 scripts/exam-center/b2/review_catalog.py
+python3 scripts/exam-center/b2/editorial_review.py
 node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./tests/exam-center/register.mjs --test tests/exam-center/*.test.mjs
 ```
 
@@ -62,3 +63,5 @@ Official references also include the ÖSD [Hören model and marking rules](https
 and [scoring sheets](https://osd.at/wp-content/uploads/2020/02/ZB2-AW_s_Ver.3.0_22_01_20.pdf),
 plus the Goethe [Schreiben](https://bfu.goethe.de/b2_mod_2MX6/schreiben.php) and
 [Sprechen](https://bfu.goethe.de/b2_mod_2MX6/sprechen.php) model pages.
+
+The editorial review lists all 30 papers and 130 script estimates. Brief Goethe Teil 1 announcements are intentionally short; their pacing and question discrimination still need listening review. No audio was generated.

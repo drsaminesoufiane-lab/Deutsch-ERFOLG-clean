@@ -6,74 +6,74 @@
     "parts": [
       {
         "title": "Teil 1 · Globalverstehen",
-        "instruction": "Ordnen Sie jedem Text eine Überschrift zu.",
+        "instruction": "Ordnen Sie jedem Text eine Überschrift zu. Fünf bleiben übrig.",
         "questions": [
           {
             "id": "telc-b2-m07-1",
             "prompt": "Text 1",
             "options": [
-              "Handschuhe",
-              "Schichtstart",
-              "Neue Kräfte erhalten eine Einweisung.",
-              "Schichten werden am Vortag bestätigt.",
-              "Zeiterfassung",
-              "Pausenraum",
-              "Bei Gewitter wird die Arbeit unterbrochen.",
               "Erntebeginn",
+              "Zeiterfassung",
+              "Neue Kräfte erhalten eine Einweisung.",
+              "Bei Gewitter wird die Arbeit unterbrochen.",
+              "Schichten werden am Vortag bestätigt.",
+              "Abrechnung",
+              "Pausenraum",
               "Wasser steht am Eingang bereit.",
-              "Abrechnung"
+              "Schichtstart",
+              "Handschuhe"
             ],
-            "answer": 7,
-            "why": "Beleg: Frühe Schichten vermeiden Mittagshitze.",
-            "evidence": "Frühe Schichten vermeiden Mittagshitze.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Erntebeginn“. Beleg: Die Ernte beginnt Mitte August.",
+            "evidence": "Die Ernte beginnt Mitte August.",
             "translations": {
               "fr": {
                 "prompt": "Texte 1",
                 "options": [
-                  "gants",
-                  "début service",
-                  "Les nouveaux sont formés.",
-                  "Les services sont confirmés la veille.",
-                  "suivi horaires",
-                  "salle pause",
-                  "Le travail cesse en cas d’orage.",
                   "début récolte",
+                  "suivi horaires",
+                  "Les nouveaux sont formés.",
+                  "Le travail cesse en cas d’orage.",
+                  "Les services sont confirmés la veille.",
+                  "paiement",
+                  "salle pause",
                   "De l’eau est disponible à l’entrée.",
-                  "paiement"
+                  "début service",
+                  "gants"
                 ],
-                "why": "Passage justificatif : Les services matinaux évitent la chaleur."
+                "why": "La réponse correspondante est « début récolte ». Passage : La récolte commence mi-août."
               },
               "en": {
                 "prompt": "Text 1",
                 "options": [
-                  "gloves",
-                  "shift start",
-                  "New workers receive instruction.",
-                  "Shifts are confirmed the day before.",
-                  "time tracking",
-                  "break room",
-                  "Work stops during thunderstorms.",
                   "harvest start",
+                  "time tracking",
+                  "New workers receive instruction.",
+                  "Work stops during thunderstorms.",
+                  "Shifts are confirmed the day before.",
+                  "pay",
+                  "break room",
                   "Water is available at the entrance.",
-                  "pay"
+                  "shift start",
+                  "gloves"
                 ],
-                "why": "Evidence: Early shifts avoid midday heat."
+                "why": "The matching answer is « harvest start ». Evidence: Harvest starts in mid-August."
               },
               "ar": {
                 "prompt": "النص 1",
                 "options": [
-                  "القفازات",
-                  "بدء المناوبة",
-                  "يتلقى الجدد إرشادا.",
-                  "تؤكد المناوبات في اليوم السابق.",
-                  "تسجيل الوقت",
-                  "قاعة الراحة",
-                  "يتوقف العمل عند العواصف.",
                   "بدء الحصاد",
+                  "تسجيل الوقت",
+                  "يتلقى الجدد إرشادا.",
+                  "يتوقف العمل عند العواصف.",
+                  "تؤكد المناوبات في اليوم السابق.",
+                  "الدفع",
+                  "قاعة الراحة",
                   "يتاح الماء عند المدخل.",
-                  "الدفع"
+                  "بدء المناوبة",
+                  "القفازات"
                 ],
-                "why": "الدليل: تجنب المناوبة المبكرة حر الظهر."
+                "why": "الإجابة المطابقة هي « بدء الحصاد ». الدليل: يبدأ الحصاد منتصف أغسطس."
               }
             }
           },
@@ -81,68 +81,68 @@
             "id": "telc-b2-m07-2",
             "prompt": "Text 2",
             "options": [
+              "Handschuhe",
+              "Neue Kräfte erhalten eine Einweisung.",
+              "Bei Gewitter wird die Arbeit unterbrochen.",
               "Wasser steht am Eingang bereit.",
               "Zeiterfassung",
-              "Handschuhe",
-              "Bei Gewitter wird die Arbeit unterbrochen.",
-              "Pausenraum",
               "Schichten werden am Vortag bestätigt.",
+              "Pausenraum",
+              "Erntebeginn",
               "Abrechnung",
-              "Neue Kräfte erhalten eine Einweisung.",
-              "Schichtstart",
-              "Erntebeginn"
+              "Schichtstart"
             ],
-            "answer": 8,
-            "why": "Beleg: Tägliche Zeiterfassung ist nachvollziehbar.",
-            "evidence": "Tägliche Zeiterfassung ist nachvollziehbar.",
+            "answer": 9,
+            "why": "Die passende Antwort lautet „Schichtstart“. Beleg: Die Schicht startet um sechs Uhr.",
+            "evidence": "Die Schicht startet um sechs Uhr.",
             "translations": {
               "fr": {
                 "prompt": "Texte 2",
                 "options": [
+                  "gants",
+                  "Les nouveaux sont formés.",
+                  "Le travail cesse en cas d’orage.",
                   "De l’eau est disponible à l’entrée.",
                   "suivi horaires",
-                  "gants",
-                  "Le travail cesse en cas d’orage.",
-                  "salle pause",
                   "Les services sont confirmés la veille.",
+                  "salle pause",
+                  "début récolte",
                   "paiement",
-                  "Les nouveaux sont formés.",
-                  "début service",
-                  "début récolte"
+                  "début service"
                 ],
-                "why": "Passage justificatif : Le suivi quotidien est transparent."
+                "why": "La réponse correspondante est « début service ». Passage : Le service commence à six heures."
               },
               "en": {
                 "prompt": "Text 2",
                 "options": [
+                  "gloves",
+                  "New workers receive instruction.",
+                  "Work stops during thunderstorms.",
                   "Water is available at the entrance.",
                   "time tracking",
-                  "gloves",
-                  "Work stops during thunderstorms.",
-                  "break room",
                   "Shifts are confirmed the day before.",
+                  "break room",
+                  "harvest start",
                   "pay",
-                  "New workers receive instruction.",
-                  "shift start",
-                  "harvest start"
+                  "shift start"
                 ],
-                "why": "Evidence: Daily time records are transparent."
+                "why": "The matching answer is « shift start ». Evidence: Shifts start at six."
               },
               "ar": {
                 "prompt": "النص 2",
                 "options": [
+                  "القفازات",
+                  "يتلقى الجدد إرشادا.",
+                  "يتوقف العمل عند العواصف.",
                   "يتاح الماء عند المدخل.",
                   "تسجيل الوقت",
-                  "القفازات",
-                  "يتوقف العمل عند العواصف.",
-                  "قاعة الراحة",
                   "تؤكد المناوبات في اليوم السابق.",
+                  "قاعة الراحة",
+                  "بدء الحصاد",
                   "الدفع",
-                  "يتلقى الجدد إرشادا.",
-                  "بدء المناوبة",
-                  "بدء الحصاد"
+                  "بدء المناوبة"
                 ],
-                "why": "الدليل: التسجيل اليومي واضح."
+                "why": "الإجابة المطابقة هي « بدء المناوبة ». الدليل: تبدأ المناوبة السادسة."
               }
             }
           },
@@ -150,68 +150,68 @@
             "id": "telc-b2-m07-3",
             "prompt": "Text 3",
             "options": [
-              "Erntebeginn",
-              "Handschuhe",
-              "Bei Gewitter wird die Arbeit unterbrochen.",
+              "Schichten werden am Vortag bestätigt.",
+              "Schichtstart",
               "Neue Kräfte erhalten eine Einweisung.",
               "Zeiterfassung",
-              "Pausenraum",
-              "Abrechnung",
+              "Bei Gewitter wird die Arbeit unterbrochen.",
+              "Erntebeginn",
               "Wasser steht am Eingang bereit.",
-              "Schichten werden am Vortag bestätigt.",
-              "Schichtstart"
+              "Pausenraum",
+              "Handschuhe",
+              "Abrechnung"
             ],
-            "answer": 1,
-            "why": "Beleg: Kostenlose Handschuhe sollten Pflicht sein.",
-            "evidence": "Kostenlose Handschuhe sollten Pflicht sein.",
+            "answer": 8,
+            "why": "Die passende Antwort lautet „Handschuhe“. Beleg: Handschuhe werden gestellt.",
+            "evidence": "Handschuhe werden gestellt.",
             "translations": {
               "fr": {
                 "prompt": "Texte 3",
                 "options": [
-                  "début récolte",
-                  "gants",
-                  "Le travail cesse en cas d’orage.",
+                  "Les services sont confirmés la veille.",
+                  "début service",
                   "Les nouveaux sont formés.",
                   "suivi horaires",
-                  "salle pause",
-                  "paiement",
+                  "Le travail cesse en cas d’orage.",
+                  "début récolte",
                   "De l’eau est disponible à l’entrée.",
-                  "Les services sont confirmés la veille.",
-                  "début service"
+                  "salle pause",
+                  "gants",
+                  "paiement"
                 ],
-                "why": "Passage justificatif : Les gants gratuits devraient être obligatoires."
+                "why": "La réponse correspondante est « gants ». Passage : Les gants sont fournis."
               },
               "en": {
                 "prompt": "Text 3",
                 "options": [
-                  "harvest start",
-                  "gloves",
-                  "Work stops during thunderstorms.",
+                  "Shifts are confirmed the day before.",
+                  "shift start",
                   "New workers receive instruction.",
                   "time tracking",
-                  "break room",
-                  "pay",
+                  "Work stops during thunderstorms.",
+                  "harvest start",
                   "Water is available at the entrance.",
-                  "Shifts are confirmed the day before.",
-                  "shift start"
+                  "break room",
+                  "gloves",
+                  "pay"
                 ],
-                "why": "Evidence: Free gloves should be mandatory."
+                "why": "The matching answer is « gloves ». Evidence: Gloves are provided."
               },
               "ar": {
                 "prompt": "النص 3",
                 "options": [
-                  "بدء الحصاد",
-                  "القفازات",
-                  "يتوقف العمل عند العواصف.",
+                  "تؤكد المناوبات في اليوم السابق.",
+                  "بدء المناوبة",
                   "يتلقى الجدد إرشادا.",
                   "تسجيل الوقت",
-                  "قاعة الراحة",
-                  "الدفع",
+                  "يتوقف العمل عند العواصف.",
+                  "بدء الحصاد",
                   "يتاح الماء عند المدخل.",
-                  "تؤكد المناوبات في اليوم السابق.",
-                  "بدء المناوبة"
+                  "قاعة الراحة",
+                  "القفازات",
+                  "الدفع"
                 ],
-                "why": "الدليل: ينبغي توفير القفازات مجانا."
+                "why": "الإجابة المطابقة هي « القفازات ». الدليل: توفر القفازات."
               }
             }
           },
@@ -219,68 +219,68 @@
             "id": "telc-b2-m07-4",
             "prompt": "Text 4",
             "options": [
-              "Pausenraum",
-              "Schichtstart",
               "Handschuhe",
-              "Zeiterfassung",
-              "Bei Gewitter wird die Arbeit unterbrochen.",
               "Wasser steht am Eingang bereit.",
+              "Schichtstart",
               "Neue Kräfte erhalten eine Einweisung.",
+              "Bei Gewitter wird die Arbeit unterbrochen.",
               "Abrechnung",
+              "Schichten werden am Vortag bestätigt.",
               "Erntebeginn",
-              "Schichten werden am Vortag bestätigt."
+              "Pausenraum",
+              "Zeiterfassung"
             ],
-            "answer": 0,
-            "why": "Beleg: Bei Gewitter hat Sicherheit Vorrang.",
-            "evidence": "Bei Gewitter hat Sicherheit Vorrang.",
+            "answer": 8,
+            "why": "Die passende Antwort lautet „Pausenraum“. Beleg: Pausen sind im Hofraum möglich.",
+            "evidence": "Pausen sind im Hofraum möglich.",
             "translations": {
               "fr": {
                 "prompt": "Texte 4",
                 "options": [
-                  "salle pause",
-                  "début service",
                   "gants",
-                  "suivi horaires",
-                  "Le travail cesse en cas d’orage.",
                   "De l’eau est disponible à l’entrée.",
+                  "début service",
                   "Les nouveaux sont formés.",
+                  "Le travail cesse en cas d’orage.",
                   "paiement",
+                  "Les services sont confirmés la veille.",
                   "début récolte",
-                  "Les services sont confirmés la veille."
+                  "salle pause",
+                  "suivi horaires"
                 ],
-                "why": "Passage justificatif : La sécurité prime pendant l’orage."
+                "why": "La réponse correspondante est « salle pause ». Passage : Les pauses se prennent dans la salle."
               },
               "en": {
                 "prompt": "Text 4",
                 "options": [
-                  "break room",
-                  "shift start",
                   "gloves",
-                  "time tracking",
-                  "Work stops during thunderstorms.",
                   "Water is available at the entrance.",
+                  "shift start",
                   "New workers receive instruction.",
+                  "Work stops during thunderstorms.",
                   "pay",
+                  "Shifts are confirmed the day before.",
                   "harvest start",
-                  "Shifts are confirmed the day before."
+                  "break room",
+                  "time tracking"
                 ],
-                "why": "Evidence: Safety comes first in storms."
+                "why": "The matching answer is « break room ». Evidence: Breaks can be taken in the yard room."
               },
               "ar": {
                 "prompt": "النص 4",
                 "options": [
-                  "قاعة الراحة",
-                  "بدء المناوبة",
                   "القفازات",
-                  "تسجيل الوقت",
-                  "يتوقف العمل عند العواصف.",
                   "يتاح الماء عند المدخل.",
+                  "بدء المناوبة",
                   "يتلقى الجدد إرشادا.",
+                  "يتوقف العمل عند العواصف.",
                   "الدفع",
+                  "تؤكد المناوبات في اليوم السابق.",
                   "بدء الحصاد",
-                  "تؤكد المناوبات في اليوم السابق."
+                  "قاعة الراحة",
+                  "تسجيل الوقت"
                 ],
-                "why": "الدليل: السلامة أولا أثناء العاصفة."
+                "why": "الإجابة المطابقة هي « قاعة الراحة ». الدليل: تؤخذ الاستراحة في قاعة الفناء."
               }
             }
           },
@@ -288,205 +288,145 @@
             "id": "telc-b2-m07-5",
             "prompt": "Text 5",
             "options": [
-              "Erntebeginn",
-              "Neue Kräfte erhalten eine Einweisung.",
-              "Schichtstart",
               "Handschuhe",
-              "Bei Gewitter wird die Arbeit unterbrochen.",
-              "Schichten werden am Vortag bestätigt.",
-              "Pausenraum",
+              "Neue Kräfte erhalten eine Einweisung.",
+              "Zeiterfassung",
               "Wasser steht am Eingang bereit.",
+              "Bei Gewitter wird die Arbeit unterbrochen.",
               "Abrechnung",
-              "Zeiterfassung"
+              "Erntebeginn",
+              "Schichten werden am Vortag bestätigt.",
+              "Schichtstart",
+              "Pausenraum"
             ],
-            "answer": 9,
-            "why": "Beleg: Wöchentliche Zahlung hilft Saisonkräften.",
-            "evidence": "Wöchentliche Zahlung hilft Saisonkräften.",
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Zeiterfassung“. Beleg: Die Arbeitszeit wird täglich erfasst.",
+            "evidence": "Die Arbeitszeit wird täglich erfasst.",
             "translations": {
               "fr": {
                 "prompt": "Texte 5",
                 "options": [
-                  "début récolte",
-                  "Les nouveaux sont formés.",
-                  "début service",
                   "gants",
-                  "Le travail cesse en cas d’orage.",
-                  "Les services sont confirmés la veille.",
-                  "salle pause",
+                  "Les nouveaux sont formés.",
+                  "suivi horaires",
                   "De l’eau est disponible à l’entrée.",
+                  "Le travail cesse en cas d’orage.",
                   "paiement",
-                  "suivi horaires"
+                  "début récolte",
+                  "Les services sont confirmés la veille.",
+                  "début service",
+                  "salle pause"
                 ],
-                "why": "Passage justificatif : Le paiement hebdomadaire aide les saisonniers."
+                "why": "La réponse correspondante est « suivi horaires ». Passage : Les heures sont notées chaque jour."
               },
               "en": {
                 "prompt": "Text 5",
                 "options": [
-                  "harvest start",
-                  "New workers receive instruction.",
-                  "shift start",
                   "gloves",
-                  "Work stops during thunderstorms.",
-                  "Shifts are confirmed the day before.",
-                  "break room",
+                  "New workers receive instruction.",
+                  "time tracking",
                   "Water is available at the entrance.",
+                  "Work stops during thunderstorms.",
                   "pay",
-                  "time tracking"
+                  "harvest start",
+                  "Shifts are confirmed the day before.",
+                  "shift start",
+                  "break room"
                 ],
-                "why": "Evidence: Weekly pay helps seasonal staff."
+                "why": "The matching answer is « time tracking ». Evidence: Hours are logged daily."
               },
               "ar": {
                 "prompt": "النص 5",
                 "options": [
-                  "بدء الحصاد",
-                  "يتلقى الجدد إرشادا.",
-                  "بدء المناوبة",
                   "القفازات",
-                  "يتوقف العمل عند العواصف.",
-                  "تؤكد المناوبات في اليوم السابق.",
-                  "قاعة الراحة",
+                  "يتلقى الجدد إرشادا.",
+                  "تسجيل الوقت",
                   "يتاح الماء عند المدخل.",
+                  "يتوقف العمل عند العواصف.",
                   "الدفع",
-                  "تسجيل الوقت"
+                  "بدء الحصاد",
+                  "تؤكد المناوبات في اليوم السابق.",
+                  "بدء المناوبة",
+                  "قاعة الراحة"
                 ],
-                "why": "الدليل: يفيد الدفع الأسبوعي العمال الموسميين."
+                "why": "الإجابة المطابقة هي « تسجيل الوقت ». الدليل: تسجل الساعات يوميا."
               }
             }
           }
         ],
         "translations": {
           "fr": {
-            "instruction": "Associez un titre à chaque texte.",
+            "instruction": "Associez chaque texte à un titre. Cinq restent inutilisés.",
             "titles": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "G",
-              "H",
-              "I",
-              "J",
-              "Texte 1–5"
+              "Texte 1",
+              "Texte 2",
+              "Texte 3",
+              "Texte 4",
+              "Texte 5"
             ],
             "texts": [
-              "début récolte",
-              "début service",
-              "gants",
-              "salle pause",
-              "suivi horaires",
-              "paiement",
-              "Le travail cesse en cas d’orage.",
-              "De l’eau est disponible à l’entrée.",
-              "Les nouveaux sont formés.",
-              "Les services sont confirmés la veille.",
-              "Les services matinaux évitent la chaleur.\nLe suivi quotidien est transparent.\nLes gants gratuits devraient être obligatoires.\nLa sécurité prime pendant l’orage.\nLe paiement hebdomadaire aide les saisonniers."
+              "Une exploitation cherche des saisonniers. Avant le travail on explique salaire, sécurité et horaires. L’exploitation distingue les personnes expérimentées des débutants. Ces derniers reçoivent une initiation avant la récolte.",
+              "Le service commence à six heures.",
+              "Les gants sont fournis.",
+              "Les pauses se prennent dans la salle.",
+              "Les heures sont notées chaque jour."
             ]
           },
           "en": {
-            "instruction": "Match each text to a heading.",
+            "instruction": "Match each text to a heading. Five remain unused.",
             "titles": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "G",
-              "H",
-              "I",
-              "J",
-              "Texte 1–5"
+              "Text 1",
+              "Text 2",
+              "Text 3",
+              "Text 4",
+              "Text 5"
             ],
             "texts": [
-              "harvest start",
-              "shift start",
-              "gloves",
-              "break room",
-              "time tracking",
-              "pay",
-              "Work stops during thunderstorms.",
-              "Water is available at the entrance.",
-              "New workers receive instruction.",
-              "Shifts are confirmed the day before.",
-              "Early shifts avoid midday heat.\nDaily time records are transparent.\nFree gloves should be mandatory.\nSafety comes first in storms.\nWeekly pay helps seasonal staff."
+              "An orchard seeks seasonal staff. Pay, safety and shift organisation are explained before work. The farm distinguishes experienced workers from first-time helpers. New workers receive an introduction before starting.",
+              "Shifts start at six.",
+              "Gloves are provided.",
+              "Breaks can be taken in the yard room.",
+              "Hours are logged daily."
             ]
           },
           "ar": {
-            "instruction": "طابق كل نص بعنوان.",
+            "instruction": "طابق كل نص بعنوان وتبقى خمسة.",
             "titles": [
-              "A",
-              "B",
-              "C",
-              "D",
-              "E",
-              "F",
-              "G",
-              "H",
-              "I",
-              "J",
-              "Texte 1–5"
+              "النص 1",
+              "النص 2",
+              "النص 3",
+              "النص 4",
+              "النص 5"
             ],
             "texts": [
-              "بدء الحصاد",
-              "بدء المناوبة",
-              "القفازات",
-              "قاعة الراحة",
-              "تسجيل الوقت",
-              "الدفع",
-              "يتوقف العمل عند العواصف.",
-              "يتاح الماء عند المدخل.",
-              "يتلقى الجدد إرشادا.",
-              "تؤكد المناوبات في اليوم السابق.",
-              "تجنب المناوبة المبكرة حر الظهر.\nالتسجيل اليومي واضح.\nينبغي توفير القفازات مجانا.\nالسلامة أولا أثناء العاصفة.\nيفيد الدفع الأسبوعي العمال الموسميين."
+              "يبحث بستان عن عمال موسميين. تشرح الأجور والسلامة والمناوبات قبل العمل. يميز المزرعة بين ذوي الخبرة والمبتدئين. يتلقى الجدد إرشادا قبل العمل.",
+              "تبدأ المناوبة السادسة.",
+              "توفر القفازات.",
+              "تؤخذ الاستراحة في قاعة الفناء.",
+              "تسجل الساعات يوميا."
             ]
           }
         },
         "texts": [
           {
-            "title": "A",
-            "body": "Erntebeginn"
+            "title": "Text 1",
+            "body": "Ein Obstbetrieb sucht Saisonkräfte. Vor Arbeitsbeginn werden Bezahlung, Sicherheit und die Organisation der Schichten erläutert. Der Betrieb unterscheidet zwischen erfahrenen Kräften und Personen, die erstmals bei der Ernte helfen. Neue Kräfte erhalten vor dem Einsatz eine Einweisung in die Arbeitsabläufe."
           },
           {
-            "title": "B",
-            "body": "Schichtstart"
+            "title": "Text 2",
+            "body": "Die Schicht startet um sechs Uhr."
           },
           {
-            "title": "C",
-            "body": "Handschuhe"
+            "title": "Text 3",
+            "body": "Handschuhe werden gestellt."
           },
           {
-            "title": "D",
-            "body": "Pausenraum"
+            "title": "Text 4",
+            "body": "Pausen sind im Hofraum möglich."
           },
           {
-            "title": "E",
-            "body": "Zeiterfassung"
-          },
-          {
-            "title": "F",
-            "body": "Abrechnung"
-          },
-          {
-            "title": "G",
-            "body": "Bei Gewitter wird die Arbeit unterbrochen."
-          },
-          {
-            "title": "H",
-            "body": "Wasser steht am Eingang bereit."
-          },
-          {
-            "title": "I",
-            "body": "Neue Kräfte erhalten eine Einweisung."
-          },
-          {
-            "title": "J",
-            "body": "Schichten werden am Vortag bestätigt."
-          },
-          {
-            "title": "Texte 1–5",
-            "body": "Frühe Schichten vermeiden Mittagshitze.\nTägliche Zeiterfassung ist nachvollziehbar.\nKostenlose Handschuhe sollten Pflicht sein.\nBei Gewitter hat Sicherheit Vorrang.\nWöchentliche Zahlung hilft Saisonkräften."
+            "title": "Text 5",
+            "body": "Die Arbeitszeit wird täglich erfasst."
           }
         ]
       },
@@ -498,40 +438,40 @@
             "id": "telc-b2-m07-6",
             "prompt": "Erntebeginn",
             "options": [
-              "Die Arbeitszeit wird täglich erfasst.",
               "Die Ernte beginnt Mitte August.",
-              "Handschuhe werden gestellt."
+              "Handschuhe werden gestellt.",
+              "Die Arbeitszeit wird täglich erfasst."
             ],
-            "answer": 1,
-            "why": "Beleg: Die Ernte beginnt Mitte August.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Die Ernte beginnt Mitte August.“. Beleg: Die Ernte beginnt Mitte August.",
             "evidence": "Die Ernte beginnt Mitte August.",
             "translations": {
               "fr": {
                 "prompt": "début récolte",
                 "options": [
-                  "Les heures sont notées chaque jour.",
                   "La récolte commence mi-août.",
-                  "Les gants sont fournis."
+                  "Les gants sont fournis.",
+                  "Les heures sont notées chaque jour."
                 ],
-                "why": "Passage justificatif : La récolte commence mi-août."
+                "why": "La réponse correspondante est « La récolte commence mi-août. ». Passage : La récolte commence mi-août."
               },
               "en": {
                 "prompt": "harvest start",
                 "options": [
-                  "Hours are logged daily.",
                   "Harvest starts in mid-August.",
-                  "Gloves are provided."
+                  "Gloves are provided.",
+                  "Hours are logged daily."
                 ],
-                "why": "Evidence: Harvest starts in mid-August."
+                "why": "The matching answer is « Harvest starts in mid-August. ». Evidence: Harvest starts in mid-August."
               },
               "ar": {
                 "prompt": "بدء الحصاد",
                 "options": [
-                  "تسجل الساعات يوميا.",
                   "يبدأ الحصاد منتصف أغسطس.",
-                  "توفر القفازات."
+                  "توفر القفازات.",
+                  "تسجل الساعات يوميا."
                 ],
-                "why": "الدليل: يبدأ الحصاد منتصف أغسطس."
+                "why": "الإجابة المطابقة هي « يبدأ الحصاد منتصف أغسطس. ». الدليل: يبدأ الحصاد منتصف أغسطس."
               }
             }
           },
@@ -539,40 +479,40 @@
             "id": "telc-b2-m07-7",
             "prompt": "Schichtstart",
             "options": [
-              "Pausen sind im Hofraum möglich.",
               "Die Schicht startet um sieben Uhr.",
+              "Pausen sind im Hofraum möglich.",
               "Die Schicht startet um sechs Uhr."
             ],
             "answer": 2,
-            "why": "Beleg: Die Schicht startet um sechs Uhr.",
+            "why": "Die passende Antwort lautet „Die Schicht startet um sechs Uhr.“. Beleg: Die Schicht startet um sechs Uhr.",
             "evidence": "Die Schicht startet um sechs Uhr.",
             "translations": {
               "fr": {
                 "prompt": "début service",
                 "options": [
-                  "Les pauses se prennent dans la salle.",
                   "Le service commence à sept heures.",
+                  "Les pauses se prennent dans la salle.",
                   "Le service commence à six heures."
                 ],
-                "why": "Passage justificatif : Le service commence à six heures."
+                "why": "La réponse correspondante est « Le service commence à six heures. ». Passage : Le service commence à six heures."
               },
               "en": {
                 "prompt": "shift start",
                 "options": [
-                  "Breaks can be taken in the yard room.",
                   "The shift starts at seven.",
+                  "Breaks can be taken in the yard room.",
                   "Shifts start at six."
                 ],
-                "why": "Evidence: Shifts start at six."
+                "why": "The matching answer is « Shifts start at six. ». Evidence: Shifts start at six."
               },
               "ar": {
                 "prompt": "بدء المناوبة",
                 "options": [
-                  "تؤخذ الاستراحة في قاعة الفناء.",
                   "تبدأ المناوبة السابعة.",
+                  "تؤخذ الاستراحة في قاعة الفناء.",
                   "تبدأ المناوبة السادسة."
                 ],
-                "why": "الدليل: تبدأ المناوبة السادسة."
+                "why": "الإجابة المطابقة هي « تبدأ المناوبة السادسة. ». الدليل: تبدأ المناوبة السادسة."
               }
             }
           },
@@ -580,40 +520,40 @@
             "id": "telc-b2-m07-8",
             "prompt": "Handschuhe",
             "options": [
-              "Handschuhe werden gestellt.",
+              "Die Ernte beginnt Mitte August.",
               "Die Arbeitszeit wird täglich erfasst.",
-              "Die Ernte beginnt Mitte August."
+              "Handschuhe werden gestellt."
             ],
-            "answer": 0,
-            "why": "Beleg: Handschuhe werden gestellt.",
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Handschuhe werden gestellt.“. Beleg: Handschuhe werden gestellt.",
             "evidence": "Handschuhe werden gestellt.",
             "translations": {
               "fr": {
                 "prompt": "gants",
                 "options": [
-                  "Les gants sont fournis.",
+                  "La récolte commence mi-août.",
                   "Les heures sont notées chaque jour.",
-                  "La récolte commence mi-août."
+                  "Les gants sont fournis."
                 ],
-                "why": "Passage justificatif : Les gants sont fournis."
+                "why": "La réponse correspondante est « Les gants sont fournis. ». Passage : Les gants sont fournis."
               },
               "en": {
                 "prompt": "gloves",
                 "options": [
-                  "Gloves are provided.",
+                  "Harvest starts in mid-August.",
                   "Hours are logged daily.",
-                  "Harvest starts in mid-August."
+                  "Gloves are provided."
                 ],
-                "why": "Evidence: Gloves are provided."
+                "why": "The matching answer is « Gloves are provided. ». Evidence: Gloves are provided."
               },
               "ar": {
                 "prompt": "القفازات",
                 "options": [
-                  "توفر القفازات.",
+                  "يبدأ الحصاد منتصف أغسطس.",
                   "تسجل الساعات يوميا.",
-                  "يبدأ الحصاد منتصف أغسطس."
+                  "توفر القفازات."
                 ],
-                "why": "الدليل: توفر القفازات."
+                "why": "الإجابة المطابقة هي « توفر القفازات. ». الدليل: توفر القفازات."
               }
             }
           },
@@ -621,40 +561,40 @@
             "id": "telc-b2-m07-9",
             "prompt": "Pausenraum",
             "options": [
-              "Die Abrechnung erfolgt freitags.",
               "Pausen sind nur draußen möglich.",
-              "Pausen sind im Hofraum möglich."
+              "Pausen sind im Hofraum möglich.",
+              "Die Abrechnung erfolgt freitags."
             ],
-            "answer": 2,
-            "why": "Beleg: Pausen sind im Hofraum möglich.",
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Pausen sind im Hofraum möglich.“. Beleg: Pausen sind im Hofraum möglich.",
             "evidence": "Pausen sind im Hofraum möglich.",
             "translations": {
               "fr": {
                 "prompt": "salle pause",
                 "options": [
-                  "Le paiement se fait le vendredi.",
                   "Les pauses se font dehors uniquement.",
-                  "Les pauses se prennent dans la salle."
+                  "Les pauses se prennent dans la salle.",
+                  "Le paiement se fait le vendredi."
                 ],
-                "why": "Passage justificatif : Les pauses se prennent dans la salle."
+                "why": "La réponse correspondante est « Les pauses se prennent dans la salle. ». Passage : Les pauses se prennent dans la salle."
               },
               "en": {
                 "prompt": "break room",
                 "options": [
-                  "Pay is settled on Fridays.",
                   "Breaks are outdoors only.",
-                  "Breaks can be taken in the yard room."
+                  "Breaks can be taken in the yard room.",
+                  "Pay is settled on Fridays."
                 ],
-                "why": "Evidence: Breaks can be taken in the yard room."
+                "why": "The matching answer is « Breaks can be taken in the yard room. ». Evidence: Breaks can be taken in the yard room."
               },
               "ar": {
                 "prompt": "قاعة الراحة",
                 "options": [
-                  "تدفع الأجور الجمعة.",
                   "الاستراحات في الخارج فقط.",
-                  "تؤخذ الاستراحة في قاعة الفناء."
+                  "تؤخذ الاستراحة في قاعة الفناء.",
+                  "تدفع الأجور الجمعة."
                 ],
-                "why": "الدليل: تؤخذ الاستراحة في قاعة الفناء."
+                "why": "الإجابة المطابقة هي « تؤخذ الاستراحة في قاعة الفناء. ». الدليل: تؤخذ الاستراحة في قاعة الفناء."
               }
             }
           },
@@ -662,40 +602,40 @@
             "id": "telc-b2-m07-10",
             "prompt": "Zeiterfassung",
             "options": [
-              "Die Arbeitszeit wird täglich erfasst.",
               "Die Ernte beginnt Mitte August.",
+              "Die Arbeitszeit wird täglich erfasst.",
               "Handschuhe werden gestellt."
             ],
-            "answer": 0,
-            "why": "Beleg: Die Arbeitszeit wird täglich erfasst.",
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Die Arbeitszeit wird täglich erfasst.“. Beleg: Die Arbeitszeit wird täglich erfasst.",
             "evidence": "Die Arbeitszeit wird täglich erfasst.",
             "translations": {
               "fr": {
                 "prompt": "suivi horaires",
                 "options": [
-                  "Les heures sont notées chaque jour.",
                   "La récolte commence mi-août.",
+                  "Les heures sont notées chaque jour.",
                   "Les gants sont fournis."
                 ],
-                "why": "Passage justificatif : Les heures sont notées chaque jour."
+                "why": "La réponse correspondante est « Les heures sont notées chaque jour. ». Passage : Les heures sont notées chaque jour."
               },
               "en": {
                 "prompt": "time tracking",
                 "options": [
-                  "Hours are logged daily.",
                   "Harvest starts in mid-August.",
+                  "Hours are logged daily.",
                   "Gloves are provided."
                 ],
-                "why": "Evidence: Hours are logged daily."
+                "why": "The matching answer is « Hours are logged daily. ». Evidence: Hours are logged daily."
               },
               "ar": {
                 "prompt": "تسجيل الوقت",
                 "options": [
-                  "تسجل الساعات يوميا.",
                   "يبدأ الحصاد منتصف أغسطس.",
+                  "تسجل الساعات يوميا.",
                   "توفر القفازات."
                 ],
-                "why": "الدليل: تسجل الساعات يوميا."
+                "why": "الإجابة المطابقة هي « تسجل الساعات يوميا. ». الدليل: تسجل الساعات يوميا."
               }
             }
           }
@@ -707,7 +647,7 @@
               "Aide à la récolte fruitière"
             ],
             "texts": [
-              "Une exploitation cherche des saisonniers. Avant le travail on explique salaire, sécurité et horaires. La récolte commence mi-août. Le service commence à six heures. Les gants sont fournis. Les pauses se prennent dans la salle. Les heures sont notées chaque jour. Le paiement se fait le vendredi."
+              "Une exploitation cherche des saisonniers. Avant le travail on explique salaire, sécurité et horaires.\nL’exploitation distingue les personnes expérimentées des débutants. Ces derniers reçoivent une initiation avant la récolte.\nLa récolte commence mi-août.\nLe service commence à six heures.\nLes gants sont fournis.\nLes pauses se prennent dans la salle.\nLes heures sont notées chaque jour.\nLe paiement se fait le vendredi."
             ]
           },
           "en": {
@@ -716,7 +656,7 @@
               "Orchard harvest help"
             ],
             "texts": [
-              "An orchard seeks seasonal staff. Pay, safety and shift organisation are explained before work. Harvest starts in mid-August. Shifts start at six. Gloves are provided. Breaks can be taken in the yard room. Hours are logged daily. Pay is settled on Fridays."
+              "An orchard seeks seasonal staff. Pay, safety and shift organisation are explained before work.\nThe farm distinguishes experienced workers from first-time helpers. New workers receive an introduction before starting.\nHarvest starts in mid-August.\nShifts start at six.\nGloves are provided.\nBreaks can be taken in the yard room.\nHours are logged daily.\nPay is settled on Fridays."
             ]
           },
           "ar": {
@@ -725,14 +665,14 @@
               "مساعدة حصاد الفاكهة"
             ],
             "texts": [
-              "يبحث بستان عن عمال موسميين. تشرح الأجور والسلامة والمناوبات قبل العمل. يبدأ الحصاد منتصف أغسطس. تبدأ المناوبة السادسة. توفر القفازات. تؤخذ الاستراحة في قاعة الفناء. تسجل الساعات يوميا. تدفع الأجور الجمعة."
+              "يبحث بستان عن عمال موسميين. تشرح الأجور والسلامة والمناوبات قبل العمل.\nيميز المزرعة بين ذوي الخبرة والمبتدئين. يتلقى الجدد إرشادا قبل العمل.\nيبدأ الحصاد منتصف أغسطس.\nتبدأ المناوبة السادسة.\nتوفر القفازات.\nتؤخذ الاستراحة في قاعة الفناء.\nتسجل الساعات يوميا.\nتدفع الأجور الجمعة."
             ]
           }
         },
         "texts": [
           {
             "title": "Erntehilfe im Obstbetrieb",
-            "body": "Ein Obstbetrieb sucht Saisonkräfte. Vor Arbeitsbeginn werden Bezahlung, Sicherheit und die Organisation der Schichten erläutert. Die Ernte beginnt Mitte August. Die Schicht startet um sechs Uhr. Handschuhe werden gestellt. Pausen sind im Hofraum möglich. Die Arbeitszeit wird täglich erfasst. Die Abrechnung erfolgt freitags."
+            "body": "Ein Obstbetrieb sucht Saisonkräfte. Vor Arbeitsbeginn werden Bezahlung, Sicherheit und die Organisation der Schichten erläutert.\nDer Betrieb unterscheidet zwischen erfahrenen Kräften und Personen, die erstmals bei der Ernte helfen. Neue Kräfte erhalten vor dem Einsatz eine Einweisung in die Arbeitsabläufe.\nDie Ernte beginnt Mitte August.\nDie Schicht startet um sechs Uhr.\nHandschuhe werden gestellt.\nPausen sind im Hofraum möglich.\nDie Arbeitszeit wird täglich erfasst.\nDie Abrechnung erfolgt freitags."
           }
         ]
       },
@@ -742,250 +682,169 @@
         "questions": [
           {
             "id": "telc-b2-m07-11",
-            "prompt": "Bei Gewitter wird die Arbeit unterbrochen.",
+            "prompt": "Frühe Schichten vermeiden Mittagshitze.",
             "options": [
-              "B",
+              "G",
+              "F",
+              "X",
               "A",
+              "B",
+              "D",
+              "K",
+              "I",
+              "E",
+              "H",
               "L",
               "C",
-              "F",
-              "E",
-              "D",
-              "H",
-              "X",
-              "K",
-              "G",
-              "I",
               "J"
             ],
-            "answer": 11,
-            "why": "Beleg: Bei Gewitter wird die Arbeit unterbrochen.",
-            "evidence": "Bei Gewitter wird die Arbeit unterbrochen.",
+            "answer": 1,
+            "why": "Die passende Antwort lautet „F“. Beleg: Frühe Schichten vermeiden Mittagshitze.",
+            "evidence": "Frühe Schichten vermeiden Mittagshitze.",
             "translations": {
               "fr": {
-                "prompt": "Le travail cesse en cas d’orage.",
+                "prompt": "Les services matinaux évitent la chaleur.",
                 "options": [
-                  "B",
+                  "G",
+                  "F",
+                  "X",
                   "A",
+                  "B",
+                  "D",
+                  "K",
+                  "I",
+                  "E",
+                  "H",
                   "L",
                   "C",
-                  "F",
-                  "E",
-                  "D",
-                  "H",
-                  "X",
-                  "K",
-                  "G",
-                  "I",
                   "J"
                 ],
-                "why": "Passage justificatif : Le travail cesse en cas d’orage."
+                "why": "La réponse correspondante est « F ». Passage : Les services matinaux évitent la chaleur."
               },
               "en": {
-                "prompt": "Work stops during thunderstorms.",
+                "prompt": "Early shifts avoid midday heat.",
                 "options": [
-                  "B",
+                  "G",
+                  "F",
+                  "X",
                   "A",
+                  "B",
+                  "D",
+                  "K",
+                  "I",
+                  "E",
+                  "H",
                   "L",
                   "C",
-                  "F",
-                  "E",
-                  "D",
-                  "H",
-                  "X",
-                  "K",
-                  "G",
-                  "I",
                   "J"
                 ],
-                "why": "Evidence: Work stops during thunderstorms."
+                "why": "The matching answer is « F ». Evidence: Early shifts avoid midday heat."
               },
               "ar": {
-                "prompt": "يتوقف العمل عند العواصف.",
+                "prompt": "تجنب المناوبة المبكرة حر الظهر.",
                 "options": [
-                  "B",
+                  "G",
+                  "F",
+                  "X",
                   "A",
+                  "B",
+                  "D",
+                  "K",
+                  "I",
+                  "E",
+                  "H",
                   "L",
                   "C",
-                  "F",
-                  "E",
-                  "D",
-                  "H",
-                  "X",
-                  "K",
-                  "G",
-                  "I",
                   "J"
                 ],
-                "why": "الدليل: يتوقف العمل عند العواصف."
+                "why": "الإجابة المطابقة هي « F ». الدليل: تجنب المناوبة المبكرة حر الظهر."
               }
             }
           },
           {
             "id": "telc-b2-m07-12",
-            "prompt": "Ich möchte einen Obstbaum kaufen.",
+            "prompt": "Neue Kräfte erhalten eine Einweisung.",
             "options": [
-              "X",
-              "L",
+              "K",
+              "H",
+              "G",
               "J",
-              "D",
-              "A",
               "I",
               "B",
-              "G",
-              "F",
-              "K",
+              "X",
+              "L",
+              "A",
+              "C",
               "E",
-              "H",
-              "C"
+              "D",
+              "F"
             ],
-            "answer": 0,
-            "why": "Beleg: Bei Gewitter wird die Arbeit unterbrochen. Wasser steht am Eingang bereit. Neue Kräfte erhalten eine Einweisung. Schichten werden am Vortag bestätigt. Die Ernte beginnt Mitte August. Die Schicht startet um sechs Uhr. Handschuhe werden gestellt. Pausen sind im Hofraum möglich. Die Arbeitszeit wird täglich erfasst. Die Abrechnung erfolgt freitags. Für neue Kräfte gibt es eine Einführung. Trinkwasser steht im Hof bereit.",
-            "evidence": "Bei Gewitter wird die Arbeit unterbrochen. Wasser steht am Eingang bereit. Neue Kräfte erhalten eine Einweisung. Schichten werden am Vortag bestätigt. Die Ernte beginnt Mitte August. Die Schicht startet um sechs Uhr. Handschuhe werden gestellt. Pausen sind im Hofraum möglich. Die Arbeitszeit wird täglich erfasst. Die Abrechnung erfolgt freitags. Für neue Kräfte gibt es eine Einführung. Trinkwasser steht im Hof bereit.",
+            "answer": 5,
+            "why": "Die passende Antwort lautet „B“. Beleg: Neue Kräfte erhalten eine Einweisung.",
+            "evidence": "Neue Kräfte erhalten eine Einweisung.",
             "translations": {
               "fr": {
-                "prompt": "Je veux acheter un arbre fruitier.",
+                "prompt": "Les nouveaux sont formés.",
                 "options": [
-                  "X",
-                  "L",
+                  "K",
+                  "H",
+                  "G",
                   "J",
-                  "D",
-                  "A",
                   "I",
                   "B",
-                  "G",
-                  "F",
-                  "K",
+                  "X",
+                  "L",
+                  "A",
+                  "C",
                   "E",
-                  "H",
-                  "C"
+                  "D",
+                  "F"
                 ],
-                "why": "Passage justificatif : Le travail cesse en cas d’orage. De l’eau est disponible à l’entrée. Les nouveaux sont formés. Les services sont confirmés la veille. La récolte commence mi-août. Le service commence à six heures. Les gants sont fournis. Les pauses se prennent dans la salle. Les heures sont notées chaque jour. Le paiement se fait le vendredi. Une initiation est prévue pour les nouveaux. De l’eau potable est disponible dans la cour."
+                "why": "La réponse correspondante est « B ». Passage : Les nouveaux sont formés."
               },
               "en": {
-                "prompt": "I want to buy a fruit tree.",
+                "prompt": "New workers receive instruction.",
                 "options": [
-                  "X",
-                  "L",
+                  "K",
+                  "H",
+                  "G",
                   "J",
-                  "D",
-                  "A",
                   "I",
                   "B",
-                  "G",
-                  "F",
-                  "K",
+                  "X",
+                  "L",
+                  "A",
+                  "C",
                   "E",
-                  "H",
-                  "C"
+                  "D",
+                  "F"
                 ],
-                "why": "Evidence: Work stops during thunderstorms. Water is available at the entrance. New workers receive instruction. Shifts are confirmed the day before. Harvest starts in mid-August. Shifts start at six. Gloves are provided. Breaks can be taken in the yard room. Hours are logged daily. Pay is settled on Fridays. New workers receive an induction. Drinking water is available in the yard."
+                "why": "The matching answer is « B ». Evidence: New workers receive instruction."
               },
               "ar": {
-                "prompt": "أريد شراء شجرة فاكهة.",
+                "prompt": "يتلقى الجدد إرشادا.",
                 "options": [
-                  "X",
-                  "L",
+                  "K",
+                  "H",
+                  "G",
                   "J",
-                  "D",
-                  "A",
                   "I",
                   "B",
-                  "G",
-                  "F",
-                  "K",
+                  "X",
+                  "L",
+                  "A",
+                  "C",
                   "E",
-                  "H",
-                  "C"
+                  "D",
+                  "F"
                 ],
-                "why": "الدليل: يتوقف العمل عند العواصف. يتاح الماء عند المدخل. يتلقى الجدد إرشادا. تؤكد المناوبات في اليوم السابق. يبدأ الحصاد منتصف أغسطس. تبدأ المناوبة السادسة. توفر القفازات. تؤخذ الاستراحة في قاعة الفناء. تسجل الساعات يوميا. تدفع الأجور الجمعة. يتلقى العاملون الجدد تدريبا تمهيديا. يتوفر ماء الشرب في الساحة."
+                "why": "الإجابة المطابقة هي « B ». الدليل: يتلقى الجدد إرشادا."
               }
             }
           },
           {
             "id": "telc-b2-m07-13",
-            "prompt": "Handschuhe",
-            "options": [
-              "L",
-              "H",
-              "G",
-              "K",
-              "J",
-              "B",
-              "F",
-              "X",
-              "I",
-              "A",
-              "C",
-              "E",
-              "D"
-            ],
-            "answer": 9,
-            "why": "Beleg: Handschuhe werden gestellt.",
-            "evidence": "Handschuhe werden gestellt.",
-            "translations": {
-              "fr": {
-                "prompt": "gants",
-                "options": [
-                  "L",
-                  "H",
-                  "G",
-                  "K",
-                  "J",
-                  "B",
-                  "F",
-                  "X",
-                  "I",
-                  "A",
-                  "C",
-                  "E",
-                  "D"
-                ],
-                "why": "Passage justificatif : Les gants sont fournis."
-              },
-              "en": {
-                "prompt": "gloves",
-                "options": [
-                  "L",
-                  "H",
-                  "G",
-                  "K",
-                  "J",
-                  "B",
-                  "F",
-                  "X",
-                  "I",
-                  "A",
-                  "C",
-                  "E",
-                  "D"
-                ],
-                "why": "Evidence: Gloves are provided."
-              },
-              "ar": {
-                "prompt": "القفازات",
-                "options": [
-                  "L",
-                  "H",
-                  "G",
-                  "K",
-                  "J",
-                  "B",
-                  "F",
-                  "X",
-                  "I",
-                  "A",
-                  "C",
-                  "E",
-                  "D"
-                ],
-                "why": "الدليل: توفر القفازات."
-              }
-            }
-          },
-          {
-            "id": "telc-b2-m07-14",
-            "prompt": "Schichtstart",
+            "prompt": "Tägliche Zeiterfassung ist nachvollziehbar.",
             "options": [
               "D",
               "X",
@@ -1001,12 +860,12 @@
               "G",
               "B"
             ],
-            "answer": 11,
-            "why": "Beleg: Die Schicht startet um sechs Uhr.",
-            "evidence": "Die Schicht startet um sechs Uhr.",
+            "answer": 5,
+            "why": "Die passende Antwort lautet „L“. Beleg: Tägliche Zeiterfassung ist nachvollziehbar.",
+            "evidence": "Tägliche Zeiterfassung ist nachvollziehbar.",
             "translations": {
               "fr": {
-                "prompt": "début service",
+                "prompt": "Le suivi quotidien est transparent.",
                 "options": [
                   "D",
                   "X",
@@ -1022,10 +881,10 @@
                   "G",
                   "B"
                 ],
-                "why": "Passage justificatif : Le service commence à six heures."
+                "why": "La réponse correspondante est « L ». Passage : Le suivi quotidien est transparent."
               },
               "en": {
-                "prompt": "shift start",
+                "prompt": "Daily time records are transparent.",
                 "options": [
                   "D",
                   "X",
@@ -1041,10 +900,10 @@
                   "G",
                   "B"
                 ],
-                "why": "Evidence: Shifts start at six."
+                "why": "The matching answer is « L ». Evidence: Daily time records are transparent."
               },
               "ar": {
-                "prompt": "بدء المناوبة",
+                "prompt": "التسجيل اليومي واضح.",
                 "options": [
                   "D",
                   "X",
@@ -1060,13 +919,13 @@
                   "G",
                   "B"
                 ],
-                "why": "الدليل: تبدأ المناوبة السادسة."
+                "why": "الإجابة المطابقة هي « L ». الدليل: التسجيل اليومي واضح."
               }
             }
           },
           {
-            "id": "telc-b2-m07-15",
-            "prompt": "Pausenraum",
+            "id": "telc-b2-m07-14",
+            "prompt": "Kostenlose Handschuhe sollten Pflicht sein.",
             "options": [
               "D",
               "F",
@@ -1082,12 +941,12 @@
               "L",
               "I"
             ],
-            "answer": 6,
-            "why": "Beleg: Pausen sind im Hofraum möglich.",
-            "evidence": "Pausen sind im Hofraum möglich.",
+            "answer": 12,
+            "why": "Die passende Antwort lautet „I“. Beleg: Kostenlose Handschuhe sollten Pflicht sein.",
+            "evidence": "Kostenlose Handschuhe sollten Pflicht sein.",
             "translations": {
               "fr": {
-                "prompt": "salle pause",
+                "prompt": "Les gants gratuits devraient être obligatoires.",
                 "options": [
                   "D",
                   "F",
@@ -1103,10 +962,10 @@
                   "L",
                   "I"
                 ],
-                "why": "Passage justificatif : Les pauses se prennent dans la salle."
+                "why": "La réponse correspondante est « I ». Passage : Les gants gratuits devraient être obligatoires."
               },
               "en": {
-                "prompt": "break room",
+                "prompt": "Free gloves should be mandatory.",
                 "options": [
                   "D",
                   "F",
@@ -1122,10 +981,10 @@
                   "L",
                   "I"
                 ],
-                "why": "Evidence: Breaks can be taken in the yard room."
+                "why": "The matching answer is « I ». Evidence: Free gloves should be mandatory."
               },
               "ar": {
-                "prompt": "قاعة الراحة",
+                "prompt": "ينبغي توفير القفازات مجانا.",
                 "options": [
                   "D",
                   "F",
@@ -1141,175 +1000,175 @@
                   "L",
                   "I"
                 ],
-                "why": "الدليل: تؤخذ الاستراحة في قاعة الفناء."
+                "why": "الإجابة المطابقة هي « I ». الدليل: ينبغي توفير القفازات مجانا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m07-15",
+            "prompt": "Bei Gewitter hat Sicherheit Vorrang.",
+            "options": [
+              "K",
+              "G",
+              "E",
+              "H",
+              "C",
+              "B",
+              "J",
+              "L",
+              "X",
+              "A",
+              "D",
+              "I",
+              "F"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „G“. Beleg: Bei Gewitter hat Sicherheit Vorrang.",
+            "evidence": "Bei Gewitter hat Sicherheit Vorrang.",
+            "translations": {
+              "fr": {
+                "prompt": "La sécurité prime pendant l’orage.",
+                "options": [
+                  "K",
+                  "G",
+                  "E",
+                  "H",
+                  "C",
+                  "B",
+                  "J",
+                  "L",
+                  "X",
+                  "A",
+                  "D",
+                  "I",
+                  "F"
+                ],
+                "why": "La réponse correspondante est « G ». Passage : La sécurité prime pendant l’orage."
+              },
+              "en": {
+                "prompt": "Safety comes first in storms.",
+                "options": [
+                  "K",
+                  "G",
+                  "E",
+                  "H",
+                  "C",
+                  "B",
+                  "J",
+                  "L",
+                  "X",
+                  "A",
+                  "D",
+                  "I",
+                  "F"
+                ],
+                "why": "The matching answer is « G ». Evidence: Safety comes first in storms."
+              },
+              "ar": {
+                "prompt": "السلامة أولا أثناء العاصفة.",
+                "options": [
+                  "K",
+                  "G",
+                  "E",
+                  "H",
+                  "C",
+                  "B",
+                  "J",
+                  "L",
+                  "X",
+                  "A",
+                  "D",
+                  "I",
+                  "F"
+                ],
+                "why": "الإجابة المطابقة هي « G ». الدليل: السلامة أولا أثناء العاصفة."
               }
             }
           },
           {
             "id": "telc-b2-m07-16",
-            "prompt": "Ich suche eine Stelle in einer Bäckerei.",
+            "prompt": "Bei Gewitter wird die Arbeit unterbrochen.",
             "options": [
-              "K",
-              "G",
-              "E",
               "H",
+              "I",
               "C",
               "B",
-              "J",
               "L",
-              "X",
               "A",
+              "J",
               "D",
-              "I",
+              "E",
+              "K",
+              "X",
+              "G",
               "F"
             ],
-            "answer": 8,
-            "why": "Beleg: Bei Gewitter wird die Arbeit unterbrochen. Wasser steht am Eingang bereit. Neue Kräfte erhalten eine Einweisung. Schichten werden am Vortag bestätigt. Die Ernte beginnt Mitte August. Die Schicht startet um sechs Uhr. Handschuhe werden gestellt. Pausen sind im Hofraum möglich. Die Arbeitszeit wird täglich erfasst. Die Abrechnung erfolgt freitags. Für neue Kräfte gibt es eine Einführung. Trinkwasser steht im Hof bereit.",
-            "evidence": "Bei Gewitter wird die Arbeit unterbrochen. Wasser steht am Eingang bereit. Neue Kräfte erhalten eine Einweisung. Schichten werden am Vortag bestätigt. Die Ernte beginnt Mitte August. Die Schicht startet um sechs Uhr. Handschuhe werden gestellt. Pausen sind im Hofraum möglich. Die Arbeitszeit wird täglich erfasst. Die Abrechnung erfolgt freitags. Für neue Kräfte gibt es eine Einführung. Trinkwasser steht im Hof bereit.",
+            "answer": 5,
+            "why": "Die passende Antwort lautet „A“. Beleg: Bei Gewitter wird die Arbeit unterbrochen.",
+            "evidence": "Bei Gewitter wird die Arbeit unterbrochen.",
             "translations": {
               "fr": {
-                "prompt": "Je cherche un emploi en boulangerie.",
+                "prompt": "Le travail cesse en cas d’orage.",
                 "options": [
-                  "K",
-                  "G",
-                  "E",
                   "H",
+                  "I",
                   "C",
                   "B",
-                  "J",
                   "L",
-                  "X",
                   "A",
+                  "J",
                   "D",
-                  "I",
+                  "E",
+                  "K",
+                  "X",
+                  "G",
                   "F"
                 ],
-                "why": "Passage justificatif : Le travail cesse en cas d’orage. De l’eau est disponible à l’entrée. Les nouveaux sont formés. Les services sont confirmés la veille. La récolte commence mi-août. Le service commence à six heures. Les gants sont fournis. Les pauses se prennent dans la salle. Les heures sont notées chaque jour. Le paiement se fait le vendredi. Une initiation est prévue pour les nouveaux. De l’eau potable est disponible dans la cour."
+                "why": "La réponse correspondante est « A ». Passage : Le travail cesse en cas d’orage."
               },
               "en": {
-                "prompt": "I need a bakery job.",
+                "prompt": "Work stops during thunderstorms.",
                 "options": [
-                  "K",
-                  "G",
-                  "E",
                   "H",
+                  "I",
                   "C",
                   "B",
-                  "J",
                   "L",
-                  "X",
                   "A",
+                  "J",
                   "D",
-                  "I",
+                  "E",
+                  "K",
+                  "X",
+                  "G",
                   "F"
                 ],
-                "why": "Evidence: Work stops during thunderstorms. Water is available at the entrance. New workers receive instruction. Shifts are confirmed the day before. Harvest starts in mid-August. Shifts start at six. Gloves are provided. Breaks can be taken in the yard room. Hours are logged daily. Pay is settled on Fridays. New workers receive an induction. Drinking water is available in the yard."
+                "why": "The matching answer is « A ». Evidence: Work stops during thunderstorms."
               },
               "ar": {
-                "prompt": "أبحث عن عمل في مخبز.",
+                "prompt": "يتوقف العمل عند العواصف.",
                 "options": [
-                  "K",
-                  "G",
-                  "E",
                   "H",
+                  "I",
                   "C",
                   "B",
-                  "J",
                   "L",
-                  "X",
                   "A",
+                  "J",
                   "D",
-                  "I",
+                  "E",
+                  "K",
+                  "X",
+                  "G",
                   "F"
                 ],
-                "why": "الدليل: يتوقف العمل عند العواصف. يتاح الماء عند المدخل. يتلقى الجدد إرشادا. تؤكد المناوبات في اليوم السابق. يبدأ الحصاد منتصف أغسطس. تبدأ المناوبة السادسة. توفر القفازات. تؤخذ الاستراحة في قاعة الفناء. تسجل الساعات يوميا. تدفع الأجور الجمعة. يتلقى العاملون الجدد تدريبا تمهيديا. يتوفر ماء الشرب في الساحة."
+                "why": "الإجابة المطابقة هي « A ». الدليل: يتوقف العمل عند العواصف."
               }
             }
           },
           {
             "id": "telc-b2-m07-17",
-            "prompt": "Wasser steht am Eingang bereit.",
-            "options": [
-              "H",
-              "I",
-              "C",
-              "B",
-              "L",
-              "A",
-              "J",
-              "D",
-              "E",
-              "K",
-              "X",
-              "G",
-              "F"
-            ],
-            "answer": 9,
-            "why": "Beleg: Wasser steht am Eingang bereit.",
-            "evidence": "Wasser steht am Eingang bereit.",
-            "translations": {
-              "fr": {
-                "prompt": "De l’eau est disponible à l’entrée.",
-                "options": [
-                  "H",
-                  "I",
-                  "C",
-                  "B",
-                  "L",
-                  "A",
-                  "J",
-                  "D",
-                  "E",
-                  "K",
-                  "X",
-                  "G",
-                  "F"
-                ],
-                "why": "Passage justificatif : De l’eau est disponible à l’entrée."
-              },
-              "en": {
-                "prompt": "Water is available at the entrance.",
-                "options": [
-                  "H",
-                  "I",
-                  "C",
-                  "B",
-                  "L",
-                  "A",
-                  "J",
-                  "D",
-                  "E",
-                  "K",
-                  "X",
-                  "G",
-                  "F"
-                ],
-                "why": "Evidence: Water is available at the entrance."
-              },
-              "ar": {
-                "prompt": "يتاح الماء عند المدخل.",
-                "options": [
-                  "H",
-                  "I",
-                  "C",
-                  "B",
-                  "L",
-                  "A",
-                  "J",
-                  "D",
-                  "E",
-                  "K",
-                  "X",
-                  "G",
-                  "F"
-                ],
-                "why": "الدليل: يتاح الماء عند المدخل."
-              }
-            }
-          },
-          {
-            "id": "telc-b2-m07-18",
-            "prompt": "Erntebeginn",
+            "prompt": "Ich möchte einen Obstbaum kaufen.",
             "options": [
               "L",
               "F",
@@ -1325,12 +1184,12 @@
               "G",
               "J"
             ],
-            "answer": 1,
-            "why": "Beleg: Die Ernte beginnt Mitte August.",
-            "evidence": "Die Ernte beginnt Mitte August.",
+            "answer": 7,
+            "why": "Die passende Antwort lautet „X“. Beleg: Bei Gewitter wird die Arbeit unterbrochen. Wasser steht am Eingang bereit. Neue Kräfte erhalten eine Einweisung. Schichten werden am Vortag bestätigt. Frühe Schichten vermeiden Mittagshitze. Tägliche Zeiterfassung ist nachvollziehbar. Kostenlose Handschuhe sollten Pflicht sein. Bei Gewitter hat Sicherheit Vorrang. Wöchentliche Zahlung hilft Saisonkräften. Eine Einweisung braucht genügend Zeit. Schichten sollten früh bestätigt werden. Für neue Kräfte gibt es eine Einführung.",
+            "evidence": "Bei Gewitter wird die Arbeit unterbrochen. Wasser steht am Eingang bereit. Neue Kräfte erhalten eine Einweisung. Schichten werden am Vortag bestätigt. Frühe Schichten vermeiden Mittagshitze. Tägliche Zeiterfassung ist nachvollziehbar. Kostenlose Handschuhe sollten Pflicht sein. Bei Gewitter hat Sicherheit Vorrang. Wöchentliche Zahlung hilft Saisonkräften. Eine Einweisung braucht genügend Zeit. Schichten sollten früh bestätigt werden. Für neue Kräfte gibt es eine Einführung.",
             "translations": {
               "fr": {
-                "prompt": "début récolte",
+                "prompt": "Je veux acheter un arbre fruitier.",
                 "options": [
                   "L",
                   "F",
@@ -1346,10 +1205,10 @@
                   "G",
                   "J"
                 ],
-                "why": "Passage justificatif : La récolte commence mi-août."
+                "why": "La réponse correspondante est « X ». Passage : Le travail cesse en cas d’orage. De l’eau est disponible à l’entrée. Les nouveaux sont formés. Les services sont confirmés la veille. Les services matinaux évitent la chaleur. Le suivi quotidien est transparent. Les gants gratuits devraient être obligatoires. La sécurité prime pendant l’orage. Le paiement hebdomadaire aide les saisonniers. La formation exige assez de temps. Les services devraient être confirmés tôt. Une initiation est prévue pour les nouveaux."
               },
               "en": {
-                "prompt": "harvest start",
+                "prompt": "I want to buy a fruit tree.",
                 "options": [
                   "L",
                   "F",
@@ -1365,10 +1224,10 @@
                   "G",
                   "J"
                 ],
-                "why": "Evidence: Harvest starts in mid-August."
+                "why": "The matching answer is « X ». Evidence: Work stops during thunderstorms. Water is available at the entrance. New workers receive instruction. Shifts are confirmed the day before. Early shifts avoid midday heat. Daily time records are transparent. Free gloves should be mandatory. Safety comes first in storms. Weekly pay helps seasonal staff. Induction needs enough time. Shifts should be confirmed early. New workers receive an induction."
               },
               "ar": {
-                "prompt": "بدء الحصاد",
+                "prompt": "أريد شراء شجرة فاكهة.",
                 "options": [
                   "L",
                   "F",
@@ -1384,13 +1243,13 @@
                   "G",
                   "J"
                 ],
-                "why": "الدليل: يبدأ الحصاد منتصف أغسطس."
+                "why": "الإجابة المطابقة هي « X ». الدليل: يتوقف العمل عند العواصف. يتاح الماء عند المدخل. يتلقى الجدد إرشادا. تؤكد المناوبات في اليوم السابق. تجنب المناوبة المبكرة حر الظهر. التسجيل اليومي واضح. ينبغي توفير القفازات مجانا. السلامة أولا أثناء العاصفة. يفيد الدفع الأسبوعي العمال الموسميين. يحتاج الإرشاد وقتا كافيا. ينبغي تأكيد المناوبات مبكرا. يتلقى العاملون الجدد تدريبا تمهيديا."
               }
             }
           },
           {
-            "id": "telc-b2-m07-19",
-            "prompt": "Neue Kräfte erhalten eine Einweisung.",
+            "id": "telc-b2-m07-18",
+            "prompt": "Wasser steht am Eingang bereit.",
             "options": [
               "C",
               "K",
@@ -1406,12 +1265,12 @@
               "E",
               "X"
             ],
-            "answer": 6,
-            "why": "Beleg: Neue Kräfte erhalten eine Einweisung.",
-            "evidence": "Neue Kräfte erhalten eine Einweisung.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „C“. Beleg: Wasser steht am Eingang bereit.",
+            "evidence": "Wasser steht am Eingang bereit.",
             "translations": {
               "fr": {
-                "prompt": "Les nouveaux sont formés.",
+                "prompt": "De l’eau est disponible à l’entrée.",
                 "options": [
                   "C",
                   "K",
@@ -1427,10 +1286,10 @@
                   "E",
                   "X"
                 ],
-                "why": "Passage justificatif : Les nouveaux sont formés."
+                "why": "La réponse correspondante est « C ». Passage : De l’eau est disponible à l’entrée."
               },
               "en": {
-                "prompt": "New workers receive instruction.",
+                "prompt": "Water is available at the entrance.",
                 "options": [
                   "C",
                   "K",
@@ -1446,10 +1305,10 @@
                   "E",
                   "X"
                 ],
-                "why": "Evidence: New workers receive instruction."
+                "why": "The matching answer is « C ». Evidence: Water is available at the entrance."
               },
               "ar": {
-                "prompt": "يتلقى الجدد إرشادا.",
+                "prompt": "يتاح الماء عند المدخل.",
                 "options": [
                   "C",
                   "K",
@@ -1465,13 +1324,13 @@
                   "E",
                   "X"
                 ],
-                "why": "الدليل: يتلقى الجدد إرشادا."
+                "why": "الإجابة المطابقة هي « C ». الدليل: يتاح الماء عند المدخل."
               }
             }
           },
           {
-            "id": "telc-b2-m07-20",
-            "prompt": "Zeiterfassung",
+            "id": "telc-b2-m07-19",
+            "prompt": "Ich suche eine Stelle in einer Bäckerei.",
             "options": [
               "D",
               "J",
@@ -1487,12 +1346,12 @@
               "H",
               "I"
             ],
-            "answer": 9,
-            "why": "Beleg: Die Arbeitszeit wird täglich erfasst.",
-            "evidence": "Die Arbeitszeit wird täglich erfasst.",
+            "answer": 7,
+            "why": "Die passende Antwort lautet „X“. Beleg: Bei Gewitter wird die Arbeit unterbrochen. Wasser steht am Eingang bereit. Neue Kräfte erhalten eine Einweisung. Schichten werden am Vortag bestätigt. Frühe Schichten vermeiden Mittagshitze. Tägliche Zeiterfassung ist nachvollziehbar. Kostenlose Handschuhe sollten Pflicht sein. Bei Gewitter hat Sicherheit Vorrang. Wöchentliche Zahlung hilft Saisonkräften. Eine Einweisung braucht genügend Zeit. Schichten sollten früh bestätigt werden. Für neue Kräfte gibt es eine Einführung.",
+            "evidence": "Bei Gewitter wird die Arbeit unterbrochen. Wasser steht am Eingang bereit. Neue Kräfte erhalten eine Einweisung. Schichten werden am Vortag bestätigt. Frühe Schichten vermeiden Mittagshitze. Tägliche Zeiterfassung ist nachvollziehbar. Kostenlose Handschuhe sollten Pflicht sein. Bei Gewitter hat Sicherheit Vorrang. Wöchentliche Zahlung hilft Saisonkräften. Eine Einweisung braucht genügend Zeit. Schichten sollten früh bestätigt werden. Für neue Kräfte gibt es eine Einführung.",
             "translations": {
               "fr": {
-                "prompt": "suivi horaires",
+                "prompt": "Je cherche un emploi en boulangerie.",
                 "options": [
                   "D",
                   "J",
@@ -1508,10 +1367,10 @@
                   "H",
                   "I"
                 ],
-                "why": "Passage justificatif : Les heures sont notées chaque jour."
+                "why": "La réponse correspondante est « X ». Passage : Le travail cesse en cas d’orage. De l’eau est disponible à l’entrée. Les nouveaux sont formés. Les services sont confirmés la veille. Les services matinaux évitent la chaleur. Le suivi quotidien est transparent. Les gants gratuits devraient être obligatoires. La sécurité prime pendant l’orage. Le paiement hebdomadaire aide les saisonniers. La formation exige assez de temps. Les services devraient être confirmés tôt. Une initiation est prévue pour les nouveaux."
               },
               "en": {
-                "prompt": "time tracking",
+                "prompt": "I need a bakery job.",
                 "options": [
                   "D",
                   "J",
@@ -1527,10 +1386,10 @@
                   "H",
                   "I"
                 ],
-                "why": "Evidence: Hours are logged daily."
+                "why": "The matching answer is « X ». Evidence: Work stops during thunderstorms. Water is available at the entrance. New workers receive instruction. Shifts are confirmed the day before. Early shifts avoid midday heat. Daily time records are transparent. Free gloves should be mandatory. Safety comes first in storms. Weekly pay helps seasonal staff. Induction needs enough time. Shifts should be confirmed early. New workers receive an induction."
               },
               "ar": {
-                "prompt": "تسجيل الوقت",
+                "prompt": "أبحث عن عمل في مخبز.",
                 "options": [
                   "D",
                   "J",
@@ -1546,7 +1405,88 @@
                   "H",
                   "I"
                 ],
-                "why": "الدليل: تسجل الساعات يوميا."
+                "why": "الإجابة المطابقة هي « X ». الدليل: يتوقف العمل عند العواصف. يتاح الماء عند المدخل. يتلقى الجدد إرشادا. تؤكد المناوبات في اليوم السابق. تجنب المناوبة المبكرة حر الظهر. التسجيل اليومي واضح. ينبغي توفير القفازات مجانا. السلامة أولا أثناء العاصفة. يفيد الدفع الأسبوعي العمال الموسميين. يحتاج الإرشاد وقتا كافيا. ينبغي تأكيد المناوبات مبكرا. يتلقى العاملون الجدد تدريبا تمهيديا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m07-20",
+            "prompt": "Erntebeginn",
+            "options": [
+              "D",
+              "X",
+              "J",
+              "C",
+              "G",
+              "A",
+              "K",
+              "E",
+              "B",
+              "H",
+              "L",
+              "I",
+              "F"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „D“. Beleg: Für neue Kräfte gibt es eine Einführung.",
+            "evidence": "Für neue Kräfte gibt es eine Einführung.",
+            "translations": {
+              "fr": {
+                "prompt": "début récolte",
+                "options": [
+                  "D",
+                  "X",
+                  "J",
+                  "C",
+                  "G",
+                  "A",
+                  "K",
+                  "E",
+                  "B",
+                  "H",
+                  "L",
+                  "I",
+                  "F"
+                ],
+                "why": "La réponse correspondante est « D ». Passage : Une initiation est prévue pour les nouveaux."
+              },
+              "en": {
+                "prompt": "harvest start",
+                "options": [
+                  "D",
+                  "X",
+                  "J",
+                  "C",
+                  "G",
+                  "A",
+                  "K",
+                  "E",
+                  "B",
+                  "H",
+                  "L",
+                  "I",
+                  "F"
+                ],
+                "why": "The matching answer is « D ». Evidence: New workers receive an induction."
+              },
+              "ar": {
+                "prompt": "بدء الحصاد",
+                "options": [
+                  "D",
+                  "X",
+                  "J",
+                  "C",
+                  "G",
+                  "A",
+                  "K",
+                  "E",
+                  "B",
+                  "H",
+                  "L",
+                  "I",
+                  "F"
+                ],
+                "why": "الإجابة المطابقة هي « D ». الدليل: يتلقى العاملون الجدد تدريبا تمهيديا."
               }
             }
           }
@@ -1569,18 +1509,18 @@
               "L"
             ],
             "texts": [
-              "Les gants sont fournis.",
-              "Les pauses se prennent dans la salle.",
-              "Une initiation est prévue pour les nouveaux.",
-              "Les nouveaux sont formés.",
-              "De l’eau potable est disponible dans la cour.",
-              "La récolte commence mi-août.",
-              "Le service commence à six heures.",
-              "Le paiement se fait le vendredi.",
               "Le travail cesse en cas d’orage.",
-              "Les services sont confirmés la veille.",
+              "Les nouveaux sont formés.",
               "De l’eau est disponible à l’entrée.",
-              "Les heures sont notées chaque jour."
+              "Une initiation est prévue pour les nouveaux.",
+              "Les services sont confirmés la veille.",
+              "Les services matinaux évitent la chaleur.",
+              "La sécurité prime pendant l’orage.",
+              "Les services devraient être confirmés tôt.",
+              "Les gants gratuits devraient être obligatoires.",
+              "Le paiement hebdomadaire aide les saisonniers.",
+              "La formation exige assez de temps.",
+              "Le suivi quotidien est transparent."
             ]
           },
           "en": {
@@ -1600,18 +1540,18 @@
               "L"
             ],
             "texts": [
-              "Gloves are provided.",
-              "Breaks can be taken in the yard room.",
-              "New workers receive an induction.",
-              "New workers receive instruction.",
-              "Drinking water is available in the yard.",
-              "Harvest starts in mid-August.",
-              "Shifts start at six.",
-              "Pay is settled on Fridays.",
               "Work stops during thunderstorms.",
-              "Shifts are confirmed the day before.",
+              "New workers receive instruction.",
               "Water is available at the entrance.",
-              "Hours are logged daily."
+              "New workers receive an induction.",
+              "Shifts are confirmed the day before.",
+              "Early shifts avoid midday heat.",
+              "Safety comes first in storms.",
+              "Shifts should be confirmed early.",
+              "Free gloves should be mandatory.",
+              "Weekly pay helps seasonal staff.",
+              "Induction needs enough time.",
+              "Daily time records are transparent."
             ]
           },
           "ar": {
@@ -1631,69 +1571,69 @@
               "L"
             ],
             "texts": [
-              "توفر القفازات.",
-              "تؤخذ الاستراحة في قاعة الفناء.",
-              "يتلقى العاملون الجدد تدريبا تمهيديا.",
-              "يتلقى الجدد إرشادا.",
-              "يتوفر ماء الشرب في الساحة.",
-              "يبدأ الحصاد منتصف أغسطس.",
-              "تبدأ المناوبة السادسة.",
-              "تدفع الأجور الجمعة.",
               "يتوقف العمل عند العواصف.",
-              "تؤكد المناوبات في اليوم السابق.",
+              "يتلقى الجدد إرشادا.",
               "يتاح الماء عند المدخل.",
-              "تسجل الساعات يوميا."
+              "يتلقى العاملون الجدد تدريبا تمهيديا.",
+              "تؤكد المناوبات في اليوم السابق.",
+              "تجنب المناوبة المبكرة حر الظهر.",
+              "السلامة أولا أثناء العاصفة.",
+              "ينبغي تأكيد المناوبات مبكرا.",
+              "ينبغي توفير القفازات مجانا.",
+              "يفيد الدفع الأسبوعي العمال الموسميين.",
+              "يحتاج الإرشاد وقتا كافيا.",
+              "التسجيل اليومي واضح."
             ]
           }
         },
         "texts": [
           {
             "title": "A",
-            "body": "Handschuhe werden gestellt."
-          },
-          {
-            "title": "B",
-            "body": "Pausen sind im Hofraum möglich."
-          },
-          {
-            "title": "C",
-            "body": "Für neue Kräfte gibt es eine Einführung."
-          },
-          {
-            "title": "D",
-            "body": "Neue Kräfte erhalten eine Einweisung."
-          },
-          {
-            "title": "E",
-            "body": "Trinkwasser steht im Hof bereit."
-          },
-          {
-            "title": "F",
-            "body": "Die Ernte beginnt Mitte August."
-          },
-          {
-            "title": "G",
-            "body": "Die Schicht startet um sechs Uhr."
-          },
-          {
-            "title": "H",
-            "body": "Die Abrechnung erfolgt freitags."
-          },
-          {
-            "title": "I",
             "body": "Bei Gewitter wird die Arbeit unterbrochen."
           },
           {
-            "title": "J",
-            "body": "Schichten werden am Vortag bestätigt."
+            "title": "B",
+            "body": "Neue Kräfte erhalten eine Einweisung."
           },
           {
-            "title": "K",
+            "title": "C",
             "body": "Wasser steht am Eingang bereit."
           },
           {
+            "title": "D",
+            "body": "Für neue Kräfte gibt es eine Einführung."
+          },
+          {
+            "title": "E",
+            "body": "Schichten werden am Vortag bestätigt."
+          },
+          {
+            "title": "F",
+            "body": "Frühe Schichten vermeiden Mittagshitze."
+          },
+          {
+            "title": "G",
+            "body": "Bei Gewitter hat Sicherheit Vorrang."
+          },
+          {
+            "title": "H",
+            "body": "Schichten sollten früh bestätigt werden."
+          },
+          {
+            "title": "I",
+            "body": "Kostenlose Handschuhe sollten Pflicht sein."
+          },
+          {
+            "title": "J",
+            "body": "Wöchentliche Zahlung hilft Saisonkräften."
+          },
+          {
+            "title": "K",
+            "body": "Eine Einweisung braucht genügend Zeit."
+          },
+          {
             "title": "L",
-            "body": "Die Arbeitszeit wird täglich erfasst."
+            "body": "Tägliche Zeiterfassung ist nachvollziehbar."
           }
         ]
       }
@@ -1712,40 +1652,40 @@
             "id": "telc-b2-m07-21",
             "prompt": "Der Verein sammelt Geld, ___ die Honorare zu bezahlen.",
             "options": [
-              "um",
               "dass",
+              "um",
               "damit"
             ],
-            "answer": 0,
-            "why": "Beleg: Um … zu drückt einen Zweck bei gleichem Handlungsträger aus.",
+            "answer": 1,
+            "why": "Die passende Antwort lautet „um“. Beleg: Um … zu drückt einen Zweck bei gleichem Handlungsträger aus.",
             "evidence": "Um … zu drückt einen Zweck bei gleichem Handlungsträger aus.",
             "translations": {
               "fr": {
                 "prompt": "Complétez la phrase allemande : Der Verein sammelt Geld, ___ die Honorare zu bezahlen.",
                 "options": [
-                  "um",
                   "dass",
+                  "um",
                   "damit"
                 ],
-                "why": "Passage justificatif : Um … zu exprime un but lorsque le sujet est commun."
+                "why": "La réponse correspondante est « um ». Passage : Um … zu exprime un but lorsque le sujet est commun."
               },
               "en": {
                 "prompt": "Complete the German sentence: Der Verein sammelt Geld, ___ die Honorare zu bezahlen.",
                 "options": [
-                  "um",
                   "dass",
+                  "um",
                   "damit"
                 ],
-                "why": "Evidence: Um … zu expresses purpose with a shared subject."
+                "why": "The matching answer is « um ». Evidence: Um … zu expresses purpose with a shared subject."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Der Verein sammelt Geld, ___ die Honorare zu bezahlen.",
                 "options": [
-                  "um",
                   "dass",
+                  "um",
                   "damit"
                 ],
-                "why": "الدليل: يعبر um … zu عن الغاية عند اشتراك الفاعل."
+                "why": "الإجابة المطابقة هي « um ». الدليل: يعبر um … zu عن الغاية عند اشتراك الفاعل."
               }
             }
           },
@@ -1753,40 +1693,40 @@
             "id": "telc-b2-m07-22",
             "prompt": "Die Räume, ___ wir proben, sind teuer.",
             "options": [
-              "in deren",
+              "in denen",
               "in die",
-              "in denen"
+              "in deren"
             ],
-            "answer": 2,
-            "why": "Beleg: Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „in denen“. Beleg: Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
             "evidence": "Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
             "translations": {
               "fr": {
                 "prompt": "Complétez la phrase allemande : Die Räume, ___ wir proben, sind teuer.",
                 "options": [
-                  "in deren",
+                  "in denen",
                   "in die",
-                  "in denen"
+                  "in deren"
                 ],
-                "why": "Passage justificatif : Le cas du relatif dépend de sa fonction dans la relative."
+                "why": "La réponse correspondante est « in denen ». Passage : Le cas du relatif dépend de sa fonction dans la relative."
               },
               "en": {
                 "prompt": "Complete the German sentence: Die Räume, ___ wir proben, sind teuer.",
                 "options": [
-                  "in deren",
+                  "in denen",
                   "in die",
-                  "in denen"
+                  "in deren"
                 ],
-                "why": "Evidence: The relative pronoun’s case depends on its role in the relative clause."
+                "why": "The matching answer is « in denen ». Evidence: The relative pronoun’s case depends on its role in the relative clause."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Die Räume, ___ wir proben, sind teuer.",
                 "options": [
-                  "in deren",
+                  "in denen",
                   "in die",
-                  "in denen"
+                  "in deren"
                 ],
-                "why": "الدليل: تتحدد حالة ضمير الوصل حسب وظيفته في جملة الوصل."
+                "why": "الإجابة المطابقة هي « in denen ». الدليل: تتحدد حالة ضمير الوصل حسب وظيفته في جملة الوصل."
               }
             }
           },
@@ -1794,40 +1734,40 @@
             "id": "telc-b2-m07-23",
             "prompt": "Wenn wir sparen könnten, ___ wir mehr Konzerte anbieten.",
             "options": [
-              "werden",
               "worden",
+              "werden",
               "würden"
             ],
             "answer": 2,
-            "why": "Beleg: Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "why": "Die passende Antwort lautet „würden“. Beleg: Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
             "evidence": "Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
             "translations": {
               "fr": {
                 "prompt": "Complétez la phrase allemande : Wenn wir sparen könnten, ___ wir mehr Konzerte anbieten.",
                 "options": [
-                  "werden",
                   "worden",
+                  "werden",
                   "würden"
                 ],
-                "why": "Passage justificatif : La condition irréelle appelle ici le subjonctif allemand II dans la principale."
+                "why": "La réponse correspondante est « würden ». Passage : La condition irréelle appelle ici le subjonctif allemand II dans la principale."
               },
               "en": {
                 "prompt": "Complete the German sentence: Wenn wir sparen könnten, ___ wir mehr Konzerte anbieten.",
                 "options": [
-                  "werden",
                   "worden",
+                  "werden",
                   "würden"
                 ],
-                "why": "Evidence: The unreal condition requires the subjunctive II in the main clause."
+                "why": "The matching answer is « würden ». Evidence: The unreal condition requires the subjunctive II in the main clause."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Wenn wir sparen könnten, ___ wir mehr Konzerte anbieten.",
                 "options": [
-                  "werden",
                   "worden",
+                  "werden",
                   "würden"
                 ],
-                "why": "الدليل: يتطلب الشرط غير الواقعي صيغة Konjunktiv II في الجملة الرئيسية."
+                "why": "الإجابة المطابقة هي « würden ». الدليل: يتطلب الشرط غير الواقعي صيغة Konjunktiv II في الجملة الرئيسية."
               }
             }
           },
@@ -1835,40 +1775,40 @@
             "id": "telc-b2-m07-24",
             "prompt": "Die Ausgaben müssen belegt ___.",
             "options": [
-              "wären",
+              "werden",
               "worden",
-              "werden"
+              "wären"
             ],
-            "answer": 2,
-            "why": "Beleg: Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „werden“. Beleg: Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
             "evidence": "Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
             "translations": {
               "fr": {
                 "prompt": "Complétez la phrase allemande : Die Ausgaben müssen belegt ___.",
                 "options": [
-                  "wären",
+                  "werden",
                   "worden",
-                  "werden"
+                  "wären"
                 ],
-                "why": "Passage justificatif : Au passif avec un modal, le participe II s’associe à l’infinitif werden."
+                "why": "La réponse correspondante est « werden ». Passage : Au passif avec un modal, le participe II s’associe à l’infinitif werden."
               },
               "en": {
                 "prompt": "Complete the German sentence: Die Ausgaben müssen belegt ___.",
                 "options": [
-                  "wären",
+                  "werden",
                   "worden",
-                  "werden"
+                  "wären"
                 ],
-                "why": "Evidence: In the modal passive, the past participle is followed by infinitive werden."
+                "why": "The matching answer is « werden ». Evidence: In the modal passive, the past participle is followed by infinitive werden."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Die Ausgaben müssen belegt ___.",
                 "options": [
-                  "wären",
+                  "werden",
                   "worden",
-                  "werden"
+                  "wären"
                 ],
-                "why": "الدليل: في المبني للمجهول مع فعل ناقص يأتي اسم المفعول مع المصدر werden."
+                "why": "الإجابة المطابقة هي « werden ». الدليل: في المبني للمجهول مع فعل ناقص يأتي اسم المفعول مع المصدر werden."
               }
             }
           },
@@ -1876,40 +1816,40 @@
             "id": "telc-b2-m07-25",
             "prompt": "Die Gruppe fragt, ___ der Zuschuss ausreicht.",
             "options": [
-              "obwohl",
               "ob",
-              "weil"
+              "weil",
+              "obwohl"
             ],
-            "answer": 1,
-            "why": "Beleg: Ob leitet eine indirekte Ja-Nein-Frage ein.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „ob“. Beleg: Ob leitet eine indirekte Ja-Nein-Frage ein.",
             "evidence": "Ob leitet eine indirekte Ja-Nein-Frage ein.",
             "translations": {
               "fr": {
                 "prompt": "Complétez la phrase allemande : Die Gruppe fragt, ___ der Zuschuss ausreicht.",
                 "options": [
-                  "obwohl",
                   "ob",
-                  "weil"
+                  "weil",
+                  "obwohl"
                 ],
-                "why": "Passage justificatif : Ob introduit une question indirecte fermée."
+                "why": "La réponse correspondante est « ob ». Passage : Ob introduit une question indirecte fermée."
               },
               "en": {
                 "prompt": "Complete the German sentence: Die Gruppe fragt, ___ der Zuschuss ausreicht.",
                 "options": [
-                  "obwohl",
                   "ob",
-                  "weil"
+                  "weil",
+                  "obwohl"
                 ],
-                "why": "Evidence: Ob introduces an indirect yes/no question."
+                "why": "The matching answer is « ob ». Evidence: Ob introduces an indirect yes/no question."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Die Gruppe fragt, ___ der Zuschuss ausreicht.",
                 "options": [
-                  "obwohl",
                   "ob",
-                  "weil"
+                  "weil",
+                  "obwohl"
                 ],
-                "why": "الدليل: تقدم ob سؤالا غير مباشر بنعم أو لا."
+                "why": "الإجابة المطابقة هي « ob ». الدليل: تقدم ob سؤالا غير مباشر بنعم أو لا."
               }
             }
           },
@@ -1917,40 +1857,40 @@
             "id": "telc-b2-m07-26",
             "prompt": "Der Eintritt kostet weniger, ___ wir erwartet hatten.",
             "options": [
-              "wenn",
               "als",
+              "wenn",
               "wie"
             ],
-            "answer": 1,
-            "why": "Beleg: Nach einem Komparativ leitet als den Vergleich ein.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „als“. Beleg: Nach einem Komparativ leitet als den Vergleich ein.",
             "evidence": "Nach einem Komparativ leitet als den Vergleich ein.",
             "translations": {
               "fr": {
                 "prompt": "Complétez la phrase allemande : Der Eintritt kostet weniger, ___ wir erwartet hatten.",
                 "options": [
-                  "wenn",
                   "als",
+                  "wenn",
                   "wie"
                 ],
-                "why": "Passage justificatif : Après un comparatif, als introduit la comparaison."
+                "why": "La réponse correspondante est « als ». Passage : Après un comparatif, als introduit la comparaison."
               },
               "en": {
                 "prompt": "Complete the German sentence: Der Eintritt kostet weniger, ___ wir erwartet hatten.",
                 "options": [
-                  "wenn",
                   "als",
+                  "wenn",
                   "wie"
                 ],
-                "why": "Evidence: After a comparative, als introduces the comparison."
+                "why": "The matching answer is « als ». Evidence: After a comparative, als introduces the comparison."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Der Eintritt kostet weniger, ___ wir erwartet hatten.",
                 "options": [
-                  "wenn",
                   "als",
+                  "wenn",
                   "wie"
                 ],
-                "why": "الدليل: بعد صيغة المقارنة تقدم als المقارنة."
+                "why": "الإجابة المطابقة هي « als ». الدليل: بعد صيغة المقارنة تقدم als المقارنة."
               }
             }
           },
@@ -1963,7 +1903,7 @@
               "den"
             ],
             "answer": 0,
-            "why": "Beleg: Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "why": "Die passende Antwort lautet „der“. Beleg: Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
             "evidence": "Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
             "translations": {
               "fr": {
@@ -1973,7 +1913,7 @@
                   "dem",
                   "den"
                 ],
-                "why": "Passage justificatif : La préposition régit ici le génitif en allemand standard."
+                "why": "La réponse correspondante est « der ». Passage : La préposition régit ici le génitif en allemand standard."
               },
               "en": {
                 "prompt": "Complete the German sentence: Trotz ___ hohen Kosten findet das Konzert statt.",
@@ -1982,7 +1922,7 @@
                   "dem",
                   "den"
                 ],
-                "why": "Evidence: The preposition takes the genitive in standard German here."
+                "why": "The matching answer is « der ». Evidence: The preposition takes the genitive in standard German here."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Trotz ___ hohen Kosten findet das Konzert statt.",
@@ -1991,7 +1931,7 @@
                   "dem",
                   "den"
                 ],
-                "why": "الدليل: تتطلب أداة الجر المضاف إليه في الألمانية المعيارية هنا."
+                "why": "الإجابة المطابقة هي « der ». الدليل: تتطلب أداة الجر المضاف إليه في الألمانية المعيارية هنا."
               }
             }
           },
@@ -1999,40 +1939,40 @@
             "id": "telc-b2-m07-28",
             "prompt": "Die Leitung hat sich ___ eine Förderung beworben.",
             "options": [
+              "um",
               "über",
-              "für",
-              "um"
+              "für"
             ],
-            "answer": 2,
-            "why": "Beleg: Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „um“. Beleg: Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
             "evidence": "Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
             "translations": {
               "fr": {
                 "prompt": "Complétez la phrase allemande : Die Leitung hat sich ___ eine Förderung beworben.",
                 "options": [
+                  "um",
                   "über",
-                  "für",
-                  "um"
+                  "für"
                 ],
-                "why": "Passage justificatif : Le verbe ou l’adjectif exige ici une préposition fixe et le cas qui suit."
+                "why": "La réponse correspondante est « um ». Passage : Le verbe ou l’adjectif exige ici une préposition fixe et le cas qui suit."
               },
               "en": {
                 "prompt": "Complete the German sentence: Die Leitung hat sich ___ eine Förderung beworben.",
                 "options": [
+                  "um",
                   "über",
-                  "für",
-                  "um"
+                  "für"
                 ],
-                "why": "Evidence: The verb or adjective requires a fixed preposition here; note the following case."
+                "why": "The matching answer is « um ». Evidence: The verb or adjective requires a fixed preposition here; note the following case."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Die Leitung hat sich ___ eine Förderung beworben.",
                 "options": [
+                  "um",
                   "über",
-                  "für",
-                  "um"
+                  "für"
                 ],
-                "why": "الدليل: يتطلب الفعل أو الصفة حرف جر ثابتا، مع الانتباه للحالة التالية."
+                "why": "الإجابة المطابقة هي « um ». الدليل: يتطلب الفعل أو الصفة حرف جر ثابتا، مع الانتباه للحالة التالية."
               }
             }
           },
@@ -2041,39 +1981,39 @@
             "prompt": "Es hilft, die Ausgaben frühzeitig ___.",
             "options": [
               "zu planen",
-              "planen zu",
-              "geplant"
+              "geplant",
+              "planen zu"
             ],
             "answer": 0,
-            "why": "Beleg: Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "why": "Die passende Antwort lautet „zu planen“. Beleg: Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
             "evidence": "Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
             "translations": {
               "fr": {
                 "prompt": "Complétez la phrase allemande : Es hilft, die Ausgaben frühzeitig ___.",
                 "options": [
                   "zu planen",
-                  "planen zu",
-                  "geplant"
+                  "geplant",
+                  "planen zu"
                 ],
-                "why": "Passage justificatif : L’infinitif avec zu complète ici la construction principale."
+                "why": "La réponse correspondante est « zu planen ». Passage : L’infinitif avec zu complète ici la construction principale."
               },
               "en": {
                 "prompt": "Complete the German sentence: Es hilft, die Ausgaben frühzeitig ___.",
                 "options": [
                   "zu planen",
-                  "planen zu",
-                  "geplant"
+                  "geplant",
+                  "planen zu"
                 ],
-                "why": "Evidence: The zu-infinitive completes the governing construction here."
+                "why": "The matching answer is « zu planen ». Evidence: The zu-infinitive completes the governing construction here."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Es hilft, die Ausgaben frühzeitig ___.",
                 "options": [
                   "zu planen",
-                  "planen zu",
-                  "geplant"
+                  "geplant",
+                  "planen zu"
                 ],
-                "why": "الدليل: يكمل المصدر مع zu التركيب الرئيسي هنا."
+                "why": "الإجابة المطابقة هي « zu planen ». الدليل: يكمل المصدر مع zu التركيب الرئيسي هنا."
               }
             }
           },
@@ -2086,7 +2026,7 @@
               "gelassen"
             ],
             "answer": 0,
-            "why": "Beleg: Im Hauptsatz steht das finite Verb an zweiter Stelle.",
+            "why": "Die passende Antwort lautet „lässt“. Beleg: Im Hauptsatz steht das finite Verb an zweiter Stelle.",
             "evidence": "Im Hauptsatz steht das finite Verb an zweiter Stelle.",
             "translations": {
               "fr": {
@@ -2096,7 +2036,7 @@
                   "lassen",
                   "gelassen"
                 ],
-                "why": "Passage justificatif : Dans une principale, le verbe conjugué occupe la deuxième position."
+                "why": "La réponse correspondante est « lässt ». Passage : Dans une principale, le verbe conjugué occupe la deuxième position."
               },
               "en": {
                 "prompt": "Complete the German sentence: Seit die Tür erneuert wurde, ___ sie sich leichter öffnen.",
@@ -2105,7 +2045,7 @@
                   "lassen",
                   "gelassen"
                 ],
-                "why": "Evidence: In a main clause the finite verb occupies second position."
+                "why": "The matching answer is « lässt ». Evidence: In a main clause the finite verb occupies second position."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Seit die Tür erneuert wurde, ___ sie sich leichter öffnen.",
@@ -2114,7 +2054,7 @@
                   "lassen",
                   "gelassen"
                 ],
-                "why": "الدليل: في الجملة الرئيسية يأتي الفعل المصرف في الموضع الثاني."
+                "why": "الإجابة المطابقة هي « lässt ». الدليل: في الجملة الرئيسية يأتي الفعل المصرف في الموضع الثاني."
               }
             }
           }
@@ -2163,88 +2103,88 @@
             "id": "telc-b2-m07-31",
             "prompt": "Die Honorare müssen ___.",
             "options": [
-              "sparen",
-              "belegt",
-              "gelöscht",
-              "finanziert werden",
-              "beantragt",
-              "geprüft",
-              "genutzt",
-              "gestiegen",
-              "verkürzt",
               "bewilligt",
-              "gestaltet",
-              "verteilt",
-              "abgerechnet",
+              "gestiegen",
               "versandt",
-              "angekündigt"
+              "angekündigt",
+              "abgerechnet",
+              "geprüft",
+              "sparen",
+              "gelöscht",
+              "beantragt",
+              "finanziert werden",
+              "genutzt",
+              "verteilt",
+              "gestaltet",
+              "verkürzt",
+              "belegt"
             ],
-            "answer": 3,
-            "why": "Beleg: Im Satz passt „finanziert werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "answer": 9,
+            "why": "Die passende Antwort lautet „finanziert werden“. Beleg: Im Satz passt „finanziert werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "evidence": "Im Satz passt „finanziert werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "translations": {
               "fr": {
                 "prompt": "Complétez la phrase allemande : Die Honorare müssen ___.",
                 "options": [
-                  "sparen",
-                  "belegt",
-                  "gelöscht",
-                  "finanziert werden",
-                  "beantragt",
-                  "geprüft",
-                  "genutzt",
-                  "gestiegen",
-                  "verkürzt",
                   "bewilligt",
-                  "gestaltet",
-                  "verteilt",
-                  "abgerechnet",
+                  "gestiegen",
                   "versandt",
-                  "angekündigt"
+                  "angekündigt",
+                  "abgerechnet",
+                  "geprüft",
+                  "sparen",
+                  "gelöscht",
+                  "beantragt",
+                  "finanziert werden",
+                  "genutzt",
+                  "verteilt",
+                  "gestaltet",
+                  "verkürzt",
+                  "belegt"
                 ],
-                "why": "Passage justificatif : La forme « finanziert werden » convient à la construction ou à la collocation allemande."
+                "why": "La réponse correspondante est « finanziert werden ». Passage : La forme « finanziert werden » convient à la construction ou à la collocation allemande."
               },
               "en": {
                 "prompt": "Complete the German sentence: Die Honorare müssen ___.",
                 "options": [
-                  "sparen",
-                  "belegt",
-                  "gelöscht",
-                  "finanziert werden",
-                  "beantragt",
-                  "geprüft",
-                  "genutzt",
-                  "gestiegen",
-                  "verkürzt",
                   "bewilligt",
-                  "gestaltet",
-                  "verteilt",
-                  "abgerechnet",
+                  "gestiegen",
                   "versandt",
-                  "angekündigt"
+                  "angekündigt",
+                  "abgerechnet",
+                  "geprüft",
+                  "sparen",
+                  "gelöscht",
+                  "beantragt",
+                  "finanziert werden",
+                  "genutzt",
+                  "verteilt",
+                  "gestaltet",
+                  "verkürzt",
+                  "belegt"
                 ],
-                "why": "Evidence: “finanziert werden” fits the German construction or collocation."
+                "why": "The matching answer is « finanziert werden ». Evidence: “finanziert werden” fits the German construction or collocation."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Die Honorare müssen ___.",
                 "options": [
-                  "sparen",
-                  "belegt",
-                  "gelöscht",
-                  "finanziert werden",
-                  "beantragt",
-                  "geprüft",
-                  "genutzt",
-                  "gestiegen",
-                  "verkürzt",
                   "bewilligt",
-                  "gestaltet",
-                  "verteilt",
-                  "abgerechnet",
+                  "gestiegen",
                   "versandt",
-                  "angekündigt"
+                  "angekündigt",
+                  "abgerechnet",
+                  "geprüft",
+                  "sparen",
+                  "gelöscht",
+                  "beantragt",
+                  "finanziert werden",
+                  "genutzt",
+                  "verteilt",
+                  "gestaltet",
+                  "verkürzt",
+                  "belegt"
                 ],
-                "why": "الدليل: تناسب «finanziert werden» التركيب النحوي أو التعبير الألماني الثابت."
+                "why": "الإجابة المطابقة هي « finanziert werden ». الدليل: تناسب «finanziert werden» التركيب النحوي أو التعبير الألماني الثابت."
               }
             }
           },
@@ -2252,95 +2192,6 @@
             "id": "telc-b2-m07-32",
             "prompt": "Die Ausgaben wurden vollständig ___.",
             "options": [
-              "gestiegen",
-              "geprüft",
-              "sparen",
-              "angekündigt",
-              "abgerechnet",
-              "gestaltet",
-              "bewilligt",
-              "versandt",
-              "verkürzt",
-              "beantragt",
-              "finanziert werden",
-              "gelöscht",
-              "genutzt",
-              "belegt",
-              "verteilt"
-            ],
-            "answer": 13,
-            "why": "Beleg: Im Satz passt „belegt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
-            "evidence": "Im Satz passt „belegt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
-            "translations": {
-              "fr": {
-                "prompt": "Complétez la phrase allemande : Die Ausgaben wurden vollständig ___.",
-                "options": [
-                  "gestiegen",
-                  "geprüft",
-                  "sparen",
-                  "angekündigt",
-                  "abgerechnet",
-                  "gestaltet",
-                  "bewilligt",
-                  "versandt",
-                  "verkürzt",
-                  "beantragt",
-                  "finanziert werden",
-                  "gelöscht",
-                  "genutzt",
-                  "belegt",
-                  "verteilt"
-                ],
-                "why": "Passage justificatif : La forme « belegt » convient à la construction ou à la collocation allemande."
-              },
-              "en": {
-                "prompt": "Complete the German sentence: Die Ausgaben wurden vollständig ___.",
-                "options": [
-                  "gestiegen",
-                  "geprüft",
-                  "sparen",
-                  "angekündigt",
-                  "abgerechnet",
-                  "gestaltet",
-                  "bewilligt",
-                  "versandt",
-                  "verkürzt",
-                  "beantragt",
-                  "finanziert werden",
-                  "gelöscht",
-                  "genutzt",
-                  "belegt",
-                  "verteilt"
-                ],
-                "why": "Evidence: “belegt” fits the German construction or collocation."
-              },
-              "ar": {
-                "prompt": "أكمل الجملة الألمانية: Die Ausgaben wurden vollständig ___.",
-                "options": [
-                  "gestiegen",
-                  "geprüft",
-                  "sparen",
-                  "angekündigt",
-                  "abgerechnet",
-                  "gestaltet",
-                  "bewilligt",
-                  "versandt",
-                  "verkürzt",
-                  "beantragt",
-                  "finanziert werden",
-                  "gelöscht",
-                  "genutzt",
-                  "belegt",
-                  "verteilt"
-                ],
-                "why": "الدليل: تناسب «belegt» التركيب النحوي أو التعبير الألماني الثابت."
-              }
-            }
-          },
-          {
-            "id": "telc-b2-m07-33",
-            "prompt": "Der Verein hat Förderung ___.",
-            "options": [
               "genutzt",
               "beantragt",
               "gelöscht",
@@ -2357,12 +2208,12 @@
               "geprüft",
               "angekündigt"
             ],
-            "answer": 1,
-            "why": "Beleg: Im Satz passt „beantragt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
-            "evidence": "Im Satz passt „beantragt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "answer": 3,
+            "why": "Die passende Antwort lautet „belegt“. Beleg: Im Satz passt „belegt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „belegt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "translations": {
               "fr": {
-                "prompt": "Complétez la phrase allemande : Der Verein hat Förderung ___.",
+                "prompt": "Complétez la phrase allemande : Die Ausgaben wurden vollständig ___.",
                 "options": [
                   "genutzt",
                   "beantragt",
@@ -2380,10 +2231,10 @@
                   "geprüft",
                   "angekündigt"
                 ],
-                "why": "Passage justificatif : La forme « beantragt » convient à la construction ou à la collocation allemande."
+                "why": "La réponse correspondante est « belegt ». Passage : La forme « belegt » convient à la construction ou à la collocation allemande."
               },
               "en": {
-                "prompt": "Complete the German sentence: Der Verein hat Förderung ___.",
+                "prompt": "Complete the German sentence: Die Ausgaben wurden vollständig ___.",
                 "options": [
                   "genutzt",
                   "beantragt",
@@ -2401,10 +2252,10 @@
                   "geprüft",
                   "angekündigt"
                 ],
-                "why": "Evidence: “beantragt” fits the German construction or collocation."
+                "why": "The matching answer is « belegt ». Evidence: “belegt” fits the German construction or collocation."
               },
               "ar": {
-                "prompt": "أكمل الجملة الألمانية: Der Verein hat Förderung ___.",
+                "prompt": "أكمل الجملة الألمانية: Die Ausgaben wurden vollständig ___.",
                 "options": [
                   "genutzt",
                   "beantragt",
@@ -2422,13 +2273,13 @@
                   "geprüft",
                   "angekündigt"
                 ],
-                "why": "الدليل: تناسب «beantragt» التركيب النحوي أو التعبير الألماني الثابت."
+                "why": "الإجابة المطابقة هي « belegt ». الدليل: تناسب «belegt» التركيب النحوي أو التعبير الألماني الثابت."
               }
             }
           },
           {
-            "id": "telc-b2-m07-34",
-            "prompt": "Die Räume werden am Abend ___.",
+            "id": "telc-b2-m07-33",
+            "prompt": "Der Verein hat Förderung ___.",
             "options": [
               "bewilligt",
               "verkürzt",
@@ -2446,12 +2297,12 @@
               "gestaltet",
               "gestiegen"
             ],
-            "answer": 5,
-            "why": "Beleg: Im Satz passt „genutzt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
-            "evidence": "Im Satz passt „genutzt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "answer": 7,
+            "why": "Die passende Antwort lautet „beantragt“. Beleg: Im Satz passt „beantragt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „beantragt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "translations": {
               "fr": {
-                "prompt": "Complétez la phrase allemande : Die Räume werden am Abend ___.",
+                "prompt": "Complétez la phrase allemande : Der Verein hat Förderung ___.",
                 "options": [
                   "bewilligt",
                   "verkürzt",
@@ -2469,10 +2320,10 @@
                   "gestaltet",
                   "gestiegen"
                 ],
-                "why": "Passage justificatif : La forme « genutzt » convient à la construction ou à la collocation allemande."
+                "why": "La réponse correspondante est « beantragt ». Passage : La forme « beantragt » convient à la construction ou à la collocation allemande."
               },
               "en": {
-                "prompt": "Complete the German sentence: Die Räume werden am Abend ___.",
+                "prompt": "Complete the German sentence: Der Verein hat Förderung ___.",
                 "options": [
                   "bewilligt",
                   "verkürzt",
@@ -2490,10 +2341,10 @@
                   "gestaltet",
                   "gestiegen"
                 ],
-                "why": "Evidence: “genutzt” fits the German construction or collocation."
+                "why": "The matching answer is « beantragt ». Evidence: “beantragt” fits the German construction or collocation."
               },
               "ar": {
-                "prompt": "أكمل الجملة الألمانية: Die Räume werden am Abend ___.",
+                "prompt": "أكمل الجملة الألمانية: Der Verein hat Förderung ___.",
                 "options": [
                   "bewilligt",
                   "verkürzt",
@@ -2511,13 +2362,13 @@
                   "gestaltet",
                   "gestiegen"
                 ],
-                "why": "الدليل: تناسب «genutzt» التركيب النحوي أو التعبير الألماني الثابت."
+                "why": "الإجابة المطابقة هي « beantragt ». الدليل: تناسب «beantragt» التركيب النحوي أو التعبير الألماني الثابت."
               }
             }
           },
           {
-            "id": "telc-b2-m07-35",
-            "prompt": "Das Konzert wurde kurzfristig ___.",
+            "id": "telc-b2-m07-34",
+            "prompt": "Die Räume werden am Abend ___.",
             "options": [
               "gestaltet",
               "finanziert werden",
@@ -2535,12 +2386,12 @@
               "geprüft",
               "sparen"
             ],
-            "answer": 3,
-            "why": "Beleg: Im Satz passt „angekündigt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
-            "evidence": "Im Satz passt „angekündigt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "answer": 12,
+            "why": "Die passende Antwort lautet „genutzt“. Beleg: Im Satz passt „genutzt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „genutzt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "translations": {
               "fr": {
-                "prompt": "Complétez la phrase allemande : Das Konzert wurde kurzfristig ___.",
+                "prompt": "Complétez la phrase allemande : Die Räume werden am Abend ___.",
                 "options": [
                   "gestaltet",
                   "finanziert werden",
@@ -2558,10 +2409,10 @@
                   "geprüft",
                   "sparen"
                 ],
-                "why": "Passage justificatif : La forme « angekündigt » convient à la construction ou à la collocation allemande."
+                "why": "La réponse correspondante est « genutzt ». Passage : La forme « genutzt » convient à la construction ou à la collocation allemande."
               },
               "en": {
-                "prompt": "Complete the German sentence: Das Konzert wurde kurzfristig ___.",
+                "prompt": "Complete the German sentence: Die Räume werden am Abend ___.",
                 "options": [
                   "gestaltet",
                   "finanziert werden",
@@ -2579,10 +2430,10 @@
                   "geprüft",
                   "sparen"
                 ],
-                "why": "Evidence: “angekündigt” fits the German construction or collocation."
+                "why": "The matching answer is « genutzt ». Evidence: “genutzt” fits the German construction or collocation."
               },
               "ar": {
-                "prompt": "أكمل الجملة الألمانية: Das Konzert wurde kurzfristig ___.",
+                "prompt": "أكمل الجملة الألمانية: Die Räume werden am Abend ___.",
                 "options": [
                   "gestaltet",
                   "finanziert werden",
@@ -2600,13 +2451,13 @@
                   "geprüft",
                   "sparen"
                 ],
-                "why": "الدليل: تناسب «angekündigt» التركيب النحوي أو التعبير الألماني الثابت."
+                "why": "الإجابة المطابقة هي « genutzt ». الدليل: تناسب «genutzt» التركيب النحوي أو التعبير الألماني الثابت."
               }
             }
           },
           {
-            "id": "telc-b2-m07-36",
-            "prompt": "Die Beiträge werden getrennt ___.",
+            "id": "telc-b2-m07-35",
+            "prompt": "Das Konzert wurde kurzfristig ___.",
             "options": [
               "abgerechnet",
               "verteilt",
@@ -2624,12 +2475,12 @@
               "angekündigt",
               "beantragt"
             ],
-            "answer": 0,
-            "why": "Beleg: Im Satz passt „abgerechnet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
-            "evidence": "Im Satz passt „abgerechnet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "answer": 13,
+            "why": "Die passende Antwort lautet „angekündigt“. Beleg: Im Satz passt „angekündigt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „angekündigt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "translations": {
               "fr": {
-                "prompt": "Complétez la phrase allemande : Die Beiträge werden getrennt ___.",
+                "prompt": "Complétez la phrase allemande : Das Konzert wurde kurzfristig ___.",
                 "options": [
                   "abgerechnet",
                   "verteilt",
@@ -2647,10 +2498,10 @@
                   "angekündigt",
                   "beantragt"
                 ],
-                "why": "Passage justificatif : La forme « abgerechnet » convient à la construction ou à la collocation allemande."
+                "why": "La réponse correspondante est « angekündigt ». Passage : La forme « angekündigt » convient à la construction ou à la collocation allemande."
               },
               "en": {
-                "prompt": "Complete the German sentence: Die Beiträge werden getrennt ___.",
+                "prompt": "Complete the German sentence: Das Konzert wurde kurzfristig ___.",
                 "options": [
                   "abgerechnet",
                   "verteilt",
@@ -2668,10 +2519,10 @@
                   "angekündigt",
                   "beantragt"
                 ],
-                "why": "Evidence: “abgerechnet” fits the German construction or collocation."
+                "why": "The matching answer is « angekündigt ». Evidence: “angekündigt” fits the German construction or collocation."
               },
               "ar": {
-                "prompt": "أكمل الجملة الألمانية: Die Beiträge werden getrennt ___.",
+                "prompt": "أكمل الجملة الألمانية: Das Konzert wurde kurzfristig ___.",
                 "options": [
                   "abgerechnet",
                   "verteilt",
@@ -2689,13 +2540,13 @@
                   "angekündigt",
                   "beantragt"
                 ],
-                "why": "الدليل: تناسب «abgerechnet» التركيب النحوي أو التعبير الألماني الثابت."
+                "why": "الإجابة المطابقة هي « angekündigt ». الدليل: تناسب «angekündigt» التركيب النحوي أو التعبير الألماني الثابت."
               }
             }
           },
           {
-            "id": "telc-b2-m07-37",
-            "prompt": "Der Eingang wurde barrierefrei ___.",
+            "id": "telc-b2-m07-36",
+            "prompt": "Die Beiträge werden getrennt ___.",
             "options": [
               "sparen",
               "gestaltet",
@@ -2713,12 +2564,12 @@
               "gelöscht",
               "geprüft"
             ],
-            "answer": 1,
-            "why": "Beleg: Im Satz passt „gestaltet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
-            "evidence": "Im Satz passt „gestaltet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "answer": 11,
+            "why": "Die passende Antwort lautet „abgerechnet“. Beleg: Im Satz passt „abgerechnet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „abgerechnet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "translations": {
               "fr": {
-                "prompt": "Complétez la phrase allemande : Der Eingang wurde barrierefrei ___.",
+                "prompt": "Complétez la phrase allemande : Die Beiträge werden getrennt ___.",
                 "options": [
                   "sparen",
                   "gestaltet",
@@ -2736,10 +2587,10 @@
                   "gelöscht",
                   "geprüft"
                 ],
-                "why": "Passage justificatif : La forme « gestaltet » convient à la construction ou à la collocation allemande."
+                "why": "La réponse correspondante est « abgerechnet ». Passage : La forme « abgerechnet » convient à la construction ou à la collocation allemande."
               },
               "en": {
-                "prompt": "Complete the German sentence: Der Eingang wurde barrierefrei ___.",
+                "prompt": "Complete the German sentence: Die Beiträge werden getrennt ___.",
                 "options": [
                   "sparen",
                   "gestaltet",
@@ -2757,10 +2608,10 @@
                   "gelöscht",
                   "geprüft"
                 ],
-                "why": "Evidence: “gestaltet” fits the German construction or collocation."
+                "why": "The matching answer is « abgerechnet ». Evidence: “abgerechnet” fits the German construction or collocation."
               },
               "ar": {
-                "prompt": "أكمل الجملة الألمانية: Der Eingang wurde barrierefrei ___.",
+                "prompt": "أكمل الجملة الألمانية: Die Beiträge werden getrennt ___.",
                 "options": [
                   "sparen",
                   "gestaltet",
@@ -2778,13 +2629,13 @@
                   "gelöscht",
                   "geprüft"
                 ],
-                "why": "الدليل: تناسب «gestaltet» التركيب النحوي أو التعبير الألماني الثابت."
+                "why": "الإجابة المطابقة هي « abgerechnet ». الدليل: تناسب «abgerechnet» التركيب النحوي أو التعبير الألماني الثابت."
               }
             }
           },
           {
-            "id": "telc-b2-m07-38",
-            "prompt": "Die Leitung hat die Mittel ___.",
+            "id": "telc-b2-m07-37",
+            "prompt": "Der Eingang wurde barrierefrei ___.",
             "options": [
               "abgerechnet",
               "geprüft",
@@ -2802,12 +2653,12 @@
               "sparen",
               "angekündigt"
             ],
-            "answer": 9,
-            "why": "Beleg: Im Satz passt „bewilligt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
-            "evidence": "Im Satz passt „bewilligt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "answer": 4,
+            "why": "Die passende Antwort lautet „gestaltet“. Beleg: Im Satz passt „gestaltet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „gestaltet“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "translations": {
               "fr": {
-                "prompt": "Complétez la phrase allemande : Die Leitung hat die Mittel ___.",
+                "prompt": "Complétez la phrase allemande : Der Eingang wurde barrierefrei ___.",
                 "options": [
                   "abgerechnet",
                   "geprüft",
@@ -2825,10 +2676,10 @@
                   "sparen",
                   "angekündigt"
                 ],
-                "why": "Passage justificatif : La forme « bewilligt » convient à la construction ou à la collocation allemande."
+                "why": "La réponse correspondante est « gestaltet ». Passage : La forme « gestaltet » convient à la construction ou à la collocation allemande."
               },
               "en": {
-                "prompt": "Complete the German sentence: Die Leitung hat die Mittel ___.",
+                "prompt": "Complete the German sentence: Der Eingang wurde barrierefrei ___.",
                 "options": [
                   "abgerechnet",
                   "geprüft",
@@ -2846,10 +2697,10 @@
                   "sparen",
                   "angekündigt"
                 ],
-                "why": "Evidence: “bewilligt” fits the German construction or collocation."
+                "why": "The matching answer is « gestaltet ». Evidence: “gestaltet” fits the German construction or collocation."
               },
               "ar": {
-                "prompt": "أكمل الجملة الألمانية: Die Leitung hat die Mittel ___.",
+                "prompt": "أكمل الجملة الألمانية: Der Eingang wurde barrierefrei ___.",
                 "options": [
                   "abgerechnet",
                   "geprüft",
@@ -2867,13 +2718,13 @@
                   "sparen",
                   "angekündigt"
                 ],
-                "why": "الدليل: تناسب «bewilligt» التركيب النحوي أو التعبير الألماني الثابت."
+                "why": "الإجابة المطابقة هي « gestaltet ». الدليل: تناسب «gestaltet» التركيب النحوي أو التعبير الألماني الثابت."
               }
             }
           },
           {
-            "id": "telc-b2-m07-39",
-            "prompt": "Die Kosten sind deutlich ___.",
+            "id": "telc-b2-m07-38",
+            "prompt": "Die Leitung hat die Mittel ___.",
             "options": [
               "genutzt",
               "abgerechnet",
@@ -2891,12 +2742,12 @@
               "gestiegen",
               "belegt"
             ],
-            "answer": 13,
-            "why": "Beleg: Im Satz passt „gestiegen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
-            "evidence": "Im Satz passt „gestiegen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "answer": 8,
+            "why": "Die passende Antwort lautet „bewilligt“. Beleg: Im Satz passt „bewilligt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „bewilligt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "translations": {
               "fr": {
-                "prompt": "Complétez la phrase allemande : Die Kosten sind deutlich ___.",
+                "prompt": "Complétez la phrase allemande : Die Leitung hat die Mittel ___.",
                 "options": [
                   "genutzt",
                   "abgerechnet",
@@ -2914,10 +2765,10 @@
                   "gestiegen",
                   "belegt"
                 ],
-                "why": "Passage justificatif : La forme « gestiegen » convient à la construction ou à la collocation allemande."
+                "why": "La réponse correspondante est « bewilligt ». Passage : La forme « bewilligt » convient à la construction ou à la collocation allemande."
               },
               "en": {
-                "prompt": "Complete the German sentence: Die Kosten sind deutlich ___.",
+                "prompt": "Complete the German sentence: Die Leitung hat die Mittel ___.",
                 "options": [
                   "genutzt",
                   "abgerechnet",
@@ -2935,10 +2786,10 @@
                   "gestiegen",
                   "belegt"
                 ],
-                "why": "Evidence: “gestiegen” fits the German construction or collocation."
+                "why": "The matching answer is « bewilligt ». Evidence: “bewilligt” fits the German construction or collocation."
               },
               "ar": {
-                "prompt": "أكمل الجملة الألمانية: Die Kosten sind deutlich ___.",
+                "prompt": "أكمل الجملة الألمانية: Die Leitung hat die Mittel ___.",
                 "options": [
                   "genutzt",
                   "abgerechnet",
@@ -2956,13 +2807,13 @@
                   "gestiegen",
                   "belegt"
                 ],
-                "why": "الدليل: تناسب «gestiegen» التركيب النحوي أو التعبير الألماني الثابت."
+                "why": "الإجابة المطابقة هي « bewilligt ». الدليل: تناسب «bewilligt» التركيب النحوي أو التعبير الألماني الثابت."
               }
             }
           },
           {
-            "id": "telc-b2-m07-40",
-            "prompt": "Die Gruppe konnte Geld ___.",
+            "id": "telc-b2-m07-39",
+            "prompt": "Die Kosten sind deutlich ___.",
             "options": [
               "beantragt",
               "angekündigt",
@@ -2980,72 +2831,161 @@
               "bewilligt",
               "sparen"
             ],
-            "answer": 14,
-            "why": "Beleg: Im Satz passt „sparen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "answer": 7,
+            "why": "Die passende Antwort lautet „gestiegen“. Beleg: Im Satz passt „gestiegen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „gestiegen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Kosten sind deutlich ___.",
+                "options": [
+                  "beantragt",
+                  "angekündigt",
+                  "finanziert werden",
+                  "genutzt",
+                  "gestaltet",
+                  "belegt",
+                  "verteilt",
+                  "gestiegen",
+                  "verkürzt",
+                  "abgerechnet",
+                  "geprüft",
+                  "versandt",
+                  "gelöscht",
+                  "bewilligt",
+                  "sparen"
+                ],
+                "why": "La réponse correspondante est « gestiegen ». Passage : La forme « gestiegen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Kosten sind deutlich ___.",
+                "options": [
+                  "beantragt",
+                  "angekündigt",
+                  "finanziert werden",
+                  "genutzt",
+                  "gestaltet",
+                  "belegt",
+                  "verteilt",
+                  "gestiegen",
+                  "verkürzt",
+                  "abgerechnet",
+                  "geprüft",
+                  "versandt",
+                  "gelöscht",
+                  "bewilligt",
+                  "sparen"
+                ],
+                "why": "The matching answer is « gestiegen ». Evidence: “gestiegen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Kosten sind deutlich ___.",
+                "options": [
+                  "beantragt",
+                  "angekündigt",
+                  "finanziert werden",
+                  "genutzt",
+                  "gestaltet",
+                  "belegt",
+                  "verteilt",
+                  "gestiegen",
+                  "verkürzt",
+                  "abgerechnet",
+                  "geprüft",
+                  "versandt",
+                  "gelöscht",
+                  "bewilligt",
+                  "sparen"
+                ],
+                "why": "الإجابة المطابقة هي « gestiegen ». الدليل: تناسب «gestiegen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m07-40",
+            "prompt": "Die Gruppe konnte Geld ___.",
+            "options": [
+              "sparen",
+              "verkürzt",
+              "gestaltet",
+              "beantragt",
+              "belegt",
+              "verteilt",
+              "bewilligt",
+              "gelöscht",
+              "versandt",
+              "geprüft",
+              "abgerechnet",
+              "angekündigt",
+              "gestiegen",
+              "finanziert werden",
+              "genutzt"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „sparen“. Beleg: Im Satz passt „sparen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "evidence": "Im Satz passt „sparen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
             "translations": {
               "fr": {
                 "prompt": "Complétez la phrase allemande : Die Gruppe konnte Geld ___.",
                 "options": [
-                  "beantragt",
-                  "angekündigt",
-                  "finanziert werden",
-                  "genutzt",
+                  "sparen",
+                  "verkürzt",
                   "gestaltet",
+                  "beantragt",
                   "belegt",
                   "verteilt",
-                  "gestiegen",
-                  "verkürzt",
-                  "abgerechnet",
-                  "geprüft",
-                  "versandt",
-                  "gelöscht",
                   "bewilligt",
-                  "sparen"
+                  "gelöscht",
+                  "versandt",
+                  "geprüft",
+                  "abgerechnet",
+                  "angekündigt",
+                  "gestiegen",
+                  "finanziert werden",
+                  "genutzt"
                 ],
-                "why": "Passage justificatif : La forme « sparen » convient à la construction ou à la collocation allemande."
+                "why": "La réponse correspondante est « sparen ». Passage : La forme « sparen » convient à la construction ou à la collocation allemande."
               },
               "en": {
                 "prompt": "Complete the German sentence: Die Gruppe konnte Geld ___.",
                 "options": [
-                  "beantragt",
-                  "angekündigt",
-                  "finanziert werden",
-                  "genutzt",
+                  "sparen",
+                  "verkürzt",
                   "gestaltet",
+                  "beantragt",
                   "belegt",
                   "verteilt",
-                  "gestiegen",
-                  "verkürzt",
-                  "abgerechnet",
-                  "geprüft",
-                  "versandt",
-                  "gelöscht",
                   "bewilligt",
-                  "sparen"
+                  "gelöscht",
+                  "versandt",
+                  "geprüft",
+                  "abgerechnet",
+                  "angekündigt",
+                  "gestiegen",
+                  "finanziert werden",
+                  "genutzt"
                 ],
-                "why": "Evidence: “sparen” fits the German construction or collocation."
+                "why": "The matching answer is « sparen ». Evidence: “sparen” fits the German construction or collocation."
               },
               "ar": {
                 "prompt": "أكمل الجملة الألمانية: Die Gruppe konnte Geld ___.",
                 "options": [
-                  "beantragt",
-                  "angekündigt",
-                  "finanziert werden",
-                  "genutzt",
+                  "sparen",
+                  "verkürzt",
                   "gestaltet",
+                  "beantragt",
                   "belegt",
                   "verteilt",
-                  "gestiegen",
-                  "verkürzt",
-                  "abgerechnet",
-                  "geprüft",
-                  "versandt",
-                  "gelöscht",
                   "bewilligt",
-                  "sparen"
+                  "gelöscht",
+                  "versandt",
+                  "geprüft",
+                  "abgerechnet",
+                  "angekündigt",
+                  "gestiegen",
+                  "finanziert werden",
+                  "genutzt"
                 ],
-                "why": "الدليل: تناسب «sparen» التركيب النحوي أو التعبير الألماني الثابت."
+                "why": "الإجابة المطابقة هي « sparen ». الدليل: تناسب «sparen» التركيب النحوي أو التعبير الألماني الثابت."
               }
             }
           }
@@ -3105,7 +3045,7 @@
               "Richtig"
             ],
             "answer": 1,
-            "why": "Beleg: Ein regionaler Bauernmarkt liefert vorbestellte Kisten samstags aus. Die Bestellung endet am Donnerstagabend.",
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Ein regionaler Bauernmarkt liefert vorbestellte Kisten samstags aus. Die Bestellung endet am Donnerstagabend.",
             "evidence": "Ein regionaler Bauernmarkt liefert vorbestellte Kisten samstags aus. Die Bestellung endet am Donnerstagabend.",
             "translations": {
               "fr": {
@@ -3114,7 +3054,7 @@
                   "Faux",
                   "Vrai"
                 ],
-                "why": "Passage justificatif : Le marché livre les paniers samedi. Commandez avant jeudi soir."
+                "why": "La réponse correspondante est « Vrai ». Passage : Le marché livre les paniers samedi. Commandez avant jeudi soir."
               },
               "en": {
                 "prompt": "The farmers’ market delivers preordered boxes on Saturdays. Orders close Thursday evening.",
@@ -3122,7 +3062,7 @@
                   "False",
                   "True"
                 ],
-                "why": "Evidence: The farmers’ market delivers preordered boxes on Saturdays. Orders close Thursday evening."
+                "why": "The matching answer is « True ». Evidence: The farmers’ market delivers preordered boxes on Saturdays. Orders close Thursday evening."
               },
               "ar": {
                 "prompt": "يوصل سوق المزارعين الصناديق السبت وينتهي الطلب الخميس مساء.",
@@ -3130,7 +3070,7 @@
                   "خطأ",
                   "صحيح"
                 ],
-                "why": "الدليل: يوصل سوق المزارعين الصناديق السبت وينتهي الطلب الخميس مساء."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يوصل سوق المزارعين الصناديق السبت وينتهي الطلب الخميس مساء."
               }
             }
           },
@@ -3138,36 +3078,36 @@
             "id": "telc-b2-m07-42",
             "prompt": "Für die Workshops ist keine Anmeldung nötig.",
             "options": [
-              "Falsch",
-              "Richtig"
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 0,
-            "why": "Beleg: Die Stadthalle bietet im Mai einen kostenlosen Techniktag. Für Workshops ist eine Anmeldung nötig.",
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Die Stadthalle bietet im Mai einen kostenlosen Techniktag. Für Workshops ist eine Anmeldung nötig.",
             "evidence": "Die Stadthalle bietet im Mai einen kostenlosen Techniktag. Für Workshops ist eine Anmeldung nötig.",
             "translations": {
               "fr": {
                 "prompt": "Aucune inscription n’est nécessaire.",
                 "options": [
-                  "Faux",
-                  "Vrai"
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Passage justificatif : La halle organise en mai une journée technique gratuite. Les ateliers nécessitent une inscription."
+                "why": "La réponse correspondante est « Faux ». Passage : La halle organise en mai une journée technique gratuite. Les ateliers nécessitent une inscription."
               },
               "en": {
                 "prompt": "Workshops need no registration.",
                 "options": [
-                  "False",
-                  "True"
+                  "True",
+                  "False"
                 ],
-                "why": "Evidence: The town hall hosts a free technology day in May. Workshops require registration."
+                "why": "The matching answer is « False ». Evidence: The town hall hosts a free technology day in May. Workshops require registration."
               },
               "ar": {
                 "prompt": "لا يلزم تسجيل للورش.",
                 "options": [
-                  "خطأ",
-                  "صحيح"
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "الدليل: تنظم القاعة يوما تقنيا مجانيا في مايو وتتطلب الورش التسجيل."
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تنظم القاعة يوما تقنيا مجانيا في مايو وتتطلب الورش التسجيل."
               }
             }
           },
@@ -3175,36 +3115,36 @@
             "id": "telc-b2-m07-43",
             "prompt": "Der Nahverkehr erhöht sonntags die Zahl der Fahrten ins Umland. Die Abfahrtszeiten werktags bleiben gleich.",
             "options": [
-              "Richtig",
-              "Falsch"
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 0,
-            "why": "Beleg: Der Nahverkehr erhöht sonntags die Zahl der Fahrten ins Umland. Die Abfahrtszeiten werktags bleiben gleich.",
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Der Nahverkehr erhöht sonntags die Zahl der Fahrten ins Umland. Die Abfahrtszeiten werktags bleiben gleich.",
             "evidence": "Der Nahverkehr erhöht sonntags die Zahl der Fahrten ins Umland. Die Abfahrtszeiten werktags bleiben gleich.",
             "translations": {
               "fr": {
                 "prompt": "Les transports ajoutent des trajets le dimanche. Les horaires de semaine restent identiques.",
                 "options": [
-                  "Vrai",
-                  "Faux"
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Passage justificatif : Les transports ajoutent des trajets le dimanche. Les horaires de semaine restent identiques."
+                "why": "La réponse correspondante est « Vrai ». Passage : Les transports ajoutent des trajets le dimanche. Les horaires de semaine restent identiques."
               },
               "en": {
                 "prompt": "Transit adds Sunday trips to nearby towns. Weekday times stay the same.",
                 "options": [
-                  "True",
-                  "False"
+                  "False",
+                  "True"
                 ],
-                "why": "Evidence: Transit adds Sunday trips to nearby towns. Weekday times stay the same."
+                "why": "The matching answer is « True ». Evidence: Transit adds Sunday trips to nearby towns. Weekday times stay the same."
               },
               "ar": {
                 "prompt": "تزيد المواصلات رحلات الأحد وتبقى مواعيد أيام العمل نفسها.",
                 "options": [
-                  "صحيح",
-                  "خطأ"
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "الدليل: تزيد المواصلات رحلات الأحد وتبقى مواعيد أيام العمل نفسها."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تزيد المواصلات رحلات الأحد وتبقى مواعيد أيام العمل نفسها."
               }
             }
           },
@@ -3216,7 +3156,7 @@
               "Falsch"
             ],
             "answer": 1,
-            "why": "Beleg: Ein Buchladen eröffnet eine Tauschstation. Pro mitgebrachtem Buch kann ein anderes mitgenommen werden.",
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Ein Buchladen eröffnet eine Tauschstation. Pro mitgebrachtem Buch kann ein anderes mitgenommen werden.",
             "evidence": "Ein Buchladen eröffnet eine Tauschstation. Pro mitgebrachtem Buch kann ein anderes mitgenommen werden.",
             "translations": {
               "fr": {
@@ -3225,7 +3165,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "Passage justificatif : Une librairie ouvre un échange, un livre apporté contre un autre."
+                "why": "La réponse correspondante est « Faux ». Passage : Une librairie ouvre un échange, un livre apporté contre un autre."
               },
               "en": {
                 "prompt": "Each donated book allows three others.",
@@ -3233,7 +3173,7 @@
                   "True",
                   "False"
                 ],
-                "why": "Evidence: A bookshop opens a swap point: one book brought for one taken."
+                "why": "The matching answer is « False ». Evidence: A bookshop opens a swap point: one book brought for one taken."
               },
               "ar": {
                 "prompt": "يسمح بثلاثة كتب مقابل كتاب واحد.",
@@ -3241,7 +3181,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الدليل: يفتح متجر نقطة تبادل كتاب مقابل كتاب."
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: يفتح متجر نقطة تبادل كتاب مقابل كتاب."
               }
             }
           },
@@ -3253,7 +3193,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Beleg: Das Bürgerhaus vermietet seinen Saal jetzt auch vormittags. Die Küche ist im Preis nicht enthalten.",
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Das Bürgerhaus vermietet seinen Saal jetzt auch vormittags. Die Küche ist im Preis nicht enthalten.",
             "evidence": "Das Bürgerhaus vermietet seinen Saal jetzt auch vormittags. Die Küche ist im Preis nicht enthalten.",
             "translations": {
               "fr": {
@@ -3262,7 +3202,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "Passage justificatif : La salle est louable le matin. La cuisine n’est pas comprise."
+                "why": "La réponse correspondante est « Vrai ». Passage : La salle est louable le matin. La cuisine n’est pas comprise."
               },
               "en": {
                 "prompt": "The community hall now rents out mornings. The kitchen is not included.",
@@ -3270,7 +3210,7 @@
                   "True",
                   "False"
                 ],
-                "why": "Evidence: The community hall now rents out mornings. The kitchen is not included."
+                "why": "The matching answer is « True ». Evidence: The community hall now rents out mornings. The kitchen is not included."
               },
               "ar": {
                 "prompt": "تؤجر القاعة صباحا أيضا والمطبخ غير مشمول.",
@@ -3278,7 +3218,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الدليل: تؤجر القاعة صباحا أيضا والمطبخ غير مشمول."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تؤجر القاعة صباحا أيضا والمطبخ غير مشمول."
               }
             }
           }
@@ -3313,36 +3253,36 @@
             "id": "telc-b2-m07-46",
             "prompt": "Die Ernte beginnt Mitte August.",
             "options": [
-              "Richtig",
-              "Falsch"
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 0,
-            "why": "Beleg: Die Ernte beginnt Mitte August.",
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Die Ernte beginnt Mitte August.",
             "evidence": "Die Ernte beginnt Mitte August.",
             "translations": {
               "fr": {
                 "prompt": "La récolte commence mi-août.",
                 "options": [
-                  "Vrai",
-                  "Faux"
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Passage justificatif : La récolte commence mi-août."
+                "why": "La réponse correspondante est « Vrai ». Passage : La récolte commence mi-août."
               },
               "en": {
                 "prompt": "Harvest starts in mid-August.",
                 "options": [
-                  "True",
-                  "False"
+                  "False",
+                  "True"
                 ],
-                "why": "Evidence: Harvest starts in mid-August."
+                "why": "The matching answer is « True ». Evidence: Harvest starts in mid-August."
               },
               "ar": {
                 "prompt": "يبدأ الحصاد منتصف أغسطس.",
                 "options": [
-                  "صحيح",
-                  "خطأ"
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "الدليل: يبدأ الحصاد منتصف أغسطس."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يبدأ الحصاد منتصف أغسطس."
               }
             }
           },
@@ -3354,7 +3294,7 @@
               "Richtig"
             ],
             "answer": 0,
-            "why": "Beleg: Die Schicht startet um sechs Uhr.",
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Die Schicht startet um sechs Uhr.",
             "evidence": "Die Schicht startet um sechs Uhr.",
             "translations": {
               "fr": {
@@ -3363,7 +3303,7 @@
                   "Faux",
                   "Vrai"
                 ],
-                "why": "Passage justificatif : Le service commence à six heures."
+                "why": "La réponse correspondante est « Faux ». Passage : Le service commence à six heures."
               },
               "en": {
                 "prompt": "The shift starts at seven.",
@@ -3371,7 +3311,7 @@
                   "False",
                   "True"
                 ],
-                "why": "Evidence: Shifts start at six."
+                "why": "The matching answer is « False ». Evidence: Shifts start at six."
               },
               "ar": {
                 "prompt": "تبدأ المناوبة السابعة.",
@@ -3379,7 +3319,7 @@
                   "خطأ",
                   "صحيح"
                 ],
-                "why": "الدليل: تبدأ المناوبة السادسة."
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تبدأ المناوبة السادسة."
               }
             }
           },
@@ -3387,36 +3327,36 @@
             "id": "telc-b2-m07-48",
             "prompt": "Handschuhe werden gestellt.",
             "options": [
-              "Falsch",
-              "Richtig"
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 1,
-            "why": "Beleg: Handschuhe werden gestellt.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Handschuhe werden gestellt.",
             "evidence": "Handschuhe werden gestellt.",
             "translations": {
               "fr": {
                 "prompt": "Les gants sont fournis.",
                 "options": [
-                  "Faux",
-                  "Vrai"
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Passage justificatif : Les gants sont fournis."
+                "why": "La réponse correspondante est « Vrai ». Passage : Les gants sont fournis."
               },
               "en": {
                 "prompt": "Gloves are provided.",
                 "options": [
-                  "False",
-                  "True"
+                  "True",
+                  "False"
                 ],
-                "why": "Evidence: Gloves are provided."
+                "why": "The matching answer is « True ». Evidence: Gloves are provided."
               },
               "ar": {
                 "prompt": "توفر القفازات.",
                 "options": [
-                  "خطأ",
-                  "صحيح"
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "الدليل: توفر القفازات."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: توفر القفازات."
               }
             }
           },
@@ -3424,36 +3364,36 @@
             "id": "telc-b2-m07-49",
             "prompt": "Pausen sind nur draußen möglich.",
             "options": [
-              "Richtig",
-              "Falsch"
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 1,
-            "why": "Beleg: Pausen sind im Hofraum möglich.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Pausen sind im Hofraum möglich.",
             "evidence": "Pausen sind im Hofraum möglich.",
             "translations": {
               "fr": {
                 "prompt": "Les pauses se font dehors uniquement.",
                 "options": [
-                  "Vrai",
-                  "Faux"
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Passage justificatif : Les pauses se prennent dans la salle."
+                "why": "La réponse correspondante est « Faux ». Passage : Les pauses se prennent dans la salle."
               },
               "en": {
                 "prompt": "Breaks are outdoors only.",
                 "options": [
-                  "True",
-                  "False"
+                  "False",
+                  "True"
                 ],
-                "why": "Evidence: Breaks can be taken in the yard room."
+                "why": "The matching answer is « False ». Evidence: Breaks can be taken in the yard room."
               },
               "ar": {
                 "prompt": "الاستراحات في الخارج فقط.",
                 "options": [
-                  "صحيح",
-                  "خطأ"
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "الدليل: تؤخذ الاستراحة في قاعة الفناء."
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تؤخذ الاستراحة في قاعة الفناء."
               }
             }
           },
@@ -3465,7 +3405,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Beleg: Die Arbeitszeit wird täglich erfasst.",
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Die Arbeitszeit wird täglich erfasst.",
             "evidence": "Die Arbeitszeit wird täglich erfasst.",
             "translations": {
               "fr": {
@@ -3474,7 +3414,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "Passage justificatif : Les heures sont notées chaque jour."
+                "why": "La réponse correspondante est « Vrai ». Passage : Les heures sont notées chaque jour."
               },
               "en": {
                 "prompt": "Hours are logged daily.",
@@ -3482,7 +3422,7 @@
                   "True",
                   "False"
                 ],
-                "why": "Evidence: Hours are logged daily."
+                "why": "The matching answer is « True ». Evidence: Hours are logged daily."
               },
               "ar": {
                 "prompt": "تسجل الساعات يوميا.",
@@ -3490,7 +3430,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الدليل: تسجل الساعات يوميا."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تسجل الساعات يوميا."
               }
             }
           },
@@ -3498,36 +3438,36 @@
             "id": "telc-b2-m07-51",
             "prompt": "Die Abrechnung erfolgt montags.",
             "options": [
-              "Richtig",
-              "Falsch"
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 1,
-            "why": "Beleg: Die Abrechnung erfolgt freitags.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Die Abrechnung erfolgt freitags.",
             "evidence": "Die Abrechnung erfolgt freitags.",
             "translations": {
               "fr": {
                 "prompt": "Le paiement se fait le lundi.",
                 "options": [
-                  "Vrai",
-                  "Faux"
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Passage justificatif : Le paiement se fait le vendredi."
+                "why": "La réponse correspondante est « Faux ». Passage : Le paiement se fait le vendredi."
               },
               "en": {
                 "prompt": "Pay is calculated on Mondays.",
                 "options": [
-                  "True",
-                  "False"
+                  "False",
+                  "True"
                 ],
-                "why": "Evidence: Pay is settled on Fridays."
+                "why": "The matching answer is « False ». Evidence: Pay is settled on Fridays."
               },
               "ar": {
                 "prompt": "تتم المحاسبة الاثنين.",
                 "options": [
-                  "صحيح",
-                  "خطأ"
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "الدليل: تدفع الأجور الجمعة."
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تدفع الأجور الجمعة."
               }
             }
           },
@@ -3535,36 +3475,36 @@
             "id": "telc-b2-m07-52",
             "prompt": "Bei Gewitter wird die Arbeit unterbrochen.",
             "options": [
-              "Falsch",
-              "Richtig"
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 1,
-            "why": "Beleg: Bei Gewitter wird die Arbeit unterbrochen.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Bei Gewitter wird die Arbeit unterbrochen.",
             "evidence": "Bei Gewitter wird die Arbeit unterbrochen.",
             "translations": {
               "fr": {
                 "prompt": "Le travail cesse en cas d’orage.",
                 "options": [
-                  "Faux",
-                  "Vrai"
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Passage justificatif : Le travail cesse en cas d’orage."
+                "why": "La réponse correspondante est « Vrai ». Passage : Le travail cesse en cas d’orage."
               },
               "en": {
                 "prompt": "Work stops during thunderstorms.",
                 "options": [
-                  "False",
-                  "True"
+                  "True",
+                  "False"
                 ],
-                "why": "Evidence: Work stops during thunderstorms."
+                "why": "The matching answer is « True ». Evidence: Work stops during thunderstorms."
               },
               "ar": {
                 "prompt": "يتوقف العمل عند العواصف.",
                 "options": [
-                  "خطأ",
-                  "صحيح"
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "الدليل: يتوقف العمل عند العواصف."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يتوقف العمل عند العواصف."
               }
             }
           },
@@ -3572,36 +3512,36 @@
             "id": "telc-b2-m07-53",
             "prompt": "Wasser steht am Eingang bereit.",
             "options": [
-              "Richtig",
-              "Falsch"
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 0,
-            "why": "Beleg: Wasser steht am Eingang bereit.",
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Wasser steht am Eingang bereit.",
             "evidence": "Wasser steht am Eingang bereit.",
             "translations": {
               "fr": {
                 "prompt": "De l’eau est disponible à l’entrée.",
                 "options": [
-                  "Vrai",
-                  "Faux"
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Passage justificatif : De l’eau est disponible à l’entrée."
+                "why": "La réponse correspondante est « Vrai ». Passage : De l’eau est disponible à l’entrée."
               },
               "en": {
                 "prompt": "Water is available at the entrance.",
                 "options": [
-                  "True",
-                  "False"
+                  "False",
+                  "True"
                 ],
-                "why": "Evidence: Water is available at the entrance."
+                "why": "The matching answer is « True ». Evidence: Water is available at the entrance."
               },
               "ar": {
                 "prompt": "يتاح الماء عند المدخل.",
                 "options": [
-                  "صحيح",
-                  "خطأ"
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "الدليل: يتاح الماء عند المدخل."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يتاح الماء عند المدخل."
               }
             }
           },
@@ -3609,36 +3549,36 @@
             "id": "telc-b2-m07-54",
             "prompt": "Neue Kräfte erhalten eine Einweisung.",
             "options": [
-              "Falsch",
-              "Richtig"
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 1,
-            "why": "Beleg: Neue Kräfte erhalten eine Einweisung.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Neue Kräfte erhalten eine Einweisung.",
             "evidence": "Neue Kräfte erhalten eine Einweisung.",
             "translations": {
               "fr": {
                 "prompt": "Les nouveaux sont formés.",
                 "options": [
-                  "Faux",
-                  "Vrai"
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Passage justificatif : Les nouveaux sont formés."
+                "why": "La réponse correspondante est « Vrai ». Passage : Les nouveaux sont formés."
               },
               "en": {
                 "prompt": "New workers receive instruction.",
                 "options": [
-                  "False",
-                  "True"
+                  "True",
+                  "False"
                 ],
-                "why": "Evidence: New workers receive instruction."
+                "why": "The matching answer is « True ». Evidence: New workers receive instruction."
               },
               "ar": {
                 "prompt": "يتلقى الجدد إرشادا.",
                 "options": [
-                  "خطأ",
-                  "صحيح"
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "الدليل: يتلقى الجدد إرشادا."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يتلقى الجدد إرشادا."
               }
             }
           },
@@ -3646,36 +3586,36 @@
             "id": "telc-b2-m07-55",
             "prompt": "Schichten werden am Vortag bestätigt.",
             "options": [
-              "Richtig",
-              "Falsch"
+              "Falsch",
+              "Richtig"
             ],
-            "answer": 0,
-            "why": "Beleg: Schichten werden am Vortag bestätigt.",
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Schichten werden am Vortag bestätigt.",
             "evidence": "Schichten werden am Vortag bestätigt.",
             "translations": {
               "fr": {
                 "prompt": "Les services sont confirmés la veille.",
                 "options": [
-                  "Vrai",
-                  "Faux"
+                  "Faux",
+                  "Vrai"
                 ],
-                "why": "Passage justificatif : Les services sont confirmés la veille."
+                "why": "La réponse correspondante est « Vrai ». Passage : Les services sont confirmés la veille."
               },
               "en": {
                 "prompt": "Shifts are confirmed the day before.",
                 "options": [
-                  "True",
-                  "False"
+                  "False",
+                  "True"
                 ],
-                "why": "Evidence: Shifts are confirmed the day before."
+                "why": "The matching answer is « True ». Evidence: Shifts are confirmed the day before."
               },
               "ar": {
                 "prompt": "تؤكد المناوبات في اليوم السابق.",
                 "options": [
-                  "صحيح",
-                  "خطأ"
+                  "خطأ",
+                  "صحيح"
                 ],
-                "why": "الدليل: تؤكد المناوبات في اليوم السابق."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تؤكد المناوبات في اليوم السابق."
               }
             }
           }
@@ -3691,11 +3631,11 @@
             "instruction": "استمع إلى المقابلة مرة واختر صحيحا أو خطأ."
           }
         },
-        "audio_transcript": "Frage zum Bereich „Erntebeginn“: Was ist wichtig? Antwort: Die Ernte beginnt Mitte August.\nFrage zum Bereich „Schichtstart“: Was ist wichtig? Antwort: Die Schicht startet um sechs Uhr.\nFrage zum Bereich „Handschuhe“: Was ist wichtig? Antwort: Handschuhe werden gestellt.\nFrage zum Bereich „Pausenraum“: Was ist wichtig? Antwort: Pausen sind im Hofraum möglich.\nFrage zum Bereich „Zeiterfassung“: Was ist wichtig? Antwort: Die Arbeitszeit wird täglich erfasst.\nFrage zum Bereich „Abrechnung“: Was ist wichtig? Antwort: Die Abrechnung erfolgt freitags.\nBei Gewitter wird die Arbeit unterbrochen.\nWasser steht am Eingang bereit.\nNeue Kräfte erhalten eine Einweisung.\nSchichten werden am Vortag bestätigt.",
+        "audio_transcript": "Ein Obstbetrieb sucht Saisonkräfte. Vor Arbeitsbeginn werden Bezahlung, Sicherheit und die Organisation der Schichten erläutert.\nWetter und Reifegrad können den Arbeitsbedarf kurzfristig verändern. Die Einsatzleitung muss deshalb auch dann erreichbar sein, wenn sich die Einteilung am Morgen verschiebt.\nA: Wie sieht es beim Thema „Erntebeginn“ aus?\nB: Die Ernte beginnt Mitte August.\nA: Was sollten wir zu „Schichtstart“ wissen?\nB: Die Schicht startet um sechs Uhr.\nA: Können Sie „Handschuhe“ näher erläutern?\nB: Handschuhe werden gestellt.\nA: Wie sieht es beim Thema „Pausenraum“ aus?\nB: Pausen sind im Hofraum möglich.\nA: Was sollten wir zu „Zeiterfassung“ wissen?\nB: Die Arbeitszeit wird täglich erfasst.\nA: Können Sie „Abrechnung“ näher erläutern?\nB: Die Abrechnung erfolgt freitags.\nBei Gewitter wird die Arbeit unterbrochen.\nWasser steht am Eingang bereit.\nNeue Kräfte erhalten eine Einweisung.\nSchichten werden am Vortag bestätigt.",
         "audio_translations": {
-          "fr": "Question sur « début récolte » : que faut-il savoir ? Réponse : La récolte commence mi-août.\nQuestion sur « début service » : que faut-il savoir ? Réponse : Le service commence à six heures.\nQuestion sur « gants » : que faut-il savoir ? Réponse : Les gants sont fournis.\nQuestion sur « salle pause » : que faut-il savoir ? Réponse : Les pauses se prennent dans la salle.\nQuestion sur « suivi horaires » : que faut-il savoir ? Réponse : Les heures sont notées chaque jour.\nQuestion sur « paiement » : que faut-il savoir ? Réponse : Le paiement se fait le vendredi.\nLe travail cesse en cas d’orage.\nDe l’eau est disponible à l’entrée.\nLes nouveaux sont formés.\nLes services sont confirmés la veille.",
-          "en": "Question about “harvest start”: what matters? Answer: Harvest starts in mid-August.\nQuestion about “shift start”: what matters? Answer: Shifts start at six.\nQuestion about “gloves”: what matters? Answer: Gloves are provided.\nQuestion about “break room”: what matters? Answer: Breaks can be taken in the yard room.\nQuestion about “time tracking”: what matters? Answer: Hours are logged daily.\nQuestion about “pay”: what matters? Answer: Pay is settled on Fridays.\nWork stops during thunderstorms.\nWater is available at the entrance.\nNew workers receive instruction.\nShifts are confirmed the day before.",
-          "ar": "سؤال عن «بدء الحصاد»: ما المهم؟ الجواب: يبدأ الحصاد منتصف أغسطس.\nسؤال عن «بدء المناوبة»: ما المهم؟ الجواب: تبدأ المناوبة السادسة.\nسؤال عن «القفازات»: ما المهم؟ الجواب: توفر القفازات.\nسؤال عن «قاعة الراحة»: ما المهم؟ الجواب: تؤخذ الاستراحة في قاعة الفناء.\nسؤال عن «تسجيل الوقت»: ما المهم؟ الجواب: تسجل الساعات يوميا.\nسؤال عن «الدفع»: ما المهم؟ الجواب: تدفع الأجور الجمعة.\nيتوقف العمل عند العواصف.\nيتاح الماء عند المدخل.\nيتلقى الجدد إرشادا.\nتؤكد المناوبات في اليوم السابق."
+          "fr": "Une exploitation cherche des saisonniers. Avant le travail on explique salaire, sécurité et horaires.\nLa météo et la maturité peuvent changer les besoins rapidement. Le responsable doit rester joignable si les affectations changent le matin.\nA : Qu’en est-il de « début récolte » ?\nB: La récolte commence mi-août.\nA : Que faut-il savoir sur « début service » ?\nB: Le service commence à six heures.\nA : Pouvez-vous préciser « gants » ?\nB: Les gants sont fournis.\nA : Qu’en est-il de « salle pause » ?\nB: Les pauses se prennent dans la salle.\nA : Que faut-il savoir sur « suivi horaires » ?\nB: Les heures sont notées chaque jour.\nA : Pouvez-vous préciser « paiement » ?\nB: Le paiement se fait le vendredi.\nLe travail cesse en cas d’orage.\nDe l’eau est disponible à l’entrée.\nLes nouveaux sont formés.\nLes services sont confirmés la veille.",
+          "en": "An orchard seeks seasonal staff. Pay, safety and shift organisation are explained before work.\nWeather and ripeness can change staffing needs quickly. The coordinator must remain reachable if assignments change in the morning.\nA: What is the situation regarding “harvest start”?\nB: Harvest starts in mid-August.\nA: What should we know about “shift start”?\nB: Shifts start at six.\nA: Could you explain “gloves” in more detail?\nB: Gloves are provided.\nA: What is the situation regarding “break room”?\nB: Breaks can be taken in the yard room.\nA: What should we know about “time tracking”?\nB: Hours are logged daily.\nA: Could you explain “pay” in more detail?\nB: Pay is settled on Fridays.\nWork stops during thunderstorms.\nWater is available at the entrance.\nNew workers receive instruction.\nShifts are confirmed the day before.",
+          "ar": "يبحث بستان عن عمال موسميين. تشرح الأجور والسلامة والمناوبات قبل العمل.\nقد يغير الطقس والنضج الحاجة للعمل بسرعة. لذا يجب أن يبقى المسؤول متاحا إن تغير التوزيع صباحا.\nأ: ما الوضع بشأن «بدء الحصاد»؟\nB: يبدأ الحصاد منتصف أغسطس.\nأ: ماذا ينبغي أن نعرف عن «بدء المناوبة»؟\nB: تبدأ المناوبة السادسة.\nأ: هل يمكن توضيح «القفازات»؟\nB: توفر القفازات.\nأ: ما الوضع بشأن «قاعة الراحة»؟\nB: تؤخذ الاستراحة في قاعة الفناء.\nأ: ماذا ينبغي أن نعرف عن «تسجيل الوقت»؟\nB: تسجل الساعات يوميا.\nأ: هل يمكن توضيح «الدفع»؟\nB: تدفع الأجور الجمعة.\nيتوقف العمل عند العواصف.\nيتاح الماء عند المدخل.\nيتلقى الجدد إرشادا.\nتؤكد المناوبات في اليوم السابق."
         },
         "audio_exam": {
           "listen_count": 1,
@@ -3714,7 +3654,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Beleg: Frühe Schichten vermeiden Mittagshitze.",
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Frühe Schichten vermeiden Mittagshitze.",
             "evidence": "Frühe Schichten vermeiden Mittagshitze.",
             "translations": {
               "fr": {
@@ -3723,7 +3663,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "Passage justificatif : Les services matinaux évitent la chaleur."
+                "why": "La réponse correspondante est « Vrai ». Passage : Les services matinaux évitent la chaleur."
               },
               "en": {
                 "prompt": "Early shifts avoid midday heat.",
@@ -3731,7 +3671,7 @@
                   "True",
                   "False"
                 ],
-                "why": "Evidence: Early shifts avoid midday heat."
+                "why": "The matching answer is « True ». Evidence: Early shifts avoid midday heat."
               },
               "ar": {
                 "prompt": "تجنب المناوبة المبكرة حر الظهر.",
@@ -3739,7 +3679,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الدليل: تجنب المناوبة المبكرة حر الظهر."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تجنب المناوبة المبكرة حر الظهر."
               }
             }
           },
@@ -3747,36 +3687,36 @@
             "id": "telc-b2-m07-57",
             "prompt": "Die Aussage „Tägliche Zeiterfassung ist nachvollziehbar.“ trifft nicht zu.",
             "options": [
-              "Falsch",
-              "Richtig"
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 0,
-            "why": "Beleg: Tägliche Zeiterfassung ist nachvollziehbar.",
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Tägliche Zeiterfassung ist nachvollziehbar.",
             "evidence": "Tägliche Zeiterfassung ist nachvollziehbar.",
             "translations": {
               "fr": {
                 "prompt": "L’affirmation « Le suivi quotidien est transparent. » est fausse.",
                 "options": [
-                  "Faux",
-                  "Vrai"
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Passage justificatif : Le suivi quotidien est transparent."
+                "why": "La réponse correspondante est « Faux ». Passage : Le suivi quotidien est transparent."
               },
               "en": {
                 "prompt": "The statement “Daily time records are transparent.” is false.",
                 "options": [
-                  "False",
-                  "True"
+                  "True",
+                  "False"
                 ],
-                "why": "Evidence: Daily time records are transparent."
+                "why": "The matching answer is « False ». Evidence: Daily time records are transparent."
               },
               "ar": {
                 "prompt": "العبارة «التسجيل اليومي واضح.» غير صحيحة.",
                 "options": [
-                  "خطأ",
-                  "صحيح"
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "الدليل: التسجيل اليومي واضح."
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: التسجيل اليومي واضح."
               }
             }
           },
@@ -3788,7 +3728,7 @@
               "Richtig"
             ],
             "answer": 1,
-            "why": "Beleg: Kostenlose Handschuhe sollten Pflicht sein.",
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Kostenlose Handschuhe sollten Pflicht sein.",
             "evidence": "Kostenlose Handschuhe sollten Pflicht sein.",
             "translations": {
               "fr": {
@@ -3797,7 +3737,7 @@
                   "Faux",
                   "Vrai"
                 ],
-                "why": "Passage justificatif : Les gants gratuits devraient être obligatoires."
+                "why": "La réponse correspondante est « Vrai ». Passage : Les gants gratuits devraient être obligatoires."
               },
               "en": {
                 "prompt": "Free gloves should be mandatory.",
@@ -3805,7 +3745,7 @@
                   "False",
                   "True"
                 ],
-                "why": "Evidence: Free gloves should be mandatory."
+                "why": "The matching answer is « True ». Evidence: Free gloves should be mandatory."
               },
               "ar": {
                 "prompt": "ينبغي توفير القفازات مجانا.",
@@ -3813,7 +3753,7 @@
                   "خطأ",
                   "صحيح"
                 ],
-                "why": "الدليل: ينبغي توفير القفازات مجانا."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: ينبغي توفير القفازات مجانا."
               }
             }
           },
@@ -3825,7 +3765,7 @@
               "Falsch"
             ],
             "answer": 1,
-            "why": "Beleg: Bei Gewitter hat Sicherheit Vorrang.",
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Bei Gewitter hat Sicherheit Vorrang.",
             "evidence": "Bei Gewitter hat Sicherheit Vorrang.",
             "translations": {
               "fr": {
@@ -3834,7 +3774,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "Passage justificatif : La sécurité prime pendant l’orage."
+                "why": "La réponse correspondante est « Faux ». Passage : La sécurité prime pendant l’orage."
               },
               "en": {
                 "prompt": "The statement “Safety comes first in storms.” is false.",
@@ -3842,7 +3782,7 @@
                   "True",
                   "False"
                 ],
-                "why": "Evidence: Safety comes first in storms."
+                "why": "The matching answer is « False ». Evidence: Safety comes first in storms."
               },
               "ar": {
                 "prompt": "العبارة «السلامة أولا أثناء العاصفة.» غير صحيحة.",
@@ -3850,7 +3790,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الدليل: السلامة أولا أثناء العاصفة."
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: السلامة أولا أثناء العاصفة."
               }
             }
           },
@@ -3858,36 +3798,36 @@
             "id": "telc-b2-m07-60",
             "prompt": "Wöchentliche Zahlung hilft Saisonkräften.",
             "options": [
-              "Falsch",
-              "Richtig"
+              "Richtig",
+              "Falsch"
             ],
-            "answer": 1,
-            "why": "Beleg: Wöchentliche Zahlung hilft Saisonkräften.",
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Wöchentliche Zahlung hilft Saisonkräften.",
             "evidence": "Wöchentliche Zahlung hilft Saisonkräften.",
             "translations": {
               "fr": {
                 "prompt": "Le paiement hebdomadaire aide les saisonniers.",
                 "options": [
-                  "Faux",
-                  "Vrai"
+                  "Vrai",
+                  "Faux"
                 ],
-                "why": "Passage justificatif : Le paiement hebdomadaire aide les saisonniers."
+                "why": "La réponse correspondante est « Vrai ». Passage : Le paiement hebdomadaire aide les saisonniers."
               },
               "en": {
                 "prompt": "Weekly pay helps seasonal staff.",
                 "options": [
-                  "False",
-                  "True"
+                  "True",
+                  "False"
                 ],
-                "why": "Evidence: Weekly pay helps seasonal staff."
+                "why": "The matching answer is « True ». Evidence: Weekly pay helps seasonal staff."
               },
               "ar": {
                 "prompt": "يفيد الدفع الأسبوعي العمال الموسميين.",
                 "options": [
-                  "خطأ",
-                  "صحيح"
+                  "صحيح",
+                  "خطأ"
                 ],
-                "why": "الدليل: يفيد الدفع الأسبوعي العمال الموسميين."
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يفيد الدفع الأسبوعي العمال الموسميين."
               }
             }
           }
@@ -3903,11 +3843,11 @@
             "instruction": "استمع إلى التقرير مرة واختر صحيحا أو خطأ."
           }
         },
-        "audio_transcript": "Ein Obstbetrieb sucht Saisonkräfte. Vor Arbeitsbeginn werden Bezahlung, Sicherheit und die Organisation der Schichten erläutert.\nFrühe Schichten vermeiden Mittagshitze.\nTägliche Zeiterfassung ist nachvollziehbar.\nKostenlose Handschuhe sollten Pflicht sein.\nBei Gewitter hat Sicherheit Vorrang.\nWöchentliche Zahlung hilft Saisonkräften.",
+        "audio_transcript": "Ein Obstbetrieb sucht Saisonkräfte. Vor Arbeitsbeginn werden Bezahlung, Sicherheit und die Organisation der Schichten erläutert.\nWetter und Reifegrad können den Arbeitsbedarf kurzfristig verändern. Die Einsatzleitung muss deshalb auch dann erreichbar sein, wenn sich die Einteilung am Morgen verschiebt.\nFrühe Schichten vermeiden Mittagshitze.\nTägliche Zeiterfassung ist nachvollziehbar.\nKostenlose Handschuhe sollten Pflicht sein.\nBei Gewitter hat Sicherheit Vorrang.\nWöchentliche Zahlung hilft Saisonkräften.",
         "audio_translations": {
-          "fr": "Une exploitation cherche des saisonniers. Avant le travail on explique salaire, sécurité et horaires.\nLes services matinaux évitent la chaleur.\nLe suivi quotidien est transparent.\nLes gants gratuits devraient être obligatoires.\nLa sécurité prime pendant l’orage.\nLe paiement hebdomadaire aide les saisonniers.",
-          "en": "An orchard seeks seasonal staff. Pay, safety and shift organisation are explained before work.\nEarly shifts avoid midday heat.\nDaily time records are transparent.\nFree gloves should be mandatory.\nSafety comes first in storms.\nWeekly pay helps seasonal staff.",
-          "ar": "يبحث بستان عن عمال موسميين. تشرح الأجور والسلامة والمناوبات قبل العمل.\nتجنب المناوبة المبكرة حر الظهر.\nالتسجيل اليومي واضح.\nينبغي توفير القفازات مجانا.\nالسلامة أولا أثناء العاصفة.\nيفيد الدفع الأسبوعي العمال الموسميين."
+          "fr": "Une exploitation cherche des saisonniers. Avant le travail on explique salaire, sécurité et horaires.\nLa météo et la maturité peuvent changer les besoins rapidement. Le responsable doit rester joignable si les affectations changent le matin.\nLes services matinaux évitent la chaleur.\nLe suivi quotidien est transparent.\nLes gants gratuits devraient être obligatoires.\nLa sécurité prime pendant l’orage.\nLe paiement hebdomadaire aide les saisonniers.",
+          "en": "An orchard seeks seasonal staff. Pay, safety and shift organisation are explained before work.\nWeather and ripeness can change staffing needs quickly. The coordinator must remain reachable if assignments change in the morning.\nEarly shifts avoid midday heat.\nDaily time records are transparent.\nFree gloves should be mandatory.\nSafety comes first in storms.\nWeekly pay helps seasonal staff.",
+          "ar": "يبحث بستان عن عمال موسميين. تشرح الأجور والسلامة والمناوبات قبل العمل.\nقد يغير الطقس والنضج الحاجة للعمل بسرعة. لذا يجب أن يبقى المسؤول متاحا إن تغير التوزيع صباحا.\nتجنب المناوبة المبكرة حر الظهر.\nالتسجيل اليومي واضح.\nينبغي توفير القفازات مجانا.\nالسلامة أولا أثناء العاصفة.\nيفيد الدفع الأسبوعي العمال الموسميين."
         },
         "audio_exam": {
           "listen_count": 1,
