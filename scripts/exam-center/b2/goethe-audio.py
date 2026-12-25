@@ -36,12 +36,17 @@ def make(p,m,L,join,labels):
         selected=time if j%2==0 else old
         claim=words('Als Termin ist '+selected['de']+' angegeben.',
                     'Le créneau prévu est '+selected['fr']+'.','The scheduled time is '+selected['en']+'.','الموعد المحدد هو '+selected['ar']+'.')
-        prompt=words('Welcher Termin gilt für '+event['de']+'?', 'Quel créneau vaut pour '+event['fr']+' ?',
-                     'When is '+event['en']+'?', 'متى موعد '+event['ar']+'؟')
-        third=next((n[1] for n in notices if n[1]['de'] not in (time['de'],old['de'])),
-                   words('Sonntag','dimanche','Sunday','الأحد'))
-        if third['de'] in (time['de'],old['de']):third=words('Montag','lundi','Monday','الاثنين')
-        qs=[(claim,[true,false],0 if j%2==0 else 1,script),(prompt,[time,old,third],0,script)]
+        prompt=words('Welche Bedingung gilt für „'+event['de']+'“?',
+                     'Quelle condition vaut pour « '+event['fr']+' » ?',
+                     'Which condition applies to “'+event['en']+'”?',
+                     'ما الشرط الخاص بـ«'+event['ar']+'»؟')
+        distractors=[]
+        for other in notices[j+1:]+notices[:j]:
+            if other[3]['de']!=condition['de'] and other[3]['de'] not in [d['de'] for d in distractors]:
+                distractors.append(other[3])
+        assert len(distractors)>=2
+        qs=[(claim,[true,false],0 if j%2==0 else 1,script),
+            (prompt,[condition,*distractors[:2]],0,script)]
         result.append((script,qs,1,1,15))
     # Interview, with explicit turns and relevant detail questions.
     interview=[]

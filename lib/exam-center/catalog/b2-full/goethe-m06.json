@@ -1891,42 +1891,42 @@
           },
           {
             "id": "goethe-b2-m06-32",
-            "prompt": "Welcher Termin gilt für Radmitnahme?",
+            "prompt": "Welche Bedingung gilt für „Radmitnahme“?",
             "options": [
-              "ab 9 Uhr",
-              "Freitag",
-              "ab 10 Uhr"
+              "ab zehn Personen anmelden",
+              "am Bahnsteig anfragen",
+              "nicht zur Hauptverkehrszeit"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „ab 10 Uhr“. Beleg: Der Termin für „Radmitnahme“ ist ab 10 Uhr. Bitte beachten Sie: nicht zur Hauptverkehrszeit.",
+            "why": "Die passende Antwort lautet „nicht zur Hauptverkehrszeit“. Beleg: Der Termin für „Radmitnahme“ ist ab 10 Uhr. Bitte beachten Sie: nicht zur Hauptverkehrszeit.",
             "evidence": "Der Termin für „Radmitnahme“ ist ab 10 Uhr. Bitte beachten Sie: nicht zur Hauptverkehrszeit.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Transport de vélos ?",
+                "prompt": "Quelle condition vaut pour « Transport de vélos » ?",
                 "options": [
-                  "dès 9 h",
-                  "vendredi",
-                  "dès 10 h"
+                  "Inscription dès dix personnes",
+                  "Demander sur le quai",
+                  "Hors pointe"
                 ],
-                "why": "La réponse correspondante est « dès 10 h ». Passage : Le créneau pour « Transport de vélos » est dès 10 h. Veuillez noter : Hors pointe."
+                "why": "La réponse correspondante est « Hors pointe ». Passage : Le créneau pour « Transport de vélos » est dès 10 h. Veuillez noter : Hors pointe."
               },
               "en": {
-                "prompt": "When is Bike carriage?",
+                "prompt": "Which condition applies to “Bike carriage”?",
                 "options": [
-                  "from 9 am",
-                  "Friday",
-                  "from 10 am"
+                  "Register from ten people",
+                  "Ask on the platform",
+                  "Off-peak only"
                 ],
-                "why": "The matching answer is « from 10 am ». Evidence: The time for “Bike carriage” is from 10 am. Please note: Off-peak only."
+                "why": "The matching answer is « Off-peak only ». Evidence: The time for “Bike carriage” is from 10 am. Please note: Off-peak only."
               },
               "ar": {
-                "prompt": "متى موعد نقل الدراجات؟",
+                "prompt": "ما الشرط الخاص بـ«نقل الدراجات»؟",
                 "options": [
-                  "من التاسعة صباحا",
-                  "الجمعة",
-                  "من العاشرة صباحا"
+                  "التسجيل من عشرة أشخاص",
+                  "اسأل على الرصيف",
+                  "خارج الذروة فقط"
                 ],
-                "why": "الإجابة المطابقة هي « من العاشرة صباحا ». الدليل: موعد «نقل الدراجات» هو من العاشرة صباحا. يرجى مراعاة التالي: خارج الذروة فقط."
+                "why": "الإجابة المطابقة هي « خارج الذروة فقط ». الدليل: موعد «نقل الدراجات» هو من العاشرة صباحا. يرجى مراعاة التالي: خارج الذروة فقط."
               }
             }
           }
@@ -1996,42 +1996,42 @@
           },
           {
             "id": "goethe-b2-m06-34",
-            "prompt": "Welcher Termin gilt für Gruppenfahrt?",
+            "prompt": "Welche Bedingung gilt für „Gruppenfahrt“?",
             "options": [
-              "Freitag",
-              "Samstag",
-              "ab 10 Uhr"
+              "ab zehn Personen anmelden",
+              "am Bahnsteig anfragen",
+              "Fahrkarten gelten weiter"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Freitag“. Beleg: Noch ein Hinweis zum Termin „Gruppenfahrt“: Vorgesehen ist Freitag. Es gilt: ab zehn Personen anmelden.",
+            "why": "Die passende Antwort lautet „ab zehn Personen anmelden“. Beleg: Noch ein Hinweis zum Termin „Gruppenfahrt“: Vorgesehen ist Freitag. Es gilt: ab zehn Personen anmelden.",
             "evidence": "Noch ein Hinweis zum Termin „Gruppenfahrt“: Vorgesehen ist Freitag. Es gilt: ab zehn Personen anmelden.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Voyage en groupe ?",
+                "prompt": "Quelle condition vaut pour « Voyage en groupe » ?",
                 "options": [
-                  "vendredi",
-                  "samedi",
-                  "dès 10 h"
+                  "Inscription dès dix personnes",
+                  "Demander sur le quai",
+                  "Billets toujours valables"
                 ],
-                "why": "La réponse correspondante est « vendredi ». Passage : Une précision sur « Voyage en groupe » : le créneau prévu est vendredi. À noter : Inscription dès dix personnes."
+                "why": "La réponse correspondante est « Inscription dès dix personnes ». Passage : Une précision sur « Voyage en groupe » : le créneau prévu est vendredi. À noter : Inscription dès dix personnes."
               },
               "en": {
-                "prompt": "When is Group journey?",
+                "prompt": "Which condition applies to “Group journey”?",
                 "options": [
-                  "Friday",
-                  "Saturday",
-                  "from 10 am"
+                  "Register from ten people",
+                  "Ask on the platform",
+                  "Tickets remain valid"
                 ],
-                "why": "The matching answer is « Friday ». Evidence: A further note on “Group journey”: the scheduled time is Friday. Note that Register from ten people."
+                "why": "The matching answer is « Register from ten people ». Evidence: A further note on “Group journey”: the scheduled time is Friday. Note that Register from ten people."
               },
               "ar": {
-                "prompt": "متى موعد رحلة جماعية؟",
+                "prompt": "ما الشرط الخاص بـ«رحلة جماعية»؟",
                 "options": [
-                  "الجمعة",
-                  "السبت",
-                  "من العاشرة صباحا"
+                  "التسجيل من عشرة أشخاص",
+                  "اسأل على الرصيف",
+                  "التذاكر سارية"
                 ],
-                "why": "الإجابة المطابقة هي « الجمعة ». الدليل: توضيح بشأن «رحلة جماعية»: الموعد المقرر الجمعة. يرجى الانتباه إلى التسجيل من عشرة أشخاص."
+                "why": "الإجابة المطابقة هي « التسجيل من عشرة أشخاص ». الدليل: توضيح بشأن «رحلة جماعية»: الموعد المقرر الجمعة. يرجى الانتباه إلى التسجيل من عشرة أشخاص."
               }
             }
           }
@@ -2101,42 +2101,42 @@
           },
           {
             "id": "goethe-b2-m06-36",
-            "prompt": "Welcher Termin gilt für Aufzugservice?",
+            "prompt": "Welche Bedingung gilt für „Aufzugservice“?",
             "options": [
-              "ab 10 Uhr",
-              "9 Uhr",
-              "8 Uhr"
+              "Antrag binnen sieben Tagen",
+              "Fahrkarten gelten weiter",
+              "am Bahnsteig anfragen"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „8 Uhr“. Beleg: Bitte notieren Sie für „Aufzugservice“ den Termin 8 Uhr. Zur Teilnahme: am Bahnsteig anfragen.",
+            "why": "Die passende Antwort lautet „am Bahnsteig anfragen“. Beleg: Bitte notieren Sie für „Aufzugservice“ den Termin 8 Uhr. Zur Teilnahme: am Bahnsteig anfragen.",
             "evidence": "Bitte notieren Sie für „Aufzugservice“ den Termin 8 Uhr. Zur Teilnahme: am Bahnsteig anfragen.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Service ascenseur ?",
+                "prompt": "Quelle condition vaut pour « Service ascenseur » ?",
                 "options": [
-                  "dès 10 h",
-                  "9 h",
-                  "8 h"
+                  "Demande sous sept jours",
+                  "Billets toujours valables",
+                  "Demander sur le quai"
                 ],
-                "why": "La réponse correspondante est « 8 h ». Passage : Notez le créneau 8 h pour « Service ascenseur ». Pour participer : Demander sur le quai."
+                "why": "La réponse correspondante est « Demander sur le quai ». Passage : Notez le créneau 8 h pour « Service ascenseur ». Pour participer : Demander sur le quai."
               },
               "en": {
-                "prompt": "When is Lift assistance?",
+                "prompt": "Which condition applies to “Lift assistance”?",
                 "options": [
-                  "from 10 am",
-                  "9 am",
-                  "8 am"
+                  "Claim within seven days",
+                  "Tickets remain valid",
+                  "Ask on the platform"
                 ],
-                "why": "The matching answer is « 8 am ». Evidence: Please note 8 am for “Lift assistance”. For participation: Ask on the platform."
+                "why": "The matching answer is « Ask on the platform ». Evidence: Please note 8 am for “Lift assistance”. For participation: Ask on the platform."
               },
               "ar": {
-                "prompt": "متى موعد مساعدة المصعد؟",
+                "prompt": "ما الشرط الخاص بـ«مساعدة المصعد»؟",
                 "options": [
-                  "من العاشرة صباحا",
-                  "التاسعة صباحا",
-                  "الثامنة صباحا"
+                  "الطلب خلال سبعة أيام",
+                  "التذاكر سارية",
+                  "اسأل على الرصيف"
                 ],
-                "why": "الإجابة المطابقة هي « الثامنة صباحا ». الدليل: يرجى تدوين الثامنة صباحا لموعد «مساعدة المصعد». للمشاركة: اسأل على الرصيف."
+                "why": "الإجابة المطابقة هي « اسأل على الرصيف ». الدليل: يرجى تدوين الثامنة صباحا لموعد «مساعدة المصعد». للمشاركة: اسأل على الرصيف."
               }
             }
           }
@@ -2206,42 +2206,42 @@
           },
           {
             "id": "goethe-b2-m06-38",
-            "prompt": "Welcher Termin gilt für Ersatzbus?",
+            "prompt": "Welche Bedingung gilt für „Ersatzbus“?",
             "options": [
-              "21 Uhr",
-              "ab 10 Uhr",
-              "20 Uhr"
+              "Antrag binnen sieben Tagen",
+              "nicht zur Hauptverkehrszeit",
+              "Fahrkarten gelten weiter"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „20 Uhr“. Beleg: Der Termin für „Ersatzbus“ ist 20 Uhr. Bitte beachten Sie: Fahrkarten gelten weiter.",
+            "why": "Die passende Antwort lautet „Fahrkarten gelten weiter“. Beleg: Der Termin für „Ersatzbus“ ist 20 Uhr. Bitte beachten Sie: Fahrkarten gelten weiter.",
             "evidence": "Der Termin für „Ersatzbus“ ist 20 Uhr. Bitte beachten Sie: Fahrkarten gelten weiter.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Bus de remplacement ?",
+                "prompt": "Quelle condition vaut pour « Bus de remplacement » ?",
                 "options": [
-                  "21 h",
-                  "dès 10 h",
-                  "20 h"
+                  "Demande sous sept jours",
+                  "Hors pointe",
+                  "Billets toujours valables"
                 ],
-                "why": "La réponse correspondante est « 20 h ». Passage : Le créneau pour « Bus de remplacement » est 20 h. Veuillez noter : Billets toujours valables."
+                "why": "La réponse correspondante est « Billets toujours valables ». Passage : Le créneau pour « Bus de remplacement » est 20 h. Veuillez noter : Billets toujours valables."
               },
               "en": {
-                "prompt": "When is Replacement bus?",
+                "prompt": "Which condition applies to “Replacement bus”?",
                 "options": [
-                  "9 pm",
-                  "from 10 am",
-                  "8 pm"
+                  "Claim within seven days",
+                  "Off-peak only",
+                  "Tickets remain valid"
                 ],
-                "why": "The matching answer is « 8 pm ». Evidence: The time for “Replacement bus” is 8 pm. Please note: Tickets remain valid."
+                "why": "The matching answer is « Tickets remain valid ». Evidence: The time for “Replacement bus” is 8 pm. Please note: Tickets remain valid."
               },
               "ar": {
-                "prompt": "متى موعد الحافلة البديلة؟",
+                "prompt": "ما الشرط الخاص بـ«الحافلة البديلة»؟",
                 "options": [
-                  "التاسعة مساء",
-                  "من العاشرة صباحا",
-                  "الثامنة مساء"
+                  "الطلب خلال سبعة أيام",
+                  "خارج الذروة فقط",
+                  "التذاكر سارية"
                 ],
-                "why": "الإجابة المطابقة هي « الثامنة مساء ». الدليل: موعد «الحافلة البديلة» هو الثامنة مساء. يرجى مراعاة التالي: التذاكر سارية."
+                "why": "الإجابة المطابقة هي « التذاكر سارية ». الدليل: موعد «الحافلة البديلة» هو الثامنة مساء. يرجى مراعاة التالي: التذاكر سارية."
               }
             }
           }
@@ -2311,42 +2311,42 @@
           },
           {
             "id": "goethe-b2-m06-40",
-            "prompt": "Welcher Termin gilt für Erstattungsberatung?",
+            "prompt": "Welche Bedingung gilt für „Erstattungsberatung“?",
             "options": [
-              "ab 10 Uhr",
-              "Donnerstag",
-              "Mittwoch"
+              "ab zehn Personen anmelden",
+              "nicht zur Hauptverkehrszeit",
+              "Antrag binnen sieben Tagen"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „Mittwoch“. Beleg: Noch ein Hinweis zum Termin „Erstattungsberatung“: Vorgesehen ist Mittwoch. Es gilt: Antrag binnen sieben Tagen.",
+            "why": "Die passende Antwort lautet „Antrag binnen sieben Tagen“. Beleg: Noch ein Hinweis zum Termin „Erstattungsberatung“: Vorgesehen ist Mittwoch. Es gilt: Antrag binnen sieben Tagen.",
             "evidence": "Noch ein Hinweis zum Termin „Erstattungsberatung“: Vorgesehen ist Mittwoch. Es gilt: Antrag binnen sieben Tagen.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Conseil remboursement ?",
+                "prompt": "Quelle condition vaut pour « Conseil remboursement » ?",
                 "options": [
-                  "dès 10 h",
-                  "jeudi",
-                  "mercredi"
+                  "Inscription dès dix personnes",
+                  "Hors pointe",
+                  "Demande sous sept jours"
                 ],
-                "why": "La réponse correspondante est « mercredi ». Passage : Une précision sur « Conseil remboursement » : le créneau prévu est mercredi. À noter : Demande sous sept jours."
+                "why": "La réponse correspondante est « Demande sous sept jours ». Passage : Une précision sur « Conseil remboursement » : le créneau prévu est mercredi. À noter : Demande sous sept jours."
               },
               "en": {
-                "prompt": "When is Refund advice?",
+                "prompt": "Which condition applies to “Refund advice”?",
                 "options": [
-                  "from 10 am",
-                  "Thursday",
-                  "Wednesday"
+                  "Register from ten people",
+                  "Off-peak only",
+                  "Claim within seven days"
                 ],
-                "why": "The matching answer is « Wednesday ». Evidence: A further note on “Refund advice”: the scheduled time is Wednesday. Note that Claim within seven days."
+                "why": "The matching answer is « Claim within seven days ». Evidence: A further note on “Refund advice”: the scheduled time is Wednesday. Note that Claim within seven days."
               },
               "ar": {
-                "prompt": "متى موعد استشارة التعويض؟",
+                "prompt": "ما الشرط الخاص بـ«استشارة التعويض»؟",
                 "options": [
-                  "من العاشرة صباحا",
-                  "الخميس",
-                  "الأربعاء"
+                  "التسجيل من عشرة أشخاص",
+                  "خارج الذروة فقط",
+                  "الطلب خلال سبعة أيام"
                 ],
-                "why": "الإجابة المطابقة هي « الأربعاء ». الدليل: توضيح بشأن «استشارة التعويض»: الموعد المقرر الأربعاء. يرجى الانتباه إلى الطلب خلال سبعة أيام."
+                "why": "الإجابة المطابقة هي « الطلب خلال سبعة أيام ». الدليل: توضيح بشأن «استشارة التعويض»: الموعد المقرر الأربعاء. يرجى الانتباه إلى الطلب خلال سبعة أيام."
               }
             }
           }

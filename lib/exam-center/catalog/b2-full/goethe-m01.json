@@ -1891,42 +1891,42 @@
           },
           {
             "id": "goethe-b2-m01-32",
-            "prompt": "Welcher Termin gilt für Lesung im Lesesaal?",
+            "prompt": "Welche Bedingung gilt für „Lesung im Lesesaal“?",
             "options": [
-              "18 Uhr",
-              "19 Uhr",
-              "Dienstag"
+              "Eintritt nur mit Ausweis",
+              "Anmeldung am Schalter",
+              "nur am Haupteingang"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „18 Uhr“. Beleg: Der Termin für „Lesung im Lesesaal“ ist 18 Uhr. Bitte beachten Sie: Eintritt nur mit Ausweis.",
+            "why": "Die passende Antwort lautet „Eintritt nur mit Ausweis“. Beleg: Der Termin für „Lesung im Lesesaal“ ist 18 Uhr. Bitte beachten Sie: Eintritt nur mit Ausweis.",
             "evidence": "Der Termin für „Lesung im Lesesaal“ ist 18 Uhr. Bitte beachten Sie: Eintritt nur mit Ausweis.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Lecture en salle ?",
+                "prompt": "Quelle condition vaut pour « Lecture en salle » ?",
                 "options": [
-                  "18 h",
-                  "19 h",
-                  "mardi"
+                  "Entrée sur présentation d’une carte",
+                  "Inscription au guichet",
+                  "Seulement à l’entrée principale"
                 ],
-                "why": "La réponse correspondante est « 18 h ». Passage : Le créneau pour « Lecture en salle » est 18 h. Veuillez noter : Entrée sur présentation d’une carte."
+                "why": "La réponse correspondante est « Entrée sur présentation d’une carte ». Passage : Le créneau pour « Lecture en salle » est 18 h. Veuillez noter : Entrée sur présentation d’une carte."
               },
               "en": {
-                "prompt": "When is Reading in the hall?",
+                "prompt": "Which condition applies to “Reading in the hall”?",
                 "options": [
-                  "6 pm",
-                  "7 pm",
-                  "Tuesday"
+                  "ID required for entry",
+                  "Register at the desk",
+                  "Only at the main entrance"
                 ],
-                "why": "The matching answer is « 6 pm ». Evidence: The time for “Reading in the hall” is 6 pm. Please note: ID required for entry."
+                "why": "The matching answer is « ID required for entry ». Evidence: The time for “Reading in the hall” is 6 pm. Please note: ID required for entry."
               },
               "ar": {
-                "prompt": "متى موعد قراءة في القاعة؟",
+                "prompt": "ما الشرط الخاص بـ«قراءة في القاعة»؟",
                 "options": [
-                  "السادسة مساء",
-                  "السابعة مساء",
-                  "الثلاثاء"
+                  "الدخول ببطاقة فقط",
+                  "التسجيل عند الشباك",
+                  "عند المدخل الرئيسي فقط"
                 ],
-                "why": "الإجابة المطابقة هي « السادسة مساء ». الدليل: موعد «قراءة في القاعة» هو السادسة مساء. يرجى مراعاة التالي: الدخول ببطاقة فقط."
+                "why": "الإجابة المطابقة هي « الدخول ببطاقة فقط ». الدليل: موعد «قراءة في القاعة» هو السادسة مساء. يرجى مراعاة التالي: الدخول ببطاقة فقط."
               }
             }
           }
@@ -1996,42 +1996,42 @@
           },
           {
             "id": "goethe-b2-m01-34",
-            "prompt": "Welcher Termin gilt für Einführung in die Suche?",
+            "prompt": "Welche Bedingung gilt für „Einführung in die Suche“?",
             "options": [
-              "18 Uhr",
-              "Dienstag",
-              "Mittwoch"
+              "maximal zwölf Personen",
+              "Anmeldung am Schalter",
+              "nur am Haupteingang"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Dienstag“. Beleg: Noch ein Hinweis zum Termin „Einführung in die Suche“: Vorgesehen ist Dienstag. Es gilt: Anmeldung am Schalter.",
+            "why": "Die passende Antwort lautet „Anmeldung am Schalter“. Beleg: Noch ein Hinweis zum Termin „Einführung in die Suche“: Vorgesehen ist Dienstag. Es gilt: Anmeldung am Schalter.",
             "evidence": "Noch ein Hinweis zum Termin „Einführung in die Suche“: Vorgesehen ist Dienstag. Es gilt: Anmeldung am Schalter.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Initiation à la recherche ?",
+                "prompt": "Quelle condition vaut pour « Initiation à la recherche » ?",
                 "options": [
-                  "18 h",
-                  "mardi",
-                  "mercredi"
+                  "Douze personnes au maximum",
+                  "Inscription au guichet",
+                  "Seulement à l’entrée principale"
                 ],
-                "why": "La réponse correspondante est « mardi ». Passage : Une précision sur « Initiation à la recherche » : le créneau prévu est mardi. À noter : Inscription au guichet."
+                "why": "La réponse correspondante est « Inscription au guichet ». Passage : Une précision sur « Initiation à la recherche » : le créneau prévu est mardi. À noter : Inscription au guichet."
               },
               "en": {
-                "prompt": "When is Search introduction?",
+                "prompt": "Which condition applies to “Search introduction”?",
                 "options": [
-                  "6 pm",
-                  "Tuesday",
-                  "Wednesday"
+                  "Maximum twelve people",
+                  "Register at the desk",
+                  "Only at the main entrance"
                 ],
-                "why": "The matching answer is « Tuesday ». Evidence: A further note on “Search introduction”: the scheduled time is Tuesday. Note that Register at the desk."
+                "why": "The matching answer is « Register at the desk ». Evidence: A further note on “Search introduction”: the scheduled time is Tuesday. Note that Register at the desk."
               },
               "ar": {
-                "prompt": "متى موعد مقدمة البحث؟",
+                "prompt": "ما الشرط الخاص بـ«مقدمة البحث»؟",
                 "options": [
-                  "السادسة مساء",
-                  "الثلاثاء",
-                  "الأربعاء"
+                  "اثنا عشر شخصا كحد أقصى",
+                  "التسجيل عند الشباك",
+                  "عند المدخل الرئيسي فقط"
                 ],
-                "why": "الإجابة المطابقة هي « الثلاثاء ». الدليل: توضيح بشأن «مقدمة البحث»: الموعد المقرر الثلاثاء. يرجى الانتباه إلى التسجيل عند الشباك."
+                "why": "الإجابة المطابقة هي « التسجيل عند الشباك ». الدليل: توضيح بشأن «مقدمة البحث»: الموعد المقرر الثلاثاء. يرجى الانتباه إلى التسجيل عند الشباك."
               }
             }
           }
@@ -2101,42 +2101,42 @@
           },
           {
             "id": "goethe-b2-m01-36",
-            "prompt": "Welcher Termin gilt für Rückgabe der Tablets?",
+            "prompt": "Welche Bedingung gilt für „Rückgabe der Tablets“?",
             "options": [
-              "16 Uhr",
-              "18 Uhr",
-              "17 Uhr"
+              "nur am Haupteingang",
+              "kostenlos bei Anmeldung",
+              "maximal zwölf Personen"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „16 Uhr“. Beleg: Bitte notieren Sie für „Rückgabe der Tablets“ den Termin 16 Uhr. Zur Teilnahme: nur am Haupteingang.",
+            "why": "Die passende Antwort lautet „nur am Haupteingang“. Beleg: Bitte notieren Sie für „Rückgabe der Tablets“ den Termin 16 Uhr. Zur Teilnahme: nur am Haupteingang.",
             "evidence": "Bitte notieren Sie für „Rückgabe der Tablets“ den Termin 16 Uhr. Zur Teilnahme: nur am Haupteingang.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Retour des tablettes ?",
+                "prompt": "Quelle condition vaut pour « Retour des tablettes » ?",
                 "options": [
-                  "16 h",
-                  "18 h",
-                  "17 h"
+                  "Seulement à l’entrée principale",
+                  "Gratuit sur inscription",
+                  "Douze personnes au maximum"
                 ],
-                "why": "La réponse correspondante est « 16 h ». Passage : Notez le créneau 16 h pour « Retour des tablettes ». Pour participer : Seulement à l’entrée principale."
+                "why": "La réponse correspondante est « Seulement à l’entrée principale ». Passage : Notez le créneau 16 h pour « Retour des tablettes ». Pour participer : Seulement à l’entrée principale."
               },
               "en": {
-                "prompt": "When is Tablet returns?",
+                "prompt": "Which condition applies to “Tablet returns”?",
                 "options": [
-                  "4 pm",
-                  "6 pm",
-                  "5 pm"
+                  "Only at the main entrance",
+                  "Free with registration",
+                  "Maximum twelve people"
                 ],
-                "why": "The matching answer is « 4 pm ». Evidence: Please note 4 pm for “Tablet returns”. For participation: Only at the main entrance."
+                "why": "The matching answer is « Only at the main entrance ». Evidence: Please note 4 pm for “Tablet returns”. For participation: Only at the main entrance."
               },
               "ar": {
-                "prompt": "متى موعد إرجاع الأجهزة؟",
+                "prompt": "ما الشرط الخاص بـ«إرجاع الأجهزة»؟",
                 "options": [
-                  "الرابعة مساء",
-                  "السادسة مساء",
-                  "الخامسة مساء"
+                  "عند المدخل الرئيسي فقط",
+                  "مجاني عند التسجيل",
+                  "اثنا عشر شخصا كحد أقصى"
                 ],
-                "why": "الإجابة المطابقة هي « الرابعة مساء ». الدليل: يرجى تدوين الرابعة مساء لموعد «إرجاع الأجهزة». للمشاركة: عند المدخل الرئيسي فقط."
+                "why": "الإجابة المطابقة هي « عند المدخل الرئيسي فقط ». الدليل: يرجى تدوين الرابعة مساء لموعد «إرجاع الأجهزة». للمشاركة: عند المدخل الرئيسي فقط."
               }
             }
           }
@@ -2206,42 +2206,42 @@
           },
           {
             "id": "goethe-b2-m01-38",
-            "prompt": "Welcher Termin gilt für Archivführung?",
+            "prompt": "Welche Bedingung gilt für „Archivführung“?",
             "options": [
-              "Freitag",
-              "18 Uhr",
-              "Samstag"
+              "kostenlos bei Anmeldung",
+              "Eintritt nur mit Ausweis",
+              "maximal zwölf Personen"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „Samstag“. Beleg: Der Termin für „Archivführung“ ist Samstag. Bitte beachten Sie: maximal zwölf Personen.",
+            "why": "Die passende Antwort lautet „maximal zwölf Personen“. Beleg: Der Termin für „Archivführung“ ist Samstag. Bitte beachten Sie: maximal zwölf Personen.",
             "evidence": "Der Termin für „Archivführung“ ist Samstag. Bitte beachten Sie: maximal zwölf Personen.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Visite des archives ?",
+                "prompt": "Quelle condition vaut pour « Visite des archives » ?",
                 "options": [
-                  "vendredi",
-                  "18 h",
-                  "samedi"
+                  "Gratuit sur inscription",
+                  "Entrée sur présentation d’une carte",
+                  "Douze personnes au maximum"
                 ],
-                "why": "La réponse correspondante est « samedi ». Passage : Le créneau pour « Visite des archives » est samedi. Veuillez noter : Douze personnes au maximum."
+                "why": "La réponse correspondante est « Douze personnes au maximum ». Passage : Le créneau pour « Visite des archives » est samedi. Veuillez noter : Douze personnes au maximum."
               },
               "en": {
-                "prompt": "When is Archive tour?",
+                "prompt": "Which condition applies to “Archive tour”?",
                 "options": [
-                  "Friday",
-                  "6 pm",
-                  "Saturday"
+                  "Free with registration",
+                  "ID required for entry",
+                  "Maximum twelve people"
                 ],
-                "why": "The matching answer is « Saturday ». Evidence: The time for “Archive tour” is Saturday. Please note: Maximum twelve people."
+                "why": "The matching answer is « Maximum twelve people ». Evidence: The time for “Archive tour” is Saturday. Please note: Maximum twelve people."
               },
               "ar": {
-                "prompt": "متى موعد جولة الأرشيف؟",
+                "prompt": "ما الشرط الخاص بـ«جولة الأرشيف»؟",
                 "options": [
-                  "الجمعة",
-                  "السادسة مساء",
-                  "السبت"
+                  "مجاني عند التسجيل",
+                  "الدخول ببطاقة فقط",
+                  "اثنا عشر شخصا كحد أقصى"
                 ],
-                "why": "الإجابة المطابقة هي « السبت ». الدليل: موعد «جولة الأرشيف» هو السبت. يرجى مراعاة التالي: اثنا عشر شخصا كحد أقصى."
+                "why": "الإجابة المطابقة هي « اثنا عشر شخصا كحد أقصى ». الدليل: موعد «جولة الأرشيف» هو السبت. يرجى مراعاة التالي: اثنا عشر شخصا كحد أقصى."
               }
             }
           }
@@ -2311,42 +2311,42 @@
           },
           {
             "id": "goethe-b2-m01-40",
-            "prompt": "Welcher Termin gilt für Buchtausch?",
+            "prompt": "Welche Bedingung gilt für „Buchtausch“?",
             "options": [
-              "11 Uhr",
-              "18 Uhr",
-              "10 Uhr"
+              "Eintritt nur mit Ausweis",
+              "Anmeldung am Schalter",
+              "kostenlos bei Anmeldung"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „10 Uhr“. Beleg: Noch ein Hinweis zum Termin „Buchtausch“: Vorgesehen ist 10 Uhr. Es gilt: kostenlos bei Anmeldung.",
+            "why": "Die passende Antwort lautet „kostenlos bei Anmeldung“. Beleg: Noch ein Hinweis zum Termin „Buchtausch“: Vorgesehen ist 10 Uhr. Es gilt: kostenlos bei Anmeldung.",
             "evidence": "Noch ein Hinweis zum Termin „Buchtausch“: Vorgesehen ist 10 Uhr. Es gilt: kostenlos bei Anmeldung.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Échange de livres ?",
+                "prompt": "Quelle condition vaut pour « Échange de livres » ?",
                 "options": [
-                  "11 h",
-                  "18 h",
-                  "10 h"
+                  "Entrée sur présentation d’une carte",
+                  "Inscription au guichet",
+                  "Gratuit sur inscription"
                 ],
-                "why": "La réponse correspondante est « 10 h ». Passage : Une précision sur « Échange de livres » : le créneau prévu est 10 h. À noter : Gratuit sur inscription."
+                "why": "La réponse correspondante est « Gratuit sur inscription ». Passage : Une précision sur « Échange de livres » : le créneau prévu est 10 h. À noter : Gratuit sur inscription."
               },
               "en": {
-                "prompt": "When is Book exchange?",
+                "prompt": "Which condition applies to “Book exchange”?",
                 "options": [
-                  "11 am",
-                  "6 pm",
-                  "10 am"
+                  "ID required for entry",
+                  "Register at the desk",
+                  "Free with registration"
                 ],
-                "why": "The matching answer is « 10 am ». Evidence: A further note on “Book exchange”: the scheduled time is 10 am. Note that Free with registration."
+                "why": "The matching answer is « Free with registration ». Evidence: A further note on “Book exchange”: the scheduled time is 10 am. Note that Free with registration."
               },
               "ar": {
-                "prompt": "متى موعد تبادل الكتب؟",
+                "prompt": "ما الشرط الخاص بـ«تبادل الكتب»؟",
                 "options": [
-                  "الحادية عشرة صباحا",
-                  "السادسة مساء",
-                  "العاشرة صباحا"
+                  "الدخول ببطاقة فقط",
+                  "التسجيل عند الشباك",
+                  "مجاني عند التسجيل"
                 ],
-                "why": "الإجابة المطابقة هي « العاشرة صباحا ». الدليل: توضيح بشأن «تبادل الكتب»: الموعد المقرر العاشرة صباحا. يرجى الانتباه إلى مجاني عند التسجيل."
+                "why": "الإجابة المطابقة هي « مجاني عند التسجيل ». الدليل: توضيح بشأن «تبادل الكتب»: الموعد المقرر العاشرة صباحا. يرجى الانتباه إلى مجاني عند التسجيل."
               }
             }
           }

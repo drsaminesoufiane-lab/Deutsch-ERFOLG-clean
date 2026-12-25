@@ -1891,42 +1891,42 @@
           },
           {
             "id": "goethe-b2-m10-32",
-            "prompt": "Welcher Termin gilt für Kursanmeldung?",
+            "prompt": "Welche Bedingung gilt für „Kursanmeldung“?",
             "options": [
-              "9 Uhr",
-              "Freitag",
-              "Donnerstag"
+              "nach Prüfung der Geräte",
+              "vor Ort erforderlich",
+              "zehn Tage vor Beginn"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „Donnerstag“. Beleg: Der Termin für „Kursanmeldung“ ist Donnerstag. Bitte beachten Sie: zehn Tage vor Beginn.",
+            "why": "Die passende Antwort lautet „zehn Tage vor Beginn“. Beleg: Der Termin für „Kursanmeldung“ ist Donnerstag. Bitte beachten Sie: zehn Tage vor Beginn.",
             "evidence": "Der Termin für „Kursanmeldung“ ist Donnerstag. Bitte beachten Sie: zehn Tage vor Beginn.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Inscription au cours ?",
+                "prompt": "Quelle condition vaut pour « Inscription au cours » ?",
                 "options": [
-                  "9 h",
-                  "vendredi",
-                  "jeudi"
+                  "Après vérification",
+                  "Présence requise",
+                  "Dix jours avant"
                 ],
-                "why": "La réponse correspondante est « jeudi ». Passage : Le créneau pour « Inscription au cours » est jeudi. Veuillez noter : Dix jours avant."
+                "why": "La réponse correspondante est « Dix jours avant ». Passage : Le créneau pour « Inscription au cours » est jeudi. Veuillez noter : Dix jours avant."
               },
               "en": {
-                "prompt": "When is Course registration?",
+                "prompt": "Which condition applies to “Course registration”?",
                 "options": [
-                  "9 am",
-                  "Friday",
-                  "Thursday"
+                  "After checks",
+                  "In person required",
+                  "Ten days before"
                 ],
-                "why": "The matching answer is « Thursday ». Evidence: The time for “Course registration” is Thursday. Please note: Ten days before."
+                "why": "The matching answer is « Ten days before ». Evidence: The time for “Course registration” is Thursday. Please note: Ten days before."
               },
               "ar": {
-                "prompt": "متى موعد تسجيل الدورة؟",
+                "prompt": "ما الشرط الخاص بـ«تسجيل الدورة»؟",
                 "options": [
-                  "التاسعة صباحا",
-                  "الجمعة",
-                  "الخميس"
+                  "بعد الفحص",
+                  "يلزم الحضور",
+                  "قبل البداية بعشرة أيام"
                 ],
-                "why": "الإجابة المطابقة هي « الخميس ». الدليل: موعد «تسجيل الدورة» هو الخميس. يرجى مراعاة التالي: قبل البداية بعشرة أيام."
+                "why": "الإجابة المطابقة هي « قبل البداية بعشرة أيام ». الدليل: موعد «تسجيل الدورة» هو الخميس. يرجى مراعاة التالي: قبل البداية بعشرة أيام."
               }
             }
           }
@@ -1996,42 +1996,42 @@
           },
           {
             "id": "goethe-b2-m10-34",
-            "prompt": "Welcher Termin gilt für Praxisprüfung?",
+            "prompt": "Welche Bedingung gilt für „Praxisprüfung“?",
             "options": [
-              "Donnerstag",
-              "10 Uhr",
-              "9 Uhr"
+              "keine Zusatzgebühr",
+              "nach Prüfung der Geräte",
+              "vor Ort erforderlich"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „9 Uhr“. Beleg: Noch ein Hinweis zum Termin „Praxisprüfung“: Vorgesehen ist 9 Uhr. Es gilt: vor Ort erforderlich.",
+            "why": "Die passende Antwort lautet „vor Ort erforderlich“. Beleg: Noch ein Hinweis zum Termin „Praxisprüfung“: Vorgesehen ist 9 Uhr. Es gilt: vor Ort erforderlich.",
             "evidence": "Noch ein Hinweis zum Termin „Praxisprüfung“: Vorgesehen ist 9 Uhr. Es gilt: vor Ort erforderlich.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Épreuve pratique ?",
+                "prompt": "Quelle condition vaut pour « Épreuve pratique » ?",
                 "options": [
-                  "jeudi",
-                  "10 h",
-                  "9 h"
+                  "Sans supplément",
+                  "Après vérification",
+                  "Présence requise"
                 ],
-                "why": "La réponse correspondante est « 9 h ». Passage : Une précision sur « Épreuve pratique » : le créneau prévu est 9 h. À noter : Présence requise."
+                "why": "La réponse correspondante est « Présence requise ». Passage : Une précision sur « Épreuve pratique » : le créneau prévu est 9 h. À noter : Présence requise."
               },
               "en": {
-                "prompt": "When is Practical test?",
+                "prompt": "Which condition applies to “Practical test”?",
                 "options": [
-                  "Thursday",
-                  "10 am",
-                  "9 am"
+                  "No extra fee",
+                  "After checks",
+                  "In person required"
                 ],
-                "why": "The matching answer is « 9 am ». Evidence: A further note on “Practical test”: the scheduled time is 9 am. Note that In person required."
+                "why": "The matching answer is « In person required ». Evidence: A further note on “Practical test”: the scheduled time is 9 am. Note that In person required."
               },
               "ar": {
-                "prompt": "متى موعد اختبار عملي؟",
+                "prompt": "ما الشرط الخاص بـ«اختبار عملي»؟",
                 "options": [
-                  "الخميس",
-                  "العاشرة صباحا",
-                  "التاسعة صباحا"
+                  "دون رسوم إضافية",
+                  "بعد الفحص",
+                  "يلزم الحضور"
                 ],
-                "why": "الإجابة المطابقة هي « التاسعة صباحا ». الدليل: توضيح بشأن «اختبار عملي»: الموعد المقرر التاسعة صباحا. يرجى الانتباه إلى يلزم الحضور."
+                "why": "الإجابة المطابقة هي « يلزم الحضور ». الدليل: توضيح بشأن «اختبار عملي»: الموعد المقرر التاسعة صباحا. يرجى الانتباه إلى يلزم الحضور."
               }
             }
           }
@@ -2101,42 +2101,42 @@
           },
           {
             "id": "goethe-b2-m10-36",
-            "prompt": "Welcher Termin gilt für Geräteausgabe?",
+            "prompt": "Welche Bedingung gilt für „Geräteausgabe“?",
             "options": [
-              "Montag",
-              "Dienstag",
-              "Donnerstag"
+              "nach Prüfung der Geräte",
+              "keine Zusatzgebühr",
+              "per Dienstmail"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Montag“. Beleg: Bitte notieren Sie für „Geräteausgabe“ den Termin Montag. Zur Teilnahme: nach Prüfung der Geräte.",
+            "why": "Die passende Antwort lautet „nach Prüfung der Geräte“. Beleg: Bitte notieren Sie für „Geräteausgabe“ den Termin Montag. Zur Teilnahme: nach Prüfung der Geräte.",
             "evidence": "Bitte notieren Sie für „Geräteausgabe“ den Termin Montag. Zur Teilnahme: nach Prüfung der Geräte.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Remise du matériel ?",
+                "prompt": "Quelle condition vaut pour « Remise du matériel » ?",
                 "options": [
-                  "lundi",
-                  "mardi",
-                  "jeudi"
+                  "Après vérification",
+                  "Sans supplément",
+                  "Par courriel professionnel"
                 ],
-                "why": "La réponse correspondante est « lundi ». Passage : Notez le créneau lundi pour « Remise du matériel ». Pour participer : Après vérification."
+                "why": "La réponse correspondante est « Après vérification ». Passage : Notez le créneau lundi pour « Remise du matériel ». Pour participer : Après vérification."
               },
               "en": {
-                "prompt": "When is Equipment pickup?",
+                "prompt": "Which condition applies to “Equipment pickup”?",
                 "options": [
-                  "Monday",
-                  "Tuesday",
-                  "Thursday"
+                  "After checks",
+                  "No extra fee",
+                  "By work email"
                 ],
-                "why": "The matching answer is « Monday ». Evidence: Please note Monday for “Equipment pickup”. For participation: After checks."
+                "why": "The matching answer is « After checks ». Evidence: Please note Monday for “Equipment pickup”. For participation: After checks."
               },
               "ar": {
-                "prompt": "متى موعد استلام الأجهزة؟",
+                "prompt": "ما الشرط الخاص بـ«استلام الأجهزة»؟",
                 "options": [
-                  "الاثنين",
-                  "الثلاثاء",
-                  "الخميس"
+                  "بعد الفحص",
+                  "دون رسوم إضافية",
+                  "بالبريد المهني"
                 ],
-                "why": "الإجابة المطابقة هي « الاثنين ». الدليل: يرجى تدوين الاثنين لموعد «استلام الأجهزة». للمشاركة: بعد الفحص."
+                "why": "الإجابة المطابقة هي « بعد الفحص ». الدليل: يرجى تدوين الاثنين لموعد «استلام الأجهزة». للمشاركة: بعد الفحص."
               }
             }
           }
@@ -2206,42 +2206,42 @@
           },
           {
             "id": "goethe-b2-m10-38",
-            "prompt": "Welcher Termin gilt für Teilzeitberatung?",
+            "prompt": "Welche Bedingung gilt für „Teilzeitberatung“?",
             "options": [
-              "16 Uhr",
-              "15 Uhr",
-              "Donnerstag"
+              "per Dienstmail",
+              "keine Zusatzgebühr",
+              "zehn Tage vor Beginn"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „15 Uhr“. Beleg: Der Termin für „Teilzeitberatung“ ist 15 Uhr. Bitte beachten Sie: keine Zusatzgebühr.",
+            "why": "Die passende Antwort lautet „keine Zusatzgebühr“. Beleg: Der Termin für „Teilzeitberatung“ ist 15 Uhr. Bitte beachten Sie: keine Zusatzgebühr.",
             "evidence": "Der Termin für „Teilzeitberatung“ ist 15 Uhr. Bitte beachten Sie: keine Zusatzgebühr.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Conseil temps partiel ?",
+                "prompt": "Quelle condition vaut pour « Conseil temps partiel » ?",
                 "options": [
-                  "16 h",
-                  "15 h",
-                  "jeudi"
+                  "Par courriel professionnel",
+                  "Sans supplément",
+                  "Dix jours avant"
                 ],
-                "why": "La réponse correspondante est « 15 h ». Passage : Le créneau pour « Conseil temps partiel » est 15 h. Veuillez noter : Sans supplément."
+                "why": "La réponse correspondante est « Sans supplément ». Passage : Le créneau pour « Conseil temps partiel » est 15 h. Veuillez noter : Sans supplément."
               },
               "en": {
-                "prompt": "When is Part-time advice?",
+                "prompt": "Which condition applies to “Part-time advice”?",
                 "options": [
-                  "4 pm",
-                  "3 pm",
-                  "Thursday"
+                  "By work email",
+                  "No extra fee",
+                  "Ten days before"
                 ],
-                "why": "The matching answer is « 3 pm ». Evidence: The time for “Part-time advice” is 3 pm. Please note: No extra fee."
+                "why": "The matching answer is « No extra fee ». Evidence: The time for “Part-time advice” is 3 pm. Please note: No extra fee."
               },
               "ar": {
-                "prompt": "متى موعد استشارة الدوام الجزئي؟",
+                "prompt": "ما الشرط الخاص بـ«استشارة الدوام الجزئي»؟",
                 "options": [
-                  "الرابعة مساء",
-                  "الثالثة مساء",
-                  "الخميس"
+                  "بالبريد المهني",
+                  "دون رسوم إضافية",
+                  "قبل البداية بعشرة أيام"
                 ],
-                "why": "الإجابة المطابقة هي « الثالثة مساء ». الدليل: موعد «استشارة الدوام الجزئي» هو الثالثة مساء. يرجى مراعاة التالي: دون رسوم إضافية."
+                "why": "الإجابة المطابقة هي « دون رسوم إضافية ». الدليل: موعد «استشارة الدوام الجزئي» هو الثالثة مساء. يرجى مراعاة التالي: دون رسوم إضافية."
               }
             }
           }
@@ -2311,42 +2311,42 @@
           },
           {
             "id": "goethe-b2-m10-40",
-            "prompt": "Welcher Termin gilt für Kursänderungen?",
+            "prompt": "Welche Bedingung gilt für „Kursänderungen“?",
             "options": [
-              "Freitag",
-              "Samstag",
-              "Donnerstag"
+              "per Dienstmail",
+              "zehn Tage vor Beginn",
+              "vor Ort erforderlich"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Freitag“. Beleg: Noch ein Hinweis zum Termin „Kursänderungen“: Vorgesehen ist Freitag. Es gilt: per Dienstmail.",
+            "why": "Die passende Antwort lautet „per Dienstmail“. Beleg: Noch ein Hinweis zum Termin „Kursänderungen“: Vorgesehen ist Freitag. Es gilt: per Dienstmail.",
             "evidence": "Noch ein Hinweis zum Termin „Kursänderungen“: Vorgesehen ist Freitag. Es gilt: per Dienstmail.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Modifications du cours ?",
+                "prompt": "Quelle condition vaut pour « Modifications du cours » ?",
                 "options": [
-                  "vendredi",
-                  "samedi",
-                  "jeudi"
+                  "Par courriel professionnel",
+                  "Dix jours avant",
+                  "Présence requise"
                 ],
-                "why": "La réponse correspondante est « vendredi ». Passage : Une précision sur « Modifications du cours » : le créneau prévu est vendredi. À noter : Par courriel professionnel."
+                "why": "La réponse correspondante est « Par courriel professionnel ». Passage : Une précision sur « Modifications du cours » : le créneau prévu est vendredi. À noter : Par courriel professionnel."
               },
               "en": {
-                "prompt": "When is Course changes?",
+                "prompt": "Which condition applies to “Course changes”?",
                 "options": [
-                  "Friday",
-                  "Saturday",
-                  "Thursday"
+                  "By work email",
+                  "Ten days before",
+                  "In person required"
                 ],
-                "why": "The matching answer is « Friday ». Evidence: A further note on “Course changes”: the scheduled time is Friday. Note that By work email."
+                "why": "The matching answer is « By work email ». Evidence: A further note on “Course changes”: the scheduled time is Friday. Note that By work email."
               },
               "ar": {
-                "prompt": "متى موعد تغييرات الدورة؟",
+                "prompt": "ما الشرط الخاص بـ«تغييرات الدورة»؟",
                 "options": [
-                  "الجمعة",
-                  "السبت",
-                  "الخميس"
+                  "بالبريد المهني",
+                  "قبل البداية بعشرة أيام",
+                  "يلزم الحضور"
                 ],
-                "why": "الإجابة المطابقة هي « الجمعة ». الدليل: توضيح بشأن «تغييرات الدورة»: الموعد المقرر الجمعة. يرجى الانتباه إلى بالبريد المهني."
+                "why": "الإجابة المطابقة هي « بالبريد المهني ». الدليل: توضيح بشأن «تغييرات الدورة»: الموعد المقرر الجمعة. يرجى الانتباه إلى بالبريد المهني."
               }
             }
           }

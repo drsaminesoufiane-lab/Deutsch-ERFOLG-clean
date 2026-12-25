@@ -1891,42 +1891,42 @@
           },
           {
             "id": "goethe-b2-m09-32",
-            "prompt": "Welcher Termin gilt für Portalberatung?",
+            "prompt": "Welche Bedingung gilt für „Portalberatung“?",
             "options": [
-              "14 Uhr",
-              "Montag",
-              "Dienstag"
+              "keine Diagnosen im Text",
+              "Bestätigung erforderlich",
+              "Buchung möglich"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Montag“. Beleg: Der Termin für „Portalberatung“ ist Montag. Bitte beachten Sie: Bestätigung erforderlich.",
+            "why": "Die passende Antwort lautet „Bestätigung erforderlich“. Beleg: Der Termin für „Portalberatung“ ist Montag. Bitte beachten Sie: Bestätigung erforderlich.",
             "evidence": "Der Termin für „Portalberatung“ ist Montag. Bitte beachten Sie: Bestätigung erforderlich.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Conseil portail ?",
+                "prompt": "Quelle condition vaut pour « Conseil portail » ?",
                 "options": [
-                  "14 h",
-                  "lundi",
-                  "mardi"
+                  "Aucun diagnostic écrit",
+                  "Confirmation requise",
+                  "Réservation possible"
                 ],
-                "why": "La réponse correspondante est « lundi ». Passage : Le créneau pour « Conseil portail » est lundi. Veuillez noter : Confirmation requise."
+                "why": "La réponse correspondante est « Confirmation requise ». Passage : Le créneau pour « Conseil portail » est lundi. Veuillez noter : Confirmation requise."
               },
               "en": {
-                "prompt": "When is Portal advice?",
+                "prompt": "Which condition applies to “Portal advice”?",
                 "options": [
-                  "2 pm",
-                  "Monday",
-                  "Tuesday"
+                  "No diagnoses in text",
+                  "Confirmation required",
+                  "Booking available"
                 ],
-                "why": "The matching answer is « Monday ». Evidence: The time for “Portal advice” is Monday. Please note: Confirmation required."
+                "why": "The matching answer is « Confirmation required ». Evidence: The time for “Portal advice” is Monday. Please note: Confirmation required."
               },
               "ar": {
-                "prompt": "متى موعد استشارة البوابة؟",
+                "prompt": "ما الشرط الخاص بـ«استشارة البوابة»؟",
                 "options": [
-                  "الثانية مساء",
-                  "الاثنين",
-                  "الثلاثاء"
+                  "لا تشخيص في النص",
+                  "يلزم تأكيد",
+                  "الحجز متاح"
                 ],
-                "why": "الإجابة المطابقة هي « الاثنين ». الدليل: موعد «استشارة البوابة» هو الاثنين. يرجى مراعاة التالي: يلزم تأكيد."
+                "why": "الإجابة المطابقة هي « يلزم تأكيد ». الدليل: موعد «استشارة البوابة» هو الاثنين. يرجى مراعاة التالي: يلزم تأكيد."
               }
             }
           }
@@ -1996,42 +1996,42 @@
           },
           {
             "id": "goethe-b2-m09-34",
-            "prompt": "Welcher Termin gilt für Telefonsprechstunde?",
+            "prompt": "Welche Bedingung gilt für „Telefonsprechstunde“?",
             "options": [
-              "14 Uhr",
-              "Montag",
-              "15 Uhr"
+              "Buchung möglich",
+              "vor dem Termin",
+              "keine Diagnosen im Text"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „14 Uhr“. Beleg: Noch ein Hinweis zum Termin „Telefonsprechstunde“: Vorgesehen ist 14 Uhr. Es gilt: Buchung möglich.",
+            "why": "Die passende Antwort lautet „Buchung möglich“. Beleg: Noch ein Hinweis zum Termin „Telefonsprechstunde“: Vorgesehen ist 14 Uhr. Es gilt: Buchung möglich.",
             "evidence": "Noch ein Hinweis zum Termin „Telefonsprechstunde“: Vorgesehen ist 14 Uhr. Es gilt: Buchung möglich.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Consultation téléphonique ?",
+                "prompt": "Quelle condition vaut pour « Consultation téléphonique » ?",
                 "options": [
-                  "14 h",
-                  "lundi",
-                  "15 h"
+                  "Réservation possible",
+                  "Avant le rendez-vous",
+                  "Aucun diagnostic écrit"
                 ],
-                "why": "La réponse correspondante est « 14 h ». Passage : Une précision sur « Consultation téléphonique » : le créneau prévu est 14 h. À noter : Réservation possible."
+                "why": "La réponse correspondante est « Réservation possible ». Passage : Une précision sur « Consultation téléphonique » : le créneau prévu est 14 h. À noter : Réservation possible."
               },
               "en": {
-                "prompt": "When is Phone consultation?",
+                "prompt": "Which condition applies to “Phone consultation”?",
                 "options": [
-                  "2 pm",
-                  "Monday",
-                  "3 pm"
+                  "Booking available",
+                  "Before appointment",
+                  "No diagnoses in text"
                 ],
-                "why": "The matching answer is « 2 pm ». Evidence: A further note on “Phone consultation”: the scheduled time is 2 pm. Note that Booking available."
+                "why": "The matching answer is « Booking available ». Evidence: A further note on “Phone consultation”: the scheduled time is 2 pm. Note that Booking available."
               },
               "ar": {
-                "prompt": "متى موعد استشارة هاتفية؟",
+                "prompt": "ما الشرط الخاص بـ«استشارة هاتفية»؟",
                 "options": [
-                  "الثانية مساء",
-                  "الاثنين",
-                  "الثالثة مساء"
+                  "الحجز متاح",
+                  "قبل الموعد",
+                  "لا تشخيص في النص"
                 ],
-                "why": "الإجابة المطابقة هي « الثانية مساء ». الدليل: توضيح بشأن «استشارة هاتفية»: الموعد المقرر الثانية مساء. يرجى الانتباه إلى الحجز متاح."
+                "why": "الإجابة المطابقة هي « الحجز متاح ». الدليل: توضيح بشأن «استشارة هاتفية»: الموعد المقرر الثانية مساء. يرجى الانتباه إلى الحجز متاح."
               }
             }
           }
@@ -2101,42 +2101,42 @@
           },
           {
             "id": "goethe-b2-m09-36",
-            "prompt": "Welcher Termin gilt für Nachrichtenprüfung?",
+            "prompt": "Welche Bedingung gilt für „Nachrichtenprüfung“?",
             "options": [
-              "Donnerstag",
-              "Montag",
-              "Mittwoch"
+              "vor dem Termin",
+              "Telefonnummer auf der Website",
+              "keine Diagnosen im Text"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „Mittwoch“. Beleg: Bitte notieren Sie für „Nachrichtenprüfung“ den Termin Mittwoch. Zur Teilnahme: keine Diagnosen im Text.",
+            "why": "Die passende Antwort lautet „keine Diagnosen im Text“. Beleg: Bitte notieren Sie für „Nachrichtenprüfung“ den Termin Mittwoch. Zur Teilnahme: keine Diagnosen im Text.",
             "evidence": "Bitte notieren Sie für „Nachrichtenprüfung“ den Termin Mittwoch. Zur Teilnahme: keine Diagnosen im Text.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Vérification messages ?",
+                "prompt": "Quelle condition vaut pour « Vérification messages » ?",
                 "options": [
-                  "jeudi",
-                  "lundi",
-                  "mercredi"
+                  "Avant le rendez-vous",
+                  "Numéro sur le site",
+                  "Aucun diagnostic écrit"
                 ],
-                "why": "La réponse correspondante est « mercredi ». Passage : Notez le créneau mercredi pour « Vérification messages ». Pour participer : Aucun diagnostic écrit."
+                "why": "La réponse correspondante est « Aucun diagnostic écrit ». Passage : Notez le créneau mercredi pour « Vérification messages ». Pour participer : Aucun diagnostic écrit."
               },
               "en": {
-                "prompt": "When is Message review?",
+                "prompt": "Which condition applies to “Message review”?",
                 "options": [
-                  "Thursday",
-                  "Monday",
-                  "Wednesday"
+                  "Before appointment",
+                  "Number on website",
+                  "No diagnoses in text"
                 ],
-                "why": "The matching answer is « Wednesday ». Evidence: Please note Wednesday for “Message review”. For participation: No diagnoses in text."
+                "why": "The matching answer is « No diagnoses in text ». Evidence: Please note Wednesday for “Message review”. For participation: No diagnoses in text."
               },
               "ar": {
-                "prompt": "متى موعد فحص الرسائل؟",
+                "prompt": "ما الشرط الخاص بـ«فحص الرسائل»؟",
                 "options": [
-                  "الخميس",
-                  "الاثنين",
-                  "الأربعاء"
+                  "قبل الموعد",
+                  "الرقم في الموقع",
+                  "لا تشخيص في النص"
                 ],
-                "why": "الإجابة المطابقة هي « الأربعاء ». الدليل: يرجى تدوين الأربعاء لموعد «فحص الرسائل». للمشاركة: لا تشخيص في النص."
+                "why": "الإجابة المطابقة هي « لا تشخيص في النص ». الدليل: يرجى تدوين الأربعاء لموعد «فحص الرسائل». للمشاركة: لا تشخيص في النص."
               }
             }
           }
@@ -2206,42 +2206,42 @@
           },
           {
             "id": "goethe-b2-m09-38",
-            "prompt": "Welcher Termin gilt für Vollmachtsprüfung?",
+            "prompt": "Welche Bedingung gilt für „Vollmachtsprüfung“?",
             "options": [
-              "10 Uhr",
-              "Montag",
-              "11 Uhr"
+              "vor dem Termin",
+              "Bestätigung erforderlich",
+              "Telefonnummer auf der Website"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „10 Uhr“. Beleg: Der Termin für „Vollmachtsprüfung“ ist 10 Uhr. Bitte beachten Sie: vor dem Termin.",
+            "why": "Die passende Antwort lautet „vor dem Termin“. Beleg: Der Termin für „Vollmachtsprüfung“ ist 10 Uhr. Bitte beachten Sie: vor dem Termin.",
             "evidence": "Der Termin für „Vollmachtsprüfung“ ist 10 Uhr. Bitte beachten Sie: vor dem Termin.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Contrôle procuration ?",
+                "prompt": "Quelle condition vaut pour « Contrôle procuration » ?",
                 "options": [
-                  "10 h",
-                  "lundi",
-                  "11 h"
+                  "Avant le rendez-vous",
+                  "Confirmation requise",
+                  "Numéro sur le site"
                 ],
-                "why": "La réponse correspondante est « 10 h ». Passage : Le créneau pour « Contrôle procuration » est 10 h. Veuillez noter : Avant le rendez-vous."
+                "why": "La réponse correspondante est « Avant le rendez-vous ». Passage : Le créneau pour « Contrôle procuration » est 10 h. Veuillez noter : Avant le rendez-vous."
               },
               "en": {
-                "prompt": "When is Authorisation review?",
+                "prompt": "Which condition applies to “Authorisation review”?",
                 "options": [
-                  "10 am",
-                  "Monday",
-                  "11 am"
+                  "Before appointment",
+                  "Confirmation required",
+                  "Number on website"
                 ],
-                "why": "The matching answer is « 10 am ». Evidence: The time for “Authorisation review” is 10 am. Please note: Before appointment."
+                "why": "The matching answer is « Before appointment ». Evidence: The time for “Authorisation review” is 10 am. Please note: Before appointment."
               },
               "ar": {
-                "prompt": "متى موعد فحص التفويض؟",
+                "prompt": "ما الشرط الخاص بـ«فحص التفويض»؟",
                 "options": [
-                  "العاشرة صباحا",
-                  "الاثنين",
-                  "الحادية عشرة صباحا"
+                  "قبل الموعد",
+                  "يلزم تأكيد",
+                  "الرقم في الموقع"
                 ],
-                "why": "الإجابة المطابقة هي « العاشرة صباحا ». الدليل: موعد «فحص التفويض» هو العاشرة صباحا. يرجى مراعاة التالي: قبل الموعد."
+                "why": "الإجابة المطابقة هي « قبل الموعد ». الدليل: موعد «فحص التفويض» هو العاشرة صباحا. يرجى مراعاة التالي: قبل الموعد."
               }
             }
           }
@@ -2311,42 +2311,42 @@
           },
           {
             "id": "goethe-b2-m09-40",
-            "prompt": "Welcher Termin gilt für Ausfallservice?",
+            "prompt": "Welche Bedingung gilt für „Ausfallservice“?",
             "options": [
-              "Montag",
-              "14 Uhr",
-              "Freitag"
+              "Bestätigung erforderlich",
+              "Buchung möglich",
+              "Telefonnummer auf der Website"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „Freitag“. Beleg: Noch ein Hinweis zum Termin „Ausfallservice“: Vorgesehen ist Freitag. Es gilt: Telefonnummer auf der Website.",
+            "why": "Die passende Antwort lautet „Telefonnummer auf der Website“. Beleg: Noch ein Hinweis zum Termin „Ausfallservice“: Vorgesehen ist Freitag. Es gilt: Telefonnummer auf der Website.",
             "evidence": "Noch ein Hinweis zum Termin „Ausfallservice“: Vorgesehen ist Freitag. Es gilt: Telefonnummer auf der Website.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Service en cas de panne ?",
+                "prompt": "Quelle condition vaut pour « Service en cas de panne » ?",
                 "options": [
-                  "lundi",
-                  "14 h",
-                  "vendredi"
+                  "Confirmation requise",
+                  "Réservation possible",
+                  "Numéro sur le site"
                 ],
-                "why": "La réponse correspondante est « vendredi ». Passage : Une précision sur « Service en cas de panne » : le créneau prévu est vendredi. À noter : Numéro sur le site."
+                "why": "La réponse correspondante est « Numéro sur le site ». Passage : Une précision sur « Service en cas de panne » : le créneau prévu est vendredi. À noter : Numéro sur le site."
               },
               "en": {
-                "prompt": "When is Outage service?",
+                "prompt": "Which condition applies to “Outage service”?",
                 "options": [
-                  "Monday",
-                  "2 pm",
-                  "Friday"
+                  "Confirmation required",
+                  "Booking available",
+                  "Number on website"
                 ],
-                "why": "The matching answer is « Friday ». Evidence: A further note on “Outage service”: the scheduled time is Friday. Note that Number on website."
+                "why": "The matching answer is « Number on website ». Evidence: A further note on “Outage service”: the scheduled time is Friday. Note that Number on website."
               },
               "ar": {
-                "prompt": "متى موعد خدمة الأعطال؟",
+                "prompt": "ما الشرط الخاص بـ«خدمة الأعطال»؟",
                 "options": [
-                  "الاثنين",
-                  "الثانية مساء",
-                  "الجمعة"
+                  "يلزم تأكيد",
+                  "الحجز متاح",
+                  "الرقم في الموقع"
                 ],
-                "why": "الإجابة المطابقة هي « الجمعة ». الدليل: توضيح بشأن «خدمة الأعطال»: الموعد المقرر الجمعة. يرجى الانتباه إلى الرقم في الموقع."
+                "why": "الإجابة المطابقة هي « الرقم في الموقع ». الدليل: توضيح بشأن «خدمة الأعطال»: الموعد المقرر الجمعة. يرجى الانتباه إلى الرقم في الموقع."
               }
             }
           }

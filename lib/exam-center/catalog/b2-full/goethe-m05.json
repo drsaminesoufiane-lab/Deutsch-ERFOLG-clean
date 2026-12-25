@@ -1891,42 +1891,42 @@
           },
           {
             "id": "goethe-b2-m05-32",
-            "prompt": "Welcher Termin gilt für Geräteannahme?",
+            "prompt": "Welche Bedingung gilt für „Geräteannahme“?",
             "options": [
-              "Dienstag",
-              "Montag",
-              "13 Uhr"
+              "Gebühr auch bei Abbruch",
+              "nur Kleingeräte",
+              "Teile separat berechnet"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Montag“. Beleg: Der Termin für „Geräteannahme“ ist Montag. Bitte beachten Sie: nur Kleingeräte.",
+            "why": "Die passende Antwort lautet „nur Kleingeräte“. Beleg: Der Termin für „Geräteannahme“ ist Montag. Bitte beachten Sie: nur Kleingeräte.",
             "evidence": "Der Termin für „Geräteannahme“ ist Montag. Bitte beachten Sie: nur Kleingeräte.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Dépôt des appareils ?",
+                "prompt": "Quelle condition vaut pour « Dépôt des appareils » ?",
                 "options": [
-                  "mardi",
-                  "lundi",
-                  "13 h"
+                  "Frais même en cas d’arrêt",
+                  "Petits appareils uniquement",
+                  "Pièces facturées séparément"
                 ],
-                "why": "La réponse correspondante est « lundi ». Passage : Le créneau pour « Dépôt des appareils » est lundi. Veuillez noter : Petits appareils uniquement."
+                "why": "La réponse correspondante est « Petits appareils uniquement ». Passage : Le créneau pour « Dépôt des appareils » est lundi. Veuillez noter : Petits appareils uniquement."
               },
               "en": {
-                "prompt": "When is Device intake?",
+                "prompt": "Which condition applies to “Device intake”?",
                 "options": [
-                  "Tuesday",
-                  "Monday",
-                  "1 pm"
+                  "Fee even if cancelled",
+                  "Small devices only",
+                  "Parts billed separately"
                 ],
-                "why": "The matching answer is « Monday ». Evidence: The time for “Device intake” is Monday. Please note: Small devices only."
+                "why": "The matching answer is « Small devices only ». Evidence: The time for “Device intake” is Monday. Please note: Small devices only."
               },
               "ar": {
-                "prompt": "متى موعد استلام الأجهزة؟",
+                "prompt": "ما الشرط الخاص بـ«استلام الأجهزة»؟",
                 "options": [
-                  "الثلاثاء",
-                  "الاثنين",
-                  "الواحدة مساء"
+                  "رسوم حتى عند الإلغاء",
+                  "أجهزة صغيرة فقط",
+                  "القطع تحاسب منفصلة"
                 ],
-                "why": "الإجابة المطابقة هي « الاثنين ». الدليل: موعد «استلام الأجهزة» هو الاثنين. يرجى مراعاة التالي: أجهزة صغيرة فقط."
+                "why": "الإجابة المطابقة هي « أجهزة صغيرة فقط ». الدليل: موعد «استلام الأجهزة» هو الاثنين. يرجى مراعاة التالي: أجهزة صغيرة فقط."
               }
             }
           }
@@ -1996,42 +1996,42 @@
           },
           {
             "id": "goethe-b2-m05-34",
-            "prompt": "Welcher Termin gilt für Diagnoseberatung?",
+            "prompt": "Welche Bedingung gilt für „Diagnoseberatung“?",
             "options": [
-              "Montag",
-              "14 Uhr",
-              "13 Uhr"
+              "Beleg mitbringen",
+              "Teile separat berechnet",
+              "Gebühr auch bei Abbruch"
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „13 Uhr“. Beleg: Noch ein Hinweis zum Termin „Diagnoseberatung“: Vorgesehen ist 13 Uhr. Es gilt: Gebühr auch bei Abbruch.",
+            "why": "Die passende Antwort lautet „Gebühr auch bei Abbruch“. Beleg: Noch ein Hinweis zum Termin „Diagnoseberatung“: Vorgesehen ist 13 Uhr. Es gilt: Gebühr auch bei Abbruch.",
             "evidence": "Noch ein Hinweis zum Termin „Diagnoseberatung“: Vorgesehen ist 13 Uhr. Es gilt: Gebühr auch bei Abbruch.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Conseil diagnostic ?",
+                "prompt": "Quelle condition vaut pour « Conseil diagnostic » ?",
                 "options": [
-                  "lundi",
-                  "14 h",
-                  "13 h"
+                  "Apporter le reçu",
+                  "Pièces facturées séparément",
+                  "Frais même en cas d’arrêt"
                 ],
-                "why": "La réponse correspondante est « 13 h ». Passage : Une précision sur « Conseil diagnostic » : le créneau prévu est 13 h. À noter : Frais même en cas d’arrêt."
+                "why": "La réponse correspondante est « Frais même en cas d’arrêt ». Passage : Une précision sur « Conseil diagnostic » : le créneau prévu est 13 h. À noter : Frais même en cas d’arrêt."
               },
               "en": {
-                "prompt": "When is Diagnosis advice?",
+                "prompt": "Which condition applies to “Diagnosis advice”?",
                 "options": [
-                  "Monday",
-                  "2 pm",
-                  "1 pm"
+                  "Bring the receipt",
+                  "Parts billed separately",
+                  "Fee even if cancelled"
                 ],
-                "why": "The matching answer is « 1 pm ». Evidence: A further note on “Diagnosis advice”: the scheduled time is 1 pm. Note that Fee even if cancelled."
+                "why": "The matching answer is « Fee even if cancelled ». Evidence: A further note on “Diagnosis advice”: the scheduled time is 1 pm. Note that Fee even if cancelled."
               },
               "ar": {
-                "prompt": "متى موعد استشارة التشخيص؟",
+                "prompt": "ما الشرط الخاص بـ«استشارة التشخيص»؟",
                 "options": [
-                  "الاثنين",
-                  "الثانية مساء",
-                  "الواحدة مساء"
+                  "أحضر الإيصال",
+                  "القطع تحاسب منفصلة",
+                  "رسوم حتى عند الإلغاء"
                 ],
-                "why": "الإجابة المطابقة هي « الواحدة مساء ». الدليل: توضيح بشأن «استشارة التشخيص»: الموعد المقرر الواحدة مساء. يرجى الانتباه إلى رسوم حتى عند الإلغاء."
+                "why": "الإجابة المطابقة هي « رسوم حتى عند الإلغاء ». الدليل: توضيح بشأن «استشارة التشخيص»: الموعد المقرر الواحدة مساء. يرجى الانتباه إلى رسوم حتى عند الإلغاء."
               }
             }
           }
@@ -2101,42 +2101,42 @@
           },
           {
             "id": "goethe-b2-m05-36",
-            "prompt": "Welcher Termin gilt für Ersatzteilsprechstunde?",
+            "prompt": "Welche Bedingung gilt für „Ersatzteilsprechstunde“?",
             "options": [
-              "Freitag",
-              "Donnerstag",
-              "Montag"
+              "Beleg mitbringen",
+              "Teile separat berechnet",
+              "Kinder nur mit Begleitung"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Donnerstag“. Beleg: Bitte notieren Sie für „Ersatzteilsprechstunde“ den Termin Donnerstag. Zur Teilnahme: Teile separat berechnet.",
+            "why": "Die passende Antwort lautet „Teile separat berechnet“. Beleg: Bitte notieren Sie für „Ersatzteilsprechstunde“ den Termin Donnerstag. Zur Teilnahme: Teile separat berechnet.",
             "evidence": "Bitte notieren Sie für „Ersatzteilsprechstunde“ den Termin Donnerstag. Zur Teilnahme: Teile separat berechnet.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Conseil pièces ?",
+                "prompt": "Quelle condition vaut pour « Conseil pièces » ?",
                 "options": [
-                  "vendredi",
-                  "jeudi",
-                  "lundi"
+                  "Apporter le reçu",
+                  "Pièces facturées séparément",
+                  "Enfants accompagnés uniquement"
                 ],
-                "why": "La réponse correspondante est « jeudi ». Passage : Notez le créneau jeudi pour « Conseil pièces ». Pour participer : Pièces facturées séparément."
+                "why": "La réponse correspondante est « Pièces facturées séparément ». Passage : Notez le créneau jeudi pour « Conseil pièces ». Pour participer : Pièces facturées séparément."
               },
               "en": {
-                "prompt": "When is Parts clinic?",
+                "prompt": "Which condition applies to “Parts clinic”?",
                 "options": [
-                  "Friday",
-                  "Thursday",
-                  "Monday"
+                  "Bring the receipt",
+                  "Parts billed separately",
+                  "Children accompanied only"
                 ],
-                "why": "The matching answer is « Thursday ». Evidence: Please note Thursday for “Parts clinic”. For participation: Parts billed separately."
+                "why": "The matching answer is « Parts billed separately ». Evidence: Please note Thursday for “Parts clinic”. For participation: Parts billed separately."
               },
               "ar": {
-                "prompt": "متى موعد استشارة القطع؟",
+                "prompt": "ما الشرط الخاص بـ«استشارة القطع»؟",
                 "options": [
-                  "الجمعة",
-                  "الخميس",
-                  "الاثنين"
+                  "أحضر الإيصال",
+                  "القطع تحاسب منفصلة",
+                  "الأطفال مع مرافق فقط"
                 ],
-                "why": "الإجابة المطابقة هي « الخميس ». الدليل: يرجى تدوين الخميس لموعد «استشارة القطع». للمشاركة: القطع تحاسب منفصلة."
+                "why": "الإجابة المطابقة هي « القطع تحاسب منفصلة ». الدليل: يرجى تدوين الخميس لموعد «استشارة القطع». للمشاركة: القطع تحاسب منفصلة."
               }
             }
           }
@@ -2206,42 +2206,42 @@
           },
           {
             "id": "goethe-b2-m05-38",
-            "prompt": "Welcher Termin gilt für Abholung reparierter Geräte?",
+            "prompt": "Welche Bedingung gilt für „Abholung reparierter Geräte“?",
             "options": [
-              "16 Uhr",
-              "18 Uhr",
-              "Montag"
+              "Beleg mitbringen",
+              "Kinder nur mit Begleitung",
+              "nur Kleingeräte"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „16 Uhr“. Beleg: Der Termin für „Abholung reparierter Geräte“ ist 16 Uhr. Bitte beachten Sie: Beleg mitbringen.",
+            "why": "Die passende Antwort lautet „Beleg mitbringen“. Beleg: Der Termin für „Abholung reparierter Geräte“ ist 16 Uhr. Bitte beachten Sie: Beleg mitbringen.",
             "evidence": "Der Termin für „Abholung reparierter Geräte“ ist 16 Uhr. Bitte beachten Sie: Beleg mitbringen.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Retrait des appareils ?",
+                "prompt": "Quelle condition vaut pour « Retrait des appareils » ?",
                 "options": [
-                  "16 h",
-                  "18 h",
-                  "lundi"
+                  "Apporter le reçu",
+                  "Enfants accompagnés uniquement",
+                  "Petits appareils uniquement"
                 ],
-                "why": "La réponse correspondante est « 16 h ». Passage : Le créneau pour « Retrait des appareils » est 16 h. Veuillez noter : Apporter le reçu."
+                "why": "La réponse correspondante est « Apporter le reçu ». Passage : Le créneau pour « Retrait des appareils » est 16 h. Veuillez noter : Apporter le reçu."
               },
               "en": {
-                "prompt": "When is Repair collection?",
+                "prompt": "Which condition applies to “Repair collection”?",
                 "options": [
-                  "4 pm",
-                  "6 pm",
-                  "Monday"
+                  "Bring the receipt",
+                  "Children accompanied only",
+                  "Small devices only"
                 ],
-                "why": "The matching answer is « 4 pm ». Evidence: The time for “Repair collection” is 4 pm. Please note: Bring the receipt."
+                "why": "The matching answer is « Bring the receipt ». Evidence: The time for “Repair collection” is 4 pm. Please note: Bring the receipt."
               },
               "ar": {
-                "prompt": "متى موعد استلام الأجهزة المصلحة؟",
+                "prompt": "ما الشرط الخاص بـ«استلام الأجهزة المصلحة»؟",
                 "options": [
-                  "الرابعة مساء",
-                  "السادسة مساء",
-                  "الاثنين"
+                  "أحضر الإيصال",
+                  "الأطفال مع مرافق فقط",
+                  "أجهزة صغيرة فقط"
                 ],
-                "why": "الإجابة المطابقة هي « الرابعة مساء ». الدليل: موعد «استلام الأجهزة المصلحة» هو الرابعة مساء. يرجى مراعاة التالي: أحضر الإيصال."
+                "why": "الإجابة المطابقة هي « أحضر الإيصال ». الدليل: موعد «استلام الأجهزة المصلحة» هو الرابعة مساء. يرجى مراعاة التالي: أحضر الإيصال."
               }
             }
           }
@@ -2311,42 +2311,42 @@
           },
           {
             "id": "goethe-b2-m05-40",
-            "prompt": "Welcher Termin gilt für Werkstattführung?",
+            "prompt": "Welche Bedingung gilt für „Werkstattführung“?",
             "options": [
-              "Samstag",
-              "Montag",
-              "Sonntag"
+              "Kinder nur mit Begleitung",
+              "Gebühr auch bei Abbruch",
+              "nur Kleingeräte"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Samstag“. Beleg: Noch ein Hinweis zum Termin „Werkstattführung“: Vorgesehen ist Samstag. Es gilt: Kinder nur mit Begleitung.",
+            "why": "Die passende Antwort lautet „Kinder nur mit Begleitung“. Beleg: Noch ein Hinweis zum Termin „Werkstattführung“: Vorgesehen ist Samstag. Es gilt: Kinder nur mit Begleitung.",
             "evidence": "Noch ein Hinweis zum Termin „Werkstattführung“: Vorgesehen ist Samstag. Es gilt: Kinder nur mit Begleitung.",
             "translations": {
               "fr": {
-                "prompt": "Quel créneau vaut pour Visite de l’atelier ?",
+                "prompt": "Quelle condition vaut pour « Visite de l’atelier » ?",
                 "options": [
-                  "samedi",
-                  "lundi",
-                  "dimanche"
+                  "Enfants accompagnés uniquement",
+                  "Frais même en cas d’arrêt",
+                  "Petits appareils uniquement"
                 ],
-                "why": "La réponse correspondante est « samedi ». Passage : Une précision sur « Visite de l’atelier » : le créneau prévu est samedi. À noter : Enfants accompagnés uniquement."
+                "why": "La réponse correspondante est « Enfants accompagnés uniquement ». Passage : Une précision sur « Visite de l’atelier » : le créneau prévu est samedi. À noter : Enfants accompagnés uniquement."
               },
               "en": {
-                "prompt": "When is Workshop tour?",
+                "prompt": "Which condition applies to “Workshop tour”?",
                 "options": [
-                  "Saturday",
-                  "Monday",
-                  "Sunday"
+                  "Children accompanied only",
+                  "Fee even if cancelled",
+                  "Small devices only"
                 ],
-                "why": "The matching answer is « Saturday ». Evidence: A further note on “Workshop tour”: the scheduled time is Saturday. Note that Children accompanied only."
+                "why": "The matching answer is « Children accompanied only ». Evidence: A further note on “Workshop tour”: the scheduled time is Saturday. Note that Children accompanied only."
               },
               "ar": {
-                "prompt": "متى موعد جولة الورشة؟",
+                "prompt": "ما الشرط الخاص بـ«جولة الورشة»؟",
                 "options": [
-                  "السبت",
-                  "الاثنين",
-                  "الأحد"
+                  "الأطفال مع مرافق فقط",
+                  "رسوم حتى عند الإلغاء",
+                  "أجهزة صغيرة فقط"
                 ],
-                "why": "الإجابة المطابقة هي « السبت ». الدليل: توضيح بشأن «جولة الورشة»: الموعد المقرر السبت. يرجى الانتباه إلى الأطفال مع مرافق فقط."
+                "why": "الإجابة المطابقة هي « الأطفال مع مرافق فقط ». الدليل: توضيح بشأن «جولة الورشة»: الموعد المقرر السبت. يرجى الانتباه إلى الأطفال مع مرافق فقط."
               }
             }
           }
