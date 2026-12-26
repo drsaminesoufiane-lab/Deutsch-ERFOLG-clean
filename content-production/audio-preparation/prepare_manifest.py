@@ -15,7 +15,7 @@ VOICE_ALIASES = {
     "de-male-clear": "Charon", "de-male-warm": "Algieba",
     "de-male-calm": "Orus", "de-male-natural": "Orus",
 }
-FALLBACK = ["Kore", "Charon", "Sulafat"]
+FALLBACK = ["Kore", "Charon", "Sulafat", "Algieba", "Orus", "Aoede"]
 def digest(value):
     data = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return hashlib.sha256(data.encode()).hexdigest()
@@ -34,7 +34,7 @@ def build():
                 script = part["audio_script"]
                 turns = [{"speaker": t["speaker"], "text": t["text"]} for t in script["turns"]]
                 speakers = script["speakers"]
-                if not turns or not 1 <= len(speakers) <= 3:
+                if not turns or not 1 <= len(speakers) <= 4:
                     raise ValueError(f"{name}/{index}: unsupported speaker count")
                 assigned, used = {}, set()
                 for n, speaker in enumerate(speakers):
@@ -54,7 +54,7 @@ def build():
                 reference = {"provider": provider, "package": name, "part": index}
                 if fingerprint not in assets:
                     # The documented single-request mode supports two speakers.
-                    # Three-speaker tracks need separately synthesized turns and PCM assembly.
+                    # Three- and four-speaker tracks use separate turns and PCM assembly.
                     method = "single-request" if len(assigned) <= 2 else "per-turn-pcm-assembly"
                     assets[fingerprint] = {
                         "fingerprint": fingerprint, "state": "pending-human-review-and-generation",

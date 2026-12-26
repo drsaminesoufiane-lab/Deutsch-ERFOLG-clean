@@ -1,33 +1,30 @@
-# Intégration Examens — bilan du 26 décembre 2026
+# Examens — publication progressive, 26 décembre 2026
 
-## Décision
+## Décisions par compétence
 
-GO pour conserver la branche et poursuivre les corrections. NO-GO pour une publication globale ou une migration en production. Aucun déploiement ni SQL distant n'a été exécuté.
+Exécuter `node scripts/exams/publication-readiness.mjs` pour obtenir les numéros et les motifs par sujet. « Candidat » désigne une préparation technique locale, pas une autorisation de publication. Les droits étudiants et la validation éditoriale restent à confirmer avant toute publication.
 
-## Accès étudiant
+| Niveau | Certification | Compétence | État |
+| --- | --- | --- | --- |
+| B1 | Goethe / ÖSD | Lesen | GO technique pour les 10 sujets de chaque catalogue, conserver les publications existantes |
+| B1 | Goethe / ÖSD | Schreiben, Sprechen | GO technique pour les 10 sujets de chaque compétence et certification, avec évaluation pédagogique indicative |
+| B1 | Goethe / ÖSD | Hören | GO technique pour M01 seulement, 8 pistes communes sur 40 vérifiées automatiquement |
+| B1 | telc | Schreiben, Sprechen | Candidat M01 seulement, contrôle éditorial requis |
+| B1 | telc | Lesen, Hören, Sprachbausteine | NO-GO de publication sur la base de cet inventaire, sources et validation à rapprocher |
+| B2 | Goethe / ÖSD / telc | Toutes | NO-GO de publication, validation linguistique et formats à confirmer. Aucun audio B2 généré |
 
-La branche intègre main et son correctif f3a8112. La migration proposée préserve aussi la correction SQL de `max(points)` vers `max(score)` dans le catalogue, avec contrôle du contrat avant modification. Le retour arrière conserve cette correction.
+Les 1 500 justifications à choix de Lesen/Hören ont été reformulées avec réponse et passage source en DE, FR, EN et AR. Cela ne garantit pas l’absence d’ambiguïté. Les 50 annonces courtes Goethe ont reçu un contexte original traduit. Les dix discussions Goethe conservent quatre voix distinctes dans le plan de génération. Les regroupements des parties, les distracteurs et la qualité linguistique restent à relire avant approbation.
 
-La matrice SQL précédemment exécutée couvre Free, PRO et Campus, notamment B2 vers B1. Le parcours navigateur authentifié PRO avait été vérifié sur Safari. Un nouveau parcours navigateur distinct Free et Campus reste à vérifier avec des sessions de ces rôles. Une simulation SQL ne remplace pas ces parcours.
+## Production audio
 
-## Relecture B2
+Le contrôle de niveau échouait après limitation des crêtes. La normalisation mesure maintenant le signal limité et ajuste le gain. Une piste non encodable est mise de côté sans arrêter toute la file. Deux WAV déjà présents ont été réencodés sans nouvelle requête TTS. Une piste est validée et envoyée sur Cloudinary avec empreinte contrôlée. L’autre reste en attente de contrôle des changements de voix. Total vérifié 8/40. Le producteur existant a été relancé, puis s’est arrêté au plafond quotidien local. La prochaine exécution reprend avec le registre des demandes. La validation automatique ne remplace pas une écoute humaine. La synchronisation distante du catalogue n’est pas exécutée automatiquement par le lanceur.
 
-`node scripts/exams/review-b2.mjs` produit une liste par certification, numéro et compétence. Les 30 Lesen et 30 Hören sont examinés structurellement. Le périmètre demandé de 59 correspond aux 30 Lesen et 29 Hören restant à valider. Les champs de traduction ne suffisent pas à valider leur sens.
+## Accès et publication
 
-Des justifications restent génériques, 50 segments Hören ont moins de 25 mots, et 10 discussions Goethe comportent quatre rôles. L'export ne fusionne plus artificiellement deux intervenants. Ces discussions restent bloquées jusqu'à adaptation du pipeline audio. Les groupes Goethe Hören doivent être présentés en quatre parties de 10, 6, 6 et 8 questions. Les sources de référence sont le [modèle Goethe](https://bfu.goethe.de/b2_mod_2MX6/hoeren.php), le [modèle ÖSD](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/) et le [guide telc](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/). La relecture linguistique, des distracteurs et des traductions reste nécessaire avant publication.
+Safari affiche une session PRO et le catalogue étudiant. Aucune session Free ou Campus identifiée de façon fiable n’a été disponible pour ce contrôle. Les vérifications SQL antérieures ne prouvent pas ces parcours navigateur. Le correctif d’accès étudiant de main reste intégré.
 
-## Sauvegarde et SQL
+La disponibilité automatique proposée exige les références Cloudinary authentifiées, les contrôles de qualité, les liens au script et l’autorisation explicite du propriétaire. Elle reste désactivée tant que la migration et la configuration ne sont pas autorisées. Aucun fichier audio n’est envoyé à Supabase. La publication par compétence est préparée sans publication distante.
 
-La restauration locale isolée avec PostgreSQL Supabase 17 et pg_cron a réussi avec propriétaires et ACL. Le contrôle des données de l'archive a comparé 147 tables, sans table non vérifiée. Les journaux locaux sont dans /private/tmp/exam-full-restore.log et /private/tmp/exam-verify-full.log. Aucun nouvel accès en écriture au principal.
+## Limites
 
-Les migrations proposées et leurs retours arrière restent à autoriser. Sur PostgreSQL 17 synthétique, la migration Hören, la correction du catalogue, les contrôles de publication et le retour arrière ont été testés. La première migration proposée adapte la numérotation par compétence. Les deux fichiers sont 202612260000_exam_catalog_skill_number.sql puis 202612260001_exam_hearing_auto_availability.sql. Vérifier les prérequis et sauvegarder avant exécution autorisée.
-
-## Hören et publication progressive
-
-Le manifeste comporte 40 pistes B1. Les références locales et le dernier journal indiquent 6 pistes distantes sur 40, 34 restantes. Le producteur macOS est arrêté avec un code 1, deux pistes réservées à la réécoute. Ce constat repose sur le dernier journal et les références locales, sans nouvelle génération.
-
-Le mécanisme proposé n'autorise que les scripts liés à un audio contrôlé et approuvé. Une intention explicite de publication par un propriétaire est requise. Les références Cloudinary sont conservées hors des fichiers audio Supabase. L'activation dépend de la migration, de la configuration HMAC et du drapeau NEXT_PUBLIC_DE_HEARING_AUTO. Rien n'a été activé. Les sujets incomplets restent en brouillon.
-
-## Contrôles
-
-35 tests Node réussis. Vérifier les résultats TypeScript et build dans le bilan de livraison. Aucun accès aux données personnelles n'est nécessaire pour les contrôles synthétiques.
+Aucune migration distante, aucun déploiement. Les migrations proposées n’ont pas changé depuis la validation précédente. Les sauvegardes et restaurations déjà validées ne sont pas répétées. Campus, Arena et ADLER restent inchangés.

@@ -24,7 +24,7 @@
               "Versandtag"
             ],
             "answer": 8,
-            "why": "Die passende Antwort lautet „Bestellfrist“. Beleg: Bestellungen werden bis zwölf Uhr gesammelt.",
+            "why": "Zur Frage „Text 1“ passt „Bestellfrist“. Die entscheidende Stelle lautet: „Bestellungen werden bis zwölf Uhr gesammelt.“.",
             "evidence": "Bestellungen werden bis zwölf Uhr gesammelt.",
             "translations": {
               "fr": {
@@ -41,7 +41,7 @@
                   "limite commande",
                   "jour expédition"
                 ],
-                "why": "La réponse correspondante est « limite commande ». Passage : Les commandes sont réunies avant midi."
+                "why": "Pour « Texte 1 », la réponse est « limite commande ». Passage : Les commandes sont réunies avant midi."
               },
               "en": {
                 "prompt": "Text 1",
@@ -57,7 +57,7 @@
                   "order cutoff",
                   "shipping day"
                 ],
-                "why": "The matching answer is « order cutoff ». Evidence: Orders are collected until noon."
+                "why": "For “Text 1”, the answer is “order cutoff”. Evidence: Orders are collected until noon."
               },
               "ar": {
                 "prompt": "النص 1",
@@ -73,7 +73,7 @@
                   "مهلة الطلب",
                   "يوم الشحن"
                 ],
-                "why": "الإجابة المطابقة هي « مهلة الطلب ». الدليل: تجمع الطلبات حتى الظهر."
+                "why": "بالنسبة إلى «النص 1»، الإجابة هي «مهلة الطلب». الدليل: تجمع الطلبات حتى الظهر."
               }
             }
           },
@@ -93,7 +93,7 @@
               "Glasverpackung"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Versandtag“. Beleg: Der Versand erfolgt am nächsten Tag.",
+            "why": "Zur Frage „Text 2“ passt „Versandtag“. Die entscheidende Stelle lautet: „Der Versand erfolgt am nächsten Tag.“.",
             "evidence": "Der Versand erfolgt am nächsten Tag.",
             "translations": {
               "fr": {
@@ -110,7 +110,7 @@
                   "suivi",
                   "emballage verre"
                 ],
-                "why": "La réponse correspondante est « jour expédition ». Passage : L’envoi se fait le lendemain."
+                "why": "Pour « Texte 2 », la réponse est « jour expédition ». Passage : L’envoi se fait le lendemain."
               },
               "en": {
                 "prompt": "Text 2",
@@ -126,7 +126,7 @@
                   "tracking",
                   "glass packaging"
                 ],
-                "why": "The matching answer is « shipping day ». Evidence: Shipping takes place the next day."
+                "why": "For “Text 2”, the answer is “shipping day”. Evidence: Shipping takes place the next day."
               },
               "ar": {
                 "prompt": "النص 2",
@@ -142,7 +142,7 @@
                   "التتبع",
                   "تغليف الزجاج"
                 ],
-                "why": "الإجابة المطابقة هي « يوم الشحن ». الدليل: يتم الشحن في اليوم التالي."
+                "why": "بالنسبة إلى «النص 2»، الإجابة هي «يوم الشحن». الدليل: يتم الشحن في اليوم التالي."
               }
             }
           },
@@ -162,7 +162,7 @@
               "Reklamationen"
             ],
             "answer": 6,
-            "why": "Die passende Antwort lautet „Glasverpackung“. Beleg: Glas wird in Mehrwegkisten verpackt.",
+            "why": "Zur Frage „Text 3“ passt „Glasverpackung“. Die entscheidende Stelle lautet: „Glas wird in Mehrwegkisten verpackt.“.",
             "evidence": "Glas wird in Mehrwegkisten verpackt.",
             "translations": {
               "fr": {
@@ -179,7 +179,7 @@
                   "Les dégâts se signalent sous deux jours.",
                   "réclamations"
                 ],
-                "why": "La réponse correspondante est « emballage verre ». Passage : Le verre est emballé en caisses réutilisables."
+                "why": "Pour « Texte 3 », la réponse est « emballage verre ». Passage : Le verre est emballé en caisses réutilisables."
               },
               "en": {
                 "prompt": "Text 3",
@@ -195,7 +195,7 @@
                   "Damage must be reported within two days.",
                   "complaints"
                 ],
-                "why": "The matching answer is « glass packaging ». Evidence: Glass goes in reusable crates."
+                "why": "For “Text 3”, the answer is “glass packaging”. Evidence: Glass goes in reusable crates."
               },
               "ar": {
                 "prompt": "النص 3",
@@ -211,7 +211,7 @@
                   "يبلغ عن الضرر خلال يومين.",
                   "الشكاوى"
                 ],
-                "why": "الإجابة المطابقة هي « تغليف الزجاج ». الدليل: يوضع الزجاج في صناديق معادة."
+                "why": "بالنسبة إلى «النص 3»، الإجابة هي «تغليف الزجاج». الدليل: يوضع الزجاج في صناديق معادة."
               }
             }
           },
@@ -231,7 +231,7 @@
               "Glasverpackung"
             ],
             "answer": 5,
-            "why": "Die passende Antwort lautet „Kistenpreis“. Beleg: Die Kisten werden separat berechnet.",
+            "why": "Zur Frage „Text 4“ passt „Kistenpreis“. Die entscheidende Stelle lautet: „Die Kisten werden separat berechnet.“.",
             "evidence": "Die Kisten werden separat berechnet.",
             "translations": {
               "fr": {
@@ -248,7 +248,7 @@
                   "limite commande",
                   "emballage verre"
                 ],
-                "why": "La réponse correspondante est « prix caisses ». Passage : Les caisses sont facturées séparément."
+                "why": "Pour « Texte 4 », la réponse est « prix caisses ». Passage : Les caisses sont facturées séparément."
               },
               "en": {
                 "prompt": "Text 4",
@@ -264,7 +264,7 @@
                   "order cutoff",
                   "glass packaging"
                 ],
-                "why": "The matching answer is « crate price ». Evidence: Crates are charged separately."
+                "why": "For “Text 4”, the answer is “crate price”. Evidence: Crates are charged separately."
               },
               "ar": {
                 "prompt": "النص 4",
@@ -280,7 +280,7 @@
                   "مهلة الطلب",
                   "تغليف الزجاج"
                 ],
-                "why": "الإجابة المطابقة هي « سعر الصناديق ». الدليل: تحاسب الصناديق منفصلة."
+                "why": "بالنسبة إلى «النص 4»، الإجابة هي «سعر الصناديق». الدليل: تحاسب الصناديق منفصلة."
               }
             }
           },
@@ -300,7 +300,7 @@
               "Versandtag"
             ],
             "answer": 6,
-            "why": "Die passende Antwort lautet „Sendungsverfolgung“. Beleg: Sendungen lassen sich online verfolgen.",
+            "why": "Zur Frage „Text 5“ passt „Sendungsverfolgung“. Die entscheidende Stelle lautet: „Sendungen lassen sich online verfolgen.“.",
             "evidence": "Sendungen lassen sich online verfolgen.",
             "translations": {
               "fr": {
@@ -317,7 +317,7 @@
                   "Les dégâts se signalent sous deux jours.",
                   "jour expédition"
                 ],
-                "why": "La réponse correspondante est « suivi ». Passage : Les envois sont suivis en ligne."
+                "why": "Pour « Texte 5 », la réponse est « suivi ». Passage : Les envois sont suivis en ligne."
               },
               "en": {
                 "prompt": "Text 5",
@@ -333,7 +333,7 @@
                   "Damage must be reported within two days.",
                   "shipping day"
                 ],
-                "why": "The matching answer is « tracking ». Evidence: Shipments can be tracked online."
+                "why": "For “Text 5”, the answer is “tracking”. Evidence: Shipments can be tracked online."
               },
               "ar": {
                 "prompt": "النص 5",
@@ -349,7 +349,7 @@
                   "يبلغ عن الضرر خلال يومين.",
                   "يوم الشحن"
                 ],
-                "why": "الإجابة المطابقة هي « التتبع ». الدليل: تتبع الشحنات إلكترونيا."
+                "why": "بالنسبة إلى «النص 5»، الإجابة هي «التتبع». الدليل: تتبع الشحنات إلكترونيا."
               }
             }
           }
@@ -443,7 +443,7 @@
               "Glas wird in Mehrwegkisten verpackt."
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Bestellungen werden bis zwölf Uhr gesammelt.“. Beleg: Bestellungen werden bis zwölf Uhr gesammelt.",
+            "why": "Zur Frage „Bestellfrist“ passt „Bestellungen werden bis zwölf Uhr gesammelt.“. Die entscheidende Stelle lautet: „Bestellungen werden bis zwölf Uhr gesammelt.“.",
             "evidence": "Bestellungen werden bis zwölf Uhr gesammelt.",
             "translations": {
               "fr": {
@@ -453,7 +453,7 @@
                   "Les commandes sont réunies avant midi.",
                   "Le verre est emballé en caisses réutilisables."
                 ],
-                "why": "La réponse correspondante est « Les commandes sont réunies avant midi. ». Passage : Les commandes sont réunies avant midi."
+                "why": "Pour « limite commande », la réponse est « Les commandes sont réunies avant midi. ». Passage : Les commandes sont réunies avant midi."
               },
               "en": {
                 "prompt": "order cutoff",
@@ -462,7 +462,7 @@
                   "Orders are collected until noon.",
                   "Glass goes in reusable crates."
                 ],
-                "why": "The matching answer is « Orders are collected until noon. ». Evidence: Orders are collected until noon."
+                "why": "For “order cutoff”, the answer is “Orders are collected until noon.”. Evidence: Orders are collected until noon."
               },
               "ar": {
                 "prompt": "مهلة الطلب",
@@ -471,7 +471,7 @@
                   "تجمع الطلبات حتى الظهر.",
                   "يوضع الزجاج في صناديق معادة."
                 ],
-                "why": "الإجابة المطابقة هي « تجمع الطلبات حتى الظهر. ». الدليل: تجمع الطلبات حتى الظهر."
+                "why": "بالنسبة إلى «مهلة الطلب»، الإجابة هي «تجمع الطلبات حتى الظهر.». الدليل: تجمع الطلبات حتى الظهر."
               }
             }
           },
@@ -484,7 +484,7 @@
               "Der Versand erfolgt am nächsten Tag."
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „Der Versand erfolgt am nächsten Tag.“. Beleg: Der Versand erfolgt am nächsten Tag.",
+            "why": "Zur Frage „Versandtag“ passt „Der Versand erfolgt am nächsten Tag.“. Die entscheidende Stelle lautet: „Der Versand erfolgt am nächsten Tag.“.",
             "evidence": "Der Versand erfolgt am nächsten Tag.",
             "translations": {
               "fr": {
@@ -494,7 +494,7 @@
                   "L’envoi a lieu le jour même.",
                   "L’envoi se fait le lendemain."
                 ],
-                "why": "La réponse correspondante est « L’envoi se fait le lendemain. ». Passage : L’envoi se fait le lendemain."
+                "why": "Pour « jour expédition », la réponse est « L’envoi se fait le lendemain. ». Passage : L’envoi se fait le lendemain."
               },
               "en": {
                 "prompt": "shipping day",
@@ -503,7 +503,7 @@
                   "Shipping takes place the same day.",
                   "Shipping takes place the next day."
                 ],
-                "why": "The matching answer is « Shipping takes place the next day. ». Evidence: Shipping takes place the next day."
+                "why": "For “shipping day”, the answer is “Shipping takes place the next day.”. Evidence: Shipping takes place the next day."
               },
               "ar": {
                 "prompt": "يوم الشحن",
@@ -512,7 +512,7 @@
                   "يشحن في اليوم نفسه.",
                   "يتم الشحن في اليوم التالي."
                 ],
-                "why": "الإجابة المطابقة هي « يتم الشحن في اليوم التالي. ». الدليل: يتم الشحن في اليوم التالي."
+                "why": "بالنسبة إلى «يوم الشحن»، الإجابة هي «يتم الشحن في اليوم التالي.». الدليل: يتم الشحن في اليوم التالي."
               }
             }
           },
@@ -525,7 +525,7 @@
               "Glas wird in Mehrwegkisten verpackt."
             ],
             "answer": 2,
-            "why": "Die passende Antwort lautet „Glas wird in Mehrwegkisten verpackt.“. Beleg: Glas wird in Mehrwegkisten verpackt.",
+            "why": "Zur Frage „Glasverpackung“ passt „Glas wird in Mehrwegkisten verpackt.“. Die entscheidende Stelle lautet: „Glas wird in Mehrwegkisten verpackt.“.",
             "evidence": "Glas wird in Mehrwegkisten verpackt.",
             "translations": {
               "fr": {
@@ -535,7 +535,7 @@
                   "Les commandes sont réunies avant midi.",
                   "Le verre est emballé en caisses réutilisables."
                 ],
-                "why": "La réponse correspondante est « Le verre est emballé en caisses réutilisables. ». Passage : Le verre est emballé en caisses réutilisables."
+                "why": "Pour « emballage verre », la réponse est « Le verre est emballé en caisses réutilisables. ». Passage : Le verre est emballé en caisses réutilisables."
               },
               "en": {
                 "prompt": "glass packaging",
@@ -544,7 +544,7 @@
                   "Orders are collected until noon.",
                   "Glass goes in reusable crates."
                 ],
-                "why": "The matching answer is « Glass goes in reusable crates. ». Evidence: Glass goes in reusable crates."
+                "why": "For “glass packaging”, the answer is “Glass goes in reusable crates.”. Evidence: Glass goes in reusable crates."
               },
               "ar": {
                 "prompt": "تغليف الزجاج",
@@ -553,7 +553,7 @@
                   "تجمع الطلبات حتى الظهر.",
                   "يوضع الزجاج في صناديق معادة."
                 ],
-                "why": "الإجابة المطابقة هي « يوضع الزجاج في صناديق معادة. ». الدليل: يوضع الزجاج في صناديق معادة."
+                "why": "بالنسبة إلى «تغليف الزجاج»، الإجابة هي «يوضع الزجاج في صناديق معادة.». الدليل: يوضع الزجاج في صناديق معادة."
               }
             }
           },
@@ -566,7 +566,7 @@
               "Reklamationen gehen an den Vertrieb."
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Die Kisten werden separat berechnet.“. Beleg: Die Kisten werden separat berechnet.",
+            "why": "Zur Frage „Kistenpreis“ passt „Die Kisten werden separat berechnet.“. Die entscheidende Stelle lautet: „Die Kisten werden separat berechnet.“.",
             "evidence": "Die Kisten werden separat berechnet.",
             "translations": {
               "fr": {
@@ -576,7 +576,7 @@
                   "Les caisses sont facturées séparément.",
                   "Les réclamations vont au service commercial."
                 ],
-                "why": "La réponse correspondante est « Les caisses sont facturées séparément. ». Passage : Les caisses sont facturées séparément."
+                "why": "Pour « prix caisses », la réponse est « Les caisses sont facturées séparément. ». Passage : Les caisses sont facturées séparément."
               },
               "en": {
                 "prompt": "crate price",
@@ -585,7 +585,7 @@
                   "Crates are charged separately.",
                   "Complaints go to sales."
                 ],
-                "why": "The matching answer is « Crates are charged separately. ». Evidence: Crates are charged separately."
+                "why": "For “crate price”, the answer is “Crates are charged separately.”. Evidence: Crates are charged separately."
               },
               "ar": {
                 "prompt": "سعر الصناديق",
@@ -594,7 +594,7 @@
                   "تحاسب الصناديق منفصلة.",
                   "ترسل الشكاوى للمبيعات."
                 ],
-                "why": "الإجابة المطابقة هي « تحاسب الصناديق منفصلة. ». الدليل: تحاسب الصناديق منفصلة."
+                "why": "بالنسبة إلى «سعر الصناديق»، الإجابة هي «تحاسب الصناديق منفصلة.». الدليل: تحاسب الصناديق منفصلة."
               }
             }
           },
@@ -607,7 +607,7 @@
               "Glas wird in Mehrwegkisten verpackt."
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Sendungen lassen sich online verfolgen.“. Beleg: Sendungen lassen sich online verfolgen.",
+            "why": "Zur Frage „Sendungsverfolgung“ passt „Sendungen lassen sich online verfolgen.“. Die entscheidende Stelle lautet: „Sendungen lassen sich online verfolgen.“.",
             "evidence": "Sendungen lassen sich online verfolgen.",
             "translations": {
               "fr": {
@@ -617,7 +617,7 @@
                   "Les commandes sont réunies avant midi.",
                   "Le verre est emballé en caisses réutilisables."
                 ],
-                "why": "La réponse correspondante est « Les envois sont suivis en ligne. ». Passage : Les envois sont suivis en ligne."
+                "why": "Pour « suivi », la réponse est « Les envois sont suivis en ligne. ». Passage : Les envois sont suivis en ligne."
               },
               "en": {
                 "prompt": "tracking",
@@ -626,7 +626,7 @@
                   "Orders are collected until noon.",
                   "Glass goes in reusable crates."
                 ],
-                "why": "The matching answer is « Shipments can be tracked online. ». Evidence: Shipments can be tracked online."
+                "why": "For “tracking”, the answer is “Shipments can be tracked online.”. Evidence: Shipments can be tracked online."
               },
               "ar": {
                 "prompt": "التتبع",
@@ -635,7 +635,7 @@
                   "تجمع الطلبات حتى الظهر.",
                   "يوضع الزجاج في صناديق معادة."
                 ],
-                "why": "الإجابة المطابقة هي « تتبع الشحنات إلكترونيا. ». الدليل: تتبع الشحنات إلكترونيا."
+                "why": "بالنسبة إلى «التتبع»، الإجابة هي «تتبع الشحنات إلكترونيا.». الدليل: تتبع الشحنات إلكترونيا."
               }
             }
           }
@@ -699,7 +699,7 @@
               "K"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „L“. Beleg: Die Genossenschaft bietet eine Abholung am Lager an.",
+            "why": "Zur Frage „Bestellfrist“ passt „L“. Die entscheidende Stelle lautet: „Die Genossenschaft bietet eine Abholung am Lager an.“.",
             "evidence": "Die Genossenschaft bietet eine Abholung am Lager an.",
             "translations": {
               "fr": {
@@ -719,7 +719,7 @@
                   "B",
                   "K"
                 ],
-                "why": "La réponse correspondante est « L ». Passage : La coopérative propose un retrait au dépôt."
+                "why": "Pour « limite commande », la réponse est « L ». Passage : La coopérative propose un retrait au dépôt."
               },
               "en": {
                 "prompt": "order cutoff",
@@ -738,7 +738,7 @@
                   "B",
                   "K"
                 ],
-                "why": "The matching answer is « L ». Evidence: Collection at the depot is offered."
+                "why": "For “order cutoff”, the answer is “L”. Evidence: Collection at the depot is offered."
               },
               "ar": {
                 "prompt": "مهلة الطلب",
@@ -757,7 +757,7 @@
                   "B",
                   "K"
                 ],
-                "why": "الإجابة المطابقة هي « L ». الدليل: توفر التعاونية الاستلام من المستودع."
+                "why": "بالنسبة إلى «مهلة الطلب»، الإجابة هي «L». الدليل: توفر التعاونية الاستلام من المستودع."
               }
             }
           },
@@ -780,7 +780,7 @@
               "A"
             ],
             "answer": 9,
-            "why": "Die passende Antwort lautet „K“. Beleg: Leere Kisten können zurückgesandt werden.",
+            "why": "Zur Frage „Leere Kisten können zurückgesandt werden.“ passt „K“. Die entscheidende Stelle lautet: „Leere Kisten können zurückgesandt werden.“.",
             "evidence": "Leere Kisten können zurückgesandt werden.",
             "translations": {
               "fr": {
@@ -800,7 +800,7 @@
                   "F",
                   "A"
                 ],
-                "why": "La réponse correspondante est « K ». Passage : Les caisses vides peuvent être renvoyées."
+                "why": "Pour « Les caisses vides peuvent être renvoyées. », la réponse est « K ». Passage : Les caisses vides peuvent être renvoyées."
               },
               "en": {
                 "prompt": "Empty crates can be returned.",
@@ -819,7 +819,7 @@
                   "F",
                   "A"
                 ],
-                "why": "The matching answer is « K ». Evidence: Empty crates can be returned."
+                "why": "For “Empty crates can be returned.”, the answer is “K”. Evidence: Empty crates can be returned."
               },
               "ar": {
                 "prompt": "يمكن إعادة الصناديق الفارغة.",
@@ -838,7 +838,7 @@
                   "F",
                   "A"
                 ],
-                "why": "الإجابة المطابقة هي « K ». الدليل: يمكن إعادة الصناديق الفارغة."
+                "why": "بالنسبة إلى «يمكن إعادة الصناديق الفارغة.»، الإجابة هي «K». الدليل: يمكن إعادة الصناديق الفارغة."
               }
             }
           },
@@ -861,7 +861,7 @@
               "E"
             ],
             "answer": 5,
-            "why": "Die passende Antwort lautet „C“. Beleg: Die Rechnung liegt digital vor.",
+            "why": "Zur Frage „Die Rechnung liegt digital vor.“ passt „C“. Die entscheidende Stelle lautet: „Die Rechnung liegt digital vor.“.",
             "evidence": "Die Rechnung liegt digital vor.",
             "translations": {
               "fr": {
@@ -881,7 +881,7 @@
                   "I",
                   "E"
                 ],
-                "why": "La réponse correspondante est « C ». Passage : La facture est numérique."
+                "why": "Pour « La facture est numérique. », la réponse est « C ». Passage : La facture est numérique."
               },
               "en": {
                 "prompt": "The invoice is digital.",
@@ -900,7 +900,7 @@
                   "I",
                   "E"
                 ],
-                "why": "The matching answer is « C ». Evidence: The invoice is digital."
+                "why": "For “The invoice is digital.”, the answer is “C”. Evidence: The invoice is digital."
               },
               "ar": {
                 "prompt": "الفاتورة رقمية.",
@@ -919,7 +919,7 @@
                   "I",
                   "E"
                 ],
-                "why": "الإجابة المطابقة هي « C ». الدليل: الفاتورة رقمية."
+                "why": "بالنسبة إلى «الفاتورة رقمية.»، الإجابة هي «C». الدليل: الفاتورة رقمية."
               }
             }
           },
@@ -942,7 +942,7 @@
               "F"
             ],
             "answer": 6,
-            "why": "Die passende Antwort lautet „E“. Beleg: Mehrwegkisten lohnen sich bei Rückgabe.",
+            "why": "Zur Frage „Mehrwegkisten lohnen sich bei Rückgabe.“ passt „E“. Die entscheidende Stelle lautet: „Mehrwegkisten lohnen sich bei Rückgabe.“.",
             "evidence": "Mehrwegkisten lohnen sich bei Rückgabe.",
             "translations": {
               "fr": {
@@ -962,7 +962,7 @@
                   "J",
                   "F"
                 ],
-                "why": "La réponse correspondante est « E ». Passage : Le réemploi vaut la peine avec retour."
+                "why": "Pour « Le réemploi vaut la peine avec retour. », la réponse est « E ». Passage : Le réemploi vaut la peine avec retour."
               },
               "en": {
                 "prompt": "Reusable crates pay off when returned.",
@@ -981,7 +981,7 @@
                   "J",
                   "F"
                 ],
-                "why": "The matching answer is « E ». Evidence: Reusable crates pay off when returned."
+                "why": "For “Reusable crates pay off when returned.”, the answer is “E”. Evidence: Reusable crates pay off when returned."
               },
               "ar": {
                 "prompt": "تجدي الصناديق عند إرجاعها.",
@@ -1000,7 +1000,7 @@
                   "J",
                   "F"
                 ],
-                "why": "الإجابة المطابقة هي « E ». الدليل: تجدي الصناديق عند إرجاعها."
+                "why": "بالنسبة إلى «تجدي الصناديق عند إرجاعها.»، الإجابة هي «E». الدليل: تجدي الصناديق عند إرجاعها."
               }
             }
           },
@@ -1023,7 +1023,7 @@
               "F"
             ],
             "answer": 12,
-            "why": "Die passende Antwort lautet „F“. Beleg: Tracking ersetzt keine Zustellbestätigung.",
+            "why": "Zur Frage „Tracking ersetzt keine Zustellbestätigung.“ passt „F“. Die entscheidende Stelle lautet: „Tracking ersetzt keine Zustellbestätigung.“.",
             "evidence": "Tracking ersetzt keine Zustellbestätigung.",
             "translations": {
               "fr": {
@@ -1043,7 +1043,7 @@
                   "H",
                   "F"
                 ],
-                "why": "La réponse correspondante est « F ». Passage : Le suivi ne remplace pas la preuve de livraison."
+                "why": "Pour « Le suivi ne remplace pas la preuve de livraison. », la réponse est « F ». Passage : Le suivi ne remplace pas la preuve de livraison."
               },
               "en": {
                 "prompt": "Tracking does not replace proof of delivery.",
@@ -1062,7 +1062,7 @@
                   "H",
                   "F"
                 ],
-                "why": "The matching answer is « F ». Evidence: Tracking does not replace proof of delivery."
+                "why": "For “Tracking does not replace proof of delivery.”, the answer is “F”. Evidence: Tracking does not replace proof of delivery."
               },
               "ar": {
                 "prompt": "التتبع لا يعوض إثبات التسليم.",
@@ -1081,7 +1081,7 @@
                   "H",
                   "F"
                 ],
-                "why": "الإجابة المطابقة هي « F ». الدليل: التتبع لا يعوض إثبات التسليم."
+                "why": "بالنسبة إلى «التتبع لا يعوض إثبات التسليم.»، الإجابة هي «F». الدليل: التتبع لا يعوض إثبات التسليم."
               }
             }
           },
@@ -1104,7 +1104,7 @@
               "E"
             ],
             "answer": 3,
-            "why": "Die passende Antwort lautet „X“. Beleg: Schäden sind binnen zwei Tagen zu melden. Leere Kisten können zurückgesandt werden. Die Rechnung liegt digital vor. Rücksendungen werden beim Eingang geprüft. Mehrwegkisten lohnen sich bei Rückgabe. Eine feste Bestellfrist erleichtert den Versand. Zwei Tage für Reklamationen sind knapp. Tracking ersetzt keine Zustellbestätigung. Digitale Rechnungen sollten herunterladbar sein. Kistenpfand macht Rückgabe attraktiver. Glas braucht zusätzliche Polsterung. Die Genossenschaft bietet eine Abholung am Lager an.",
+            "why": "Zur Frage „Ich suche einen Kurs zur Glasherstellung.“ passt „X“. Die entscheidende Stelle lautet: „Schäden sind binnen zwei Tagen zu melden. Leere Kisten können zurückgesandt werden. Die Rechnung liegt digital vor. Rücksendungen werden beim Eingang geprüft. Mehrwegkisten lohnen sich bei Rückgabe. Eine feste Bestellfrist erleichtert den Versand. Zwei Tage für Reklamationen sind knapp. Tracking ersetzt keine Zustellbestätigung. Digitale Rechnungen sollten herunterladbar sein. Kistenpfand macht Rückgabe attraktiver. Glas braucht zusätzliche Polsterung. Die Genossenschaft bietet eine Abholung am Lager an.“.",
             "evidence": "Schäden sind binnen zwei Tagen zu melden. Leere Kisten können zurückgesandt werden. Die Rechnung liegt digital vor. Rücksendungen werden beim Eingang geprüft. Mehrwegkisten lohnen sich bei Rückgabe. Eine feste Bestellfrist erleichtert den Versand. Zwei Tage für Reklamationen sind knapp. Tracking ersetzt keine Zustellbestätigung. Digitale Rechnungen sollten herunterladbar sein. Kistenpfand macht Rückgabe attraktiver. Glas braucht zusätzliche Polsterung. Die Genossenschaft bietet eine Abholung am Lager an.",
             "translations": {
               "fr": {
@@ -1124,7 +1124,7 @@
                   "F",
                   "E"
                 ],
-                "why": "La réponse correspondante est « X ». Passage : Les dégâts se signalent sous deux jours. Les caisses vides peuvent être renvoyées. La facture est numérique. Les retours sont contrôlés à réception. Le réemploi vaut la peine avec retour. Une échéance fixe facilite l’envoi. Deux jours pour réclamer sont courts. Le suivi ne remplace pas la preuve de livraison. Les factures doivent être téléchargeables. Une consigne encourage le retour. Le verre exige un rembourrage. La coopérative propose un retrait au dépôt."
+                "why": "Pour « Je cherche un cours sur le verre. », la réponse est « X ». Passage : Les dégâts se signalent sous deux jours. Les caisses vides peuvent être renvoyées. La facture est numérique. Les retours sont contrôlés à réception. Le réemploi vaut la peine avec retour. Une échéance fixe facilite l’envoi. Deux jours pour réclamer sont courts. Le suivi ne remplace pas la preuve de livraison. Les factures doivent être téléchargeables. Une consigne encourage le retour. Le verre exige un rembourrage. La coopérative propose un retrait au dépôt."
               },
               "en": {
                 "prompt": "I seek a glassmaking course.",
@@ -1143,7 +1143,7 @@
                   "F",
                   "E"
                 ],
-                "why": "The matching answer is « X ». Evidence: Damage must be reported within two days. Empty crates can be returned. The invoice is digital. Returns are checked on arrival. Reusable crates pay off when returned. A fixed cutoff helps shipping. Two days for claims is short. Tracking does not replace proof of delivery. Digital invoices should be downloadable. A deposit encourages returns. Glass needs extra padding. Collection at the depot is offered."
+                "why": "For “I seek a glassmaking course.”, the answer is “X”. Evidence: Damage must be reported within two days. Empty crates can be returned. The invoice is digital. Returns are checked on arrival. Reusable crates pay off when returned. A fixed cutoff helps shipping. Two days for claims is short. Tracking does not replace proof of delivery. Digital invoices should be downloadable. A deposit encourages returns. Glass needs extra padding. Collection at the depot is offered."
               },
               "ar": {
                 "prompt": "أبحث عن دورة لصناعة الزجاج.",
@@ -1162,7 +1162,7 @@
                   "F",
                   "E"
                 ],
-                "why": "الإجابة المطابقة هي « X ». الدليل: يبلغ عن الضرر خلال يومين. يمكن إعادة الصناديق الفارغة. الفاتورة رقمية. تفحص المرتجعات عند الوصول. تجدي الصناديق عند إرجاعها. يسهل الموعد الثابت الشحن. يومان للشكاوى مدة قصيرة. التتبع لا يعوض إثبات التسليم. ينبغي إتاحة تنزيل الفواتير. يشجع التأمين الإرجاع. يحتاج الزجاج حشوا إضافيا. توفر التعاونية الاستلام من المستودع."
+                "why": "بالنسبة إلى «أبحث عن دورة لصناعة الزجاج.»، الإجابة هي «X». الدليل: يبلغ عن الضرر خلال يومين. يمكن إعادة الصناديق الفارغة. الفاتورة رقمية. تفحص المرتجعات عند الوصول. تجدي الصناديق عند إرجاعها. يسهل الموعد الثابت الشحن. يومان للشكاوى مدة قصيرة. التتبع لا يعوض إثبات التسليم. ينبغي إتاحة تنزيل الفواتير. يشجع التأمين الإرجاع. يحتاج الزجاج حشوا إضافيا. توفر التعاونية الاستلام من المستودع."
               }
             }
           },
@@ -1185,7 +1185,7 @@
               "H"
             ],
             "answer": 9,
-            "why": "Die passende Antwort lautet „G“. Beleg: Zwei Tage für Reklamationen sind knapp.",
+            "why": "Zur Frage „Zwei Tage für Reklamationen sind knapp.“ passt „G“. Die entscheidende Stelle lautet: „Zwei Tage für Reklamationen sind knapp.“.",
             "evidence": "Zwei Tage für Reklamationen sind knapp.",
             "translations": {
               "fr": {
@@ -1205,7 +1205,7 @@
                   "L",
                   "H"
                 ],
-                "why": "La réponse correspondante est « G ». Passage : Deux jours pour réclamer sont courts."
+                "why": "Pour « Deux jours pour réclamer sont courts. », la réponse est « G ». Passage : Deux jours pour réclamer sont courts."
               },
               "en": {
                 "prompt": "Two days for claims is short.",
@@ -1224,7 +1224,7 @@
                   "L",
                   "H"
                 ],
-                "why": "The matching answer is « G ». Evidence: Two days for claims is short."
+                "why": "For “Two days for claims is short.”, the answer is “G”. Evidence: Two days for claims is short."
               },
               "ar": {
                 "prompt": "يومان للشكاوى مدة قصيرة.",
@@ -1243,7 +1243,7 @@
                   "L",
                   "H"
                 ],
-                "why": "الإجابة المطابقة هي « G ». الدليل: يومان للشكاوى مدة قصيرة."
+                "why": "بالنسبة إلى «يومان للشكاوى مدة قصيرة.»، الإجابة هي «G». الدليل: يومان للشكاوى مدة قصيرة."
               }
             }
           },
@@ -1266,7 +1266,7 @@
               "K"
             ],
             "answer": 10,
-            "why": "Die passende Antwort lautet „H“. Beleg: Schäden sind binnen zwei Tagen zu melden.",
+            "why": "Zur Frage „Schäden sind binnen zwei Tagen zu melden.“ passt „H“. Die entscheidende Stelle lautet: „Schäden sind binnen zwei Tagen zu melden.“.",
             "evidence": "Schäden sind binnen zwei Tagen zu melden.",
             "translations": {
               "fr": {
@@ -1286,7 +1286,7 @@
                   "L",
                   "K"
                 ],
-                "why": "La réponse correspondante est « H ». Passage : Les dégâts se signalent sous deux jours."
+                "why": "Pour « Les dégâts se signalent sous deux jours. », la réponse est « H ». Passage : Les dégâts se signalent sous deux jours."
               },
               "en": {
                 "prompt": "Damage must be reported within two days.",
@@ -1305,7 +1305,7 @@
                   "L",
                   "K"
                 ],
-                "why": "The matching answer is « H ». Evidence: Damage must be reported within two days."
+                "why": "For “Damage must be reported within two days.”, the answer is “H”. Evidence: Damage must be reported within two days."
               },
               "ar": {
                 "prompt": "يبلغ عن الضرر خلال يومين.",
@@ -1324,7 +1324,7 @@
                   "L",
                   "K"
                 ],
-                "why": "الإجابة المطابقة هي « H ». الدليل: يبلغ عن الضرر خلال يومين."
+                "why": "بالنسبة إلى «يبلغ عن الضرر خلال يومين.»، الإجابة هي «H». الدليل: يبلغ عن الضرر خلال يومين."
               }
             }
           },
@@ -1347,7 +1347,7 @@
               "K"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „A“. Beleg: Eine feste Bestellfrist erleichtert den Versand.",
+            "why": "Zur Frage „Eine feste Bestellfrist erleichtert den Versand.“ passt „A“. Die entscheidende Stelle lautet: „Eine feste Bestellfrist erleichtert den Versand.“.",
             "evidence": "Eine feste Bestellfrist erleichtert den Versand.",
             "translations": {
               "fr": {
@@ -1367,7 +1367,7 @@
                   "C",
                   "K"
                 ],
-                "why": "La réponse correspondante est « A ». Passage : Une échéance fixe facilite l’envoi."
+                "why": "Pour « Une échéance fixe facilite l’envoi. », la réponse est « A ». Passage : Une échéance fixe facilite l’envoi."
               },
               "en": {
                 "prompt": "A fixed cutoff helps shipping.",
@@ -1386,7 +1386,7 @@
                   "C",
                   "K"
                 ],
-                "why": "The matching answer is « A ». Evidence: A fixed cutoff helps shipping."
+                "why": "For “A fixed cutoff helps shipping.”, the answer is “A”. Evidence: A fixed cutoff helps shipping."
               },
               "ar": {
                 "prompt": "يسهل الموعد الثابت الشحن.",
@@ -1405,7 +1405,7 @@
                   "C",
                   "K"
                 ],
-                "why": "الإجابة المطابقة هي « A ». الدليل: يسهل الموعد الثابت الشحن."
+                "why": "بالنسبة إلى «يسهل الموعد الثابت الشحن.»، الإجابة هي «A». الدليل: يسهل الموعد الثابت الشحن."
               }
             }
           },
@@ -1428,7 +1428,7 @@
               "J"
             ],
             "answer": 10,
-            "why": "Die passende Antwort lautet „X“. Beleg: Schäden sind binnen zwei Tagen zu melden. Leere Kisten können zurückgesandt werden. Die Rechnung liegt digital vor. Rücksendungen werden beim Eingang geprüft. Mehrwegkisten lohnen sich bei Rückgabe. Eine feste Bestellfrist erleichtert den Versand. Zwei Tage für Reklamationen sind knapp. Tracking ersetzt keine Zustellbestätigung. Digitale Rechnungen sollten herunterladbar sein. Kistenpfand macht Rückgabe attraktiver. Glas braucht zusätzliche Polsterung. Die Genossenschaft bietet eine Abholung am Lager an.",
+            "why": "Zur Frage „Ich möchte Obst direkt vom Hof kaufen.“ passt „X“. Die entscheidende Stelle lautet: „Schäden sind binnen zwei Tagen zu melden. Leere Kisten können zurückgesandt werden. Die Rechnung liegt digital vor. Rücksendungen werden beim Eingang geprüft. Mehrwegkisten lohnen sich bei Rückgabe. Eine feste Bestellfrist erleichtert den Versand. Zwei Tage für Reklamationen sind knapp. Tracking ersetzt keine Zustellbestätigung. Digitale Rechnungen sollten herunterladbar sein. Kistenpfand macht Rückgabe attraktiver. Glas braucht zusätzliche Polsterung. Die Genossenschaft bietet eine Abholung am Lager an.“.",
             "evidence": "Schäden sind binnen zwei Tagen zu melden. Leere Kisten können zurückgesandt werden. Die Rechnung liegt digital vor. Rücksendungen werden beim Eingang geprüft. Mehrwegkisten lohnen sich bei Rückgabe. Eine feste Bestellfrist erleichtert den Versand. Zwei Tage für Reklamationen sind knapp. Tracking ersetzt keine Zustellbestätigung. Digitale Rechnungen sollten herunterladbar sein. Kistenpfand macht Rückgabe attraktiver. Glas braucht zusätzliche Polsterung. Die Genossenschaft bietet eine Abholung am Lager an.",
             "translations": {
               "fr": {
@@ -1448,7 +1448,7 @@
                   "F",
                   "J"
                 ],
-                "why": "La réponse correspondante est « X ». Passage : Les dégâts se signalent sous deux jours. Les caisses vides peuvent être renvoyées. La facture est numérique. Les retours sont contrôlés à réception. Le réemploi vaut la peine avec retour. Une échéance fixe facilite l’envoi. Deux jours pour réclamer sont courts. Le suivi ne remplace pas la preuve de livraison. Les factures doivent être téléchargeables. Une consigne encourage le retour. Le verre exige un rembourrage. La coopérative propose un retrait au dépôt."
+                "why": "Pour « Je veux acheter des fruits à la ferme. », la réponse est « X ». Passage : Les dégâts se signalent sous deux jours. Les caisses vides peuvent être renvoyées. La facture est numérique. Les retours sont contrôlés à réception. Le réemploi vaut la peine avec retour. Une échéance fixe facilite l’envoi. Deux jours pour réclamer sont courts. Le suivi ne remplace pas la preuve de livraison. Les factures doivent être téléchargeables. Une consigne encourage le retour. Le verre exige un rembourrage. La coopérative propose un retrait au dépôt."
               },
               "en": {
                 "prompt": "I want to buy fruit at the farm.",
@@ -1467,7 +1467,7 @@
                   "F",
                   "J"
                 ],
-                "why": "The matching answer is « X ». Evidence: Damage must be reported within two days. Empty crates can be returned. The invoice is digital. Returns are checked on arrival. Reusable crates pay off when returned. A fixed cutoff helps shipping. Two days for claims is short. Tracking does not replace proof of delivery. Digital invoices should be downloadable. A deposit encourages returns. Glass needs extra padding. Collection at the depot is offered."
+                "why": "For “I want to buy fruit at the farm.”, the answer is “X”. Evidence: Damage must be reported within two days. Empty crates can be returned. The invoice is digital. Returns are checked on arrival. Reusable crates pay off when returned. A fixed cutoff helps shipping. Two days for claims is short. Tracking does not replace proof of delivery. Digital invoices should be downloadable. A deposit encourages returns. Glass needs extra padding. Collection at the depot is offered."
               },
               "ar": {
                 "prompt": "أريد شراء الفاكهة من المزرعة.",
@@ -1486,7 +1486,7 @@
                   "F",
                   "J"
                 ],
-                "why": "الإجابة المطابقة هي « X ». الدليل: يبلغ عن الضرر خلال يومين. يمكن إعادة الصناديق الفارغة. الفاتورة رقمية. تفحص المرتجعات عند الوصول. تجدي الصناديق عند إرجاعها. يسهل الموعد الثابت الشحن. يومان للشكاوى مدة قصيرة. التتبع لا يعوض إثبات التسليم. ينبغي إتاحة تنزيل الفواتير. يشجع التأمين الإرجاع. يحتاج الزجاج حشوا إضافيا. توفر التعاونية الاستلام من المستودع."
+                "why": "بالنسبة إلى «أريد شراء الفاكهة من المزرعة.»، الإجابة هي «X». الدليل: يبلغ عن الضرر خلال يومين. يمكن إعادة الصناديق الفارغة. الفاتورة رقمية. تفحص المرتجعات عند الوصول. تجدي الصناديق عند إرجاعها. يسهل الموعد الثابت الشحن. يومان للشكاوى مدة قصيرة. التتبع لا يعوض إثبات التسليم. ينبغي إتاحة تنزيل الفواتير. يشجع التأمين الإرجاع. يحتاج الزجاج حشوا إضافيا. توفر التعاونية الاستلام من المستودع."
               }
             }
           }
@@ -3045,7 +3045,7 @@
               "Richtig"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Ein Repair-Café öffnet jeden zweiten Donnerstag. Besucher bringen Kleingeräte und Ersatzteile selbst mit.",
+            "why": "Zur Frage „Ein Repair-Café öffnet jeden zweiten Donnerstag. Besucher bringen Kleingeräte und Ersatzteile selbst mit.“ passt „Richtig“. Die entscheidende Stelle lautet: „Ein Repair-Café öffnet jeden zweiten Donnerstag. Besucher bringen Kleingeräte und Ersatzteile selbst mit.“.",
             "evidence": "Ein Repair-Café öffnet jeden zweiten Donnerstag. Besucher bringen Kleingeräte und Ersatzteile selbst mit.",
             "translations": {
               "fr": {
@@ -3054,7 +3054,7 @@
                   "Faux",
                   "Vrai"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : Le café réparation ouvre un jeudi sur deux. Apportez petits appareils et pièces."
+                "why": "Pour « Le café réparation ouvre un jeudi sur deux. Apportez petits appareils et pièces. », la réponse est « Vrai ». Passage : Le café réparation ouvre un jeudi sur deux. Apportez petits appareils et pièces."
               },
               "en": {
                 "prompt": "The repair café opens every other Thursday. Bring small devices and parts.",
@@ -3062,7 +3062,7 @@
                   "False",
                   "True"
                 ],
-                "why": "The matching answer is « True ». Evidence: The repair café opens every other Thursday. Bring small devices and parts."
+                "why": "For “The repair café opens every other Thursday. Bring small devices and parts.”, the answer is “True”. Evidence: The repair café opens every other Thursday. Bring small devices and parts."
               },
               "ar": {
                 "prompt": "يفتح مقهى الإصلاح كل خميس ثان ويحضر الزوار الأجهزة والقطع.",
@@ -3070,7 +3070,7 @@
                   "خطأ",
                   "صحيح"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يفتح مقهى الإصلاح كل خميس ثان ويحضر الزوار الأجهزة والقطع."
+                "why": "بالنسبة إلى «يفتح مقهى الإصلاح كل خميس ثان ويحضر الزوار الأجهزة والقطع.»، الإجابة هي «صحيح». الدليل: يفتح مقهى الإصلاح كل خميس ثان ويحضر الزوار الأجهزة والقطع."
               }
             }
           },
@@ -3082,7 +3082,7 @@
               "Falsch"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Falsch“. Beleg: Die Stadt verteilt ab Montag kostenlose Säcke für Gartenabfälle. Sie sind im Bauhof abzuholen.",
+            "why": "Zur Frage „Die Säcke kosten zwei Euro pro Stück.“ passt „Falsch“. Die entscheidende Stelle lautet: „Die Stadt verteilt ab Montag kostenlose Säcke für Gartenabfälle. Sie sind im Bauhof abzuholen.“.",
             "evidence": "Die Stadt verteilt ab Montag kostenlose Säcke für Gartenabfälle. Sie sind im Bauhof abzuholen.",
             "translations": {
               "fr": {
@@ -3091,7 +3091,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Faux ». Passage : La ville distribue dès lundi des sacs gratuits au dépôt municipal."
+                "why": "Pour « Les sacs coûtent deux euros pièce. », la réponse est « Faux ». Passage : La ville distribue dès lundi des sacs gratuits au dépôt municipal."
               },
               "en": {
                 "prompt": "The bags cost two euros each.",
@@ -3099,7 +3099,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « False ». Evidence: The town distributes free garden waste bags from Monday at the municipal yard."
+                "why": "For “The bags cost two euros each.”, the answer is “False”. Evidence: The town distributes free garden waste bags from Monday at the municipal yard."
               },
               "ar": {
                 "prompt": "يكلف الكيس يورويين.",
@@ -3107,7 +3107,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « خطأ ». الدليل: توزع المدينة أكياس نفايات الحديقة مجانا من الاثنين بالمستودع."
+                "why": "بالنسبة إلى «يكلف الكيس يورويين.»، الإجابة هي «خطأ». الدليل: توزع المدينة أكياس نفايات الحديقة مجانا من الاثنين بالمستودع."
               }
             }
           },
@@ -3119,7 +3119,7 @@
               "Richtig"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Ein neues Leitsystem im Bahnhof zeigt auch den barrierefreien Zugang zu jedem Gleis.",
+            "why": "Zur Frage „Ein neues Leitsystem im Bahnhof zeigt auch den barrierefreien Zugang zu jedem Gleis.“ passt „Richtig“. Die entscheidende Stelle lautet: „Ein neues Leitsystem im Bahnhof zeigt auch den barrierefreien Zugang zu jedem Gleis.“.",
             "evidence": "Ein neues Leitsystem im Bahnhof zeigt auch den barrierefreien Zugang zu jedem Gleis.",
             "translations": {
               "fr": {
@@ -3128,7 +3128,7 @@
                   "Faux",
                   "Vrai"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : La signalétique de la gare indique aussi l’accès sans marche à chaque voie."
+                "why": "Pour « La signalétique de la gare indique aussi l’accès sans marche à chaque voie. », la réponse est « Vrai ». Passage : La signalétique de la gare indique aussi l’accès sans marche à chaque voie."
               },
               "en": {
                 "prompt": "New station signs also show accessible routes to each platform.",
@@ -3136,7 +3136,7 @@
                   "False",
                   "True"
                 ],
-                "why": "The matching answer is « True ». Evidence: New station signs also show accessible routes to each platform."
+                "why": "For “New station signs also show accessible routes to each platform.”, the answer is “True”. Evidence: New station signs also show accessible routes to each platform."
               },
               "ar": {
                 "prompt": "توضح إشارات المحطة أيضا الوصول الميسر لكل رصيف.",
@@ -3144,7 +3144,7 @@
                   "خطأ",
                   "صحيح"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: توضح إشارات المحطة أيضا الوصول الميسر لكل رصيف."
+                "why": "بالنسبة إلى «توضح إشارات المحطة أيضا الوصول الميسر لكل رصيف.»، الإجابة هي «صحيح». الدليل: توضح إشارات المحطة أيضا الوصول الميسر لكل رصيف."
               }
             }
           },
@@ -3156,7 +3156,7 @@
               "Falsch"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Falsch“. Beleg: Die Theaterkasse bleibt am Feiertag geschlossen. Online gekaufte Karten können ausgedruckt werden.",
+            "why": "Zur Frage „Die Theaterkasse ist am Feiertag geöffnet.“ passt „Falsch“. Die entscheidende Stelle lautet: „Die Theaterkasse bleibt am Feiertag geschlossen. Online gekaufte Karten können ausgedruckt werden.“.",
             "evidence": "Die Theaterkasse bleibt am Feiertag geschlossen. Online gekaufte Karten können ausgedruckt werden.",
             "translations": {
               "fr": {
@@ -3165,7 +3165,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Faux ». Passage : La billetterie ferme le jour férié. Les billets en ligne sont imprimables."
+                "why": "Pour « La billetterie ouvre le jour férié. », la réponse est « Faux ». Passage : La billetterie ferme le jour férié. Les billets en ligne sont imprimables."
               },
               "en": {
                 "prompt": "The box office opens on the holiday.",
@@ -3173,7 +3173,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « False ». Evidence: The box office closes on the holiday. Online tickets can be printed."
+                "why": "For “The box office opens on the holiday.”, the answer is “False”. Evidence: The box office closes on the holiday. Online tickets can be printed."
               },
               "ar": {
                 "prompt": "يفتح شباك المسرح في العطلة.",
@@ -3181,7 +3181,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « خطأ ». الدليل: يغلق شباك المسرح في العطلة ويمكن طباعة التذاكر الإلكترونية."
+                "why": "بالنسبة إلى «يفتح شباك المسرح في العطلة.»، الإجابة هي «خطأ». الدليل: يغلق شباك المسرح في العطلة ويمكن طباعة التذاكر الإلكترونية."
               }
             }
           },
@@ -3193,7 +3193,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Die Stadt bietet im August kostenlose Führungen durch das Wasserwerk an. Die Plätze sind begrenzt.",
+            "why": "Zur Frage „Die Stadt bietet im August kostenlose Führungen durch das Wasserwerk an. Die Plätze sind begrenzt.“ passt „Richtig“. Die entscheidende Stelle lautet: „Die Stadt bietet im August kostenlose Führungen durch das Wasserwerk an. Die Plätze sind begrenzt.“.",
             "evidence": "Die Stadt bietet im August kostenlose Führungen durch das Wasserwerk an. Die Plätze sind begrenzt.",
             "translations": {
               "fr": {
@@ -3202,7 +3202,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : La ville propose en août des visites gratuites de la station d’eau, sur places limitées."
+                "why": "Pour « La ville propose en août des visites gratuites de la station d’eau, sur places limitées. », la réponse est « Vrai ». Passage : La ville propose en août des visites gratuites de la station d’eau, sur places limitées."
               },
               "en": {
                 "prompt": "The town offers free waterworks tours in August, with limited places.",
@@ -3210,7 +3210,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « True ». Evidence: The town offers free waterworks tours in August, with limited places."
+                "why": "For “The town offers free waterworks tours in August, with limited places.”, the answer is “True”. Evidence: The town offers free waterworks tours in August, with limited places."
               },
               "ar": {
                 "prompt": "تقدم المدينة جولات مجانية لمحطة المياه في أغسطس بأماكن محدودة.",
@@ -3218,7 +3218,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تقدم المدينة جولات مجانية لمحطة المياه في أغسطس بأماكن محدودة."
+                "why": "بالنسبة إلى «تقدم المدينة جولات مجانية لمحطة المياه في أغسطس بأماكن محدودة.»، الإجابة هي «صحيح». الدليل: تقدم المدينة جولات مجانية لمحطة المياه في أغسطس بأماكن محدودة."
               }
             }
           }
@@ -3257,7 +3257,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Bestellungen werden bis zwölf Uhr gesammelt.",
+            "why": "Zur Frage „Bestellungen werden bis zwölf Uhr gesammelt.“ passt „Richtig“. Die entscheidende Stelle lautet: „Bestellungen werden bis zwölf Uhr gesammelt.“.",
             "evidence": "Bestellungen werden bis zwölf Uhr gesammelt.",
             "translations": {
               "fr": {
@@ -3266,7 +3266,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : Les commandes sont réunies avant midi."
+                "why": "Pour « Les commandes sont réunies avant midi. », la réponse est « Vrai ». Passage : Les commandes sont réunies avant midi."
               },
               "en": {
                 "prompt": "Orders are collected until noon.",
@@ -3274,7 +3274,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « True ». Evidence: Orders are collected until noon."
+                "why": "For “Orders are collected until noon.”, the answer is “True”. Evidence: Orders are collected until noon."
               },
               "ar": {
                 "prompt": "تجمع الطلبات حتى الظهر.",
@@ -3282,7 +3282,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تجمع الطلبات حتى الظهر."
+                "why": "بالنسبة إلى «تجمع الطلبات حتى الظهر.»، الإجابة هي «صحيح». الدليل: تجمع الطلبات حتى الظهر."
               }
             }
           },
@@ -3294,7 +3294,7 @@
               "Richtig"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Falsch“. Beleg: Der Versand erfolgt am nächsten Tag.",
+            "why": "Zur Frage „Der Versand erfolgt noch am selben Tag.“ passt „Falsch“. Die entscheidende Stelle lautet: „Der Versand erfolgt am nächsten Tag.“.",
             "evidence": "Der Versand erfolgt am nächsten Tag.",
             "translations": {
               "fr": {
@@ -3303,7 +3303,7 @@
                   "Faux",
                   "Vrai"
                 ],
-                "why": "La réponse correspondante est « Faux ». Passage : L’envoi se fait le lendemain."
+                "why": "Pour « L’envoi a lieu le jour même. », la réponse est « Faux ». Passage : L’envoi se fait le lendemain."
               },
               "en": {
                 "prompt": "Shipping takes place the same day.",
@@ -3311,7 +3311,7 @@
                   "False",
                   "True"
                 ],
-                "why": "The matching answer is « False ». Evidence: Shipping takes place the next day."
+                "why": "For “Shipping takes place the same day.”, the answer is “False”. Evidence: Shipping takes place the next day."
               },
               "ar": {
                 "prompt": "يشحن في اليوم نفسه.",
@@ -3319,7 +3319,7 @@
                   "خطأ",
                   "صحيح"
                 ],
-                "why": "الإجابة المطابقة هي « خطأ ». الدليل: يتم الشحن في اليوم التالي."
+                "why": "بالنسبة إلى «يشحن في اليوم نفسه.»، الإجابة هي «خطأ». الدليل: يتم الشحن في اليوم التالي."
               }
             }
           },
@@ -3331,7 +3331,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Glas wird in Mehrwegkisten verpackt.",
+            "why": "Zur Frage „Glas wird in Mehrwegkisten verpackt.“ passt „Richtig“. Die entscheidende Stelle lautet: „Glas wird in Mehrwegkisten verpackt.“.",
             "evidence": "Glas wird in Mehrwegkisten verpackt.",
             "translations": {
               "fr": {
@@ -3340,7 +3340,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : Le verre est emballé en caisses réutilisables."
+                "why": "Pour « Le verre est emballé en caisses réutilisables. », la réponse est « Vrai ». Passage : Le verre est emballé en caisses réutilisables."
               },
               "en": {
                 "prompt": "Glass goes in reusable crates.",
@@ -3348,7 +3348,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « True ». Evidence: Glass goes in reusable crates."
+                "why": "For “Glass goes in reusable crates.”, the answer is “True”. Evidence: Glass goes in reusable crates."
               },
               "ar": {
                 "prompt": "يوضع الزجاج في صناديق معادة.",
@@ -3356,7 +3356,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يوضع الزجاج في صناديق معادة."
+                "why": "بالنسبة إلى «يوضع الزجاج في صناديق معادة.»، الإجابة هي «صحيح». الدليل: يوضع الزجاج في صناديق معادة."
               }
             }
           },
@@ -3368,7 +3368,7 @@
               "Falsch"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Falsch“. Beleg: Die Kisten werden separat berechnet.",
+            "why": "Zur Frage „Die Kisten sind im Warenpreis enthalten.“ passt „Falsch“. Die entscheidende Stelle lautet: „Die Kisten werden separat berechnet.“.",
             "evidence": "Die Kisten werden separat berechnet.",
             "translations": {
               "fr": {
@@ -3377,7 +3377,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Faux ». Passage : Les caisses sont facturées séparément."
+                "why": "Pour « Les caisses sont comprises dans le prix. », la réponse est « Faux ». Passage : Les caisses sont facturées séparément."
               },
               "en": {
                 "prompt": "Crates are included in the price.",
@@ -3385,7 +3385,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « False ». Evidence: Crates are charged separately."
+                "why": "For “Crates are included in the price.”, the answer is “False”. Evidence: Crates are charged separately."
               },
               "ar": {
                 "prompt": "الصناديق مشمولة بالسعر.",
@@ -3393,7 +3393,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تحاسب الصناديق منفصلة."
+                "why": "بالنسبة إلى «الصناديق مشمولة بالسعر.»، الإجابة هي «خطأ». الدليل: تحاسب الصناديق منفصلة."
               }
             }
           },
@@ -3405,7 +3405,7 @@
               "Richtig"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Sendungen lassen sich online verfolgen.",
+            "why": "Zur Frage „Sendungen lassen sich online verfolgen.“ passt „Richtig“. Die entscheidende Stelle lautet: „Sendungen lassen sich online verfolgen.“.",
             "evidence": "Sendungen lassen sich online verfolgen.",
             "translations": {
               "fr": {
@@ -3414,7 +3414,7 @@
                   "Faux",
                   "Vrai"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : Les envois sont suivis en ligne."
+                "why": "Pour « Les envois sont suivis en ligne. », la réponse est « Vrai ». Passage : Les envois sont suivis en ligne."
               },
               "en": {
                 "prompt": "Shipments can be tracked online.",
@@ -3422,7 +3422,7 @@
                   "False",
                   "True"
                 ],
-                "why": "The matching answer is « True ». Evidence: Shipments can be tracked online."
+                "why": "For “Shipments can be tracked online.”, the answer is “True”. Evidence: Shipments can be tracked online."
               },
               "ar": {
                 "prompt": "تتبع الشحنات إلكترونيا.",
@@ -3430,7 +3430,7 @@
                   "خطأ",
                   "صحيح"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تتبع الشحنات إلكترونيا."
+                "why": "بالنسبة إلى «تتبع الشحنات إلكترونيا.»، الإجابة هي «صحيح». الدليل: تتبع الشحنات إلكترونيا."
               }
             }
           },
@@ -3442,7 +3442,7 @@
               "Richtig"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Falsch“. Beleg: Reklamationen gehen an den Vertrieb.",
+            "why": "Zur Frage „Reklamationen gehen an die Buchhaltung.“ passt „Falsch“. Die entscheidende Stelle lautet: „Reklamationen gehen an den Vertrieb.“.",
             "evidence": "Reklamationen gehen an den Vertrieb.",
             "translations": {
               "fr": {
@@ -3451,7 +3451,7 @@
                   "Faux",
                   "Vrai"
                 ],
-                "why": "La réponse correspondante est « Faux ». Passage : Les réclamations vont au service commercial."
+                "why": "Pour « Les réclamations vont à la comptabilité. », la réponse est « Faux ». Passage : Les réclamations vont au service commercial."
               },
               "en": {
                 "prompt": "Complaints go to accounting.",
@@ -3459,7 +3459,7 @@
                   "False",
                   "True"
                 ],
-                "why": "The matching answer is « False ». Evidence: Complaints go to sales."
+                "why": "For “Complaints go to accounting.”, the answer is “False”. Evidence: Complaints go to sales."
               },
               "ar": {
                 "prompt": "ترسل الشكاوى للمحاسبة.",
@@ -3467,7 +3467,7 @@
                   "خطأ",
                   "صحيح"
                 ],
-                "why": "الإجابة المطابقة هي « خطأ ». الدليل: ترسل الشكاوى للمبيعات."
+                "why": "بالنسبة إلى «ترسل الشكاوى للمحاسبة.»، الإجابة هي «خطأ». الدليل: ترسل الشكاوى للمبيعات."
               }
             }
           },
@@ -3479,7 +3479,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Schäden sind binnen zwei Tagen zu melden.",
+            "why": "Zur Frage „Schäden sind binnen zwei Tagen zu melden.“ passt „Richtig“. Die entscheidende Stelle lautet: „Schäden sind binnen zwei Tagen zu melden.“.",
             "evidence": "Schäden sind binnen zwei Tagen zu melden.",
             "translations": {
               "fr": {
@@ -3488,7 +3488,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : Les dégâts se signalent sous deux jours."
+                "why": "Pour « Les dégâts se signalent sous deux jours. », la réponse est « Vrai ». Passage : Les dégâts se signalent sous deux jours."
               },
               "en": {
                 "prompt": "Damage must be reported within two days.",
@@ -3496,7 +3496,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « True ». Evidence: Damage must be reported within two days."
+                "why": "For “Damage must be reported within two days.”, the answer is “True”. Evidence: Damage must be reported within two days."
               },
               "ar": {
                 "prompt": "يبلغ عن الضرر خلال يومين.",
@@ -3504,7 +3504,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يبلغ عن الضرر خلال يومين."
+                "why": "بالنسبة إلى «يبلغ عن الضرر خلال يومين.»، الإجابة هي «صحيح». الدليل: يبلغ عن الضرر خلال يومين."
               }
             }
           },
@@ -3516,7 +3516,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Leere Kisten können zurückgesandt werden.",
+            "why": "Zur Frage „Leere Kisten können zurückgesandt werden.“ passt „Richtig“. Die entscheidende Stelle lautet: „Leere Kisten können zurückgesandt werden.“.",
             "evidence": "Leere Kisten können zurückgesandt werden.",
             "translations": {
               "fr": {
@@ -3525,7 +3525,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : Les caisses vides peuvent être renvoyées."
+                "why": "Pour « Les caisses vides peuvent être renvoyées. », la réponse est « Vrai ». Passage : Les caisses vides peuvent être renvoyées."
               },
               "en": {
                 "prompt": "Empty crates can be returned.",
@@ -3533,7 +3533,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « True ». Evidence: Empty crates can be returned."
+                "why": "For “Empty crates can be returned.”, the answer is “True”. Evidence: Empty crates can be returned."
               },
               "ar": {
                 "prompt": "يمكن إعادة الصناديق الفارغة.",
@@ -3541,7 +3541,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يمكن إعادة الصناديق الفارغة."
+                "why": "بالنسبة إلى «يمكن إعادة الصناديق الفارغة.»، الإجابة هي «صحيح». الدليل: يمكن إعادة الصناديق الفارغة."
               }
             }
           },
@@ -3553,7 +3553,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Die Rechnung liegt digital vor.",
+            "why": "Zur Frage „Die Rechnung liegt digital vor.“ passt „Richtig“. Die entscheidende Stelle lautet: „Die Rechnung liegt digital vor.“.",
             "evidence": "Die Rechnung liegt digital vor.",
             "translations": {
               "fr": {
@@ -3562,7 +3562,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : La facture est numérique."
+                "why": "Pour « La facture est numérique. », la réponse est « Vrai ». Passage : La facture est numérique."
               },
               "en": {
                 "prompt": "The invoice is digital.",
@@ -3570,7 +3570,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « True ». Evidence: The invoice is digital."
+                "why": "For “The invoice is digital.”, the answer is “True”. Evidence: The invoice is digital."
               },
               "ar": {
                 "prompt": "الفاتورة رقمية.",
@@ -3578,7 +3578,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: الفاتورة رقمية."
+                "why": "بالنسبة إلى «الفاتورة رقمية.»، الإجابة هي «صحيح». الدليل: الفاتورة رقمية."
               }
             }
           },
@@ -3590,7 +3590,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Rücksendungen werden beim Eingang geprüft.",
+            "why": "Zur Frage „Rücksendungen werden beim Eingang geprüft.“ passt „Richtig“. Die entscheidende Stelle lautet: „Rücksendungen werden beim Eingang geprüft.“.",
             "evidence": "Rücksendungen werden beim Eingang geprüft.",
             "translations": {
               "fr": {
@@ -3599,7 +3599,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : Les retours sont contrôlés à réception."
+                "why": "Pour « Les retours sont contrôlés à réception. », la réponse est « Vrai ». Passage : Les retours sont contrôlés à réception."
               },
               "en": {
                 "prompt": "Returns are checked on arrival.",
@@ -3607,7 +3607,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « True ». Evidence: Returns are checked on arrival."
+                "why": "For “Returns are checked on arrival.”, the answer is “True”. Evidence: Returns are checked on arrival."
               },
               "ar": {
                 "prompt": "تفحص المرتجعات عند الوصول.",
@@ -3615,7 +3615,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تفحص المرتجعات عند الوصول."
+                "why": "بالنسبة إلى «تفحص المرتجعات عند الوصول.»، الإجابة هي «صحيح». الدليل: تفحص المرتجعات عند الوصول."
               }
             }
           }
@@ -3654,7 +3654,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Mehrwegkisten lohnen sich bei Rückgabe.",
+            "why": "Zur Frage „Mehrwegkisten lohnen sich bei Rückgabe.“ passt „Richtig“. Die entscheidende Stelle lautet: „Mehrwegkisten lohnen sich bei Rückgabe.“.",
             "evidence": "Mehrwegkisten lohnen sich bei Rückgabe.",
             "translations": {
               "fr": {
@@ -3663,7 +3663,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : Le réemploi vaut la peine avec retour."
+                "why": "Pour « Le réemploi vaut la peine avec retour. », la réponse est « Vrai ». Passage : Le réemploi vaut la peine avec retour."
               },
               "en": {
                 "prompt": "Reusable crates pay off when returned.",
@@ -3671,7 +3671,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « True ». Evidence: Reusable crates pay off when returned."
+                "why": "For “Reusable crates pay off when returned.”, the answer is “True”. Evidence: Reusable crates pay off when returned."
               },
               "ar": {
                 "prompt": "تجدي الصناديق عند إرجاعها.",
@@ -3679,7 +3679,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تجدي الصناديق عند إرجاعها."
+                "why": "بالنسبة إلى «تجدي الصناديق عند إرجاعها.»، الإجابة هي «صحيح». الدليل: تجدي الصناديق عند إرجاعها."
               }
             }
           },
@@ -3691,7 +3691,7 @@
               "Falsch"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Falsch“. Beleg: Eine feste Bestellfrist erleichtert den Versand.",
+            "why": "Zur Frage „Die Aussage „Eine feste Bestellfrist erleichtert den Versand.“ trifft nicht zu.“ passt „Falsch“. Die entscheidende Stelle lautet: „Eine feste Bestellfrist erleichtert den Versand.“.",
             "evidence": "Eine feste Bestellfrist erleichtert den Versand.",
             "translations": {
               "fr": {
@@ -3700,7 +3700,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Faux ». Passage : Une échéance fixe facilite l’envoi."
+                "why": "Pour « L’affirmation « Une échéance fixe facilite l’envoi. » est fausse. », la réponse est « Faux ». Passage : Une échéance fixe facilite l’envoi."
               },
               "en": {
                 "prompt": "The statement “A fixed cutoff helps shipping.” is false.",
@@ -3708,7 +3708,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « False ». Evidence: A fixed cutoff helps shipping."
+                "why": "For “The statement “A fixed cutoff helps shipping.” is false.”, the answer is “False”. Evidence: A fixed cutoff helps shipping."
               },
               "ar": {
                 "prompt": "العبارة «يسهل الموعد الثابت الشحن.» غير صحيحة.",
@@ -3716,7 +3716,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « خطأ ». الدليل: يسهل الموعد الثابت الشحن."
+                "why": "بالنسبة إلى «العبارة «يسهل الموعد الثابت الشحن.» غير صحيحة.»، الإجابة هي «خطأ». الدليل: يسهل الموعد الثابت الشحن."
               }
             }
           },
@@ -3728,7 +3728,7 @@
               "Falsch"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Zwei Tage für Reklamationen sind knapp.",
+            "why": "Zur Frage „Zwei Tage für Reklamationen sind knapp.“ passt „Richtig“. Die entscheidende Stelle lautet: „Zwei Tage für Reklamationen sind knapp.“.",
             "evidence": "Zwei Tage für Reklamationen sind knapp.",
             "translations": {
               "fr": {
@@ -3737,7 +3737,7 @@
                   "Vrai",
                   "Faux"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : Deux jours pour réclamer sont courts."
+                "why": "Pour « Deux jours pour réclamer sont courts. », la réponse est « Vrai ». Passage : Deux jours pour réclamer sont courts."
               },
               "en": {
                 "prompt": "Two days for claims is short.",
@@ -3745,7 +3745,7 @@
                   "True",
                   "False"
                 ],
-                "why": "The matching answer is « True ». Evidence: Two days for claims is short."
+                "why": "For “Two days for claims is short.”, the answer is “True”. Evidence: Two days for claims is short."
               },
               "ar": {
                 "prompt": "يومان للشكاوى مدة قصيرة.",
@@ -3753,7 +3753,7 @@
                   "صحيح",
                   "خطأ"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يومان للشكاوى مدة قصيرة."
+                "why": "بالنسبة إلى «يومان للشكاوى مدة قصيرة.»، الإجابة هي «صحيح». الدليل: يومان للشكاوى مدة قصيرة."
               }
             }
           },
@@ -3765,7 +3765,7 @@
               "Richtig"
             ],
             "answer": 0,
-            "why": "Die passende Antwort lautet „Falsch“. Beleg: Tracking ersetzt keine Zustellbestätigung.",
+            "why": "Zur Frage „Die Aussage „Tracking ersetzt keine Zustellbestätigung.“ trifft nicht zu.“ passt „Falsch“. Die entscheidende Stelle lautet: „Tracking ersetzt keine Zustellbestätigung.“.",
             "evidence": "Tracking ersetzt keine Zustellbestätigung.",
             "translations": {
               "fr": {
@@ -3774,7 +3774,7 @@
                   "Faux",
                   "Vrai"
                 ],
-                "why": "La réponse correspondante est « Faux ». Passage : Le suivi ne remplace pas la preuve de livraison."
+                "why": "Pour « L’affirmation « Le suivi ne remplace pas la preuve de livraison. » est fausse. », la réponse est « Faux ». Passage : Le suivi ne remplace pas la preuve de livraison."
               },
               "en": {
                 "prompt": "The statement “Tracking does not replace proof of delivery.” is false.",
@@ -3782,7 +3782,7 @@
                   "False",
                   "True"
                 ],
-                "why": "The matching answer is « False ». Evidence: Tracking does not replace proof of delivery."
+                "why": "For “The statement “Tracking does not replace proof of delivery.” is false.”, the answer is “False”. Evidence: Tracking does not replace proof of delivery."
               },
               "ar": {
                 "prompt": "العبارة «التتبع لا يعوض إثبات التسليم.» غير صحيحة.",
@@ -3790,7 +3790,7 @@
                   "خطأ",
                   "صحيح"
                 ],
-                "why": "الإجابة المطابقة هي « خطأ ». الدليل: التتبع لا يعوض إثبات التسليم."
+                "why": "بالنسبة إلى «العبارة «التتبع لا يعوض إثبات التسليم.» غير صحيحة.»، الإجابة هي «خطأ». الدليل: التتبع لا يعوض إثبات التسليم."
               }
             }
           },
@@ -3802,7 +3802,7 @@
               "Richtig"
             ],
             "answer": 1,
-            "why": "Die passende Antwort lautet „Richtig“. Beleg: Digitale Rechnungen sollten herunterladbar sein.",
+            "why": "Zur Frage „Digitale Rechnungen sollten herunterladbar sein.“ passt „Richtig“. Die entscheidende Stelle lautet: „Digitale Rechnungen sollten herunterladbar sein.“.",
             "evidence": "Digitale Rechnungen sollten herunterladbar sein.",
             "translations": {
               "fr": {
@@ -3811,7 +3811,7 @@
                   "Faux",
                   "Vrai"
                 ],
-                "why": "La réponse correspondante est « Vrai ». Passage : Les factures doivent être téléchargeables."
+                "why": "Pour « Les factures doivent être téléchargeables. », la réponse est « Vrai ». Passage : Les factures doivent être téléchargeables."
               },
               "en": {
                 "prompt": "Digital invoices should be downloadable.",
@@ -3819,7 +3819,7 @@
                   "False",
                   "True"
                 ],
-                "why": "The matching answer is « True ». Evidence: Digital invoices should be downloadable."
+                "why": "For “Digital invoices should be downloadable.”, the answer is “True”. Evidence: Digital invoices should be downloadable."
               },
               "ar": {
                 "prompt": "ينبغي إتاحة تنزيل الفواتير.",
@@ -3827,7 +3827,7 @@
                   "خطأ",
                   "صحيح"
                 ],
-                "why": "الإجابة المطابقة هي « صحيح ». الدليل: ينبغي إتاحة تنزيل الفواتير."
+                "why": "بالنسبة إلى «ينبغي إتاحة تنزيل الفواتير.»، الإجابة هي «صحيح». الدليل: ينبغي إتاحة تنزيل الفواتير."
               }
             }
           }

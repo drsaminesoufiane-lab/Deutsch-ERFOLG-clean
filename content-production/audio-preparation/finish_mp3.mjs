@@ -67,9 +67,19 @@ function limit(pcm,gain,ceilingDb=-5) {
   }
   return out
 }
-let gainDb=Math.min(-18-inputLufs,12), normalized=limit(stretched,10**(gainDb/20))
-let outputLufs=integratedLufs(normalized,rate),outputPeak=truePeakDb(normalized)
-if(!Number.isFinite(outputLufs)||Math.abs(outputLufs+18)>1)throw Error('Cannot reach -18 LUFS safely; review recording')
+// Limiting changes integrated loudness. Measure the limited signal and
+// search for the gain that actually reaches the target.
+let lo=-12,hi=12,gainDb=0,normalized,outputLufs,outputPeak
+for(let i=0;i<12;i++){
+  gainDb=(lo+hi)/2
+  normalized=limit(stretched,10**(gainDb/20))
+  outputLufs=integratedLufs(normalized,rate)
+  if(!Number.isFinite(outputLufs))throw Error('Silent limited recording')
+  if(Math.abs(outputLufs+18)<0.08)break
+  if(outputLufs < -18)lo=gainDb;else hi=gainDb
+}
+outputPeak=truePeakDb(normalized)
+if(Math.abs(outputLufs+18)>1 || outputPeak> -1)throw Error('Cannot reach -18 LUFS safely; review recording')
 const lame=vm.runInNewContext(fs.readFileSync(lamePath,'utf8')+'\n; lamejs',{})
 const encoder=new lame.Mp3Encoder(1,rate,64),chunks=[]
 for(let i=0;i<normalized.length;i+=1152){const x=encoder.encodeBuffer(normalized.subarray(i,i+1152));if(x.length)chunks.push(Buffer.from(x))}
