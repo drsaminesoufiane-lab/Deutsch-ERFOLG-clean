@@ -304,6 +304,21 @@ end $$;
 create trigger hearing_verified_publication before insert or update of published,content on de_exam_v8.revisions
  for each row execute function de_exam_v8.hearing_publish_guard();
 
+-- Preserve the production student-catalog repair on fresh installations too.
+-- Existing installations may already contain the corrected definition.
+do $catalog_repair$
+declare d text;
+ old_sql constant text := 'select coalesce(max(points),-1) into previous_best from de_exam_v8.rewards where student=u and model=r.model;';
+ new_sql constant text := 'select coalesce(max(score),-1) into previous_best from de_exam_v8.rewards where student=u and model=r.model;';
+begin
+ select pg_get_functiondef('public.de_exam_v8(text,jsonb)'::regprocedure) into d;
+ if strpos(d,new_sql)>0 and strpos(d,old_sql)=0 then return; end if;
+ if (length(d)-length(replace(d,old_sql,'')))/length(old_sql)<>1 then
+  raise exception 'exam_catalog_repair_definition_changed';
+ end if;
+ execute replace(d,old_sql,new_sql);
+end $catalog_repair$;
+
 -- Enforce the same gate for older clients calling the original RPCs directly.
 -- Keep the existing implementation private and delegate all other actions to it.
 alter function public.de_exam_v8(text,jsonb) rename to de_exam_v8_before_hearing_gate;

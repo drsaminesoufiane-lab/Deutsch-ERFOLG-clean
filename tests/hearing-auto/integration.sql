@@ -1,6 +1,12 @@
 \set ON_ERROR_STOP on
 select set_config('test.uid','11111111-1111-1111-1111-111111111111',false);
 insert into public.profiles values('11111111-1111-1111-1111-111111111111','admin');
+insert into public.admin_access values('11111111-1111-1111-1111-111111111111',true);
+do $$begin
+ if position('max(score)' in pg_get_functiondef('public.de_exam_v8_before_hearing_gate(text,jsonb)'::regprocedure))=0 then
+  raise exception 'Student catalog repair missing';
+ end if;
+end $$;
 insert into de_exam_v8.revisions(id,model,revision,providers,level,content)
 select '22222222-2222-2222-2222-222222222222','test-model',1,array['goethe'],'b1',
 jsonb_build_object('skill','hoeren','title','Test','minutes',10,'pass',60,'exam_group_id','goethe-test',
