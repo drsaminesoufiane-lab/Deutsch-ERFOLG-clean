@@ -55,10 +55,15 @@ def main():
     process_ready(a.env_file,assets)
     subprocess.run([sys.executable,str(ROOT/"playback_plan.py"),"--write"],check=True)
     subprocess.run([sys.executable,str(ROOT/"export_quality.py")],check=True)
+    # Optional metadata-only synchronization. Without explicit configuration this is a no-op.
+    # A failed sync is retried on the next run without regenerating audio.
+    from sync_availability import sync
+    result_sync=sync()
+    print(json.dumps({"catalog_sync": result_sync}),flush=True)
     refs=json.loads(REFS.read_text())["assets"]
     print(json.dumps({"verified_remote":len(refs),"total":len(assets),
                       "remaining":len(assets)-len(refs)},ensure_ascii=False),flush=True)
-    if result.returncode: raise SystemExit(1)
+    if result.returncode or result_sync["pending"]: raise SystemExit(1)
 
 def process_ready(env_file,assets):
     refs=json.loads(REFS.read_text())["assets"]

@@ -6,6 +6,7 @@ import {ArrowRight,BookOpen,Check,Clock3,Headphones,Mic,PenLine,ShieldCheck} fro
 import {supabase} from '@/lib/supabase'
 import {globalB1Skills,globalB1Minutes,globalB1PrepMinutes,globalB1Plans,globalB1Percent,globalB1Summary,globalB1Path,newGlobalB1Session,type GlobalB1Provider,type GlobalB1Catalogs,type GlobalB1Plan,type GlobalB1Session,type GlobalB1Skill} from '@/lib/exams/global-b1'
 import {listGlobalB1,saveGlobalB1,updateGlobalB1Attempt} from '@/lib/exams/global-b1-storage'
+import {availableCatalog} from './available-catalog'
 import {base,exam,skillCatalog,sessionPath,openTasks,useWords,type Attempt} from './data'
 import {preloadHearing} from './hearing-ui'
 import s from './exams.module.css'
@@ -22,7 +23,9 @@ export default function GlobalB1({provider,sessionId}:{provider:GlobalB1Provider
  const current=sessions.find(s=>s.id===sessionId)
  useEffect(()=>{let live=true;setLoading(true);setError('');setProgress({});(async()=>{
   const {data,error}=await supabase.auth.getUser();if(error||!data.user)throw Error('auth')
-  const catalogs=Object.fromEntries(await Promise.all(globalB1Skills.map(async skill=>[skill,await skillCatalog({provider,level:'b1',skill})]))) as GlobalB1Catalogs
+  const catalogs=process.env.NEXT_PUBLIC_DE_HEARING_AUTO==='1'
+   ? await availableCatalog(provider,'b1').then(rows=>Object.fromEntries(globalB1Skills.map(skill=>[skill,rows.filter(r=>(r.skill||'lesen')===skill)])) as GlobalB1Catalogs)
+   : Object.fromEntries(await Promise.all(globalB1Skills.map(async skill=>[skill,await skillCatalog({provider,level:'b1',skill})]))) as GlobalB1Catalogs
   const stored=listGlobalB1(data.user.id,provider)
   let session=stored.find(s=>s.id===sessionId);const p:Progress={}
   const completedAt={...session?.completedAt}

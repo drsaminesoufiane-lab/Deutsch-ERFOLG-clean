@@ -91,6 +91,8 @@ def main():
                 else:
                     VALIDATION_GATE.unlink()
                     print("Reprise validée par une nouvelle piste vérifiée et publiée.", flush=True)
+        # Even after all recordings exist, retry metadata delivery without regenerating audio.
+        command([sys.executable, str(ROOT / "sync_availability.py")])
         changed = set(git("diff", "--name-only").splitlines())
         if changed - allowed:
             raise SystemExit("Unexpected changes after production; stopped")

@@ -2,7 +2,8 @@
 import Link from 'next/link'
 import {BookOpen,Headphones,PenLine,Mic,ArrowUpRight,GraduationCap} from 'lucide-react'
 import {useEffect,useState} from 'react'
-import {base,exam,skillCatalog,providers,useWords,type Model,type Provider,type Level,type Skill} from './data'
+import {availableCatalog} from './available-catalog'
+import {base,providers,useWords,type Model,type Provider,type Level,type Skill} from './data'
 import styles from './exams.module.css'
 import {skillsForCertification} from '@/lib/exams/certification'
 import {matchingModelRevision} from '@/lib/exams/model-navigation'
@@ -14,12 +15,14 @@ export default function ModelSkills({provider,level,id}:{provider:Provider;level
  useEffect(()=>{
    let mounted=true
    async function load(){
-    const rows=await exam<Model[]>('catalog',{provider,level})
+    const rows=await availableCatalog(provider,level)
     const selected=rows.find(row=>row.id===id)??null
     if(!mounted)return
     if(!selected){setModel(null);return}
-    const catalogs=await Promise.all(skillsForCertification(provider).map(async skill=>{
-      try{return {skill,rows:await skillCatalog({provider,level,skill})}}
+    const catalogs=process.env.NEXT_PUBLIC_DE_HEARING_AUTO==='1'
+      ?skillsForCertification(provider).map(skill=>({skill,rows:rows.filter(row=>(row.skill||'lesen')===skill)}))
+      :await Promise.all(skillsForCertification(provider).map(async skill=>{
+      try{return {skill,rows:await availableCatalog(provider,level,skill)}}
       catch{return {skill,rows:[] as Model[]}}
     }))
     if(mounted){setRevisions(Object.fromEntries(catalogs.flatMap(({skill,rows})=>{

@@ -3,7 +3,8 @@ import {ExamHero,HeroStat} from '@/components/exam-center/ExamHero'
 import Link from 'next/link'
 import {useEffect,useState,type CSSProperties} from 'react'
 import {BookOpen,Headphones,PenLine,Mic,Lightbulb,BookText,ChartNoAxesColumnIncreasing,GraduationCap,ClipboardCheck,ArrowUpRight,ArrowRight,ChartNoAxesColumn,ShieldCheck} from 'lucide-react'
-import {base,providers,sessionPath,exam,skillCatalog,useWords,type Model,type Provider,type Level,type Skill} from '@/components/exams/data'
+import {availableCatalog} from '@/components/exams/available-catalog'
+import {base,providers,sessionPath,useWords,type Model,type Provider,type Level,type Skill} from '@/components/exams/data'
 import {compareModelltests,modelltestNumber} from '@/components/exams/display'
 import LegacyTelcCatalogue from '@/components/exams/LegacyTelcCatalogue'
 import s from '@/components/exams/exams.module.css'
@@ -25,10 +26,12 @@ export default function Catalogue({provider,level}:{provider?:Provider;level?:Le
  const modular=level==='b1'&&(provider==='goethe'||provider==='oesd')
  useEffect(()=>{let live=true;if(provider&&level){
   async function load(){
-   const rows=await exam<Model[]>('catalog',{provider,level})
+   const rows=await availableCatalog(provider!,level!)
    if(modular){
     const names:Skill[]=['lesen','hoeren','schreiben','sprechen']
-    const catalogs=await Promise.all(names.map(skill=>skillCatalog({provider:provider!,level:level!,skill})))
+    const catalogs=process.env.NEXT_PUBLIC_DE_HEARING_AUTO==='1'
+     ?names.map(skill=>rows.filter(row=>(row.skill||'lesen')===skill))
+     :await Promise.all(names.map(skill=>availableCatalog(provider!,level!,skill)))
     if(!live)return
     const readingIds=new Set(catalogs[0].map(row=>row.id))
     setSkillCounts(Object.fromEntries(names.map((name,i)=>[name,catalogs[i].length])))
