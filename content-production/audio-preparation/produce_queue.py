@@ -222,6 +222,9 @@ def main():
         calls = 0
         for asset in pending:
             fp = asset["fingerprint"]
+            marker = LOCAL / (fp + ".encoding-review.json")
+            if marker.exists() and json.loads(marker.read_text()).get("encoder_sha256") == sha((ROOT / "finish_mp3.mjs").read_bytes()):
+                continue
             raw = LOCAL / (fp + ".wav")
             if not raw.exists():
                 if remote_exists(fp, args.env_file):
@@ -272,7 +275,14 @@ def main():
                 words = sum(len(t["text"].split()) for t in asset["generation"]["turns"])
                 result = subprocess.run(["node", str(ROOT / "finish_mp3.mjs"), str(raw),
                                 str(LOCAL / (fp + ".mp3")), str(args.lame), str(words),
-                                str(asset["generation"]["target_wpm"])], check=True, capture_output=True, text=True)
+                                str(asset["generation"]["target_wpm"])], capture_output=True, text=True)
+                if result.returncode:
+                    # Keep the original recording. Other tracks may still proceed.
+                    marker = LOCAL / (fp + ".encoding-review.json")
+                    write_json(marker, {"encoder_sha256": sha((ROOT / "finish_mp3.mjs").read_bytes()),
+                                        "reason": "encoding_requires_review"})
+                    print("Encodage réservé à une réécoute :", fp)
+                    continue
                 metrics = json.loads(result.stdout)
                 if individual_texts(asset):
                     save_text_cues(asset, metrics["finalSeconds"], metrics["rawSeconds"], metrics["sha256"])
