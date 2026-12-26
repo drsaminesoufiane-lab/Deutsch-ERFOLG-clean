@@ -1,0 +1,1899 @@
+{
+  "goethe": {
+    "lesen": {
+      "title": "lesen · B2 · M06",
+      "skill": "lesen",
+      "minutes": 65,
+      "parts": [
+        {
+          "title": "Teil 3 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m06-lesen-1-1",
+              "prompt": "Wie lange dauert eine Einheit?",
+              "options": [
+                "45 Minuten",
+                "30 Minuten",
+                "90 Minuten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Combien dure une séance ?",
+                  "options": [
+                    "45 minutes",
+                    "30 minutes",
+                    "90 minutes"
+                  ],
+                  "why": "Une séance dure 45 minutes."
+                },
+                "en": {
+                  "prompt": "How long is a session?",
+                  "options": [
+                    "45 minutes",
+                    "30 minutes",
+                    "90 minutes"
+                  ],
+                  "why": "A session lasts 45 minutes."
+                },
+                "ar": {
+                  "prompt": "كم تدوم الوحدة؟",
+                  "options": [
+                    "45 دقيقة",
+                    "30 دقيقة",
+                    "90 دقيقة"
+                  ],
+                  "why": "تدوم الوحدة 45 دقيقة."
+                }
+              },
+              "answer": 0,
+              "why": "Eine Einheit dauert 45 Minuten.",
+              "evidence": "Eine Einheit dauert 45 Minuten."
+            },
+            {
+              "id": "goethe-b2-m06-lesen-1-2",
+              "prompt": "Wann zählt die Teilnahme als Arbeitszeit?",
+              "options": [
+                "Immer ohne Bedingung",
+                "Nur im Sommer",
+                "Mit vorheriger Zustimmung"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand compte-t-elle comme travail ?",
+                  "options": [
+                    "Toujours sans condition",
+                    "Seulement en été",
+                    "Avec accord préalable"
+                  ],
+                  "why": "Le responsable doit donner son accord avant."
+                },
+                "en": {
+                  "prompt": "When does attendance count as work?",
+                  "options": [
+                    "Always unconditionally",
+                    "Only in summer",
+                    "With prior approval"
+                  ],
+                  "why": "The team leader must agree beforehand."
+                },
+                "ar": {
+                  "prompt": "متى تحسب المشاركة وقت عمل؟",
+                  "options": [
+                    "دائما دون شرط",
+                    "في الصيف فقط",
+                    "بموافقة مسبقة"
+                  ],
+                  "why": "يجب موافقة المسؤول مسبقا."
+                }
+              },
+              "answer": 2,
+              "why": "Die Teamleitung muss vorher zustimmen.",
+              "evidence": "Die Teamleitung muss vorher zustimmen."
+            },
+            {
+              "id": "goethe-b2-m06-lesen-1-3",
+              "prompt": "Was erhalten Personen, die beide Termine verpassen?",
+              "options": [
+                "Eine zusätzliche Einheit",
+                "Unterlagen ohne Bescheinigung",
+                "Ein Zertifikat ohne Unterlagen"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que reçoivent les absents aux deux séances ?",
+                  "options": [
+                    "Une séance supplémentaire",
+                    "Documents sans attestation",
+                    "Un certificat sans documents"
+                  ],
+                  "why": "Ils reçoivent les documents sans attestation."
+                },
+                "en": {
+                  "prompt": "What do people missing both sessions receive?",
+                  "options": [
+                    "An extra session",
+                    "Materials without a certificate",
+                    "A certificate without materials"
+                  ],
+                  "why": "They get materials but no certificate."
+                },
+                "ar": {
+                  "prompt": "ماذا يحصل من يفوته الموعدان؟",
+                  "options": [
+                    "جلسة إضافية",
+                    "مواد دون شهادة",
+                    "شهادة دون مواد"
+                  ],
+                  "why": "يحصلون على المواد دون شهادة."
+                }
+              },
+              "answer": 1,
+              "why": "Sie erhalten nur die Unterlagen, keine Bescheinigung.",
+              "evidence": "Sie erhalten nur die Unterlagen, keine Bescheinigung."
+            },
+            {
+              "id": "goethe-b2-m06-lesen-extra-1",
+              "prompt": "Wann entscheidet der Betrieb über die Fortsetzung?",
+              "options": [
+                "Im Sommer nach einer Befragung",
+                "Vor dem Januar",
+                "Jeden Donnerstag"
+              ],
+              "answer": 0,
+              "why": "Die Befragung im Sommer dient der Entscheidung.",
+              "evidence": "Die Befragung im Sommer dient der Entscheidung.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quand la suite sera-t-elle décidée ?",
+                  "options": [
+                    "En été après une enquête",
+                    "Avant janvier",
+                    "Chaque jeudi"
+                  ],
+                  "why": "Une enquête en été éclaire la décision."
+                },
+                "en": {
+                  "prompt": "When will continuation be decided?",
+                  "options": [
+                    "In summer after a survey",
+                    "Before January",
+                    "Every Thursday"
+                  ],
+                  "why": "A summer survey informs the decision."
+                },
+                "ar": {
+                  "prompt": "متى يقرر المركز الاستمرار؟",
+                  "options": [
+                    "صيفا بعد استطلاع",
+                    "قبل يناير",
+                    "كل خميس"
+                  ],
+                  "why": "يوجه استطلاع الصيف القرار."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m06-lesen-extra-2",
+              "prompt": "Für wen ist die Fortbildung gedacht?",
+              "options": [
+                "Nur für die Leitung",
+                "Für externe Besucher",
+                "Für Mitarbeitende im Schichtdienst"
+              ],
+              "answer": 2,
+              "why": "Das Angebot richtet sich an Mitarbeitende im Schichtdienst.",
+              "evidence": "Das Angebot richtet sich an Mitarbeitende im Schichtdienst.",
+              "translations": {
+                "fr": {
+                  "prompt": "À qui s’adresse la formation ?",
+                  "options": [
+                    "Seulement pour la direction",
+                    "Pour les visiteurs externes",
+                    "Pour les salariés en équipes"
+                  ],
+                  "why": "Elle s’adresse aux salariés en équipes."
+                },
+                "en": {
+                  "prompt": "Who is training for?",
+                  "options": [
+                    "Only managers",
+                    "For outside visitors",
+                    "For shift workers"
+                  ],
+                  "why": "The offer targets shift workers."
+                },
+                "ar": {
+                  "prompt": "لمن التدريب؟",
+                  "options": [
+                    "للإدارة فقط",
+                    "للزوار الخارجيين",
+                    "لموظفي المناوبات"
+                  ],
+                  "why": "يستهدف العرض موظفي المناوبات."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "Un établissement de soins propose dès janvier des formations courtes pour les salariés en équipes. Chaque séance dure 45 minutes et se répète deux fois par semaine. Elle compte comme temps de travail avec accord préalable du responsable. En cas d’absence aux deux séances, les documents sont fournis sans attestation. Une enquête éclairera la décision de l’été."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "A care provider offers short training for shift workers from January. Each 45-minute session is repeated twice a week. Attendance counts as work time if the team leader agrees in advance. Those missing both sessions get materials but no certificate. The provider will decide on continuation after a summer survey."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "يقدم مركز رعاية منذ يناير تدريبا قصيرا للعاملين بالمناوبات. تستغرق الوحدة 45 دقيقة وتتكرر مرتين أسبوعيا. تحسب وقت عمل بموافقة المسؤول مسبقا. من يفوت الموعدين يحصل على المواد دون شهادة. يقرر المركز الاستمرار بعد استطلاع صيفي."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Ein Pflegebetrieb bietet ab Januar kurze Fortbildungen für Mitarbeitende im Schichtdienst an. Jede Einheit dauert 45 Minuten und wird zweimal pro Woche wiederholt. Die Teilnahme gilt als Arbeitszeit, sofern die Teamleitung vorher zustimmt. Wer beide Termine verpasst, erhält Unterlagen, aber keine Teilnahmebescheinigung. Im Sommer entscheidet der Betrieb nach einer Befragung über die Fortsetzung."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M06",
+      "skill": "hoeren",
+      "minutes": 40,
+      "parts": [
+        {
+          "title": "Teil 1 · Kurztext",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m06-hoeren-1-1",
+              "prompt": "Die Schulung findet auch donnerstags statt.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La formation a aussi lieu le jeudi.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "La responsable cite mardi et jeudi."
+                },
+                "en": {
+                  "prompt": "Training also takes place on Thursday.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The manager names Tuesday and Thursday."
+                },
+                "ar": {
+                  "prompt": "يجرى التدريب الخميس أيضا.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تذكر المديرة الثلاثاء والخميس."
+                }
+              },
+              "answer": 0,
+              "why": "Die Leiterin nennt Dienstag und Donnerstag.",
+              "evidence": "Die Leiterin nennt Dienstag und Donnerstag."
+            },
+            {
+              "id": "goethe-b2-m06-hoeren-1-2",
+              "prompt": "Jede Schulung dauert 90 Minuten.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Chaque séance dure 90 minutes.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Elle indique 45 minutes."
+                },
+                "en": {
+                  "prompt": "Each session lasts 90 minutes.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "She says 45 minutes."
+                },
+                "ar": {
+                  "prompt": "تدوم كل جلسة 90 دقيقة.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "تذكر 45 دقيقة."
+                }
+              },
+              "answer": 0,
+              "why": "Genannt werden 45 Minuten.",
+              "evidence": "Genannt werden 45 Minuten."
+            },
+            {
+              "id": "goethe-b2-m06-hoeren-1-3",
+              "prompt": "Bei zweimaligem Fehlen gibt es eine Bescheinigung.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Une attestation est délivrée si on manque les deux séances.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Les documents sont envoyés sans attestation."
+                },
+                "en": {
+                  "prompt": "Missing both sessions earns a certificate.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Materials are sent without a certificate."
+                },
+                "ar": {
+                  "prompt": "تمنح شهادة عند غياب الموعدين.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "ترسل المواد دون شهادة."
+                }
+              },
+              "answer": 1,
+              "why": "Es gibt Unterlagen, aber keine Bescheinigung.",
+              "evidence": "Es gibt Unterlagen, aber keine Bescheinigung."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Leiterin: Die Schulung findet dienstags und donnerstags statt. Sie dauert jeweils 45 Minuten. Die Teilnahme zählt als Arbeitszeit, wenn Sie vorher die Zustimmung der Teamleitung haben. Wer beide Termine verpasst, bekommt die Unterlagen per E-Mail, aber keine Bescheinigung.",
+          "audio_translations": {
+            "fr": "Responsable : la formation a lieu mardi et jeudi, chaque fois 45 minutes. Elle compte comme travail avec accord préalable du responsable. Si vous manquez les deux dates, vous recevez les documents par courriel sans attestation.",
+            "en": "Manager: Training takes place on Tuesday and Thursday, 45 minutes each time. It counts as work if you have prior approval from the team lead. If you miss both sessions, you get materials by email but no certificate.",
+            "ar": "المديرة: التدريب الثلاثاء والخميس ويدوم 45 دقيقة كل مرة. يحسب وقت عمل بموافقة المسؤول مسبقا. من يفوت الموعدين يتلقى المواد بالبريد الإلكتروني دون شهادة."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M06",
+      "skill": "schreiben",
+      "minutes": 75,
+      "parts": [
+        {
+          "title": "Teil 1 · Forumsbeitrag",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m06-schreiben-1-1",
+              "prompt": "Schreiben Sie einen Forumsbeitrag über Weiterbildung während der Arbeitszeit. Nennen Sie Vorteile, beschreiben Sie ein Problem im Schichtdienst und schlagen Sie eine faire Regelung vor.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un message de forum sur la formation pendant le travail. Présentez les avantages, un problème lié aux horaires et une règle équitable.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a forum post about training during working hours. Give benefits, describe a shift-work problem and suggest a fair rule.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب مشاركة عن التدريب أثناء العمل. اذكر المزايا ومشكلة المناوبات واقترح قاعدة عادلة.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Nachricht",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m06-schreiben-2-1",
+              "prompt": "Sie können an einer geplanten Schulung nicht teilnehmen. Schreiben Sie der Teamleitung, erklären Sie den Grund, schlagen Sie einen Ersatztermin vor und bitten Sie um Rückmeldung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous ne pouvez pas suivre une formation. Expliquez pourquoi au responsable, proposez une autre date et demandez une réponse.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You cannot attend a training session. Explain why to your team lead, propose another date and request a reply.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "لا تستطيع حضور تدريب. اشرح السبب للمسؤول واقترح موعدا بديلا واطلب الرد.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M06",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 1 · Vortrag",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m06-sprechen-1-1",
+              "prompt": "Halten Sie einen kurzen Vortrag über berufliche Weiterbildung. Vergleichen Sie Präsenzkurse und kurze Online-Einheiten. Bewerten Sie beide und nennen Sie ein Beispiel.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Présentez la formation professionnelle. Comparez cours en salle et courtes unités en ligne. Évaluez-les et donnez un exemple.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Give a short talk on professional training. Compare classroom courses and short online units. Evaluate both and give an example.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "قدم عرضا عن التدريب المهني. قارن الدورات الحضورية والوحدات القصيرة عبر الإنترنت وقيّمهما واذكر مثالا.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m06-sprechen-2-1",
+              "prompt": "Planen Sie gemeinsam eine Schulung für Schichtkräfte. Einigen Sie sich auf zwei Termine, die Dauer und die Information des Teams.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez ensemble une formation pour les équipes postées. Choisissez deux dates, la durée et la communication.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Plan training for shift workers together. Agree on two dates, duration and how to inform the team.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "خططا معا لتدريب موظفي المناوبات. اتفقا على موعدين والمدة وكيفية إبلاغ الفريق.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oesd": {
+    "lesen": {
+      "title": "lesen · B2 · M06",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Textverständnis",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m06-lesen-1-1",
+              "prompt": "Wie lange dauert eine Einheit?",
+              "options": [
+                "30 Minuten",
+                "90 Minuten",
+                "45 Minuten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Combien dure une séance ?",
+                  "options": [
+                    "30 minutes",
+                    "90 minutes",
+                    "45 minutes"
+                  ],
+                  "why": "Une séance dure 45 minutes."
+                },
+                "en": {
+                  "prompt": "How long is a session?",
+                  "options": [
+                    "30 minutes",
+                    "90 minutes",
+                    "45 minutes"
+                  ],
+                  "why": "A session lasts 45 minutes."
+                },
+                "ar": {
+                  "prompt": "كم تدوم الوحدة؟",
+                  "options": [
+                    "30 دقيقة",
+                    "90 دقيقة",
+                    "45 دقيقة"
+                  ],
+                  "why": "تدوم الوحدة 45 دقيقة."
+                }
+              },
+              "answer": 2,
+              "why": "Eine Einheit dauert 45 Minuten.",
+              "evidence": "Eine Einheit dauert 45 Minuten."
+            },
+            {
+              "id": "oesd-b2-m06-lesen-1-2",
+              "prompt": "Wann zählt die Teilnahme als Arbeitszeit?",
+              "options": [
+                "Nur im Sommer",
+                "Mit vorheriger Zustimmung",
+                "Immer ohne Bedingung"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand compte-t-elle comme travail ?",
+                  "options": [
+                    "Seulement en été",
+                    "Avec accord préalable",
+                    "Toujours sans condition"
+                  ],
+                  "why": "Le responsable doit donner son accord avant."
+                },
+                "en": {
+                  "prompt": "When does attendance count as work?",
+                  "options": [
+                    "Only in summer",
+                    "With prior approval",
+                    "Always unconditionally"
+                  ],
+                  "why": "The team leader must agree beforehand."
+                },
+                "ar": {
+                  "prompt": "متى تحسب المشاركة وقت عمل؟",
+                  "options": [
+                    "في الصيف فقط",
+                    "بموافقة مسبقة",
+                    "دائما دون شرط"
+                  ],
+                  "why": "يجب موافقة المسؤول مسبقا."
+                }
+              },
+              "answer": 1,
+              "why": "Die Teamleitung muss vorher zustimmen.",
+              "evidence": "Die Teamleitung muss vorher zustimmen."
+            },
+            {
+              "id": "oesd-b2-m06-lesen-1-3",
+              "prompt": "Was erhalten Personen, die beide Termine verpassen?",
+              "options": [
+                "Unterlagen ohne Bescheinigung",
+                "Ein Zertifikat ohne Unterlagen",
+                "Eine zusätzliche Einheit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que reçoivent les absents aux deux séances ?",
+                  "options": [
+                    "Documents sans attestation",
+                    "Un certificat sans documents",
+                    "Une séance supplémentaire"
+                  ],
+                  "why": "Ils reçoivent les documents sans attestation."
+                },
+                "en": {
+                  "prompt": "What do people missing both sessions receive?",
+                  "options": [
+                    "Materials without a certificate",
+                    "A certificate without materials",
+                    "An extra session"
+                  ],
+                  "why": "They get materials but no certificate."
+                },
+                "ar": {
+                  "prompt": "ماذا يحصل من يفوته الموعدان؟",
+                  "options": [
+                    "مواد دون شهادة",
+                    "شهادة دون مواد",
+                    "جلسة إضافية"
+                  ],
+                  "why": "يحصلون على المواد دون شهادة."
+                }
+              },
+              "answer": 0,
+              "why": "Sie erhalten nur die Unterlagen, keine Bescheinigung.",
+              "evidence": "Sie erhalten nur die Unterlagen, keine Bescheinigung."
+            },
+            {
+              "id": "oesd-b2-m06-lesen-extra-1",
+              "prompt": "Wann entscheidet der Betrieb über die Fortsetzung?",
+              "options": [
+                "Vor dem Januar",
+                "Jeden Donnerstag",
+                "Im Sommer nach einer Befragung"
+              ],
+              "answer": 2,
+              "why": "Die Befragung im Sommer dient der Entscheidung.",
+              "evidence": "Die Befragung im Sommer dient der Entscheidung.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quand la suite sera-t-elle décidée ?",
+                  "options": [
+                    "Avant janvier",
+                    "Chaque jeudi",
+                    "En été après une enquête"
+                  ],
+                  "why": "Une enquête en été éclaire la décision."
+                },
+                "en": {
+                  "prompt": "When will continuation be decided?",
+                  "options": [
+                    "Before January",
+                    "Every Thursday",
+                    "In summer after a survey"
+                  ],
+                  "why": "A summer survey informs the decision."
+                },
+                "ar": {
+                  "prompt": "متى يقرر المركز الاستمرار؟",
+                  "options": [
+                    "قبل يناير",
+                    "كل خميس",
+                    "صيفا بعد استطلاع"
+                  ],
+                  "why": "يوجه استطلاع الصيف القرار."
+                }
+              }
+            },
+            {
+              "id": "oesd-b2-m06-lesen-extra-2",
+              "prompt": "Für wen ist die Fortbildung gedacht?",
+              "options": [
+                "Für externe Besucher",
+                "Für Mitarbeitende im Schichtdienst",
+                "Nur für die Leitung"
+              ],
+              "answer": 1,
+              "why": "Das Angebot richtet sich an Mitarbeitende im Schichtdienst.",
+              "evidence": "Das Angebot richtet sich an Mitarbeitende im Schichtdienst.",
+              "translations": {
+                "fr": {
+                  "prompt": "À qui s’adresse la formation ?",
+                  "options": [
+                    "Pour les visiteurs externes",
+                    "Pour les salariés en équipes",
+                    "Seulement pour la direction"
+                  ],
+                  "why": "Elle s’adresse aux salariés en équipes."
+                },
+                "en": {
+                  "prompt": "Who is training for?",
+                  "options": [
+                    "For outside visitors",
+                    "For shift workers",
+                    "Only managers"
+                  ],
+                  "why": "The offer targets shift workers."
+                },
+                "ar": {
+                  "prompt": "لمن التدريب؟",
+                  "options": [
+                    "للزوار الخارجيين",
+                    "لموظفي المناوبات",
+                    "للإدارة فقط"
+                  ],
+                  "why": "يستهدف العرض موظفي المناوبات."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "Un établissement de soins propose dès janvier des formations courtes pour les salariés en équipes. Chaque séance dure 45 minutes et se répète deux fois par semaine. Elle compte comme temps de travail avec accord préalable du responsable. En cas d’absence aux deux séances, les documents sont fournis sans attestation. Une enquête éclairera la décision de l’été."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "A care provider offers short training for shift workers from January. Each 45-minute session is repeated twice a week. Attendance counts as work time if the team leader agrees in advance. Those missing both sessions get materials but no certificate. The provider will decide on continuation after a summer survey."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "يقدم مركز رعاية منذ يناير تدريبا قصيرا للعاملين بالمناوبات. تستغرق الوحدة 45 دقيقة وتتكرر مرتين أسبوعيا. تحسب وقت عمل بموافقة المسؤول مسبقا. من يفوت الموعدين يحصل على المواد دون شهادة. يقرر المركز الاستمرار بعد استطلاع صيفي."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Ein Pflegebetrieb bietet ab Januar kurze Fortbildungen für Mitarbeitende im Schichtdienst an. Jede Einheit dauert 45 Minuten und wird zweimal pro Woche wiederholt. Die Teilnahme gilt als Arbeitszeit, sofern die Teamleitung vorher zustimmt. Wer beide Termine verpasst, erhält Unterlagen, aber keine Teilnahmebescheinigung. Im Sommer entscheidet der Betrieb nach einer Befragung über die Fortsetzung."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M06",
+      "skill": "hoeren",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Radiosendung",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m06-hoeren-1-1",
+              "prompt": "Die Schulung findet auch donnerstags statt.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La formation a aussi lieu le jeudi.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "La responsable cite mardi et jeudi."
+                },
+                "en": {
+                  "prompt": "Training also takes place on Thursday.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "The manager names Tuesday and Thursday."
+                },
+                "ar": {
+                  "prompt": "يجرى التدريب الخميس أيضا.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "تذكر المديرة الثلاثاء والخميس."
+                }
+              },
+              "answer": 1,
+              "why": "Die Leiterin nennt Dienstag und Donnerstag.",
+              "evidence": "Die Leiterin nennt Dienstag und Donnerstag."
+            },
+            {
+              "id": "oesd-b2-m06-hoeren-1-2",
+              "prompt": "Jede Schulung dauert 90 Minuten.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Chaque séance dure 90 minutes.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Elle indique 45 minutes."
+                },
+                "en": {
+                  "prompt": "Each session lasts 90 minutes.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "She says 45 minutes."
+                },
+                "ar": {
+                  "prompt": "تدوم كل جلسة 90 دقيقة.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تذكر 45 دقيقة."
+                }
+              },
+              "answer": 1,
+              "why": "Genannt werden 45 Minuten.",
+              "evidence": "Genannt werden 45 Minuten."
+            },
+            {
+              "id": "oesd-b2-m06-hoeren-1-3",
+              "prompt": "Bei zweimaligem Fehlen gibt es eine Bescheinigung.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Une attestation est délivrée si on manque les deux séances.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Les documents sont envoyés sans attestation."
+                },
+                "en": {
+                  "prompt": "Missing both sessions earns a certificate.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "Materials are sent without a certificate."
+                },
+                "ar": {
+                  "prompt": "تمنح شهادة عند غياب الموعدين.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "ترسل المواد دون شهادة."
+                }
+              },
+              "answer": 0,
+              "why": "Es gibt Unterlagen, aber keine Bescheinigung.",
+              "evidence": "Es gibt Unterlagen, aber keine Bescheinigung."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Leiterin: Die Schulung findet dienstags und donnerstags statt. Sie dauert jeweils 45 Minuten. Die Teilnahme zählt als Arbeitszeit, wenn Sie vorher die Zustimmung der Teamleitung haben. Wer beide Termine verpasst, bekommt die Unterlagen per E-Mail, aber keine Bescheinigung.",
+          "audio_translations": {
+            "fr": "Responsable : la formation a lieu mardi et jeudi, chaque fois 45 minutes. Elle compte comme travail avec accord préalable du responsable. Si vous manquez les deux dates, vous recevez les documents par courriel sans attestation.",
+            "en": "Manager: Training takes place on Tuesday and Thursday, 45 minutes each time. It counts as work if you have prior approval from the team lead. If you miss both sessions, you get materials by email but no certificate.",
+            "ar": "المديرة: التدريب الثلاثاء والخميس ويدوم 45 دقيقة كل مرة. يحسب وقت عمل بموافقة المسؤول مسبقا. من يفوت الموعدين يتلقى المواد بالبريد الإلكتروني دون شهادة."
+          },
+          "audio_exam": {
+            "listen_count": 2,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M06",
+      "skill": "schreiben",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Formelles E-Mail",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m06-schreiben-1-1",
+              "prompt": "Sie können an einer geplanten Schulung nicht teilnehmen. Schreiben Sie der Teamleitung, erklären Sie den Grund, schlagen Sie einen Ersatztermin vor und bitten Sie um Rückmeldung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous ne pouvez pas suivre une formation. Expliquez pourquoi au responsable, proposez une autre date et demandez une réponse.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You cannot attend a training session. Explain why to your team lead, propose another date and request a reply.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "لا تستطيع حضور تدريب. اشرح السبب للمسؤول واقترح موعدا بديلا واطلب الرد.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Stellungnahme",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m06-schreiben-2-1",
+              "prompt": "Schreiben Sie einen Forumsbeitrag über Weiterbildung während der Arbeitszeit. Nennen Sie Vorteile, beschreiben Sie ein Problem im Schichtdienst und schlagen Sie eine faire Regelung vor.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un message de forum sur la formation pendant le travail. Présentez les avantages, un problème lié aux horaires et une règle équitable.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a forum post about training during working hours. Give benefits, describe a shift-work problem and suggest a fair rule.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب مشاركة عن التدريب أثناء العمل. اذكر المزايا ومشكلة المناوبات واقترح قاعدة عادلة.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M06",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Informationsgespräch",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m06-sprechen-1-1",
+              "prompt": "Sie können an einer geplanten Schulung nicht teilnehmen. Schreiben Sie der Teamleitung, erklären Sie den Grund, schlagen Sie einen Ersatztermin vor und bitten Sie um Rückmeldung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous ne pouvez pas suivre une formation. Expliquez pourquoi au responsable, proposez une autre date et demandez une réponse.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You cannot attend a training session. Explain why to your team lead, propose another date and request a reply.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "لا تستطيع حضور تدريب. اشرح السبب للمسؤول واقترح موعدا بديلا واطلب الرد.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Bildbesprechung",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m06-sprechen-2-1",
+              "prompt": "Beschreiben Sie eine typische Szene zum Thema Fortbildung im Schichtdienst. Erläutern Sie mögliche Ursachen und Folgen.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Décrivez une scène typique sur Formation en horaires décalés. Expliquez les causes et conséquences possibles.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Describe a typical scene about Training for shift workers. Explain possible causes and consequences.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "صف مشهدا نموذجيا حول التدريب لموظفي المناوبات واشرح الأسباب والنتائج المحتملة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 3 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m06-sprechen-3-1",
+              "prompt": "Planen Sie gemeinsam eine Schulung für Schichtkräfte. Einigen Sie sich auf zwei Termine, die Dauer und die Information des Teams.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez ensemble une formation pour les équipes postées. Choisissez deux dates, la durée et la communication.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Plan training for shift workers together. Agree on two dates, duration and how to inform the team.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "خططا معا لتدريب موظفي المناوبات. اتفقا على موعدين والمدة وكيفية إبلاغ الفريق.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "telc": {
+    "lesen": {
+      "title": "lesen · B2 · M06",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 2 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m06-lesen-1-1",
+              "prompt": "Wie lange dauert eine Einheit?",
+              "options": [
+                "90 Minuten",
+                "45 Minuten",
+                "30 Minuten"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Combien dure une séance ?",
+                  "options": [
+                    "90 minutes",
+                    "45 minutes",
+                    "30 minutes"
+                  ],
+                  "why": "Une séance dure 45 minutes."
+                },
+                "en": {
+                  "prompt": "How long is a session?",
+                  "options": [
+                    "90 minutes",
+                    "45 minutes",
+                    "30 minutes"
+                  ],
+                  "why": "A session lasts 45 minutes."
+                },
+                "ar": {
+                  "prompt": "كم تدوم الوحدة؟",
+                  "options": [
+                    "90 دقيقة",
+                    "45 دقيقة",
+                    "30 دقيقة"
+                  ],
+                  "why": "تدوم الوحدة 45 دقيقة."
+                }
+              },
+              "answer": 1,
+              "why": "Eine Einheit dauert 45 Minuten.",
+              "evidence": "Eine Einheit dauert 45 Minuten."
+            },
+            {
+              "id": "telc-b2-m06-lesen-1-2",
+              "prompt": "Wann zählt die Teilnahme als Arbeitszeit?",
+              "options": [
+                "Mit vorheriger Zustimmung",
+                "Immer ohne Bedingung",
+                "Nur im Sommer"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand compte-t-elle comme travail ?",
+                  "options": [
+                    "Avec accord préalable",
+                    "Toujours sans condition",
+                    "Seulement en été"
+                  ],
+                  "why": "Le responsable doit donner son accord avant."
+                },
+                "en": {
+                  "prompt": "When does attendance count as work?",
+                  "options": [
+                    "With prior approval",
+                    "Always unconditionally",
+                    "Only in summer"
+                  ],
+                  "why": "The team leader must agree beforehand."
+                },
+                "ar": {
+                  "prompt": "متى تحسب المشاركة وقت عمل؟",
+                  "options": [
+                    "بموافقة مسبقة",
+                    "دائما دون شرط",
+                    "في الصيف فقط"
+                  ],
+                  "why": "يجب موافقة المسؤول مسبقا."
+                }
+              },
+              "answer": 0,
+              "why": "Die Teamleitung muss vorher zustimmen.",
+              "evidence": "Die Teamleitung muss vorher zustimmen."
+            },
+            {
+              "id": "telc-b2-m06-lesen-1-3",
+              "prompt": "Was erhalten Personen, die beide Termine verpassen?",
+              "options": [
+                "Ein Zertifikat ohne Unterlagen",
+                "Eine zusätzliche Einheit",
+                "Unterlagen ohne Bescheinigung"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Que reçoivent les absents aux deux séances ?",
+                  "options": [
+                    "Un certificat sans documents",
+                    "Une séance supplémentaire",
+                    "Documents sans attestation"
+                  ],
+                  "why": "Ils reçoivent les documents sans attestation."
+                },
+                "en": {
+                  "prompt": "What do people missing both sessions receive?",
+                  "options": [
+                    "A certificate without materials",
+                    "An extra session",
+                    "Materials without a certificate"
+                  ],
+                  "why": "They get materials but no certificate."
+                },
+                "ar": {
+                  "prompt": "ماذا يحصل من يفوته الموعدان؟",
+                  "options": [
+                    "شهادة دون مواد",
+                    "جلسة إضافية",
+                    "مواد دون شهادة"
+                  ],
+                  "why": "يحصلون على المواد دون شهادة."
+                }
+              },
+              "answer": 2,
+              "why": "Sie erhalten nur die Unterlagen, keine Bescheinigung.",
+              "evidence": "Sie erhalten nur die Unterlagen, keine Bescheinigung."
+            },
+            {
+              "id": "telc-b2-m06-lesen-extra-1",
+              "prompt": "Wann entscheidet der Betrieb über die Fortsetzung?",
+              "options": [
+                "Jeden Donnerstag",
+                "Im Sommer nach einer Befragung",
+                "Vor dem Januar"
+              ],
+              "answer": 1,
+              "why": "Die Befragung im Sommer dient der Entscheidung.",
+              "evidence": "Die Befragung im Sommer dient der Entscheidung.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quand la suite sera-t-elle décidée ?",
+                  "options": [
+                    "Chaque jeudi",
+                    "En été après une enquête",
+                    "Avant janvier"
+                  ],
+                  "why": "Une enquête en été éclaire la décision."
+                },
+                "en": {
+                  "prompt": "When will continuation be decided?",
+                  "options": [
+                    "Every Thursday",
+                    "In summer after a survey",
+                    "Before January"
+                  ],
+                  "why": "A summer survey informs the decision."
+                },
+                "ar": {
+                  "prompt": "متى يقرر المركز الاستمرار؟",
+                  "options": [
+                    "كل خميس",
+                    "صيفا بعد استطلاع",
+                    "قبل يناير"
+                  ],
+                  "why": "يوجه استطلاع الصيف القرار."
+                }
+              }
+            },
+            {
+              "id": "telc-b2-m06-lesen-extra-2",
+              "prompt": "Für wen ist die Fortbildung gedacht?",
+              "options": [
+                "Für Mitarbeitende im Schichtdienst",
+                "Nur für die Leitung",
+                "Für externe Besucher"
+              ],
+              "answer": 0,
+              "why": "Das Angebot richtet sich an Mitarbeitende im Schichtdienst.",
+              "evidence": "Das Angebot richtet sich an Mitarbeitende im Schichtdienst.",
+              "translations": {
+                "fr": {
+                  "prompt": "À qui s’adresse la formation ?",
+                  "options": [
+                    "Pour les salariés en équipes",
+                    "Seulement pour la direction",
+                    "Pour les visiteurs externes"
+                  ],
+                  "why": "Elle s’adresse aux salariés en équipes."
+                },
+                "en": {
+                  "prompt": "Who is training for?",
+                  "options": [
+                    "For shift workers",
+                    "Only managers",
+                    "For outside visitors"
+                  ],
+                  "why": "The offer targets shift workers."
+                },
+                "ar": {
+                  "prompt": "لمن التدريب؟",
+                  "options": [
+                    "لموظفي المناوبات",
+                    "للإدارة فقط",
+                    "للزوار الخارجيين"
+                  ],
+                  "why": "يستهدف العرض موظفي المناوبات."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "Un établissement de soins propose dès janvier des formations courtes pour les salariés en équipes. Chaque séance dure 45 minutes et se répète deux fois par semaine. Elle compte comme temps de travail avec accord préalable du responsable. En cas d’absence aux deux séances, les documents sont fournis sans attestation. Une enquête éclairera la décision de l’été."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "A care provider offers short training for shift workers from January. Each 45-minute session is repeated twice a week. Attendance counts as work time if the team leader agrees in advance. Those missing both sessions get materials but no certificate. The provider will decide on continuation after a summer survey."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "يقدم مركز رعاية منذ يناير تدريبا قصيرا للعاملين بالمناوبات. تستغرق الوحدة 45 دقيقة وتتكرر مرتين أسبوعيا. تحسب وقت عمل بموافقة المسؤول مسبقا. من يفوت الموعدين يحصل على المواد دون شهادة. يقرر المركز الاستمرار بعد استطلاع صيفي."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "Ein Pflegebetrieb bietet ab Januar kurze Fortbildungen für Mitarbeitende im Schichtdienst an. Jede Einheit dauert 45 Minuten und wird zweimal pro Woche wiederholt. Die Teilnahme gilt als Arbeitszeit, sofern die Teamleitung vorher zustimmt. Wer beide Termine verpasst, erhält Unterlagen, aber keine Teilnahmebescheinigung. Im Sommer entscheidet der Betrieb nach einer Befragung über die Fortsetzung."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M06",
+      "skill": "hoeren",
+      "minutes": 20,
+      "parts": [
+        {
+          "title": "Teil 3 · Selektives Hören",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m06-hoeren-1-1",
+              "prompt": "Die Schulung findet auch donnerstags statt.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La formation a aussi lieu le jeudi.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "La responsable cite mardi et jeudi."
+                },
+                "en": {
+                  "prompt": "Training also takes place on Thursday.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The manager names Tuesday and Thursday."
+                },
+                "ar": {
+                  "prompt": "يجرى التدريب الخميس أيضا.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تذكر المديرة الثلاثاء والخميس."
+                }
+              },
+              "answer": 0,
+              "why": "Die Leiterin nennt Dienstag und Donnerstag.",
+              "evidence": "Die Leiterin nennt Dienstag und Donnerstag."
+            },
+            {
+              "id": "telc-b2-m06-hoeren-1-2",
+              "prompt": "Jede Schulung dauert 90 Minuten.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Chaque séance dure 90 minutes.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Elle indique 45 minutes."
+                },
+                "en": {
+                  "prompt": "Each session lasts 90 minutes.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "She says 45 minutes."
+                },
+                "ar": {
+                  "prompt": "تدوم كل جلسة 90 دقيقة.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "تذكر 45 دقيقة."
+                }
+              },
+              "answer": 0,
+              "why": "Genannt werden 45 Minuten.",
+              "evidence": "Genannt werden 45 Minuten."
+            },
+            {
+              "id": "telc-b2-m06-hoeren-1-3",
+              "prompt": "Bei zweimaligem Fehlen gibt es eine Bescheinigung.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Une attestation est délivrée si on manque les deux séances.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Les documents sont envoyés sans attestation."
+                },
+                "en": {
+                  "prompt": "Missing both sessions earns a certificate.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Materials are sent without a certificate."
+                },
+                "ar": {
+                  "prompt": "تمنح شهادة عند غياب الموعدين.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "ترسل المواد دون شهادة."
+                }
+              },
+              "answer": 1,
+              "why": "Es gibt Unterlagen, aber keine Bescheinigung.",
+              "evidence": "Es gibt Unterlagen, aber keine Bescheinigung."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Leiterin: Die Schulung findet dienstags und donnerstags statt. Sie dauert jeweils 45 Minuten. Die Teilnahme zählt als Arbeitszeit, wenn Sie vorher die Zustimmung der Teamleitung haben. Wer beide Termine verpasst, bekommt die Unterlagen per E-Mail, aber keine Bescheinigung.",
+          "audio_translations": {
+            "fr": "Responsable : la formation a lieu mardi et jeudi, chaque fois 45 minutes. Elle compte comme travail avec accord préalable du responsable. Si vous manquez les deux dates, vous recevez les documents par courriel sans attestation.",
+            "en": "Manager: Training takes place on Tuesday and Thursday, 45 minutes each time. It counts as work if you have prior approval from the team lead. If you miss both sessions, you get materials by email but no certificate.",
+            "ar": "المديرة: التدريب الثلاثاء والخميس ويدوم 45 دقيقة كل مرة. يحسب وقت عمل بموافقة المسؤول مسبقا. من يفوت الموعدين يتلقى المواد بالبريد الإلكتروني دون شهادة."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M06",
+      "skill": "schreiben",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Schriftlicher Ausdruck · E-Mail",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m06-schreiben-1-1",
+              "prompt": "Schreiben Sie eine halbformelle E-Mail an die zuständige Stelle. Beziehen Sie sich auf das Thema „Fortbildung im Schichtdienst“. Erklären Sie Ihr Anliegen, machen Sie einen konkreten Vorschlag und bitten Sie um Rückmeldung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Écrivez un courriel semi-formel au service concerné sur « Formation en horaires décalés ». Expliquez votre demande, proposez une solution et demandez une réponse.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a semi-formal email to the relevant office about “Training for shift workers”. Explain your request, make a concrete suggestion and ask for a reply.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب رسالة شبه رسمية للجهة المعنية حول «التدريب لموظفي المناوبات». اشرح طلبك وقدم اقتراحا محددا واطلب الرد.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M06",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 1 · Erfahrungen",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m06-sprechen-1-1",
+              "prompt": "Halten Sie einen kurzen Vortrag über berufliche Weiterbildung. Vergleichen Sie Präsenzkurse und kurze Online-Einheiten. Bewerten Sie beide und nennen Sie ein Beispiel.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Présentez la formation professionnelle. Comparez cours en salle et courtes unités en ligne. Évaluez-les et donnez un exemple.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Give a short talk on professional training. Compare classroom courses and short online units. Evaluate both and give an example.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "قدم عرضا عن التدريب المهني. قارن الدورات الحضورية والوحدات القصيرة عبر الإنترنت وقيّمهما واذكر مثالا.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m06-sprechen-2-1",
+              "prompt": "Planen Sie gemeinsam eine Schulung für Schichtkräfte. Einigen Sie sich auf zwei Termine, die Dauer und die Information des Teams.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez ensemble une formation pour les équipes postées. Choisissez deux dates, la durée et la communication.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Plan training for shift workers together. Agree on two dates, duration and how to inform the team.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "خططا معا لتدريب موظفي المناوبات. اتفقا على موعدين والمدة وكيفية إبلاغ الفريق.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 3 · Gemeinsam planen",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m06-sprechen-3-1",
+              "prompt": "Planen Sie mit Ihrem Partner eine Informationsveranstaltung zum Thema „Fortbildung im Schichtdienst“. Einigen Sie sich auf Termin, Ort, Kosten und Aufgaben.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez à deux une réunion d’information sur « Formation en horaires décalés ». Décidez de la date, du lieu, des coûts et des tâches.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Plan an information event together on “Training for shift workers”. Agree on time, venue, costs and responsibilities.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "خططا معا لفعالية معلومات حول «التدريب لموظفي المناوبات». اتفقا على الموعد والمكان والتكاليف والمهام.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    },
+    "sprachbausteine": {
+      "title": "sprachbausteine · B2 · M06",
+      "skill": "sprachbausteine",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 1 · Grammatik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Die Kollegin, ___ wir gestern gesprochen haben, leitet das Projekt.",
+              "options": [
+                "mit der",
+                "mit die",
+                "mit dem"
+              ],
+              "answer": 0,
+              "why": "Mit verlangt den Dativ, feminin lautet das Relativpronomen der.",
+              "evidence": "Mit verlangt den Dativ, feminin lautet das Relativpronomen der.",
+              "translations": {
+                "fr": {
+                  "prompt": "La collègue ___ nous avons parlé hier dirige le projet.",
+                  "options": [
+                    "mit der",
+                    "mit die",
+                    "mit dem"
+                  ],
+                  "why": "Mit exige le datif féminin der."
+                },
+                "en": {
+                  "prompt": "The colleague ___ we spoke yesterday leads the project.",
+                  "options": [
+                    "mit der",
+                    "mit die",
+                    "mit dem"
+                  ],
+                  "why": "Mit requires the feminine dative relative pronoun der."
+                },
+                "ar": {
+                  "prompt": "الزميلة التي تحدثنا ___ أمس تدير المشروع.",
+                  "options": [
+                    "mit der",
+                    "mit die",
+                    "mit dem"
+                  ],
+                  "why": "يتطلب mit ضمير الوصل المؤنث في حالة الداتيف der."
+                }
+              },
+              "id": "telc-b2-m06-sprachbausteine-1-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Lexik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Die Teilnahme an der Schulung ist freiwillig, aber sehr ___.",
+              "options": [
+                "empfehlenswert",
+                "untersagt",
+                "erledigt"
+              ],
+              "answer": 0,
+              "why": "Empfehlenswert bedeutet, dass man etwas empfehlen kann.",
+              "evidence": "Empfehlenswert bedeutet, dass man etwas empfehlen kann.",
+              "translations": {
+                "fr": {
+                  "prompt": "La formation est facultative mais très ___.",
+                  "options": [
+                    "empfehlenswert",
+                    "untersagt",
+                    "erledigt"
+                  ],
+                  "why": "Empfehlenswert signifie recommandé."
+                },
+                "en": {
+                  "prompt": "The training is optional but highly ___.",
+                  "options": [
+                    "empfehlenswert",
+                    "untersagt",
+                    "erledigt"
+                  ],
+                  "why": "Empfehlenswert means worth recommending."
+                },
+                "ar": {
+                  "prompt": "التدريب اختياري لكنه ___ جدا.",
+                  "options": [
+                    "empfehlenswert",
+                    "untersagt",
+                    "erledigt"
+                  ],
+                  "why": "تعني empfehlenswert جديرا بالتوصية."
+                }
+              },
+              "id": "telc-b2-m06-sprachbausteine-2-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة."
+            }
+          }
+        }
+      ]
+    }
+  }
+}

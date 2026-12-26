@@ -1,0 +1,3690 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Reportage",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-1",
+            "prompt": "Anzahl der Betriebe",
+            "options": [
+              "Vier Betriebe nutzen den Kühlraum.",
+              "Jeder Betrieb hat ein eigenes Fach.",
+              "Die Reinigung erfolgt am Sonntag."
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Vier Betriebe nutzen den Kühlraum.“. Beleg: Vier Betriebe nutzen den Kühlraum.",
+            "evidence": "Vier Betriebe nutzen den Kühlraum.",
+            "translations": {
+              "fr": {
+                "prompt": "nombre d’entreprises",
+                "options": [
+                  "Quatre entreprises utilisent la chambre froide.",
+                  "Chaque entreprise a son compartiment.",
+                  "Le nettoyage a lieu dimanche."
+                ],
+                "why": "La réponse correspondante est « Quatre entreprises utilisent la chambre froide. ». Passage : Quatre entreprises utilisent la chambre froide."
+              },
+              "en": {
+                "prompt": "number of firms",
+                "options": [
+                  "Four businesses use the cold room.",
+                  "Each business has its own compartment.",
+                  "Cleaning takes place on Sunday."
+                ],
+                "why": "The matching answer is « Four businesses use the cold room. ». Evidence: Four businesses use the cold room."
+              },
+              "ar": {
+                "prompt": "عدد الشركات",
+                "options": [
+                  "تستخدم أربع شركات غرفة التبريد.",
+                  "لكل شركة حجرة.",
+                  "يتم التنظيف الأحد."
+                ],
+                "why": "الإجابة المطابقة هي « تستخدم أربع شركات غرفة التبريد. ». الدليل: تستخدم أربع شركات غرفة التبريد."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-2",
+            "prompt": "Temperaturmessung",
+            "options": [
+              "Die Temperatur wird stündlich erfasst.",
+              "Lieferungen sind nur bis acht Uhr möglich.",
+              "Die Temperatur wird nur einmal täglich erfasst."
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Die Temperatur wird stündlich erfasst.“. Beleg: Die Temperatur wird stündlich erfasst.",
+            "evidence": "Die Temperatur wird stündlich erfasst.",
+            "translations": {
+              "fr": {
+                "prompt": "mesure de température",
+                "options": [
+                  "La température est relevée chaque heure.",
+                  "Les livraisons sont possibles jusqu’à huit heures.",
+                  "La température est relevée une fois par jour seulement."
+                ],
+                "why": "La réponse correspondante est « La température est relevée chaque heure. ». Passage : La température est relevée chaque heure."
+              },
+              "en": {
+                "prompt": "temperature checks",
+                "options": [
+                  "Temperature is recorded hourly.",
+                  "Deliveries are allowed until eight.",
+                  "Temperature is recorded only once a day."
+                ],
+                "why": "The matching answer is « Temperature is recorded hourly. ». Evidence: Temperature is recorded hourly."
+              },
+              "ar": {
+                "prompt": "قياس الحرارة",
+                "options": [
+                  "تسجل الحرارة كل ساعة.",
+                  "يسمح بالتسليم حتى الثامنة.",
+                  "تسجل الحرارة مرة واحدة يوميا فقط."
+                ],
+                "why": "الإجابة المطابقة هي « تسجل الحرارة كل ساعة. ». الدليل: تسجل الحرارة كل ساعة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-3",
+            "prompt": "eigene Fächer",
+            "options": [
+              "Vier Betriebe nutzen den Kühlraum.",
+              "Jeder Betrieb hat ein eigenes Fach.",
+              "Die Reinigung erfolgt am Sonntag."
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Jeder Betrieb hat ein eigenes Fach.“. Beleg: Jeder Betrieb hat ein eigenes Fach.",
+            "evidence": "Jeder Betrieb hat ein eigenes Fach.",
+            "translations": {
+              "fr": {
+                "prompt": "compartiments privés",
+                "options": [
+                  "Quatre entreprises utilisent la chambre froide.",
+                  "Chaque entreprise a son compartiment.",
+                  "Le nettoyage a lieu dimanche."
+                ],
+                "why": "La réponse correspondante est « Chaque entreprise a son compartiment. ». Passage : Chaque entreprise a son compartiment."
+              },
+              "en": {
+                "prompt": "private compartments",
+                "options": [
+                  "Four businesses use the cold room.",
+                  "Each business has its own compartment.",
+                  "Cleaning takes place on Sunday."
+                ],
+                "why": "The matching answer is « Each business has its own compartment. ». Evidence: Each business has its own compartment."
+              },
+              "ar": {
+                "prompt": "حجرات خاصة",
+                "options": [
+                  "تستخدم أربع شركات غرفة التبريد.",
+                  "لكل شركة حجرة.",
+                  "يتم التنظيف الأحد."
+                ],
+                "why": "الإجابة المطابقة هي « لكل شركة حجرة. ». الدليل: لكل شركة حجرة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-4",
+            "prompt": "Lieferzeiten",
+            "options": [
+              "Lieferungen sind bis zehn Uhr möglich.",
+              "Stromkosten werden nach Verbrauch geteilt.",
+              "Lieferungen sind nur bis acht Uhr möglich."
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Lieferungen sind nur bis acht Uhr möglich.“. Beleg: Lieferungen sind nur bis acht Uhr möglich.",
+            "evidence": "Lieferungen sind nur bis acht Uhr möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "horaires de livraison",
+                "options": [
+                  "Les livraisons sont possibles jusqu’à dix heures.",
+                  "Les frais d’électricité suivent la consommation.",
+                  "Les livraisons sont possibles jusqu’à huit heures."
+                ],
+                "why": "La réponse correspondante est « Les livraisons sont possibles jusqu’à huit heures. ». Passage : Les livraisons sont possibles jusqu’à huit heures."
+              },
+              "en": {
+                "prompt": "delivery hours",
+                "options": [
+                  "Deliveries are possible until ten.",
+                  "Power costs are shared by usage.",
+                  "Deliveries are allowed until eight."
+                ],
+                "why": "The matching answer is « Deliveries are allowed until eight. ». Evidence: Deliveries are allowed until eight."
+              },
+              "ar": {
+                "prompt": "أوقات التسليم",
+                "options": [
+                  "التسليم ممكن حتى العاشرة.",
+                  "تقسم تكلفة الكهرباء حسب الاستهلاك.",
+                  "يسمح بالتسليم حتى الثامنة."
+                ],
+                "why": "الإجابة المطابقة هي « يسمح بالتسليم حتى الثامنة. ». الدليل: يسمح بالتسليم حتى الثامنة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-5",
+            "prompt": "Reinigungstag",
+            "options": [
+              "Die Reinigung erfolgt am Sonntag.",
+              "Jeder Betrieb hat ein eigenes Fach.",
+              "Vier Betriebe nutzen den Kühlraum."
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Die Reinigung erfolgt am Sonntag.“. Beleg: Die Reinigung erfolgt am Sonntag.",
+            "evidence": "Die Reinigung erfolgt am Sonntag.",
+            "translations": {
+              "fr": {
+                "prompt": "jour de nettoyage",
+                "options": [
+                  "Le nettoyage a lieu dimanche.",
+                  "Chaque entreprise a son compartiment.",
+                  "Quatre entreprises utilisent la chambre froide."
+                ],
+                "why": "La réponse correspondante est « Le nettoyage a lieu dimanche. ». Passage : Le nettoyage a lieu dimanche."
+              },
+              "en": {
+                "prompt": "cleaning day",
+                "options": [
+                  "Cleaning takes place on Sunday.",
+                  "Each business has its own compartment.",
+                  "Four businesses use the cold room."
+                ],
+                "why": "The matching answer is « Cleaning takes place on Sunday. ». Evidence: Cleaning takes place on Sunday."
+              },
+              "ar": {
+                "prompt": "يوم التنظيف",
+                "options": [
+                  "يتم التنظيف الأحد.",
+                  "لكل شركة حجرة.",
+                  "تستخدم أربع شركات غرفة التبريد."
+                ],
+                "why": "الإجابة المطابقة هي « يتم التنظيف الأحد. ». الدليل: يتم التنظيف الأحد."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le reportage et choisissez A, B ou C.",
+            "titles": [
+              "Chambres froides partagées"
+            ],
+            "texts": [
+              "Plusieurs boulangeries partagent une chambre froide faute de place. Un accord commun règle son usage.\nQuand la chambre était très occupée, les entreprises devaient coordonner leurs livraisons. Le contrat précisait les responsabilités en cas de panne.\nQuatre entreprises utilisent la chambre froide.\nLa température est relevée chaque heure.\nChaque entreprise a son compartiment.\nLes livraisons sont possibles jusqu’à huit heures.\nLe nettoyage a lieu dimanche.\nLes frais d’électricité suivent la consommation."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Shared bakery cold rooms"
+            ],
+            "texts": [
+              "Several bakeries share a cold room because they lack space. A joint agreement governs its use.\nAt peak use the firms had to coordinate deliveries. The contract therefore specified who was responsible if equipment failed.\nFour businesses use the cold room.\nTemperature is recorded hourly.\nEach business has its own compartment.\nDeliveries are allowed until eight.\nCleaning takes place on Sunday.\nPower costs are shared by usage."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "غرف تبريد مشتركة"
+            ],
+            "texts": [
+              "تتقاسم مخابز غرفة تبريد لعدم توفر المكان. ينظم اتفاق مشترك استخدامها.\nعند الازدحام وجب تنسيق التسليمات. حدد العقد المسؤولية عند تعطل المعدات.\nتستخدم أربع شركات غرفة التبريد.\nتسجل الحرارة كل ساعة.\nلكل شركة حجرة.\nيسمح بالتسليم حتى الثامنة.\nيتم التنظيف الأحد.\nتقسم تكلفة الكهرباء حسب الاستهلاك."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Gemeinsame Kühlräume für Bäckereien",
+            "body": "Mehrere Bäckereien teilen sich einen Kühlraum, weil einzelne Betriebe keinen Platz für eigene Anlagen haben. Eine gemeinsame Vereinbarung regelt die Nutzung.\nBei besonders hoher Auslastung mussten die Betriebe ihre Lieferungen aufeinander abstimmen. Im Vertrag wurde deshalb festgelegt, wer bei einer Störung die Verantwortung übernimmt.\nVier Betriebe nutzen den Kühlraum.\nDie Temperatur wird stündlich erfasst.\nJeder Betrieb hat ein eigenes Fach.\nLieferungen sind nur bis acht Uhr möglich.\nDie Reinigung erfolgt am Sonntag.\nStromkosten werden nach Verbrauch geteilt."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 2 · Überschriften",
+        "instruction": "Ordnen Sie den fünf Texten die passenden Überschriften zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-6",
+            "prompt": "Text 1",
+            "options": [
+              "Stromkosten",
+              "Offene Behälter müssen beschriftet sein.",
+              "Lieferzeiten",
+              "Störungen sind sofort zu melden.",
+              "Temperaturmessung",
+              "eigene Fächer",
+              "Anzahl der Betriebe",
+              "Reinigungstag",
+              "Die Fächer dürfen nicht getauscht werden.",
+              "Der Zugang ist nur mit Karte möglich."
+            ],
+            "answer": 6,
+            "why": "Die passende Antwort lautet „Anzahl der Betriebe“. Beleg: Vier Betriebe nutzen den Kühlraum.",
+            "evidence": "Vier Betriebe nutzen den Kühlraum.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "frais électriques",
+                  "Les récipients ouverts doivent être étiquetés.",
+                  "horaires de livraison",
+                  "Toute panne doit être signalée aussitôt.",
+                  "mesure de température",
+                  "compartiments privés",
+                  "nombre d’entreprises",
+                  "jour de nettoyage",
+                  "Les compartiments ne peuvent être échangés.",
+                  "L’accès nécessite une carte."
+                ],
+                "why": "La réponse correspondante est « nombre d’entreprises ». Passage : Quatre entreprises utilisent la chambre froide."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "power costs",
+                  "Open containers must be labelled.",
+                  "delivery hours",
+                  "Faults must be reported immediately.",
+                  "temperature checks",
+                  "private compartments",
+                  "number of firms",
+                  "cleaning day",
+                  "Compartments cannot be exchanged.",
+                  "Access requires a card."
+                ],
+                "why": "The matching answer is « number of firms ». Evidence: Four businesses use the cold room."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "تكلفة الكهرباء",
+                  "يجب وسم الحاويات المفتوحة.",
+                  "أوقات التسليم",
+                  "يجب الإبلاغ عن الأعطال فورا.",
+                  "قياس الحرارة",
+                  "حجرات خاصة",
+                  "عدد الشركات",
+                  "يوم التنظيف",
+                  "لا يجوز تبادل الحجرات.",
+                  "يتطلب الدخول بطاقة."
+                ],
+                "why": "الإجابة المطابقة هي « عدد الشركات ». الدليل: تستخدم أربع شركات غرفة التبريد."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-7",
+            "prompt": "Text 2",
+            "options": [
+              "eigene Fächer",
+              "Stromkosten",
+              "Anzahl der Betriebe",
+              "Störungen sind sofort zu melden.",
+              "Reinigungstag",
+              "Offene Behälter müssen beschriftet sein.",
+              "Der Zugang ist nur mit Karte möglich.",
+              "Lieferzeiten",
+              "Die Fächer dürfen nicht getauscht werden.",
+              "Temperaturmessung"
+            ],
+            "answer": 9,
+            "why": "Die passende Antwort lautet „Temperaturmessung“. Beleg: Die Temperatur wird stündlich erfasst.",
+            "evidence": "Die Temperatur wird stündlich erfasst.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "compartiments privés",
+                  "frais électriques",
+                  "nombre d’entreprises",
+                  "Toute panne doit être signalée aussitôt.",
+                  "jour de nettoyage",
+                  "Les récipients ouverts doivent être étiquetés.",
+                  "L’accès nécessite une carte.",
+                  "horaires de livraison",
+                  "Les compartiments ne peuvent être échangés.",
+                  "mesure de température"
+                ],
+                "why": "La réponse correspondante est « mesure de température ». Passage : La température est relevée chaque heure."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "private compartments",
+                  "power costs",
+                  "number of firms",
+                  "Faults must be reported immediately.",
+                  "cleaning day",
+                  "Open containers must be labelled.",
+                  "Access requires a card.",
+                  "delivery hours",
+                  "Compartments cannot be exchanged.",
+                  "temperature checks"
+                ],
+                "why": "The matching answer is « temperature checks ». Evidence: Temperature is recorded hourly."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "حجرات خاصة",
+                  "تكلفة الكهرباء",
+                  "عدد الشركات",
+                  "يجب الإبلاغ عن الأعطال فورا.",
+                  "يوم التنظيف",
+                  "يجب وسم الحاويات المفتوحة.",
+                  "يتطلب الدخول بطاقة.",
+                  "أوقات التسليم",
+                  "لا يجوز تبادل الحجرات.",
+                  "قياس الحرارة"
+                ],
+                "why": "الإجابة المطابقة هي « قياس الحرارة ». الدليل: تسجل الحرارة كل ساعة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-8",
+            "prompt": "Text 3",
+            "options": [
+              "Lieferzeiten",
+              "Offene Behälter müssen beschriftet sein.",
+              "eigene Fächer",
+              "Temperaturmessung",
+              "Stromkosten",
+              "Störungen sind sofort zu melden.",
+              "Reinigungstag",
+              "Die Fächer dürfen nicht getauscht werden.",
+              "Anzahl der Betriebe",
+              "Der Zugang ist nur mit Karte möglich."
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „eigene Fächer“. Beleg: Jeder Betrieb hat ein eigenes Fach.",
+            "evidence": "Jeder Betrieb hat ein eigenes Fach.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "horaires de livraison",
+                  "Les récipients ouverts doivent être étiquetés.",
+                  "compartiments privés",
+                  "mesure de température",
+                  "frais électriques",
+                  "Toute panne doit être signalée aussitôt.",
+                  "jour de nettoyage",
+                  "Les compartiments ne peuvent être échangés.",
+                  "nombre d’entreprises",
+                  "L’accès nécessite une carte."
+                ],
+                "why": "La réponse correspondante est « compartiments privés ». Passage : Chaque entreprise a son compartiment."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "delivery hours",
+                  "Open containers must be labelled.",
+                  "private compartments",
+                  "temperature checks",
+                  "power costs",
+                  "Faults must be reported immediately.",
+                  "cleaning day",
+                  "Compartments cannot be exchanged.",
+                  "number of firms",
+                  "Access requires a card."
+                ],
+                "why": "The matching answer is « private compartments ». Evidence: Each business has its own compartment."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "أوقات التسليم",
+                  "يجب وسم الحاويات المفتوحة.",
+                  "حجرات خاصة",
+                  "قياس الحرارة",
+                  "تكلفة الكهرباء",
+                  "يجب الإبلاغ عن الأعطال فورا.",
+                  "يوم التنظيف",
+                  "لا يجوز تبادل الحجرات.",
+                  "عدد الشركات",
+                  "يتطلب الدخول بطاقة."
+                ],
+                "why": "الإجابة المطابقة هي « حجرات خاصة ». الدليل: لكل شركة حجرة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-9",
+            "prompt": "Text 4",
+            "options": [
+              "Reinigungstag",
+              "Anzahl der Betriebe",
+              "Lieferzeiten",
+              "Stromkosten",
+              "Störungen sind sofort zu melden.",
+              "Offene Behälter müssen beschriftet sein.",
+              "Die Fächer dürfen nicht getauscht werden.",
+              "eigene Fächer",
+              "Temperaturmessung",
+              "Der Zugang ist nur mit Karte möglich."
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Lieferzeiten“. Beleg: Lieferungen sind nur bis acht Uhr möglich.",
+            "evidence": "Lieferungen sind nur bis acht Uhr möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "jour de nettoyage",
+                  "nombre d’entreprises",
+                  "horaires de livraison",
+                  "frais électriques",
+                  "Toute panne doit être signalée aussitôt.",
+                  "Les récipients ouverts doivent être étiquetés.",
+                  "Les compartiments ne peuvent être échangés.",
+                  "compartiments privés",
+                  "mesure de température",
+                  "L’accès nécessite une carte."
+                ],
+                "why": "La réponse correspondante est « horaires de livraison ». Passage : Les livraisons sont possibles jusqu’à huit heures."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "cleaning day",
+                  "number of firms",
+                  "delivery hours",
+                  "power costs",
+                  "Faults must be reported immediately.",
+                  "Open containers must be labelled.",
+                  "Compartments cannot be exchanged.",
+                  "private compartments",
+                  "temperature checks",
+                  "Access requires a card."
+                ],
+                "why": "The matching answer is « delivery hours ». Evidence: Deliveries are allowed until eight."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "يوم التنظيف",
+                  "عدد الشركات",
+                  "أوقات التسليم",
+                  "تكلفة الكهرباء",
+                  "يجب الإبلاغ عن الأعطال فورا.",
+                  "يجب وسم الحاويات المفتوحة.",
+                  "لا يجوز تبادل الحجرات.",
+                  "حجرات خاصة",
+                  "قياس الحرارة",
+                  "يتطلب الدخول بطاقة."
+                ],
+                "why": "الإجابة المطابقة هي « أوقات التسليم ». الدليل: يسمح بالتسليم حتى الثامنة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-10",
+            "prompt": "Text 5",
+            "options": [
+              "Der Zugang ist nur mit Karte möglich.",
+              "Reinigungstag",
+              "Die Fächer dürfen nicht getauscht werden.",
+              "Störungen sind sofort zu melden.",
+              "Lieferzeiten",
+              "Stromkosten",
+              "Temperaturmessung",
+              "eigene Fächer",
+              "Anzahl der Betriebe",
+              "Offene Behälter müssen beschriftet sein."
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Reinigungstag“. Beleg: Die Reinigung erfolgt am Sonntag.",
+            "evidence": "Die Reinigung erfolgt am Sonntag.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "L’accès nécessite une carte.",
+                  "jour de nettoyage",
+                  "Les compartiments ne peuvent être échangés.",
+                  "Toute panne doit être signalée aussitôt.",
+                  "horaires de livraison",
+                  "frais électriques",
+                  "mesure de température",
+                  "compartiments privés",
+                  "nombre d’entreprises",
+                  "Les récipients ouverts doivent être étiquetés."
+                ],
+                "why": "La réponse correspondante est « jour de nettoyage ». Passage : Le nettoyage a lieu dimanche."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "Access requires a card.",
+                  "cleaning day",
+                  "Compartments cannot be exchanged.",
+                  "Faults must be reported immediately.",
+                  "delivery hours",
+                  "power costs",
+                  "temperature checks",
+                  "private compartments",
+                  "number of firms",
+                  "Open containers must be labelled."
+                ],
+                "why": "The matching answer is « cleaning day ». Evidence: Cleaning takes place on Sunday."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "يتطلب الدخول بطاقة.",
+                  "يوم التنظيف",
+                  "لا يجوز تبادل الحجرات.",
+                  "يجب الإبلاغ عن الأعطال فورا.",
+                  "أوقات التسليم",
+                  "تكلفة الكهرباء",
+                  "قياس الحرارة",
+                  "حجرات خاصة",
+                  "عدد الشركات",
+                  "يجب وسم الحاويات المفتوحة."
+                ],
+                "why": "الإجابة المطابقة هي « يوم التنظيف ». الدليل: يتم التنظيف الأحد."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les cinq textes aux titres. Cinq restent inutilisés.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Quatre entreprises utilisent la chambre froide.",
+              "La température est relevée chaque heure.",
+              "Chaque entreprise a son compartiment.",
+              "Les livraisons sont possibles jusqu’à huit heures.",
+              "Le nettoyage a lieu dimanche."
+            ]
+          },
+          "en": {
+            "instruction": "Match five texts to headings. Five remain unused.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "Four businesses use the cold room.",
+              "Temperature is recorded hourly.",
+              "Each business has its own compartment.",
+              "Deliveries are allowed until eight.",
+              "Cleaning takes place on Sunday."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق النصوص الخمسة بالعناوين وتبقى خمسة.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "تستخدم أربع شركات غرفة التبريد.",
+              "تسجل الحرارة كل ساعة.",
+              "لكل شركة حجرة.",
+              "يسمح بالتسليم حتى الثامنة.",
+              "يتم التنظيف الأحد."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "1",
+            "body": "Vier Betriebe nutzen den Kühlraum."
+          },
+          {
+            "title": "2",
+            "body": "Die Temperatur wird stündlich erfasst."
+          },
+          {
+            "title": "3",
+            "body": "Jeder Betrieb hat ein eigenes Fach."
+          },
+          {
+            "title": "4",
+            "body": "Lieferungen sind nur bis acht Uhr möglich."
+          },
+          {
+            "title": "5",
+            "body": "Die Reinigung erfolgt am Sonntag."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 3 · Wortteile",
+        "instruction": "Ergänzen Sie die fehlenden Buchstaben (höchstens drei).",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-11",
+            "prompt": "Ergänzen Sie das Zeilenende 1.",
+            "options": [],
+            "answer": "re",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Mehrere“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 1.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Mehrere »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 1.",
+                "options": [],
+                "why": "The word at the end of the line is “Mehrere”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 1.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Mehrere»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-12",
+            "prompt": "Ergänzen Sie das Zeilenende 2.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „einen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 2.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « einen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 2.",
+                "options": [],
+                "why": "The word at the end of the line is “einen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 2.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «einen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-13",
+            "prompt": "Ergänzen Sie das Zeilenende 3.",
+            "options": [],
+            "answer": "ne",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „einzelne“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 3.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « einzelne »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 3.",
+                "options": [],
+                "why": "The word at the end of the line is “einzelne”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 3.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «einzelne»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-14",
+            "prompt": "Ergänzen Sie das Zeilenende 4.",
+            "options": [],
+            "answer": "z",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Platz“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 4.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Platz »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 4.",
+                "options": [],
+                "why": "The word at the end of the line is “Platz”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 4.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Platz»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-15",
+            "prompt": "Ergänzen Sie das Zeilenende 5.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Anlagen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 5.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Anlagen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 5.",
+                "options": [],
+                "why": "The word at the end of the line is “Anlagen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 5.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Anlagen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-16",
+            "prompt": "Ergänzen Sie das Zeilenende 6.",
+            "options": [],
+            "answer": "ng",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Vereinbarung“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 6.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Vereinbarung »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 6.",
+                "options": [],
+                "why": "The word at the end of the line is “Vereinbarung”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 6.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Vereinbarung»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-17",
+            "prompt": "Ergänzen Sie das Zeilenende 7.",
+            "options": [],
+            "answer": "ng",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Nutzung“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 7.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Nutzung »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 7.",
+                "options": [],
+                "why": "The word at the end of the line is “Nutzung”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 7.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Nutzung»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-18",
+            "prompt": "Ergänzen Sie das Zeilenende 8.",
+            "options": [],
+            "answer": "um",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Kühlraum“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 8.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Kühlraum »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 8.",
+                "options": [],
+                "why": "The word at the end of the line is “Kühlraum”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 8.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Kühlraum»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-19",
+            "prompt": "Ergänzen Sie das Zeilenende 9.",
+            "options": [],
+            "answer": "ch",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „stündlich“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 9.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « stündlich »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 9.",
+                "options": [],
+                "why": "The word at the end of the line is “stündlich”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 9.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «stündlich»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-20",
+            "prompt": "Ergänzen Sie das Zeilenende 10.",
+            "options": [],
+            "answer": "eb",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Betrieb“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 10.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Betrieb »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 10.",
+                "options": [],
+                "why": "The word at the end of the line is “Betrieb”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 10.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Betrieb»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-21",
+            "prompt": "Ergänzen Sie das Zeilenende 11.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Lieferungen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 11.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Lieferungen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 11.",
+                "options": [],
+                "why": "The word at the end of the line is “Lieferungen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 11.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Lieferungen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-22",
+            "prompt": "Ergänzen Sie das Zeilenende 12.",
+            "options": [],
+            "answer": "gt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „erfolgt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 12.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « erfolgt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 12.",
+                "options": [],
+                "why": "The word at the end of the line is “erfolgt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 12.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «erfolgt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-23",
+            "prompt": "Ergänzen Sie das Zeilenende 13.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Stromkosten“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 13.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Stromkosten »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 13.",
+                "options": [],
+                "why": "The word at the end of the line is “Stromkosten”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 13.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Stromkosten»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-24",
+            "prompt": "Ergänzen Sie das Zeilenende 14.",
+            "options": [],
+            "answer": "lt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „geteilt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 14.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « geteilt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 14.",
+                "options": [],
+                "why": "The word at the end of the line is “geteilt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 14.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «geteilt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-25",
+            "prompt": "Ergänzen Sie das Zeilenende 15.",
+            "options": [],
+            "answer": "er",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Behälter“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 15.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Behälter »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 15.",
+                "options": [],
+                "why": "The word at the end of the line is “Behälter”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 15.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Behälter»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-26",
+            "prompt": "Ergänzen Sie das Zeilenende 16.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Störungen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 16.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Störungen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 16.",
+                "options": [],
+                "why": "The word at the end of the line is “Störungen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 16.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Störungen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-27",
+            "prompt": "Ergänzen Sie das Zeilenende 17.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „melden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 17.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « melden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 17.",
+                "options": [],
+                "why": "The word at the end of the line is “melden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 17.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «melden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-28",
+            "prompt": "Ergänzen Sie das Zeilenende 18.",
+            "options": [],
+            "answer": "ch",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „möglich“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 18.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « möglich »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 18.",
+                "options": [],
+                "why": "The word at the end of the line is “möglich”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 18.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «möglich»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-29",
+            "prompt": "Ergänzen Sie das Zeilenende 19.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „dürfen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 19.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « dürfen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 19.",
+                "options": [],
+                "why": "The word at the end of the line is “dürfen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 19.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «dürfen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-30",
+            "prompt": "Ergänzen Sie das Zeilenende 20.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 20.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 20.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 20.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les lettres manquantes (trois au maximum).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Plusieurs boulangeries partagent une chambre froide faute de place. Un accord commun règle son usage. Quatre entreprises utilisent la chambre froide. La température est relevée chaque heure. Chaque entreprise a son compartiment. Les livraisons sont possibles jusqu’à huit heures. Le nettoyage a lieu dimanche. Les frais d’électricité suivent la consommation. Les récipients ouverts doivent être étiquetés. Toute panne doit être signalée aussitôt. L’accès nécessite une carte. Les compartiments ne peuvent être échangés."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the missing letters (up to three).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Several bakeries share a cold room because they lack space. A joint agreement governs its use. Four businesses use the cold room. Temperature is recorded hourly. Each business has its own compartment. Deliveries are allowed until eight. Cleaning takes place on Sunday. Power costs are shared by usage. Open containers must be labelled. Faults must be reported immediately. Access requires a card. Compartments cannot be exchanged."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الحروف الناقصة بحد أقصى ثلاثة.",
+            "titles": [
+              "مقال"
+            ],
+            "texts": [
+              "تتقاسم مخابز غرفة تبريد لعدم توفر المكان. ينظم اتفاق مشترك استخدامها. تستخدم أربع شركات غرفة التبريد. تسجل الحرارة كل ساعة. لكل شركة حجرة. يسمح بالتسليم حتى الثامنة. يتم التنظيف الأحد. تقسم تكلفة الكهرباء حسب الاستهلاك. يجب وسم الحاويات المفتوحة. يجب الإبلاغ عن الأعطال فورا. يتطلب الدخول بطاقة. لا يجوز تبادل الحجرات."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Zeitungsartikel",
+            "body": "Mehre\nBäckereien teilen sich eine\nKühlraum, weil einzel\nBetriebe keinen Plat\nfür eigene Anlag\nhaben. Eine gemeinsame Vereinbaru\nregelt die Nutzu.\nVier Betriebe nutzen den Kühlra.\nDie Temperatur wird stündli\nerfasst. Jeder Betri\nhat ein eigenes Fach. Lieferung\nsind nur bis acht Uhr möglich. Die Reinigung erfol\nam Sonntag. Stromkost\nwerden nach Verbrauch getei.\nOffene Behält\nmüssen beschriftet sein. Störung\nsind sofort zu melde.\nDer Zugang ist nur mit Karte mögli.\nDie Fächer dürfe\nnicht getauscht werde."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 4 · Werbebrief",
+        "instruction": "Ergänzen Sie jede Lücke mit einem Wort.",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-31",
+            "prompt": "Ergänzen Sie Lücke 1 im Werbebrief.",
+            "options": [],
+            "answer": "über",
+            "response_type": "gap",
+            "why": "Im Brief passt „über“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 1 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « über » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 1 in the letter.",
+                "options": [],
+                "why": "In this letter “über” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 1 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «über» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m03-32",
+            "prompt": "Ergänzen Sie Lücke 2 im Werbebrief.",
+            "options": [],
+            "answer": "pro",
+            "response_type": "gap",
+            "why": "Im Brief passt „pro“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 2 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « pro » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 2 in the letter.",
+                "options": [],
+                "why": "In this letter “pro” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 2 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «pro» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m03-33",
+            "prompt": "Ergänzen Sie Lücke 3 im Werbebrief.",
+            "options": [],
+            "answer": "über",
+            "response_type": "gap",
+            "why": "Im Brief passt „über“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 3 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « über » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 3 in the letter.",
+                "options": [],
+                "why": "In this letter “über” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 3 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «über» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m03-34",
+            "prompt": "Ergänzen Sie Lücke 4 im Werbebrief.",
+            "options": [],
+            "answer": "bis",
+            "response_type": "gap",
+            "why": "Im Brief passt „bis“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 4 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « bis » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 4 in the letter.",
+                "options": [],
+                "why": "In this letter “bis” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 4 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «bis» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m03-35",
+            "prompt": "Ergänzen Sie Lücke 5 im Werbebrief.",
+            "options": [],
+            "answer": "um",
+            "response_type": "gap",
+            "why": "Im Brief passt „um“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 5 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « um » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 5 in the letter.",
+                "options": [],
+                "why": "In this letter “um” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 5 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «um» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m03-36",
+            "prompt": "Ergänzen Sie Lücke 6 im Werbebrief.",
+            "options": [],
+            "answer": "der",
+            "response_type": "gap",
+            "why": "Im Brief passt „der“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 6 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « der » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 6 in the letter.",
+                "options": [],
+                "why": "In this letter “der” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 6 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «der» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m03-37",
+            "prompt": "Ergänzen Sie Lücke 7 im Werbebrief.",
+            "options": [],
+            "answer": "am",
+            "response_type": "gap",
+            "why": "Im Brief passt „am“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 7 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « am » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 7 in the letter.",
+                "options": [],
+                "why": "In this letter “am” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 7 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «am» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m03-38",
+            "prompt": "Ergänzen Sie Lücke 8 im Werbebrief.",
+            "options": [],
+            "answer": "nach",
+            "response_type": "gap",
+            "why": "Im Brief passt „nach“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 8 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « nach » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 8 in the letter.",
+                "options": [],
+                "why": "In this letter “nach” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 8 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «nach» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m03-39",
+            "prompt": "Ergänzen Sie Lücke 9 im Werbebrief.",
+            "options": [],
+            "answer": "mit",
+            "response_type": "gap",
+            "why": "Im Brief passt „mit“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 9 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « mit » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 9 in the letter.",
+                "options": [],
+                "why": "In this letter “mit” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 9 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «mit» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m03-40",
+            "prompt": "Ergänzen Sie Lücke 10 im Werbebrief.",
+            "options": [],
+            "answer": "für",
+            "response_type": "gap",
+            "why": "Im Brief passt „für“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 10 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « für » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 10 in the letter.",
+                "options": [],
+                "why": "In this letter “für” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 10 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «für» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez chaque lacune par un mot.",
+            "titles": [
+              "Lettre publicitaire"
+            ],
+            "texts": [
+              "La température est relevée chaque heure. Chaque entreprise a un compartiment. Livraisons jusqu’à huit heures. Étiquetez les récipients et signalez immédiatement les pannes. Nettoyage dimanche. Les frais suivent la consommation. Accès par carte."
+            ]
+          },
+          "en": {
+            "instruction": "Fill each gap with one word.",
+            "titles": [
+              "Advertising letter"
+            ],
+            "texts": [
+              "Temperature is recorded hourly. Each firm has a compartment. Deliveries until eight. Label containers and report faults immediately. Cleaning is on Sunday. Costs follow usage. Access is by card."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل كل فراغ بكلمة واحدة.",
+            "titles": [
+              "رسالة إعلانية"
+            ],
+            "texts": [
+              "تسجل الحرارة كل ساعة. لكل شركة حجرة. التسليم حتى الثامنة. ضعوا ملصقات على الحاويات وأبلغوا عن الأعطال فورا. التنظيف الأحد. التكاليف حسب الاستهلاك. الدخول بالبطاقة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Werbebrief",
+            "body": "Sehr geehrte Betreiber, wir informieren Sie ___ (1) die gemeinsame Kühlung. Die Temperatur wird einmal ___ (2) Stunde erfasst. Jeder Betrieb verfügt ___ (3) ein eigenes Fach. Lieferungen sind nur ___ (4) acht Uhr möglich. Offene Behälter müssen beschriftet sein, ___ (5) Verwechslungen zu vermeiden. Störungen melden Sie bitte sofort ___ (6) Leitung. Die Reinigung findet ___ (7) Sonntag statt. Stromkosten richten sich ___ (8) Verbrauch. Der Zugang ist nur ___ (9) Karte möglich. Vielen Dank ___ (10) Ihre Mitarbeit."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Radiosendung",
+        "instruction": "Hören Sie zweimal und entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-41",
+            "prompt": "Vier Betriebe nutzen den Kühlraum.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Vier Betriebe nutzen den Kühlraum.",
+            "evidence": "Vier Betriebe nutzen den Kühlraum.",
+            "translations": {
+              "fr": {
+                "prompt": "Quatre entreprises utilisent la chambre froide.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Quatre entreprises utilisent la chambre froide."
+              },
+              "en": {
+                "prompt": "Four businesses use the cold room.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Four businesses use the cold room."
+              },
+              "ar": {
+                "prompt": "تستخدم أربع شركات غرفة التبريد.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تستخدم أربع شركات غرفة التبريد."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-42",
+            "prompt": "Die Temperatur wird nur einmal täglich erfasst.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Die Temperatur wird stündlich erfasst.",
+            "evidence": "Die Temperatur wird stündlich erfasst.",
+            "translations": {
+              "fr": {
+                "prompt": "La température est relevée une fois par jour seulement.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : La température est relevée chaque heure."
+              },
+              "en": {
+                "prompt": "Temperature is recorded only once a day.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « False ». Evidence: Temperature is recorded hourly."
+              },
+              "ar": {
+                "prompt": "تسجل الحرارة مرة واحدة يوميا فقط.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تسجل الحرارة كل ساعة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-43",
+            "prompt": "Jeder Betrieb hat ein eigenes Fach.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Jeder Betrieb hat ein eigenes Fach.",
+            "evidence": "Jeder Betrieb hat ein eigenes Fach.",
+            "translations": {
+              "fr": {
+                "prompt": "Chaque entreprise a son compartiment.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Chaque entreprise a son compartiment."
+              },
+              "en": {
+                "prompt": "Each business has its own compartment.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Each business has its own compartment."
+              },
+              "ar": {
+                "prompt": "لكل شركة حجرة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: لكل شركة حجرة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-44",
+            "prompt": "Lieferungen sind bis zehn Uhr möglich.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Lieferungen sind nur bis acht Uhr möglich.",
+            "evidence": "Lieferungen sind nur bis acht Uhr möglich.",
+            "translations": {
+              "fr": {
+                "prompt": "Les livraisons sont possibles jusqu’à dix heures.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Les livraisons sont possibles jusqu’à huit heures."
+              },
+              "en": {
+                "prompt": "Deliveries are possible until ten.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « False ». Evidence: Deliveries are allowed until eight."
+              },
+              "ar": {
+                "prompt": "التسليم ممكن حتى العاشرة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: يسمح بالتسليم حتى الثامنة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-45",
+            "prompt": "Die Reinigung erfolgt am Sonntag.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Die Reinigung erfolgt am Sonntag.",
+            "evidence": "Die Reinigung erfolgt am Sonntag.",
+            "translations": {
+              "fr": {
+                "prompt": "Le nettoyage a lieu dimanche.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Le nettoyage a lieu dimanche."
+              },
+              "en": {
+                "prompt": "Cleaning takes place on Sunday.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Cleaning takes place on Sunday."
+              },
+              "ar": {
+                "prompt": "يتم التنظيف الأحد.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يتم التنظيف الأحد."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-46",
+            "prompt": "Die Stromkosten werden zu gleichen Teilen verteilt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Stromkosten werden nach Verbrauch geteilt.",
+            "evidence": "Stromkosten werden nach Verbrauch geteilt.",
+            "translations": {
+              "fr": {
+                "prompt": "Les frais sont partagés à parts égales.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Les frais d’électricité suivent la consommation."
+              },
+              "en": {
+                "prompt": "Electricity costs are split equally.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « False ». Evidence: Power costs are shared by usage."
+              },
+              "ar": {
+                "prompt": "تقسم تكاليف الكهرباء بالتساوي.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تقسم تكلفة الكهرباء حسب الاستهلاك."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-47",
+            "prompt": "Zu Beginn stellte das Team den Plan vor. Vier Betriebe nutzen den Kühlraum.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Zu Beginn stellte das Team den Plan vor. Vier Betriebe nutzen den Kühlraum.",
+            "evidence": "Zu Beginn stellte das Team den Plan vor. Vier Betriebe nutzen den Kühlraum.",
+            "translations": {
+              "fr": {
+                "prompt": "Au début, l’équipe présente le plan. Quatre entreprises utilisent la chambre froide.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Au début, l’équipe présente le plan. Quatre entreprises utilisent la chambre froide."
+              },
+              "en": {
+                "prompt": "First the team presented the plan. Four businesses use the cold room.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: First the team presented the plan. Four businesses use the cold room."
+              },
+              "ar": {
+                "prompt": "قدم الفريق الخطة أولا. تستخدم أربع شركات غرفة التبريد.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: قدم الفريق الخطة أولا. تستخدم أربع شركات غرفة التبريد."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-48",
+            "prompt": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Temperatur wird stündlich erfasst.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Temperatur wird stündlich erfasst.",
+            "evidence": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Temperatur wird stündlich erfasst.",
+            "translations": {
+              "fr": {
+                "prompt": "Ensuite, on a vérifié le fonctionnement. La température est relevée chaque heure.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Ensuite, on a vérifié le fonctionnement. La température est relevée chaque heure."
+              },
+              "en": {
+                "prompt": "Next the process was checked. Temperature is recorded hourly.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: Next the process was checked. Temperature is recorded hourly."
+              },
+              "ar": {
+                "prompt": "ثم فحص الفريق سير العمل. تسجل الحرارة كل ساعة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: ثم فحص الفريق سير العمل. تسجل الحرارة كل ساعة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-49",
+            "prompt": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "evidence": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "translations": {
+              "fr": {
+                "prompt": "Une fiche a été préparée pour tous.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Une fiche a été préparée pour tous."
+              },
+              "en": {
+                "prompt": "A sheet was prepared so everyone had the same information.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: A sheet was prepared so everyone had the same information."
+              },
+              "ar": {
+                "prompt": "أعدت ورقة ليحصل الجميع على المعلومات نفسها.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: أعدت ورقة ليحصل الجميع على المعلومات نفسها."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m03-50",
+            "prompt": "Anschließend wurde die Durchführung vorbereitet. Jeder Betrieb hat ein eigenes Fach.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Anschließend wurde die Durchführung vorbereitet. Jeder Betrieb hat ein eigenes Fach.",
+            "evidence": "Anschließend wurde die Durchführung vorbereitet. Jeder Betrieb hat ein eigenes Fach.",
+            "translations": {
+              "fr": {
+                "prompt": "Puis la mise en œuvre a été préparée. Chaque entreprise a son compartiment.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Puis la mise en œuvre a été préparée. Chaque entreprise a son compartiment."
+              },
+              "en": {
+                "prompt": "Implementation was then prepared. Each business has its own compartment.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: Implementation was then prepared. Each business has its own compartment."
+              },
+              "ar": {
+                "prompt": "ثم أعد التنفيذ. لكل شركة حجرة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: ثم أعد التنفيذ. لكل شركة حجرة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez deux fois et choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen twice and choose true or false."
+          },
+          "ar": {
+            "instruction": "استمع مرتين واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Mehrere Bäckereien teilen sich einen Kühlraum, weil einzelne Betriebe keinen Platz für eigene Anlagen haben. Eine gemeinsame Vereinbarung regelt die Nutzung.\nBei einer Störung reicht es nicht aus, die Temperatur am nächsten Morgen zu messen. Die Betriebe müssen den Verlauf nachvollziehen können, um betroffene Waren auszusondern.\nVier Betriebe nutzen den Kühlraum.\nDie Temperatur wird stündlich erfasst.\nJeder Betrieb hat ein eigenes Fach.\nLieferungen sind nur bis acht Uhr möglich.\nDie Reinigung erfolgt am Sonntag.\nStromkosten werden nach Verbrauch geteilt.\nZu Beginn stellte das Team den Plan vor. Vier Betriebe nutzen den Kühlraum.\nIm nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Die Temperatur wird stündlich erfasst.\nDamit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.\nAnschließend wurde die Durchführung vorbereitet. Jeder Betrieb hat ein eigenes Fach.",
+        "audio_translations": {
+          "fr": "Plusieurs boulangeries partagent une chambre froide faute de place. Un accord commun règle son usage.\nEn cas de panne, mesurer la température le lendemain ne suffit pas. Les entreprises doivent retracer son évolution pour isoler les produits concernés.\nQuatre entreprises utilisent la chambre froide.\nLa température est relevée chaque heure.\nChaque entreprise a son compartiment.\nLes livraisons sont possibles jusqu’à huit heures.\nLe nettoyage a lieu dimanche.\nLes frais d’électricité suivent la consommation.\nAu début, l’équipe présente le plan. Quatre entreprises utilisent la chambre froide.\nEnsuite, on a vérifié le fonctionnement. La température est relevée chaque heure.\nUne fiche a été préparée pour tous.\nPuis la mise en œuvre a été préparée. Chaque entreprise a son compartiment.",
+          "en": "Several bakeries share a cold room because they lack space. A joint agreement governs its use.\nAfter a fault, measuring temperature the next morning is insufficient. Firms need the temperature history to identify affected goods.\nFour businesses use the cold room.\nTemperature is recorded hourly.\nEach business has its own compartment.\nDeliveries are allowed until eight.\nCleaning takes place on Sunday.\nPower costs are shared by usage.\nFirst the team presented the plan. Four businesses use the cold room.\nNext the process was checked. Temperature is recorded hourly.\nA sheet was prepared so everyone had the same information.\nImplementation was then prepared. Each business has its own compartment.",
+          "ar": "تتقاسم مخابز غرفة تبريد لعدم توفر المكان. ينظم اتفاق مشترك استخدامها.\nعند التعطل لا يكفي قياس الحرارة صباحا. يجب تتبع تغيرها لعزل البضائع المتأثرة.\nتستخدم أربع شركات غرفة التبريد.\nتسجل الحرارة كل ساعة.\nلكل شركة حجرة.\nيسمح بالتسليم حتى الثامنة.\nيتم التنظيف الأحد.\nتقسم تكلفة الكهرباء حسب الاستهلاك.\nقدم الفريق الخطة أولا. تستخدم أربع شركات غرفة التبريد.\nثم فحص الفريق سير العمل. تسجل الحرارة كل ساعة.\nأعدت ورقة ليحصل الجميع على المعلومات نفسها.\nثم أعد التنفيذ. لكل شركة حجرة."
+        },
+        "audio_exam": {
+          "listen_count": 2,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Vergleichsgespräch",
+        "instruction": "Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-51",
+            "prompt": "Angebot A · Beginn",
+            "options": [
+              "8 Uhr",
+              "6 Uhr",
+              "7 Uhr"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „6 Uhr“. Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · début",
+                "options": [
+                  "8 h",
+                  "6 h",
+                  "7 h"
+                ],
+                "why": "La réponse correspondante est « 6 h ». Passage : A : Pour « début » ? B : A : 6 h, B : 7 h, C : 8 h."
+              },
+              "en": {
+                "prompt": "Offer A · start",
+                "options": [
+                  "8 o’clock",
+                  "6 o’clock",
+                  "7 o’clock"
+                ],
+                "why": "The matching answer is « 6 o’clock ». Evidence: A: What about start? B: A: 6 o’clock, B: 7 o’clock, C: 8 o’clock."
+              },
+              "ar": {
+                "prompt": "العرض A · البداية",
+                "options": [
+                  "الساعة 8",
+                  "الساعة 6",
+                  "الساعة 7"
+                ],
+                "why": "الإجابة المطابقة هي « الساعة 6 ». الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 6، ب الساعة 7، ج الساعة 8."
+              }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m03-52",
+            "prompt": "Angebot B · Beginn",
+            "options": [
+              "7 Uhr",
+              "8 Uhr",
+              "6 Uhr"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „7 Uhr“. Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · début",
+                "options": [
+                  "7 h",
+                  "8 h",
+                  "6 h"
+                ],
+                "why": "La réponse correspondante est « 7 h ». Passage : A : Pour « début » ? B : A : 6 h, B : 7 h, C : 8 h."
+              },
+              "en": {
+                "prompt": "Offer B · start",
+                "options": [
+                  "7 o’clock",
+                  "8 o’clock",
+                  "6 o’clock"
+                ],
+                "why": "The matching answer is « 7 o’clock ». Evidence: A: What about start? B: A: 6 o’clock, B: 7 o’clock, C: 8 o’clock."
+              },
+              "ar": {
+                "prompt": "العرض B · البداية",
+                "options": [
+                  "الساعة 7",
+                  "الساعة 8",
+                  "الساعة 6"
+                ],
+                "why": "الإجابة المطابقة هي « الساعة 7 ». الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 6، ب الساعة 7، ج الساعة 8."
+              }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m03-53",
+            "prompt": "Angebot C · Beginn",
+            "options": [
+              "8 Uhr",
+              "7 Uhr",
+              "6 Uhr"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „8 Uhr“. Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · début",
+                "options": [
+                  "8 h",
+                  "7 h",
+                  "6 h"
+                ],
+                "why": "La réponse correspondante est « 8 h ». Passage : A : Pour « début » ? B : A : 6 h, B : 7 h, C : 8 h."
+              },
+              "en": {
+                "prompt": "Offer C · start",
+                "options": [
+                  "8 o’clock",
+                  "7 o’clock",
+                  "6 o’clock"
+                ],
+                "why": "The matching answer is « 8 o’clock ». Evidence: A: What about start? B: A: 6 o’clock, B: 7 o’clock, C: 8 o’clock."
+              },
+              "ar": {
+                "prompt": "العرض C · البداية",
+                "options": [
+                  "الساعة 8",
+                  "الساعة 7",
+                  "الساعة 6"
+                ],
+                "why": "الإجابة المطابقة هي « الساعة 8 ». الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 6، ب الساعة 7، ج الساعة 8."
+              }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m03-54",
+            "prompt": "Angebot A · Preis",
+            "options": [
+              "20 Euro",
+              "30 Euro",
+              "25 Euro"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „25 Euro“. Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · prix",
+                "options": [
+                  "20 euros",
+                  "30 euros",
+                  "25 euros"
+                ],
+                "why": "La réponse correspondante est « 25 euros ». Passage : A : Pour « prix » ? B : A : 25 euros, B : 30 euros, C : 20 euros."
+              },
+              "en": {
+                "prompt": "Offer A · price",
+                "options": [
+                  "20 euros",
+                  "30 euros",
+                  "25 euros"
+                ],
+                "why": "The matching answer is « 25 euros ». Evidence: A: What about price? B: A: 25 euros, B: 30 euros, C: 20 euros."
+              },
+              "ar": {
+                "prompt": "العرض A · السعر",
+                "options": [
+                  "20 يورو",
+                  "30 يورو",
+                  "25 يورو"
+                ],
+                "why": "الإجابة المطابقة هي « 25 يورو ». الدليل: أ: ماذا عن السعر؟ ب: أ 25 يورو، ب 30 يورو، ج 20 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m03-55",
+            "prompt": "Angebot B · Preis",
+            "options": [
+              "30 Euro",
+              "25 Euro",
+              "20 Euro"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „30 Euro“. Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · prix",
+                "options": [
+                  "30 euros",
+                  "25 euros",
+                  "20 euros"
+                ],
+                "why": "La réponse correspondante est « 30 euros ». Passage : A : Pour « prix » ? B : A : 25 euros, B : 30 euros, C : 20 euros."
+              },
+              "en": {
+                "prompt": "Offer B · price",
+                "options": [
+                  "30 euros",
+                  "25 euros",
+                  "20 euros"
+                ],
+                "why": "The matching answer is « 30 euros ». Evidence: A: What about price? B: A: 25 euros, B: 30 euros, C: 20 euros."
+              },
+              "ar": {
+                "prompt": "العرض B · السعر",
+                "options": [
+                  "30 يورو",
+                  "25 يورو",
+                  "20 يورو"
+                ],
+                "why": "الإجابة المطابقة هي « 30 يورو ». الدليل: أ: ماذا عن السعر؟ ب: أ 25 يورو، ب 30 يورو، ج 20 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m03-56",
+            "prompt": "Angebot C · Preis",
+            "options": [
+              "25 Euro",
+              "30 Euro",
+              "20 Euro"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „20 Euro“. Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · prix",
+                "options": [
+                  "25 euros",
+                  "30 euros",
+                  "20 euros"
+                ],
+                "why": "La réponse correspondante est « 20 euros ». Passage : A : Pour « prix » ? B : A : 25 euros, B : 30 euros, C : 20 euros."
+              },
+              "en": {
+                "prompt": "Offer C · price",
+                "options": [
+                  "25 euros",
+                  "30 euros",
+                  "20 euros"
+                ],
+                "why": "The matching answer is « 20 euros ». Evidence: A: What about price? B: A: 25 euros, B: 30 euros, C: 20 euros."
+              },
+              "ar": {
+                "prompt": "العرض C · السعر",
+                "options": [
+                  "25 يورو",
+                  "30 يورو",
+                  "20 يورو"
+                ],
+                "why": "الإجابة المطابقة هي « 20 يورو ». الدليل: أ: ماذا عن السعر؟ ب: أ 25 يورو، ب 30 يورو، ج 20 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m03-57",
+            "prompt": "Angebot A · Umfang",
+            "options": [
+              "8 Fächer",
+              "4 Fächer",
+              "12 Fächer"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „12 Fächer“. Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · quantité",
+                "options": [
+                  "8 compartiments",
+                  "4 compartiments",
+                  "12 compartiments"
+                ],
+                "why": "La réponse correspondante est « 12 compartiments ». Passage : A : Pour « quantité » ? B : A : 12 compartiments, B : 4 compartiments, C : 8 compartiments."
+              },
+              "en": {
+                "prompt": "Offer A · quantity",
+                "options": [
+                  "8 compartments",
+                  "4 compartments",
+                  "12 compartments"
+                ],
+                "why": "The matching answer is « 12 compartments ». Evidence: A: What about quantity? B: A: 12 compartments, B: 4 compartments, C: 8 compartments."
+              },
+              "ar": {
+                "prompt": "العرض A · الكمية",
+                "options": [
+                  "8 خانات",
+                  "4 خانات",
+                  "12 خانات"
+                ],
+                "why": "الإجابة المطابقة هي « 12 خانات ». الدليل: أ: ماذا عن الكمية؟ ب: أ 12 خانات، ب 4 خانات، ج 8 خانات."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m03-58",
+            "prompt": "Angebot B · Umfang",
+            "options": [
+              "4 Fächer",
+              "8 Fächer",
+              "12 Fächer"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „4 Fächer“. Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · quantité",
+                "options": [
+                  "4 compartiments",
+                  "8 compartiments",
+                  "12 compartiments"
+                ],
+                "why": "La réponse correspondante est « 4 compartiments ». Passage : A : Pour « quantité » ? B : A : 12 compartiments, B : 4 compartiments, C : 8 compartiments."
+              },
+              "en": {
+                "prompt": "Offer B · quantity",
+                "options": [
+                  "4 compartments",
+                  "8 compartments",
+                  "12 compartments"
+                ],
+                "why": "The matching answer is « 4 compartments ». Evidence: A: What about quantity? B: A: 12 compartments, B: 4 compartments, C: 8 compartments."
+              },
+              "ar": {
+                "prompt": "العرض B · الكمية",
+                "options": [
+                  "4 خانات",
+                  "8 خانات",
+                  "12 خانات"
+                ],
+                "why": "الإجابة المطابقة هي « 4 خانات ». الدليل: أ: ماذا عن الكمية؟ ب: أ 12 خانات، ب 4 خانات، ج 8 خانات."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m03-59",
+            "prompt": "Angebot C · Umfang",
+            "options": [
+              "4 Fächer",
+              "8 Fächer",
+              "12 Fächer"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „8 Fächer“. Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · quantité",
+                "options": [
+                  "4 compartiments",
+                  "8 compartiments",
+                  "12 compartiments"
+                ],
+                "why": "La réponse correspondante est « 8 compartiments ». Passage : A : Pour « quantité » ? B : A : 12 compartiments, B : 4 compartiments, C : 8 compartiments."
+              },
+              "en": {
+                "prompt": "Offer C · quantity",
+                "options": [
+                  "4 compartments",
+                  "8 compartments",
+                  "12 compartments"
+                ],
+                "why": "The matching answer is « 8 compartments ». Evidence: A: What about quantity? B: A: 12 compartments, B: 4 compartments, C: 8 compartments."
+              },
+              "ar": {
+                "prompt": "العرض C · الكمية",
+                "options": [
+                  "4 خانات",
+                  "8 خانات",
+                  "12 خانات"
+                ],
+                "why": "الإجابة المطابقة هي « 8 خانات ». الدليل: أ: ماذا عن الكمية؟ ب: أ 12 خانات، ب 4 خانات، ج 8 خانات."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m03-60",
+            "prompt": "Angebot A · Dauer",
+            "options": [
+              "20 Minuten",
+              "30 Minuten",
+              "15 Minuten"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „15 Minuten“. Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · durée",
+                "options": [
+                  "20 minutes",
+                  "30 minutes",
+                  "15 minutes"
+                ],
+                "why": "La réponse correspondante est « 15 minutes ». Passage : A : Pour « durée » ? B : A : 15 minutes, B : 20 minutes, C : 30 minutes."
+              },
+              "en": {
+                "prompt": "Offer A · duration",
+                "options": [
+                  "20 minutes",
+                  "30 minutes",
+                  "15 minutes"
+                ],
+                "why": "The matching answer is « 15 minutes ». Evidence: A: What about duration? B: A: 15 minutes, B: 20 minutes, C: 30 minutes."
+              },
+              "ar": {
+                "prompt": "العرض A · المدة",
+                "options": [
+                  "20 دقيقة",
+                  "30 دقيقة",
+                  "15 دقيقة"
+                ],
+                "why": "الإجابة المطابقة هي « 15 دقيقة ». الدليل: أ: ماذا عن المدة؟ ب: أ 15 دقيقة، ب 20 دقيقة، ج 30 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m03-61",
+            "prompt": "Angebot B · Dauer",
+            "options": [
+              "15 Minuten",
+              "30 Minuten",
+              "20 Minuten"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „20 Minuten“. Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · durée",
+                "options": [
+                  "15 minutes",
+                  "30 minutes",
+                  "20 minutes"
+                ],
+                "why": "La réponse correspondante est « 20 minutes ». Passage : A : Pour « durée » ? B : A : 15 minutes, B : 20 minutes, C : 30 minutes."
+              },
+              "en": {
+                "prompt": "Offer B · duration",
+                "options": [
+                  "15 minutes",
+                  "30 minutes",
+                  "20 minutes"
+                ],
+                "why": "The matching answer is « 20 minutes ». Evidence: A: What about duration? B: A: 15 minutes, B: 20 minutes, C: 30 minutes."
+              },
+              "ar": {
+                "prompt": "العرض B · المدة",
+                "options": [
+                  "15 دقيقة",
+                  "30 دقيقة",
+                  "20 دقيقة"
+                ],
+                "why": "الإجابة المطابقة هي « 20 دقيقة ». الدليل: أ: ماذا عن المدة؟ ب: أ 15 دقيقة، ب 20 دقيقة، ج 30 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m03-62",
+            "prompt": "Angebot C · Dauer",
+            "options": [
+              "15 Minuten",
+              "20 Minuten",
+              "30 Minuten"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „30 Minuten“. Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · durée",
+                "options": [
+                  "15 minutes",
+                  "20 minutes",
+                  "30 minutes"
+                ],
+                "why": "La réponse correspondante est « 30 minutes ». Passage : A : Pour « durée » ? B : A : 15 minutes, B : 20 minutes, C : 30 minutes."
+              },
+              "en": {
+                "prompt": "Offer C · duration",
+                "options": [
+                  "15 minutes",
+                  "20 minutes",
+                  "30 minutes"
+                ],
+                "why": "The matching answer is « 30 minutes ». Evidence: A: What about duration? B: A: 15 minutes, B: 20 minutes, C: 30 minutes."
+              },
+              "ar": {
+                "prompt": "العرض C · المدة",
+                "options": [
+                  "15 دقيقة",
+                  "20 دقيقة",
+                  "30 دقيقة"
+                ],
+                "why": "الإجابة المطابقة هي « 30 دقيقة ». الدليل: أ: ماذا عن المدة؟ ب: أ 15 دقيقة، ب 20 دقيقة، ج 30 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m03-63",
+            "prompt": "Angebot A · Zusatzangabe",
+            "options": [
+              "7 Tage",
+              "5 Tage",
+              "3 Tage"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „5 Tage“. Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · précision",
+                "options": [
+                  "7 jours",
+                  "5 jours",
+                  "3 jours"
+                ],
+                "why": "La réponse correspondante est « 5 jours ». Passage : A : Pour « précision » ? B : A : 5 jours, B : 7 jours, C : 3 jours."
+              },
+              "en": {
+                "prompt": "Offer A · additional detail",
+                "options": [
+                  "7 days",
+                  "5 days",
+                  "3 days"
+                ],
+                "why": "The matching answer is « 5 days ». Evidence: A: What about additional detail? B: A: 5 days, B: 7 days, C: 3 days."
+              },
+              "ar": {
+                "prompt": "العرض A · تفصيل إضافي",
+                "options": [
+                  "7 أيام",
+                  "5 أيام",
+                  "3 أيام"
+                ],
+                "why": "الإجابة المطابقة هي « 5 أيام ». الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 5 أيام، ب 7 أيام، ج 3 أيام."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m03-64",
+            "prompt": "Angebot B · Zusatzangabe",
+            "options": [
+              "3 Tage",
+              "7 Tage",
+              "5 Tage"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „7 Tage“. Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · précision",
+                "options": [
+                  "3 jours",
+                  "7 jours",
+                  "5 jours"
+                ],
+                "why": "La réponse correspondante est « 7 jours ». Passage : A : Pour « précision » ? B : A : 5 jours, B : 7 jours, C : 3 jours."
+              },
+              "en": {
+                "prompt": "Offer B · additional detail",
+                "options": [
+                  "3 days",
+                  "7 days",
+                  "5 days"
+                ],
+                "why": "The matching answer is « 7 days ». Evidence: A: What about additional detail? B: A: 5 days, B: 7 days, C: 3 days."
+              },
+              "ar": {
+                "prompt": "العرض B · تفصيل إضافي",
+                "options": [
+                  "3 أيام",
+                  "7 أيام",
+                  "5 أيام"
+                ],
+                "why": "الإجابة المطابقة هي « 7 أيام ». الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 5 أيام، ب 7 أيام، ج 3 أيام."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m03-65",
+            "prompt": "Angebot C · Zusatzangabe",
+            "options": [
+              "3 Tage",
+              "5 Tage",
+              "7 Tage"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „3 Tage“. Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · précision",
+                "options": [
+                  "3 jours",
+                  "5 jours",
+                  "7 jours"
+                ],
+                "why": "La réponse correspondante est « 3 jours ». Passage : A : Pour « précision » ? B : A : 5 jours, B : 7 jours, C : 3 jours."
+              },
+              "en": {
+                "prompt": "Offer C · additional detail",
+                "options": [
+                  "3 days",
+                  "5 days",
+                  "7 days"
+                ],
+                "why": "The matching answer is « 3 days ». Evidence: A: What about additional detail? B: A: 5 days, B: 7 days, C: 3 days."
+              },
+              "ar": {
+                "prompt": "العرض C · تفصيل إضافي",
+                "options": [
+                  "3 أيام",
+                  "5 أيام",
+                  "7 أيام"
+                ],
+                "why": "الإجابة المطابقة هي « 3 أيام ». الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 5 أيام، ب 7 أيام، ج 3 أيام."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m03-66",
+            "prompt": "Angebot A · Temperaturalarm / Rampe",
+            "options": [
+              "Rampe",
+              "Temperaturalarm",
+              "Beides",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Temperaturalarm“. Beleg: A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
+            "evidence": "A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · alarme température / rampe",
+                "options": [
+                  "rampe",
+                  "alarme température",
+                  "Les deux",
+                  "Aucun"
+                ],
+                "why": "La réponse correspondante est « alarme température ». Passage : A : Quelles offres ont « alarme température » et « rampe » ? B : alarme température : A, C ; rampe : B."
+              },
+              "en": {
+                "prompt": "Offer A · temperature alarm / ramp",
+                "options": [
+                  "ramp",
+                  "temperature alarm",
+                  "Both",
+                  "Neither"
+                ],
+                "why": "The matching answer is « temperature alarm ». Evidence: A: Which offers have temperature alarm and ramp? B: temperature alarm: A, C; ramp: B."
+              },
+              "ar": {
+                "prompt": "العرض A · إنذار الحرارة / منحدر",
+                "options": [
+                  "منحدر",
+                  "إنذار الحرارة",
+                  "كلاهما",
+                  "لا شيء"
+                ],
+                "why": "الإجابة المطابقة هي « إنذار الحرارة ». الدليل: أ: أي عروض تشمل إنذار الحرارة ومنحدر؟ ب: إنذار الحرارة A, C، منحدر B."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 0,
+              "masks": [
+                2,
+                1,
+                3,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-67",
+            "prompt": "Angebot B · Temperaturalarm / Rampe",
+            "options": [
+              "Keines",
+              "Temperaturalarm",
+              "Beides",
+              "Rampe"
+            ],
+            "answer": 3,
+            "why": "Die passende Antwort lautet „Rampe“. Beleg: A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
+            "evidence": "A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · alarme température / rampe",
+                "options": [
+                  "Aucun",
+                  "alarme température",
+                  "Les deux",
+                  "rampe"
+                ],
+                "why": "La réponse correspondante est « rampe ». Passage : A : Quelles offres ont « alarme température » et « rampe » ? B : alarme température : A, C ; rampe : B."
+              },
+              "en": {
+                "prompt": "Offer B · temperature alarm / ramp",
+                "options": [
+                  "Neither",
+                  "temperature alarm",
+                  "Both",
+                  "ramp"
+                ],
+                "why": "The matching answer is « ramp ». Evidence: A: Which offers have temperature alarm and ramp? B: temperature alarm: A, C; ramp: B."
+              },
+              "ar": {
+                "prompt": "العرض B · إنذار الحرارة / منحدر",
+                "options": [
+                  "لا شيء",
+                  "إنذار الحرارة",
+                  "كلاهما",
+                  "منحدر"
+                ],
+                "why": "الإجابة المطابقة هي « منحدر ». الدليل: أ: أي عروض تشمل إنذار الحرارة ومنحدر؟ ب: إنذار الحرارة A, C، منحدر B."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 1,
+              "masks": [
+                0,
+                1,
+                3,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-68",
+            "prompt": "Angebot C · Temperaturalarm / Rampe",
+            "options": [
+              "Keines",
+              "Beides",
+              "Temperaturalarm",
+              "Rampe"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Temperaturalarm“. Beleg: A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
+            "evidence": "A: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · alarme température / rampe",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "alarme température",
+                  "rampe"
+                ],
+                "why": "La réponse correspondante est « alarme température ». Passage : A : Quelles offres ont « alarme température » et « rampe » ? B : alarme température : A, C ; rampe : B."
+              },
+              "en": {
+                "prompt": "Offer C · temperature alarm / ramp",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "temperature alarm",
+                  "ramp"
+                ],
+                "why": "The matching answer is « temperature alarm ». Evidence: A: Which offers have temperature alarm and ramp? B: temperature alarm: A, C; ramp: B."
+              },
+              "ar": {
+                "prompt": "العرض C · إنذار الحرارة / منحدر",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "إنذار الحرارة",
+                  "منحدر"
+                ],
+                "why": "الإجابة المطابقة هي « إنذار الحرارة ». الدليل: أ: أي عروض تشمل إنذار الحرارة ومنحدر؟ ب: إنذار الحرارة A, C، منحدر B."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 2,
+              "masks": [
+                0,
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-69",
+            "prompt": "Angebot A · Rampe / Nachtzugang",
+            "options": [
+              "Keines",
+              "Beides",
+              "Rampe",
+              "Nachtzugang"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Keines“. Beleg: A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "evidence": "A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · rampe / accès de nuit",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "rampe",
+                  "accès de nuit"
+                ],
+                "why": "La réponse correspondante est « Aucun ». Passage : A : Quelles offres ont « rampe » et « accès de nuit » ? B : rampe : B ; accès de nuit : B, C."
+              },
+              "en": {
+                "prompt": "Offer A · ramp / night access",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "ramp",
+                  "night access"
+                ],
+                "why": "The matching answer is « Neither ». Evidence: A: Which offers have ramp and night access? B: ramp: B; night access: B, C."
+              },
+              "ar": {
+                "prompt": "العرض A · منحدر / دخول ليلي",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "منحدر",
+                  "دخول ليلي"
+                ],
+                "why": "الإجابة المطابقة هي « لا شيء ». الدليل: أ: أي عروض تشمل منحدر ودخول ليلي؟ ب: منحدر B، دخول ليلي B, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 0,
+              "masks": [
+                0,
+                3,
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-70",
+            "prompt": "Angebot B · Rampe / Nachtzugang",
+            "options": [
+              "Rampe",
+              "Beides",
+              "Keines",
+              "Nachtzugang"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Beides“. Beleg: A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "evidence": "A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · rampe / accès de nuit",
+                "options": [
+                  "rampe",
+                  "Les deux",
+                  "Aucun",
+                  "accès de nuit"
+                ],
+                "why": "La réponse correspondante est « Les deux ». Passage : A : Quelles offres ont « rampe » et « accès de nuit » ? B : rampe : B ; accès de nuit : B, C."
+              },
+              "en": {
+                "prompt": "Offer B · ramp / night access",
+                "options": [
+                  "ramp",
+                  "Both",
+                  "Neither",
+                  "night access"
+                ],
+                "why": "The matching answer is « Both ». Evidence: A: Which offers have ramp and night access? B: ramp: B; night access: B, C."
+              },
+              "ar": {
+                "prompt": "العرض B · منحدر / دخول ليلي",
+                "options": [
+                  "منحدر",
+                  "كلاهما",
+                  "لا شيء",
+                  "دخول ليلي"
+                ],
+                "why": "الإجابة المطابقة هي « كلاهما ». الدليل: أ: أي عروض تشمل منحدر ودخول ليلي؟ ب: منحدر B، دخول ليلي B, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 1,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-71",
+            "prompt": "Angebot C · Rampe / Nachtzugang",
+            "options": [
+              "Nachtzugang",
+              "Beides",
+              "Keines",
+              "Rampe"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Nachtzugang“. Beleg: A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "evidence": "A: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · rampe / accès de nuit",
+                "options": [
+                  "accès de nuit",
+                  "Les deux",
+                  "Aucun",
+                  "rampe"
+                ],
+                "why": "La réponse correspondante est « accès de nuit ». Passage : A : Quelles offres ont « rampe » et « accès de nuit » ? B : rampe : B ; accès de nuit : B, C."
+              },
+              "en": {
+                "prompt": "Offer C · ramp / night access",
+                "options": [
+                  "night access",
+                  "Both",
+                  "Neither",
+                  "ramp"
+                ],
+                "why": "The matching answer is « night access ». Evidence: A: Which offers have ramp and night access? B: ramp: B; night access: B, C."
+              },
+              "ar": {
+                "prompt": "العرض C · منحدر / دخول ليلي",
+                "options": [
+                  "دخول ليلي",
+                  "كلاهما",
+                  "لا شيء",
+                  "منحدر"
+                ],
+                "why": "الإجابة المطابقة هي « دخول ليلي ». الدليل: أ: أي عروض تشمل منحدر ودخول ليلي؟ ب: منحدر B، دخول ليلي B, C."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 2,
+              "masks": [
+                2,
+                3,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-72",
+            "prompt": "Angebot A · Nachtzugang / Reinigungsdienst",
+            "options": [
+              "Beides",
+              "Reinigungsdienst",
+              "Keines",
+              "Nachtzugang"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Reinigungsdienst“. Beleg: A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "evidence": "A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · accès de nuit / nettoyage",
+                "options": [
+                  "Les deux",
+                  "nettoyage",
+                  "Aucun",
+                  "accès de nuit"
+                ],
+                "why": "La réponse correspondante est « nettoyage ». Passage : A : Quelles offres ont « accès de nuit » et « nettoyage » ? B : accès de nuit : B, C ; nettoyage : A, B."
+              },
+              "en": {
+                "prompt": "Offer A · night access / cleaning service",
+                "options": [
+                  "Both",
+                  "cleaning service",
+                  "Neither",
+                  "night access"
+                ],
+                "why": "The matching answer is « cleaning service ». Evidence: A: Which offers have night access and cleaning service? B: night access: B, C; cleaning service: A, B."
+              },
+              "ar": {
+                "prompt": "العرض A · دخول ليلي / خدمة تنظيف",
+                "options": [
+                  "كلاهما",
+                  "خدمة تنظيف",
+                  "لا شيء",
+                  "دخول ليلي"
+                ],
+                "why": "الإجابة المطابقة هي « خدمة تنظيف ». الدليل: أ: أي عروض تشمل دخول ليلي وخدمة تنظيف؟ ب: دخول ليلي B, C، خدمة تنظيف A, B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 0,
+              "masks": [
+                3,
+                2,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-73",
+            "prompt": "Angebot B · Nachtzugang / Reinigungsdienst",
+            "options": [
+              "Nachtzugang",
+              "Beides",
+              "Keines",
+              "Reinigungsdienst"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Beides“. Beleg: A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "evidence": "A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · accès de nuit / nettoyage",
+                "options": [
+                  "accès de nuit",
+                  "Les deux",
+                  "Aucun",
+                  "nettoyage"
+                ],
+                "why": "La réponse correspondante est « Les deux ». Passage : A : Quelles offres ont « accès de nuit » et « nettoyage » ? B : accès de nuit : B, C ; nettoyage : A, B."
+              },
+              "en": {
+                "prompt": "Offer B · night access / cleaning service",
+                "options": [
+                  "night access",
+                  "Both",
+                  "Neither",
+                  "cleaning service"
+                ],
+                "why": "The matching answer is « Both ». Evidence: A: Which offers have night access and cleaning service? B: night access: B, C; cleaning service: A, B."
+              },
+              "ar": {
+                "prompt": "العرض B · دخول ليلي / خدمة تنظيف",
+                "options": [
+                  "دخول ليلي",
+                  "كلاهما",
+                  "لا شيء",
+                  "خدمة تنظيف"
+                ],
+                "why": "الإجابة المطابقة هي « كلاهما ». الدليل: أ: أي عروض تشمل دخول ليلي وخدمة تنظيف؟ ب: دخول ليلي B, C، خدمة تنظيف A, B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 1,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-74",
+            "prompt": "Angebot C · Nachtzugang / Reinigungsdienst",
+            "options": [
+              "Keines",
+              "Nachtzugang",
+              "Reinigungsdienst",
+              "Beides"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Nachtzugang“. Beleg: A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "evidence": "A: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · accès de nuit / nettoyage",
+                "options": [
+                  "Aucun",
+                  "accès de nuit",
+                  "nettoyage",
+                  "Les deux"
+                ],
+                "why": "La réponse correspondante est « accès de nuit ». Passage : A : Quelles offres ont « accès de nuit » et « nettoyage » ? B : accès de nuit : B, C ; nettoyage : A, B."
+              },
+              "en": {
+                "prompt": "Offer C · night access / cleaning service",
+                "options": [
+                  "Neither",
+                  "night access",
+                  "cleaning service",
+                  "Both"
+                ],
+                "why": "The matching answer is « night access ». Evidence: A: Which offers have night access and cleaning service? B: night access: B, C; cleaning service: A, B."
+              },
+              "ar": {
+                "prompt": "العرض C · دخول ليلي / خدمة تنظيف",
+                "options": [
+                  "لا شيء",
+                  "دخول ليلي",
+                  "خدمة تنظيف",
+                  "كلاهما"
+                ],
+                "why": "الإجابة المطابقة هي « دخول ليلي ». الدليل: أ: أي عروض تشمل دخول ليلي وخدمة تنظيف؟ ب: دخول ليلي B, C، خدمة تنظيف A, B."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 2,
+              "masks": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-75",
+            "prompt": "Angebot A · Reinigungsdienst / Notstrom",
+            "options": [
+              "Reinigungsdienst",
+              "Beides",
+              "Keines",
+              "Notstrom"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Reinigungsdienst“. Beleg: A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "evidence": "A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · nettoyage / courant de secours",
+                "options": [
+                  "nettoyage",
+                  "Les deux",
+                  "Aucun",
+                  "courant de secours"
+                ],
+                "why": "La réponse correspondante est « nettoyage ». Passage : A : Quelles offres ont « nettoyage » et « courant de secours » ? B : nettoyage : A, B ; courant de secours : C."
+              },
+              "en": {
+                "prompt": "Offer A · cleaning service / backup power",
+                "options": [
+                  "cleaning service",
+                  "Both",
+                  "Neither",
+                  "backup power"
+                ],
+                "why": "The matching answer is « cleaning service ». Evidence: A: Which offers have cleaning service and backup power? B: cleaning service: A, B; backup power: C."
+              },
+              "ar": {
+                "prompt": "العرض A · خدمة تنظيف / كهرباء احتياطية",
+                "options": [
+                  "خدمة تنظيف",
+                  "كلاهما",
+                  "لا شيء",
+                  "كهرباء احتياطية"
+                ],
+                "why": "الإجابة المطابقة هي « خدمة تنظيف ». الدليل: أ: أي عروض تشمل خدمة تنظيف وكهرباء احتياطية؟ ب: خدمة تنظيف A, B، كهرباء احتياطية C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 0,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-76",
+            "prompt": "Angebot B · Reinigungsdienst / Notstrom",
+            "options": [
+              "Beides",
+              "Notstrom",
+              "Reinigungsdienst",
+              "Keines"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Reinigungsdienst“. Beleg: A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "evidence": "A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · nettoyage / courant de secours",
+                "options": [
+                  "Les deux",
+                  "courant de secours",
+                  "nettoyage",
+                  "Aucun"
+                ],
+                "why": "La réponse correspondante est « nettoyage ». Passage : A : Quelles offres ont « nettoyage » et « courant de secours » ? B : nettoyage : A, B ; courant de secours : C."
+              },
+              "en": {
+                "prompt": "Offer B · cleaning service / backup power",
+                "options": [
+                  "Both",
+                  "backup power",
+                  "cleaning service",
+                  "Neither"
+                ],
+                "why": "The matching answer is « cleaning service ». Evidence: A: Which offers have cleaning service and backup power? B: cleaning service: A, B; backup power: C."
+              },
+              "ar": {
+                "prompt": "العرض B · خدمة تنظيف / كهرباء احتياطية",
+                "options": [
+                  "كلاهما",
+                  "كهرباء احتياطية",
+                  "خدمة تنظيف",
+                  "لا شيء"
+                ],
+                "why": "الإجابة المطابقة هي « خدمة تنظيف ». الدليل: أ: أي عروض تشمل خدمة تنظيف وكهرباء احتياطية؟ ب: خدمة تنظيف A, B، كهرباء احتياطية C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 1,
+              "masks": [
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-77",
+            "prompt": "Angebot C · Reinigungsdienst / Notstrom",
+            "options": [
+              "Reinigungsdienst",
+              "Keines",
+              "Notstrom",
+              "Beides"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Notstrom“. Beleg: A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "evidence": "A: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · nettoyage / courant de secours",
+                "options": [
+                  "nettoyage",
+                  "Aucun",
+                  "courant de secours",
+                  "Les deux"
+                ],
+                "why": "La réponse correspondante est « courant de secours ». Passage : A : Quelles offres ont « nettoyage » et « courant de secours » ? B : nettoyage : A, B ; courant de secours : C."
+              },
+              "en": {
+                "prompt": "Offer C · cleaning service / backup power",
+                "options": [
+                  "cleaning service",
+                  "Neither",
+                  "backup power",
+                  "Both"
+                ],
+                "why": "The matching answer is « backup power ». Evidence: A: Which offers have cleaning service and backup power? B: cleaning service: A, B; backup power: C."
+              },
+              "ar": {
+                "prompt": "العرض C · خدمة تنظيف / كهرباء احتياطية",
+                "options": [
+                  "خدمة تنظيف",
+                  "لا شيء",
+                  "كهرباء احتياطية",
+                  "كلاهما"
+                ],
+                "why": "الإجابة المطابقة هي « كهرباء احتياطية ». الدليل: أ: أي عروض تشمل خدمة تنظيف وكهرباء احتياطية؟ ب: خدمة تنظيف A, B، كهرباء احتياطية C."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 2,
+              "masks": [
+                1,
+                0,
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-78",
+            "prompt": "Angebot A · Notstrom / Temperaturalarm",
+            "options": [
+              "Beides",
+              "Temperaturalarm",
+              "Notstrom",
+              "Keines"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Temperaturalarm“. Beleg: A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "evidence": "A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · courant de secours / alarme température",
+                "options": [
+                  "Les deux",
+                  "alarme température",
+                  "courant de secours",
+                  "Aucun"
+                ],
+                "why": "La réponse correspondante est « alarme température ». Passage : A : Quelles offres ont « courant de secours » et « alarme température » ? B : courant de secours : C ; alarme température : A, C."
+              },
+              "en": {
+                "prompt": "Offer A · backup power / temperature alarm",
+                "options": [
+                  "Both",
+                  "temperature alarm",
+                  "backup power",
+                  "Neither"
+                ],
+                "why": "The matching answer is « temperature alarm ». Evidence: A: Which offers have backup power and temperature alarm? B: backup power: C; temperature alarm: A, C."
+              },
+              "ar": {
+                "prompt": "العرض A · كهرباء احتياطية / إنذار الحرارة",
+                "options": [
+                  "كلاهما",
+                  "إنذار الحرارة",
+                  "كهرباء احتياطية",
+                  "لا شيء"
+                ],
+                "why": "الإجابة المطابقة هي « إنذار الحرارة ». الدليل: أ: أي عروض تشمل كهرباء احتياطية وإنذار الحرارة؟ ب: كهرباء احتياطية C، إنذار الحرارة A, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 0,
+              "masks": [
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-79",
+            "prompt": "Angebot B · Notstrom / Temperaturalarm",
+            "options": [
+              "Temperaturalarm",
+              "Notstrom",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Keines“. Beleg: A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "evidence": "A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · courant de secours / alarme température",
+                "options": [
+                  "alarme température",
+                  "courant de secours",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "La réponse correspondante est « Aucun ». Passage : A : Quelles offres ont « courant de secours » et « alarme température » ? B : courant de secours : C ; alarme température : A, C."
+              },
+              "en": {
+                "prompt": "Offer B · backup power / temperature alarm",
+                "options": [
+                  "temperature alarm",
+                  "backup power",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "The matching answer is « Neither ». Evidence: A: Which offers have backup power and temperature alarm? B: backup power: C; temperature alarm: A, C."
+              },
+              "ar": {
+                "prompt": "العرض B · كهرباء احتياطية / إنذار الحرارة",
+                "options": [
+                  "إنذار الحرارة",
+                  "كهرباء احتياطية",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الإجابة المطابقة هي « لا شيء ». الدليل: أ: أي عروض تشمل كهرباء احتياطية وإنذار الحرارة؟ ب: كهرباء احتياطية C، إنذار الحرارة A, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 1,
+              "masks": [
+                2,
+                1,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m03-80",
+            "prompt": "Angebot C · Notstrom / Temperaturalarm",
+            "options": [
+              "Beides",
+              "Temperaturalarm",
+              "Notstrom",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Beides“. Beleg: A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "evidence": "A: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · courant de secours / alarme température",
+                "options": [
+                  "Les deux",
+                  "alarme température",
+                  "courant de secours",
+                  "Aucun"
+                ],
+                "why": "La réponse correspondante est « Les deux ». Passage : A : Quelles offres ont « courant de secours » et « alarme température » ? B : courant de secours : C ; alarme température : A, C."
+              },
+              "en": {
+                "prompt": "Offer C · backup power / temperature alarm",
+                "options": [
+                  "Both",
+                  "temperature alarm",
+                  "backup power",
+                  "Neither"
+                ],
+                "why": "The matching answer is « Both ». Evidence: A: Which offers have backup power and temperature alarm? B: backup power: C; temperature alarm: A, C."
+              },
+              "ar": {
+                "prompt": "العرض C · كهرباء احتياطية / إنذار الحرارة",
+                "options": [
+                  "كلاهما",
+                  "إنذار الحرارة",
+                  "كهرباء احتياطية",
+                  "لا شيء"
+                ],
+                "why": "الإجابة المطابقة هي « كلاهما ». الدليل: أ: أي عروض تشمل كهرباء احتياطية وإنذار الحرارة؟ ب: كهرباء احتياطية C، إنذار الحرارة A, C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 2,
+              "masks": [
+                3,
+                2,
+                1,
+                0
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes."
+          },
+          "en": {
+            "instruction": "Listen once and compare the three offers. Select the matching information."
+          },
+          "ar": {
+            "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
+          }
+        },
+        "audio_transcript": "A: Wir vergleichen heute drei Kühlräume. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 6 Uhr, für B 7 Uhr und für C 8 Uhr.\nA: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 25 Euro, für B 30 Euro und für C 20 Euro.\nA: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Fächer, für B 4 Fächer und für C 8 Fächer.\nA: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 15 Minuten, für B 20 Minuten und für C 30 Minuten.\nA: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 5 Tage, für B 7 Tage und für C 3 Tage.\nA: Welche Angebote haben „Temperaturalarm“ und welche „Rampe“? B: Temperaturalarm gilt für A, C, Rampe für B.\nA: Welche Angebote haben „Rampe“ und welche „Nachtzugang“? B: Rampe gilt für B, Nachtzugang für B, C.\nA: Welche Angebote haben „Nachtzugang“ und welche „Reinigungsdienst“? B: Nachtzugang gilt für B, C, Reinigungsdienst für A, B.\nA: Welche Angebote haben „Reinigungsdienst“ und welche „Notstrom“? B: Reinigungsdienst gilt für A, B, Notstrom für C.\nA: Welche Angebote haben „Notstrom“ und welche „Temperaturalarm“? B: Notstrom gilt für C, Temperaturalarm für A, C.",
+        "audio_translations": {
+          "fr": "A : Comparons trois chambres froides. B : Regardons les détails.\nA : Pour « début » ? B : A : 6 h, B : 7 h, C : 8 h.\nA : Pour « prix » ? B : A : 25 euros, B : 30 euros, C : 20 euros.\nA : Pour « quantité » ? B : A : 12 compartiments, B : 4 compartiments, C : 8 compartiments.\nA : Pour « durée » ? B : A : 15 minutes, B : 20 minutes, C : 30 minutes.\nA : Pour « précision » ? B : A : 5 jours, B : 7 jours, C : 3 jours.\nA : Quelles offres ont « alarme température » et « rampe » ? B : alarme température : A, C ; rampe : B.\nA : Quelles offres ont « rampe » et « accès de nuit » ? B : rampe : B ; accès de nuit : B, C.\nA : Quelles offres ont « accès de nuit » et « nettoyage » ? B : accès de nuit : B, C ; nettoyage : A, B.\nA : Quelles offres ont « nettoyage » et « courant de secours » ? B : nettoyage : A, B ; courant de secours : C.\nA : Quelles offres ont « courant de secours » et « alarme température » ? B : courant de secours : C ; alarme température : A, C.",
+          "en": "A: Let us compare three cold rooms. B: Let us check the details.\nA: What about start? B: A: 6 o’clock, B: 7 o’clock, C: 8 o’clock.\nA: What about price? B: A: 25 euros, B: 30 euros, C: 20 euros.\nA: What about quantity? B: A: 12 compartments, B: 4 compartments, C: 8 compartments.\nA: What about duration? B: A: 15 minutes, B: 20 minutes, C: 30 minutes.\nA: What about additional detail? B: A: 5 days, B: 7 days, C: 3 days.\nA: Which offers have temperature alarm and ramp? B: temperature alarm: A, C; ramp: B.\nA: Which offers have ramp and night access? B: ramp: B; night access: B, C.\nA: Which offers have night access and cleaning service? B: night access: B, C; cleaning service: A, B.\nA: Which offers have cleaning service and backup power? B: cleaning service: A, B; backup power: C.\nA: Which offers have backup power and temperature alarm? B: backup power: C; temperature alarm: A, C.",
+          "ar": "أ: نقارن اليوم ثلاث غرف تبريد. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ الساعة 6، ب الساعة 7، ج الساعة 8.\nأ: ماذا عن السعر؟ ب: أ 25 يورو، ب 30 يورو، ج 20 يورو.\nأ: ماذا عن الكمية؟ ب: أ 12 خانات، ب 4 خانات، ج 8 خانات.\nأ: ماذا عن المدة؟ ب: أ 15 دقيقة، ب 20 دقيقة، ج 30 دقيقة.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 5 أيام، ب 7 أيام، ج 3 أيام.\nأ: أي عروض تشمل إنذار الحرارة ومنحدر؟ ب: إنذار الحرارة A, C، منحدر B.\nأ: أي عروض تشمل منحدر ودخول ليلي؟ ب: منحدر B، دخول ليلي B, C.\nأ: أي عروض تشمل دخول ليلي وخدمة تنظيف؟ ب: دخول ليلي B, C، خدمة تنظيف A, B.\nأ: أي عروض تشمل خدمة تنظيف وكهرباء احتياطية؟ ب: خدمة تنظيف A, B، كهرباء احتياطية C.\nأ: أي عروض تشمل كهرباء احتياطية وإنذار الحرارة؟ ب: كهرباء احتياطية C، إنذار الحرارة A, C."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-82",
+            "prompt": "Nach einer Schulung fehlen Ihnen Unterlagen zur Schichtübergabe. Schreiben Sie an die Leitung.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Il vous manque des documents après une formation. Écrivez à la direction.\nDécrivez la situation, justifiez votre demande et demandez une réponse.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You lack handover materials after training. Write to management.\nDescribe the situation, explain your request and ask for a reply.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تنقصك وثائق بعد التدريب. اكتب للإدارة.\nصف الوضع وعلل طلبك واطلب ردا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-83",
+            "prompt": "Sollten Reisende bei Ausfällen sofort Ersatz bekommen?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il un remplacement immédiat ?\nRédigez un avis avec des exemples et une conclusion.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should travellers get immediate replacements?\nWrite an opinion with examples and a conclusion.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يحصل المسافرون على بديل فوري؟\nاكتب رأيا مع أمثلة وخلاصة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Informationsgespräch",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-84",
+            "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten Schichtkräfte gemeinsam oder getrennt lernen?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous rencontrez une personne en voyage. Parlez de votre destination et conseillez-vous sur le thème :\nFaut-il former ensemble les équipes postées ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "You meet someone while travelling. Discuss your destination and advise each other on:\nShould shift workers train together?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تلتقي شخصا أثناء السفر. تحدثا عن الوجهة وتبادلا النصائح حول:\nهل يتدرب موظفو المناوبات معا؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Bildbesprechung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-81",
+            "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten Schichtkräfte gemeinsam oder getrennt lernen?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Décrivez et interprétez l’image. Formulez des hypothèses et justifiez votre avis.\nFaut-il former ensemble les équipes postées ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "Describe and interpret the picture. Make assumptions and justify your view.\nShould shift workers train together?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "صف الصورة وفسرها وقدم تخميناتك وعلل رأيك.\nهل يتدرب موظفو المناوبات معا؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        },
+        "texts": [
+          {
+            "title": "Bild",
+            "body": ""
+          }
+        ],
+        "image": "/exam-center/b2/oesd-scenes/m03.svg"
+      },
+      {
+        "title": "Aufgabe 3 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m03-85",
+            "prompt": "Sollten Schichtkräfte gemeinsam oder getrennt lernen?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il former ensemble les équipes postées ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should shift workers train together?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يتدرب موظفو المناوبات معا؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1899 @@
+{
+  "goethe": {
+    "lesen": {
+      "title": "lesen · B2 · M07",
+      "skill": "lesen",
+      "minutes": 65,
+      "parts": [
+        {
+          "title": "Teil 3 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m07-lesen-1-1",
+              "prompt": "Wer kann den Pass beantragen?",
+              "options": [
+                "Nur über 20-Jährige",
+                "Alle Kinder unter 16",
+                "16- bis 20-Jährige"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Qui peut demander le pass ?",
+                  "options": [
+                    "Seulement les plus de 20 ans",
+                    "Tous les moins de 16 ans",
+                    "Les 16 à 20 ans"
+                  ],
+                  "why": "La tranche est de 16 à 20 ans."
+                },
+                "en": {
+                  "prompt": "Who can apply?",
+                  "options": [
+                    "Only those over 20",
+                    "All under 16",
+                    "People aged 16–20"
+                  ],
+                  "why": "The age range is 16 to 20."
+                },
+                "ar": {
+                  "prompt": "من يستطيع طلب البطاقة؟",
+                  "options": [
+                    "فقط من فوق 20 عاما",
+                    "كل من دون 16 عاما",
+                    "من 16 إلى 20 عاما"
+                  ],
+                  "why": "الفئة العمرية من 16 إلى 20 عاما."
+                }
+              },
+              "answer": 2,
+              "why": "Die Altersgrenze liegt zwischen 16 und 20 Jahren.",
+              "evidence": "Die Altersgrenze liegt zwischen 16 und 20 Jahren."
+            },
+            {
+              "id": "goethe-b2-m07-lesen-1-2",
+              "prompt": "Wann fällt eine Reservierung an?",
+              "options": [
+                "Beim Antrag",
+                "Bei Sonderausstellungen",
+                "Bei jedem Theaterbesuch laut Text"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand faut-il réserver ?",
+                  "options": [
+                    "Lors de la demande",
+                    "Pour les expositions spéciales",
+                    "Pour tout théâtre selon le texte"
+                  ],
+                  "why": "Le texte mentionne les expositions spéciales."
+                },
+                "en": {
+                  "prompt": "When must one book?",
+                  "options": [
+                    "When applying",
+                    "For special exhibitions",
+                    "For every theatre visit according to the text"
+                  ],
+                  "why": "The text specifies special exhibitions."
+                },
+                "ar": {
+                  "prompt": "متى يلزم الحجز؟",
+                  "options": [
+                    "عند الطلب",
+                    "للمعارض الخاصة",
+                    "لكل زيارة مسرح حسب النص"
+                  ],
+                  "why": "يذكر النص المعارض الخاصة."
+                }
+              },
+              "answer": 1,
+              "why": "Der Text nennt eine Reservierung für Sonderausstellungen.",
+              "evidence": "Der Text nennt eine Reservierung für Sonderausstellungen."
+            },
+            {
+              "id": "goethe-b2-m07-lesen-1-3",
+              "prompt": "Wer entscheidet über die Verlängerung?",
+              "options": [
+                "Der Gemeinderat",
+                "Die Museen allein",
+                "Die Jugendlichen"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Qui décide du renouvellement ?",
+                  "options": [
+                    "Le conseil municipal",
+                    "Les musées seuls",
+                    "Les jeunes"
+                  ],
+                  "why": "Le conseil décide en janvier."
+                },
+                "en": {
+                  "prompt": "Who decides on renewal?",
+                  "options": [
+                    "The council",
+                    "The museums alone",
+                    "Young people"
+                  ],
+                  "why": "The council decides in January."
+                },
+                "ar": {
+                  "prompt": "من يقرر التمديد؟",
+                  "options": [
+                    "المجلس البلدي",
+                    "المتاحف وحدها",
+                    "الشباب"
+                  ],
+                  "why": "يقرر المجلس في يناير."
+                }
+              },
+              "answer": 0,
+              "why": "Der Gemeinderat entscheidet im Januar.",
+              "evidence": "Der Gemeinderat entscheidet im Januar."
+            },
+            {
+              "id": "goethe-b2-m07-lesen-extra-1",
+              "prompt": "Wie viel kostet der Pass?",
+              "options": [
+                "Zwanzig Euro",
+                "Sechs Euro",
+                "Zwölf Euro"
+              ],
+              "answer": 2,
+              "why": "Der Pass kostet zwölf Euro.",
+              "evidence": "Der Pass kostet zwölf Euro.",
+              "translations": {
+                "fr": {
+                  "prompt": "Combien coûte le pass ?",
+                  "options": [
+                    "Vingt euros",
+                    "Six euros",
+                    "Douze euros"
+                  ],
+                  "why": "Le pass coûte douze euros."
+                },
+                "en": {
+                  "prompt": "How much does the pass cost?",
+                  "options": [
+                    "Twenty euros",
+                    "Six euros",
+                    "Twelve euros"
+                  ],
+                  "why": "The pass costs twelve euros."
+                },
+                "ar": {
+                  "prompt": "كم تكلف البطاقة؟",
+                  "options": [
+                    "20 يورو",
+                    "6 يورو",
+                    "12 يورو"
+                  ],
+                  "why": "تكلف البطاقة 12 يورو."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m07-lesen-extra-2",
+              "prompt": "Wer finanziert den Versuch?",
+              "options": [
+                "Die Jugendlichen allein",
+                "Die Stadt aus dem Kulturbudget",
+                "Nur die Museen"
+              ],
+              "answer": 1,
+              "why": "Die Stadt nutzt das Kulturbudget.",
+              "evidence": "Die Stadt nutzt das Kulturbudget.",
+              "translations": {
+                "fr": {
+                  "prompt": "Qui finance l’essai ?",
+                  "options": [
+                    "Les jeunes seuls",
+                    "La ville sur son budget culturel",
+                    "Seulement les musées"
+                  ],
+                  "why": "La ville utilise le budget culturel."
+                },
+                "en": {
+                  "prompt": "Who funds the trial?",
+                  "options": [
+                    "Young people alone",
+                    "The city from its culture budget",
+                    "Only museums"
+                  ],
+                  "why": "The city uses its culture budget."
+                },
+                "ar": {
+                  "prompt": "من يمول التجربة؟",
+                  "options": [
+                    "الشباب وحدهم",
+                    "المدينة من ميزانية الثقافة",
+                    "المتاحف فقط"
+                  ],
+                  "why": "تستخدم المدينة ميزانية الثقافة."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "À Lindenstadt, les jeunes de 16 à 20 ans peuvent demander un pass culturel dès septembre. Il coûte douze euros et vaut jusqu’en décembre. Trois théâtres et deux musées participent. Une réservation est nécessaire pour les expositions spéciales. La ville finance l’essai sur le budget culturel. Le conseil décidera en janvier."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "In Lindenstadt, people aged 16–20 can apply for a cultural pass from September. It costs twelve euros and runs until December. Three theatres and two museums participate. Special exhibitions require a reservation. The city funds the trial from its cultural budget. The council decides in January."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "في ليندنشتات يمكن للشباب من 16 إلى 20 عاما طلب بطاقة ثقافية من سبتمبر. تكلف 12 يورو وتسري حتى ديسمبر. تشارك ثلاثة مسارح ومتحفان. تلزم حجوزات للمعارض الخاصة. تمول المدينة التجربة من ميزانية الثقافة ويقرر المجلس في يناير تمديدها."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "In Lindenstadt können Jugendliche zwischen 16 und 20 Jahren ab September einen Kulturpass beantragen. Er kostet zwölf Euro und gilt bis Dezember. Drei Theater und zwei Museen beteiligen sich. Für Sonderausstellungen ist zusätzlich eine Reservierung nötig. Die Stadt finanziert den Versuch aus dem Kulturbudget. Im Januar entscheidet der Gemeinderat über eine Verlängerung."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M07",
+      "skill": "hoeren",
+      "minutes": 40,
+      "parts": [
+        {
+          "title": "Teil 1 · Kurztext",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m07-hoeren-1-1",
+              "prompt": "Der Pass gilt bis Ende Dezember.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le pass vaut jusqu’à fin décembre.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Elle indique fin décembre."
+                },
+                "en": {
+                  "prompt": "The pass is valid until the end of December.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "The employee says the end of December."
+                },
+                "ar": {
+                  "prompt": "تسري البطاقة حتى نهاية ديسمبر.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "تذكر الموظفة نهاية ديسمبر."
+                }
+              },
+              "answer": 1,
+              "why": "Die Mitarbeiterin nennt Ende Dezember.",
+              "evidence": "Die Mitarbeiterin nennt Ende Dezember."
+            },
+            {
+              "id": "goethe-b2-m07-hoeren-1-2",
+              "prompt": "Für normale Ausstellungen muss man reservieren.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Il faut réserver pour les expositions ordinaires.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Seules les expositions spéciales exigent une réservation."
+                },
+                "en": {
+                  "prompt": "Regular exhibitions require booking.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Only special exhibitions require booking."
+                },
+                "ar": {
+                  "prompt": "يلزم حجز للمعارض العادية.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تلزم الحجوزات للمعارض الخاصة فقط."
+                }
+              },
+              "answer": 1,
+              "why": "Nur Sonderausstellungen brauchen eine Reservierung.",
+              "evidence": "Nur Sonderausstellungen brauchen eine Reservierung."
+            },
+            {
+              "id": "goethe-b2-m07-hoeren-1-3",
+              "prompt": "Die Entscheidung fällt im Januar.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La décision sera prise en janvier.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Le conseil décide en janvier."
+                },
+                "en": {
+                  "prompt": "The decision is made in January.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "The council decides in January."
+                },
+                "ar": {
+                  "prompt": "يتخذ القرار في يناير.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "يقرر المجلس في يناير."
+                }
+              },
+              "answer": 1,
+              "why": "Der Gemeinderat entscheidet im Januar.",
+              "evidence": "Der Gemeinderat entscheidet im Januar."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Mitarbeiterin: Der Kulturpass gilt bis Ende Dezember. Für eine normale Ausstellung brauchen Sie keine Reservierung. Bei Sonderausstellungen buchen Sie bitte vorher einen Platz. Ob der Pass nächstes Jahr angeboten wird, entscheidet der Gemeinderat im Januar.",
+          "audio_translations": {
+            "fr": "Employée : le pass vaut jusqu’à fin décembre. Aucune réservation pour une exposition normale. Réservez pour les expositions spéciales. Le conseil décidera en janvier pour l’an prochain.",
+            "en": "Employee: The pass is valid until the end of December. No reservation is needed for a regular exhibition. Please book for special exhibitions. The council decides in January whether it returns next year.",
+            "ar": "الموظفة: تسري البطاقة حتى نهاية ديسمبر. لا يلزم حجز للمعرض العادي. احجز مسبقا للمعارض الخاصة. يقرر المجلس في يناير إن كانت البطاقة ستعود العام المقبل."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M07",
+      "skill": "schreiben",
+      "minutes": 75,
+      "parts": [
+        {
+          "title": "Teil 1 · Forumsbeitrag",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m07-schreiben-1-1",
+              "prompt": "Schreiben Sie einen Forumsbeitrag über Kulturpässe für Jugendliche. Begründen Sie Ihre Meinung, beschreiben Sie eine mögliche Hürde und schlagen Sie eine Lösung vor.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un message de forum sur les pass culturels pour les jeunes. Justifiez votre avis, décrivez un obstacle et proposez une solution.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a forum post about cultural passes for young people. Justify your view, describe a barrier and suggest a solution.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب مشاركة عن البطاقات الثقافية للشباب. علل رأيك وصف عائقا واقترح حلا.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Nachricht",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m07-schreiben-2-1",
+              "prompt": "Sie möchten mit einer Jugendgruppe ein Museum besuchen. Fragen Sie die Stadt nach Gruppenreservierung, Kosten und verfügbaren Terminen.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous souhaitez visiter un musée avec des jeunes. Interrogez la ville sur les réservations de groupe, les coûts et les dates.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You want to visit a museum with a youth group. Ask the city about group booking, costs and dates.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "تريد زيارة متحف مع مجموعة شباب. اسأل البلدية عن حجز المجموعة والتكاليف والمواعيد.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M07",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 1 · Vortrag",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m07-sprechen-1-1",
+              "prompt": "Halten Sie einen kurzen Vortrag über öffentliche Kulturförderung. Vergleichen Sie vergünstigte Eintrittskarten und kostenlose Veranstaltungen.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Présentez le soutien public à la culture. Comparez billets réduits et événements gratuits.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Give a short talk on public arts funding. Compare discounted tickets and free events.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "قدم عرضا عن دعم الثقافة العامة. قارن التذاكر المخفضة والفعاليات المجانية.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "goethe-b2-m07-sprechen-2-1",
+              "prompt": "Diskutieren Sie, ob Kulturpässe für Jugendliche kostenlos sein sollten. Berücksichtigen Sie das Budget der Stadt.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de la gratuité des pass culturels pour les jeunes en tenant compte du budget municipal.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss whether youth cultural passes should be free, considering the city budget.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش مجانية البطاقة الثقافية للشباب مع مراعاة ميزانية المدينة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oesd": {
+    "lesen": {
+      "title": "lesen · B2 · M07",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Textverständnis",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m07-lesen-1-1",
+              "prompt": "Wer kann den Pass beantragen?",
+              "options": [
+                "Alle Kinder unter 16",
+                "16- bis 20-Jährige",
+                "Nur über 20-Jährige"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Qui peut demander le pass ?",
+                  "options": [
+                    "Tous les moins de 16 ans",
+                    "Les 16 à 20 ans",
+                    "Seulement les plus de 20 ans"
+                  ],
+                  "why": "La tranche est de 16 à 20 ans."
+                },
+                "en": {
+                  "prompt": "Who can apply?",
+                  "options": [
+                    "All under 16",
+                    "People aged 16–20",
+                    "Only those over 20"
+                  ],
+                  "why": "The age range is 16 to 20."
+                },
+                "ar": {
+                  "prompt": "من يستطيع طلب البطاقة؟",
+                  "options": [
+                    "كل من دون 16 عاما",
+                    "من 16 إلى 20 عاما",
+                    "فقط من فوق 20 عاما"
+                  ],
+                  "why": "الفئة العمرية من 16 إلى 20 عاما."
+                }
+              },
+              "answer": 1,
+              "why": "Die Altersgrenze liegt zwischen 16 und 20 Jahren.",
+              "evidence": "Die Altersgrenze liegt zwischen 16 und 20 Jahren."
+            },
+            {
+              "id": "oesd-b2-m07-lesen-1-2",
+              "prompt": "Wann fällt eine Reservierung an?",
+              "options": [
+                "Bei Sonderausstellungen",
+                "Bei jedem Theaterbesuch laut Text",
+                "Beim Antrag"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand faut-il réserver ?",
+                  "options": [
+                    "Pour les expositions spéciales",
+                    "Pour tout théâtre selon le texte",
+                    "Lors de la demande"
+                  ],
+                  "why": "Le texte mentionne les expositions spéciales."
+                },
+                "en": {
+                  "prompt": "When must one book?",
+                  "options": [
+                    "For special exhibitions",
+                    "For every theatre visit according to the text",
+                    "When applying"
+                  ],
+                  "why": "The text specifies special exhibitions."
+                },
+                "ar": {
+                  "prompt": "متى يلزم الحجز؟",
+                  "options": [
+                    "للمعارض الخاصة",
+                    "لكل زيارة مسرح حسب النص",
+                    "عند الطلب"
+                  ],
+                  "why": "يذكر النص المعارض الخاصة."
+                }
+              },
+              "answer": 0,
+              "why": "Der Text nennt eine Reservierung für Sonderausstellungen.",
+              "evidence": "Der Text nennt eine Reservierung für Sonderausstellungen."
+            },
+            {
+              "id": "oesd-b2-m07-lesen-1-3",
+              "prompt": "Wer entscheidet über die Verlängerung?",
+              "options": [
+                "Die Museen allein",
+                "Die Jugendlichen",
+                "Der Gemeinderat"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Qui décide du renouvellement ?",
+                  "options": [
+                    "Les musées seuls",
+                    "Les jeunes",
+                    "Le conseil municipal"
+                  ],
+                  "why": "Le conseil décide en janvier."
+                },
+                "en": {
+                  "prompt": "Who decides on renewal?",
+                  "options": [
+                    "The museums alone",
+                    "Young people",
+                    "The council"
+                  ],
+                  "why": "The council decides in January."
+                },
+                "ar": {
+                  "prompt": "من يقرر التمديد؟",
+                  "options": [
+                    "المتاحف وحدها",
+                    "الشباب",
+                    "المجلس البلدي"
+                  ],
+                  "why": "يقرر المجلس في يناير."
+                }
+              },
+              "answer": 2,
+              "why": "Der Gemeinderat entscheidet im Januar.",
+              "evidence": "Der Gemeinderat entscheidet im Januar."
+            },
+            {
+              "id": "oesd-b2-m07-lesen-extra-1",
+              "prompt": "Wie viel kostet der Pass?",
+              "options": [
+                "Sechs Euro",
+                "Zwölf Euro",
+                "Zwanzig Euro"
+              ],
+              "answer": 1,
+              "why": "Der Pass kostet zwölf Euro.",
+              "evidence": "Der Pass kostet zwölf Euro.",
+              "translations": {
+                "fr": {
+                  "prompt": "Combien coûte le pass ?",
+                  "options": [
+                    "Six euros",
+                    "Douze euros",
+                    "Vingt euros"
+                  ],
+                  "why": "Le pass coûte douze euros."
+                },
+                "en": {
+                  "prompt": "How much does the pass cost?",
+                  "options": [
+                    "Six euros",
+                    "Twelve euros",
+                    "Twenty euros"
+                  ],
+                  "why": "The pass costs twelve euros."
+                },
+                "ar": {
+                  "prompt": "كم تكلف البطاقة؟",
+                  "options": [
+                    "6 يورو",
+                    "12 يورو",
+                    "20 يورو"
+                  ],
+                  "why": "تكلف البطاقة 12 يورو."
+                }
+              }
+            },
+            {
+              "id": "oesd-b2-m07-lesen-extra-2",
+              "prompt": "Wer finanziert den Versuch?",
+              "options": [
+                "Die Stadt aus dem Kulturbudget",
+                "Nur die Museen",
+                "Die Jugendlichen allein"
+              ],
+              "answer": 0,
+              "why": "Die Stadt nutzt das Kulturbudget.",
+              "evidence": "Die Stadt nutzt das Kulturbudget.",
+              "translations": {
+                "fr": {
+                  "prompt": "Qui finance l’essai ?",
+                  "options": [
+                    "La ville sur son budget culturel",
+                    "Seulement les musées",
+                    "Les jeunes seuls"
+                  ],
+                  "why": "La ville utilise le budget culturel."
+                },
+                "en": {
+                  "prompt": "Who funds the trial?",
+                  "options": [
+                    "The city from its culture budget",
+                    "Only museums",
+                    "Young people alone"
+                  ],
+                  "why": "The city uses its culture budget."
+                },
+                "ar": {
+                  "prompt": "من يمول التجربة؟",
+                  "options": [
+                    "المدينة من ميزانية الثقافة",
+                    "المتاحف فقط",
+                    "الشباب وحدهم"
+                  ],
+                  "why": "تستخدم المدينة ميزانية الثقافة."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "À Lindenstadt, les jeunes de 16 à 20 ans peuvent demander un pass culturel dès septembre. Il coûte douze euros et vaut jusqu’en décembre. Trois théâtres et deux musées participent. Une réservation est nécessaire pour les expositions spéciales. La ville finance l’essai sur le budget culturel. Le conseil décidera en janvier."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "In Lindenstadt, people aged 16–20 can apply for a cultural pass from September. It costs twelve euros and runs until December. Three theatres and two museums participate. Special exhibitions require a reservation. The city funds the trial from its cultural budget. The council decides in January."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "في ليندنشتات يمكن للشباب من 16 إلى 20 عاما طلب بطاقة ثقافية من سبتمبر. تكلف 12 يورو وتسري حتى ديسمبر. تشارك ثلاثة مسارح ومتحفان. تلزم حجوزات للمعارض الخاصة. تمول المدينة التجربة من ميزانية الثقافة ويقرر المجلس في يناير تمديدها."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "In Lindenstadt können Jugendliche zwischen 16 und 20 Jahren ab September einen Kulturpass beantragen. Er kostet zwölf Euro und gilt bis Dezember. Drei Theater und zwei Museen beteiligen sich. Für Sonderausstellungen ist zusätzlich eine Reservierung nötig. Die Stadt finanziert den Versuch aus dem Kulturbudget. Im Januar entscheidet der Gemeinderat über eine Verlängerung."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M07",
+      "skill": "hoeren",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Radiosendung",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m07-hoeren-1-1",
+              "prompt": "Der Pass gilt bis Ende Dezember.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le pass vaut jusqu’à fin décembre.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Elle indique fin décembre."
+                },
+                "en": {
+                  "prompt": "The pass is valid until the end of December.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The employee says the end of December."
+                },
+                "ar": {
+                  "prompt": "تسري البطاقة حتى نهاية ديسمبر.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تذكر الموظفة نهاية ديسمبر."
+                }
+              },
+              "answer": 0,
+              "why": "Die Mitarbeiterin nennt Ende Dezember.",
+              "evidence": "Die Mitarbeiterin nennt Ende Dezember."
+            },
+            {
+              "id": "oesd-b2-m07-hoeren-1-2",
+              "prompt": "Für normale Ausstellungen muss man reservieren.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Il faut réserver pour les expositions ordinaires.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Seules les expositions spéciales exigent une réservation."
+                },
+                "en": {
+                  "prompt": "Regular exhibitions require booking.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "Only special exhibitions require booking."
+                },
+                "ar": {
+                  "prompt": "يلزم حجز للمعارض العادية.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "تلزم الحجوزات للمعارض الخاصة فقط."
+                }
+              },
+              "answer": 0,
+              "why": "Nur Sonderausstellungen brauchen eine Reservierung.",
+              "evidence": "Nur Sonderausstellungen brauchen eine Reservierung."
+            },
+            {
+              "id": "oesd-b2-m07-hoeren-1-3",
+              "prompt": "Die Entscheidung fällt im Januar.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La décision sera prise en janvier.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le conseil décide en janvier."
+                },
+                "en": {
+                  "prompt": "The decision is made in January.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The council decides in January."
+                },
+                "ar": {
+                  "prompt": "يتخذ القرار في يناير.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "يقرر المجلس في يناير."
+                }
+              },
+              "answer": 0,
+              "why": "Der Gemeinderat entscheidet im Januar.",
+              "evidence": "Der Gemeinderat entscheidet im Januar."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Mitarbeiterin: Der Kulturpass gilt bis Ende Dezember. Für eine normale Ausstellung brauchen Sie keine Reservierung. Bei Sonderausstellungen buchen Sie bitte vorher einen Platz. Ob der Pass nächstes Jahr angeboten wird, entscheidet der Gemeinderat im Januar.",
+          "audio_translations": {
+            "fr": "Employée : le pass vaut jusqu’à fin décembre. Aucune réservation pour une exposition normale. Réservez pour les expositions spéciales. Le conseil décidera en janvier pour l’an prochain.",
+            "en": "Employee: The pass is valid until the end of December. No reservation is needed for a regular exhibition. Please book for special exhibitions. The council decides in January whether it returns next year.",
+            "ar": "الموظفة: تسري البطاقة حتى نهاية ديسمبر. لا يلزم حجز للمعرض العادي. احجز مسبقا للمعارض الخاصة. يقرر المجلس في يناير إن كانت البطاقة ستعود العام المقبل."
+          },
+          "audio_exam": {
+            "listen_count": 2,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M07",
+      "skill": "schreiben",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Formelles E-Mail",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m07-schreiben-1-1",
+              "prompt": "Sie möchten mit einer Jugendgruppe ein Museum besuchen. Fragen Sie die Stadt nach Gruppenreservierung, Kosten und verfügbaren Terminen.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous souhaitez visiter un musée avec des jeunes. Interrogez la ville sur les réservations de groupe, les coûts et les dates.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You want to visit a museum with a youth group. Ask the city about group booking, costs and dates.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "تريد زيارة متحف مع مجموعة شباب. اسأل البلدية عن حجز المجموعة والتكاليف والمواعيد.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Stellungnahme",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m07-schreiben-2-1",
+              "prompt": "Schreiben Sie einen Forumsbeitrag über Kulturpässe für Jugendliche. Begründen Sie Ihre Meinung, beschreiben Sie eine mögliche Hürde und schlagen Sie eine Lösung vor.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un message de forum sur les pass culturels pour les jeunes. Justifiez votre avis, décrivez un obstacle et proposez une solution.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a forum post about cultural passes for young people. Justify your view, describe a barrier and suggest a solution.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب مشاركة عن البطاقات الثقافية للشباب. علل رأيك وصف عائقا واقترح حلا.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M07",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Informationsgespräch",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m07-sprechen-1-1",
+              "prompt": "Sie möchten mit einer Jugendgruppe ein Museum besuchen. Fragen Sie die Stadt nach Gruppenreservierung, Kosten und verfügbaren Terminen.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous souhaitez visiter un musée avec des jeunes. Interrogez la ville sur les réservations de groupe, les coûts et les dates.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "You want to visit a museum with a youth group. Ask the city about group booking, costs and dates.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "تريد زيارة متحف مع مجموعة شباب. اسأل البلدية عن حجز المجموعة والتكاليف والمواعيد.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Bildbesprechung",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m07-sprechen-2-1",
+              "prompt": "Beschreiben Sie eine typische Szene zum Thema Kulturpass auf Probe. Erläutern Sie mögliche Ursachen und Folgen.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Décrivez une scène typique sur Pass culturel à l’essai. Expliquez les causes et conséquences possibles.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Describe a typical scene about Cultural pass trial. Explain possible causes and consequences.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "صف مشهدا نموذجيا حول تجربة البطاقة الثقافية واشرح الأسباب والنتائج المحتملة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 3 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "oesd-b2-m07-sprechen-3-1",
+              "prompt": "Diskutieren Sie, ob Kulturpässe für Jugendliche kostenlos sein sollten. Berücksichtigen Sie das Budget der Stadt.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de la gratuité des pass culturels pour les jeunes en tenant compte du budget municipal.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss whether youth cultural passes should be free, considering the city budget.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش مجانية البطاقة الثقافية للشباب مع مراعاة ميزانية المدينة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "telc": {
+    "lesen": {
+      "title": "lesen · B2 · M07",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 2 · Detailverstehen",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m07-lesen-1-1",
+              "prompt": "Wer kann den Pass beantragen?",
+              "options": [
+                "16- bis 20-Jährige",
+                "Nur über 20-Jährige",
+                "Alle Kinder unter 16"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Qui peut demander le pass ?",
+                  "options": [
+                    "Les 16 à 20 ans",
+                    "Seulement les plus de 20 ans",
+                    "Tous les moins de 16 ans"
+                  ],
+                  "why": "La tranche est de 16 à 20 ans."
+                },
+                "en": {
+                  "prompt": "Who can apply?",
+                  "options": [
+                    "People aged 16–20",
+                    "Only those over 20",
+                    "All under 16"
+                  ],
+                  "why": "The age range is 16 to 20."
+                },
+                "ar": {
+                  "prompt": "من يستطيع طلب البطاقة؟",
+                  "options": [
+                    "من 16 إلى 20 عاما",
+                    "فقط من فوق 20 عاما",
+                    "كل من دون 16 عاما"
+                  ],
+                  "why": "الفئة العمرية من 16 إلى 20 عاما."
+                }
+              },
+              "answer": 0,
+              "why": "Die Altersgrenze liegt zwischen 16 und 20 Jahren.",
+              "evidence": "Die Altersgrenze liegt zwischen 16 und 20 Jahren."
+            },
+            {
+              "id": "telc-b2-m07-lesen-1-2",
+              "prompt": "Wann fällt eine Reservierung an?",
+              "options": [
+                "Bei jedem Theaterbesuch laut Text",
+                "Beim Antrag",
+                "Bei Sonderausstellungen"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Quand faut-il réserver ?",
+                  "options": [
+                    "Pour tout théâtre selon le texte",
+                    "Lors de la demande",
+                    "Pour les expositions spéciales"
+                  ],
+                  "why": "Le texte mentionne les expositions spéciales."
+                },
+                "en": {
+                  "prompt": "When must one book?",
+                  "options": [
+                    "For every theatre visit according to the text",
+                    "When applying",
+                    "For special exhibitions"
+                  ],
+                  "why": "The text specifies special exhibitions."
+                },
+                "ar": {
+                  "prompt": "متى يلزم الحجز؟",
+                  "options": [
+                    "لكل زيارة مسرح حسب النص",
+                    "عند الطلب",
+                    "للمعارض الخاصة"
+                  ],
+                  "why": "يذكر النص المعارض الخاصة."
+                }
+              },
+              "answer": 2,
+              "why": "Der Text nennt eine Reservierung für Sonderausstellungen.",
+              "evidence": "Der Text nennt eine Reservierung für Sonderausstellungen."
+            },
+            {
+              "id": "telc-b2-m07-lesen-1-3",
+              "prompt": "Wer entscheidet über die Verlängerung?",
+              "options": [
+                "Die Jugendlichen",
+                "Der Gemeinderat",
+                "Die Museen allein"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Qui décide du renouvellement ?",
+                  "options": [
+                    "Les jeunes",
+                    "Le conseil municipal",
+                    "Les musées seuls"
+                  ],
+                  "why": "Le conseil décide en janvier."
+                },
+                "en": {
+                  "prompt": "Who decides on renewal?",
+                  "options": [
+                    "Young people",
+                    "The council",
+                    "The museums alone"
+                  ],
+                  "why": "The council decides in January."
+                },
+                "ar": {
+                  "prompt": "من يقرر التمديد؟",
+                  "options": [
+                    "الشباب",
+                    "المجلس البلدي",
+                    "المتاحف وحدها"
+                  ],
+                  "why": "يقرر المجلس في يناير."
+                }
+              },
+              "answer": 1,
+              "why": "Der Gemeinderat entscheidet im Januar.",
+              "evidence": "Der Gemeinderat entscheidet im Januar."
+            },
+            {
+              "id": "telc-b2-m07-lesen-extra-1",
+              "prompt": "Wie viel kostet der Pass?",
+              "options": [
+                "Zwölf Euro",
+                "Zwanzig Euro",
+                "Sechs Euro"
+              ],
+              "answer": 0,
+              "why": "Der Pass kostet zwölf Euro.",
+              "evidence": "Der Pass kostet zwölf Euro.",
+              "translations": {
+                "fr": {
+                  "prompt": "Combien coûte le pass ?",
+                  "options": [
+                    "Douze euros",
+                    "Vingt euros",
+                    "Six euros"
+                  ],
+                  "why": "Le pass coûte douze euros."
+                },
+                "en": {
+                  "prompt": "How much does the pass cost?",
+                  "options": [
+                    "Twelve euros",
+                    "Twenty euros",
+                    "Six euros"
+                  ],
+                  "why": "The pass costs twelve euros."
+                },
+                "ar": {
+                  "prompt": "كم تكلف البطاقة؟",
+                  "options": [
+                    "12 يورو",
+                    "20 يورو",
+                    "6 يورو"
+                  ],
+                  "why": "تكلف البطاقة 12 يورو."
+                }
+              }
+            },
+            {
+              "id": "telc-b2-m07-lesen-extra-2",
+              "prompt": "Wer finanziert den Versuch?",
+              "options": [
+                "Nur die Museen",
+                "Die Jugendlichen allein",
+                "Die Stadt aus dem Kulturbudget"
+              ],
+              "answer": 2,
+              "why": "Die Stadt nutzt das Kulturbudget.",
+              "evidence": "Die Stadt nutzt das Kulturbudget.",
+              "translations": {
+                "fr": {
+                  "prompt": "Qui finance l’essai ?",
+                  "options": [
+                    "Seulement les musées",
+                    "Les jeunes seuls",
+                    "La ville sur son budget culturel"
+                  ],
+                  "why": "La ville utilise le budget culturel."
+                },
+                "en": {
+                  "prompt": "Who funds the trial?",
+                  "options": [
+                    "Only museums",
+                    "Young people alone",
+                    "The city from its culture budget"
+                  ],
+                  "why": "The city uses its culture budget."
+                },
+                "ar": {
+                  "prompt": "من يمول التجربة؟",
+                  "options": [
+                    "المتاحف فقط",
+                    "الشباب وحدهم",
+                    "المدينة من ميزانية الثقافة"
+                  ],
+                  "why": "تستخدم المدينة ميزانية الثقافة."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée.",
+              "texts": [
+                "À Lindenstadt, les jeunes de 16 à 20 ans peuvent demander un pass culturel dès septembre. Il coûte douze euros et vaut jusqu’en décembre. Trois théâtres et deux musées participent. Une réservation est nécessaire pour les expositions spéciales. La ville finance l’essai sur le budget culturel. Le conseil décidera en janvier."
+              ]
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer.",
+              "texts": [
+                "In Lindenstadt, people aged 16–20 can apply for a cultural pass from September. It costs twelve euros and runs until December. Three theatres and two museums participate. Special exhibitions require a reservation. The city funds the trial from its cultural budget. The council decides in January."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة.",
+              "texts": [
+                "في ليندنشتات يمكن للشباب من 16 إلى 20 عاما طلب بطاقة ثقافية من سبتمبر. تكلف 12 يورو وتسري حتى ديسمبر. تشارك ثلاثة مسارح ومتحفان. تلزم حجوزات للمعارض الخاصة. تمول المدينة التجربة من ميزانية الثقافة ويقرر المجلس في يناير تمديدها."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Lesetext",
+              "body": "In Lindenstadt können Jugendliche zwischen 16 und 20 Jahren ab September einen Kulturpass beantragen. Er kostet zwölf Euro und gilt bis Dezember. Drei Theater und zwei Museen beteiligen sich. Für Sonderausstellungen ist zusätzlich eine Reservierung nötig. Die Stadt finanziert den Versuch aus dem Kulturbudget. Im Januar entscheidet der Gemeinderat über eine Verlängerung."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M07",
+      "skill": "hoeren",
+      "minutes": 20,
+      "parts": [
+        {
+          "title": "Teil 3 · Selektives Hören",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m07-hoeren-1-1",
+              "prompt": "Der Pass gilt bis Ende Dezember.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Le pass vaut jusqu’à fin décembre.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Elle indique fin décembre."
+                },
+                "en": {
+                  "prompt": "The pass is valid until the end of December.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "The employee says the end of December."
+                },
+                "ar": {
+                  "prompt": "تسري البطاقة حتى نهاية ديسمبر.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "تذكر الموظفة نهاية ديسمبر."
+                }
+              },
+              "answer": 1,
+              "why": "Die Mitarbeiterin nennt Ende Dezember.",
+              "evidence": "Die Mitarbeiterin nennt Ende Dezember."
+            },
+            {
+              "id": "telc-b2-m07-hoeren-1-2",
+              "prompt": "Für normale Ausstellungen muss man reservieren.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Il faut réserver pour les expositions ordinaires.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Seules les expositions spéciales exigent une réservation."
+                },
+                "en": {
+                  "prompt": "Regular exhibitions require booking.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Only special exhibitions require booking."
+                },
+                "ar": {
+                  "prompt": "يلزم حجز للمعارض العادية.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تلزم الحجوزات للمعارض الخاصة فقط."
+                }
+              },
+              "answer": 1,
+              "why": "Nur Sonderausstellungen brauchen eine Reservierung.",
+              "evidence": "Nur Sonderausstellungen brauchen eine Reservierung."
+            },
+            {
+              "id": "telc-b2-m07-hoeren-1-3",
+              "prompt": "Die Entscheidung fällt im Januar.",
+              "options": [
+                "Falsch",
+                "Richtig"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "La décision sera prise en janvier.",
+                  "options": [
+                    "Faux",
+                    "Vrai"
+                  ],
+                  "why": "Le conseil décide en janvier."
+                },
+                "en": {
+                  "prompt": "The decision is made in January.",
+                  "options": [
+                    "False",
+                    "True"
+                  ],
+                  "why": "The council decides in January."
+                },
+                "ar": {
+                  "prompt": "يتخذ القرار في يناير.",
+                  "options": [
+                    "خطأ",
+                    "صحيح"
+                  ],
+                  "why": "يقرر المجلس في يناير."
+                }
+              },
+              "answer": 1,
+              "why": "Der Gemeinderat entscheidet im Januar.",
+              "evidence": "Der Gemeinderat entscheidet im Januar."
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Listen and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Mitarbeiterin: Der Kulturpass gilt bis Ende Dezember. Für eine normale Ausstellung brauchen Sie keine Reservierung. Bei Sonderausstellungen buchen Sie bitte vorher einen Platz. Ob der Pass nächstes Jahr angeboten wird, entscheidet der Gemeinderat im Januar.",
+          "audio_translations": {
+            "fr": "Employée : le pass vaut jusqu’à fin décembre. Aucune réservation pour une exposition normale. Réservez pour les expositions spéciales. Le conseil décidera en janvier pour l’an prochain.",
+            "en": "Employee: The pass is valid until the end of December. No reservation is needed for a regular exhibition. Please book for special exhibitions. The council decides in January whether it returns next year.",
+            "ar": "الموظفة: تسري البطاقة حتى نهاية ديسمبر. لا يلزم حجز للمعرض العادي. احجز مسبقا للمعارض الخاصة. يقرر المجلس في يناير إن كانت البطاقة ستعود العام المقبل."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M07",
+      "skill": "schreiben",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Schriftlicher Ausdruck · E-Mail",
+          "instruction": "Bearbeiten Sie die Schreibaufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m07-schreiben-1-1",
+              "prompt": "Schreiben Sie eine halbformelle E-Mail an die zuständige Stelle. Beziehen Sie sich auf das Thema „Kulturpass auf Probe“. Erklären Sie Ihr Anliegen, machen Sie einen konkreten Vorschlag und bitten Sie um Rückmeldung.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Écrivez un courriel semi-formel au service concerné sur « Pass culturel à l’essai ». Expliquez votre demande, proposez une solution et demandez une réponse.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Write a semi-formal email to the relevant office about “Cultural pass trial”. Explain your request, make a concrete suggestion and ask for a reply.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "اكتب رسالة شبه رسمية للجهة المعنية حول «تجربة البطاقة الثقافية». اشرح طلبك وقدم اقتراحا محددا واطلب الرد.",
+                  "options": []
+                }
+              },
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche écrite."
+            },
+            "en": {
+              "instruction": "Complete the writing task."
+            },
+            "ar": {
+              "instruction": "أنجز مهمة الكتابة."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M07",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 1 · Erfahrungen",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m07-sprechen-1-1",
+              "prompt": "Halten Sie einen kurzen Vortrag über öffentliche Kulturförderung. Vergleichen Sie vergünstigte Eintrittskarten und kostenlose Veranstaltungen.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Présentez le soutien public à la culture. Comparez billets réduits et événements gratuits.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Give a short talk on public arts funding. Compare discounted tickets and free events.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "قدم عرضا عن دعم الثقافة العامة. قارن التذاكر المخفضة والفعاليات المجانية.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m07-sprechen-2-1",
+              "prompt": "Diskutieren Sie, ob Kulturpässe für Jugendliche kostenlos sein sollten. Berücksichtigen Sie das Budget der Stadt.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de la gratuité des pass culturels pour les jeunes en tenant compte du budget municipal.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Discuss whether youth cultural passes should be free, considering the city budget.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "ناقش مجانية البطاقة الثقافية للشباب مع مراعاة ميزانية المدينة.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        },
+        {
+          "title": "Teil 3 · Gemeinsam planen",
+          "instruction": "Bearbeiten Sie die mündliche Aufgabe.",
+          "questions": [
+            {
+              "id": "telc-b2-m07-sprechen-3-1",
+              "prompt": "Planen Sie mit Ihrem Partner eine Informationsveranstaltung zum Thema „Kulturpass auf Probe“. Einigen Sie sich auf Termin, Ort, Kosten und Aufgaben.",
+              "options": [],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez à deux une réunion d’information sur « Pass culturel à l’essai ». Décidez de la date, du lieu, des coûts et des tâches.",
+                  "options": []
+                },
+                "en": {
+                  "prompt": "Plan an information event together on “Cultural pass trial”. Agree on time, venue, costs and responsibilities.",
+                  "options": []
+                },
+                "ar": {
+                  "prompt": "خططا معا لفعالية معلومات حول «تجربة البطاقة الثقافية». اتفقا على الموعد والمكان والتكاليف والمهام.",
+                  "options": []
+                }
+              },
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Aufbau und Interaktion",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ]
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Réalisez la tâche orale."
+            },
+            "en": {
+              "instruction": "Complete the speaking task."
+            },
+            "ar": {
+              "instruction": "أنجز المهمة الشفهية."
+            }
+          }
+        }
+      ]
+    },
+    "sprachbausteine": {
+      "title": "sprachbausteine · B2 · M07",
+      "skill": "sprachbausteine",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 1 · Grammatik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Sobald der Bescheid ___, informieren wir alle.",
+              "options": [
+                "liegt vor er",
+                "vorliegen",
+                "vorliegt"
+              ],
+              "answer": 2,
+              "why": "Im sobald-Satz steht das trennbare Verb zusammen am Ende.",
+              "evidence": "Im sobald-Satz steht das trennbare Verb zusammen am Ende.",
+              "translations": {
+                "fr": {
+                  "prompt": "Dès que la décision ___, nous informons tout le monde.",
+                  "options": [
+                    "liegt vor er",
+                    "vorliegen",
+                    "vorliegt"
+                  ],
+                  "why": "Dans la subordonnée, le verbe séparable reste uni à la fin."
+                },
+                "en": {
+                  "prompt": "As soon as the decision ___, we will inform everyone.",
+                  "options": [
+                    "liegt vor er",
+                    "vorliegen",
+                    "vorliegt"
+                  ],
+                  "why": "The separable verb stays together at the end of the clause."
+                },
+                "ar": {
+                  "prompt": "بمجرد أن ___ القرار سنبلغ الجميع.",
+                  "options": [
+                    "liegt vor er",
+                    "vorliegen",
+                    "vorliegt"
+                  ],
+                  "why": "يبقى الفعل القابل للفصل متصلا في نهاية الجملة."
+                }
+              },
+              "id": "telc-b2-m07-sprachbausteine-1-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Lexik",
+          "instruction": "Lesen Sie und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "prompt": "Der Antrag wurde zur ___ an den Ausschuss weitergeleitet.",
+              "options": [
+                "Abfahrt",
+                "Begrüßung",
+                "Prüfung"
+              ],
+              "answer": 2,
+              "why": "Eine Prüfung ist die sachliche Kontrolle des Antrags.",
+              "evidence": "Eine Prüfung ist die sachliche Kontrolle des Antrags.",
+              "translations": {
+                "fr": {
+                  "prompt": "La demande a été transmise à la commission pour ___.",
+                  "options": [
+                    "Abfahrt",
+                    "Begrüßung",
+                    "Prüfung"
+                  ],
+                  "why": "Prüfung désigne ici l’examen de la demande."
+                },
+                "en": {
+                  "prompt": "The application was forwarded to the committee for ___.",
+                  "options": [
+                    "Abfahrt",
+                    "Begrüßung",
+                    "Prüfung"
+                  ],
+                  "why": "Prüfung means examination of the application here."
+                },
+                "ar": {
+                  "prompt": "أحيل الطلب إلى اللجنة من أجل ___.",
+                  "options": [
+                    "Abfahrt",
+                    "Begrüßung",
+                    "Prüfung"
+                  ],
+                  "why": "تعني Prüfung هنا فحص الطلب."
+                }
+              },
+              "id": "telc-b2-m07-sprachbausteine-2-1"
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez et choisissez la réponse appropriée."
+            },
+            "en": {
+              "instruction": "Read and choose the appropriate answer."
+            },
+            "ar": {
+              "instruction": "اقرأ واختر الإجابة المناسبة."
+            }
+          }
+        }
+      ]
+    }
+  }
+}

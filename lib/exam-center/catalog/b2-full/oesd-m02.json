@@ -1,0 +1,3690 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Reportage",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-1",
+            "prompt": "Startzeit",
+            "options": [
+              "Die Gruppe umfasst höchstens acht Gäste.",
+              "Die Führung beginnt um elf Uhr.",
+              "Begleitpersonen zahlen keinen Eintritt."
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Die Führung beginnt um elf Uhr.“. Beleg: Die Führung beginnt um elf Uhr.",
+            "evidence": "Die Führung beginnt um elf Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "heure de départ",
+                "options": [
+                  "Le groupe compte huit personnes au maximum.",
+                  "La visite commence à onze heures.",
+                  "Les accompagnateurs entrent gratuitement."
+                ],
+                "why": "La réponse correspondante est « La visite commence à onze heures. ». Passage : La visite commence à onze heures."
+              },
+              "en": {
+                "prompt": "start time",
+                "options": [
+                  "Groups have at most eight guests.",
+                  "The tour starts at eleven.",
+                  "Companions enter free."
+                ],
+                "why": "The matching answer is « The tour starts at eleven. ». Evidence: The tour starts at eleven."
+              },
+              "ar": {
+                "prompt": "وقت البدء",
+                "options": [
+                  "تضم المجموعة ثمانية زوار كحد أقصى.",
+                  "تبدأ الجولة الحادية عشرة.",
+                  "يدخل المرافقون مجانا."
+                ],
+                "why": "الإجابة المطابقة هي « تبدأ الجولة الحادية عشرة. ». الدليل: تبدأ الجولة الحادية عشرة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-2",
+            "prompt": "Aufzug",
+            "options": [
+              "Die Führung beginnt erst um zwölf Uhr.",
+              "Audiodeskription wird auf Wunsch angeboten.",
+              "Ein Aufzug verbindet die drei Etagen."
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Ein Aufzug verbindet die drei Etagen.“. Beleg: Ein Aufzug verbindet die drei Etagen.",
+            "evidence": "Ein Aufzug verbindet die drei Etagen.",
+            "translations": {
+              "fr": {
+                "prompt": "ascenseur",
+                "options": [
+                  "La visite commence à midi.",
+                  "Une audiodescription est proposée sur demande.",
+                  "Un ascenseur relie les trois étages."
+                ],
+                "why": "La réponse correspondante est « Un ascenseur relie les trois étages. ». Passage : Un ascenseur relie les trois étages."
+              },
+              "en": {
+                "prompt": "lift",
+                "options": [
+                  "The tour starts at noon.",
+                  "Audio description is available on request.",
+                  "A lift connects the three floors."
+                ],
+                "why": "The matching answer is « A lift connects the three floors. ». Evidence: A lift connects the three floors."
+              },
+              "ar": {
+                "prompt": "مصعد",
+                "options": [
+                  "تبدأ الجولة ظهرا.",
+                  "يتاح الوصف الصوتي عند الطلب.",
+                  "يربط مصعد الطوابق الثلاثة."
+                ],
+                "why": "الإجابة المطابقة هي « يربط مصعد الطوابق الثلاثة. ». الدليل: يربط مصعد الطوابق الثلاثة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-3",
+            "prompt": "Gruppengröße",
+            "options": [
+              "Die Gruppe umfasst höchstens acht Gäste.",
+              "Begleitpersonen zahlen keinen Eintritt.",
+              "Die Führung beginnt um elf Uhr."
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Die Gruppe umfasst höchstens acht Gäste.“. Beleg: Die Gruppe umfasst höchstens acht Gäste.",
+            "evidence": "Die Gruppe umfasst höchstens acht Gäste.",
+            "translations": {
+              "fr": {
+                "prompt": "taille du groupe",
+                "options": [
+                  "Le groupe compte huit personnes au maximum.",
+                  "Les accompagnateurs entrent gratuitement.",
+                  "La visite commence à onze heures."
+                ],
+                "why": "La réponse correspondante est « Le groupe compte huit personnes au maximum. ». Passage : Le groupe compte huit personnes au maximum."
+              },
+              "en": {
+                "prompt": "group size",
+                "options": [
+                  "Groups have at most eight guests.",
+                  "Companions enter free.",
+                  "The tour starts at eleven."
+                ],
+                "why": "The matching answer is « Groups have at most eight guests. ». Evidence: Groups have at most eight guests."
+              },
+              "ar": {
+                "prompt": "حجم المجموعة",
+                "options": [
+                  "تضم المجموعة ثمانية زوار كحد أقصى.",
+                  "يدخل المرافقون مجانا.",
+                  "تبدأ الجولة الحادية عشرة."
+                ],
+                "why": "الإجابة المطابقة هي « تضم المجموعة ثمانية زوار كحد أقصى. ». الدليل: تضم المجموعة ثمانية زوار كحد أقصى."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-4",
+            "prompt": "Audiodeskription",
+            "options": [
+              "Der nächste Termin ist am Mittwoch.",
+              "Audiodeskription wird auf Wunsch angeboten.",
+              "Audiodeskription ist nicht verfügbar."
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Audiodeskription wird auf Wunsch angeboten.“. Beleg: Audiodeskription wird auf Wunsch angeboten.",
+            "evidence": "Audiodeskription wird auf Wunsch angeboten.",
+            "translations": {
+              "fr": {
+                "prompt": "audiodescription",
+                "options": [
+                  "Le prochain rendez-vous est mercredi.",
+                  "Une audiodescription est proposée sur demande.",
+                  "L’audiodescription est indisponible."
+                ],
+                "why": "La réponse correspondante est « Une audiodescription est proposée sur demande. ». Passage : Une audiodescription est proposée sur demande."
+              },
+              "en": {
+                "prompt": "audio description",
+                "options": [
+                  "The next tour is on Wednesday.",
+                  "Audio description is available on request.",
+                  "Audio description is unavailable."
+                ],
+                "why": "The matching answer is « Audio description is available on request. ». Evidence: Audio description is available on request."
+              },
+              "ar": {
+                "prompt": "وصف صوتي",
+                "options": [
+                  "الجولة المقبلة الأربعاء.",
+                  "يتاح الوصف الصوتي عند الطلب.",
+                  "الوصف الصوتي غير متاح."
+                ],
+                "why": "الإجابة المطابقة هي « يتاح الوصف الصوتي عند الطلب. ». الدليل: يتاح الوصف الصوتي عند الطلب."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-5",
+            "prompt": "Begleitpersonen",
+            "options": [
+              "Die Führung beginnt um elf Uhr.",
+              "Die Gruppe umfasst höchstens acht Gäste.",
+              "Begleitpersonen zahlen keinen Eintritt."
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Begleitpersonen zahlen keinen Eintritt.“. Beleg: Begleitpersonen zahlen keinen Eintritt.",
+            "evidence": "Begleitpersonen zahlen keinen Eintritt.",
+            "translations": {
+              "fr": {
+                "prompt": "accompagnateurs",
+                "options": [
+                  "La visite commence à onze heures.",
+                  "Le groupe compte huit personnes au maximum.",
+                  "Les accompagnateurs entrent gratuitement."
+                ],
+                "why": "La réponse correspondante est « Les accompagnateurs entrent gratuitement. ». Passage : Les accompagnateurs entrent gratuitement."
+              },
+              "en": {
+                "prompt": "companions",
+                "options": [
+                  "The tour starts at eleven.",
+                  "Groups have at most eight guests.",
+                  "Companions enter free."
+                ],
+                "why": "The matching answer is « Companions enter free. ». Evidence: Companions enter free."
+              },
+              "ar": {
+                "prompt": "مرافقون",
+                "options": [
+                  "تبدأ الجولة الحادية عشرة.",
+                  "تضم المجموعة ثمانية زوار كحد أقصى.",
+                  "يدخل المرافقون مجانا."
+                ],
+                "why": "الإجابة المطابقة هي « يدخل المرافقون مجانا. ». الدليل: يدخل المرافقون مجانا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le reportage et choisissez A, B ou C.",
+            "titles": [
+              "Visites accessibles au musée"
+            ],
+            "texts": [
+              "Le musée a revu ses visites après des difficultés d’accès signalées par les visiteurs. La direction a testé le parcours en petit groupe.\nLe groupe a évalué les trajets et la clarté des explications. Un parcours court aidait peu si des objets essentiels restaient inaccessibles.\nLa visite commence à onze heures.\nUn ascenseur relie les trois étages.\nLe groupe compte huit personnes au maximum.\nUne audiodescription est proposée sur demande.\nLes accompagnateurs entrent gratuitement.\nLe prochain rendez-vous est mercredi."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Accessible museum tours"
+            ],
+            "texts": [
+              "The museum revised tours after visitors reported access problems. Management tested the route with a small group.\nThe test group assessed routes and clarity of explanations. A short route was of little use if key exhibits remained inaccessible.\nThe tour starts at eleven.\nA lift connects the three floors.\nGroups have at most eight guests.\nAudio description is available on request.\nCompanions enter free.\nThe next tour is on Wednesday."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "جولات متحفية ميسرة"
+            ],
+            "texts": [
+              "راجع المتحف الجولات بعد شكاوى الوصول. اختبرت الإدارة المسار مع مجموعة صغيرة.\nقيمت المجموعة المسارات ووضوح الشرح. لم يفد المسار القصير إذا تعذر الوصول إلى معروضات مهمة.\nتبدأ الجولة الحادية عشرة.\nيربط مصعد الطوابق الثلاثة.\nتضم المجموعة ثمانية زوار كحد أقصى.\nيتاح الوصف الصوتي عند الطلب.\nيدخل المرافقون مجانا.\nالجولة المقبلة الأربعاء."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Barrierefreie Museumsführungen",
+            "body": "Das Museum hat seine Führungen überarbeitet, nachdem Gäste von Schwierigkeiten beim Zugang berichtet hatten. Die Leitung testete die neue Route mit einer kleinen Gruppe.\nDie Testgruppe bewertete nicht nur die Wege, sondern auch die Verständlichkeit der Erläuterungen. Eine kurze Route erwies sich als wenig hilfreich, wenn wichtige Exponate nicht erreichbar waren.\nDie Führung beginnt um elf Uhr.\nEin Aufzug verbindet die drei Etagen.\nDie Gruppe umfasst höchstens acht Gäste.\nAudiodeskription wird auf Wunsch angeboten.\nBegleitpersonen zahlen keinen Eintritt.\nDer nächste Termin ist am Mittwoch."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 2 · Überschriften",
+        "instruction": "Ordnen Sie den fünf Texten die passenden Überschriften zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-6",
+            "prompt": "Text 1",
+            "options": [
+              "Rollstühle werden am Eingang ausgeliehen.",
+              "Audiodeskription",
+              "Gruppengröße",
+              "Startzeit",
+              "nächster Termin",
+              "Hunde zur Assistenz dürfen mitkommen.",
+              "Die Buchung endet am Vortag.",
+              "Begleitpersonen",
+              "Die Führung muss vorher gebucht werden.",
+              "Aufzug"
+            ],
+            "answer": 3,
+            "why": "Die passende Antwort lautet „Startzeit“. Beleg: Die Führung beginnt um elf Uhr.",
+            "evidence": "Die Führung beginnt um elf Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "Les fauteuils sont prêtés à l’entrée.",
+                  "audiodescription",
+                  "taille du groupe",
+                  "heure de départ",
+                  "prochain rendez-vous",
+                  "Les chiens d’assistance sont admis.",
+                  "La réservation ferme la veille.",
+                  "accompagnateurs",
+                  "Il faut réserver la visite à l’avance.",
+                  "ascenseur"
+                ],
+                "why": "La réponse correspondante est « heure de départ ». Passage : La visite commence à onze heures."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "Wheelchairs are lent at the entrance.",
+                  "audio description",
+                  "group size",
+                  "start time",
+                  "next tour",
+                  "Assistance dogs are admitted.",
+                  "Booking closes the day before.",
+                  "companions",
+                  "Tours must be booked in advance.",
+                  "lift"
+                ],
+                "why": "The matching answer is « start time ». Evidence: The tour starts at eleven."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "تعير الكراسي المتحركة عند المدخل.",
+                  "وصف صوتي",
+                  "حجم المجموعة",
+                  "وقت البدء",
+                  "الموعد التالي",
+                  "تسمح كلاب المساعدة.",
+                  "ينتهي الحجز في اليوم السابق.",
+                  "مرافقون",
+                  "يجب حجز الجولة مسبقا.",
+                  "مصعد"
+                ],
+                "why": "الإجابة المطابقة هي « وقت البدء ». الدليل: تبدأ الجولة الحادية عشرة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-7",
+            "prompt": "Text 2",
+            "options": [
+              "Startzeit",
+              "Audiodeskription",
+              "nächster Termin",
+              "Hunde zur Assistenz dürfen mitkommen.",
+              "Begleitpersonen",
+              "Die Buchung endet am Vortag.",
+              "Gruppengröße",
+              "Rollstühle werden am Eingang ausgeliehen.",
+              "Aufzug",
+              "Die Führung muss vorher gebucht werden."
+            ],
+            "answer": 8,
+            "why": "Die passende Antwort lautet „Aufzug“. Beleg: Ein Aufzug verbindet die drei Etagen.",
+            "evidence": "Ein Aufzug verbindet die drei Etagen.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "heure de départ",
+                  "audiodescription",
+                  "prochain rendez-vous",
+                  "Les chiens d’assistance sont admis.",
+                  "accompagnateurs",
+                  "La réservation ferme la veille.",
+                  "taille du groupe",
+                  "Les fauteuils sont prêtés à l’entrée.",
+                  "ascenseur",
+                  "Il faut réserver la visite à l’avance."
+                ],
+                "why": "La réponse correspondante est « ascenseur ». Passage : Un ascenseur relie les trois étages."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "start time",
+                  "audio description",
+                  "next tour",
+                  "Assistance dogs are admitted.",
+                  "companions",
+                  "Booking closes the day before.",
+                  "group size",
+                  "Wheelchairs are lent at the entrance.",
+                  "lift",
+                  "Tours must be booked in advance."
+                ],
+                "why": "The matching answer is « lift ». Evidence: A lift connects the three floors."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "وقت البدء",
+                  "وصف صوتي",
+                  "الموعد التالي",
+                  "تسمح كلاب المساعدة.",
+                  "مرافقون",
+                  "ينتهي الحجز في اليوم السابق.",
+                  "حجم المجموعة",
+                  "تعير الكراسي المتحركة عند المدخل.",
+                  "مصعد",
+                  "يجب حجز الجولة مسبقا."
+                ],
+                "why": "الإجابة المطابقة هي « مصعد ». الدليل: يربط مصعد الطوابق الثلاثة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-8",
+            "prompt": "Text 3",
+            "options": [
+              "nächster Termin",
+              "Startzeit",
+              "Audiodeskription",
+              "Rollstühle werden am Eingang ausgeliehen.",
+              "Die Führung muss vorher gebucht werden.",
+              "Hunde zur Assistenz dürfen mitkommen.",
+              "Gruppengröße",
+              "Aufzug",
+              "Die Buchung endet am Vortag.",
+              "Begleitpersonen"
+            ],
+            "answer": 6,
+            "why": "Die passende Antwort lautet „Gruppengröße“. Beleg: Die Gruppe umfasst höchstens acht Gäste.",
+            "evidence": "Die Gruppe umfasst höchstens acht Gäste.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "prochain rendez-vous",
+                  "heure de départ",
+                  "audiodescription",
+                  "Les fauteuils sont prêtés à l’entrée.",
+                  "Il faut réserver la visite à l’avance.",
+                  "Les chiens d’assistance sont admis.",
+                  "taille du groupe",
+                  "ascenseur",
+                  "La réservation ferme la veille.",
+                  "accompagnateurs"
+                ],
+                "why": "La réponse correspondante est « taille du groupe ». Passage : Le groupe compte huit personnes au maximum."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "next tour",
+                  "start time",
+                  "audio description",
+                  "Wheelchairs are lent at the entrance.",
+                  "Tours must be booked in advance.",
+                  "Assistance dogs are admitted.",
+                  "group size",
+                  "lift",
+                  "Booking closes the day before.",
+                  "companions"
+                ],
+                "why": "The matching answer is « group size ». Evidence: Groups have at most eight guests."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "الموعد التالي",
+                  "وقت البدء",
+                  "وصف صوتي",
+                  "تعير الكراسي المتحركة عند المدخل.",
+                  "يجب حجز الجولة مسبقا.",
+                  "تسمح كلاب المساعدة.",
+                  "حجم المجموعة",
+                  "مصعد",
+                  "ينتهي الحجز في اليوم السابق.",
+                  "مرافقون"
+                ],
+                "why": "الإجابة المطابقة هي « حجم المجموعة ». الدليل: تضم المجموعة ثمانية زوار كحد أقصى."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-9",
+            "prompt": "Text 4",
+            "options": [
+              "Hunde zur Assistenz dürfen mitkommen.",
+              "Rollstühle werden am Eingang ausgeliehen.",
+              "Aufzug",
+              "nächster Termin",
+              "Begleitpersonen",
+              "Die Führung muss vorher gebucht werden.",
+              "Gruppengröße",
+              "Die Buchung endet am Vortag.",
+              "Startzeit",
+              "Audiodeskription"
+            ],
+            "answer": 9,
+            "why": "Die passende Antwort lautet „Audiodeskription“. Beleg: Audiodeskription wird auf Wunsch angeboten.",
+            "evidence": "Audiodeskription wird auf Wunsch angeboten.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "Les chiens d’assistance sont admis.",
+                  "Les fauteuils sont prêtés à l’entrée.",
+                  "ascenseur",
+                  "prochain rendez-vous",
+                  "accompagnateurs",
+                  "Il faut réserver la visite à l’avance.",
+                  "taille du groupe",
+                  "La réservation ferme la veille.",
+                  "heure de départ",
+                  "audiodescription"
+                ],
+                "why": "La réponse correspondante est « audiodescription ». Passage : Une audiodescription est proposée sur demande."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "Assistance dogs are admitted.",
+                  "Wheelchairs are lent at the entrance.",
+                  "lift",
+                  "next tour",
+                  "companions",
+                  "Tours must be booked in advance.",
+                  "group size",
+                  "Booking closes the day before.",
+                  "start time",
+                  "audio description"
+                ],
+                "why": "The matching answer is « audio description ». Evidence: Audio description is available on request."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "تسمح كلاب المساعدة.",
+                  "تعير الكراسي المتحركة عند المدخل.",
+                  "مصعد",
+                  "الموعد التالي",
+                  "مرافقون",
+                  "يجب حجز الجولة مسبقا.",
+                  "حجم المجموعة",
+                  "ينتهي الحجز في اليوم السابق.",
+                  "وقت البدء",
+                  "وصف صوتي"
+                ],
+                "why": "الإجابة المطابقة هي « وصف صوتي ». الدليل: يتاح الوصف الصوتي عند الطلب."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-10",
+            "prompt": "Text 5",
+            "options": [
+              "nächster Termin",
+              "Hunde zur Assistenz dürfen mitkommen.",
+              "Die Führung muss vorher gebucht werden.",
+              "Audiodeskription",
+              "Aufzug",
+              "Rollstühle werden am Eingang ausgeliehen.",
+              "Gruppengröße",
+              "Startzeit",
+              "Begleitpersonen",
+              "Die Buchung endet am Vortag."
+            ],
+            "answer": 8,
+            "why": "Die passende Antwort lautet „Begleitpersonen“. Beleg: Begleitpersonen zahlen keinen Eintritt.",
+            "evidence": "Begleitpersonen zahlen keinen Eintritt.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "prochain rendez-vous",
+                  "Les chiens d’assistance sont admis.",
+                  "Il faut réserver la visite à l’avance.",
+                  "audiodescription",
+                  "ascenseur",
+                  "Les fauteuils sont prêtés à l’entrée.",
+                  "taille du groupe",
+                  "heure de départ",
+                  "accompagnateurs",
+                  "La réservation ferme la veille."
+                ],
+                "why": "La réponse correspondante est « accompagnateurs ». Passage : Les accompagnateurs entrent gratuitement."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "next tour",
+                  "Assistance dogs are admitted.",
+                  "Tours must be booked in advance.",
+                  "audio description",
+                  "lift",
+                  "Wheelchairs are lent at the entrance.",
+                  "group size",
+                  "start time",
+                  "companions",
+                  "Booking closes the day before."
+                ],
+                "why": "The matching answer is « companions ». Evidence: Companions enter free."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "الموعد التالي",
+                  "تسمح كلاب المساعدة.",
+                  "يجب حجز الجولة مسبقا.",
+                  "وصف صوتي",
+                  "مصعد",
+                  "تعير الكراسي المتحركة عند المدخل.",
+                  "حجم المجموعة",
+                  "وقت البدء",
+                  "مرافقون",
+                  "ينتهي الحجز في اليوم السابق."
+                ],
+                "why": "الإجابة المطابقة هي « مرافقون ». الدليل: يدخل المرافقون مجانا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les cinq textes aux titres. Cinq restent inutilisés.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "La visite commence à onze heures.",
+              "Un ascenseur relie les trois étages.",
+              "Le groupe compte huit personnes au maximum.",
+              "Une audiodescription est proposée sur demande.",
+              "Les accompagnateurs entrent gratuitement."
+            ]
+          },
+          "en": {
+            "instruction": "Match five texts to headings. Five remain unused.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "The tour starts at eleven.",
+              "A lift connects the three floors.",
+              "Groups have at most eight guests.",
+              "Audio description is available on request.",
+              "Companions enter free."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق النصوص الخمسة بالعناوين وتبقى خمسة.",
+            "titles": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "texts": [
+              "تبدأ الجولة الحادية عشرة.",
+              "يربط مصعد الطوابق الثلاثة.",
+              "تضم المجموعة ثمانية زوار كحد أقصى.",
+              "يتاح الوصف الصوتي عند الطلب.",
+              "يدخل المرافقون مجانا."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "1",
+            "body": "Die Führung beginnt um elf Uhr."
+          },
+          {
+            "title": "2",
+            "body": "Ein Aufzug verbindet die drei Etagen."
+          },
+          {
+            "title": "3",
+            "body": "Die Gruppe umfasst höchstens acht Gäste."
+          },
+          {
+            "title": "4",
+            "body": "Audiodeskription wird auf Wunsch angeboten."
+          },
+          {
+            "title": "5",
+            "body": "Begleitpersonen zahlen keinen Eintritt."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 3 · Wortteile",
+        "instruction": "Ergänzen Sie die fehlenden Buchstaben (höchstens drei).",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-11",
+            "prompt": "Ergänzen Sie das Zeilenende 1.",
+            "options": [],
+            "answer": "m",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Museum“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 1.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Museum »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 1.",
+                "options": [],
+                "why": "The word at the end of the line is “Museum”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 1.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Museum»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-12",
+            "prompt": "Ergänzen Sie das Zeilenende 2.",
+            "options": [],
+            "answer": "et",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „überarbeitet“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 2.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « überarbeitet »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 2.",
+                "options": [],
+                "why": "The word at the end of the line is “überarbeitet”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 2.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «überarbeitet»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-13",
+            "prompt": "Ergänzen Sie das Zeilenende 3.",
+            "options": [],
+            "answer": "e",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Gäste“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 3.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Gäste »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 3.",
+                "options": [],
+                "why": "The word at the end of the line is “Gäste”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 3.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Gäste»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-14",
+            "prompt": "Ergänzen Sie das Zeilenende 4.",
+            "options": [],
+            "answer": "et",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „berichtet“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 4.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « berichtet »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 4.",
+                "options": [],
+                "why": "The word at the end of the line is “berichtet”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 4.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «berichtet»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-15",
+            "prompt": "Ergänzen Sie das Zeilenende 5.",
+            "options": [],
+            "answer": "ng",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Leitung“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 5.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Leitung »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 5.",
+                "options": [],
+                "why": "The word at the end of the line is “Leitung”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 5.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Leitung»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-16",
+            "prompt": "Ergänzen Sie das Zeilenende 6.",
+            "options": [],
+            "answer": "r",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „einer“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 6.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « einer »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 6.",
+                "options": [],
+                "why": "The word at the end of the line is “einer”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 6.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «einer»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-17",
+            "prompt": "Ergänzen Sie das Zeilenende 7.",
+            "options": [],
+            "answer": "e",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Gruppe“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 7.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Gruppe »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 7.",
+                "options": [],
+                "why": "The word at the end of the line is “Gruppe”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 7.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Gruppe»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-18",
+            "prompt": "Ergänzen Sie das Zeilenende 8.",
+            "options": [],
+            "answer": "g",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Aufzug“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 8.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Aufzug »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 8.",
+                "options": [],
+                "why": "The word at the end of the line is “Aufzug”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 8.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Aufzug»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-19",
+            "prompt": "Ergänzen Sie das Zeilenende 9.",
+            "options": [],
+            "answer": "e",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Gruppe“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 9.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Gruppe »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 9.",
+                "options": [],
+                "why": "The word at the end of the line is “Gruppe”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 9.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Gruppe»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-20",
+            "prompt": "Ergänzen Sie das Zeilenende 10.",
+            "options": [],
+            "answer": "ns",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „höchstens“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 10.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « höchstens »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 10.",
+                "options": [],
+                "why": "The word at the end of the line is “höchstens”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 10.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «höchstens»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-21",
+            "prompt": "Ergänzen Sie das Zeilenende 11.",
+            "options": [],
+            "answer": "h",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Wunsch“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 11.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Wunsch »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 11.",
+                "options": [],
+                "why": "The word at the end of the line is “Wunsch”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 11.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Wunsch»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-22",
+            "prompt": "Ergänzen Sie das Zeilenende 12.",
+            "options": [],
+            "answer": "en",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Begleitpersonen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 12.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Begleitpersonen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 12.",
+                "options": [],
+                "why": "The word at the end of the line is “Begleitpersonen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 12.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Begleitpersonen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-23",
+            "prompt": "Ergänzen Sie das Zeilenende 13.",
+            "options": [],
+            "answer": "tt",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Eintritt“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 13.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Eintritt »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 13.",
+                "options": [],
+                "why": "The word at the end of the line is “Eintritt”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 13.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Eintritt»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-24",
+            "prompt": "Ergänzen Sie das Zeilenende 14.",
+            "options": [],
+            "answer": "ch",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Mittwoch“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 14.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Mittwoch »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 14.",
+                "options": [],
+                "why": "The word at the end of the line is “Mittwoch”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 14.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Mittwoch»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-25",
+            "prompt": "Ergänzen Sie das Zeilenende 15.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 15.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 15.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 15.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-26",
+            "prompt": "Ergänzen Sie das Zeilenende 16.",
+            "options": [],
+            "answer": "e",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Hunde“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 16.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Hunde »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 16.",
+                "options": [],
+                "why": "The word at the end of the line is “Hunde”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 16.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Hunde»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-27",
+            "prompt": "Ergänzen Sie das Zeilenende 17.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „dürfen“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 17.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « dürfen »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 17.",
+                "options": [],
+                "why": "The word at the end of the line is “dürfen”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 17.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «dürfen»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-28",
+            "prompt": "Ergänzen Sie das Zeilenende 18.",
+            "options": [],
+            "answer": "r",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „vorher“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 18.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « vorher »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 18.",
+                "options": [],
+                "why": "The word at the end of the line is “vorher”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 18.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «vorher»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-29",
+            "prompt": "Ergänzen Sie das Zeilenende 19.",
+            "options": [],
+            "answer": "n",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „werden“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 19.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « werden »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 19.",
+                "options": [],
+                "why": "The word at the end of the line is “werden”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 19.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «werden»."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-30",
+            "prompt": "Ergänzen Sie das Zeilenende 20.",
+            "options": [],
+            "answer": "g",
+            "response_type": "gap",
+            "why": "Das Wort am Zeilenende lautet „Vortag“.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la fin de la ligne 20.",
+                "options": [],
+                "why": "Le mot en fin de ligne est « Vortag »."
+              },
+              "en": {
+                "prompt": "Complete the end of line 20.",
+                "options": [],
+                "why": "The word at the end of the line is “Vortag”."
+              },
+              "ar": {
+                "prompt": "أكمل نهاية السطر 20.",
+                "options": [],
+                "why": "الكلمة في نهاية السطر «Vortag»."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les lettres manquantes (trois au maximum).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "Le musée a revu ses visites après des difficultés d’accès signalées par les visiteurs. La direction a testé le parcours en petit groupe. La visite commence à onze heures. Un ascenseur relie les trois étages. Le groupe compte huit personnes au maximum. Une audiodescription est proposée sur demande. Les accompagnateurs entrent gratuitement. Le prochain rendez-vous est mercredi. Les fauteuils sont prêtés à l’entrée. Les chiens d’assistance sont admis. Il faut réserver la visite à l’avance. La réservation ferme la veille."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the missing letters (up to three).",
+            "titles": [
+              "Article"
+            ],
+            "texts": [
+              "The museum revised tours after visitors reported access problems. Management tested the route with a small group. The tour starts at eleven. A lift connects the three floors. Groups have at most eight guests. Audio description is available on request. Companions enter free. The next tour is on Wednesday. Wheelchairs are lent at the entrance. Assistance dogs are admitted. Tours must be booked in advance. Booking closes the day before."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الحروف الناقصة بحد أقصى ثلاثة.",
+            "titles": [
+              "مقال"
+            ],
+            "texts": [
+              "راجع المتحف الجولات بعد شكاوى الوصول. اختبرت الإدارة المسار مع مجموعة صغيرة. تبدأ الجولة الحادية عشرة. يربط مصعد الطوابق الثلاثة. تضم المجموعة ثمانية زوار كحد أقصى. يتاح الوصف الصوتي عند الطلب. يدخل المرافقون مجانا. الجولة المقبلة الأربعاء. تعير الكراسي المتحركة عند المدخل. تسمح كلاب المساعدة. يجب حجز الجولة مسبقا. ينتهي الحجز في اليوم السابق."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Zeitungsartikel",
+            "body": "Das Museu\nhat seine Führungen überarbeit,\nnachdem Gäst\nvon Schwierigkeiten beim Zugang bericht\nhatten. Die Leitu\ntestete die neue Route mit eine\nkleinen Grupp.\nDie Führung beginnt um elf Uhr. Ein Aufzu\nverbindet die drei Etagen. Die Grupp\numfasst höchste\nacht Gäste. Audiodeskription wird auf Wunsc\nangeboten. Begleitperson\nzahlen keinen Eintri.\nDer nächste Termin ist am Mittwo.\nRollstühle werde\nam Eingang ausgeliehen. Hund\nzur Assistenz dürfe\nmitkommen. Die Führung muss vorhe\ngebucht werde.\nDie Buchung endet am Vorta."
+          }
+        ]
+      },
+      {
+        "title": "Aufgabe 4 · Werbebrief",
+        "instruction": "Ergänzen Sie jede Lücke mit einem Wort.",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-31",
+            "prompt": "Ergänzen Sie Lücke 1 im Werbebrief.",
+            "options": [],
+            "answer": "zu",
+            "response_type": "gap",
+            "why": "Im Brief passt „zu“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 1 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « zu » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 1 in the letter.",
+                "options": [],
+                "why": "In this letter “zu” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 1 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «zu» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m02-32",
+            "prompt": "Ergänzen Sie Lücke 2 im Werbebrief.",
+            "options": [],
+            "answer": "um",
+            "response_type": "gap",
+            "why": "Im Brief passt „um“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 2 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « um » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 2 in the letter.",
+                "options": [],
+                "why": "In this letter “um” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 2 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «um» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m02-33",
+            "prompt": "Ergänzen Sie Lücke 3 im Werbebrief.",
+            "options": [],
+            "answer": "aus",
+            "response_type": "gap",
+            "why": "Im Brief passt „aus“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 3 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « aus » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 3 in the letter.",
+                "options": [],
+                "why": "In this letter “aus” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 3 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «aus» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m02-34",
+            "prompt": "Ergänzen Sie Lücke 4 im Werbebrief.",
+            "options": [],
+            "answer": "vor",
+            "response_type": "gap",
+            "why": "Im Brief passt „vor“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 4 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « vor » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 4 in the letter.",
+                "options": [],
+                "why": "In this letter “vor” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 4 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «vor» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m02-35",
+            "prompt": "Ergänzen Sie Lücke 5 im Werbebrief.",
+            "options": [],
+            "answer": "an",
+            "response_type": "gap",
+            "why": "Im Brief passt „an“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 5 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « an » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 5 in the letter.",
+                "options": [],
+                "why": "In this letter “an” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 5 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «an» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m02-36",
+            "prompt": "Ergänzen Sie Lücke 6 im Werbebrief.",
+            "options": [],
+            "answer": "und",
+            "response_type": "gap",
+            "why": "Im Brief passt „und“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 6 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « und » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 6 in the letter.",
+                "options": [],
+                "why": "In this letter “und” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 6 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «und» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m02-37",
+            "prompt": "Ergänzen Sie Lücke 7 im Werbebrief.",
+            "options": [],
+            "answer": "wenn",
+            "response_type": "gap",
+            "why": "Im Brief passt „wenn“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 7 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « wenn » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 7 in the letter.",
+                "options": [],
+                "why": "In this letter “wenn” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 7 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «wenn» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m02-38",
+            "prompt": "Ergänzen Sie Lücke 8 im Werbebrief.",
+            "options": [],
+            "answer": "am",
+            "response_type": "gap",
+            "why": "Im Brief passt „am“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 8 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « am » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 8 in the letter.",
+                "options": [],
+                "why": "In this letter “am” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 8 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «am» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m02-39",
+            "prompt": "Ergänzen Sie Lücke 9 im Werbebrief.",
+            "options": [],
+            "answer": "am",
+            "response_type": "gap",
+            "why": "Im Brief passt „am“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 9 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « am » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 9 in the letter.",
+                "options": [],
+                "why": "In this letter “am” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 9 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «am» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          },
+          {
+            "id": "oesd-b2-m02-40",
+            "prompt": "Ergänzen Sie Lücke 10 im Werbebrief.",
+            "options": [],
+            "answer": "für",
+            "response_type": "gap",
+            "why": "Im Brief passt „für“ in diese Lücke.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la lacune 10 de la lettre.",
+                "options": [],
+                "why": "Dans cette lettre, « für » convient ici."
+              },
+              "en": {
+                "prompt": "Complete gap 10 in the letter.",
+                "options": [],
+                "why": "In this letter “für” fits the gap."
+              },
+              "ar": {
+                "prompt": "أكمل الفراغ 10 في الرسالة.",
+                "options": [],
+                "why": "تتناسب «für» مع هذا الفراغ."
+              }
+            },
+            "accepted": []
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez chaque lacune par un mot.",
+            "titles": [
+              "Lettre publicitaire"
+            ],
+            "texts": [
+              "Visite mercredi à onze heures, huit personnes au maximum. Inscrivez-vous la veille. Audiodescription sur demande. L’ascenseur dessert trois étages. Les accompagnateurs entrent gratuitement. Le fauteuil se retire à l’entrée. Réservation jusqu’à la veille."
+            ]
+          },
+          "en": {
+            "instruction": "Fill each gap with one word.",
+            "titles": [
+              "Advertising letter"
+            ],
+            "texts": [
+              "Tour Wednesday at eleven, eight people at most. Register the day before. Audio description on request. The lift serves three floors. Companions enter free. Collect wheelchairs at the entrance. Book by the day before."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل كل فراغ بكلمة واحدة.",
+            "titles": [
+              "رسالة إعلانية"
+            ],
+            "texts": [
+              "الجولة الأربعاء في الحادية عشرة لثمانية أشخاص كحد أقصى. سجلوا في اليوم السابق. الوصف الصوتي عند الطلب. يصل المصعد لثلاثة طوابق. يدخل المرافقون مجانا. تستلم الكراسي عند المدخل. الحجز حتى اليوم السابق."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Werbebrief",
+            "body": "Liebe Gäste, am Mittwoch laden wir ___ (1) einer Führung ein. Sie beginnt ___ (2) elf Uhr. Die Gruppe besteht ___ (3) höchstens acht Personen. Melden Sie sich bitte einen Tag ___ (4) dem Termin an. Auf Wunsch bieten wir eine Audiodeskription ___ (5). Der Aufzug verbindet alle drei Etagen, ___ (6) auch Rollstühle passen hinein. Begleitpersonen zahlen keinen Eintritt, ___ (7) sie Gäste unterstützen. Einen Rollstuhl leihen Sie ___ (8) Eingang aus. Die Buchung endet ___ (9) Vortag. Wir danken Ihnen ___ (10) Interesse."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Radiosendung",
+        "instruction": "Hören Sie zweimal und entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-41",
+            "prompt": "Die Führung beginnt um elf Uhr.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Die Führung beginnt um elf Uhr.",
+            "evidence": "Die Führung beginnt um elf Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "La visite commence à onze heures.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : La visite commence à onze heures."
+              },
+              "en": {
+                "prompt": "The tour starts at eleven.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: The tour starts at eleven."
+              },
+              "ar": {
+                "prompt": "تبدأ الجولة الحادية عشرة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تبدأ الجولة الحادية عشرة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-42",
+            "prompt": "Die Führung beginnt erst um zwölf Uhr.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Ein Aufzug verbindet die drei Etagen.",
+            "evidence": "Ein Aufzug verbindet die drei Etagen.",
+            "translations": {
+              "fr": {
+                "prompt": "La visite commence à midi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Un ascenseur relie les trois étages."
+              },
+              "en": {
+                "prompt": "The tour starts at noon.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « False ». Evidence: A lift connects the three floors."
+              },
+              "ar": {
+                "prompt": "تبدأ الجولة ظهرا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: يربط مصعد الطوابق الثلاثة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-43",
+            "prompt": "Die Gruppe umfasst höchstens acht Gäste.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Die Gruppe umfasst höchstens acht Gäste.",
+            "evidence": "Die Gruppe umfasst höchstens acht Gäste.",
+            "translations": {
+              "fr": {
+                "prompt": "Le groupe compte huit personnes au maximum.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Le groupe compte huit personnes au maximum."
+              },
+              "en": {
+                "prompt": "Groups have at most eight guests.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: Groups have at most eight guests."
+              },
+              "ar": {
+                "prompt": "تضم المجموعة ثمانية زوار كحد أقصى.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تضم المجموعة ثمانية زوار كحد أقصى."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-44",
+            "prompt": "Audiodeskription ist nicht verfügbar.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Audiodeskription wird auf Wunsch angeboten.",
+            "evidence": "Audiodeskription wird auf Wunsch angeboten.",
+            "translations": {
+              "fr": {
+                "prompt": "L’audiodescription est indisponible.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Une audiodescription est proposée sur demande."
+              },
+              "en": {
+                "prompt": "Audio description is unavailable.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « False ». Evidence: Audio description is available on request."
+              },
+              "ar": {
+                "prompt": "الوصف الصوتي غير متاح.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: يتاح الوصف الصوتي عند الطلب."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-45",
+            "prompt": "Begleitpersonen zahlen keinen Eintritt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Begleitpersonen zahlen keinen Eintritt.",
+            "evidence": "Begleitpersonen zahlen keinen Eintritt.",
+            "translations": {
+              "fr": {
+                "prompt": "Les accompagnateurs entrent gratuitement.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Les accompagnateurs entrent gratuitement."
+              },
+              "en": {
+                "prompt": "Companions enter free.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Companions enter free."
+              },
+              "ar": {
+                "prompt": "يدخل المرافقون مجانا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يدخل المرافقون مجانا."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-46",
+            "prompt": "Der nächste Termin ist am Donnerstag.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Der nächste Termin ist am Mittwoch.",
+            "evidence": "Der nächste Termin ist am Mittwoch.",
+            "translations": {
+              "fr": {
+                "prompt": "Le prochain rendez-vous est jeudi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Le prochain rendez-vous est mercredi."
+              },
+              "en": {
+                "prompt": "The next tour is Thursday.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « False ». Evidence: The next tour is on Wednesday."
+              },
+              "ar": {
+                "prompt": "الجولة التالية الخميس.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: الجولة المقبلة الأربعاء."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-47",
+            "prompt": "Zu Beginn stellte das Team den Plan vor. Die Führung beginnt um elf Uhr.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Zu Beginn stellte das Team den Plan vor. Die Führung beginnt um elf Uhr.",
+            "evidence": "Zu Beginn stellte das Team den Plan vor. Die Führung beginnt um elf Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Au début, l’équipe présente le plan. La visite commence à onze heures.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Au début, l’équipe présente le plan. La visite commence à onze heures."
+              },
+              "en": {
+                "prompt": "First the team presented the plan. The tour starts at eleven.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: First the team presented the plan. The tour starts at eleven."
+              },
+              "ar": {
+                "prompt": "قدم الفريق الخطة أولا. تبدأ الجولة الحادية عشرة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: قدم الفريق الخطة أولا. تبدأ الجولة الحادية عشرة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-48",
+            "prompt": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Ein Aufzug verbindet die drei Etagen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Ein Aufzug verbindet die drei Etagen.",
+            "evidence": "Im nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Ein Aufzug verbindet die drei Etagen.",
+            "translations": {
+              "fr": {
+                "prompt": "Ensuite, on a vérifié le fonctionnement. Un ascenseur relie les trois étages.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Ensuite, on a vérifié le fonctionnement. Un ascenseur relie les trois étages."
+              },
+              "en": {
+                "prompt": "Next the process was checked. A lift connects the three floors.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Next the process was checked. A lift connects the three floors."
+              },
+              "ar": {
+                "prompt": "ثم فحص الفريق سير العمل. يربط مصعد الطوابق الثلاثة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: ثم فحص الفريق سير العمل. يربط مصعد الطوابق الثلاثة."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-49",
+            "prompt": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "evidence": "Damit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.",
+            "translations": {
+              "fr": {
+                "prompt": "Une fiche a été préparée pour tous.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Une fiche a été préparée pour tous."
+              },
+              "en": {
+                "prompt": "A sheet was prepared so everyone had the same information.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: A sheet was prepared so everyone had the same information."
+              },
+              "ar": {
+                "prompt": "أعدت ورقة ليحصل الجميع على المعلومات نفسها.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: أعدت ورقة ليحصل الجميع على المعلومات نفسها."
+              }
+            }
+          },
+          {
+            "id": "oesd-b2-m02-50",
+            "prompt": "Anschließend wurde die Durchführung vorbereitet. Die Gruppe umfasst höchstens acht Gäste.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Anschließend wurde die Durchführung vorbereitet. Die Gruppe umfasst höchstens acht Gäste.",
+            "evidence": "Anschließend wurde die Durchführung vorbereitet. Die Gruppe umfasst höchstens acht Gäste.",
+            "translations": {
+              "fr": {
+                "prompt": "Puis la mise en œuvre a été préparée. Le groupe compte huit personnes au maximum.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Puis la mise en œuvre a été préparée. Le groupe compte huit personnes au maximum."
+              },
+              "en": {
+                "prompt": "Implementation was then prepared. Groups have at most eight guests.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Implementation was then prepared. Groups have at most eight guests."
+              },
+              "ar": {
+                "prompt": "ثم أعد التنفيذ. تضم المجموعة ثمانية زوار كحد أقصى.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: ثم أعد التنفيذ. تضم المجموعة ثمانية زوار كحد أقصى."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez deux fois et choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen twice and choose true or false."
+          },
+          "ar": {
+            "instruction": "استمع مرتين واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Das Museum hat seine Führungen überarbeitet, nachdem Gäste von Schwierigkeiten beim Zugang berichtet hatten. Die Leitung testete die neue Route mit einer kleinen Gruppe.\nDie Testgruppe bestand aus Menschen mit unterschiedlichen Bedürfnissen. Die Rückmeldungen wurden getrennt nach Orientierung, Zugang und Verständlichkeit ausgewertet.\nDie Führung beginnt um elf Uhr.\nEin Aufzug verbindet die drei Etagen.\nDie Gruppe umfasst höchstens acht Gäste.\nAudiodeskription wird auf Wunsch angeboten.\nBegleitpersonen zahlen keinen Eintritt.\nDer nächste Termin ist am Mittwoch.\nZu Beginn stellte das Team den Plan vor. Die Führung beginnt um elf Uhr.\nIm nächsten Schritt wurde geprüft, wie die Regelung funktioniert. Ein Aufzug verbindet die drei Etagen.\nDamit alle dieselben Informationen haben, wurde ein Merkblatt vorbereitet.\nAnschließend wurde die Durchführung vorbereitet. Die Gruppe umfasst höchstens acht Gäste.",
+        "audio_translations": {
+          "fr": "Le musée a revu ses visites après des difficultés d’accès signalées par les visiteurs. La direction a testé le parcours en petit groupe.\nLe groupe test réunissait des personnes aux besoins différents. Les retours ont été analysés selon l’orientation, l’accès et la clarté.\nLa visite commence à onze heures.\nUn ascenseur relie les trois étages.\nLe groupe compte huit personnes au maximum.\nUne audiodescription est proposée sur demande.\nLes accompagnateurs entrent gratuitement.\nLe prochain rendez-vous est mercredi.\nAu début, l’équipe présente le plan. La visite commence à onze heures.\nEnsuite, on a vérifié le fonctionnement. Un ascenseur relie les trois étages.\nUne fiche a été préparée pour tous.\nPuis la mise en œuvre a été préparée. Le groupe compte huit personnes au maximum.",
+          "en": "The museum revised tours after visitors reported access problems. Management tested the route with a small group.\nThe test group included people with different needs. Feedback was analysed separately for navigation, access and clarity.\nThe tour starts at eleven.\nA lift connects the three floors.\nGroups have at most eight guests.\nAudio description is available on request.\nCompanions enter free.\nThe next tour is on Wednesday.\nFirst the team presented the plan. The tour starts at eleven.\nNext the process was checked. A lift connects the three floors.\nA sheet was prepared so everyone had the same information.\nImplementation was then prepared. Groups have at most eight guests.",
+          "ar": "راجع المتحف الجولات بعد شكاوى الوصول. اختبرت الإدارة المسار مع مجموعة صغيرة.\nضمت مجموعة الاختبار أشخاصا باحتياجات مختلفة. حللت الملاحظات حسب التوجيه والوصول والوضوح.\nتبدأ الجولة الحادية عشرة.\nيربط مصعد الطوابق الثلاثة.\nتضم المجموعة ثمانية زوار كحد أقصى.\nيتاح الوصف الصوتي عند الطلب.\nيدخل المرافقون مجانا.\nالجولة المقبلة الأربعاء.\nقدم الفريق الخطة أولا. تبدأ الجولة الحادية عشرة.\nثم فحص الفريق سير العمل. يربط مصعد الطوابق الثلاثة.\nأعدت ورقة ليحصل الجميع على المعلومات نفسها.\nثم أعد التنفيذ. تضم المجموعة ثمانية زوار كحد أقصى."
+        },
+        "audio_exam": {
+          "listen_count": 2,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Vergleichsgespräch",
+        "instruction": "Hören Sie einmal und vergleichen Sie die drei Angebote. Markieren Sie alle passenden Angaben.",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-51",
+            "prompt": "Angebot A · Beginn",
+            "options": [
+              "11 Uhr",
+              "10 Uhr",
+              "14 Uhr"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „14 Uhr“. Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 14 Uhr, für B 10 Uhr und für C 11 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 14 Uhr, für B 10 Uhr und für C 11 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · début",
+                "options": [
+                  "11 h",
+                  "10 h",
+                  "14 h"
+                ],
+                "why": "La réponse correspondante est « 14 h ». Passage : A : Pour « début » ? B : A : 14 h, B : 10 h, C : 11 h."
+              },
+              "en": {
+                "prompt": "Offer A · start",
+                "options": [
+                  "11 o’clock",
+                  "10 o’clock",
+                  "14 o’clock"
+                ],
+                "why": "The matching answer is « 14 o’clock ». Evidence: A: What about start? B: A: 14 o’clock, B: 10 o’clock, C: 11 o’clock."
+              },
+              "ar": {
+                "prompt": "العرض A · البداية",
+                "options": [
+                  "الساعة 11",
+                  "الساعة 10",
+                  "الساعة 14"
+                ],
+                "why": "الإجابة المطابقة هي « الساعة 14 ». الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 14، ب الساعة 10، ج الساعة 11."
+              }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m02-52",
+            "prompt": "Angebot B · Beginn",
+            "options": [
+              "14 Uhr",
+              "10 Uhr",
+              "11 Uhr"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „10 Uhr“. Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 14 Uhr, für B 10 Uhr und für C 11 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 14 Uhr, für B 10 Uhr und für C 11 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · début",
+                "options": [
+                  "14 h",
+                  "10 h",
+                  "11 h"
+                ],
+                "why": "La réponse correspondante est « 10 h ». Passage : A : Pour « début » ? B : A : 14 h, B : 10 h, C : 11 h."
+              },
+              "en": {
+                "prompt": "Offer B · start",
+                "options": [
+                  "14 o’clock",
+                  "10 o’clock",
+                  "11 o’clock"
+                ],
+                "why": "The matching answer is « 10 o’clock ». Evidence: A: What about start? B: A: 14 o’clock, B: 10 o’clock, C: 11 o’clock."
+              },
+              "ar": {
+                "prompt": "العرض B · البداية",
+                "options": [
+                  "الساعة 14",
+                  "الساعة 10",
+                  "الساعة 11"
+                ],
+                "why": "الإجابة المطابقة هي « الساعة 10 ». الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 14، ب الساعة 10، ج الساعة 11."
+              }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m02-53",
+            "prompt": "Angebot C · Beginn",
+            "options": [
+              "14 Uhr",
+              "10 Uhr",
+              "11 Uhr"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „11 Uhr“. Beleg: A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 14 Uhr, für B 10 Uhr und für C 11 Uhr.",
+            "evidence": "A: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 14 Uhr, für B 10 Uhr und für C 11 Uhr.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · début",
+                "options": [
+                  "14 h",
+                  "10 h",
+                  "11 h"
+                ],
+                "why": "La réponse correspondante est « 11 h ». Passage : A : Pour « début » ? B : A : 14 h, B : 10 h, C : 11 h."
+              },
+              "en": {
+                "prompt": "Offer C · start",
+                "options": [
+                  "14 o’clock",
+                  "10 o’clock",
+                  "11 o’clock"
+                ],
+                "why": "The matching answer is « 11 o’clock ». Evidence: A: What about start? B: A: 14 o’clock, B: 10 o’clock, C: 11 o’clock."
+              },
+              "ar": {
+                "prompt": "العرض C · البداية",
+                "options": [
+                  "الساعة 14",
+                  "الساعة 10",
+                  "الساعة 11"
+                ],
+                "why": "الإجابة المطابقة هي « الساعة 11 ». الدليل: أ: ماذا عن البداية؟ ب: أ الساعة 14، ب الساعة 10، ج الساعة 11."
+              }
+            },
+            "measurement": {
+              "row": 0,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m02-54",
+            "prompt": "Angebot A · Preis",
+            "options": [
+              "16 Euro",
+              "12 Euro",
+              "8 Euro"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „8 Euro“. Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 8 Euro, für B 12 Euro und für C 16 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 8 Euro, für B 12 Euro und für C 16 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · prix",
+                "options": [
+                  "16 euros",
+                  "12 euros",
+                  "8 euros"
+                ],
+                "why": "La réponse correspondante est « 8 euros ». Passage : A : Pour « prix » ? B : A : 8 euros, B : 12 euros, C : 16 euros."
+              },
+              "en": {
+                "prompt": "Offer A · price",
+                "options": [
+                  "16 euros",
+                  "12 euros",
+                  "8 euros"
+                ],
+                "why": "The matching answer is « 8 euros ». Evidence: A: What about price? B: A: 8 euros, B: 12 euros, C: 16 euros."
+              },
+              "ar": {
+                "prompt": "العرض A · السعر",
+                "options": [
+                  "16 يورو",
+                  "12 يورو",
+                  "8 يورو"
+                ],
+                "why": "الإجابة المطابقة هي « 8 يورو ». الدليل: أ: ماذا عن السعر؟ ب: أ 8 يورو، ب 12 يورو، ج 16 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m02-55",
+            "prompt": "Angebot B · Preis",
+            "options": [
+              "16 Euro",
+              "12 Euro",
+              "8 Euro"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „12 Euro“. Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 8 Euro, für B 12 Euro und für C 16 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 8 Euro, für B 12 Euro und für C 16 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · prix",
+                "options": [
+                  "16 euros",
+                  "12 euros",
+                  "8 euros"
+                ],
+                "why": "La réponse correspondante est « 12 euros ». Passage : A : Pour « prix » ? B : A : 8 euros, B : 12 euros, C : 16 euros."
+              },
+              "en": {
+                "prompt": "Offer B · price",
+                "options": [
+                  "16 euros",
+                  "12 euros",
+                  "8 euros"
+                ],
+                "why": "The matching answer is « 12 euros ». Evidence: A: What about price? B: A: 8 euros, B: 12 euros, C: 16 euros."
+              },
+              "ar": {
+                "prompt": "العرض B · السعر",
+                "options": [
+                  "16 يورو",
+                  "12 يورو",
+                  "8 يورو"
+                ],
+                "why": "الإجابة المطابقة هي « 12 يورو ». الدليل: أ: ماذا عن السعر؟ ب: أ 8 يورو، ب 12 يورو، ج 16 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m02-56",
+            "prompt": "Angebot C · Preis",
+            "options": [
+              "12 Euro",
+              "16 Euro",
+              "8 Euro"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „16 Euro“. Beleg: A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 8 Euro, für B 12 Euro und für C 16 Euro.",
+            "evidence": "A: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 8 Euro, für B 12 Euro und für C 16 Euro.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · prix",
+                "options": [
+                  "12 euros",
+                  "16 euros",
+                  "8 euros"
+                ],
+                "why": "La réponse correspondante est « 16 euros ». Passage : A : Pour « prix » ? B : A : 8 euros, B : 12 euros, C : 16 euros."
+              },
+              "en": {
+                "prompt": "Offer C · price",
+                "options": [
+                  "12 euros",
+                  "16 euros",
+                  "8 euros"
+                ],
+                "why": "The matching answer is « 16 euros ». Evidence: A: What about price? B: A: 8 euros, B: 12 euros, C: 16 euros."
+              },
+              "ar": {
+                "prompt": "العرض C · السعر",
+                "options": [
+                  "12 يورو",
+                  "16 يورو",
+                  "8 يورو"
+                ],
+                "why": "الإجابة المطابقة هي « 16 يورو ». الدليل: أ: ماذا عن السعر؟ ب: أ 8 يورو، ب 12 يورو، ج 16 يورو."
+              }
+            },
+            "measurement": {
+              "row": 1,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m02-57",
+            "prompt": "Angebot A · Umfang",
+            "options": [
+              "8 Personen",
+              "16 Personen",
+              "12 Personen"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „12 Personen“. Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Personen, für B 16 Personen und für C 8 Personen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Personen, für B 16 Personen und für C 8 Personen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · quantité",
+                "options": [
+                  "8 personnes",
+                  "16 personnes",
+                  "12 personnes"
+                ],
+                "why": "La réponse correspondante est « 12 personnes ». Passage : A : Pour « quantité » ? B : A : 12 personnes, B : 16 personnes, C : 8 personnes."
+              },
+              "en": {
+                "prompt": "Offer A · quantity",
+                "options": [
+                  "8 people",
+                  "16 people",
+                  "12 people"
+                ],
+                "why": "The matching answer is « 12 people ». Evidence: A: What about quantity? B: A: 12 people, B: 16 people, C: 8 people."
+              },
+              "ar": {
+                "prompt": "العرض A · الكمية",
+                "options": [
+                  "8 أشخاص",
+                  "16 أشخاص",
+                  "12 أشخاص"
+                ],
+                "why": "الإجابة المطابقة هي « 12 أشخاص ». الدليل: أ: ماذا عن الكمية؟ ب: أ 12 أشخاص، ب 16 أشخاص، ج 8 أشخاص."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m02-58",
+            "prompt": "Angebot B · Umfang",
+            "options": [
+              "8 Personen",
+              "12 Personen",
+              "16 Personen"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „16 Personen“. Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Personen, für B 16 Personen und für C 8 Personen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Personen, für B 16 Personen und für C 8 Personen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · quantité",
+                "options": [
+                  "8 personnes",
+                  "12 personnes",
+                  "16 personnes"
+                ],
+                "why": "La réponse correspondante est « 16 personnes ». Passage : A : Pour « quantité » ? B : A : 12 personnes, B : 16 personnes, C : 8 personnes."
+              },
+              "en": {
+                "prompt": "Offer B · quantity",
+                "options": [
+                  "8 people",
+                  "12 people",
+                  "16 people"
+                ],
+                "why": "The matching answer is « 16 people ». Evidence: A: What about quantity? B: A: 12 people, B: 16 people, C: 8 people."
+              },
+              "ar": {
+                "prompt": "العرض B · الكمية",
+                "options": [
+                  "8 أشخاص",
+                  "12 أشخاص",
+                  "16 أشخاص"
+                ],
+                "why": "الإجابة المطابقة هي « 16 أشخاص ». الدليل: أ: ماذا عن الكمية؟ ب: أ 12 أشخاص، ب 16 أشخاص، ج 8 أشخاص."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m02-59",
+            "prompt": "Angebot C · Umfang",
+            "options": [
+              "16 Personen",
+              "12 Personen",
+              "8 Personen"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „8 Personen“. Beleg: A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Personen, für B 16 Personen und für C 8 Personen.",
+            "evidence": "A: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Personen, für B 16 Personen und für C 8 Personen.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · quantité",
+                "options": [
+                  "16 personnes",
+                  "12 personnes",
+                  "8 personnes"
+                ],
+                "why": "La réponse correspondante est « 8 personnes ». Passage : A : Pour « quantité » ? B : A : 12 personnes, B : 16 personnes, C : 8 personnes."
+              },
+              "en": {
+                "prompt": "Offer C · quantity",
+                "options": [
+                  "16 people",
+                  "12 people",
+                  "8 people"
+                ],
+                "why": "The matching answer is « 8 people ». Evidence: A: What about quantity? B: A: 12 people, B: 16 people, C: 8 people."
+              },
+              "ar": {
+                "prompt": "العرض C · الكمية",
+                "options": [
+                  "16 أشخاص",
+                  "12 أشخاص",
+                  "8 أشخاص"
+                ],
+                "why": "الإجابة المطابقة هي « 8 أشخاص ». الدليل: أ: ماذا عن الكمية؟ ب: أ 12 أشخاص، ب 16 أشخاص، ج 8 أشخاص."
+              }
+            },
+            "measurement": {
+              "row": 2,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m02-60",
+            "prompt": "Angebot A · Dauer",
+            "options": [
+              "60 Minuten",
+              "90 Minuten",
+              "45 Minuten"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „90 Minuten“. Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 90 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 90 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · durée",
+                "options": [
+                  "60 minutes",
+                  "90 minutes",
+                  "45 minutes"
+                ],
+                "why": "La réponse correspondante est « 90 minutes ». Passage : A : Pour « durée » ? B : A : 90 minutes, B : 45 minutes, C : 60 minutes."
+              },
+              "en": {
+                "prompt": "Offer A · duration",
+                "options": [
+                  "60 minutes",
+                  "90 minutes",
+                  "45 minutes"
+                ],
+                "why": "The matching answer is « 90 minutes ». Evidence: A: What about duration? B: A: 90 minutes, B: 45 minutes, C: 60 minutes."
+              },
+              "ar": {
+                "prompt": "العرض A · المدة",
+                "options": [
+                  "60 دقيقة",
+                  "90 دقيقة",
+                  "45 دقيقة"
+                ],
+                "why": "الإجابة المطابقة هي « 90 دقيقة ». الدليل: أ: ماذا عن المدة؟ ب: أ 90 دقيقة، ب 45 دقيقة، ج 60 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m02-61",
+            "prompt": "Angebot B · Dauer",
+            "options": [
+              "60 Minuten",
+              "90 Minuten",
+              "45 Minuten"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „45 Minuten“. Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 90 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 90 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · durée",
+                "options": [
+                  "60 minutes",
+                  "90 minutes",
+                  "45 minutes"
+                ],
+                "why": "La réponse correspondante est « 45 minutes ». Passage : A : Pour « durée » ? B : A : 90 minutes, B : 45 minutes, C : 60 minutes."
+              },
+              "en": {
+                "prompt": "Offer B · duration",
+                "options": [
+                  "60 minutes",
+                  "90 minutes",
+                  "45 minutes"
+                ],
+                "why": "The matching answer is « 45 minutes ». Evidence: A: What about duration? B: A: 90 minutes, B: 45 minutes, C: 60 minutes."
+              },
+              "ar": {
+                "prompt": "العرض B · المدة",
+                "options": [
+                  "60 دقيقة",
+                  "90 دقيقة",
+                  "45 دقيقة"
+                ],
+                "why": "الإجابة المطابقة هي « 45 دقيقة ». الدليل: أ: ماذا عن المدة؟ ب: أ 90 دقيقة، ب 45 دقيقة، ج 60 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m02-62",
+            "prompt": "Angebot C · Dauer",
+            "options": [
+              "45 Minuten",
+              "60 Minuten",
+              "90 Minuten"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „60 Minuten“. Beleg: A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 90 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "evidence": "A: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 90 Minuten, für B 45 Minuten und für C 60 Minuten.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · durée",
+                "options": [
+                  "45 minutes",
+                  "60 minutes",
+                  "90 minutes"
+                ],
+                "why": "La réponse correspondante est « 60 minutes ». Passage : A : Pour « durée » ? B : A : 90 minutes, B : 45 minutes, C : 60 minutes."
+              },
+              "en": {
+                "prompt": "Offer C · duration",
+                "options": [
+                  "45 minutes",
+                  "60 minutes",
+                  "90 minutes"
+                ],
+                "why": "The matching answer is « 60 minutes ». Evidence: A: What about duration? B: A: 90 minutes, B: 45 minutes, C: 60 minutes."
+              },
+              "ar": {
+                "prompt": "العرض C · المدة",
+                "options": [
+                  "45 دقيقة",
+                  "60 دقيقة",
+                  "90 دقيقة"
+                ],
+                "why": "الإجابة المطابقة هي « 60 دقيقة ». الدليل: أ: ماذا عن المدة؟ ب: أ 90 دقيقة، ب 45 دقيقة، ج 60 دقيقة."
+              }
+            },
+            "measurement": {
+              "row": 3,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m02-63",
+            "prompt": "Angebot A · Zusatzangabe",
+            "options": [
+              "2 Tage",
+              "4 Tage",
+              "1 Tag"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „1 Tag“. Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Tag, für B 2 Tage und für C 4 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Tag, für B 2 Tage und für C 4 Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · précision",
+                "options": [
+                  "2 jours",
+                  "4 jours",
+                  "1 jour"
+                ],
+                "why": "La réponse correspondante est « 1 jour ». Passage : A : Pour « précision » ? B : A : 1 jour, B : 2 jours, C : 4 jours."
+              },
+              "en": {
+                "prompt": "Offer A · additional detail",
+                "options": [
+                  "2 days",
+                  "4 days",
+                  "1 day"
+                ],
+                "why": "The matching answer is « 1 day ». Evidence: A: What about additional detail? B: A: 1 day, B: 2 days, C: 4 days."
+              },
+              "ar": {
+                "prompt": "العرض A · تفصيل إضافي",
+                "options": [
+                  "2 أيام",
+                  "4 أيام",
+                  "1 يوم"
+                ],
+                "why": "الإجابة المطابقة هي « 1 يوم ». الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 1 يوم، ب 2 أيام، ج 4 أيام."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 0
+            }
+          },
+          {
+            "id": "oesd-b2-m02-64",
+            "prompt": "Angebot B · Zusatzangabe",
+            "options": [
+              "2 Tage",
+              "4 Tage",
+              "1 Tag"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „2 Tage“. Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Tag, für B 2 Tage und für C 4 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Tag, für B 2 Tage und für C 4 Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · précision",
+                "options": [
+                  "2 jours",
+                  "4 jours",
+                  "1 jour"
+                ],
+                "why": "La réponse correspondante est « 2 jours ». Passage : A : Pour « précision » ? B : A : 1 jour, B : 2 jours, C : 4 jours."
+              },
+              "en": {
+                "prompt": "Offer B · additional detail",
+                "options": [
+                  "2 days",
+                  "4 days",
+                  "1 day"
+                ],
+                "why": "The matching answer is « 2 days ». Evidence: A: What about additional detail? B: A: 1 day, B: 2 days, C: 4 days."
+              },
+              "ar": {
+                "prompt": "العرض B · تفصيل إضافي",
+                "options": [
+                  "2 أيام",
+                  "4 أيام",
+                  "1 يوم"
+                ],
+                "why": "الإجابة المطابقة هي « 2 أيام ». الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 1 يوم، ب 2 أيام، ج 4 أيام."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 1
+            }
+          },
+          {
+            "id": "oesd-b2-m02-65",
+            "prompt": "Angebot C · Zusatzangabe",
+            "options": [
+              "2 Tage",
+              "1 Tag",
+              "4 Tage"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „4 Tage“. Beleg: A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Tag, für B 2 Tage und für C 4 Tage.",
+            "evidence": "A: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Tag, für B 2 Tage und für C 4 Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · précision",
+                "options": [
+                  "2 jours",
+                  "1 jour",
+                  "4 jours"
+                ],
+                "why": "La réponse correspondante est « 4 jours ». Passage : A : Pour « précision » ? B : A : 1 jour, B : 2 jours, C : 4 jours."
+              },
+              "en": {
+                "prompt": "Offer C · additional detail",
+                "options": [
+                  "2 days",
+                  "1 day",
+                  "4 days"
+                ],
+                "why": "The matching answer is « 4 days ». Evidence: A: What about additional detail? B: A: 1 day, B: 2 days, C: 4 days."
+              },
+              "ar": {
+                "prompt": "العرض C · تفصيل إضافي",
+                "options": [
+                  "2 أيام",
+                  "1 يوم",
+                  "4 أيام"
+                ],
+                "why": "الإجابة المطابقة هي « 4 أيام ». الدليل: أ: ماذا عن تفصيل إضافي؟ ب: أ 1 يوم، ب 2 أيام، ج 4 أيام."
+              }
+            },
+            "measurement": {
+              "row": 4,
+              "column": 2
+            }
+          },
+          {
+            "id": "oesd-b2-m02-66",
+            "prompt": "Angebot A · Audioguide / Kinderprogramm",
+            "options": [
+              "Kinderprogramm",
+              "Audioguide",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Kinderprogramm“. Beleg: A: Welche Angebote haben „Audioguide“ und welche „Kinderprogramm“? B: Audioguide gilt für C, Kinderprogramm für A, C.",
+            "evidence": "A: Welche Angebote haben „Audioguide“ und welche „Kinderprogramm“? B: Audioguide gilt für C, Kinderprogramm für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · audioguide / programme enfant",
+                "options": [
+                  "programme enfant",
+                  "audioguide",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "La réponse correspondante est « programme enfant ». Passage : A : Quelles offres ont « audioguide » et « programme enfant » ? B : audioguide : C ; programme enfant : A, C."
+              },
+              "en": {
+                "prompt": "Offer A · audio guide / children’s programme",
+                "options": [
+                  "children’s programme",
+                  "audio guide",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "The matching answer is « children’s programme ». Evidence: A: Which offers have audio guide and children’s programme? B: audio guide: C; children’s programme: A, C."
+              },
+              "ar": {
+                "prompt": "العرض A · دليل صوتي / برنامج أطفال",
+                "options": [
+                  "برنامج أطفال",
+                  "دليل صوتي",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الإجابة المطابقة هي « برنامج أطفال ». الدليل: أ: أي عروض تشمل دليل صوتي وبرنامج أطفال؟ ب: دليل صوتي C، برنامج أطفال A, C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 0,
+              "masks": [
+                2,
+                1,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-67",
+            "prompt": "Angebot B · Audioguide / Kinderprogramm",
+            "options": [
+              "Keines",
+              "Beides",
+              "Kinderprogramm",
+              "Audioguide"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Keines“. Beleg: A: Welche Angebote haben „Audioguide“ und welche „Kinderprogramm“? B: Audioguide gilt für C, Kinderprogramm für A, C.",
+            "evidence": "A: Welche Angebote haben „Audioguide“ und welche „Kinderprogramm“? B: Audioguide gilt für C, Kinderprogramm für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · audioguide / programme enfant",
+                "options": [
+                  "Aucun",
+                  "Les deux",
+                  "programme enfant",
+                  "audioguide"
+                ],
+                "why": "La réponse correspondante est « Aucun ». Passage : A : Quelles offres ont « audioguide » et « programme enfant » ? B : audioguide : C ; programme enfant : A, C."
+              },
+              "en": {
+                "prompt": "Offer B · audio guide / children’s programme",
+                "options": [
+                  "Neither",
+                  "Both",
+                  "children’s programme",
+                  "audio guide"
+                ],
+                "why": "The matching answer is « Neither ». Evidence: A: Which offers have audio guide and children’s programme? B: audio guide: C; children’s programme: A, C."
+              },
+              "ar": {
+                "prompt": "العرض B · دليل صوتي / برنامج أطفال",
+                "options": [
+                  "لا شيء",
+                  "كلاهما",
+                  "برنامج أطفال",
+                  "دليل صوتي"
+                ],
+                "why": "الإجابة المطابقة هي « لا شيء ». الدليل: أ: أي عروض تشمل دليل صوتي وبرنامج أطفال؟ ب: دليل صوتي C، برنامج أطفال A, C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 1,
+              "masks": [
+                0,
+                3,
+                2,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-68",
+            "prompt": "Angebot C · Audioguide / Kinderprogramm",
+            "options": [
+              "Audioguide",
+              "Beides",
+              "Keines",
+              "Kinderprogramm"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Beides“. Beleg: A: Welche Angebote haben „Audioguide“ und welche „Kinderprogramm“? B: Audioguide gilt für C, Kinderprogramm für A, C.",
+            "evidence": "A: Welche Angebote haben „Audioguide“ und welche „Kinderprogramm“? B: Audioguide gilt für C, Kinderprogramm für A, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · audioguide / programme enfant",
+                "options": [
+                  "audioguide",
+                  "Les deux",
+                  "Aucun",
+                  "programme enfant"
+                ],
+                "why": "La réponse correspondante est « Les deux ». Passage : A : Quelles offres ont « audioguide » et « programme enfant » ? B : audioguide : C ; programme enfant : A, C."
+              },
+              "en": {
+                "prompt": "Offer C · audio guide / children’s programme",
+                "options": [
+                  "audio guide",
+                  "Both",
+                  "Neither",
+                  "children’s programme"
+                ],
+                "why": "The matching answer is « Both ». Evidence: A: Which offers have audio guide and children’s programme? B: audio guide: C; children’s programme: A, C."
+              },
+              "ar": {
+                "prompt": "العرض C · دليل صوتي / برنامج أطفال",
+                "options": [
+                  "دليل صوتي",
+                  "كلاهما",
+                  "لا شيء",
+                  "برنامج أطفال"
+                ],
+                "why": "الإجابة المطابقة هي « كلاهما ». الدليل: أ: أي عروض تشمل دليل صوتي وبرنامج أطفال؟ ب: دليل صوتي C، برنامج أطفال A, C."
+              }
+            },
+            "measurement": {
+              "row": 5,
+              "column": 2,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-69",
+            "prompt": "Angebot A · Kinderprogramm / Fotografie erlaubt",
+            "options": [
+              "Fotografie erlaubt",
+              "Beides",
+              "Keines",
+              "Kinderprogramm"
+            ],
+            "answer": 3,
+            "why": "Die passende Antwort lautet „Kinderprogramm“. Beleg: A: Welche Angebote haben „Kinderprogramm“ und welche „Fotografie erlaubt“? B: Kinderprogramm gilt für A, C, Fotografie erlaubt für B.",
+            "evidence": "A: Welche Angebote haben „Kinderprogramm“ und welche „Fotografie erlaubt“? B: Kinderprogramm gilt für A, C, Fotografie erlaubt für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · programme enfant / photos autorisées",
+                "options": [
+                  "photos autorisées",
+                  "Les deux",
+                  "Aucun",
+                  "programme enfant"
+                ],
+                "why": "La réponse correspondante est « programme enfant ». Passage : A : Quelles offres ont « programme enfant » et « photos autorisées » ? B : programme enfant : A, C ; photos autorisées : B."
+              },
+              "en": {
+                "prompt": "Offer A · children’s programme / photography allowed",
+                "options": [
+                  "photography allowed",
+                  "Both",
+                  "Neither",
+                  "children’s programme"
+                ],
+                "why": "The matching answer is « children’s programme ». Evidence: A: Which offers have children’s programme and photography allowed? B: children’s programme: A, C; photography allowed: B."
+              },
+              "ar": {
+                "prompt": "العرض A · برنامج أطفال / التصوير مسموح",
+                "options": [
+                  "التصوير مسموح",
+                  "كلاهما",
+                  "لا شيء",
+                  "برنامج أطفال"
+                ],
+                "why": "الإجابة المطابقة هي « برنامج أطفال ». الدليل: أ: أي عروض تشمل برنامج أطفال والتصوير مسموح؟ ب: برنامج أطفال A, C، التصوير مسموح B."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 0,
+              "masks": [
+                2,
+                3,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-70",
+            "prompt": "Angebot B · Kinderprogramm / Fotografie erlaubt",
+            "options": [
+              "Kinderprogramm",
+              "Fotografie erlaubt",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Fotografie erlaubt“. Beleg: A: Welche Angebote haben „Kinderprogramm“ und welche „Fotografie erlaubt“? B: Kinderprogramm gilt für A, C, Fotografie erlaubt für B.",
+            "evidence": "A: Welche Angebote haben „Kinderprogramm“ und welche „Fotografie erlaubt“? B: Kinderprogramm gilt für A, C, Fotografie erlaubt für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · programme enfant / photos autorisées",
+                "options": [
+                  "programme enfant",
+                  "photos autorisées",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "La réponse correspondante est « photos autorisées ». Passage : A : Quelles offres ont « programme enfant » et « photos autorisées » ? B : programme enfant : A, C ; photos autorisées : B."
+              },
+              "en": {
+                "prompt": "Offer B · children’s programme / photography allowed",
+                "options": [
+                  "children’s programme",
+                  "photography allowed",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "The matching answer is « photography allowed ». Evidence: A: Which offers have children’s programme and photography allowed? B: children’s programme: A, C; photography allowed: B."
+              },
+              "ar": {
+                "prompt": "العرض B · برنامج أطفال / التصوير مسموح",
+                "options": [
+                  "برنامج أطفال",
+                  "التصوير مسموح",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الإجابة المطابقة هي « التصوير مسموح ». الدليل: أ: أي عروض تشمل برنامج أطفال والتصوير مسموح؟ ب: برنامج أطفال A, C، التصوير مسموح B."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 1,
+              "masks": [
+                1,
+                2,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-71",
+            "prompt": "Angebot C · Kinderprogramm / Fotografie erlaubt",
+            "options": [
+              "Kinderprogramm",
+              "Fotografie erlaubt",
+              "Keines",
+              "Beides"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Kinderprogramm“. Beleg: A: Welche Angebote haben „Kinderprogramm“ und welche „Fotografie erlaubt“? B: Kinderprogramm gilt für A, C, Fotografie erlaubt für B.",
+            "evidence": "A: Welche Angebote haben „Kinderprogramm“ und welche „Fotografie erlaubt“? B: Kinderprogramm gilt für A, C, Fotografie erlaubt für B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · programme enfant / photos autorisées",
+                "options": [
+                  "programme enfant",
+                  "photos autorisées",
+                  "Aucun",
+                  "Les deux"
+                ],
+                "why": "La réponse correspondante est « programme enfant ». Passage : A : Quelles offres ont « programme enfant » et « photos autorisées » ? B : programme enfant : A, C ; photos autorisées : B."
+              },
+              "en": {
+                "prompt": "Offer C · children’s programme / photography allowed",
+                "options": [
+                  "children’s programme",
+                  "photography allowed",
+                  "Neither",
+                  "Both"
+                ],
+                "why": "The matching answer is « children’s programme ». Evidence: A: Which offers have children’s programme and photography allowed? B: children’s programme: A, C; photography allowed: B."
+              },
+              "ar": {
+                "prompt": "العرض C · برنامج أطفال / التصوير مسموح",
+                "options": [
+                  "برنامج أطفال",
+                  "التصوير مسموح",
+                  "لا شيء",
+                  "كلاهما"
+                ],
+                "why": "الإجابة المطابقة هي « برنامج أطفال ». الدليل: أ: أي عروض تشمل برنامج أطفال والتصوير مسموح؟ ب: برنامج أطفال A, C، التصوير مسموح B."
+              }
+            },
+            "measurement": {
+              "row": 6,
+              "column": 2,
+              "masks": [
+                1,
+                2,
+                0,
+                3
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-72",
+            "prompt": "Angebot A · Fotografie erlaubt / Café",
+            "options": [
+              "Café",
+              "Beides",
+              "Keines",
+              "Fotografie erlaubt"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Keines“. Beleg: A: Welche Angebote haben „Fotografie erlaubt“ und welche „Café“? B: Fotografie erlaubt gilt für B, Café für B, C.",
+            "evidence": "A: Welche Angebote haben „Fotografie erlaubt“ und welche „Café“? B: Fotografie erlaubt gilt für B, Café für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · photos autorisées / café",
+                "options": [
+                  "café",
+                  "Les deux",
+                  "Aucun",
+                  "photos autorisées"
+                ],
+                "why": "La réponse correspondante est « Aucun ». Passage : A : Quelles offres ont « photos autorisées » et « café » ? B : photos autorisées : B ; café : B, C."
+              },
+              "en": {
+                "prompt": "Offer A · photography allowed / café",
+                "options": [
+                  "café",
+                  "Both",
+                  "Neither",
+                  "photography allowed"
+                ],
+                "why": "The matching answer is « Neither ». Evidence: A: Which offers have photography allowed and café? B: photography allowed: B; café: B, C."
+              },
+              "ar": {
+                "prompt": "العرض A · التصوير مسموح / مقهى",
+                "options": [
+                  "مقهى",
+                  "كلاهما",
+                  "لا شيء",
+                  "التصوير مسموح"
+                ],
+                "why": "الإجابة المطابقة هي « لا شيء ». الدليل: أ: أي عروض تشمل التصوير مسموح ومقهى؟ ب: التصوير مسموح B، مقهى B, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 0,
+              "masks": [
+                2,
+                3,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-73",
+            "prompt": "Angebot B · Fotografie erlaubt / Café",
+            "options": [
+              "Beides",
+              "Fotografie erlaubt",
+              "Keines",
+              "Café"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Beides“. Beleg: A: Welche Angebote haben „Fotografie erlaubt“ und welche „Café“? B: Fotografie erlaubt gilt für B, Café für B, C.",
+            "evidence": "A: Welche Angebote haben „Fotografie erlaubt“ und welche „Café“? B: Fotografie erlaubt gilt für B, Café für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · photos autorisées / café",
+                "options": [
+                  "Les deux",
+                  "photos autorisées",
+                  "Aucun",
+                  "café"
+                ],
+                "why": "La réponse correspondante est « Les deux ». Passage : A : Quelles offres ont « photos autorisées » et « café » ? B : photos autorisées : B ; café : B, C."
+              },
+              "en": {
+                "prompt": "Offer B · photography allowed / café",
+                "options": [
+                  "Both",
+                  "photography allowed",
+                  "Neither",
+                  "café"
+                ],
+                "why": "The matching answer is « Both ». Evidence: A: Which offers have photography allowed and café? B: photography allowed: B; café: B, C."
+              },
+              "ar": {
+                "prompt": "العرض B · التصوير مسموح / مقهى",
+                "options": [
+                  "كلاهما",
+                  "التصوير مسموح",
+                  "لا شيء",
+                  "مقهى"
+                ],
+                "why": "الإجابة المطابقة هي « كلاهما ». الدليل: أ: أي عروض تشمل التصوير مسموح ومقهى؟ ب: التصوير مسموح B، مقهى B, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 1,
+              "masks": [
+                3,
+                1,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-74",
+            "prompt": "Angebot C · Fotografie erlaubt / Café",
+            "options": [
+              "Keines",
+              "Fotografie erlaubt",
+              "Beides",
+              "Café"
+            ],
+            "answer": 3,
+            "why": "Die passende Antwort lautet „Café“. Beleg: A: Welche Angebote haben „Fotografie erlaubt“ und welche „Café“? B: Fotografie erlaubt gilt für B, Café für B, C.",
+            "evidence": "A: Welche Angebote haben „Fotografie erlaubt“ und welche „Café“? B: Fotografie erlaubt gilt für B, Café für B, C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · photos autorisées / café",
+                "options": [
+                  "Aucun",
+                  "photos autorisées",
+                  "Les deux",
+                  "café"
+                ],
+                "why": "La réponse correspondante est « café ». Passage : A : Quelles offres ont « photos autorisées » et « café » ? B : photos autorisées : B ; café : B, C."
+              },
+              "en": {
+                "prompt": "Offer C · photography allowed / café",
+                "options": [
+                  "Neither",
+                  "photography allowed",
+                  "Both",
+                  "café"
+                ],
+                "why": "The matching answer is « café ». Evidence: A: Which offers have photography allowed and café? B: photography allowed: B; café: B, C."
+              },
+              "ar": {
+                "prompt": "العرض C · التصوير مسموح / مقهى",
+                "options": [
+                  "لا شيء",
+                  "التصوير مسموح",
+                  "كلاهما",
+                  "مقهى"
+                ],
+                "why": "الإجابة المطابقة هي « مقهى ». الدليل: أ: أي عروض تشمل التصوير مسموح ومقهى؟ ب: التصوير مسموح B، مقهى B, C."
+              }
+            },
+            "measurement": {
+              "row": 7,
+              "column": 2,
+              "masks": [
+                0,
+                1,
+                3,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-75",
+            "prompt": "Angebot A · Café / Führung auf Englisch",
+            "options": [
+              "Café",
+              "Keines",
+              "Beides",
+              "Führung auf Englisch"
+            ],
+            "answer": 3,
+            "why": "Die passende Antwort lautet „Führung auf Englisch“. Beleg: A: Welche Angebote haben „Café“ und welche „Führung auf Englisch“? B: Café gilt für B, C, Führung auf Englisch für A, B.",
+            "evidence": "A: Welche Angebote haben „Café“ und welche „Führung auf Englisch“? B: Café gilt für B, C, Führung auf Englisch für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · café / visite en anglais",
+                "options": [
+                  "café",
+                  "Aucun",
+                  "Les deux",
+                  "visite en anglais"
+                ],
+                "why": "La réponse correspondante est « visite en anglais ». Passage : A : Quelles offres ont « café » et « visite en anglais » ? B : café : B, C ; visite en anglais : A, B."
+              },
+              "en": {
+                "prompt": "Offer A · café / English tour",
+                "options": [
+                  "café",
+                  "Neither",
+                  "Both",
+                  "English tour"
+                ],
+                "why": "The matching answer is « English tour ». Evidence: A: Which offers have café and English tour? B: café: B, C; English tour: A, B."
+              },
+              "ar": {
+                "prompt": "العرض A · مقهى / جولة بالإنجليزية",
+                "options": [
+                  "مقهى",
+                  "لا شيء",
+                  "كلاهما",
+                  "جولة بالإنجليزية"
+                ],
+                "why": "الإجابة المطابقة هي « جولة بالإنجليزية ». الدليل: أ: أي عروض تشمل مقهى وجولة بالإنجليزية؟ ب: مقهى B, C، جولة بالإنجليزية A, B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 0,
+              "masks": [
+                1,
+                0,
+                3,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-76",
+            "prompt": "Angebot B · Café / Führung auf Englisch",
+            "options": [
+              "Café",
+              "Beides",
+              "Keines",
+              "Führung auf Englisch"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Beides“. Beleg: A: Welche Angebote haben „Café“ und welche „Führung auf Englisch“? B: Café gilt für B, C, Führung auf Englisch für A, B.",
+            "evidence": "A: Welche Angebote haben „Café“ und welche „Führung auf Englisch“? B: Café gilt für B, C, Führung auf Englisch für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · café / visite en anglais",
+                "options": [
+                  "café",
+                  "Les deux",
+                  "Aucun",
+                  "visite en anglais"
+                ],
+                "why": "La réponse correspondante est « Les deux ». Passage : A : Quelles offres ont « café » et « visite en anglais » ? B : café : B, C ; visite en anglais : A, B."
+              },
+              "en": {
+                "prompt": "Offer B · café / English tour",
+                "options": [
+                  "café",
+                  "Both",
+                  "Neither",
+                  "English tour"
+                ],
+                "why": "The matching answer is « Both ». Evidence: A: Which offers have café and English tour? B: café: B, C; English tour: A, B."
+              },
+              "ar": {
+                "prompt": "العرض B · مقهى / جولة بالإنجليزية",
+                "options": [
+                  "مقهى",
+                  "كلاهما",
+                  "لا شيء",
+                  "جولة بالإنجليزية"
+                ],
+                "why": "الإجابة المطابقة هي « كلاهما ». الدليل: أ: أي عروض تشمل مقهى وجولة بالإنجليزية؟ ب: مقهى B, C، جولة بالإنجليزية A, B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 1,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-77",
+            "prompt": "Angebot C · Café / Führung auf Englisch",
+            "options": [
+              "Keines",
+              "Führung auf Englisch",
+              "Beides",
+              "Café"
+            ],
+            "answer": 3,
+            "why": "Die passende Antwort lautet „Café“. Beleg: A: Welche Angebote haben „Café“ und welche „Führung auf Englisch“? B: Café gilt für B, C, Führung auf Englisch für A, B.",
+            "evidence": "A: Welche Angebote haben „Café“ und welche „Führung auf Englisch“? B: Café gilt für B, C, Führung auf Englisch für A, B.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · café / visite en anglais",
+                "options": [
+                  "Aucun",
+                  "visite en anglais",
+                  "Les deux",
+                  "café"
+                ],
+                "why": "La réponse correspondante est « café ». Passage : A : Quelles offres ont « café » et « visite en anglais » ? B : café : B, C ; visite en anglais : A, B."
+              },
+              "en": {
+                "prompt": "Offer C · café / English tour",
+                "options": [
+                  "Neither",
+                  "English tour",
+                  "Both",
+                  "café"
+                ],
+                "why": "The matching answer is « café ». Evidence: A: Which offers have café and English tour? B: café: B, C; English tour: A, B."
+              },
+              "ar": {
+                "prompt": "العرض C · مقهى / جولة بالإنجليزية",
+                "options": [
+                  "لا شيء",
+                  "جولة بالإنجليزية",
+                  "كلاهما",
+                  "مقهى"
+                ],
+                "why": "الإجابة المطابقة هي « مقهى ». الدليل: أ: أي عروض تشمل مقهى وجولة بالإنجليزية؟ ب: مقهى B, C، جولة بالإنجليزية A, B."
+              }
+            },
+            "measurement": {
+              "row": 8,
+              "column": 2,
+              "masks": [
+                0,
+                2,
+                3,
+                1
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-78",
+            "prompt": "Angebot A · Führung auf Englisch / Audioguide",
+            "options": [
+              "Führung auf Englisch",
+              "Beides",
+              "Audioguide",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Führung auf Englisch“. Beleg: A: Welche Angebote haben „Führung auf Englisch“ und welche „Audioguide“? B: Führung auf Englisch gilt für A, B, Audioguide für C.",
+            "evidence": "A: Welche Angebote haben „Führung auf Englisch“ und welche „Audioguide“? B: Führung auf Englisch gilt für A, B, Audioguide für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre A · visite en anglais / audioguide",
+                "options": [
+                  "visite en anglais",
+                  "Les deux",
+                  "audioguide",
+                  "Aucun"
+                ],
+                "why": "La réponse correspondante est « visite en anglais ». Passage : A : Quelles offres ont « visite en anglais » et « audioguide » ? B : visite en anglais : A, B ; audioguide : C."
+              },
+              "en": {
+                "prompt": "Offer A · English tour / audio guide",
+                "options": [
+                  "English tour",
+                  "Both",
+                  "audio guide",
+                  "Neither"
+                ],
+                "why": "The matching answer is « English tour ». Evidence: A: Which offers have English tour and audio guide? B: English tour: A, B; audio guide: C."
+              },
+              "ar": {
+                "prompt": "العرض A · جولة بالإنجليزية / دليل صوتي",
+                "options": [
+                  "جولة بالإنجليزية",
+                  "كلاهما",
+                  "دليل صوتي",
+                  "لا شيء"
+                ],
+                "why": "الإجابة المطابقة هي « جولة بالإنجليزية ». الدليل: أ: أي عروض تشمل جولة بالإنجليزية ودليل صوتي؟ ب: جولة بالإنجليزية A, B، دليل صوتي C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 0,
+              "masks": [
+                1,
+                3,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-79",
+            "prompt": "Angebot B · Führung auf Englisch / Audioguide",
+            "options": [
+              "Führung auf Englisch",
+              "Beides",
+              "Audioguide",
+              "Keines"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Führung auf Englisch“. Beleg: A: Welche Angebote haben „Führung auf Englisch“ und welche „Audioguide“? B: Führung auf Englisch gilt für A, B, Audioguide für C.",
+            "evidence": "A: Welche Angebote haben „Führung auf Englisch“ und welche „Audioguide“? B: Führung auf Englisch gilt für A, B, Audioguide für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre B · visite en anglais / audioguide",
+                "options": [
+                  "visite en anglais",
+                  "Les deux",
+                  "audioguide",
+                  "Aucun"
+                ],
+                "why": "La réponse correspondante est « visite en anglais ». Passage : A : Quelles offres ont « visite en anglais » et « audioguide » ? B : visite en anglais : A, B ; audioguide : C."
+              },
+              "en": {
+                "prompt": "Offer B · English tour / audio guide",
+                "options": [
+                  "English tour",
+                  "Both",
+                  "audio guide",
+                  "Neither"
+                ],
+                "why": "The matching answer is « English tour ». Evidence: A: Which offers have English tour and audio guide? B: English tour: A, B; audio guide: C."
+              },
+              "ar": {
+                "prompt": "العرض B · جولة بالإنجليزية / دليل صوتي",
+                "options": [
+                  "جولة بالإنجليزية",
+                  "كلاهما",
+                  "دليل صوتي",
+                  "لا شيء"
+                ],
+                "why": "الإجابة المطابقة هي « جولة بالإنجليزية ». الدليل: أ: أي عروض تشمل جولة بالإنجليزية ودليل صوتي؟ ب: جولة بالإنجليزية A, B، دليل صوتي C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 1,
+              "masks": [
+                1,
+                3,
+                2,
+                0
+              ]
+            }
+          },
+          {
+            "id": "oesd-b2-m02-80",
+            "prompt": "Angebot C · Führung auf Englisch / Audioguide",
+            "options": [
+              "Führung auf Englisch",
+              "Beides",
+              "Keines",
+              "Audioguide"
+            ],
+            "answer": 3,
+            "why": "Die passende Antwort lautet „Audioguide“. Beleg: A: Welche Angebote haben „Führung auf Englisch“ und welche „Audioguide“? B: Führung auf Englisch gilt für A, B, Audioguide für C.",
+            "evidence": "A: Welche Angebote haben „Führung auf Englisch“ und welche „Audioguide“? B: Führung auf Englisch gilt für A, B, Audioguide für C.",
+            "translations": {
+              "fr": {
+                "prompt": "Offre C · visite en anglais / audioguide",
+                "options": [
+                  "visite en anglais",
+                  "Les deux",
+                  "Aucun",
+                  "audioguide"
+                ],
+                "why": "La réponse correspondante est « audioguide ». Passage : A : Quelles offres ont « visite en anglais » et « audioguide » ? B : visite en anglais : A, B ; audioguide : C."
+              },
+              "en": {
+                "prompt": "Offer C · English tour / audio guide",
+                "options": [
+                  "English tour",
+                  "Both",
+                  "Neither",
+                  "audio guide"
+                ],
+                "why": "The matching answer is « audio guide ». Evidence: A: Which offers have English tour and audio guide? B: English tour: A, B; audio guide: C."
+              },
+              "ar": {
+                "prompt": "العرض C · جولة بالإنجليزية / دليل صوتي",
+                "options": [
+                  "جولة بالإنجليزية",
+                  "كلاهما",
+                  "لا شيء",
+                  "دليل صوتي"
+                ],
+                "why": "الإجابة المطابقة هي « دليل صوتي ». الدليل: أ: أي عروض تشمل جولة بالإنجليزية ودليل صوتي؟ ب: جولة بالإنجليزية A, B، دليل صوتي C."
+              }
+            },
+            "measurement": {
+              "row": 9,
+              "column": 2,
+              "masks": [
+                1,
+                3,
+                0,
+                2
+              ]
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez une fois et comparez les trois offres. Sélectionnez les indications correspondantes."
+          },
+          "en": {
+            "instruction": "Listen once and compare the three offers. Select the matching information."
+          },
+          "ar": {
+            "instruction": "استمع مرة وقارن العروض الثلاثة وحدد المعلومات المناسبة."
+          }
+        },
+        "audio_transcript": "A: Wir vergleichen heute drei Museumsführungen. B: Gern, sehen wir uns die Angaben einzeln an.\nA: Was gilt beim Merkmal „Beginn“? B: Für Angebot A gilt 14 Uhr, für B 10 Uhr und für C 11 Uhr.\nA: Was gilt beim Merkmal „Preis“? B: Für Angebot A gilt 8 Euro, für B 12 Euro und für C 16 Euro.\nA: Was gilt beim Merkmal „Umfang“? B: Für Angebot A gilt 12 Personen, für B 16 Personen und für C 8 Personen.\nA: Was gilt beim Merkmal „Dauer“? B: Für Angebot A gilt 90 Minuten, für B 45 Minuten und für C 60 Minuten.\nA: Was gilt beim Merkmal „Zusatzangabe“? B: Für Angebot A gilt 1 Tag, für B 2 Tage und für C 4 Tage.\nA: Welche Angebote haben „Audioguide“ und welche „Kinderprogramm“? B: Audioguide gilt für C, Kinderprogramm für A, C.\nA: Welche Angebote haben „Kinderprogramm“ und welche „Fotografie erlaubt“? B: Kinderprogramm gilt für A, C, Fotografie erlaubt für B.\nA: Welche Angebote haben „Fotografie erlaubt“ und welche „Café“? B: Fotografie erlaubt gilt für B, Café für B, C.\nA: Welche Angebote haben „Café“ und welche „Führung auf Englisch“? B: Café gilt für B, C, Führung auf Englisch für A, B.\nA: Welche Angebote haben „Führung auf Englisch“ und welche „Audioguide“? B: Führung auf Englisch gilt für A, B, Audioguide für C.",
+        "audio_translations": {
+          "fr": "A : Comparons trois visites de musée. B : Regardons les détails.\nA : Pour « début » ? B : A : 14 h, B : 10 h, C : 11 h.\nA : Pour « prix » ? B : A : 8 euros, B : 12 euros, C : 16 euros.\nA : Pour « quantité » ? B : A : 12 personnes, B : 16 personnes, C : 8 personnes.\nA : Pour « durée » ? B : A : 90 minutes, B : 45 minutes, C : 60 minutes.\nA : Pour « précision » ? B : A : 1 jour, B : 2 jours, C : 4 jours.\nA : Quelles offres ont « audioguide » et « programme enfant » ? B : audioguide : C ; programme enfant : A, C.\nA : Quelles offres ont « programme enfant » et « photos autorisées » ? B : programme enfant : A, C ; photos autorisées : B.\nA : Quelles offres ont « photos autorisées » et « café » ? B : photos autorisées : B ; café : B, C.\nA : Quelles offres ont « café » et « visite en anglais » ? B : café : B, C ; visite en anglais : A, B.\nA : Quelles offres ont « visite en anglais » et « audioguide » ? B : visite en anglais : A, B ; audioguide : C.",
+          "en": "A: Let us compare three museum tours. B: Let us check the details.\nA: What about start? B: A: 14 o’clock, B: 10 o’clock, C: 11 o’clock.\nA: What about price? B: A: 8 euros, B: 12 euros, C: 16 euros.\nA: What about quantity? B: A: 12 people, B: 16 people, C: 8 people.\nA: What about duration? B: A: 90 minutes, B: 45 minutes, C: 60 minutes.\nA: What about additional detail? B: A: 1 day, B: 2 days, C: 4 days.\nA: Which offers have audio guide and children’s programme? B: audio guide: C; children’s programme: A, C.\nA: Which offers have children’s programme and photography allowed? B: children’s programme: A, C; photography allowed: B.\nA: Which offers have photography allowed and café? B: photography allowed: B; café: B, C.\nA: Which offers have café and English tour? B: café: B, C; English tour: A, B.\nA: Which offers have English tour and audio guide? B: English tour: A, B; audio guide: C.",
+          "ar": "أ: نقارن اليوم ثلاث جولات متحفية. ب: لنراجع التفاصيل.\nأ: ماذا عن البداية؟ ب: أ الساعة 14، ب الساعة 10، ج الساعة 11.\nأ: ماذا عن السعر؟ ب: أ 8 يورو، ب 12 يورو، ج 16 يورو.\nأ: ماذا عن الكمية؟ ب: أ 12 أشخاص، ب 16 أشخاص، ج 8 أشخاص.\nأ: ماذا عن المدة؟ ب: أ 90 دقيقة، ب 45 دقيقة، ج 60 دقيقة.\nأ: ماذا عن تفصيل إضافي؟ ب: أ 1 يوم، ب 2 أيام، ج 4 أيام.\nأ: أي عروض تشمل دليل صوتي وبرنامج أطفال؟ ب: دليل صوتي C، برنامج أطفال A, C.\nأ: أي عروض تشمل برنامج أطفال والتصوير مسموح؟ ب: برنامج أطفال A, C، التصوير مسموح B.\nأ: أي عروض تشمل التصوير مسموح ومقهى؟ ب: التصوير مسموح B، مقهى B, C.\nأ: أي عروض تشمل مقهى وجولة بالإنجليزية؟ ب: مقهى B, C، جولة بالإنجليزية A, B.\nأ: أي عروض تشمل جولة بالإنجليزية ودليل صوتي؟ ب: جولة بالإنجليزية A, B، دليل صوتي C."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Aufgabe 1",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-82",
+            "prompt": "Ein Marktstand hat Ihre Vorbestellung nicht bereitgestellt. Schreiben Sie an den Marktleiter.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Un commerçant n’a pas préparé votre commande. Écrivez au responsable.\nDécrivez la situation, justifiez votre demande et demandez une réponse.",
+                "options": []
+              },
+              "en": {
+                "prompt": "A market stall failed to prepare your order. Write to the manager.\nDescribe the situation, explain your request and ask for a reply.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "لم يجهز بائع طلبك المسبق. اكتب للمسؤول.\nصف الوضع وعلل طلبك واطلب ردا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-83",
+            "prompt": "Sollten Geräte ausgeliehen oder verkauft werden?\nVerfassen Sie eine Stellungnahme mit Beispielen und einem Fazit.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il prêter ou vendre les appareils ?\nRédigez un avis avec des exemples et une conclusion.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should devices be lent or sold?\nWrite an opinion with examples and a conclusion.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تعار الأجهزة أم تباع؟\nاكتب رأيا مع أمثلة وخلاصة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Aufgabe 1 · Informationsgespräch",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-84",
+            "prompt": "Sie begegnen auf einer Reise einer anderen Person. Erzählen Sie vom Reiseziel und beraten Sie sich zum Thema:\nSollten Märkte Lieferungen nur morgens erlauben?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous rencontrez une personne en voyage. Parlez de votre destination et conseillez-vous sur le thème :\nFaut-il limiter les livraisons au matin ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "You meet someone while travelling. Discuss your destination and advise each other on:\nShould markets restrict deliveries to mornings?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تلتقي شخصا أثناء السفر. تحدثا عن الوجهة وتبادلا النصائح حول:\nهل تقتصر التوصيلات على الصباح؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Aufgabe 2 · Bildbesprechung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-81",
+            "prompt": "Beschreiben und interpretieren Sie das Bild. Äußern Sie Vermutungen und begründen Sie Ihre Meinung.\nSollten Märkte Lieferungen nur morgens erlauben?",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Décrivez et interprétez l’image. Formulez des hypothèses et justifiez votre avis.\nFaut-il limiter les livraisons au matin ?",
+                "options": []
+              },
+              "en": {
+                "prompt": "Describe and interpret the picture. Make assumptions and justify your view.\nShould markets restrict deliveries to mornings?",
+                "options": []
+              },
+              "ar": {
+                "prompt": "صف الصورة وفسرها وقدم تخميناتك وعلل رأيك.\nهل تقتصر التوصيلات على الصباح؟",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        },
+        "texts": [
+          {
+            "title": "Bild",
+            "body": ""
+          }
+        ],
+        "image": "/exam-center/b2/oesd-scenes/m02.svg"
+      },
+      {
+        "title": "Aufgabe 3 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "oesd-b2-m02-85",
+            "prompt": "Sollten Märkte Lieferungen nur morgens erlauben?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il limiter les livraisons au matin ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should markets restrict deliveries to mornings?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تقتصر التوصيلات على الصباح؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}

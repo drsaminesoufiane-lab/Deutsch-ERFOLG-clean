@@ -1,0 +1,2738 @@
+{
+  "goethe": {
+    "lesen": {
+      "title": "lesen · B2 · M01",
+      "skill": "lesen",
+      "minutes": 65,
+      "parts": [
+        {
+          "title": "Teil 1 · Arbeitsorte",
+          "instruction": "Ordnen Sie jeder Aussage die passende Person zu.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-lesen-1-1",
+              "prompt": "Wer schätzt den persönlichen Austausch besonders?",
+              "options": [
+                "Mara",
+                "Deniz",
+                "Paul",
+                "Nora"
+              ],
+              "answer": 0,
+              "why": "Mara vermisst zu Hause den Austausch.",
+              "evidence": "Mara vermisst zu Hause den Austausch.",
+              "translations": {
+                "fr": {
+                  "prompt": "Qui apprécie particulièrement les échanges en personne ?",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Mara regrette les échanges à la maison."
+                },
+                "en": {
+                  "prompt": "Who particularly values face-to-face contact?",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Mara misses interaction at home."
+                },
+                "ar": {
+                  "prompt": "من يقدر التواصل المباشر خصوصا؟",
+                  "options": [
+                    "مارا",
+                    "دنيز",
+                    "باول",
+                    "نورا"
+                  ],
+                  "why": "تفتقد مارا التواصل في المنزل."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m01-lesen-1-2",
+              "prompt": "Wer entscheidet nach der Art der Aufgabe?",
+              "options": [
+                "Mara",
+                "Deniz",
+                "Paul",
+                "Nora"
+              ],
+              "answer": 3,
+              "why": "Nora unterscheidet Sitzungen und Berichte.",
+              "evidence": "Nora unterscheidet Sitzungen und Berichte.",
+              "translations": {
+                "fr": {
+                  "prompt": "Qui choisit selon la tâche ?",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Nora distingue réunions et rapports."
+                },
+                "en": {
+                  "prompt": "Who decides according to the task?",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Nora distinguishes meetings from reports."
+                },
+                "ar": {
+                  "prompt": "من يختار حسب المهمة؟",
+                  "options": [
+                    "مارا",
+                    "دنيز",
+                    "باول",
+                    "نورا"
+                  ],
+                  "why": "تميز نورا بين الاجتماعات والتقارير."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Associez chaque affirmation à la personne correspondante.",
+              "texts": [
+                "Je préfère le bureau partagé pour y rencontrer des collègues. Chez moi, les échanges me manquent.",
+                "La proximité du travail compte pour moi. Je reste donc souvent chez moi, même si je vais parfois au bureau.",
+                "Il me faut un poste fixe. Un bon bureau doit surtout être calme, la vue importe peu.",
+                "Je change selon la tâche. Pour les réunions créatives je vais au bureau, pour les rapports je reste chez moi."
+              ]
+            },
+            "en": {
+              "instruction": "Match each statement to the appropriate person.",
+              "texts": [
+                "I prefer the shared office because I meet colleagues there. At home I miss the exchange.",
+                "A short commute matters to me. I usually stay home, though I sometimes go to the office.",
+                "I need a fixed workplace. A good office must above all be quiet; the view is secondary.",
+                "I switch depending on the task. I go to the office for creative meetings and stay home for reports."
+              ]
+            },
+            "ar": {
+              "instruction": "اربط كل عبارة بالشخص المناسب.",
+              "texts": [
+                "أفضل المكتب المشترك لأنني ألتقي بزملائي. أفتقد التواصل في المنزل.",
+                "يهمني قصر مسافة العمل. لذلك أبقى غالبا في المنزل رغم ذهابي أحيانا إلى المكتب.",
+                "أحتاج إلى مكان عمل ثابت. الأهم أن يكون هادئا، أما المنظر فثانوي.",
+                "أختار حسب المهمة. أذهب للمكتب للاجتماعات الإبداعية وأبقى في المنزل لكتابة التقارير."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Mara",
+              "body": "Ich arbeite gern im Gemeinschaftsbüro, weil ich dort Kolleginnen treffe. Zu Hause fehlt mir der Austausch."
+            },
+            {
+              "title": "Deniz",
+              "body": "Für mich zählt der kurze Arbeitsweg. Deshalb bleibe ich meistens zu Hause, obwohl ich ab und zu ins Büro fahre."
+            },
+            {
+              "title": "Paul",
+              "body": "Ich brauche einen festen Arbeitsplatz. Ein gutes Büro muss vor allem ruhig sein; ein schöner Ausblick ist zweitrangig."
+            },
+            {
+              "title": "Nora",
+              "body": "Ich wechsle je nach Aufgabe. Für kreative Sitzungen fahre ich ins Büro, für Berichte bleibe ich zu Hause."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Satzlücken",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-lesen-2-1",
+              "prompt": "Welcher Satz passt in Lücke 1?",
+              "options": [
+                "So können auch Berufstätige teilnehmen.",
+                "Das Gebäude wurde 1920 abgerissen.",
+                "Die Eintrittskarten sind ausverkauft."
+              ],
+              "answer": 0,
+              "why": "Der Abendtermin ermöglicht Berufstätigen die Teilnahme.",
+              "evidence": "Der Abendtermin ermöglicht Berufstätigen die Teilnahme.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quelle phrase convient à la lacune 1 ?",
+                  "options": [
+                    "Ainsi, les personnes qui travaillent peuvent aussi participer.",
+                    "Le bâtiment a été démoli en 1920.",
+                    "Les billets sont épuisés."
+                  ],
+                  "why": "Le créneau du soir permet aux personnes actives de participer."
+                },
+                "en": {
+                  "prompt": "Which sentence fits gap 1?",
+                  "options": [
+                    "This also lets working people attend.",
+                    "The building was demolished in 1920.",
+                    "The tickets are sold out."
+                  ],
+                  "why": "The evening slot lets working people attend."
+                },
+                "ar": {
+                  "prompt": "أي جملة تناسب الفراغ 1؟",
+                  "options": [
+                    "وهكذا يستطيع العاملون المشاركة أيضا.",
+                    "هدم المبنى عام 1920.",
+                    "نفدت التذاكر."
+                  ],
+                  "why": "يتيح الموعد المسائي مشاركة العاملين."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "La bibliothèque propose un cercle de lecture. Les rencontres commencent à 19 h. [1] Il faut s’inscrire pour prévoir assez de places."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "The library now offers a reading group. Meetings start at 7 pm. [1] Registration is required to ensure enough seats."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "تقدم المكتبة الآن نادي قراءة. تبدأ اللقاءات في السابعة مساء. [1] يلزم التسجيل لتوفير مقاعد كافية."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Ein neuer Lesekreis",
+              "body": "Die Bibliothek bietet jetzt einen Lesekreis an. Die Treffen beginnen erst um 19 Uhr. [1] Eine Anmeldung ist nötig, damit genug Plätze bereitstehen."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Mobilität",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-lesen-3-1",
+              "prompt": "Warum wurde der Versuch verlängert?",
+              "options": [
+                "Die Nachfrage war hoch.",
+                "Die Busse waren defekt.",
+                "Der Preis wurde erhöht."
+              ],
+              "answer": 0,
+              "why": "Die Stadt nennt die hohe Nachfrage als Grund.",
+              "evidence": "Die Stadt nennt die hohe Nachfrage als Grund.",
+              "translations": {
+                "fr": {
+                  "prompt": "Pourquoi l’essai a-t-il été prolongé ?",
+                  "options": [
+                    "La demande était forte.",
+                    "Les bus étaient en panne.",
+                    "Le prix a augmenté."
+                  ],
+                  "why": "La ville cite la forte demande."
+                },
+                "en": {
+                  "prompt": "Why was the trial extended?",
+                  "options": [
+                    "Demand was high.",
+                    "The buses were broken.",
+                    "The price rose."
+                  ],
+                  "why": "The city cites high demand."
+                },
+                "ar": {
+                  "prompt": "لماذا مددت التجربة؟",
+                  "options": [
+                    "كان الطلب مرتفعا.",
+                    "تعطلت الحافلات.",
+                    "ارتفع السعر."
+                  ],
+                  "why": "تذكر المدينة ارتفاع الطلب سببا."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "Depuis mars, un minibus circule sur demande au nord. La forte demande pousse la ville à prolonger l’essai jusqu’en décembre. Les tarifs restent inchangés."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "Since March a minibus has operated on demand in the north. High demand led the city to extend the trial until December. Fares remain unchanged."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "تعمل حافلة صغيرة عند الطلب في الشمال منذ مارس. بسبب ارتفاع الطلب تمدد المدينة التجربة حتى ديسمبر. تبقى الأسعار كما هي."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Bus auf Abruf",
+              "body": "Seit März fährt im Norden ein Kleinbus auf Bestellung. Wegen der hohen Nachfrage verlängert die Stadt den Versuch bis Dezember. Die Fahrpreise bleiben unverändert."
+            }
+          ]
+        },
+        {
+          "title": "Teil 4 · Überschriften zuordnen",
+          "instruction": "Welche Aussage passt zur Überschrift? Wählen Sie eine Person.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-lesen-4-1",
+              "prompt": "Abfall vermeiden",
+              "options": [
+                "Mara",
+                "Deniz",
+                "Paul",
+                "Nora"
+              ],
+              "answer": 0,
+              "why": "Mara möchte Abfall vermeiden.",
+              "evidence": "Mara möchte Abfall vermeiden.",
+              "translations": {
+                "fr": {
+                  "prompt": "Éviter les déchets",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Mara veut éviter les déchets."
+                },
+                "en": {
+                  "prompt": "Avoiding waste",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Mara wants to avoid waste."
+                },
+                "ar": {
+                  "prompt": "تجنب النفايات",
+                  "options": [
+                    "مارا",
+                    "دنيز",
+                    "باول",
+                    "نورا"
+                  ],
+                  "why": "تريد مارا تجنب النفايات."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m01-lesen-4-2",
+              "prompt": "Geld sparen",
+              "options": [
+                "Mara",
+                "Deniz",
+                "Paul",
+                "Nora"
+              ],
+              "answer": 1,
+              "why": "Deniz hält Reparaturen für günstiger.",
+              "evidence": "Deniz hält Reparaturen für günstiger.",
+              "translations": {
+                "fr": {
+                  "prompt": "Économiser",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Deniz trouve la réparation moins chère."
+                },
+                "en": {
+                  "prompt": "Saving money",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Deniz finds repairs cheaper."
+                },
+                "ar": {
+                  "prompt": "توفير المال",
+                  "options": [
+                    "مارا",
+                    "دنيز",
+                    "باول",
+                    "نورا"
+                  ],
+                  "why": "يرى دنيز أن الإصلاح أوفر."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m01-lesen-4-3",
+              "prompt": "Ersatzteile fehlen",
+              "options": [
+                "Mara",
+                "Deniz",
+                "Paul",
+                "Nora"
+              ],
+              "answer": 2,
+              "why": "Paul nennt fehlende Ersatzteile.",
+              "evidence": "Paul nennt fehlende Ersatzteile.",
+              "translations": {
+                "fr": {
+                  "prompt": "Manque de pièces",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Paul mentionne les pièces manquantes."
+                },
+                "en": {
+                  "prompt": "Missing spare parts",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Paul mentions missing spare parts."
+                },
+                "ar": {
+                  "prompt": "نقص قطع الغيار",
+                  "options": [
+                    "مارا",
+                    "دنيز",
+                    "باول",
+                    "نورا"
+                  ],
+                  "why": "يذكر باول نقص القطع."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m01-lesen-4-4",
+              "prompt": "Neue Kontakte knüpfen",
+              "options": [
+                "Mara",
+                "Deniz",
+                "Paul",
+                "Nora"
+              ],
+              "answer": 3,
+              "why": "Nora trifft im Reparaturcafé Menschen.",
+              "evidence": "Nora trifft im Reparaturcafé Menschen.",
+              "translations": {
+                "fr": {
+                  "prompt": "Faire des rencontres",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Nora rencontre des gens au café réparation."
+                },
+                "en": {
+                  "prompt": "Meeting new people",
+                  "options": [
+                    "Mara",
+                    "Deniz",
+                    "Paul",
+                    "Nora"
+                  ],
+                  "why": "Nora meets people at the repair café."
+                },
+                "ar": {
+                  "prompt": "تكوين علاقات جديدة",
+                  "options": [
+                    "مارا",
+                    "دنيز",
+                    "باول",
+                    "نورا"
+                  ],
+                  "why": "تلتقي نورا بالناس في مقهى الإصلاح."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Associez chaque titre à une personne.",
+              "texts": [
+                "Je répare les appareils pour éviter les déchets.",
+                "Réparer coûte moins cher que racheter.",
+                "Sans pièces de rechange, réparer vaut rarement la peine.",
+                "Au café réparation, je rencontre des gens."
+              ]
+            },
+            "en": {
+              "instruction": "Match each heading to a person.",
+              "texts": [
+                "I repair devices to avoid waste.",
+                "Repairing costs me less than buying new.",
+                "Without spare parts repairs rarely make sense.",
+                "I enjoy meeting people at the repair café."
+              ]
+            },
+            "ar": {
+              "instruction": "اربط كل عنوان بالشخص المناسب.",
+              "texts": [
+                "أصلح الأجهزة لتجنب النفايات.",
+                "الإصلاح أرخص عندي من شراء جديد.",
+                "من دون قطع غيار نادرا ما يستحق الإصلاح.",
+                "أحب لقاء الناس في مقهى الإصلاح."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Mara",
+              "body": "Ich repariere Geräte, weil ich Abfall vermeiden will."
+            },
+            {
+              "title": "Deniz",
+              "body": "Eine Reparatur ist für mich günstiger als ein Neukauf."
+            },
+            {
+              "title": "Paul",
+              "body": "Ohne Ersatzteile lohnt sich die Reparatur selten."
+            },
+            {
+              "title": "Nora",
+              "body": "Im Reparaturcafé lerne ich gern neue Leute kennen."
+            }
+          ]
+        },
+        {
+          "title": "Teil 5 · Kursordnung",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-lesen-5-1",
+              "prompt": "Welcher Abschnitt passt zu „Anmeldung“?",
+              "options": [
+                "A · Teilnahme nur nach Online-Anmeldung.",
+                "B · Material wird gestellt.",
+                "C · Der Kurs endet um 18 Uhr."
+              ],
+              "answer": 0,
+              "why": "Nur Abschnitt A beschreibt die Anmeldung.",
+              "evidence": "Nur Abschnitt A beschreibt die Anmeldung.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quel article concerne l’inscription ?",
+                  "options": [
+                    "A · Participation après inscription en ligne.",
+                    "B · Le matériel est fourni.",
+                    "C · Fin à 18 h."
+                  ],
+                  "why": "Seul A décrit l’inscription."
+                },
+                "en": {
+                  "prompt": "Which section covers registration?",
+                  "options": [
+                    "A · Online registration required.",
+                    "B · Materials are provided.",
+                    "C · The course ends at 6 pm."
+                  ],
+                  "why": "Only A describes registration."
+                },
+                "ar": {
+                  "prompt": "أي فقرة تخص التسجيل؟",
+                  "options": [
+                    "أ · يلزم التسجيل عبر الإنترنت.",
+                    "ب · توفر المعدات.",
+                    "ج · تنتهي الدورة في السادسة."
+                  ],
+                  "why": "الفقرة أ وحدها تصف التسجيل."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة."
+            }
+          }
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M01",
+      "skill": "hoeren",
+      "minutes": 40,
+      "parts": [
+        {
+          "title": "Teil 1 · Kurze Äußerung",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-hoeren-1-1",
+              "prompt": "Die Person fährt zurzeit mit dem Zug.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "Bis Ende Mai nimmt sie den Zug.",
+              "evidence": "Bis Ende Mai nimmt sie den Zug.",
+              "translations": {
+                "fr": {
+                  "prompt": "Cette personne prend actuellement le train.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Elle prend le train jusqu’à fin mai."
+                },
+                "en": {
+                  "prompt": "The person currently takes the train.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The speaker takes the train until the end of May."
+                },
+                "ar": {
+                  "prompt": "يستقل الشخص القطار حاليا.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "يستقل القطار حتى نهاية مايو."
+                }
+              }
+            },
+            {
+              "id": "goethe-b2-m01-hoeren-1-2",
+              "prompt": "Warum wechselt die Person das Verkehrsmittel?",
+              "options": [
+                "Wegen der gesperrten Brücke",
+                "Wegen höherer Fahrpreise",
+                "Wegen eines defekten Fahrrads"
+              ],
+              "answer": 0,
+              "why": "Die Brückensperrung macht einen Umweg nötig.",
+              "evidence": "Die Brückensperrung macht einen Umweg nötig.",
+              "translations": {
+                "fr": {
+                  "prompt": "Pourquoi change-t-elle de moyen de transport ?",
+                  "options": [
+                    "À cause du pont fermé",
+                    "À cause des tarifs plus élevés",
+                    "À cause d’un vélo cassé"
+                  ],
+                  "why": "La fermeture du pont impose un détour."
+                },
+                "en": {
+                  "prompt": "Why is the person changing transport?",
+                  "options": [
+                    "Because of the closed bridge",
+                    "Because fares rose",
+                    "Because the bike broke"
+                  ],
+                  "why": "The bridge closure requires a detour."
+                },
+                "ar": {
+                  "prompt": "لماذا يغير الشخص وسيلة النقل؟",
+                  "options": [
+                    "بسبب إغلاق الجسر",
+                    "بسبب ارتفاع الأسعار",
+                    "بسبب عطل الدراجة"
+                  ],
+                  "why": "إغلاق الجسر يفرض طريقا أطول."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Listen and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Ich wollte eigentlich mit dem Rad zur Arbeit fahren. Seit die Brücke gesperrt ist, brauche ich aber einen Umweg. Deshalb nehme ich bis Ende Mai den Zug. Danach versuche ich es wieder mit dem Rad.",
+          "audio_translations": {
+            "fr": "Je voulais aller au travail à vélo. Depuis la fermeture du pont, je dois faire un détour. Je prends donc le train jusqu’à fin mai, puis je réessaierai le vélo.",
+            "en": "I had planned to cycle to work. Since the bridge closed I need a detour, so I take the train until the end of May. Then I will try cycling again.",
+            "ar": "كنت أنوي الذهاب إلى العمل بالدراجة. منذ إغلاق الجسر أضطر لسلوك طريق أطول، لذا أستقل القطار حتى نهاية مايو ثم سأجرب الدراجة مجددا."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        },
+        {
+          "title": "Teil 2 · Interview",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-hoeren-2-1",
+              "prompt": "Was schränkt die Aussagekraft ein?",
+              "options": [
+                "Die geringe Zahl der Höfe",
+                "Die fehlende Messung",
+                "Die hohen Kosten"
+              ],
+              "answer": 0,
+              "why": "Untersucht wurden nur drei Höfe.",
+              "evidence": "Untersucht wurden nur drei Höfe.",
+              "translations": {
+                "fr": {
+                  "prompt": "Qu’est-ce qui limite la portée des résultats ?",
+                  "options": [
+                    "Le petit nombre de cours",
+                    "L’absence de mesures",
+                    "Le coût élevé"
+                  ],
+                  "why": "Seules trois cours ont été étudiées."
+                },
+                "en": {
+                  "prompt": "What limits the findings?",
+                  "options": [
+                    "The small number of yards",
+                    "The lack of measurements",
+                    "High costs"
+                  ],
+                  "why": "Only three yards were studied."
+                },
+                "ar": {
+                  "prompt": "ما الذي يحد من النتائج؟",
+                  "options": [
+                    "قلة عدد الساحات",
+                    "غياب القياس",
+                    "ارتفاع التكاليف"
+                  ],
+                  "why": "درست ثلاث ساحات فقط."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Listen and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Moderator: Weshalb untersuchen Sie die Temperatur auf Schulhöfen?\nForscherin: Wir wollten wissen, ob Schatten im Sommer einen messbaren Unterschied macht. Auf drei Höfen haben wir Bäume gepflanzt. Die Messungen zeigen, dass die Flächen unter den Bäumen deutlich kühler sind. Für Aussagen über die ganze Stadt ist die Untersuchung aber noch zu klein.",
+          "audio_translations": {
+            "fr": "Animateur : Pourquoi étudier la température des cours ?\nChercheuse : Nous voulions savoir si l’ombre fait une différence en été. Nous avons planté des arbres dans trois cours. Les zones sous les arbres sont nettement plus fraîches. L’étude reste trop limitée pour conclure sur toute la ville.",
+            "en": "Host: Why study temperatures in schoolyards?\nResearcher: We wanted to see whether shade makes a measurable difference in summer. We planted trees in three yards. Areas under the trees are much cooler. The study is still too small to draw conclusions about the whole city.",
+            "ar": "المذيع: لماذا تدرسون حرارة ساحات المدارس؟\nالباحثة: أردنا معرفة أثر الظل صيفا. زرعنا أشجارا في ثلاث ساحات. المناطق تحت الأشجار أبرد بوضوح، لكن الدراسة صغيرة لاستنتاج نتائج عن المدينة كلها."
+          },
+          "audio_exam": {
+            "listen_count": 2,
+            "preparation_seconds": 30
+          }
+        },
+        {
+          "title": "Teil 3 · Gespräch",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-hoeren-3-1",
+              "prompt": "Wer nennt die fehlende Betreuung?",
+              "options": [
+                "Moderator",
+                "Lea",
+                "Omar"
+              ],
+              "answer": 2,
+              "why": "Omar weist auf die fehlende Betreuung hin.",
+              "evidence": "Omar weist auf die fehlende Betreuung hin.",
+              "translations": {
+                "fr": {
+                  "prompt": "Qui mentionne le manque d’encadrement ?",
+                  "options": [
+                    "Animateur",
+                    "Lea",
+                    "Omar"
+                  ],
+                  "why": "Omar signale le manque d’encadrement."
+                },
+                "en": {
+                  "prompt": "Who mentions the lack of supervision?",
+                  "options": [
+                    "Host",
+                    "Lea",
+                    "Omar"
+                  ],
+                  "why": "Omar points out the lack of supervision."
+                },
+                "ar": {
+                  "prompt": "من يذكر نقص الإشراف؟",
+                  "options": [
+                    "المذيع",
+                    "ليا",
+                    "عمر"
+                  ],
+                  "why": "يشير عمر إلى نقص الإشراف."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Listen and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Moderator: Wie organisieren wir die Werkstatt?\nLea: Ich möchte sie am Samstag öffnen, weil viele dann Zeit haben.\nOmar: Für mich wäre Freitag besser. Am Samstag fehlt die Betreuung für neue Mitglieder.",
+          "audio_translations": {
+            "fr": "Animateur : Comment organiser l’atelier ?\nLea : Je voudrais ouvrir samedi, car beaucoup sont libres.\nOmar : Je préfère vendredi. Le samedi, personne ne peut accompagner les nouveaux.",
+            "en": "Host: How should we organize the workshop?\nLea: I would open on Saturday, when many are free.\nOmar: Friday suits me better. On Saturday there is no one to supervise new members.",
+            "ar": "المذيع: كيف ننظم الورشة؟\nليا: أفضل فتحها السبت لأن كثيرين متفرغون.\nعمر: الجمعة أفضل لي. السبت لا يوجد من يشرف على الأعضاء الجدد."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        },
+        {
+          "title": "Teil 4 · Vortrag",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-hoeren-4-1",
+              "prompt": "Warum werden Personen zufällig ausgewählt?",
+              "options": [
+                "Um Verzerrungen zu verringern",
+                "Um Antworten zu verhindern",
+                "Um die Umfrage zu verkürzen"
+              ],
+              "answer": 0,
+              "why": "Die Zufallsauswahl soll ein verzerrtes Bild vermeiden.",
+              "evidence": "Die Zufallsauswahl soll ein verzerrtes Bild vermeiden.",
+              "translations": {
+                "fr": {
+                  "prompt": "Pourquoi choisir des personnes au hasard ?",
+                  "options": [
+                    "Pour réduire les biais",
+                    "Pour empêcher les réponses",
+                    "Pour raccourcir le sondage"
+                  ],
+                  "why": "La sélection aléatoire vise à réduire le biais."
+                },
+                "en": {
+                  "prompt": "Why are people selected randomly?",
+                  "options": [
+                    "To reduce bias",
+                    "To prevent responses",
+                    "To shorten the survey"
+                  ],
+                  "why": "Random selection aims to avoid bias."
+                },
+                "ar": {
+                  "prompt": "لماذا يختار أشخاص عشوائيا؟",
+                  "options": [
+                    "لتقليل التحيز",
+                    "لمنع الإجابات",
+                    "لتقصير الاستطلاع"
+                  ],
+                  "why": "يهدف الاختيار العشوائي إلى تجنب التحيز."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Listen and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Bei einer Online-Umfrage ist die Rücklaufquote nicht alles. Wenn nur besonders engagierte Personen antworten, kann das Ergebnis ein verzerrtes Bild ergeben. Wir laden deshalb auch zufällig ausgewählte Personen ein. Außerdem veröffentlichen wir die Zahl der Antworten zusammen mit den Ergebnissen.",
+          "audio_translations": {
+            "fr": "Pour un sondage en ligne, le taux de réponse ne suffit pas. Si seules les personnes très engagées répondent, le résultat peut être biaisé. Nous invitons donc aussi des personnes choisies au hasard. Nous publions également le nombre de réponses.",
+            "en": "In an online survey the response rate is not everything. If only highly engaged people respond, results may be biased. We therefore also invite randomly selected people and publish the number of responses with the results.",
+            "ar": "في الاستطلاع الإلكتروني لا يكفي معدل الاستجابة. إذا أجاب المهتمون جدا فقط فقد تتشوه النتائج. لذلك ندعو أشخاصا مختارين عشوائيا وننشر عدد الإجابات مع النتائج."
+          },
+          "audio_exam": {
+            "listen_count": 2,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M01",
+      "skill": "schreiben",
+      "minutes": 75,
+      "parts": [
+        {
+          "title": "Teil 1 · Forumsbeitrag",
+          "instruction": "Schreiben Sie etwa 150 Wörter für ein Forum zum Thema autofreie Innenstädte. Äußern Sie Ihre Meinung, nennen Sie Gründe für den Autoverkehr, beschreiben Sie Alternativen und deren Vorteile. Gliedern Sie Ihren Beitrag in Einleitung, Hauptteil und Schluss.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-schreiben-1",
+              "prompt": "Schreiben Sie etwa 150 Wörter für ein Forum zum Thema autofreie Innenstädte. Äußern Sie Ihre Meinung, nennen Sie Gründe für den Autoverkehr, beschreiben Sie Alternativen und deren Vorteile. Gliedern Sie Ihren Beitrag in Einleitung, Hauptteil und Schluss.",
+              "options": [],
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Kohärenz und Aufbau",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Écrivez environ 150 mots pour un forum sur les centres-villes sans voitures. Donnez votre avis, les raisons de l’usage automobile, des alternatives et leurs avantages. Structurez votre texte."
+                },
+                "en": {
+                  "prompt": "Write about 150 words for a forum on car-free city centres. Give your opinion, reasons for car use, alternatives and their benefits. Structure your text."
+                },
+                "ar": {
+                  "prompt": "اكتب نحو 150 كلمة في منتدى عن مراكز المدن دون سيارات. أبد رأيك واذكر أسباب استخدام السيارات والبدائل ومزاياها ونظم النص."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écrivez environ 150 mots pour un forum sur les centres-villes sans voitures. Donnez votre avis, les raisons de l’usage automobile, des alternatives et leurs avantages. Structurez votre texte."
+            },
+            "en": {
+              "instruction": "Write about 150 words for a forum on car-free city centres. Give your opinion, reasons for car use, alternatives and their benefits. Structure your text."
+            },
+            "ar": {
+              "instruction": "اكتب نحو 150 كلمة في منتدى عن مراكز المدن دون سيارات. أبد رأيك واذكر أسباب استخدام السيارات والبدائل ومزاياها ونظم النص."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Nachricht",
+          "instruction": "Sie absolvieren ein Praktikum. Eine Aufgabe wird nicht rechtzeitig fertig. Schreiben Sie Ihrer Vorgesetzten etwa 100 Wörter: Erklären Sie die Situation, bitten Sie um Verständnis, schlagen Sie einen Termin vor und berücksichtigen Sie die Folgen für das Team.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-schreiben-2",
+              "prompt": "Sie absolvieren ein Praktikum. Eine Aufgabe wird nicht rechtzeitig fertig. Schreiben Sie Ihrer Vorgesetzten etwa 100 Wörter: Erklären Sie die Situation, bitten Sie um Verständnis, schlagen Sie einen Termin vor und berücksichtigen Sie die Folgen für das Team.",
+              "options": [],
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Kohärenz und Aufbau",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous faites un stage et une tâche sera en retard. Écrivez environ 100 mots à votre responsable : expliquez, demandez sa compréhension, proposez une date et tenez compte de l’équipe."
+                },
+                "en": {
+                  "prompt": "You are an intern and a task will be late. Write about 100 words to your supervisor: explain, ask for understanding, suggest a date and consider the team."
+                },
+                "ar": {
+                  "prompt": "أنت متدرب وستتأخر مهمة. اكتب نحو 100 كلمة للمشرفة واشرح الوضع واطلب التفهم واقترح موعدا وراع أثر ذلك على الفريق."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Vous faites un stage et une tâche sera en retard. Écrivez environ 100 mots à votre responsable : expliquez, demandez sa compréhension, proposez une date et tenez compte de l’équipe."
+            },
+            "en": {
+              "instruction": "You are an intern and a task will be late. Write about 100 words to your supervisor: explain, ask for understanding, suggest a date and consider the team."
+            },
+            "ar": {
+              "instruction": "أنت متدرب وستتأخر مهمة. اكتب نحو 100 كلمة للمشرفة واشرح الوضع واطلب التفهم واقترح موعدا وراع أثر ذلك على الفريق."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M01",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 1 · Vortrag",
+          "instruction": "Halten Sie einen vierminütigen Vortrag über Weiterbildung im Beruf. Beschreiben Sie verschiedene Möglichkeiten, erläutern Sie eine genauer und bewerten Sie Vor- und Nachteile. Beantworten Sie anschließend eine Frage.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-sprechen-1",
+              "prompt": "Halten Sie einen vierminütigen Vortrag über Weiterbildung im Beruf. Beschreiben Sie verschiedene Möglichkeiten, erläutern Sie eine genauer und bewerten Sie Vor- und Nachteile. Beantworten Sie anschließend eine Frage.",
+              "options": [],
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Interaktion",
+                "Wortschatz und Grammatik",
+                "Aussprache und Flüssigkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Présentez pendant quatre minutes la formation continue au travail. Décrivez plusieurs possibilités, détaillez-en une et évaluez les avantages et inconvénients. Répondez ensuite à une question."
+                },
+                "en": {
+                  "prompt": "Give a four-minute talk on professional development. Describe options, explain one and weigh advantages and disadvantages. Then answer a question."
+                },
+                "ar": {
+                  "prompt": "قدم عرضا لأربع دقائق عن التطوير المهني. اذكر الخيارات واشرح أحدها وقيم مزاياه وعيوبه ثم أجب عن سؤال."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Présentez pendant quatre minutes la formation continue au travail. Décrivez plusieurs possibilités, détaillez-en une et évaluez les avantages et inconvénients. Répondez ensuite à une question."
+            },
+            "en": {
+              "instruction": "Give a four-minute talk on professional development. Describe options, explain one and weigh advantages and disadvantages. Then answer a question."
+            },
+            "ar": {
+              "instruction": "قدم عرضا لأربع دقائق عن التطوير المهني. اذكر الخيارات واشرح أحدها وقيم مزاياه وعيوبه ثم أجب عن سؤال."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Diskutieren Sie mit Ihrem Partner: Sollten Beschäftigte ihre Arbeitszeit frei wählen? Begründen Sie Ihre Position, reagieren Sie auf Gegenargumente und fassen Sie das Ergebnis zusammen.",
+          "questions": [
+            {
+              "id": "goethe-b2-m01-sprechen-2",
+              "prompt": "Diskutieren Sie mit Ihrem Partner: Sollten Beschäftigte ihre Arbeitszeit frei wählen? Begründen Sie Ihre Position, reagieren Sie auf Gegenargumente und fassen Sie das Ergebnis zusammen.",
+              "options": [],
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Interaktion",
+                "Wortschatz und Grammatik",
+                "Aussprache und Flüssigkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez avec votre partenaire : faut-il choisir librement ses horaires ? Justifiez votre position, réagissez aux objections et résumez."
+                },
+                "en": {
+                  "prompt": "Discuss with your partner whether employees should choose their hours freely. Give reasons, respond to objections and summarize."
+                },
+                "ar": {
+                  "prompt": "ناقش مع شريكك حرية اختيار ساعات العمل. علل موقفك ورد على الاعتراضات ولخص النتيجة."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Discutez avec votre partenaire : faut-il choisir librement ses horaires ? Justifiez votre position, réagissez aux objections et résumez."
+            },
+            "en": {
+              "instruction": "Discuss with your partner whether employees should choose their hours freely. Give reasons, respond to objections and summarize."
+            },
+            "ar": {
+              "instruction": "ناقش مع شريكك حرية اختيار ساعات العمل. علل موقفك ورد على الاعتراضات ولخص النتيجة."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "oesd": {
+    "lesen": {
+      "title": "lesen · B2 · M01",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Stadtgärten",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-lesen-1-1",
+              "prompt": "Warum öffnet der Garten erst am Nachmittag?",
+              "options": [
+                "Vormittags wird er gepflegt.",
+                "Die Nachbarn haben geklagt.",
+                "Es fehlen Eintrittskarten."
+              ],
+              "answer": 0,
+              "why": "Die Pflege findet morgens statt.",
+              "evidence": "Die Pflege findet morgens statt.",
+              "translations": {
+                "fr": {
+                  "prompt": "Pourquoi le jardin ouvre-t-il seulement l’après-midi ?",
+                  "options": [
+                    "Il est entretenu le matin.",
+                    "Les voisins se sont plaints.",
+                    "Il manque des billets."
+                  ],
+                  "why": "L’entretien a lieu le matin."
+                },
+                "en": {
+                  "prompt": "Why does the garden open only in the afternoon?",
+                  "options": [
+                    "It is maintained in the morning.",
+                    "Neighbours complained.",
+                    "Tickets are missing."
+                  ],
+                  "why": "Maintenance takes place in the morning."
+                },
+                "ar": {
+                  "prompt": "لماذا تفتح الحديقة بعد الظهر فقط؟",
+                  "options": [
+                    "تتم صيانتها صباحا.",
+                    "اشتكى الجيران.",
+                    "هناك نقص في التذاكر."
+                  ],
+                  "why": "تتم الصيانة صباحا."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "Le jardin ouvre en semaine à 14 h. Le matin, l’équipe entretient les parterres. L’entrée reste gratuite, mais les groupes doivent s’inscrire."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "The community garden opens at 2 pm on weekdays. The team tends the beds in the morning. Entry is free, but groups must register."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "تفتح الحديقة المشتركة أيام العمل الساعة الثانية. يعتني الفريق بالأحواض صباحا. الدخول مجاني لكن على المجموعات التسجيل."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Ein Garten für alle",
+              "body": "Der Gemeinschaftsgarten öffnet werktags um 14 Uhr. Vormittags pflegt das Team die Beete. Der Eintritt bleibt kostenlos, allerdings ist für Gruppen eine Anmeldung nötig."
+            }
+          ]
+        },
+        {
+          "title": "Aufgabe 2 · Überschriften",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-lesen-2-1",
+              "prompt": "Welche Überschrift passt?",
+              "options": [
+                "Neue Wege zur Ausbildung",
+                "Weniger Verkehr am Sonntag",
+                "Ein Museum zieht um"
+              ],
+              "answer": 2,
+              "why": "Die Sammlung erhält ein neues Gebäude.",
+              "evidence": "Die Sammlung erhält ein neues Gebäude.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quel titre convient ?",
+                  "options": [
+                    "Nouvelles voies de formation",
+                    "Moins de circulation le dimanche",
+                    "Un musée déménage"
+                  ],
+                  "why": "La collection reçoit un nouveau bâtiment."
+                },
+                "en": {
+                  "prompt": "Which heading fits?",
+                  "options": [
+                    "New training paths",
+                    "Less traffic on Sunday",
+                    "A museum moves"
+                  ],
+                  "why": "The collection gets a new building."
+                },
+                "ar": {
+                  "prompt": "أي عنوان يناسب؟",
+                  "options": [
+                    "مسارات تدريب جديدة",
+                    "حركة أقل يوم الأحد",
+                    "متحف ينتقل"
+                  ],
+                  "why": "تحصل المجموعة على مبنى جديد."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "Le musée ferme ses anciens locaux en mai. Dès juin, les œuvres seront visibles dans l’ancienne gare rénovée."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "The city museum closes its old rooms in May. From June the works will be shown in the refurbished station."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "يغلق متحف المدينة مقره القديم في مايو وتعرض الأعمال من يونيو في محطة القطار المجددة."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Neue Räume für die Sammlung",
+              "body": "Das Stadtmuseum schließt im Mai seine bisherigen Räume. Ab Juni sind die Werke im umgebauten Bahnhof zu sehen."
+            }
+          ]
+        },
+        {
+          "title": "Aufgabe 3 · Wortteile",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-lesen-3-1",
+              "prompt": "Ergänzen Sie: Die Sitzung wird versch…",
+              "options": [
+                "oben",
+                "ieben",
+                "obenheit"
+              ],
+              "answer": 0,
+              "why": "Verschoben ist das Partizip von verschieben.",
+              "evidence": "Verschoben ist das Partizip von verschieben.",
+              "translations": {
+                "fr": {
+                  "prompt": "Complétez : la réunion est reportée.",
+                  "options": [
+                    "oben",
+                    "ieben",
+                    "obenheit"
+                  ],
+                  "why": "Verschoben est le participe de verschieben."
+                },
+                "en": {
+                  "prompt": "Complete: The meeting is postponed.",
+                  "options": [
+                    "oben",
+                    "ieben",
+                    "obenheit"
+                  ],
+                  "why": "Verschoben is the participle of verschieben."
+                },
+                "ar": {
+                  "prompt": "أكمل الكلمة التي تعني تأجيل الاجتماع.",
+                  "options": [
+                    "oben",
+                    "ieben",
+                    "obenheit"
+                  ],
+                  "why": "كلمة verschoben هي اسم المفعول للفعل verschieben."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "La réunion est reportée. La nouvelle date suivra demain."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "The meeting is postponed. The new date follows tomorrow."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "أجل الاجتماع ويعلن الموعد الجديد غدا."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Sitzungsnotiz",
+              "body": "Die Sitzung wird versch… . Der neue Termin folgt morgen."
+            }
+          ]
+        },
+        {
+          "title": "Aufgabe 4 · Brief ergänzen",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-lesen-4-1",
+              "prompt": "Welches Wort passt in die Lücke?",
+              "options": [
+                "über",
+                "auf",
+                "mit"
+              ],
+              "answer": 1,
+              "why": "Sich auf etwas freuen verlangt auf.",
+              "evidence": "Sich auf etwas freuen verlangt auf.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quel mot convient ?",
+                  "options": [
+                    "über",
+                    "auf",
+                    "mit"
+                  ],
+                  "why": "Sich freuen exige auf ici."
+                },
+                "en": {
+                  "prompt": "Which word fits the gap?",
+                  "options": [
+                    "über",
+                    "auf",
+                    "mit"
+                  ],
+                  "why": "The construction is sich auf etwas freuen."
+                },
+                "ar": {
+                  "prompt": "أي كلمة تناسب الفراغ؟",
+                  "options": [
+                    "über",
+                    "auf",
+                    "mit"
+                  ],
+                  "why": "يأتي الفعل في هذا السياق مع auf."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "Merci pour votre confirmation. Nous nous réjouissons de votre visite mardi."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "Thank you for confirming. We look forward to your visit on Tuesday."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "شكرا لتأكيدكم. نتطلع إلى زيارتكم يوم الثلاثاء."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Anmeldung",
+              "body": "Vielen Dank für Ihre Zusage. Wir freuen uns ___ Ihren Besuch am Dienstag."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M01",
+      "skill": "hoeren",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Radiosendung",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-hoeren-1-1",
+              "prompt": "Schulklassen bezahlen keinen Eintritt.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "Für Schulklassen ist der Eintritt kostenlos.",
+              "evidence": "Für Schulklassen ist der Eintritt kostenlos.",
+              "translations": {
+                "fr": {
+                  "prompt": "Les classes entrent gratuitement.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Les classes entrent gratuitement."
+                },
+                "en": {
+                  "prompt": "School classes enter free.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Entry is free for classes."
+                },
+                "ar": {
+                  "prompt": "تدخل الصفوف مجانا.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "الدخول مجاني للصفوف."
+                }
+              }
+            },
+            {
+              "id": "oesd-b2-m01-hoeren-1-2",
+              "prompt": "Eine Anmeldung ist nur für Schulklassen nötig.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "Beide Gruppen müssen sich anmelden.",
+              "evidence": "Beide Gruppen müssen sich anmelden.",
+              "translations": {
+                "fr": {
+                  "prompt": "Seules les classes doivent s’inscrire.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Les deux groupes doivent s’inscrire."
+                },
+                "en": {
+                  "prompt": "Only classes need to register.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Both groups must register."
+                },
+                "ar": {
+                  "prompt": "التسجيل مطلوب للصفوف فقط.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "يجب تسجيل المجموعتين."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Listen and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Im neuen Stadtlabor können Schulklassen kostenlos experimentieren. Einzelpersonen zahlen fünf Euro. Eine Anmeldung ist für beide Gruppen erforderlich. Der Samstag ist ausschließlich für Einzelbesucher reserviert.",
+          "audio_translations": {
+            "fr": "Dans le nouveau laboratoire urbain, les classes expérimentent gratuitement. Les visiteurs individuels paient cinq euros. Tous doivent s’inscrire. Le samedi est réservé aux visiteurs individuels.",
+            "en": "School classes can experiment free of charge in the new city lab. Individuals pay five euros. Both groups must register. Saturdays are reserved for individual visitors.",
+            "ar": "تجرب الصفوف مجانا في مختبر المدينة الجديد. يدفع الزوار الأفراد خمسة يورو. يلزم التسجيل للجميع ويخصص السبت للأفراد فقط."
+          },
+          "audio_exam": {
+            "listen_count": 2,
+            "preparation_seconds": 30
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Auskunftsgespräch",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-hoeren-2-1",
+              "prompt": "Wann ist die Abholung möglich?",
+              "options": [
+                "Donnerstag ab 10 Uhr",
+                "Mittwoch ab 8 Uhr",
+                "Freitag ab 12 Uhr"
+              ],
+              "answer": 0,
+              "why": "B nennt Donnerstag ab zehn Uhr.",
+              "evidence": "B nennt Donnerstag ab zehn Uhr.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quand peut-on le récupérer ?",
+                  "options": [
+                    "Jeudi dès 10 h",
+                    "Mercredi dès 8 h",
+                    "Vendredi dès midi"
+                  ],
+                  "why": "B indique jeudi dès 10 h."
+                },
+                "en": {
+                  "prompt": "When can it be collected?",
+                  "options": [
+                    "Thursday from 10",
+                    "Wednesday from 8",
+                    "Friday from 12"
+                  ],
+                  "why": "B says Thursday from 10."
+                },
+                "ar": {
+                  "prompt": "متى يمكن الاستلام؟",
+                  "options": [
+                    "الخميس من العاشرة",
+                    "الأربعاء من الثامنة",
+                    "الجمعة من الظهر"
+                  ],
+                  "why": "يذكر ب الخميس من العاشرة."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Listen and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "A: Wann kann ich das Gerät abholen?\nB: Am Donnerstag ab zehn Uhr. Die Ausleihe kostet für Mitglieder nichts. Ohne Mitgliedschaft sind es acht Euro pro Tag.\nA: Ich bin Mitglied. Muss ich den Ausweis mitbringen?\nB: Ja, unbedingt.",
+          "audio_translations": {
+            "fr": "A : Quand récupérer l’appareil ?\nB : Jeudi dès 10 h. Le prêt est gratuit pour les membres, sinon huit euros par jour.\nA : Je suis membre. Faut-il apporter ma carte ?\nB : Oui, absolument.",
+            "en": "A: When can I collect the device?\nB: Thursday from 10. Borrowing is free for members, otherwise eight euros a day.\nA: I am a member. Must I bring my card?\nB: Yes, definitely.",
+            "ar": "أ: متى أستلم الجهاز؟\nب: الخميس من العاشرة. الإعارة مجانية للأعضاء وإلا فثمانية يورو يوميا.\nأ: أنا عضو. هل أحضر البطاقة؟\nب: نعم بالتأكيد."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M01",
+      "skill": "schreiben",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Formelles E-Mail",
+          "instruction": "Sie haben sich für einen Fachkurs angemeldet, dessen Termin nun verschoben wurde. Schreiben Sie an das Kursbüro. Erklären Sie, warum Sie am neuen Termin nicht teilnehmen können, bitten Sie um eine Alternative und fragen Sie nach einer Erstattung.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-schreiben-1",
+              "prompt": "Sie haben sich für einen Fachkurs angemeldet, dessen Termin nun verschoben wurde. Schreiben Sie an das Kursbüro. Erklären Sie, warum Sie am neuen Termin nicht teilnehmen können, bitten Sie um eine Alternative und fragen Sie nach einer Erstattung.",
+              "options": [],
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Kohärenz und Aufbau",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Votre formation a changé de date. Écrivez au bureau : expliquez pourquoi vous ne pouvez pas venir, demandez une alternative et un remboursement éventuel."
+                },
+                "en": {
+                  "prompt": "Your course has been rescheduled. Write to the course office explaining why you cannot attend, asking for an alternative and a possible refund."
+                },
+                "ar": {
+                  "prompt": "تغير موعد دورتك. اكتب إلى المكتب موضحا سبب عدم قدرتك على الحضور واطلب بديلا واسأل عن استرداد الرسوم."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Votre formation a changé de date. Écrivez au bureau : expliquez pourquoi vous ne pouvez pas venir, demandez une alternative et un remboursement éventuel."
+            },
+            "en": {
+              "instruction": "Your course has been rescheduled. Write to the course office explaining why you cannot attend, asking for an alternative and a possible refund."
+            },
+            "ar": {
+              "instruction": "تغير موعد دورتك. اكتب إلى المكتب موضحا سبب عدم قدرتك على الحضور واطلب بديلا واسأل عن استرداد الرسوم."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Stellungnahme",
+          "instruction": "Nehmen Sie schriftlich Stellung zur Frage, ob Innenstädte mehr öffentliche Grünflächen brauchen. Begründen Sie Ihre Ansicht mit Beispielen, berücksichtigen Sie Gegenargumente und ziehen Sie ein Fazit.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-schreiben-2",
+              "prompt": "Nehmen Sie schriftlich Stellung zur Frage, ob Innenstädte mehr öffentliche Grünflächen brauchen. Begründen Sie Ihre Ansicht mit Beispielen, berücksichtigen Sie Gegenargumente und ziehen Sie ein Fazit.",
+              "options": [],
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Kohärenz und Aufbau",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Rédigez un avis sur le besoin de davantage d’espaces verts en ville. Justifiez avec des exemples, considérez les objections et concluez."
+                },
+                "en": {
+                  "prompt": "Write an argument on whether city centres need more public green space. Support your view with examples, consider objections and conclude."
+                },
+                "ar": {
+                  "prompt": "اكتب رأيا حول حاجة وسط المدن إلى مزيد من المساحات الخضراء. علل بأمثلة وراع الحجج المضادة واختم."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Rédigez un avis sur le besoin de davantage d’espaces verts en ville. Justifiez avec des exemples, considérez les objections et concluez."
+            },
+            "en": {
+              "instruction": "Write an argument on whether city centres need more public green space. Support your view with examples, consider objections and conclude."
+            },
+            "ar": {
+              "instruction": "اكتب رأيا حول حاجة وسط المدن إلى مزيد من المساحات الخضراء. علل بأمثلة وراع الحجج المضادة واختم."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M01",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Aufgabe 1 · Informationsgespräch",
+          "instruction": "Sie interessieren sich für einen Weiterbildungskurs. Fragen Sie nach Ablauf, Kosten und Voraussetzungen. Erklären Sie Ihre Ziele und reagieren Sie auf Rückfragen.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-sprechen-1",
+              "prompt": "Sie interessieren sich für einen Weiterbildungskurs. Fragen Sie nach Ablauf, Kosten und Voraussetzungen. Erklären Sie Ihre Ziele und reagieren Sie auf Rückfragen.",
+              "options": [],
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Interaktion",
+                "Wortschatz und Grammatik",
+                "Aussprache und Flüssigkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous vous intéressez à une formation. Demandez son déroulement, son prix et ses prérequis. Expliquez vos objectifs et répondez aux questions."
+                },
+                "en": {
+                  "prompt": "You are interested in a course. Ask about its schedule, cost and requirements. Explain your goals and answer follow-up questions."
+                },
+                "ar": {
+                  "prompt": "تهتم بدورة تدريبية. اسأل عن البرنامج والتكلفة والشروط واشرح أهدافك وأجب عن الأسئلة."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Vous vous intéressez à une formation. Demandez son déroulement, son prix et ses prérequis. Expliquez vos objectifs et répondez aux questions."
+            },
+            "en": {
+              "instruction": "You are interested in a course. Ask about its schedule, cost and requirements. Explain your goals and answer follow-up questions."
+            },
+            "ar": {
+              "instruction": "تهتم بدورة تدريبية. اسأل عن البرنامج والتكلفة والشروط واشرح أهدافك وأجب عن الأسئلة."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 2 · Bildbesprechung",
+          "instruction": "Stellen Sie sich ein Foto eines überfüllten Bahnhofs vor. Beschreiben Sie die Szene, deuten Sie die Situation und berichten Sie von eigenen Erfahrungen mit Bahnreisen.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-sprechen-2",
+              "prompt": "Stellen Sie sich ein Foto eines überfüllten Bahnhofs vor. Beschreiben Sie die Szene, deuten Sie die Situation und berichten Sie von eigenen Erfahrungen mit Bahnreisen.",
+              "options": [],
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Interaktion",
+                "Wortschatz und Grammatik",
+                "Aussprache und Flüssigkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Imaginez une photo d’une gare bondée. Décrivez la scène, interprétez la situation et parlez de vos expériences en train."
+                },
+                "en": {
+                  "prompt": "Imagine a photo of a crowded station. Describe and interpret the scene and discuss your own rail travel experiences."
+                },
+                "ar": {
+                  "prompt": "تخيل صورة لمحطة مزدحمة. صف المشهد وفسر الموقف واحك عن تجاربك في السفر بالقطار."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Imaginez une photo d’une gare bondée. Décrivez la scène, interprétez la situation et parlez de vos expériences en train."
+            },
+            "en": {
+              "instruction": "Imagine a photo of a crowded station. Describe and interpret the scene and discuss your own rail travel experiences."
+            },
+            "ar": {
+              "instruction": "تخيل صورة لمحطة مزدحمة. صف المشهد وفسر الموقف واحك عن تجاربك في السفر بالقطار."
+            }
+          }
+        },
+        {
+          "title": "Aufgabe 3 · Diskussion",
+          "instruction": "Diskutieren Sie, ob öffentliche Verkehrsmittel kostenlos sein sollten. Nennen Sie Argumente, gehen Sie auf Einwände ein und suchen Sie einen gemeinsamen Standpunkt.",
+          "questions": [
+            {
+              "id": "oesd-b2-m01-sprechen-3",
+              "prompt": "Diskutieren Sie, ob öffentliche Verkehrsmittel kostenlos sein sollten. Nennen Sie Argumente, gehen Sie auf Einwände ein und suchen Sie einen gemeinsamen Standpunkt.",
+              "options": [],
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Interaktion",
+                "Wortschatz und Grammatik",
+                "Aussprache und Flüssigkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de la gratuité des transports publics. Donnez des arguments, répondez aux objections et cherchez un point commun."
+                },
+                "en": {
+                  "prompt": "Discuss whether public transport should be free. Give arguments, address objections and seek common ground."
+                },
+                "ar": {
+                  "prompt": "ناقش مجانية النقل العام. قدم حججا ورد على الاعتراضات وابحث عن موقف مشترك."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Discutez de la gratuité des transports publics. Donnez des arguments, répondez aux objections et cherchez un point commun."
+            },
+            "en": {
+              "instruction": "Discuss whether public transport should be free. Give arguments, address objections and seek common ground."
+            },
+            "ar": {
+              "instruction": "ناقش مجانية النقل العام. قدم حججا ورد على الاعتراضات وابحث عن موقف مشترك."
+            }
+          }
+        }
+      ]
+    }
+  },
+  "telc": {
+    "lesen": {
+      "title": "lesen · B2 · M01",
+      "skill": "lesen",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 1 · Überschriften",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-lesen-1-1",
+              "prompt": "Welche Überschrift passt zum Text?",
+              "options": [
+                " Reparatur statt Neukauf",
+                "Neue Buslinie",
+                "Längere Ferien"
+              ],
+              "answer": 0,
+              "why": "Der Text beschreibt die Reparatur alter Geräte.",
+              "evidence": "Der Text beschreibt die Reparatur alter Geräte.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quel titre convient au texte ?",
+                  "options": [
+                    "Réparer plutôt que racheter",
+                    "Nouvelle ligne de bus",
+                    "Vacances plus longues"
+                  ],
+                  "why": "Le texte décrit la réparation d’appareils anciens."
+                },
+                "en": {
+                  "prompt": "Which heading fits the text?",
+                  "options": [
+                    "Repair instead of replacement",
+                    "New bus route",
+                    "Longer holidays"
+                  ],
+                  "why": "The text describes repairing old devices."
+                },
+                "ar": {
+                  "prompt": "أي عنوان يناسب النص؟",
+                  "options": [
+                    "الإصلاح بدل الشراء",
+                    "خط حافلات جديد",
+                    "عطلات أطول"
+                  ],
+                  "why": "يصف النص إصلاح الأجهزة القديمة."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "Le jeudi, des bénévoles aident à réparer les appareils. Les visiteurs paient les pièces."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "On Thursdays volunteers help repair broken devices. Visitors pay for spare parts."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "يساعد متطوعون كل خميس في إصلاح الأجهزة ويدفع الزوار ثمن القطع."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Ein Abend im Reparaturcafé",
+              "body": "Jeden Donnerstag helfen Ehrenamtliche dabei, defekte Geräte wieder zum Laufen zu bringen. Ersatzteile bezahlen die Besucher selbst."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Detailverstehen",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-lesen-2-1",
+              "prompt": "Was ändert sich ab Mai?",
+              "options": [
+                "Die Öffnungszeit",
+                "Der Eintrittspreis",
+                "Der Standort"
+              ],
+              "answer": 0,
+              "why": "Ab Mai öffnet das Bad eine Stunde früher.",
+              "evidence": "Ab Mai öffnet das Bad eine Stunde früher.",
+              "translations": {
+                "fr": {
+                  "prompt": "Que change-t-il en mai ?",
+                  "options": [
+                    "Les horaires",
+                    "Le tarif d’entrée",
+                    "Le lieu"
+                  ],
+                  "why": "Dès mai, la piscine ouvre une heure plus tôt."
+                },
+                "en": {
+                  "prompt": "What changes in May?",
+                  "options": [
+                    "Opening hours",
+                    "Admission price",
+                    "Location"
+                  ],
+                  "why": "From May the pool opens an hour earlier."
+                },
+                "ar": {
+                  "prompt": "ما الذي يتغير في مايو؟",
+                  "options": [
+                    "ساعات العمل",
+                    "سعر الدخول",
+                    "الموقع"
+                  ],
+                  "why": "يفتح المسبح في مايو أبكر بساعة."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "Dès mai, la piscine ouvre à 7 h au lieu de 8 h en semaine. Les prix restent identiques."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "From May the pool opens at 7 instead of 8 on weekdays. Prices remain unchanged."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "من مايو يفتح المسبح الساعة السابعة بدل الثامنة أيام العمل وتبقى الأسعار كما هي."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Mitteilung des Schwimmbads",
+              "body": "Ab Mai öffnet das Schwimmbad werktags bereits um 7 Uhr statt um 8 Uhr. Die Eintrittspreise bleiben gleich."
+            }
+          ]
+        },
+        {
+          "title": "Teil 3 · Anzeigen",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-lesen-3-1",
+              "prompt": "Welches Angebot passt zu einer Person, die abends Deutsch lernen möchte?",
+              "options": [
+                "A · Deutschkurs dienstags um 19 Uhr",
+                "B · Englischkurs samstags",
+                "C · Lesekreis morgens"
+              ],
+              "answer": 0,
+              "why": "Nur A bietet Deutsch am Abend.",
+              "evidence": "Nur A bietet Deutsch am Abend.",
+              "translations": {
+                "fr": {
+                  "prompt": "Quelle offre convient pour apprendre l’allemand le soir ?",
+                  "options": [
+                    "A · Allemand mardi à 19 h",
+                    "B · Anglais le samedi",
+                    "C · Lecture le matin"
+                  ],
+                  "why": "Seule A propose l’allemand le soir."
+                },
+                "en": {
+                  "prompt": "Which offer suits someone wanting evening German lessons?",
+                  "options": [
+                    "A · German Tuesday at 7 pm",
+                    "B · English on Saturdays",
+                    "C · Reading group in the morning"
+                  ],
+                  "why": "Only A offers evening German."
+                },
+                "ar": {
+                  "prompt": "أي عرض يناسب تعلم الألمانية مساء؟",
+                  "options": [
+                    "أ · الألمانية الثلاثاء السابعة مساء",
+                    "ب · الإنجليزية السبت",
+                    "ج · نادي القراءة صباحا"
+                  ],
+                  "why": "العرض أ وحده يقدم الألمانية مساء."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "Allemand B2 mardi 19 h au centre.",
+                "Anglais B2 samedi 10 h.",
+                "Lecture mercredi 9 h."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "German B2 Tuesday 7 pm at the centre.",
+                "English B2 Saturday 10 am.",
+                "Reading group Wednesday 9 am."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "الألمانية B2 الثلاثاء السابعة في المركز.",
+                "الإنجليزية B2 السبت العاشرة.",
+                "نادي القراءة الأربعاء التاسعة."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Anzeige A",
+              "body": "Deutsch B2: Dienstag 19 Uhr, Kurs im Bildungszentrum."
+            },
+            {
+              "title": "Anzeige B",
+              "body": "Englisch B2: Samstag 10 Uhr."
+            },
+            {
+              "title": "Anzeige C",
+              "body": "Lesekreis: Mittwoch 9 Uhr."
+            }
+          ]
+        }
+      ]
+    },
+    "sprachbausteine": {
+      "title": "sprachbausteine · B2 · M01",
+      "skill": "sprachbausteine",
+      "minutes": 90,
+      "parts": [
+        {
+          "title": "Teil 1 · Grammatik",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-sprachbausteine-1-1",
+              "prompt": "Ich bleibe zu Hause, ___ ich krank bin.",
+              "options": [
+                "weil",
+                "obwohl",
+                "damit"
+              ],
+              "answer": 0,
+              "why": "Weil gibt den Grund an.",
+              "evidence": "Weil gibt den Grund an.",
+              "translations": {
+                "fr": {
+                  "prompt": "Je reste chez moi parce que je suis malade.",
+                  "options": [
+                    "parce que",
+                    "bien que",
+                    "afin que"
+                  ],
+                  "why": "Weil indique la cause."
+                },
+                "en": {
+                  "prompt": "I stay home because I am ill.",
+                  "options": [
+                    "because",
+                    "although",
+                    "so that"
+                  ],
+                  "why": "Weil gives the reason."
+                },
+                "ar": {
+                  "prompt": "أبقى في المنزل لأنني مريض.",
+                  "options": [
+                    "لأن",
+                    "رغم أن",
+                    "لكي"
+                  ],
+                  "why": "تدل weil على السبب."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Wortschatz",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-sprachbausteine-2-1",
+              "prompt": "Bitte nehmen Sie Rücksicht ___ die Nachbarn.",
+              "options": [
+                "an",
+                "auf",
+                "mit"
+              ],
+              "answer": 1,
+              "why": "Die feste Verbindung lautet Rücksicht auf jemanden nehmen.",
+              "evidence": "Die feste Verbindung lautet Rücksicht auf jemanden nehmen.",
+              "translations": {
+                "fr": {
+                  "prompt": "Veuillez tenir compte des voisins.",
+                  "options": [
+                    "an",
+                    "auf",
+                    "mit"
+                  ],
+                  "why": "La construction fixe est Rücksicht auf jemanden nehmen."
+                },
+                "en": {
+                  "prompt": "Please show consideration for the neighbours.",
+                  "options": [
+                    "an",
+                    "auf",
+                    "mit"
+                  ],
+                  "why": "The fixed expression takes auf."
+                },
+                "ar": {
+                  "prompt": "يرجى مراعاة الجيران.",
+                  "options": [
+                    "an",
+                    "auf",
+                    "mit"
+                  ],
+                  "why": "التعبير الثابت يستعمل auf."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة."
+            }
+          }
+        },
+        {
+          "title": "Teil 1 · Grammatik im Zusammenhang",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-sprachbausteine-3-1",
+              "prompt": "Die Leitung bittet darum, dass alle den Bericht bis Freitag ___.",
+              "options": [
+                "abgeben",
+                "abzugeben",
+                "abgegeben"
+              ],
+              "answer": 0,
+              "why": "Im dass-Satz steht das finite Verb am Ende.",
+              "evidence": "Im dass-Satz steht das finite Verb am Ende.",
+              "translations": {
+                "fr": {
+                  "prompt": "La direction demande que tous ___ le rapport avant vendredi.",
+                  "options": [
+                    "remettent",
+                    "à remettre",
+                    "remis"
+                  ],
+                  "why": "Dans une subordonnée avec dass, le verbe conjugué est à la fin."
+                },
+                "en": {
+                  "prompt": "Management asks everyone to ___ the report by Friday.",
+                  "options": [
+                    "submit",
+                    "to submit",
+                    "submitted"
+                  ],
+                  "why": "In a dass clause the finite verb goes at the end."
+                },
+                "ar": {
+                  "prompt": "تطلب الإدارة أن ___ الجميع التقرير بحلول الجمعة.",
+                  "options": [
+                    "يسلموا",
+                    "تسليم",
+                    "سلم"
+                  ],
+                  "why": "في جملة dass يأتي الفعل المصرف في النهاية."
+                }
+              }
+            },
+            {
+              "id": "telc-b2-m01-sprachbausteine-3-2",
+              "prompt": "Obwohl die Frist knapp ist, ___ wir die Unterlagen rechtzeitig fertig.",
+              "options": [
+                "werden",
+                "wurden",
+                "würden"
+              ],
+              "answer": 0,
+              "why": "Werden … fertig bildet hier das Futur mit dem trennbaren Ausdruck fertig werden.",
+              "evidence": "Werden … fertig bildet hier das Futur mit dem trennbaren Ausdruck fertig werden.",
+              "translations": {
+                "fr": {
+                  "prompt": "Bien que le délai soit court, nous ___ les documents à temps.",
+                  "options": [
+                    "allons",
+                    "avons été",
+                    "ferions"
+                  ],
+                  "why": "Werden … fertig exprime ici le futur."
+                },
+                "en": {
+                  "prompt": "Although the deadline is tight, we ___ the documents on time.",
+                  "options": [
+                    "will get",
+                    "were",
+                    "would"
+                  ],
+                  "why": "Werden … fertig expresses the future here."
+                },
+                "ar": {
+                  "prompt": "رغم ضيق المهلة فإننا ___ الوثائق في الوقت المناسب.",
+                  "options": [
+                    "سننجز",
+                    "كنا",
+                    "كنا سن"
+                  ],
+                  "why": "يعبر werden … fertig هنا عن المستقبل."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "La direction demande les rapports avant vendredi. Malgré le délai court, nous finirons les documents à temps."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "Management asks everyone to submit the report by Friday. Although time is short, we will finish the documents on time."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "تطلب الإدارة تسليم التقرير بحلول الجمعة. رغم ضيق المهلة سننهي الوثائق في الوقت المناسب."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Aus dem Projektbüro",
+              "body": "Die Leitung bittet darum, dass alle den Bericht bis Freitag abgeben. Obwohl die Frist knapp ist, werden wir die Unterlagen rechtzeitig fertig."
+            }
+          ]
+        },
+        {
+          "title": "Teil 2 · Wortschatz im Zusammenhang",
+          "instruction": "Lesen Sie den Text und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-sprachbausteine-4-1",
+              "prompt": "Wir müssen bei der Planung die Kosten in ___ ziehen.",
+              "options": [
+                "Betracht",
+                "Erfahrung",
+                "Ordnung"
+              ],
+              "answer": 0,
+              "why": "Die feste Verbindung lautet etwas in Betracht ziehen.",
+              "evidence": "Die feste Verbindung lautet etwas in Betracht ziehen.",
+              "translations": {
+                "fr": {
+                  "prompt": "Dans la planification, nous devons ___ les coûts.",
+                  "options": [
+                    "considération",
+                    "expérience",
+                    "ordre"
+                  ],
+                  "why": "L’expression fixe est etwas in Betracht ziehen."
+                },
+                "en": {
+                  "prompt": "In planning we must ___ the costs into account.",
+                  "options": [
+                    "take",
+                    "experience",
+                    "order"
+                  ],
+                  "why": "The fixed expression is etwas in Betracht ziehen."
+                },
+                "ar": {
+                  "prompt": "في التخطيط يجب أن ___ التكاليف في الاعتبار.",
+                  "options": [
+                    "نأخذ",
+                    "خبرة",
+                    "ترتيب"
+                  ],
+                  "why": "التعبير الثابت هو etwas in Betracht ziehen."
+                }
+              }
+            },
+            {
+              "id": "telc-b2-m01-sprachbausteine-4-2",
+              "prompt": "Die Kosten sind gestiegen; ___ verzichten wir auf den Druck.",
+              "options": [
+                "deshalb",
+                "dennoch",
+                "sobald"
+              ],
+              "answer": 0,
+              "why": "Deshalb verbindet Ursache und Folge.",
+              "evidence": "Deshalb verbindet Ursache und Folge.",
+              "translations": {
+                "fr": {
+                  "prompt": "Les coûts ont augmenté ; ___ nous renonçons à l’impression.",
+                  "options": [
+                    "donc",
+                    "néanmoins",
+                    "dès que"
+                  ],
+                  "why": "Deshalb relie la cause à la conséquence."
+                },
+                "en": {
+                  "prompt": "Costs have risen; ___ we will forgo printing.",
+                  "options": [
+                    "therefore",
+                    "nevertheless",
+                    "as soon as"
+                  ],
+                  "why": "Deshalb links cause and effect."
+                },
+                "ar": {
+                  "prompt": "ارتفعت التكاليف، لذا نستغني عن الطباعة.",
+                  "options": [
+                    "لذلك",
+                    "مع ذلك",
+                    "بمجرد"
+                  ],
+                  "why": "تربط deshalb السبب بالنتيجة."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Lisez le texte et choisissez la bonne réponse.",
+              "texts": [
+                "Nous devons tenir compte des coûts. Ils ont augmenté ; nous renonçons donc à l’impression."
+              ]
+            },
+            "en": {
+              "instruction": "Read the text and choose the correct answer.",
+              "texts": [
+                "We must consider costs. They have risen, so we will forgo printing."
+              ]
+            },
+            "ar": {
+              "instruction": "اقرأ النص واختر الإجابة المناسبة.",
+              "texts": [
+                "يجب مراعاة التكاليف. ارتفعت لذلك نستغني عن الطباعة."
+              ]
+            }
+          },
+          "texts": [
+            {
+              "title": "Kostenplanung",
+              "body": "Wir müssen bei der Planung die Kosten in Betracht ziehen. Die Kosten sind gestiegen; deshalb verzichten wir auf den Druck."
+            }
+          ]
+        }
+      ]
+    },
+    "hoeren": {
+      "title": "hoeren · B2 · M01",
+      "skill": "hoeren",
+      "minutes": 20,
+      "parts": [
+        {
+          "title": "Teil 1 · Meldung",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-hoeren-1-1",
+              "prompt": "Ein Ersatzbus fährt ab dem Bahnhof.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 0,
+              "why": "Der Bus startet am Bahnhof.",
+              "evidence": "Der Bus startet am Bahnhof.",
+              "translations": {
+                "fr": {
+                  "prompt": "Un bus part de la gare.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le bus part de la gare."
+                },
+                "en": {
+                  "prompt": "A replacement bus leaves from the station.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "The bus starts at the station."
+                },
+                "ar": {
+                  "prompt": "تنطلق حافلة بديلة من المحطة.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "تنطلق الحافلة من المحطة."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Listen and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Die Fähre nach Lindenau fällt heute aus. Ein Ersatzbus fährt ab dem Bahnhof.",
+          "audio_translations": {
+            "fr": "Le ferry pour Lindenau est annulé aujourd’hui. Un bus part de la gare.",
+            "en": "Today’s ferry to Lindenau is cancelled. A replacement bus leaves from the station.",
+            "ar": "ألغيت عبّارة ليندناو اليوم. تنطلق حافلة بديلة من المحطة."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        },
+        {
+          "title": "Teil 2 · Bericht",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-hoeren-2-1",
+              "prompt": "Auch vormittags kamen mehr Besucher.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "Vormittags blieb die Zahl gleich.",
+              "evidence": "Vormittags blieb die Zahl gleich.",
+              "translations": {
+                "fr": {
+                  "prompt": "Les visites du matin ont aussi augmenté.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "Le nombre du matin est resté stable."
+                },
+                "en": {
+                  "prompt": "Morning visits also increased.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Morning numbers stayed the same."
+                },
+                "ar": {
+                  "prompt": "زاد زوار الصباح أيضا.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "بقي عدد زوار الصباح ثابتا."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Listen and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Die Gemeinde testet seit Januar eine längere Öffnung der Bibliothek. Die Zahl der Besucher am Abend stieg, während sie am Vormittag gleich blieb. Im Juni entscheidet der Rat über die Fortsetzung.",
+          "audio_translations": {
+            "fr": "La commune teste depuis janvier une ouverture prolongée. Les visites du soir ont augmenté, celles du matin sont stables. Le conseil décidera en juin.",
+            "en": "Since January the town has tested longer library hours. Evening visits rose while morning visits stayed level. The council decides in June whether to continue.",
+            "ar": "تختبر البلدية منذ يناير تمديد ساعات المكتبة. زاد زوار المساء وثبت عدد زوار الصباح. يقرر المجلس في يونيو."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        },
+        {
+          "title": "Teil 3 · Durchsage",
+          "instruction": "Hören Sie zu und wählen Sie die passende Antwort.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-hoeren-3-1",
+              "prompt": "Man muss sich vorher anmelden.",
+              "options": [
+                "Richtig",
+                "Falsch"
+              ],
+              "answer": 1,
+              "why": "Eine Anmeldung ist nicht nötig.",
+              "evidence": "Eine Anmeldung ist nicht nötig.",
+              "translations": {
+                "fr": {
+                  "prompt": "Il faut s’inscrire avant.",
+                  "options": [
+                    "Vrai",
+                    "Faux"
+                  ],
+                  "why": "L’inscription n’est pas nécessaire."
+                },
+                "en": {
+                  "prompt": "You must register in advance.",
+                  "options": [
+                    "True",
+                    "False"
+                  ],
+                  "why": "Registration is not required."
+                },
+                "ar": {
+                  "prompt": "يجب التسجيل مسبقا.",
+                  "options": [
+                    "صحيح",
+                    "خطأ"
+                  ],
+                  "why": "التسجيل غير مطلوب."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Écoutez et choisissez la bonne réponse."
+            },
+            "en": {
+              "instruction": "Listen and choose the correct answer."
+            },
+            "ar": {
+              "instruction": "استمع واختر الإجابة المناسبة."
+            }
+          },
+          "audio_transcript": "Der Vortrag beginnt nicht im Saal Nord, sondern im zweiten Stock. Die Teilnahme ist kostenlos, eine Anmeldung ist nicht nötig.",
+          "audio_translations": {
+            "fr": "La conférence a lieu au deuxième étage, pas dans la salle Nord. Elle est gratuite et sans inscription.",
+            "en": "The talk is on the second floor, not in the North hall. It is free and needs no registration.",
+            "ar": "تبدأ المحاضرة في الطابق الثاني وليس القاعة الشمالية. الدخول مجاني دون تسجيل."
+          },
+          "audio_exam": {
+            "listen_count": 1,
+            "preparation_seconds": 30
+          }
+        }
+      ]
+    },
+    "schreiben": {
+      "title": "schreiben · B2 · M01",
+      "skill": "schreiben",
+      "minutes": 30,
+      "parts": [
+        {
+          "title": "Schriftlicher Ausdruck · E-Mail",
+          "instruction": "Sie haben einen Sprachkurs gebucht. Wegen geänderter Arbeitszeiten können Sie nicht mehr teilnehmen. Schreiben Sie an das Kursbüro eine halbformelle E-Mail. Erklären Sie die Änderung, fragen Sie nach einem anderen Kurs und bitten Sie um eine Rückmeldung.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-schreiben-1",
+              "prompt": "Sie haben einen Sprachkurs gebucht. Wegen geänderter Arbeitszeiten können Sie nicht mehr teilnehmen. Schreiben Sie an das Kursbüro eine halbformelle E-Mail. Erklären Sie die Änderung, fragen Sie nach einem anderen Kurs und bitten Sie um eine Rückmeldung.",
+              "options": [],
+              "response_type": "text",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Kohärenz und Aufbau",
+                "Wortschatz",
+                "Grammatik und Verständlichkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Vous avez réservé un cours de langue mais vos horaires changent. Écrivez un courriel semi-formel au bureau : expliquez, demandez un autre cours et une réponse."
+                },
+                "en": {
+                  "prompt": "You booked a language course but your work hours changed. Write a semi-formal email explaining the change, asking about another course and requesting a reply."
+                },
+                "ar": {
+                  "prompt": "سجلت في دورة لغة لكن ساعات عملك تغيرت. اكتب رسالة شبه رسمية تشرح التغيير وتسأل عن دورة أخرى وتطلب ردا."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Vous avez réservé un cours de langue mais vos horaires changent. Écrivez un courriel semi-formel au bureau : expliquez, demandez un autre cours et une réponse."
+            },
+            "en": {
+              "instruction": "You booked a language course but your work hours changed. Write a semi-formal email explaining the change, asking about another course and requesting a reply."
+            },
+            "ar": {
+              "instruction": "سجلت في دورة لغة لكن ساعات عملك تغيرت. اكتب رسالة شبه رسمية تشرح التغيير وتسأل عن دورة أخرى وتطلب ردا."
+            }
+          }
+        }
+      ]
+    },
+    "sprechen": {
+      "title": "sprechen · B2 · M01",
+      "skill": "sprechen",
+      "minutes": 15,
+      "parts": [
+        {
+          "title": "Teil 1 · Erfahrungen",
+          "instruction": "Berichten Sie von einer Weiterbildung, die Sie besucht haben oder besuchen möchten. Beschreiben Sie Anlass, Verlauf und Nutzen. Stellen Sie Ihrem Partner Fragen.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-sprechen-1",
+              "prompt": "Berichten Sie von einer Weiterbildung, die Sie besucht haben oder besuchen möchten. Beschreiben Sie Anlass, Verlauf und Nutzen. Stellen Sie Ihrem Partner Fragen.",
+              "options": [],
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Interaktion",
+                "Wortschatz und Grammatik",
+                "Aussprache und Flüssigkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Parlez d’une formation suivie ou envisagée. Décrivez les raisons, le déroulement et l’utilité. Posez des questions à votre partenaire."
+                },
+                "en": {
+                  "prompt": "Describe a course you attended or want to attend. Explain the reason, experience and benefits. Ask your partner questions."
+                },
+                "ar": {
+                  "prompt": "تحدث عن دورة حضرتها أو تريد حضورها. صف السبب والسير والفائدة واسأل شريكك."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Parlez d’une formation suivie ou envisagée. Décrivez les raisons, le déroulement et l’utilité. Posez des questions à votre partenaire."
+            },
+            "en": {
+              "instruction": "Describe a course you attended or want to attend. Explain the reason, experience and benefits. Ask your partner questions."
+            },
+            "ar": {
+              "instruction": "تحدث عن دورة حضرتها أو تريد حضورها. صف السبب والسير والفائدة واسأل شريكك."
+            }
+          }
+        },
+        {
+          "title": "Teil 2 · Diskussion",
+          "instruction": "Diskutieren Sie die Aussage: Unternehmen sollten allen Beschäftigten Weiterbildung während der Arbeitszeit ermöglichen. Begründen Sie Ihre Meinung und reagieren Sie auf Ihren Partner.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-sprechen-2",
+              "prompt": "Diskutieren Sie die Aussage: Unternehmen sollten allen Beschäftigten Weiterbildung während der Arbeitszeit ermöglichen. Begründen Sie Ihre Meinung und reagieren Sie auf Ihren Partner.",
+              "options": [],
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Interaktion",
+                "Wortschatz und Grammatik",
+                "Aussprache und Flüssigkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Discutez de cette idée : les entreprises devraient permettre la formation pendant le temps de travail. Justifiez votre avis et réagissez à votre partenaire."
+                },
+                "en": {
+                  "prompt": "Discuss whether companies should allow all employees training during working hours. Justify your view and respond to your partner."
+                },
+                "ar": {
+                  "prompt": "ناقش وجوب إتاحة التدريب أثناء العمل لجميع الموظفين. علل رأيك وتفاعل مع شريكك."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Discutez de cette idée : les entreprises devraient permettre la formation pendant le temps de travail. Justifiez votre avis et réagissez à votre partenaire."
+            },
+            "en": {
+              "instruction": "Discuss whether companies should allow all employees training during working hours. Justify your view and respond to your partner."
+            },
+            "ar": {
+              "instruction": "ناقش وجوب إتاحة التدريب أثناء العمل لجميع الموظفين. علل رأيك وتفاعل مع شريكك."
+            }
+          }
+        },
+        {
+          "title": "Teil 3 · Gemeinsam planen",
+          "instruction": "Planen Sie gemeinsam einen Informationstag zur Weiterbildung. Vereinbaren Sie Termin, Ort, Programm, Kosten und Aufgabenverteilung.",
+          "questions": [
+            {
+              "id": "telc-b2-m01-sprechen-3",
+              "prompt": "Planen Sie gemeinsam einen Informationstag zur Weiterbildung. Vereinbaren Sie Termin, Ort, Programm, Kosten und Aufgabenverteilung.",
+              "options": [],
+              "response_type": "audio",
+              "rubric": [
+                "Aufgabenerfüllung",
+                "Interaktion",
+                "Wortschatz und Grammatik",
+                "Aussprache und Flüssigkeit"
+              ],
+              "translations": {
+                "fr": {
+                  "prompt": "Organisez ensemble une journée d’information sur la formation. Décidez de la date, du lieu, du programme, du budget et des tâches."
+                },
+                "en": {
+                  "prompt": "Plan an information day on professional development together. Agree on date, venue, programme, costs and responsibilities."
+                },
+                "ar": {
+                  "prompt": "خططا معا ليوم معلومات عن التطوير المهني. اتفقا على الموعد والمكان والبرنامج والتكاليف وتوزيع المهام."
+                }
+              }
+            }
+          ],
+          "translations": {
+            "fr": {
+              "instruction": "Organisez ensemble une journée d’information sur la formation. Décidez de la date, du lieu, du programme, du budget et des tâches."
+            },
+            "en": {
+              "instruction": "Plan an information day on professional development together. Agree on date, venue, programme, costs and responsibilities."
+            },
+            "ar": {
+              "instruction": "خططا معا ليوم معلومات عن التطوير المهني. اتفقا على الموعد والمكان والبرنامج والتكاليف وتوزيع المهام."
+            }
+          }
+        }
+      ]
+    }
+  }
+}

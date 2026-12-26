@@ -1,0 +1,4045 @@
+{
+  "lesen": {
+    "skill": "lesen",
+    "title": "lesen",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Globalverstehen",
+        "instruction": "Ordnen Sie jedem Text eine Überschrift zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-1",
+            "prompt": "Text 1",
+            "options": [
+              "Die Richtlinie wird jährlich geprüft.",
+              "Abrechnung",
+              "Umbuchung",
+              "Bahnbuchung",
+              "Private Verlängerungen werden getrennt bezahlt.",
+              "Belege",
+              "Notfälle werden telefonisch gemeldet.",
+              "Hotelgrenze",
+              "Reiseantrag",
+              "Erstattungen gehen auf das Gehaltskonto."
+            ],
+            "answer": 8,
+            "why": "Die passende Antwort lautet „Reiseantrag“. Beleg: Reiseanträge müssen vorab gestellt werden.",
+            "evidence": "Reiseanträge müssen vorab gestellt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 1",
+                "options": [
+                  "La règle est revue chaque année.",
+                  "décompte",
+                  "modification",
+                  "réservation train",
+                  "Les jours privés sont payés séparément.",
+                  "justificatifs",
+                  "Les urgences sont signalées par téléphone.",
+                  "plafond hôtel",
+                  "demande voyage",
+                  "Le remboursement va au compte de salaire."
+                ],
+                "why": "La réponse correspondante est « demande voyage ». Passage : Les demandes se font à l’avance."
+              },
+              "en": {
+                "prompt": "Text 1",
+                "options": [
+                  "Policy is reviewed annually.",
+                  "settlement",
+                  "rebooking",
+                  "rail booking",
+                  "Private extensions are paid separately.",
+                  "receipts",
+                  "Emergencies are reported by phone.",
+                  "hotel ceiling",
+                  "travel request",
+                  "Refunds go to the salary account."
+                ],
+                "why": "The matching answer is « travel request ». Evidence: Travel requests must be made in advance."
+              },
+              "ar": {
+                "prompt": "النص 1",
+                "options": [
+                  "تراجع السياسة سنويا.",
+                  "التسوية",
+                  "تعديل الحجز",
+                  "حجز القطار",
+                  "تدفع الأيام الخاصة منفصلة.",
+                  "الإيصالات",
+                  "يبلغ عن الطوارئ هاتفيًا.",
+                  "سقف الفندق",
+                  "طلب السفر",
+                  "يرسل التعويض لحساب الراتب."
+                ],
+                "why": "الإجابة المطابقة هي « طلب السفر ». الدليل: تقدم طلبات السفر مسبقا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-2",
+            "prompt": "Text 2",
+            "options": [
+              "Abrechnung",
+              "Private Verlängerungen werden getrennt bezahlt.",
+              "Notfälle werden telefonisch gemeldet.",
+              "Belege",
+              "Die Richtlinie wird jährlich geprüft.",
+              "Bahnbuchung",
+              "Erstattungen gehen auf das Gehaltskonto.",
+              "Reiseantrag",
+              "Hotelgrenze",
+              "Umbuchung"
+            ],
+            "answer": 5,
+            "why": "Die passende Antwort lautet „Bahnbuchung“. Beleg: Bahnfahrten werden zentral gebucht.",
+            "evidence": "Bahnfahrten werden zentral gebucht.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 2",
+                "options": [
+                  "décompte",
+                  "Les jours privés sont payés séparément.",
+                  "Les urgences sont signalées par téléphone.",
+                  "justificatifs",
+                  "La règle est revue chaque année.",
+                  "réservation train",
+                  "Le remboursement va au compte de salaire.",
+                  "demande voyage",
+                  "plafond hôtel",
+                  "modification"
+                ],
+                "why": "La réponse correspondante est « réservation train ». Passage : Les trains sont réservés centralement."
+              },
+              "en": {
+                "prompt": "Text 2",
+                "options": [
+                  "settlement",
+                  "Private extensions are paid separately.",
+                  "Emergencies are reported by phone.",
+                  "receipts",
+                  "Policy is reviewed annually.",
+                  "rail booking",
+                  "Refunds go to the salary account.",
+                  "travel request",
+                  "hotel ceiling",
+                  "rebooking"
+                ],
+                "why": "The matching answer is « rail booking ». Evidence: Rail trips are booked centrally."
+              },
+              "ar": {
+                "prompt": "النص 2",
+                "options": [
+                  "التسوية",
+                  "تدفع الأيام الخاصة منفصلة.",
+                  "يبلغ عن الطوارئ هاتفيًا.",
+                  "الإيصالات",
+                  "تراجع السياسة سنويا.",
+                  "حجز القطار",
+                  "يرسل التعويض لحساب الراتب.",
+                  "طلب السفر",
+                  "سقف الفندق",
+                  "تعديل الحجز"
+                ],
+                "why": "الإجابة المطابقة هي « حجز القطار ». الدليل: تحجز القطارات مركزيا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-3",
+            "prompt": "Text 3",
+            "options": [
+              "Umbuchung",
+              "Die Richtlinie wird jährlich geprüft.",
+              "Belege",
+              "Erstattungen gehen auf das Gehaltskonto.",
+              "Private Verlängerungen werden getrennt bezahlt.",
+              "Abrechnung",
+              "Notfälle werden telefonisch gemeldet.",
+              "Reiseantrag",
+              "Bahnbuchung",
+              "Hotelgrenze"
+            ],
+            "answer": 9,
+            "why": "Die passende Antwort lautet „Hotelgrenze“. Beleg: Hotelkosten haben eine Obergrenze.",
+            "evidence": "Hotelkosten haben eine Obergrenze.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 3",
+                "options": [
+                  "modification",
+                  "La règle est revue chaque année.",
+                  "justificatifs",
+                  "Le remboursement va au compte de salaire.",
+                  "Les jours privés sont payés séparément.",
+                  "décompte",
+                  "Les urgences sont signalées par téléphone.",
+                  "demande voyage",
+                  "réservation train",
+                  "plafond hôtel"
+                ],
+                "why": "La réponse correspondante est « plafond hôtel ». Passage : Les hôtels ont un plafond."
+              },
+              "en": {
+                "prompt": "Text 3",
+                "options": [
+                  "rebooking",
+                  "Policy is reviewed annually.",
+                  "receipts",
+                  "Refunds go to the salary account.",
+                  "Private extensions are paid separately.",
+                  "settlement",
+                  "Emergencies are reported by phone.",
+                  "travel request",
+                  "rail booking",
+                  "hotel ceiling"
+                ],
+                "why": "The matching answer is « hotel ceiling ». Evidence: Hotels have a cost ceiling."
+              },
+              "ar": {
+                "prompt": "النص 3",
+                "options": [
+                  "تعديل الحجز",
+                  "تراجع السياسة سنويا.",
+                  "الإيصالات",
+                  "يرسل التعويض لحساب الراتب.",
+                  "تدفع الأيام الخاصة منفصلة.",
+                  "التسوية",
+                  "يبلغ عن الطوارئ هاتفيًا.",
+                  "طلب السفر",
+                  "حجز القطار",
+                  "سقف الفندق"
+                ],
+                "why": "الإجابة المطابقة هي « سقف الفندق ». الدليل: لتكاليف الفندق سقف."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-4",
+            "prompt": "Text 4",
+            "options": [
+              "Belege",
+              "Notfälle werden telefonisch gemeldet.",
+              "Private Verlängerungen werden getrennt bezahlt.",
+              "Hotelgrenze",
+              "Reiseantrag",
+              "Bahnbuchung",
+              "Umbuchung",
+              "Die Richtlinie wird jährlich geprüft.",
+              "Abrechnung",
+              "Erstattungen gehen auf das Gehaltskonto."
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Belege“. Beleg: Belege werden digital eingereicht.",
+            "evidence": "Belege werden digital eingereicht.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 4",
+                "options": [
+                  "justificatifs",
+                  "Les urgences sont signalées par téléphone.",
+                  "Les jours privés sont payés séparément.",
+                  "plafond hôtel",
+                  "demande voyage",
+                  "réservation train",
+                  "modification",
+                  "La règle est revue chaque année.",
+                  "décompte",
+                  "Le remboursement va au compte de salaire."
+                ],
+                "why": "La réponse correspondante est « justificatifs ». Passage : Les reçus sont envoyés en ligne."
+              },
+              "en": {
+                "prompt": "Text 4",
+                "options": [
+                  "receipts",
+                  "Emergencies are reported by phone.",
+                  "Private extensions are paid separately.",
+                  "hotel ceiling",
+                  "travel request",
+                  "rail booking",
+                  "rebooking",
+                  "Policy is reviewed annually.",
+                  "settlement",
+                  "Refunds go to the salary account."
+                ],
+                "why": "The matching answer is « receipts ». Evidence: Receipts are submitted digitally."
+              },
+              "ar": {
+                "prompt": "النص 4",
+                "options": [
+                  "الإيصالات",
+                  "يبلغ عن الطوارئ هاتفيًا.",
+                  "تدفع الأيام الخاصة منفصلة.",
+                  "سقف الفندق",
+                  "طلب السفر",
+                  "حجز القطار",
+                  "تعديل الحجز",
+                  "تراجع السياسة سنويا.",
+                  "التسوية",
+                  "يرسل التعويض لحساب الراتب."
+                ],
+                "why": "الإجابة المطابقة هي « الإيصالات ». الدليل: تقدم الإيصالات رقميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-5",
+            "prompt": "Text 5",
+            "options": [
+              "Private Verlängerungen werden getrennt bezahlt.",
+              "Erstattungen gehen auf das Gehaltskonto.",
+              "Umbuchung",
+              "Abrechnung",
+              "Hotelgrenze",
+              "Bahnbuchung",
+              "Reiseantrag",
+              "Notfälle werden telefonisch gemeldet.",
+              "Belege",
+              "Die Richtlinie wird jährlich geprüft."
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Umbuchung“. Beleg: Umbuchungen brauchen Freigabe.",
+            "evidence": "Umbuchungen brauchen Freigabe.",
+            "translations": {
+              "fr": {
+                "prompt": "Texte 5",
+                "options": [
+                  "Les jours privés sont payés séparément.",
+                  "Le remboursement va au compte de salaire.",
+                  "modification",
+                  "décompte",
+                  "plafond hôtel",
+                  "réservation train",
+                  "demande voyage",
+                  "Les urgences sont signalées par téléphone.",
+                  "justificatifs",
+                  "La règle est revue chaque année."
+                ],
+                "why": "La réponse correspondante est « modification ». Passage : Les modifications exigent accord."
+              },
+              "en": {
+                "prompt": "Text 5",
+                "options": [
+                  "Private extensions are paid separately.",
+                  "Refunds go to the salary account.",
+                  "rebooking",
+                  "settlement",
+                  "hotel ceiling",
+                  "rail booking",
+                  "travel request",
+                  "Emergencies are reported by phone.",
+                  "receipts",
+                  "Policy is reviewed annually."
+                ],
+                "why": "The matching answer is « rebooking ». Evidence: Rebookings need approval."
+              },
+              "ar": {
+                "prompt": "النص 5",
+                "options": [
+                  "تدفع الأيام الخاصة منفصلة.",
+                  "يرسل التعويض لحساب الراتب.",
+                  "تعديل الحجز",
+                  "التسوية",
+                  "سقف الفندق",
+                  "حجز القطار",
+                  "طلب السفر",
+                  "يبلغ عن الطوارئ هاتفيًا.",
+                  "الإيصالات",
+                  "تراجع السياسة سنويا."
+                ],
+                "why": "الإجابة المطابقة هي « تعديل الحجز ». الدليل: يتطلب تغيير الحجز موافقة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez chaque texte à un titre. Cinq restent inutilisés.",
+            "titles": [
+              "Texte 1",
+              "Texte 2",
+              "Texte 3",
+              "Texte 4",
+              "Texte 5"
+            ],
+            "texts": [
+              "Une petite entreprise a revu sa politique de voyage. Le service explique les frais personnels. Pour un court déplacement, un billet flexible peut coûter moins cher au total. L’entreprise compare aussi frais de modification et nuitées.",
+              "Les trains sont réservés centralement.",
+              "Les hôtels ont un plafond.",
+              "Les reçus sont envoyés en ligne.",
+              "Les modifications exigent accord."
+            ]
+          },
+          "en": {
+            "instruction": "Match each text to a heading. Five remain unused.",
+            "titles": [
+              "Text 1",
+              "Text 2",
+              "Text 3",
+              "Text 4",
+              "Text 5"
+            ],
+            "texts": [
+              "A small business revised its travel policy. The booking team explains which costs employees pay themselves. For short business trips a flexible ticket may cost less overall. The company also compares rebooking fees and possible overnight stays.",
+              "Rail trips are booked centrally.",
+              "Hotels have a cost ceiling.",
+              "Receipts are submitted digitally.",
+              "Rebookings need approval."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق كل نص بعنوان وتبقى خمسة.",
+            "titles": [
+              "النص 1",
+              "النص 2",
+              "النص 3",
+              "النص 4",
+              "النص 5"
+            ],
+            "texts": [
+              "راجعت شركة صغيرة سياسة السفر. يوضح المكتب النفقات التي يتحملها الموظفون. في الرحلات القصيرة قد تكون التذكرة المرنة أقل كلفة إجمالا. تقارن الشركة رسوم التغيير وتكاليف المبيت أيضا.",
+              "تحجز القطارات مركزيا.",
+              "لتكاليف الفندق سقف.",
+              "تقدم الإيصالات رقميا.",
+              "يتطلب تغيير الحجز موافقة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Text 1",
+            "body": "Ein kleiner Betrieb hat seine Reiserichtlinie überarbeitet. Die Buchungsstelle erklärt den Beschäftigten, welche Ausgaben sie selbst tragen müssen. Bei kurzen Geschäftsreisen kann eine flexible Fahrkarte trotz höherem Grundpreis günstiger sein. Die Firma vergleicht deshalb auch Umbuchungsgebühren und mögliche Übernachtungskosten."
+          },
+          {
+            "title": "Text 2",
+            "body": "Bahnfahrten werden zentral gebucht."
+          },
+          {
+            "title": "Text 3",
+            "body": "Hotelkosten haben eine Obergrenze."
+          },
+          {
+            "title": "Text 4",
+            "body": "Belege werden digital eingereicht."
+          },
+          {
+            "title": "Text 5",
+            "body": "Umbuchungen brauchen Freigabe."
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Detailverstehen",
+        "instruction": "Lesen Sie den Bericht und wählen Sie A, B oder C.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-6",
+            "prompt": "Reiseantrag",
+            "options": [
+              "Hotelkosten haben eine Obergrenze.",
+              "Umbuchungen brauchen Freigabe.",
+              "Reiseanträge müssen vorab gestellt werden."
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Reiseanträge müssen vorab gestellt werden.“. Beleg: Reiseanträge müssen vorab gestellt werden.",
+            "evidence": "Reiseanträge müssen vorab gestellt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "demande voyage",
+                "options": [
+                  "Les hôtels ont un plafond.",
+                  "Les modifications exigent accord.",
+                  "Les demandes se font à l’avance."
+                ],
+                "why": "La réponse correspondante est « Les demandes se font à l’avance. ». Passage : Les demandes se font à l’avance."
+              },
+              "en": {
+                "prompt": "travel request",
+                "options": [
+                  "Hotels have a cost ceiling.",
+                  "Rebookings need approval.",
+                  "Travel requests must be made in advance."
+                ],
+                "why": "The matching answer is « Travel requests must be made in advance. ». Evidence: Travel requests must be made in advance."
+              },
+              "ar": {
+                "prompt": "طلب السفر",
+                "options": [
+                  "لتكاليف الفندق سقف.",
+                  "يتطلب تغيير الحجز موافقة.",
+                  "تقدم طلبات السفر مسبقا."
+                ],
+                "why": "الإجابة المطابقة هي « تقدم طلبات السفر مسبقا. ». الدليل: تقدم طلبات السفر مسبقا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-7",
+            "prompt": "Bahnbuchung",
+            "options": [
+              "Belege werden digital eingereicht.",
+              "Bahnfahrten werden zentral gebucht.",
+              "Bahnfahrten buchen alle Mitarbeitenden selbst."
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Bahnfahrten werden zentral gebucht.“. Beleg: Bahnfahrten werden zentral gebucht.",
+            "evidence": "Bahnfahrten werden zentral gebucht.",
+            "translations": {
+              "fr": {
+                "prompt": "réservation train",
+                "options": [
+                  "Les reçus sont envoyés en ligne.",
+                  "Les trains sont réservés centralement.",
+                  "Chacun réserve son train soi-même."
+                ],
+                "why": "La réponse correspondante est « Les trains sont réservés centralement. ». Passage : Les trains sont réservés centralement."
+              },
+              "en": {
+                "prompt": "rail booking",
+                "options": [
+                  "Receipts are submitted digitally.",
+                  "Rail trips are booked centrally.",
+                  "Staff book their own rail trips."
+                ],
+                "why": "The matching answer is « Rail trips are booked centrally. ». Evidence: Rail trips are booked centrally."
+              },
+              "ar": {
+                "prompt": "حجز القطار",
+                "options": [
+                  "تقدم الإيصالات رقميا.",
+                  "تحجز القطارات مركزيا.",
+                  "يحجز الموظفون القطار بأنفسهم."
+                ],
+                "why": "الإجابة المطابقة هي « تحجز القطارات مركزيا. ». الدليل: تحجز القطارات مركزيا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-8",
+            "prompt": "Hotelgrenze",
+            "options": [
+              "Reiseanträge müssen vorab gestellt werden.",
+              "Umbuchungen brauchen Freigabe.",
+              "Hotelkosten haben eine Obergrenze."
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Hotelkosten haben eine Obergrenze.“. Beleg: Hotelkosten haben eine Obergrenze.",
+            "evidence": "Hotelkosten haben eine Obergrenze.",
+            "translations": {
+              "fr": {
+                "prompt": "plafond hôtel",
+                "options": [
+                  "Les demandes se font à l’avance.",
+                  "Les modifications exigent accord.",
+                  "Les hôtels ont un plafond."
+                ],
+                "why": "La réponse correspondante est « Les hôtels ont un plafond. ». Passage : Les hôtels ont un plafond."
+              },
+              "en": {
+                "prompt": "hotel ceiling",
+                "options": [
+                  "Travel requests must be made in advance.",
+                  "Rebookings need approval.",
+                  "Hotels have a cost ceiling."
+                ],
+                "why": "The matching answer is « Hotels have a cost ceiling. ». Evidence: Hotels have a cost ceiling."
+              },
+              "ar": {
+                "prompt": "سقف الفندق",
+                "options": [
+                  "تقدم طلبات السفر مسبقا.",
+                  "يتطلب تغيير الحجز موافقة.",
+                  "لتكاليف الفندق سقف."
+                ],
+                "why": "الإجابة المطابقة هي « لتكاليف الفندق سقف. ». الدليل: لتكاليف الفندق سقف."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-9",
+            "prompt": "Belege",
+            "options": [
+              "Die Abrechnung dauert höchstens zehn Tage.",
+              "Belege werden nur auf Papier eingereicht.",
+              "Belege werden digital eingereicht."
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „Belege werden digital eingereicht.“. Beleg: Belege werden digital eingereicht.",
+            "evidence": "Belege werden digital eingereicht.",
+            "translations": {
+              "fr": {
+                "prompt": "justificatifs",
+                "options": [
+                  "Le décompte prend dix jours au maximum.",
+                  "Les reçus sont remis sur papier uniquement.",
+                  "Les reçus sont envoyés en ligne."
+                ],
+                "why": "La réponse correspondante est « Les reçus sont envoyés en ligne. ». Passage : Les reçus sont envoyés en ligne."
+              },
+              "en": {
+                "prompt": "receipts",
+                "options": [
+                  "Settlement takes at most ten days.",
+                  "Receipts are submitted on paper only.",
+                  "Receipts are submitted digitally."
+                ],
+                "why": "The matching answer is « Receipts are submitted digitally. ». Evidence: Receipts are submitted digitally."
+              },
+              "ar": {
+                "prompt": "الإيصالات",
+                "options": [
+                  "تستغرق التسوية عشرة أيام كحد أقصى.",
+                  "تقدم الإيصالات ورقيا فقط.",
+                  "تقدم الإيصالات رقميا."
+                ],
+                "why": "الإجابة المطابقة هي « تقدم الإيصالات رقميا. ». الدليل: تقدم الإيصالات رقميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-10",
+            "prompt": "Umbuchung",
+            "options": [
+              "Hotelkosten haben eine Obergrenze.",
+              "Umbuchungen brauchen Freigabe.",
+              "Reiseanträge müssen vorab gestellt werden."
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Umbuchungen brauchen Freigabe.“. Beleg: Umbuchungen brauchen Freigabe.",
+            "evidence": "Umbuchungen brauchen Freigabe.",
+            "translations": {
+              "fr": {
+                "prompt": "modification",
+                "options": [
+                  "Les hôtels ont un plafond.",
+                  "Les modifications exigent accord.",
+                  "Les demandes se font à l’avance."
+                ],
+                "why": "La réponse correspondante est « Les modifications exigent accord. ». Passage : Les modifications exigent accord."
+              },
+              "en": {
+                "prompt": "rebooking",
+                "options": [
+                  "Hotels have a cost ceiling.",
+                  "Rebookings need approval.",
+                  "Travel requests must be made in advance."
+                ],
+                "why": "The matching answer is « Rebookings need approval. ». Evidence: Rebookings need approval."
+              },
+              "ar": {
+                "prompt": "تعديل الحجز",
+                "options": [
+                  "لتكاليف الفندق سقف.",
+                  "يتطلب تغيير الحجز موافقة.",
+                  "تقدم طلبات السفر مسبقا."
+                ],
+                "why": "الإجابة المطابقة هي « يتطلب تغيير الحجز موافقة. ». الدليل: يتطلب تغيير الحجز موافقة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Lisez le rapport et choisissez A, B ou C.",
+            "titles": [
+              "Voyages des petites entreprises"
+            ],
+            "texts": [
+              "Une petite entreprise a revu sa politique de voyage. Le service explique les frais personnels.\nPour un court déplacement, un billet flexible peut coûter moins cher au total. L’entreprise compare aussi frais de modification et nuitées.\nLes demandes se font à l’avance.\nLes trains sont réservés centralement.\nLes hôtels ont un plafond.\nLes reçus sont envoyés en ligne.\nLes modifications exigent accord.\nLe décompte prend dix jours au maximum."
+            ]
+          },
+          "en": {
+            "instruction": "Read the report and choose A, B or C.",
+            "titles": [
+              "Small business travel planning"
+            ],
+            "texts": [
+              "A small business revised its travel policy. The booking team explains which costs employees pay themselves.\nFor short business trips a flexible ticket may cost less overall. The company also compares rebooking fees and possible overnight stays.\nTravel requests must be made in advance.\nRail trips are booked centrally.\nHotels have a cost ceiling.\nReceipts are submitted digitally.\nRebookings need approval.\nSettlement takes at most ten days."
+            ]
+          },
+          "ar": {
+            "instruction": "اقرأ التقرير واختر A أو B أو C.",
+            "titles": [
+              "تخطيط سفر الشركات الصغيرة"
+            ],
+            "texts": [
+              "راجعت شركة صغيرة سياسة السفر. يوضح المكتب النفقات التي يتحملها الموظفون.\nفي الرحلات القصيرة قد تكون التذكرة المرنة أقل كلفة إجمالا. تقارن الشركة رسوم التغيير وتكاليف المبيت أيضا.\nتقدم طلبات السفر مسبقا.\nتحجز القطارات مركزيا.\nلتكاليف الفندق سقف.\nتقدم الإيصالات رقميا.\nيتطلب تغيير الحجز موافقة.\nتستغرق التسوية عشرة أيام كحد أقصى."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Reiseplanung für kleine Firmen",
+            "body": "Ein kleiner Betrieb hat seine Reiserichtlinie überarbeitet. Die Buchungsstelle erklärt den Beschäftigten, welche Ausgaben sie selbst tragen müssen.\nBei kurzen Geschäftsreisen kann eine flexible Fahrkarte trotz höherem Grundpreis günstiger sein. Die Firma vergleicht deshalb auch Umbuchungsgebühren und mögliche Übernachtungskosten.\nReiseanträge müssen vorab gestellt werden.\nBahnfahrten werden zentral gebucht.\nHotelkosten haben eine Obergrenze.\nBelege werden digital eingereicht.\nUmbuchungen brauchen Freigabe.\nDie Abrechnung dauert höchstens zehn Tage."
+          }
+        ]
+      },
+      {
+        "title": "Teil 3 · Selektives Verstehen",
+        "instruction": "Ordnen Sie die Situationen den Anzeigen A–L zu. Wenn keine passt, wählen Sie X.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-11",
+            "prompt": "Hotelgrenzen müssen örtliche Preise berücksichtigen.",
+            "options": [
+              "B",
+              "I",
+              "X",
+              "D",
+              "J",
+              "K",
+              "E",
+              "G",
+              "H",
+              "F",
+              "L",
+              "A",
+              "C"
+            ],
+            "answer": 9,
+            "why": "Die passende Antwort lautet „F“. Beleg: Hotelgrenzen müssen örtliche Preise berücksichtigen.",
+            "evidence": "Hotelgrenzen müssen örtliche Preise berücksichtigen.",
+            "translations": {
+              "fr": {
+                "prompt": "Les plafonds doivent suivre les prix locaux.",
+                "options": [
+                  "B",
+                  "I",
+                  "X",
+                  "D",
+                  "J",
+                  "K",
+                  "E",
+                  "G",
+                  "H",
+                  "F",
+                  "L",
+                  "A",
+                  "C"
+                ],
+                "why": "La réponse correspondante est « F ». Passage : Les plafonds doivent suivre les prix locaux."
+              },
+              "en": {
+                "prompt": "Hotel limits must reflect local prices.",
+                "options": [
+                  "B",
+                  "I",
+                  "X",
+                  "D",
+                  "J",
+                  "K",
+                  "E",
+                  "G",
+                  "H",
+                  "F",
+                  "L",
+                  "A",
+                  "C"
+                ],
+                "why": "The matching answer is « F ». Evidence: Hotel limits must reflect local prices."
+              },
+              "ar": {
+                "prompt": "ينبغي مراعاة الأسعار المحلية.",
+                "options": [
+                  "B",
+                  "I",
+                  "X",
+                  "D",
+                  "J",
+                  "K",
+                  "E",
+                  "G",
+                  "H",
+                  "F",
+                  "L",
+                  "A",
+                  "C"
+                ],
+                "why": "الإجابة المطابقة هي « F ». الدليل: ينبغي مراعاة الأسعار المحلية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-12",
+            "prompt": "Private Verlängerungen werden getrennt bezahlt.",
+            "options": [
+              "F",
+              "X",
+              "E",
+              "C",
+              "G",
+              "B",
+              "L",
+              "J",
+              "K",
+              "A",
+              "H",
+              "I",
+              "D"
+            ],
+            "answer": 5,
+            "why": "Die passende Antwort lautet „B“. Beleg: Private Verlängerungen werden getrennt bezahlt.",
+            "evidence": "Private Verlängerungen werden getrennt bezahlt.",
+            "translations": {
+              "fr": {
+                "prompt": "Les jours privés sont payés séparément.",
+                "options": [
+                  "F",
+                  "X",
+                  "E",
+                  "C",
+                  "G",
+                  "B",
+                  "L",
+                  "J",
+                  "K",
+                  "A",
+                  "H",
+                  "I",
+                  "D"
+                ],
+                "why": "La réponse correspondante est « B ». Passage : Les jours privés sont payés séparément."
+              },
+              "en": {
+                "prompt": "Private extensions are paid separately.",
+                "options": [
+                  "F",
+                  "X",
+                  "E",
+                  "C",
+                  "G",
+                  "B",
+                  "L",
+                  "J",
+                  "K",
+                  "A",
+                  "H",
+                  "I",
+                  "D"
+                ],
+                "why": "The matching answer is « B ». Evidence: Private extensions are paid separately."
+              },
+              "ar": {
+                "prompt": "تدفع الأيام الخاصة منفصلة.",
+                "options": [
+                  "F",
+                  "X",
+                  "E",
+                  "C",
+                  "G",
+                  "B",
+                  "L",
+                  "J",
+                  "K",
+                  "A",
+                  "H",
+                  "I",
+                  "D"
+                ],
+                "why": "الإجابة المطابقة هي « B ». الدليل: تدفع الأيام الخاصة منفصلة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-13",
+            "prompt": "Reiseantrag",
+            "options": [
+              "A",
+              "B",
+              "F",
+              "D",
+              "C",
+              "H",
+              "X",
+              "L",
+              "J",
+              "E",
+              "G",
+              "I",
+              "K"
+            ],
+            "answer": 5,
+            "why": "Die passende Antwort lautet „H“. Beleg: Die Reiserichtlinie liegt im Intranet.",
+            "evidence": "Die Reiserichtlinie liegt im Intranet.",
+            "translations": {
+              "fr": {
+                "prompt": "demande voyage",
+                "options": [
+                  "A",
+                  "B",
+                  "F",
+                  "D",
+                  "C",
+                  "H",
+                  "X",
+                  "L",
+                  "J",
+                  "E",
+                  "G",
+                  "I",
+                  "K"
+                ],
+                "why": "La réponse correspondante est « H ». Passage : La règle est sur l’intranet."
+              },
+              "en": {
+                "prompt": "travel request",
+                "options": [
+                  "A",
+                  "B",
+                  "F",
+                  "D",
+                  "C",
+                  "H",
+                  "X",
+                  "L",
+                  "J",
+                  "E",
+                  "G",
+                  "I",
+                  "K"
+                ],
+                "why": "The matching answer is « H ». Evidence: The policy is on the intranet."
+              },
+              "ar": {
+                "prompt": "طلب السفر",
+                "options": [
+                  "A",
+                  "B",
+                  "F",
+                  "D",
+                  "C",
+                  "H",
+                  "X",
+                  "L",
+                  "J",
+                  "E",
+                  "G",
+                  "I",
+                  "K"
+                ],
+                "why": "الإجابة المطابقة هي « H ». الدليل: تتوفر السياسة على الشبكة الداخلية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-14",
+            "prompt": "Digitale Belege brauchen sicheren Zugang.",
+            "options": [
+              "B",
+              "H",
+              "J",
+              "K",
+              "C",
+              "I",
+              "G",
+              "E",
+              "D",
+              "X",
+              "L",
+              "F",
+              "A"
+            ],
+            "answer": 3,
+            "why": "Die passende Antwort lautet „K“. Beleg: Digitale Belege brauchen sicheren Zugang.",
+            "evidence": "Digitale Belege brauchen sicheren Zugang.",
+            "translations": {
+              "fr": {
+                "prompt": "Les reçus numériques exigent un accès sûr.",
+                "options": [
+                  "B",
+                  "H",
+                  "J",
+                  "K",
+                  "C",
+                  "I",
+                  "G",
+                  "E",
+                  "D",
+                  "X",
+                  "L",
+                  "F",
+                  "A"
+                ],
+                "why": "La réponse correspondante est « K ». Passage : Les reçus numériques exigent un accès sûr."
+              },
+              "en": {
+                "prompt": "Digital receipts need secure access.",
+                "options": [
+                  "B",
+                  "H",
+                  "J",
+                  "K",
+                  "C",
+                  "I",
+                  "G",
+                  "E",
+                  "D",
+                  "X",
+                  "L",
+                  "F",
+                  "A"
+                ],
+                "why": "The matching answer is « K ». Evidence: Digital receipts need secure access."
+              },
+              "ar": {
+                "prompt": "تحتاج الإيصالات الرقمية وصولا آمنا.",
+                "options": [
+                  "B",
+                  "H",
+                  "J",
+                  "K",
+                  "C",
+                  "I",
+                  "G",
+                  "E",
+                  "D",
+                  "X",
+                  "L",
+                  "F",
+                  "A"
+                ],
+                "why": "الإجابة المطابقة هي « K ». الدليل: تحتاج الإيصالات الرقمية وصولا آمنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-15",
+            "prompt": "Ich möchte eine private Reise versichern.",
+            "options": [
+              "D",
+              "B",
+              "F",
+              "E",
+              "G",
+              "H",
+              "X",
+              "J",
+              "L",
+              "A",
+              "C",
+              "I",
+              "K"
+            ],
+            "answer": 6,
+            "why": "Die passende Antwort lautet „X“. Beleg: Private Verlängerungen werden getrennt bezahlt. Erstattungen gehen auf das Gehaltskonto. Notfälle werden telefonisch gemeldet. Die Richtlinie wird jährlich geprüft. Zentrale Buchung senkt Verwaltungsaufwand. Hotelgrenzen müssen örtliche Preise berücksichtigen. Zehn Tage für Erstattung sind angemessen. Digitale Belege brauchen sicheren Zugang. Umbuchungen sollten schnell freigegeben werden. Private Tage müssen klar getrennt sein. Jährliche Prüfung verhindert veraltete Regeln. Die Reiserichtlinie liegt im Intranet.",
+            "evidence": "Private Verlängerungen werden getrennt bezahlt. Erstattungen gehen auf das Gehaltskonto. Notfälle werden telefonisch gemeldet. Die Richtlinie wird jährlich geprüft. Zentrale Buchung senkt Verwaltungsaufwand. Hotelgrenzen müssen örtliche Preise berücksichtigen. Zehn Tage für Erstattung sind angemessen. Digitale Belege brauchen sicheren Zugang. Umbuchungen sollten schnell freigegeben werden. Private Tage müssen klar getrennt sein. Jährliche Prüfung verhindert veraltete Regeln. Die Reiserichtlinie liegt im Intranet.",
+            "translations": {
+              "fr": {
+                "prompt": "Je veux assurer un voyage privé.",
+                "options": [
+                  "D",
+                  "B",
+                  "F",
+                  "E",
+                  "G",
+                  "H",
+                  "X",
+                  "J",
+                  "L",
+                  "A",
+                  "C",
+                  "I",
+                  "K"
+                ],
+                "why": "La réponse correspondante est « X ». Passage : Les jours privés sont payés séparément. Le remboursement va au compte de salaire. Les urgences sont signalées par téléphone. La règle est revue chaque année. La réservation centrale réduit les démarches. Les plafonds doivent suivre les prix locaux. Dix jours de remboursement sont raisonnables. Les reçus numériques exigent un accès sûr. Les changements doivent être approuvés vite. Les jours privés doivent être séparés. Une revue annuelle évite les règles périmées. La règle est sur l’intranet."
+              },
+              "en": {
+                "prompt": "I want to insure a private trip.",
+                "options": [
+                  "D",
+                  "B",
+                  "F",
+                  "E",
+                  "G",
+                  "H",
+                  "X",
+                  "J",
+                  "L",
+                  "A",
+                  "C",
+                  "I",
+                  "K"
+                ],
+                "why": "The matching answer is « X ». Evidence: Private extensions are paid separately. Refunds go to the salary account. Emergencies are reported by phone. Policy is reviewed annually. Central booking reduces administration. Hotel limits must reflect local prices. Ten days for refunds is reasonable. Digital receipts need secure access. Rebookings need quick approval. Private days must be separate. Annual review prevents outdated rules. The policy is on the intranet."
+              },
+              "ar": {
+                "prompt": "أريد تأمين رحلة خاصة.",
+                "options": [
+                  "D",
+                  "B",
+                  "F",
+                  "E",
+                  "G",
+                  "H",
+                  "X",
+                  "J",
+                  "L",
+                  "A",
+                  "C",
+                  "I",
+                  "K"
+                ],
+                "why": "الإجابة المطابقة هي « X ». الدليل: تدفع الأيام الخاصة منفصلة. يرسل التعويض لحساب الراتب. يبلغ عن الطوارئ هاتفيًا. تراجع السياسة سنويا. يخفض الحجز المركزي العبء الإداري. ينبغي مراعاة الأسعار المحلية. عشرة أيام للتعويض معقولة. تحتاج الإيصالات الرقمية وصولا آمنا. تحتاج التغييرات موافقة سريعة. يجب فصل الأيام الخاصة. تمنع المراجعة السنوية قدم القواعد. تتوفر السياسة على الشبكة الداخلية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-16",
+            "prompt": "Ich suche eine Wohnung für einen Umzug.",
+            "options": [
+              "H",
+              "D",
+              "C",
+              "L",
+              "K",
+              "X",
+              "G",
+              "B",
+              "I",
+              "J",
+              "F",
+              "A",
+              "E"
+            ],
+            "answer": 5,
+            "why": "Die passende Antwort lautet „X“. Beleg: Private Verlängerungen werden getrennt bezahlt. Erstattungen gehen auf das Gehaltskonto. Notfälle werden telefonisch gemeldet. Die Richtlinie wird jährlich geprüft. Zentrale Buchung senkt Verwaltungsaufwand. Hotelgrenzen müssen örtliche Preise berücksichtigen. Zehn Tage für Erstattung sind angemessen. Digitale Belege brauchen sicheren Zugang. Umbuchungen sollten schnell freigegeben werden. Private Tage müssen klar getrennt sein. Jährliche Prüfung verhindert veraltete Regeln. Die Reiserichtlinie liegt im Intranet.",
+            "evidence": "Private Verlängerungen werden getrennt bezahlt. Erstattungen gehen auf das Gehaltskonto. Notfälle werden telefonisch gemeldet. Die Richtlinie wird jährlich geprüft. Zentrale Buchung senkt Verwaltungsaufwand. Hotelgrenzen müssen örtliche Preise berücksichtigen. Zehn Tage für Erstattung sind angemessen. Digitale Belege brauchen sicheren Zugang. Umbuchungen sollten schnell freigegeben werden. Private Tage müssen klar getrennt sein. Jährliche Prüfung verhindert veraltete Regeln. Die Reiserichtlinie liegt im Intranet.",
+            "translations": {
+              "fr": {
+                "prompt": "Je cherche un logement pour déménager.",
+                "options": [
+                  "H",
+                  "D",
+                  "C",
+                  "L",
+                  "K",
+                  "X",
+                  "G",
+                  "B",
+                  "I",
+                  "J",
+                  "F",
+                  "A",
+                  "E"
+                ],
+                "why": "La réponse correspondante est « X ». Passage : Les jours privés sont payés séparément. Le remboursement va au compte de salaire. Les urgences sont signalées par téléphone. La règle est revue chaque année. La réservation centrale réduit les démarches. Les plafonds doivent suivre les prix locaux. Dix jours de remboursement sont raisonnables. Les reçus numériques exigent un accès sûr. Les changements doivent être approuvés vite. Les jours privés doivent être séparés. Une revue annuelle évite les règles périmées. La règle est sur l’intranet."
+              },
+              "en": {
+                "prompt": "I seek a flat for moving house.",
+                "options": [
+                  "H",
+                  "D",
+                  "C",
+                  "L",
+                  "K",
+                  "X",
+                  "G",
+                  "B",
+                  "I",
+                  "J",
+                  "F",
+                  "A",
+                  "E"
+                ],
+                "why": "The matching answer is « X ». Evidence: Private extensions are paid separately. Refunds go to the salary account. Emergencies are reported by phone. Policy is reviewed annually. Central booking reduces administration. Hotel limits must reflect local prices. Ten days for refunds is reasonable. Digital receipts need secure access. Rebookings need quick approval. Private days must be separate. Annual review prevents outdated rules. The policy is on the intranet."
+              },
+              "ar": {
+                "prompt": "أبحث عن مسكن للانتقال.",
+                "options": [
+                  "H",
+                  "D",
+                  "C",
+                  "L",
+                  "K",
+                  "X",
+                  "G",
+                  "B",
+                  "I",
+                  "J",
+                  "F",
+                  "A",
+                  "E"
+                ],
+                "why": "الإجابة المطابقة هي « X ». الدليل: تدفع الأيام الخاصة منفصلة. يرسل التعويض لحساب الراتب. يبلغ عن الطوارئ هاتفيًا. تراجع السياسة سنويا. يخفض الحجز المركزي العبء الإداري. ينبغي مراعاة الأسعار المحلية. عشرة أيام للتعويض معقولة. تحتاج الإيصالات الرقمية وصولا آمنا. تحتاج التغييرات موافقة سريعة. يجب فصل الأيام الخاصة. تمنع المراجعة السنوية قدم القواعد. تتوفر السياسة على الشبكة الداخلية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-17",
+            "prompt": "Notfälle werden telefonisch gemeldet.",
+            "options": [
+              "F",
+              "L",
+              "D",
+              "I",
+              "X",
+              "E",
+              "C",
+              "A",
+              "J",
+              "H",
+              "B",
+              "G",
+              "K"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „D“. Beleg: Notfälle werden telefonisch gemeldet.",
+            "evidence": "Notfälle werden telefonisch gemeldet.",
+            "translations": {
+              "fr": {
+                "prompt": "Les urgences sont signalées par téléphone.",
+                "options": [
+                  "F",
+                  "L",
+                  "D",
+                  "I",
+                  "X",
+                  "E",
+                  "C",
+                  "A",
+                  "J",
+                  "H",
+                  "B",
+                  "G",
+                  "K"
+                ],
+                "why": "La réponse correspondante est « D ». Passage : Les urgences sont signalées par téléphone."
+              },
+              "en": {
+                "prompt": "Emergencies are reported by phone.",
+                "options": [
+                  "F",
+                  "L",
+                  "D",
+                  "I",
+                  "X",
+                  "E",
+                  "C",
+                  "A",
+                  "J",
+                  "H",
+                  "B",
+                  "G",
+                  "K"
+                ],
+                "why": "The matching answer is « D ». Evidence: Emergencies are reported by phone."
+              },
+              "ar": {
+                "prompt": "يبلغ عن الطوارئ هاتفيًا.",
+                "options": [
+                  "F",
+                  "L",
+                  "D",
+                  "I",
+                  "X",
+                  "E",
+                  "C",
+                  "A",
+                  "J",
+                  "H",
+                  "B",
+                  "G",
+                  "K"
+                ],
+                "why": "الإجابة المطابقة هي « D ». الدليل: يبلغ عن الطوارئ هاتفيًا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-18",
+            "prompt": "Zehn Tage für Erstattung sind angemessen.",
+            "options": [
+              "D",
+              "X",
+              "L",
+              "C",
+              "B",
+              "E",
+              "H",
+              "F",
+              "J",
+              "A",
+              "K",
+              "G",
+              "I"
+            ],
+            "answer": 12,
+            "why": "Die passende Antwort lautet „I“. Beleg: Zehn Tage für Erstattung sind angemessen.",
+            "evidence": "Zehn Tage für Erstattung sind angemessen.",
+            "translations": {
+              "fr": {
+                "prompt": "Dix jours de remboursement sont raisonnables.",
+                "options": [
+                  "D",
+                  "X",
+                  "L",
+                  "C",
+                  "B",
+                  "E",
+                  "H",
+                  "F",
+                  "J",
+                  "A",
+                  "K",
+                  "G",
+                  "I"
+                ],
+                "why": "La réponse correspondante est « I ». Passage : Dix jours de remboursement sont raisonnables."
+              },
+              "en": {
+                "prompt": "Ten days for refunds is reasonable.",
+                "options": [
+                  "D",
+                  "X",
+                  "L",
+                  "C",
+                  "B",
+                  "E",
+                  "H",
+                  "F",
+                  "J",
+                  "A",
+                  "K",
+                  "G",
+                  "I"
+                ],
+                "why": "The matching answer is « I ». Evidence: Ten days for refunds is reasonable."
+              },
+              "ar": {
+                "prompt": "عشرة أيام للتعويض معقولة.",
+                "options": [
+                  "D",
+                  "X",
+                  "L",
+                  "C",
+                  "B",
+                  "E",
+                  "H",
+                  "F",
+                  "J",
+                  "A",
+                  "K",
+                  "G",
+                  "I"
+                ],
+                "why": "الإجابة المطابقة هي « I ». الدليل: عشرة أيام للتعويض معقولة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-19",
+            "prompt": "Erstattungen gehen auf das Gehaltskonto.",
+            "options": [
+              "I",
+              "J",
+              "E",
+              "X",
+              "A",
+              "F",
+              "K",
+              "G",
+              "H",
+              "L",
+              "B",
+              "C",
+              "D"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „E“. Beleg: Erstattungen gehen auf das Gehaltskonto.",
+            "evidence": "Erstattungen gehen auf das Gehaltskonto.",
+            "translations": {
+              "fr": {
+                "prompt": "Le remboursement va au compte de salaire.",
+                "options": [
+                  "I",
+                  "J",
+                  "E",
+                  "X",
+                  "A",
+                  "F",
+                  "K",
+                  "G",
+                  "H",
+                  "L",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "why": "La réponse correspondante est « E ». Passage : Le remboursement va au compte de salaire."
+              },
+              "en": {
+                "prompt": "Refunds go to the salary account.",
+                "options": [
+                  "I",
+                  "J",
+                  "E",
+                  "X",
+                  "A",
+                  "F",
+                  "K",
+                  "G",
+                  "H",
+                  "L",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "why": "The matching answer is « E ». Evidence: Refunds go to the salary account."
+              },
+              "ar": {
+                "prompt": "يرسل التعويض لحساب الراتب.",
+                "options": [
+                  "I",
+                  "J",
+                  "E",
+                  "X",
+                  "A",
+                  "F",
+                  "K",
+                  "G",
+                  "H",
+                  "L",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "why": "الإجابة المطابقة هي « E ». الدليل: يرسل التعويض لحساب الراتب."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-20",
+            "prompt": "Zentrale Buchung senkt Verwaltungsaufwand.",
+            "options": [
+              "I",
+              "X",
+              "H",
+              "L",
+              "E",
+              "F",
+              "K",
+              "D",
+              "B",
+              "A",
+              "J",
+              "C",
+              "G"
+            ],
+            "answer": 9,
+            "why": "Die passende Antwort lautet „A“. Beleg: Zentrale Buchung senkt Verwaltungsaufwand.",
+            "evidence": "Zentrale Buchung senkt Verwaltungsaufwand.",
+            "translations": {
+              "fr": {
+                "prompt": "La réservation centrale réduit les démarches.",
+                "options": [
+                  "I",
+                  "X",
+                  "H",
+                  "L",
+                  "E",
+                  "F",
+                  "K",
+                  "D",
+                  "B",
+                  "A",
+                  "J",
+                  "C",
+                  "G"
+                ],
+                "why": "La réponse correspondante est « A ». Passage : La réservation centrale réduit les démarches."
+              },
+              "en": {
+                "prompt": "Central booking reduces administration.",
+                "options": [
+                  "I",
+                  "X",
+                  "H",
+                  "L",
+                  "E",
+                  "F",
+                  "K",
+                  "D",
+                  "B",
+                  "A",
+                  "J",
+                  "C",
+                  "G"
+                ],
+                "why": "The matching answer is « A ». Evidence: Central booking reduces administration."
+              },
+              "ar": {
+                "prompt": "يخفض الحجز المركزي العبء الإداري.",
+                "options": [
+                  "I",
+                  "X",
+                  "H",
+                  "L",
+                  "E",
+                  "F",
+                  "K",
+                  "D",
+                  "B",
+                  "A",
+                  "J",
+                  "C",
+                  "G"
+                ],
+                "why": "الإجابة المطابقة هي « A ». الدليل: يخفض الحجز المركزي العبء الإداري."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les situations aux annonces A–L ou choisissez X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "La réservation centrale réduit les démarches.",
+              "Les jours privés sont payés séparément.",
+              "Une revue annuelle évite les règles périmées.",
+              "Les urgences sont signalées par téléphone.",
+              "Le remboursement va au compte de salaire.",
+              "Les plafonds doivent suivre les prix locaux.",
+              "Les jours privés doivent être séparés.",
+              "La règle est sur l’intranet.",
+              "Dix jours de remboursement sont raisonnables.",
+              "La règle est revue chaque année.",
+              "Les reçus numériques exigent un accès sûr.",
+              "Les changements doivent être approuvés vite."
+            ]
+          },
+          "en": {
+            "instruction": "Match situations to notices A–L or choose X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "Central booking reduces administration.",
+              "Private extensions are paid separately.",
+              "Annual review prevents outdated rules.",
+              "Emergencies are reported by phone.",
+              "Refunds go to the salary account.",
+              "Hotel limits must reflect local prices.",
+              "Private days must be separate.",
+              "The policy is on the intranet.",
+              "Ten days for refunds is reasonable.",
+              "Policy is reviewed annually.",
+              "Digital receipts need secure access.",
+              "Rebookings need quick approval."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق المواقف مع الإعلانات A–L أو اختر X.",
+            "titles": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H",
+              "I",
+              "J",
+              "K",
+              "L"
+            ],
+            "texts": [
+              "يخفض الحجز المركزي العبء الإداري.",
+              "تدفع الأيام الخاصة منفصلة.",
+              "تمنع المراجعة السنوية قدم القواعد.",
+              "يبلغ عن الطوارئ هاتفيًا.",
+              "يرسل التعويض لحساب الراتب.",
+              "ينبغي مراعاة الأسعار المحلية.",
+              "يجب فصل الأيام الخاصة.",
+              "تتوفر السياسة على الشبكة الداخلية.",
+              "عشرة أيام للتعويض معقولة.",
+              "تراجع السياسة سنويا.",
+              "تحتاج الإيصالات الرقمية وصولا آمنا.",
+              "تحتاج التغييرات موافقة سريعة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "A",
+            "body": "Zentrale Buchung senkt Verwaltungsaufwand."
+          },
+          {
+            "title": "B",
+            "body": "Private Verlängerungen werden getrennt bezahlt."
+          },
+          {
+            "title": "C",
+            "body": "Jährliche Prüfung verhindert veraltete Regeln."
+          },
+          {
+            "title": "D",
+            "body": "Notfälle werden telefonisch gemeldet."
+          },
+          {
+            "title": "E",
+            "body": "Erstattungen gehen auf das Gehaltskonto."
+          },
+          {
+            "title": "F",
+            "body": "Hotelgrenzen müssen örtliche Preise berücksichtigen."
+          },
+          {
+            "title": "G",
+            "body": "Private Tage müssen klar getrennt sein."
+          },
+          {
+            "title": "H",
+            "body": "Die Reiserichtlinie liegt im Intranet."
+          },
+          {
+            "title": "I",
+            "body": "Zehn Tage für Erstattung sind angemessen."
+          },
+          {
+            "title": "J",
+            "body": "Die Richtlinie wird jährlich geprüft."
+          },
+          {
+            "title": "K",
+            "body": "Digitale Belege brauchen sicheren Zugang."
+          },
+          {
+            "title": "L",
+            "body": "Umbuchungen sollten schnell freigegeben werden."
+          }
+        ]
+      }
+    ]
+  },
+  "sprachbausteine": {
+    "skill": "sprachbausteine",
+    "title": "sprachbausteine",
+    "minutes": 90,
+    "parts": [
+      {
+        "title": "Teil 1 · Grammatik",
+        "instruction": "Ergänzen Sie die zehn Lücken.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-21",
+            "prompt": "Die Aufnahme soll geprüft werden, ___ die Schicht beginnt.",
+            "options": [
+              "sodass",
+              "obwohl",
+              "bevor"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „bevor“. Beleg: Die Konjunktion bezeichnet hier einen zeitlichen Zusammenhang.",
+            "evidence": "Die Konjunktion bezeichnet hier einen zeitlichen Zusammenhang.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Aufnahme soll geprüft werden, ___ die Schicht beginnt.",
+                "options": [
+                  "sodass",
+                  "obwohl",
+                  "bevor"
+                ],
+                "why": "La réponse correspondante est « bevor ». Passage : La conjonction indique ici un rapport temporel."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Aufnahme soll geprüft werden, ___ die Schicht beginnt.",
+                "options": [
+                  "sodass",
+                  "obwohl",
+                  "bevor"
+                ],
+                "why": "The matching answer is « bevor ». Evidence: The conjunction expresses a time relationship here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Aufnahme soll geprüft werden, ___ die Schicht beginnt.",
+                "options": [
+                  "sodass",
+                  "obwohl",
+                  "bevor"
+                ],
+                "why": "الإجابة المطابقة هي « bevor ». الدليل: تدل أداة الربط هنا على علاقة زمنية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-22",
+            "prompt": "Die Geräte, ___ wir brauchen, stehen vor Ort.",
+            "options": [
+              "denen",
+              "die",
+              "deren"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „die“. Beleg: Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "evidence": "Das Relativpronomen richtet sich im Kasus nach seiner Funktion im Relativsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Geräte, ___ wir brauchen, stehen vor Ort.",
+                "options": [
+                  "denen",
+                  "die",
+                  "deren"
+                ],
+                "why": "La réponse correspondante est « die ». Passage : Le cas du relatif dépend de sa fonction dans la relative."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Geräte, ___ wir brauchen, stehen vor Ort.",
+                "options": [
+                  "denen",
+                  "die",
+                  "deren"
+                ],
+                "why": "The matching answer is « die ». Evidence: The relative pronoun’s case depends on its role in the relative clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Geräte, ___ wir brauchen, stehen vor Ort.",
+                "options": [
+                  "denen",
+                  "die",
+                  "deren"
+                ],
+                "why": "الإجابة المطابقة هي « die ». الدليل: تتحدد حالة ضمير الوصل حسب وظيفته في جملة الوصل."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-23",
+            "prompt": "Wenn Teilzeitkräfte teilnehmen könnten, ___ mehr Menschen mitmachen.",
+            "options": [
+              "worden",
+              "werden",
+              "würden"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „würden“. Beleg: Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "evidence": "Die irreale Bedingung verlangt hier den Konjunktiv II im Hauptsatz.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Wenn Teilzeitkräfte teilnehmen könnten, ___ mehr Menschen mitmachen.",
+                "options": [
+                  "worden",
+                  "werden",
+                  "würden"
+                ],
+                "why": "La réponse correspondante est « würden ». Passage : La condition irréelle appelle ici le subjonctif allemand II dans la principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Wenn Teilzeitkräfte teilnehmen könnten, ___ mehr Menschen mitmachen.",
+                "options": [
+                  "worden",
+                  "werden",
+                  "würden"
+                ],
+                "why": "The matching answer is « würden ». Evidence: The unreal condition requires the subjunctive II in the main clause."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Wenn Teilzeitkräfte teilnehmen könnten, ___ mehr Menschen mitmachen.",
+                "options": [
+                  "worden",
+                  "werden",
+                  "würden"
+                ],
+                "why": "الإجابة المطابقة هي « würden ». الدليل: يتطلب الشرط غير الواقعي صيغة Konjunktiv II في الجملة الرئيسية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-24",
+            "prompt": "Die Freistellung muss frühzeitig beantragt ___.",
+            "options": [
+              "wären",
+              "worden",
+              "werden"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „werden“. Beleg: Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "evidence": "Im Passiv mit Modalverb steht das Partizip II zusammen mit dem Infinitiv werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Freistellung muss frühzeitig beantragt ___.",
+                "options": [
+                  "wären",
+                  "worden",
+                  "werden"
+                ],
+                "why": "La réponse correspondante est « werden ». Passage : Au passif avec un modal, le participe II s’associe à l’infinitif werden."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Freistellung muss frühzeitig beantragt ___.",
+                "options": [
+                  "wären",
+                  "worden",
+                  "werden"
+                ],
+                "why": "The matching answer is « werden ». Evidence: In the modal passive, the past participle is followed by infinitive werden."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Freistellung muss frühzeitig beantragt ___.",
+                "options": [
+                  "wären",
+                  "worden",
+                  "werden"
+                ],
+                "why": "الإجابة المطابقة هي « werden ». الدليل: في المبني للمجهول مع فعل ناقص يأتي اسم المفعول مع المصدر werden."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-25",
+            "prompt": "Es ist wichtig, alle gleich zu ___.",
+            "options": [
+              "behandelten",
+              "behandeln",
+              "behandelt"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „behandeln“. Beleg: Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "evidence": "Der Infinitiv mit zu ergänzt hier die übergeordnete Konstruktion.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Es ist wichtig, alle gleich zu ___.",
+                "options": [
+                  "behandelten",
+                  "behandeln",
+                  "behandelt"
+                ],
+                "why": "La réponse correspondante est « behandeln ». Passage : L’infinitif avec zu complète ici la construction principale."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Es ist wichtig, alle gleich zu ___.",
+                "options": [
+                  "behandelten",
+                  "behandeln",
+                  "behandelt"
+                ],
+                "why": "The matching answer is « behandeln ». Evidence: The zu-infinitive completes the governing construction here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Es ist wichtig, alle gleich zu ___.",
+                "options": [
+                  "behandelten",
+                  "behandeln",
+                  "behandelt"
+                ],
+                "why": "الإجابة المطابقة هي « behandeln ». الدليل: يكمل المصدر مع zu التركيب الرئيسي هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-26",
+            "prompt": "Die Aufnahme dauert länger, ___ geplant war.",
+            "options": [
+              "als",
+              "wenn",
+              "wie"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „als“. Beleg: Nach einem Komparativ leitet als den Vergleich ein.",
+            "evidence": "Nach einem Komparativ leitet als den Vergleich ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Aufnahme dauert länger, ___ geplant war.",
+                "options": [
+                  "als",
+                  "wenn",
+                  "wie"
+                ],
+                "why": "La réponse correspondante est « als ». Passage : Après un comparatif, als introduit la comparaison."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Aufnahme dauert länger, ___ geplant war.",
+                "options": [
+                  "als",
+                  "wenn",
+                  "wie"
+                ],
+                "why": "The matching answer is « als ». Evidence: After a comparative, als introduces the comparison."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Aufnahme dauert länger, ___ geplant war.",
+                "options": [
+                  "als",
+                  "wenn",
+                  "wie"
+                ],
+                "why": "الإجابة المطابقة هي « als ». الدليل: بعد صيغة المقارنة تقدم als المقارنة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-27",
+            "prompt": "Die Leitung fragt, ___ die Schulung verschoben werden soll.",
+            "options": [
+              "weil",
+              "obwohl",
+              "ob"
+            ],
+            "answer": 2,
+            "why": "Die passende Antwort lautet „ob“. Beleg: Ob leitet eine indirekte Ja-Nein-Frage ein.",
+            "evidence": "Ob leitet eine indirekte Ja-Nein-Frage ein.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Leitung fragt, ___ die Schulung verschoben werden soll.",
+                "options": [
+                  "weil",
+                  "obwohl",
+                  "ob"
+                ],
+                "why": "La réponse correspondante est « ob ». Passage : Ob introduit une question indirecte fermée."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Leitung fragt, ___ die Schulung verschoben werden soll.",
+                "options": [
+                  "weil",
+                  "obwohl",
+                  "ob"
+                ],
+                "why": "The matching answer is « ob ». Evidence: Ob introduces an indirect yes/no question."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Leitung fragt, ___ die Schulung verschoben werden soll.",
+                "options": [
+                  "weil",
+                  "obwohl",
+                  "ob"
+                ],
+                "why": "الإجابة المطابقة هي « ob ». الدليل: تقدم ob سؤالا غير مباشر بنعم أو لا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-28",
+            "prompt": "Trotz ___ knappen Zeit wurden alle informiert.",
+            "options": [
+              "den",
+              "der",
+              "dem"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „der“. Beleg: Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "evidence": "Die Präposition steht hier in der Standardsprache mit dem Genitiv.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Trotz ___ knappen Zeit wurden alle informiert.",
+                "options": [
+                  "den",
+                  "der",
+                  "dem"
+                ],
+                "why": "La réponse correspondante est « der ». Passage : La préposition régit ici le génitif en allemand standard."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Trotz ___ knappen Zeit wurden alle informiert.",
+                "options": [
+                  "den",
+                  "der",
+                  "dem"
+                ],
+                "why": "The matching answer is « der ». Evidence: The preposition takes the genitive in standard German here."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Trotz ___ knappen Zeit wurden alle informiert.",
+                "options": [
+                  "den",
+                  "der",
+                  "dem"
+                ],
+                "why": "الإجابة المطابقة هي « der ». الدليل: تتطلب أداة الجر المضاف إليه في الألمانية المعيارية هنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-29",
+            "prompt": "Die Schulung hängt ___ der Verfügbarkeit der Geräte ab.",
+            "options": [
+              "von",
+              "für",
+              "über"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „von“. Beleg: Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "evidence": "Das Verb oder Adjektiv verlangt hier eine feste Präposition; beachten Sie auch den folgenden Kasus.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Schulung hängt ___ der Verfügbarkeit der Geräte ab.",
+                "options": [
+                  "von",
+                  "für",
+                  "über"
+                ],
+                "why": "La réponse correspondante est « von ». Passage : Le verbe ou l’adjectif exige ici une préposition fixe et le cas qui suit."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Schulung hängt ___ der Verfügbarkeit der Geräte ab.",
+                "options": [
+                  "von",
+                  "für",
+                  "über"
+                ],
+                "why": "The matching answer is « von ». Evidence: The verb or adjective requires a fixed preposition here; note the following case."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Schulung hängt ___ der Verfügbarkeit der Geräte ab.",
+                "options": [
+                  "von",
+                  "für",
+                  "über"
+                ],
+                "why": "الإجابة المطابقة هي « von ». الدليل: يتطلب الفعل أو الصفة حرف جر ثابتا، مع الانتباه للحالة التالية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-30",
+            "prompt": "Seit der Plan geändert wurde, ___ mehr Plätze frei.",
+            "options": [
+              "sind",
+              "ist",
+              "gewesen"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „sind“. Beleg: Im Hauptsatz steht das finite Verb an zweiter Stelle.",
+            "evidence": "Im Hauptsatz steht das finite Verb an zweiter Stelle.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Seit der Plan geändert wurde, ___ mehr Plätze frei.",
+                "options": [
+                  "sind",
+                  "ist",
+                  "gewesen"
+                ],
+                "why": "La réponse correspondante est « sind ». Passage : Dans une principale, le verbe conjugué occupe la deuxième position."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Seit der Plan geändert wurde, ___ mehr Plätze frei.",
+                "options": [
+                  "sind",
+                  "ist",
+                  "gewesen"
+                ],
+                "why": "The matching answer is « sind ». Evidence: In a main clause the finite verb occupies second position."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Seit der Plan geändert wurde, ___ mehr Plätze frei.",
+                "options": [
+                  "sind",
+                  "ist",
+                  "gewesen"
+                ],
+                "why": "الإجابة المطابقة هي « sind ». الدليل: في الجملة الرئيسية يأتي الفعل المصرف في الموضع الثاني."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Complétez les dix lacunes.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "L’enregistrement doit être vérifié avant le début du service.\nLes appareils dont nous avons besoin sont sur place.\nSi les salariés à temps partiel pouvaient participer, plus de gens viendraient.\nL’autorisation doit être demandée tôt.\nIl est important de traiter tout le monde de façon égale.\nLa session dure plus longtemps que prévu.\nLa direction demande si la formation doit être déplacée.\nMalgré le peu de temps, tous ont été informés.\nLa formation dépend de la disponibilité des appareils.\nDepuis le changement de plan, davantage de places sont libres."
+            ]
+          },
+          "en": {
+            "instruction": "Complete the ten gaps.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "The recording must be checked before the shift starts.\nThe devices we need are on site.\nIf part-time staff could attend, more people would join.\nRelease time must be requested early.\nIt is important to treat everyone equally.\nThe session takes longer than planned.\nManagement asks whether training should be moved.\nEveryone was informed despite the short time.\nTraining depends on the availability of devices.\nThere have been more free places since the plan changed."
+            ]
+          },
+          "ar": {
+            "instruction": "أكمل الفراغات العشرة.",
+            "titles": [
+              "E-Mail · Grammatik"
+            ],
+            "texts": [
+              "يجب فحص التسجيل قبل بدء المناوبة.\nالأجهزة التي نحتاجها موجودة في الموقع.\nلو تمكن موظفو الدوام الجزئي من الحضور لشارك عدد أكبر.\nيجب طلب الإعفاء مبكرا.\nمن المهم معاملة الجميع بالتساوي.\nتستغرق الجلسة أطول من المخطط.\nتسأل الإدارة إن كان ينبغي نقل التدريب.\nأبلغ الجميع رغم ضيق الوقت.\nيعتمد التدريب على توفر الأجهزة.\nتتوفر أماكن أكثر منذ تغيير الخطة."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "E-Mail · Grammatik",
+            "body": "Guten Tag,\nDie Aufnahme soll geprüft werden, ___ (1) die Schicht beginnt.\nDie Geräte, ___ (2) wir brauchen, stehen vor Ort.\nWenn Teilzeitkräfte teilnehmen könnten, ___ (3) mehr Menschen mitmachen.\nDie Freistellung muss frühzeitig beantragt ___ (4).\nEs ist wichtig, alle gleich zu ___ (5).\nDie Aufnahme dauert länger, ___ (6) geplant war.\nDie Leitung fragt, ___ (7) die Schulung verschoben werden soll.\nTrotz ___ (8) knappen Zeit wurden alle informiert.\nDie Schulung hängt ___ (9) der Verfügbarkeit der Geräte ab.\nSeit der Plan geändert wurde, ___ (10) mehr Plätze frei.\nMit freundlichen Grüßen"
+          }
+        ]
+      },
+      {
+        "title": "Teil 2 · Lexik",
+        "instruction": "Ordnen Sie die Wörter den Lücken zu. Fünf bleiben übrig.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-31",
+            "prompt": "Die Aufnahme wird vorher ___.",
+            "options": [
+              "verschoben",
+              "verteilt",
+              "gebucht",
+              "getauscht",
+              "geprüft",
+              "abgeholt",
+              "beantragt",
+              "gekürzt",
+              "vertraulich",
+              "verfügbar",
+              "eröffnet",
+              "bereitgestellt",
+              "bestätigt werden",
+              "einbeziehen",
+              "verkauft"
+            ],
+            "answer": 4,
+            "why": "Die passende Antwort lautet „geprüft“. Beleg: Im Satz passt „geprüft“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „geprüft“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Aufnahme wird vorher ___.",
+                "options": [
+                  "verschoben",
+                  "verteilt",
+                  "gebucht",
+                  "getauscht",
+                  "geprüft",
+                  "abgeholt",
+                  "beantragt",
+                  "gekürzt",
+                  "vertraulich",
+                  "verfügbar",
+                  "eröffnet",
+                  "bereitgestellt",
+                  "bestätigt werden",
+                  "einbeziehen",
+                  "verkauft"
+                ],
+                "why": "La réponse correspondante est « geprüft ». Passage : La forme « geprüft » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Aufnahme wird vorher ___.",
+                "options": [
+                  "verschoben",
+                  "verteilt",
+                  "gebucht",
+                  "getauscht",
+                  "geprüft",
+                  "abgeholt",
+                  "beantragt",
+                  "gekürzt",
+                  "vertraulich",
+                  "verfügbar",
+                  "eröffnet",
+                  "bereitgestellt",
+                  "bestätigt werden",
+                  "einbeziehen",
+                  "verkauft"
+                ],
+                "why": "The matching answer is « geprüft ». Evidence: “geprüft” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Aufnahme wird vorher ___.",
+                "options": [
+                  "verschoben",
+                  "verteilt",
+                  "gebucht",
+                  "getauscht",
+                  "geprüft",
+                  "abgeholt",
+                  "beantragt",
+                  "gekürzt",
+                  "vertraulich",
+                  "verfügbar",
+                  "eröffnet",
+                  "bereitgestellt",
+                  "bestätigt werden",
+                  "einbeziehen",
+                  "verkauft"
+                ],
+                "why": "الإجابة المطابقة هي « geprüft ». الدليل: تناسب «geprüft» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-32",
+            "prompt": "Die Freistellung wurde rechtzeitig ___.",
+            "options": [
+              "verfügbar",
+              "gebucht",
+              "abgeholt",
+              "vertraulich",
+              "eröffnet",
+              "bestätigt werden",
+              "einbeziehen",
+              "verteilt",
+              "geprüft",
+              "verschoben",
+              "bereitgestellt",
+              "verkauft",
+              "gekürzt",
+              "beantragt",
+              "getauscht"
+            ],
+            "answer": 13,
+            "why": "Die passende Antwort lautet „beantragt“. Beleg: Im Satz passt „beantragt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „beantragt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Freistellung wurde rechtzeitig ___.",
+                "options": [
+                  "verfügbar",
+                  "gebucht",
+                  "abgeholt",
+                  "vertraulich",
+                  "eröffnet",
+                  "bestätigt werden",
+                  "einbeziehen",
+                  "verteilt",
+                  "geprüft",
+                  "verschoben",
+                  "bereitgestellt",
+                  "verkauft",
+                  "gekürzt",
+                  "beantragt",
+                  "getauscht"
+                ],
+                "why": "La réponse correspondante est « beantragt ». Passage : La forme « beantragt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Freistellung wurde rechtzeitig ___.",
+                "options": [
+                  "verfügbar",
+                  "gebucht",
+                  "abgeholt",
+                  "vertraulich",
+                  "eröffnet",
+                  "bestätigt werden",
+                  "einbeziehen",
+                  "verteilt",
+                  "geprüft",
+                  "verschoben",
+                  "bereitgestellt",
+                  "verkauft",
+                  "gekürzt",
+                  "beantragt",
+                  "getauscht"
+                ],
+                "why": "The matching answer is « beantragt ». Evidence: “beantragt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Freistellung wurde rechtzeitig ___.",
+                "options": [
+                  "verfügbar",
+                  "gebucht",
+                  "abgeholt",
+                  "vertraulich",
+                  "eröffnet",
+                  "bestätigt werden",
+                  "einbeziehen",
+                  "verteilt",
+                  "geprüft",
+                  "verschoben",
+                  "bereitgestellt",
+                  "verkauft",
+                  "gekürzt",
+                  "beantragt",
+                  "getauscht"
+                ],
+                "why": "الإجابة المطابقة هي « beantragt ». الدليل: تناسب «beantragt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-33",
+            "prompt": "Die Geräte sind vor Ort ___.",
+            "options": [
+              "geprüft",
+              "bestätigt werden",
+              "eröffnet",
+              "einbeziehen",
+              "bereitgestellt",
+              "beantragt",
+              "verfügbar",
+              "vertraulich",
+              "getauscht",
+              "verteilt",
+              "gekürzt",
+              "verkauft",
+              "verschoben",
+              "gebucht",
+              "abgeholt"
+            ],
+            "answer": 6,
+            "why": "Die passende Antwort lautet „verfügbar“. Beleg: Im Satz passt „verfügbar“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „verfügbar“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Geräte sind vor Ort ___.",
+                "options": [
+                  "geprüft",
+                  "bestätigt werden",
+                  "eröffnet",
+                  "einbeziehen",
+                  "bereitgestellt",
+                  "beantragt",
+                  "verfügbar",
+                  "vertraulich",
+                  "getauscht",
+                  "verteilt",
+                  "gekürzt",
+                  "verkauft",
+                  "verschoben",
+                  "gebucht",
+                  "abgeholt"
+                ],
+                "why": "La réponse correspondante est « verfügbar ». Passage : La forme « verfügbar » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Geräte sind vor Ort ___.",
+                "options": [
+                  "geprüft",
+                  "bestätigt werden",
+                  "eröffnet",
+                  "einbeziehen",
+                  "bereitgestellt",
+                  "beantragt",
+                  "verfügbar",
+                  "vertraulich",
+                  "getauscht",
+                  "verteilt",
+                  "gekürzt",
+                  "verkauft",
+                  "verschoben",
+                  "gebucht",
+                  "abgeholt"
+                ],
+                "why": "The matching answer is « verfügbar ». Evidence: “verfügbar” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Geräte sind vor Ort ___.",
+                "options": [
+                  "geprüft",
+                  "bestätigt werden",
+                  "eröffnet",
+                  "einbeziehen",
+                  "bereitgestellt",
+                  "beantragt",
+                  "verfügbar",
+                  "vertraulich",
+                  "getauscht",
+                  "verteilt",
+                  "gekürzt",
+                  "verkauft",
+                  "verschoben",
+                  "gebucht",
+                  "abgeholt"
+                ],
+                "why": "الإجابة المطابقة هي « verfügbar ». الدليل: تناسب «verfügbar» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-34",
+            "prompt": "Die Schicht wurde kurzfristig ___.",
+            "options": [
+              "gebucht",
+              "getauscht",
+              "eröffnet",
+              "verteilt",
+              "vertraulich",
+              "abgeholt",
+              "beantragt",
+              "bereitgestellt",
+              "geprüft",
+              "einbeziehen",
+              "verschoben",
+              "verfügbar",
+              "gekürzt",
+              "verkauft",
+              "bestätigt werden"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „getauscht“. Beleg: Im Satz passt „getauscht“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „getauscht“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Schicht wurde kurzfristig ___.",
+                "options": [
+                  "gebucht",
+                  "getauscht",
+                  "eröffnet",
+                  "verteilt",
+                  "vertraulich",
+                  "abgeholt",
+                  "beantragt",
+                  "bereitgestellt",
+                  "geprüft",
+                  "einbeziehen",
+                  "verschoben",
+                  "verfügbar",
+                  "gekürzt",
+                  "verkauft",
+                  "bestätigt werden"
+                ],
+                "why": "La réponse correspondante est « getauscht ». Passage : La forme « getauscht » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Schicht wurde kurzfristig ___.",
+                "options": [
+                  "gebucht",
+                  "getauscht",
+                  "eröffnet",
+                  "verteilt",
+                  "vertraulich",
+                  "abgeholt",
+                  "beantragt",
+                  "bereitgestellt",
+                  "geprüft",
+                  "einbeziehen",
+                  "verschoben",
+                  "verfügbar",
+                  "gekürzt",
+                  "verkauft",
+                  "bestätigt werden"
+                ],
+                "why": "The matching answer is « getauscht ». Evidence: “getauscht” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Schicht wurde kurzfristig ___.",
+                "options": [
+                  "gebucht",
+                  "getauscht",
+                  "eröffnet",
+                  "verteilt",
+                  "vertraulich",
+                  "abgeholt",
+                  "beantragt",
+                  "bereitgestellt",
+                  "geprüft",
+                  "einbeziehen",
+                  "verschoben",
+                  "verfügbar",
+                  "gekürzt",
+                  "verkauft",
+                  "bestätigt werden"
+                ],
+                "why": "الإجابة المطابقة هي « getauscht ». الدليل: تناسب «getauscht» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-35",
+            "prompt": "Die Teilnahme muss schriftlich ___.",
+            "options": [
+              "verschoben",
+              "eröffnet",
+              "verfügbar",
+              "bestätigt werden",
+              "abgeholt",
+              "einbeziehen",
+              "gebucht",
+              "geprüft",
+              "beantragt",
+              "getauscht",
+              "verteilt",
+              "gekürzt",
+              "bereitgestellt",
+              "vertraulich",
+              "verkauft"
+            ],
+            "answer": 3,
+            "why": "Die passende Antwort lautet „bestätigt werden“. Beleg: Im Satz passt „bestätigt werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „bestätigt werden“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Teilnahme muss schriftlich ___.",
+                "options": [
+                  "verschoben",
+                  "eröffnet",
+                  "verfügbar",
+                  "bestätigt werden",
+                  "abgeholt",
+                  "einbeziehen",
+                  "gebucht",
+                  "geprüft",
+                  "beantragt",
+                  "getauscht",
+                  "verteilt",
+                  "gekürzt",
+                  "bereitgestellt",
+                  "vertraulich",
+                  "verkauft"
+                ],
+                "why": "La réponse correspondante est « bestätigt werden ». Passage : La forme « bestätigt werden » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Teilnahme muss schriftlich ___.",
+                "options": [
+                  "verschoben",
+                  "eröffnet",
+                  "verfügbar",
+                  "bestätigt werden",
+                  "abgeholt",
+                  "einbeziehen",
+                  "gebucht",
+                  "geprüft",
+                  "beantragt",
+                  "getauscht",
+                  "verteilt",
+                  "gekürzt",
+                  "bereitgestellt",
+                  "vertraulich",
+                  "verkauft"
+                ],
+                "why": "The matching answer is « bestätigt werden ». Evidence: “bestätigt werden” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Teilnahme muss schriftlich ___.",
+                "options": [
+                  "verschoben",
+                  "eröffnet",
+                  "verfügbar",
+                  "bestätigt werden",
+                  "abgeholt",
+                  "einbeziehen",
+                  "gebucht",
+                  "geprüft",
+                  "beantragt",
+                  "getauscht",
+                  "verteilt",
+                  "gekürzt",
+                  "bereitgestellt",
+                  "vertraulich",
+                  "verkauft"
+                ],
+                "why": "الإجابة المطابقة هي « bestätigt werden ». الدليل: تناسب «bestätigt werden» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-36",
+            "prompt": "Die Leitung möchte Teilzeitkräfte ___.",
+            "options": [
+              "abgeholt",
+              "gebucht",
+              "verkauft",
+              "getauscht",
+              "gekürzt",
+              "bereitgestellt",
+              "geprüft",
+              "beantragt",
+              "verteilt",
+              "verschoben",
+              "bestätigt werden",
+              "eröffnet",
+              "verfügbar",
+              "vertraulich",
+              "einbeziehen"
+            ],
+            "answer": 14,
+            "why": "Die passende Antwort lautet „einbeziehen“. Beleg: Im Satz passt „einbeziehen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „einbeziehen“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Leitung möchte Teilzeitkräfte ___.",
+                "options": [
+                  "abgeholt",
+                  "gebucht",
+                  "verkauft",
+                  "getauscht",
+                  "gekürzt",
+                  "bereitgestellt",
+                  "geprüft",
+                  "beantragt",
+                  "verteilt",
+                  "verschoben",
+                  "bestätigt werden",
+                  "eröffnet",
+                  "verfügbar",
+                  "vertraulich",
+                  "einbeziehen"
+                ],
+                "why": "La réponse correspondante est « einbeziehen ». Passage : La forme « einbeziehen » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Leitung möchte Teilzeitkräfte ___.",
+                "options": [
+                  "abgeholt",
+                  "gebucht",
+                  "verkauft",
+                  "getauscht",
+                  "gekürzt",
+                  "bereitgestellt",
+                  "geprüft",
+                  "beantragt",
+                  "verteilt",
+                  "verschoben",
+                  "bestätigt werden",
+                  "eröffnet",
+                  "verfügbar",
+                  "vertraulich",
+                  "einbeziehen"
+                ],
+                "why": "The matching answer is « einbeziehen ». Evidence: “einbeziehen” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Leitung möchte Teilzeitkräfte ___.",
+                "options": [
+                  "abgeholt",
+                  "gebucht",
+                  "verkauft",
+                  "getauscht",
+                  "gekürzt",
+                  "bereitgestellt",
+                  "geprüft",
+                  "beantragt",
+                  "verteilt",
+                  "verschoben",
+                  "bestätigt werden",
+                  "eröffnet",
+                  "verfügbar",
+                  "vertraulich",
+                  "einbeziehen"
+                ],
+                "why": "الإجابة المطابقة هي « einbeziehen ». الدليل: تناسب «einbeziehen» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-37",
+            "prompt": "Die Plätze sind gleichmäßig ___.",
+            "options": [
+              "einbeziehen",
+              "verteilt",
+              "getauscht",
+              "geprüft",
+              "gekürzt",
+              "gebucht",
+              "verfügbar",
+              "eröffnet",
+              "bestätigt werden",
+              "beantragt",
+              "verkauft",
+              "verschoben",
+              "vertraulich",
+              "abgeholt",
+              "bereitgestellt"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „verteilt“. Beleg: Im Satz passt „verteilt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „verteilt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Plätze sind gleichmäßig ___.",
+                "options": [
+                  "einbeziehen",
+                  "verteilt",
+                  "getauscht",
+                  "geprüft",
+                  "gekürzt",
+                  "gebucht",
+                  "verfügbar",
+                  "eröffnet",
+                  "bestätigt werden",
+                  "beantragt",
+                  "verkauft",
+                  "verschoben",
+                  "vertraulich",
+                  "abgeholt",
+                  "bereitgestellt"
+                ],
+                "why": "La réponse correspondante est « verteilt ». Passage : La forme « verteilt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Plätze sind gleichmäßig ___.",
+                "options": [
+                  "einbeziehen",
+                  "verteilt",
+                  "getauscht",
+                  "geprüft",
+                  "gekürzt",
+                  "gebucht",
+                  "verfügbar",
+                  "eröffnet",
+                  "bestätigt werden",
+                  "beantragt",
+                  "verkauft",
+                  "verschoben",
+                  "vertraulich",
+                  "abgeholt",
+                  "bereitgestellt"
+                ],
+                "why": "The matching answer is « verteilt ». Evidence: “verteilt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Plätze sind gleichmäßig ___.",
+                "options": [
+                  "einbeziehen",
+                  "verteilt",
+                  "getauscht",
+                  "geprüft",
+                  "gekürzt",
+                  "gebucht",
+                  "verfügbar",
+                  "eröffnet",
+                  "bestätigt werden",
+                  "beantragt",
+                  "verkauft",
+                  "verschoben",
+                  "vertraulich",
+                  "abgeholt",
+                  "bereitgestellt"
+                ],
+                "why": "الإجابة المطابقة هي « verteilt ». الدليل: تناسب «verteilt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-38",
+            "prompt": "Die Schulung wurde ___.",
+            "options": [
+              "geprüft",
+              "verteilt",
+              "abgeholt",
+              "verkauft",
+              "getauscht",
+              "eröffnet",
+              "gebucht",
+              "gekürzt",
+              "einbeziehen",
+              "bereitgestellt",
+              "verfügbar",
+              "vertraulich",
+              "bestätigt werden",
+              "verschoben",
+              "beantragt"
+            ],
+            "answer": 13,
+            "why": "Die passende Antwort lautet „verschoben“. Beleg: Im Satz passt „verschoben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „verschoben“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Schulung wurde ___.",
+                "options": [
+                  "geprüft",
+                  "verteilt",
+                  "abgeholt",
+                  "verkauft",
+                  "getauscht",
+                  "eröffnet",
+                  "gebucht",
+                  "gekürzt",
+                  "einbeziehen",
+                  "bereitgestellt",
+                  "verfügbar",
+                  "vertraulich",
+                  "bestätigt werden",
+                  "verschoben",
+                  "beantragt"
+                ],
+                "why": "La réponse correspondante est « verschoben ». Passage : La forme « verschoben » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Schulung wurde ___.",
+                "options": [
+                  "geprüft",
+                  "verteilt",
+                  "abgeholt",
+                  "verkauft",
+                  "getauscht",
+                  "eröffnet",
+                  "gebucht",
+                  "gekürzt",
+                  "einbeziehen",
+                  "bereitgestellt",
+                  "verfügbar",
+                  "vertraulich",
+                  "bestätigt werden",
+                  "verschoben",
+                  "beantragt"
+                ],
+                "why": "The matching answer is « verschoben ». Evidence: “verschoben” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Schulung wurde ___.",
+                "options": [
+                  "geprüft",
+                  "verteilt",
+                  "abgeholt",
+                  "verkauft",
+                  "getauscht",
+                  "eröffnet",
+                  "gebucht",
+                  "gekürzt",
+                  "einbeziehen",
+                  "bereitgestellt",
+                  "verfügbar",
+                  "vertraulich",
+                  "bestätigt werden",
+                  "verschoben",
+                  "beantragt"
+                ],
+                "why": "الإجابة المطابقة هي « verschoben ». الدليل: تناسب «verschoben» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-39",
+            "prompt": "Die Anleitung wird online ___.",
+            "options": [
+              "vertraulich",
+              "beantragt",
+              "gekürzt",
+              "einbeziehen",
+              "verfügbar",
+              "eröffnet",
+              "geprüft",
+              "verkauft",
+              "getauscht",
+              "bereitgestellt",
+              "verschoben",
+              "gebucht",
+              "bestätigt werden",
+              "verteilt",
+              "abgeholt"
+            ],
+            "answer": 9,
+            "why": "Die passende Antwort lautet „bereitgestellt“. Beleg: Im Satz passt „bereitgestellt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „bereitgestellt“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Anleitung wird online ___.",
+                "options": [
+                  "vertraulich",
+                  "beantragt",
+                  "gekürzt",
+                  "einbeziehen",
+                  "verfügbar",
+                  "eröffnet",
+                  "geprüft",
+                  "verkauft",
+                  "getauscht",
+                  "bereitgestellt",
+                  "verschoben",
+                  "gebucht",
+                  "bestätigt werden",
+                  "verteilt",
+                  "abgeholt"
+                ],
+                "why": "La réponse correspondante est « bereitgestellt ». Passage : La forme « bereitgestellt » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Anleitung wird online ___.",
+                "options": [
+                  "vertraulich",
+                  "beantragt",
+                  "gekürzt",
+                  "einbeziehen",
+                  "verfügbar",
+                  "eröffnet",
+                  "geprüft",
+                  "verkauft",
+                  "getauscht",
+                  "bereitgestellt",
+                  "verschoben",
+                  "gebucht",
+                  "bestätigt werden",
+                  "verteilt",
+                  "abgeholt"
+                ],
+                "why": "The matching answer is « bereitgestellt ». Evidence: “bereitgestellt” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Anleitung wird online ___.",
+                "options": [
+                  "vertraulich",
+                  "beantragt",
+                  "gekürzt",
+                  "einbeziehen",
+                  "verfügbar",
+                  "eröffnet",
+                  "geprüft",
+                  "verkauft",
+                  "getauscht",
+                  "bereitgestellt",
+                  "verschoben",
+                  "gebucht",
+                  "bestätigt werden",
+                  "verteilt",
+                  "abgeholt"
+                ],
+                "why": "الإجابة المطابقة هي « bereitgestellt ». الدليل: تناسب «bereitgestellt» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-40",
+            "prompt": "Die Rückmeldung erfolgt ___.",
+            "options": [
+              "abgeholt",
+              "beantragt",
+              "bereitgestellt",
+              "eröffnet",
+              "gebucht",
+              "einbeziehen",
+              "getauscht",
+              "geprüft",
+              "verschoben",
+              "verteilt",
+              "vertraulich",
+              "bestätigt werden",
+              "gekürzt",
+              "verfügbar",
+              "verkauft"
+            ],
+            "answer": 10,
+            "why": "Die passende Antwort lautet „vertraulich“. Beleg: Im Satz passt „vertraulich“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "evidence": "Im Satz passt „vertraulich“ aufgrund der grammatischen oder festen sprachlichen Verbindung.",
+            "translations": {
+              "fr": {
+                "prompt": "Complétez la phrase allemande : Die Rückmeldung erfolgt ___.",
+                "options": [
+                  "abgeholt",
+                  "beantragt",
+                  "bereitgestellt",
+                  "eröffnet",
+                  "gebucht",
+                  "einbeziehen",
+                  "getauscht",
+                  "geprüft",
+                  "verschoben",
+                  "verteilt",
+                  "vertraulich",
+                  "bestätigt werden",
+                  "gekürzt",
+                  "verfügbar",
+                  "verkauft"
+                ],
+                "why": "La réponse correspondante est « vertraulich ». Passage : La forme « vertraulich » convient à la construction ou à la collocation allemande."
+              },
+              "en": {
+                "prompt": "Complete the German sentence: Die Rückmeldung erfolgt ___.",
+                "options": [
+                  "abgeholt",
+                  "beantragt",
+                  "bereitgestellt",
+                  "eröffnet",
+                  "gebucht",
+                  "einbeziehen",
+                  "getauscht",
+                  "geprüft",
+                  "verschoben",
+                  "verteilt",
+                  "vertraulich",
+                  "bestätigt werden",
+                  "gekürzt",
+                  "verfügbar",
+                  "verkauft"
+                ],
+                "why": "The matching answer is « vertraulich ». Evidence: “vertraulich” fits the German construction or collocation."
+              },
+              "ar": {
+                "prompt": "أكمل الجملة الألمانية: Die Rückmeldung erfolgt ___.",
+                "options": [
+                  "abgeholt",
+                  "beantragt",
+                  "bereitgestellt",
+                  "eröffnet",
+                  "gebucht",
+                  "einbeziehen",
+                  "getauscht",
+                  "geprüft",
+                  "verschoben",
+                  "verteilt",
+                  "vertraulich",
+                  "bestätigt werden",
+                  "gekürzt",
+                  "verfügbar",
+                  "verkauft"
+                ],
+                "why": "الإجابة المطابقة هي « vertraulich ». الدليل: تناسب «vertraulich» التركيب النحوي أو التعبير الألماني الثابت."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Associez les mots aux lacunes. Cinq restent.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "L’enregistrement est vérifié au préalable.\nLa dispense a été demandée à temps.\nLes appareils sont disponibles sur place.\nLe service a été échangé à la dernière minute.\nLa participation doit être confirmée par écrit.\nLa direction veut inclure les salariés à temps partiel.\nLes places sont réparties équitablement.\nLa formation a été reportée.\nLe guide est mis à disposition en ligne.\nLa réponse reste confidentielle."
+            ]
+          },
+          "en": {
+            "instruction": "Match words to gaps. Five remain unused.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "The recording is checked beforehand.\nRelease from duties was requested in time.\nThe devices are available on site.\nThe shift was swapped at short notice.\nParticipation must be confirmed in writing.\nManagement wants to include part-time staff.\nThe places are distributed evenly.\nThe training was postponed.\nThe guide is made available online.\nThe reply is confidential."
+            ]
+          },
+          "ar": {
+            "instruction": "طابق الكلمات بالفراغات وتبقى خمس كلمات.",
+            "titles": [
+              "Text · Lexik"
+            ],
+            "texts": [
+              "يفحص التسجيل مسبقا.\nطلب الإعفاء من العمل في الوقت المناسب.\nالأجهزة متاحة في الموقع.\nبدلت المناوبة في وقت قصير.\nيجب تأكيد المشاركة كتابيا.\nتريد الإدارة إشراك العاملين بدوام جزئي.\nتوزع الأماكن بالتساوي.\nأجل التدريب.\nيتاح الدليل عبر الإنترنت.\nتظل الإجابة سرية."
+            ]
+          }
+        },
+        "texts": [
+          {
+            "title": "Text · Lexik",
+            "body": "Die Aufnahme wird vorher ___ (1).\nDie Freistellung wurde rechtzeitig ___ (2).\nDie Geräte sind vor Ort ___ (3).\nDie Schicht wurde kurzfristig ___ (4).\nDie Teilnahme muss schriftlich ___ (5).\nDie Leitung möchte Teilzeitkräfte ___ (6).\nDie Plätze sind gleichmäßig ___ (7).\nDie Schulung wurde ___ (8).\nDie Anleitung wird online ___ (9).\nDie Rückmeldung erfolgt ___ (10)."
+          }
+        ]
+      }
+    ]
+  },
+  "hoeren": {
+    "skill": "hoeren",
+    "title": "hoeren",
+    "minutes": 20,
+    "parts": [
+      {
+        "title": "Teil 1 · Nachrichten",
+        "instruction": "Hören Sie sechs Meldungen einmal. Entscheiden Sie zu den fünf Aussagen richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-41",
+            "prompt": "Das Bürgerhaus richtet einen ruhigen Arbeitsplatz ein. Eine Buchung ist nur für Gruppen erforderlich.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Das Bürgerhaus richtet einen ruhigen Arbeitsplatz ein. Eine Buchung ist nur für Gruppen erforderlich.",
+            "evidence": "Das Bürgerhaus richtet einen ruhigen Arbeitsplatz ein. Eine Buchung ist nur für Gruppen erforderlich.",
+            "translations": {
+              "fr": {
+                "prompt": "La maison de quartier ouvre un espace calme. Seuls les groupes doivent réserver.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : La maison de quartier ouvre un espace calme. Seuls les groupes doivent réserver."
+              },
+              "en": {
+                "prompt": "The community centre opens a quiet workspace. Only groups must book.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: The community centre opens a quiet workspace. Only groups must book."
+              },
+              "ar": {
+                "prompt": "تفتح دار الحي مكان عمل هادئا ويحتاج الحجز للمجموعات فقط.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تفتح دار الحي مكان عمل هادئا ويحتاج الحجز للمجموعات فقط."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-42",
+            "prompt": "Der Markt fällt wegen Regens aus.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Ein Fahrradmarkt findet trotz Regen statt. Die Händler ziehen in die überdachte Halle um.",
+            "evidence": "Ein Fahrradmarkt findet trotz Regen statt. Die Händler ziehen in die überdachte Halle um.",
+            "translations": {
+              "fr": {
+                "prompt": "Le marché est annulé à cause de la pluie.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Le marché vélo a lieu même sous la pluie, dans la halle couverte."
+              },
+              "en": {
+                "prompt": "Rain has cancelled the market.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « False ». Evidence: The bike market goes ahead in rain inside the covered hall."
+              },
+              "ar": {
+                "prompt": "ألغي السوق بسبب المطر.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: يقام سوق الدراجات رغم المطر في القاعة المسقوفة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-43",
+            "prompt": "Die Stadt bietet einen Kurs zum Umgang mit digitalen Formularen an. Eigene Geräte sind nicht nötig.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Die Stadt bietet einen Kurs zum Umgang mit digitalen Formularen an. Eigene Geräte sind nicht nötig.",
+            "evidence": "Die Stadt bietet einen Kurs zum Umgang mit digitalen Formularen an. Eigene Geräte sind nicht nötig.",
+            "translations": {
+              "fr": {
+                "prompt": "La ville propose un cours sur les formulaires numériques. Aucun appareil personnel requis.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : La ville propose un cours sur les formulaires numériques. Aucun appareil personnel requis."
+              },
+              "en": {
+                "prompt": "The town offers a digital forms class. No personal device is needed.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: The town offers a digital forms class. No personal device is needed."
+              },
+              "ar": {
+                "prompt": "تقدم المدينة دورة للنماذج الرقمية ولا يلزم جهاز شخصي.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تقدم المدينة دورة للنماذج الرقمية ولا يلزم جهاز شخصي."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-44",
+            "prompt": "Der Verein trainiert am Dienstag auf dem Sportplatz.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Der Sportplatz bleibt am Dienstag wegen Pflegearbeiten geschlossen. Der Verein trainiert in der Turnhalle.",
+            "evidence": "Der Sportplatz bleibt am Dienstag wegen Pflegearbeiten geschlossen. Der Verein trainiert in der Turnhalle.",
+            "translations": {
+              "fr": {
+                "prompt": "Le club s’entraîne sur le terrain mardi.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Le terrain ferme mardi pour entretien. Le club s’entraîne au gymnase."
+              },
+              "en": {
+                "prompt": "The club trains on the pitch on Tuesday.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « False ». Evidence: The sports ground closes Tuesday for maintenance. The club trains indoors."
+              },
+              "ar": {
+                "prompt": "يتدرب النادي في الملعب الثلاثاء.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: يغلق الملعب الثلاثاء للصيانة ويتدرب النادي في الصالة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-45",
+            "prompt": "Ein Orchester bietet eine Einführung vor dem Konzert an. Sie beginnt dreißig Minuten vor Einlass zum Saal.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Ein Orchester bietet eine Einführung vor dem Konzert an. Sie beginnt dreißig Minuten vor Einlass zum Saal.",
+            "evidence": "Ein Orchester bietet eine Einführung vor dem Konzert an. Sie beginnt dreißig Minuten vor Einlass zum Saal.",
+            "translations": {
+              "fr": {
+                "prompt": "Un orchestre présente une introduction trente minutes avant l’entrée en salle.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Un orchestre présente une introduction trente minutes avant l’entrée en salle."
+              },
+              "en": {
+                "prompt": "An orchestra offers an introduction thirty minutes before hall admission.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: An orchestra offers an introduction thirty minutes before hall admission."
+              },
+              "ar": {
+                "prompt": "تقدم فرقة مقدمة قبل دخول القاعة بثلاثين دقيقة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تقدم فرقة مقدمة قبل دخول القاعة بثلاثين دقيقة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez six nouvelles une fois. Choisissez vrai ou faux pour les cinq affirmations."
+          },
+          "en": {
+            "instruction": "Listen to six news items once. Mark the five statements true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى ستة أخبار مرة وحدد صحة العبارات الخمس."
+          }
+        },
+        "audio_transcript": "Das Bürgerhaus richtet einen ruhigen Arbeitsplatz ein. Eine Buchung ist nur für Gruppen erforderlich.\nEin Fahrradmarkt findet trotz Regen statt. Die Händler ziehen in die überdachte Halle um.\nDie Stadt bietet einen Kurs zum Umgang mit digitalen Formularen an. Eigene Geräte sind nicht nötig.\nDer Sportplatz bleibt am Dienstag wegen Pflegearbeiten geschlossen. Der Verein trainiert in der Turnhalle.\nEin Orchester bietet eine Einführung vor dem Konzert an. Sie beginnt dreißig Minuten vor Einlass zum Saal.\nDie Stadt meldet eine neue Radverbindung zwischen Bahnhof und Gewerbepark. Der letzte Abschnitt wird im Herbst fertig.",
+        "audio_translations": {
+          "fr": "La maison de quartier ouvre un espace calme. Seuls les groupes doivent réserver.\nLe marché vélo a lieu même sous la pluie, dans la halle couverte.\nLa ville propose un cours sur les formulaires numériques. Aucun appareil personnel requis.\nLe terrain ferme mardi pour entretien. Le club s’entraîne au gymnase.\nUn orchestre présente une introduction trente minutes avant l’entrée en salle.\nUne liaison cyclable relie gare et zone d’activités. Le dernier tronçon finit en automne.",
+          "en": "The community centre opens a quiet workspace. Only groups must book.\nThe bike market goes ahead in rain inside the covered hall.\nThe town offers a digital forms class. No personal device is needed.\nThe sports ground closes Tuesday for maintenance. The club trains indoors.\nAn orchestra offers an introduction thirty minutes before hall admission.\nA cycle link connects station and business park. The last section is ready in autumn.",
+          "ar": "تفتح دار الحي مكان عمل هادئا ويحتاج الحجز للمجموعات فقط.\nيقام سوق الدراجات رغم المطر في القاعة المسقوفة.\nتقدم المدينة دورة للنماذج الرقمية ولا يلزم جهاز شخصي.\nيغلق الملعب الثلاثاء للصيانة ويتدرب النادي في الصالة.\nتقدم فرقة مقدمة قبل دخول القاعة بثلاثين دقيقة.\nيربط مسار دراجات المحطة بالمنطقة الصناعية ويكتمل آخر جزء خريفا."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 2 · Interview",
+        "instruction": "Hören Sie das Interview einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-46",
+            "prompt": "Reiseanträge müssen vorab gestellt werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Reiseanträge müssen vorab gestellt werden.",
+            "evidence": "Reiseanträge müssen vorab gestellt werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les demandes se font à l’avance.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Les demandes se font à l’avance."
+              },
+              "en": {
+                "prompt": "Travel requests must be made in advance.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Travel requests must be made in advance."
+              },
+              "ar": {
+                "prompt": "تقدم طلبات السفر مسبقا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تقدم طلبات السفر مسبقا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-47",
+            "prompt": "Bahnfahrten buchen alle Mitarbeitenden selbst.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Bahnfahrten werden zentral gebucht.",
+            "evidence": "Bahnfahrten werden zentral gebucht.",
+            "translations": {
+              "fr": {
+                "prompt": "Chacun réserve son train soi-même.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Les trains sont réservés centralement."
+              },
+              "en": {
+                "prompt": "Staff book their own rail trips.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « False ». Evidence: Rail trips are booked centrally."
+              },
+              "ar": {
+                "prompt": "يحجز الموظفون القطار بأنفسهم.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تحجز القطارات مركزيا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-48",
+            "prompt": "Hotelkosten haben eine Obergrenze.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Hotelkosten haben eine Obergrenze.",
+            "evidence": "Hotelkosten haben eine Obergrenze.",
+            "translations": {
+              "fr": {
+                "prompt": "Les hôtels ont un plafond.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Les hôtels ont un plafond."
+              },
+              "en": {
+                "prompt": "Hotels have a cost ceiling.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Hotels have a cost ceiling."
+              },
+              "ar": {
+                "prompt": "لتكاليف الفندق سقف.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: لتكاليف الفندق سقف."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-49",
+            "prompt": "Belege werden nur auf Papier eingereicht.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Belege werden digital eingereicht.",
+            "evidence": "Belege werden digital eingereicht.",
+            "translations": {
+              "fr": {
+                "prompt": "Les reçus sont remis sur papier uniquement.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Les reçus sont envoyés en ligne."
+              },
+              "en": {
+                "prompt": "Receipts are submitted on paper only.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « False ». Evidence: Receipts are submitted digitally."
+              },
+              "ar": {
+                "prompt": "تقدم الإيصالات ورقيا فقط.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تقدم الإيصالات رقميا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-50",
+            "prompt": "Umbuchungen brauchen Freigabe.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Umbuchungen brauchen Freigabe.",
+            "evidence": "Umbuchungen brauchen Freigabe.",
+            "translations": {
+              "fr": {
+                "prompt": "Les modifications exigent accord.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Les modifications exigent accord."
+              },
+              "en": {
+                "prompt": "Rebookings need approval.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: Rebookings need approval."
+              },
+              "ar": {
+                "prompt": "يتطلب تغيير الحجز موافقة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يتطلب تغيير الحجز موافقة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-51",
+            "prompt": "Die Abrechnung dauert mindestens zwanzig Tage.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Die Abrechnung dauert höchstens zehn Tage.",
+            "evidence": "Die Abrechnung dauert höchstens zehn Tage.",
+            "translations": {
+              "fr": {
+                "prompt": "Le décompte prend au moins vingt jours.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Le décompte prend dix jours au maximum."
+              },
+              "en": {
+                "prompt": "Settlement takes at least twenty days.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « False ». Evidence: Settlement takes at most ten days."
+              },
+              "ar": {
+                "prompt": "تستغرق التسوية عشرين يوما على الأقل.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تستغرق التسوية عشرة أيام كحد أقصى."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-52",
+            "prompt": "Private Verlängerungen werden getrennt bezahlt.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Private Verlängerungen werden getrennt bezahlt.",
+            "evidence": "Private Verlängerungen werden getrennt bezahlt.",
+            "translations": {
+              "fr": {
+                "prompt": "Les jours privés sont payés séparément.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Les jours privés sont payés séparément."
+              },
+              "en": {
+                "prompt": "Private extensions are paid separately.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: Private extensions are paid separately."
+              },
+              "ar": {
+                "prompt": "تدفع الأيام الخاصة منفصلة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تدفع الأيام الخاصة منفصلة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-53",
+            "prompt": "Erstattungen gehen auf das Gehaltskonto.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Erstattungen gehen auf das Gehaltskonto.",
+            "evidence": "Erstattungen gehen auf das Gehaltskonto.",
+            "translations": {
+              "fr": {
+                "prompt": "Le remboursement va au compte de salaire.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Le remboursement va au compte de salaire."
+              },
+              "en": {
+                "prompt": "Refunds go to the salary account.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Refunds go to the salary account."
+              },
+              "ar": {
+                "prompt": "يرسل التعويض لحساب الراتب.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يرسل التعويض لحساب الراتب."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-54",
+            "prompt": "Notfälle werden telefonisch gemeldet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Notfälle werden telefonisch gemeldet.",
+            "evidence": "Notfälle werden telefonisch gemeldet.",
+            "translations": {
+              "fr": {
+                "prompt": "Les urgences sont signalées par téléphone.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Les urgences sont signalées par téléphone."
+              },
+              "en": {
+                "prompt": "Emergencies are reported by phone.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Emergencies are reported by phone."
+              },
+              "ar": {
+                "prompt": "يبلغ عن الطوارئ هاتفيًا.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يبلغ عن الطوارئ هاتفيًا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-55",
+            "prompt": "Die Richtlinie wird jährlich geprüft.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Die Richtlinie wird jährlich geprüft.",
+            "evidence": "Die Richtlinie wird jährlich geprüft.",
+            "translations": {
+              "fr": {
+                "prompt": "La règle est revue chaque année.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : La règle est revue chaque année."
+              },
+              "en": {
+                "prompt": "Policy is reviewed annually.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « True ». Evidence: Policy is reviewed annually."
+              },
+              "ar": {
+                "prompt": "تراجع السياسة سنويا.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تراجع السياسة سنويا."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez l’entretien une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the interview once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى المقابلة مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Ein kleiner Betrieb hat seine Reiserichtlinie überarbeitet. Die Buchungsstelle erklärt den Beschäftigten, welche Ausgaben sie selbst tragen müssen.\nDie Reisestelle vergleicht die Gesamtkosten und nicht nur den Preis der Hinfahrt. Bei kurzfristigen Änderungen können zusätzliche Gebühren die ursprüngliche Ersparnis aufheben.\nA: Wie sieht es beim Thema „Reiseantrag“ aus?\nB: Reiseanträge müssen vorab gestellt werden.\nA: Was sollten wir zu „Bahnbuchung“ wissen?\nB: Bahnfahrten werden zentral gebucht.\nA: Können Sie „Hotelgrenze“ näher erläutern?\nB: Hotelkosten haben eine Obergrenze.\nA: Wie sieht es beim Thema „Belege“ aus?\nB: Belege werden digital eingereicht.\nA: Was sollten wir zu „Umbuchung“ wissen?\nB: Umbuchungen brauchen Freigabe.\nA: Können Sie „Abrechnung“ näher erläutern?\nB: Die Abrechnung dauert höchstens zehn Tage.\nPrivate Verlängerungen werden getrennt bezahlt.\nErstattungen gehen auf das Gehaltskonto.\nNotfälle werden telefonisch gemeldet.\nDie Richtlinie wird jährlich geprüft.",
+        "audio_translations": {
+          "fr": "Une petite entreprise a revu sa politique de voyage. Le service explique les frais personnels.\nLe service compare le coût total, pas seulement l’aller. Des frais de modification peuvent annuler l’économie initiale.\nA : Qu’en est-il de « demande voyage » ?\nB: Les demandes se font à l’avance.\nA : Que faut-il savoir sur « réservation train » ?\nB: Les trains sont réservés centralement.\nA : Pouvez-vous préciser « plafond hôtel » ?\nB: Les hôtels ont un plafond.\nA : Qu’en est-il de « justificatifs » ?\nB: Les reçus sont envoyés en ligne.\nA : Que faut-il savoir sur « modification » ?\nB: Les modifications exigent accord.\nA : Pouvez-vous préciser « décompte » ?\nB: Le décompte prend dix jours au maximum.\nLes jours privés sont payés séparément.\nLe remboursement va au compte de salaire.\nLes urgences sont signalées par téléphone.\nLa règle est revue chaque année.",
+          "en": "A small business revised its travel policy. The booking team explains which costs employees pay themselves.\nThe travel office compares total costs, not just the outward fare. Last-minute change fees can wipe out initial savings.\nA: What is the situation regarding “travel request”?\nB: Travel requests must be made in advance.\nA: What should we know about “rail booking”?\nB: Rail trips are booked centrally.\nA: Could you explain “hotel ceiling” in more detail?\nB: Hotels have a cost ceiling.\nA: What is the situation regarding “receipts”?\nB: Receipts are submitted digitally.\nA: What should we know about “rebooking”?\nB: Rebookings need approval.\nA: Could you explain “settlement” in more detail?\nB: Settlement takes at most ten days.\nPrivate extensions are paid separately.\nRefunds go to the salary account.\nEmergencies are reported by phone.\nPolicy is reviewed annually.",
+          "ar": "راجعت شركة صغيرة سياسة السفر. يوضح المكتب النفقات التي يتحملها الموظفون.\nتقارن جهة السفر التكلفة الكلية لا ثمن الذهاب فقط. قد تلغي رسوم التغيير المتأخر التوفير الأولي.\nأ: ما الوضع بشأن «طلب السفر»؟\nB: تقدم طلبات السفر مسبقا.\nأ: ماذا ينبغي أن نعرف عن «حجز القطار»؟\nB: تحجز القطارات مركزيا.\nأ: هل يمكن توضيح «سقف الفندق»؟\nB: لتكاليف الفندق سقف.\nأ: ما الوضع بشأن «الإيصالات»؟\nB: تقدم الإيصالات رقميا.\nأ: ماذا ينبغي أن نعرف عن «تعديل الحجز»؟\nB: يتطلب تغيير الحجز موافقة.\nأ: هل يمكن توضيح «التسوية»؟\nB: تستغرق التسوية عشرة أيام كحد أقصى.\nتدفع الأيام الخاصة منفصلة.\nيرسل التعويض لحساب الراتب.\nيبلغ عن الطوارئ هاتفيًا.\nتراجع السياسة سنويا."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      },
+      {
+        "title": "Teil 3 · Bericht",
+        "instruction": "Hören Sie den Bericht einmal. Entscheiden Sie richtig oder falsch.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-56",
+            "prompt": "Zentrale Buchung senkt Verwaltungsaufwand.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Zentrale Buchung senkt Verwaltungsaufwand.",
+            "evidence": "Zentrale Buchung senkt Verwaltungsaufwand.",
+            "translations": {
+              "fr": {
+                "prompt": "La réservation centrale réduit les démarches.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : La réservation centrale réduit les démarches."
+              },
+              "en": {
+                "prompt": "Central booking reduces administration.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Central booking reduces administration."
+              },
+              "ar": {
+                "prompt": "يخفض الحجز المركزي العبء الإداري.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: يخفض الحجز المركزي العبء الإداري."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-57",
+            "prompt": "Die Aussage „Hotelgrenzen müssen örtliche Preise berücksichtigen.“ trifft nicht zu.",
+            "options": [
+              "Falsch",
+              "Richtig"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Hotelgrenzen müssen örtliche Preise berücksichtigen.",
+            "evidence": "Hotelgrenzen müssen örtliche Preise berücksichtigen.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Les plafonds doivent suivre les prix locaux. » est fausse.",
+                "options": [
+                  "Faux",
+                  "Vrai"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Les plafonds doivent suivre les prix locaux."
+              },
+              "en": {
+                "prompt": "The statement “Hotel limits must reflect local prices.” is false.",
+                "options": [
+                  "False",
+                  "True"
+                ],
+                "why": "The matching answer is « False ». Evidence: Hotel limits must reflect local prices."
+              },
+              "ar": {
+                "prompt": "العبارة «ينبغي مراعاة الأسعار المحلية.» غير صحيحة.",
+                "options": [
+                  "خطأ",
+                  "صحيح"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: ينبغي مراعاة الأسعار المحلية."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-58",
+            "prompt": "Zehn Tage für Erstattung sind angemessen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Zehn Tage für Erstattung sind angemessen.",
+            "evidence": "Zehn Tage für Erstattung sind angemessen.",
+            "translations": {
+              "fr": {
+                "prompt": "Dix jours de remboursement sont raisonnables.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Dix jours de remboursement sont raisonnables."
+              },
+              "en": {
+                "prompt": "Ten days for refunds is reasonable.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Ten days for refunds is reasonable."
+              },
+              "ar": {
+                "prompt": "عشرة أيام للتعويض معقولة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: عشرة أيام للتعويض معقولة."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-59",
+            "prompt": "Die Aussage „Digitale Belege brauchen sicheren Zugang.“ trifft nicht zu.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 1,
+            "why": "Die passende Antwort lautet „Falsch“. Beleg: Digitale Belege brauchen sicheren Zugang.",
+            "evidence": "Digitale Belege brauchen sicheren Zugang.",
+            "translations": {
+              "fr": {
+                "prompt": "L’affirmation « Les reçus numériques exigent un accès sûr. » est fausse.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Faux ». Passage : Les reçus numériques exigent un accès sûr."
+              },
+              "en": {
+                "prompt": "The statement “Digital receipts need secure access.” is false.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « False ». Evidence: Digital receipts need secure access."
+              },
+              "ar": {
+                "prompt": "العبارة «تحتاج الإيصالات الرقمية وصولا آمنا.» غير صحيحة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « خطأ ». الدليل: تحتاج الإيصالات الرقمية وصولا آمنا."
+              }
+            }
+          },
+          {
+            "id": "telc-b2-m10-60",
+            "prompt": "Umbuchungen sollten schnell freigegeben werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "answer": 0,
+            "why": "Die passende Antwort lautet „Richtig“. Beleg: Umbuchungen sollten schnell freigegeben werden.",
+            "evidence": "Umbuchungen sollten schnell freigegeben werden.",
+            "translations": {
+              "fr": {
+                "prompt": "Les changements doivent être approuvés vite.",
+                "options": [
+                  "Vrai",
+                  "Faux"
+                ],
+                "why": "La réponse correspondante est « Vrai ». Passage : Les changements doivent être approuvés vite."
+              },
+              "en": {
+                "prompt": "Rebookings need quick approval.",
+                "options": [
+                  "True",
+                  "False"
+                ],
+                "why": "The matching answer is « True ». Evidence: Rebookings need quick approval."
+              },
+              "ar": {
+                "prompt": "تحتاج التغييرات موافقة سريعة.",
+                "options": [
+                  "صحيح",
+                  "خطأ"
+                ],
+                "why": "الإجابة المطابقة هي « صحيح ». الدليل: تحتاج التغييرات موافقة سريعة."
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Écoutez le rapport une fois. Choisissez vrai ou faux."
+          },
+          "en": {
+            "instruction": "Listen to the report once. Mark true or false."
+          },
+          "ar": {
+            "instruction": "استمع إلى التقرير مرة واختر صحيحا أو خطأ."
+          }
+        },
+        "audio_transcript": "Ein kleiner Betrieb hat seine Reiserichtlinie überarbeitet. Die Buchungsstelle erklärt den Beschäftigten, welche Ausgaben sie selbst tragen müssen.\nDie Reisestelle vergleicht die Gesamtkosten und nicht nur den Preis der Hinfahrt. Bei kurzfristigen Änderungen können zusätzliche Gebühren die ursprüngliche Ersparnis aufheben.\nZentrale Buchung senkt Verwaltungsaufwand.\nHotelgrenzen müssen örtliche Preise berücksichtigen.\nZehn Tage für Erstattung sind angemessen.\nDigitale Belege brauchen sicheren Zugang.\nUmbuchungen sollten schnell freigegeben werden.",
+        "audio_translations": {
+          "fr": "Une petite entreprise a revu sa politique de voyage. Le service explique les frais personnels.\nLe service compare le coût total, pas seulement l’aller. Des frais de modification peuvent annuler l’économie initiale.\nLa réservation centrale réduit les démarches.\nLes plafonds doivent suivre les prix locaux.\nDix jours de remboursement sont raisonnables.\nLes reçus numériques exigent un accès sûr.\nLes changements doivent être approuvés vite.",
+          "en": "A small business revised its travel policy. The booking team explains which costs employees pay themselves.\nThe travel office compares total costs, not just the outward fare. Last-minute change fees can wipe out initial savings.\nCentral booking reduces administration.\nHotel limits must reflect local prices.\nTen days for refunds is reasonable.\nDigital receipts need secure access.\nRebookings need quick approval.",
+          "ar": "راجعت شركة صغيرة سياسة السفر. يوضح المكتب النفقات التي يتحملها الموظفون.\nتقارن جهة السفر التكلفة الكلية لا ثمن الذهاب فقط. قد تلغي رسوم التغيير المتأخر التوفير الأولي.\nيخفض الحجز المركزي العبء الإداري.\nينبغي مراعاة الأسعار المحلية.\nعشرة أيام للتعويض معقولة.\nتحتاج الإيصالات الرقمية وصولا آمنا.\nتحتاج التغييرات موافقة سريعة."
+        },
+        "audio_exam": {
+          "listen_count": 1,
+          "preparation_seconds": 90
+        }
+      }
+    ]
+  },
+  "schreiben": {
+    "skill": "schreiben",
+    "title": "schreiben",
+    "minutes": 30,
+    "parts": [
+      {
+        "title": "Schriftlicher Ausdruck · Aufgabe A oder B",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-61",
+            "prompt": "Sie brauchen eine schriftliche Bestätigung Ihrer Freistellung. Schreiben Sie an die Personalstelle.\nBeschreiben Sie die Situation, begründen Sie Ihr Anliegen und bitten Sie um eine Antwort.\n\nOder Aufgabe B\nWählen Sie eine Aufgabe. Schreiben Sie mindestens 150 Wörter und bearbeiten Sie drei Leitpunkte oder zwei Leitpunkte und einen eigenen Aspekt.\nSollte Weiterbildung während der Arbeitszeit stattfinden?\nBitten Sie eine zuständige Stelle um Informationen zu diesem Thema. Formulieren Sie vier konkrete Fragen.",
+            "options": [],
+            "response_type": "text",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous demandez une confirmation d’absence. Écrivez aux RH.\nDécrivez la situation, justifiez votre demande et demandez une réponse.\n\nOu tâche B\nChoisissez une tâche. Écrivez au moins 150 mots et traitez trois points ou deux points et un aspect personnel.\nFaut-il se former pendant le travail ?\nDemandez des informations au service compétent sur ce thème. Formulez quatre questions précises.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You need written confirmation of release time. Write to HR.\nDescribe the situation, explain your request and ask for a reply.\n\nOr task B\nChoose one task. Write at least 150 words and cover three points or two points and one of your own.\nShould training take place during work hours?\nRequest information on this topic from the relevant office. Formulate four specific questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تحتاج تأكيدا خطيا للإعفاء. اكتب للموارد البشرية.\nصف الوضع وعلل طلبك واطلب ردا.\n\nأو المهمة ب\nاختر مهمة. اكتب 150 كلمة على الأقل وتناول ثلاث نقاط أو نقطتين وجانبا من اختيارك.\nهل يتم التدريب أثناء العمل؟\nاطلب معلومات عن الموضوع من الجهة المختصة وصغ أربعة أسئلة محددة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  },
+  "sprechen": {
+    "skill": "sprechen",
+    "title": "sprechen",
+    "minutes": 15,
+    "parts": [
+      {
+        "title": "Teil 1 · Erfahrungen",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-62",
+            "prompt": "Sollten Märkte Lieferungen nur morgens erlauben?\nBerichten Sie von einer eigenen Erfahrung und beantworten Sie Rückfragen.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il limiter les livraisons au matin ?\nRacontez une expérience et répondez aux questions.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should markets restrict deliveries to mornings?\nDescribe an experience and answer follow-up questions.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل تقتصر التوصيلات على الصباح؟\nصف تجربة وأجب عن الأسئلة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 2 · Diskussion",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-63",
+            "prompt": "Sollte Weiterbildung während der Arbeitszeit stattfinden?\nBegründen Sie Ihre Meinung und reagieren Sie auf Gegenargumente.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Faut-il se former pendant le travail ?\nJustifiez votre avis et répondez aux objections.",
+                "options": []
+              },
+              "en": {
+                "prompt": "Should training take place during work hours?\nJustify your opinion and respond to counterarguments.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "هل يتم التدريب أثناء العمل؟\nعلل رأيك ورد على الحجج المضادة.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      },
+      {
+        "title": "Teil 3 · Planung",
+        "instruction": "Bearbeiten Sie die Aufgabe.",
+        "questions": [
+          {
+            "id": "telc-b2-m10-64",
+            "prompt": "Sie brauchen eine schriftliche Bestätigung Ihrer Freistellung. Schreiben Sie an die Personalstelle.\nPlanen Sie gemeinsam das weitere Vorgehen. Vereinbaren Sie Aufgaben und einen Termin.",
+            "options": [],
+            "response_type": "audio",
+            "rubric": [
+              "Aufgabenerfüllung",
+              "Kohärenz und Interaktion",
+              "Wortschatz",
+              "Grammatik und Verständlichkeit"
+            ],
+            "translations": {
+              "fr": {
+                "prompt": "Vous demandez une confirmation d’absence. Écrivez aux RH.\nPlanifiez ensemble la suite, les tâches et un rendez-vous.",
+                "options": []
+              },
+              "en": {
+                "prompt": "You need written confirmation of release time. Write to HR.\nPlan the next steps together, assigning tasks and a date.",
+                "options": []
+              },
+              "ar": {
+                "prompt": "تحتاج تأكيدا خطيا للإعفاء. اكتب للموارد البشرية.\nخططوا للخطوات والمهام والموعد معا.",
+                "options": []
+              }
+            }
+          }
+        ],
+        "translations": {
+          "fr": {
+            "instruction": "Réalisez la tâche."
+          },
+          "en": {
+            "instruction": "Complete the task."
+          },
+          "ar": {
+            "instruction": "أنجز المهمة."
+          }
+        }
+      }
+    ]
+  }
+}
