@@ -2,14 +2,16 @@
 import Link from 'next/link'
 import {useEffect,useState,type CSSProperties} from 'react'
 import {BookOpen,Headphones,PenLine,Mic,Lightbulb,BookText,ChartNoAxesColumnIncreasing,GraduationCap,ClipboardCheck,ArrowUpRight,ArrowRight,ChartNoAxesColumn,ShieldCheck} from 'lucide-react'
-import {base,providers,sessionPath,exam,useWords,type Model,type Provider,type Level} from '@/components/exams/data'
+import {base,providers,sessionPath,exam,skillCatalog,useWords,type Model,type Provider,type Level,type Skill} from '@/components/exams/data'
+import {skillsForCertification} from '@/lib/exams/certification'
 import {compareModelltests,modelltestNumber} from '@/components/exams/display'
 import LegacyTelcCatalogue from '@/components/exams/LegacyTelcCatalogue'
 import s from '@/components/exams/exams.module.css'
 import {useLanguage} from '@/contexts/LanguageContext'
 import home from './CatalogueV8.module.css'
 
-const skills=[['Lesen',BookOpen],['Hören',Headphones],['Schreiben',PenLine],['Sprechen',Mic]] as const
+const skills=[['Lesen',BookOpen,'lesen'],['Hören',Headphones,'hoeren'],['Schreiben',PenLine,'schreiben'],['Sprechen',Mic,'sprechen'],['Sprachbausteine',BookText,'sprachbausteine']] as const
+type SkillStatus={count:number;error:boolean}
 const certifications=[{id:'goethe' as Provider,name:'Goethe',subtitle:'Goethe-Zertifikat',tone:'#52745c'},{id:'telc' as Provider,name:'telc',subtitle:'telc Deutsch',tone:'#a15458'},{id:'oesd' as Provider,name:'ÖSD',subtitle:'Österreichisches Sprachdiplom',tone:'#5b6687'}]
 const homeWords={
  fr:{title:'Choisis ta certification',intro:'Prépare les épreuves avec des sujets et des stratégies réunis au même endroit.',b1:'Ouvrir le B1',b2:'Ouvrir le B2',performance:'Mes performances',performanceHint:'Consulter mes résultats et ma progression',independent:'Préparation indépendante · Deutsch Erfolg',note:'Préparation indépendante, sans affiliation officielle avec les organismes de certification.'},
@@ -20,7 +22,17 @@ const homeWords={
 export default function Catalogue({provider,level}:{provider?:Provider;level?:Level}){
  const t=useWords(),{language}=useLanguage(),lang=(String(language) in homeWords?String(language):'de') as keyof typeof homeWords,homeText=homeWords[lang]
  const [models,setModels]=useState<Model[]|null>(null),[failed,fail]=useState(false)
- useEffect(()=>{let live=true;if(provider&&level)exam<Model[]>('catalog',{provider,level}).then(rows=>{if(live)setModels([...rows].sort(compareModelltests))}).catch(()=>{if(live)fail(true)});return()=>{live=false}},[provider,level])
+ const [skillStatus,setSkillStatus]=useState<Partial<Record<Skill,SkillStatus>>>({})
+ useEffect(()=>{
+  let live=true
+  setSkillStatus({})
+  if(provider&&level)for(const skill of skillsForCertification(provider)){
+   skillCatalog({provider,level,skill}).then(rows=>{if(live)setSkillStatus(old=>({...old,[skill]:{count:rows.length,error:false}}))})
+    .catch(()=>{if(live)setSkillStatus(old=>({...old,[skill]:{count:0,error:true}}))})
+  }
+  return()=>{live=false}
+ },[provider,level])
+ useEffect(()=>{let live=true;setModels(null);fail(false);if(provider&&level)exam<Model[]>('catalog',{provider,level}).then(rows=>{if(live)setModels([...rows].sort(compareModelltests))}).catch(()=>{if(live)fail(true)});return()=>{live=false}},[provider,level])
  const name=provider?providers[provider]:'', full=name+' '+(level||'').toUpperCase()
  const pending=t('Contenu en préparation','In Vorbereitung','In preparation','قيد الإعداد')
  const available=!!models?.length
@@ -43,12 +55,17 @@ export default function Catalogue({provider,level}:{provider?:Provider;level?:Le
     <article className={s.infoCard}><span className={s.iconTile}><BookText/></span><div><h3>{t('Vocabulaire essentiel','Wichtiger Wortschatz','Essential vocabulary','المفردات الأساسية')}</h3>{models?.some(m=>m.model==='lesen-original-01')?<div className={s.wordChips}>{[['die Anmeldung',t('inscription','Registrierung','registration','التسجيل')],['ausleihen',t('emprunter','borgen','borrow','يستعير')],['ehrenamtlich',t('bénévole','freiwillig','voluntary','تطوعي')],['spätestens',t('au plus tard','nicht später als','at the latest','على أقصى تقدير')]].map(([word,translation])=><span key={word}><b lang="de">{word}</b><small>{translation}</small></span>)}</div>:<p>{pending}</p>}</div></article>
     <Link className={s.infoCard} href="/espace-etudiant/resultats"><span className={s.iconTile}><ChartNoAxesColumnIncreasing/></span><div><h3>{t('Vos performances','Deine Ergebnisse','Your performance','أداؤك')}</h3><p>{t('Retrouvez vos résultats et votre progression.','Sieh dir Ergebnisse und Fortschritt an.','Review your results and progress.','راجع نتائجك وتقدمك.')}</p></div><ArrowUpRight className={s.cardArrow}/></Link>
    </div>
-   <div className={s.sectionHeading}><div><small className={s.eyebrow}>{t('COMPÉTENCES','FERTIGKEITEN','SKILLS','المهارات')}</small><h2>{t('Votre préparation Lesen','Deine Lesevorbereitung','Your reading practice','تدريب القراءة')}</h2></div><Link href={base+'/'+provider+'/'+level+'/lesen'+(models?.[0]?'?model='+models[0].id:'')}>{t('Entraînement ciblé','Gezielt trainieren','Focused practice','تدريب موجه')} <ArrowUpRight size={16}/></Link></div>
-   <div className={s.skillGrid}>{skills.map(([label,Icon])=>{const ready=label==='Lesen'&&available,href=ready?base+'/'+provider+'/'+level+'/lesen?model='+models![0].id:undefined;const body=<><span className={s.iconTile}><Icon/></span><span><small>{label==='Lesen'?'LESEN':label==='Hören'?'HÖREN':label==='Schreiben'?'SCHREIBEN':'SPRECHEN'}</small><h3>{label}</h3><p>{ready?t('Sujets et entraînement disponibles','Tests und Training verfügbar','Tests and practice available','الاختبارات والتدريب متاحان'):pending}</p></span><span className={ready?s.statusReady:s.statusSoon}>{ready?t('Disponible','Verfügbar','Available','متاح'):t('Bientôt','Demnächst','Coming soon','قريبًا')}</span></>;return href?<Link key={label} className={s.skillCard} href={href}>{body}</Link>:<article key={label} className={s.skillCard}>{body}</article>})}</div>
+   <div className={s.sectionHeading}><div><small className={s.eyebrow}>{t('COMPÉTENCES','FERTIGKEITEN','SKILLS','المهارات')}</small><h2>{t('Préparation par compétence','Vorbereitung nach Fertigkeit','Practice by skill','التدريب حسب المهارة')}</h2></div></div>
+   <div className={s.skillGrid}>{skills.filter(([, ,slug])=>skillsForCertification(provider).includes(slug)).map(([label,Icon,slug])=>{
+    const status=skillStatus[slug],ready=Boolean(status&&status.count>0),href=base+'/'+provider+'/'+level+'/'+slug
+    const statusText=!status?t('Chargement…','Laden…','Loading…','جار التحميل…'):status.error?t('Catalogue indisponible','Katalog nicht verfügbar','Catalogue unavailable','الفهرس غير متاح'):ready?t('Disponible','Verfügbar','Available','متاح'):pending
+    const body=<><span className={s.iconTile}><Icon/></span><span><small>{slug.toUpperCase()}</small><h3>{label}</h3><p>{ready?t('Sujets et entraînement disponibles','Tests und Training verfügbar','Tests and practice available','الاختبارات والتدريب متاحان'):statusText}</p></span><span className={ready?s.statusReady:s.statusSoon}>{statusText}</span></>
+    return ready?<Link key={slug} className={s.skillCard} href={href}>{body}</Link>:<article key={slug} className={s.skillCard}>{body}</article>
+   })}</div>
    {provider==='telc'&&level==='b1'&&<LegacyTelcCatalogue/>}
    <div className={s.sectionHeading}><div><small className={s.eyebrow}>{t('SUJETS D’ENTRAÎNEMENT','ÜBUNGSTESTS','PRACTICE SETS','اختبارات التدريب')}</small><h2>Modelltests</h2></div></div>
    {models?.length?<div className={s.modelGrid}>{models.map(m=><Link key={m.id} className={s.modelCard} href={m.resume?sessionPath(m.resume.id,m.resume.mode):base+'/'+provider+'/'+level+'/modelltests/'+m.id}>
-    <div className={s.modelTop}><span className={s.modelNumber}>{modelltestNumber(m.title)===null?'—':String(modelltestNumber(m.title)).padStart(2,'0')}</span><span className={s.modelBadge}>{t('MODÈLE','MODELL','MODEL','نموذج')}</span></div><small className={s.modelCert}>{full}</small><h3>Modelltest {modelltestNumber(m.title)===null?'—':String(modelltestNumber(m.title)).padStart(2,'0')}</h3><div className={s.skillIcons} aria-label="Lesen, Hören, Schreiben, Sprechen">{skills.map(([label,Icon])=><span key={label} title={label}><Icon size={16}/></span>)}</div><div className={s.modelMeta}><span><BookOpen size={15}/>Lesen</span><span>{m.minutes} min</span><span>{m.count} {t('questions','Fragen','questions','أسئلة')}</span></div><div className={s.progressLabel}><span>{m.resume?t('En cours','In Bearbeitung','In progress','قيد الإنجاز'):t('Progression','Fortschritt','Progress','التقدم')}</span><b>{m.progress??0}/{m.count}</b></div><div className={s.progressTrack}><span style={{width:`${m.count?Math.min(100,100*(m.progress??0)/m.count):0}%`}}/></div><div className={s.modelFooter}><span>{t('Meilleur résultat','Bestwert','Best score','أفضل نتيجة')} <b>{m.best===null?'—':m.best+'%'}</b></span><strong>{m.resume?t('Continuer','Fortsetzen','Continue','متابعة'):t('Découvrir','Ansehen','Open model','عرض النموذج')} <ArrowUpRight size={16}/></strong></div>
+    <div className={s.modelTop}><span className={s.modelNumber}>{modelltestNumber(m.title)===null?'—':String(modelltestNumber(m.title)).padStart(2,'0')}</span><span className={s.modelBadge}>{t('MODÈLE','MODELL','MODEL','نموذج')}</span></div><small className={s.modelCert}>{full}</small><h3>Modelltest {modelltestNumber(m.title)===null?'—':String(modelltestNumber(m.title)).padStart(2,'0')}</h3><div className={s.skillIcons} aria-label="Fertigkeiten">{skills.filter(([, ,slug])=>skillsForCertification(provider).includes(slug)).map(([label,Icon])=><span key={label} title={label}><Icon size={16}/></span>)}</div><div className={s.modelMeta}><span><BookOpen size={15}/>Lesen</span><span>{m.minutes} min</span><span>{m.count} {t('questions','Fragen','questions','أسئلة')}</span></div><div className={s.progressLabel}><span>{m.resume?t('En cours','In Bearbeitung','In progress','قيد الإنجاز'):t('Progression','Fortschritt','Progress','التقدم')}</span><b>{m.progress??0}/{m.count}</b></div><div className={s.progressTrack}><span style={{width:`${m.count?Math.min(100,100*(m.progress??0)/m.count):0}%`}}/></div><div className={s.modelFooter}><span>{t('Meilleur résultat','Bestwert','Best score','أفضل نتيجة')} <b>{m.best===null?'—':m.best+'%'}</b></span><strong>{m.resume?t('Continuer','Fortsetzen','Continue','متابعة'):t('Découvrir','Ansehen','Open model','عرض النموذج')} <ArrowUpRight size={16}/></strong></div>
    </Link>)}</div>:<div className={s.emptyState} role="status">{failed?t('Catalogue indisponible','Katalog nicht verfügbar','Catalogue unavailable','الفهرس غير متاح'):models?pending:'…'}</div>}
   </>}
  </main>
