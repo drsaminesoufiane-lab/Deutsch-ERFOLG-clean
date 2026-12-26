@@ -77,18 +77,41 @@
             "translations": {
               "fr": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "Un forum débat de la question suivante : la vie à la campagne est-elle meilleure qu’en ville ? Écrivez environ 80 mots. Donnez votre avis, justifiez-le, racontez une expérience personnelle et réagissez à une contribution."
+                "instruction": "Un forum débat de la question suivante : la vie à la campagne est-elle meilleure qu’en ville ? Écrivez environ 80 mots. Donnez votre avis, justifiez-le, racontez une expérience personnelle et réagissez à une contribution.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "À la campagne, je connais bien mes voisins. Pour certains achats, j’ai toutefois besoin d’une voiture."
+                ]
               },
               "en": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "An online forum is discussing whether life in the country is better than in the city. Write about 80 words. State your opinion, give reasons, describe a personal experience and respond to a post."
+                "instruction": "An online forum is discussing whether life in the country is better than in the city. Write about 80 words. State your opinion, give reasons, describe a personal experience and respond to a post.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "In the countryside I know my neighbours well. For some shopping I do need a car, though."
+                ]
               },
               "ar": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "يناقش منتدى ما إذا كانت الحياة في الريف أفضل منها في المدينة. اكتب نحو 80 كلمة، وعبّر عن رأيك وأسبابه، واحكِ تجربة شخصية، وتفاعل مع مشاركة أخرى."
+                "instruction": "يناقش منتدى ما إذا كانت الحياة في الريف أفضل منها في المدينة. اكتب نحو 80 كلمة، وعبّر عن رأيك وأسبابه، واحكِ تجربة شخصية، وتفاعل مع مشاركة أخرى.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "في الريف أعرف جيراني جيدًا. لكنني أحتاج إلى سيارة لبعض المشتريات."
+                ]
               }
             },
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Auf dem Land kenne ich meine Nachbarn gut. Für manche Einkäufe brauche ich allerdings ein Auto."
+              }
+            ],
             "questions": [
               {
                 "id": "goethe-b1-m06-schreiben-02",
@@ -232,26 +255,26 @@
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
-            "instruction": "Wählen Sie: A in einer Wohngemeinschaft leben oder B allein wohnen. Präsentieren Sie Ihre Meinung, nennen Sie Vorteile und Nachteile, berichten Sie von einer Erfahrung und schließen Sie mit einem Fazit.",
+            "instruction": "A: In einer Wohngemeinschaft leben · B: Allein wohnen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choisissez : A vivre en colocation ou B vivre seul. Présentez votre avis, les avantages et inconvénients, une expérience et une conclusion."
+                "instruction": "A: Vivre en colocation · B: Vivre seul. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choose: A living in a shared flat or B living alone. Present your opinion, advantages and disadvantages, an experience and a conclusion."
+                "instruction": "A: Living in a shared flat · B: Living alone. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "اختر: أ العيش في سكن مشترك أو ب العيش منفردًا. اعرض رأيك والمزايا والعيوب وتجربة شخصية وخلاصة."
+                "instruction": "A: السكن المشترك · B: العيش وحدك. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m06-sprechen-02",
-                "prompt": "Wählen Sie: A in einer Wohngemeinschaft leben oder B allein wohnen. Präsentieren Sie Ihre Meinung, nennen Sie Vorteile und Nachteile, berichten Sie von einer Erfahrung und schließen Sie mit einem Fazit.",
+                "prompt": "A: In einer Wohngemeinschaft leben · B: Allein wohnen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -263,19 +286,20 @@
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Choisissez : A vivre en colocation ou B vivre seul. Présentez votre avis, les avantages et inconvénients, une expérience et une conclusion."
+                    "prompt": "A: Vivre en colocation · B: Vivre seul. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Choose: A living in a shared flat or B living alone. Present your opinion, advantages and disadvantages, an experience and a conclusion."
+                    "prompt": "A: Living in a shared flat · B: Living alone. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "اختر: أ العيش في سكن مشترك أو ب العيش منفردًا. اعرض رأيك والمزايا والعيوب وتجربة شخصية وخلاصة."
+                    "prompt": "A: السكن المشترك · B: العيش وحدك. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
             ],
-            "recommended_minutes": 3
+            "recommended_minutes": 3,
+            "editorial_topic_choices": true
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",

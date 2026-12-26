@@ -77,18 +77,41 @@
             "translations": {
               "fr": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "Vous lisez sur un forum : faut-il acheter des objets d’occasion plutôt que neufs ? Écrivez environ 80 mots. Donnez votre avis, vos raisons, une expérience personnelle et réagissez à un autre avis."
+                "instruction": "Vous lisez sur un forum : faut-il acheter des objets d’occasion plutôt que neufs ? Écrivez environ 80 mots. Donnez votre avis, vos raisons, une expérience personnelle et réagissez à un autre avis.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Ma table d’occasion était bon marché et solide. Il vaut toutefois mieux la voir avant l’achat."
+                ]
               },
               "en": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "An online forum asks whether people should buy second-hand goods instead of new ones. Write about 80 words. Give your opinion and reasons, describe an experience and respond to another view."
+                "instruction": "An online forum asks whether people should buy second-hand goods instead of new ones. Write about 80 words. Give your opinion and reasons, describe an experience and respond to another view.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "My second-hand table was cheap and sturdy. It is worth seeing one before buying, though."
+                ]
               },
               "ar": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "قرأت في منتدى: هل ينبغي شراء الأشياء المستعملة بدلًا من الجديدة؟ اكتب نحو 80 كلمة، وعبّر عن رأيك وأسبابه، واحكِ تجربة، وتفاعل مع رأي آخر."
+                "instruction": "قرأت في منتدى: هل ينبغي شراء الأشياء المستعملة بدلًا من الجديدة؟ اكتب نحو 80 كلمة، وعبّر عن رأيك وأسبابه، واحكِ تجربة، وتفاعل مع رأي آخر.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "كانت طاولتي المستعملة رخيصة ومتينة. لكن من الأفضل معاينتها قبل الشراء."
+                ]
               }
             },
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Mein gebrauchter Tisch war günstig und stabil. Vor dem Kauf sollte man ihn aber ansehen."
+              }
+            ],
             "questions": [
               {
                 "id": "goethe-b1-m07-schreiben-02",
@@ -232,26 +255,26 @@
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
-            "instruction": "Wählen Sie: A öffentliche Verkehrsmittel benutzen oder B mit dem Auto fahren. Präsentieren Sie Ihre Meinung, Vor- und Nachteile, eine eigene Erfahrung und ein Fazit.",
+            "instruction": "A: Öffentliche Verkehrsmittel · B: Unterwegs mit dem Auto. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choisissez : A utiliser les transports publics ou B prendre la voiture. Présentez votre avis, les avantages et inconvénients, une expérience et une conclusion."
+                "instruction": "A: Les transports publics · B: Se déplacer en voiture. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choose: A using public transport or B travelling by car. Present your opinion, pros and cons, a personal experience and a conclusion."
+                "instruction": "A: Public transport · B: Getting around by car. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "اختر: أ استعمال النقل العام أو ب التنقل بالسيارة. اعرض رأيك والمزايا والعيوب وتجربة شخصية وخلاصة."
+                "instruction": "A: النقل العام · B: التنقل بالسيارة. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m07-sprechen-02",
-                "prompt": "Wählen Sie: A öffentliche Verkehrsmittel benutzen oder B mit dem Auto fahren. Präsentieren Sie Ihre Meinung, Vor- und Nachteile, eine eigene Erfahrung und ein Fazit.",
+                "prompt": "A: Öffentliche Verkehrsmittel · B: Unterwegs mit dem Auto. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -263,19 +286,20 @@
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Choisissez : A utiliser les transports publics ou B prendre la voiture. Présentez votre avis, les avantages et inconvénients, une expérience et une conclusion."
+                    "prompt": "A: Les transports publics · B: Se déplacer en voiture. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Choose: A using public transport or B travelling by car. Present your opinion, pros and cons, a personal experience and a conclusion."
+                    "prompt": "A: Public transport · B: Getting around by car. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "اختر: أ استعمال النقل العام أو ب التنقل بالسيارة. اعرض رأيك والمزايا والعيوب وتجربة شخصية وخلاصة."
+                    "prompt": "A: النقل العام · B: التنقل بالسيارة. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
             ],
-            "recommended_minutes": 3
+            "recommended_minutes": 3,
+            "editorial_topic_choices": true
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",

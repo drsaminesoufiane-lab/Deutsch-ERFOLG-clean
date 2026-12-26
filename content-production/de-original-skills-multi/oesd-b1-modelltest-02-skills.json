@@ -1630,19 +1630,42 @@
             "translations": {
               "fr": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Dans votre cours, on discute : « Vaut-il mieux habiter dans une grande ville ou à la campagne ? » Donnez votre avis, des raisons, une expérience personnelle et un inconvénient de votre choix. Environ 80 mots."
+                "instruction": "Dans votre cours, on discute : « Vaut-il mieux habiter dans une grande ville ou à la campagne ? » Donnez votre avis, des raisons, une expérience personnelle et un inconvénient de votre choix. Environ 80 mots.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Dans une grande ville, je trouve beaucoup de cours. À la campagne, j’aime le calme."
+                ]
               },
               "en": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "In class you discuss: “Is it better to live in a big city or in the countryside?” Give your opinion, reasons, a personal experience and one disadvantage of your preferred option. About 80 words."
+                "instruction": "In class you discuss: “Is it better to live in a big city or in the countryside?” Give your opinion, reasons, a personal experience and one disadvantage of your preferred option. About 80 words.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "In a big city I find many courses. In the countryside I like the quiet."
+                ]
               },
               "ar": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "يناقش الصف السؤال: «هل الأفضل العيش في مدينة كبيرة أم في الريف؟» اكتب رأيك وأسبابه وتجربة شخصية، واذكر عيبًا واحدًا للخيار الذي تفضله. نحو 80 كلمة."
+                "instruction": "يناقش الصف السؤال: «هل الأفضل العيش في مدينة كبيرة أم في الريف؟» اكتب رأيك وأسبابه وتجربة شخصية، واذكر عيبًا واحدًا للخيار الذي تفضله. نحو 80 كلمة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "أجد دورات كثيرة في المدينة الكبيرة. وفي الريف يعجبني الهدوء."
+                ]
               }
             },
             "recommended_minutes": 25,
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "In einer großen Stadt finde ich viele Kurse. Auf dem Land gefällt mir die Ruhe."
+              }
+            ],
             "questions": [
               {
                 "id": "oesd-b1-modelltest-02-schreiben-02",
@@ -1793,19 +1816,19 @@
           },
           {
             "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-            "instruction": "Sprechen Sie etwa drei Minuten über das Thema „Ein Hobby lernen“. Erzählen Sie, welches Hobby Sie gern lernen würden, warum es Sie interessiert, wie Sie anfangen könnten und ob Sie schon einmal etwas Neues gelernt haben.",
+            "instruction": "A: Ein Hobby lernen · B: Ein Musikinstrument lernen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Parlez environ trois minutes du thème « Apprendre un loisir ». Dites quel loisir vous aimeriez apprendre, pourquoi, comment commencer et si vous avez déjà appris quelque chose de nouveau."
+                "instruction": "A: Apprendre un loisir · B: Apprendre un instrument. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Speak for about three minutes on “Learning a hobby”. Say what hobby you would like to learn, why it interests you, how you could start and whether you have learned something new before."
+                "instruction": "A: Learning a hobby · B: Learning an instrument. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "تحدث نحو ثلاث دقائق عن «تعلم هواية». قل ما الهواية التي تود تعلمها ولماذا، وكيف يمكنك البدء، وهل تعلمت شيئًا جديدًا من قبل."
+                "instruction": "A: تعلم هواية · B: تعلم العزف على آلة. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "recommended_minutes": 3,
@@ -1813,7 +1836,7 @@
             "questions": [
               {
                 "id": "oesd-b1-modelltest-02-sprechen-02",
-                "prompt": "Sprechen Sie etwa drei Minuten über das Thema „Ein Hobby lernen“. Erzählen Sie, welches Hobby Sie gern lernen würden, warum es Sie interessiert, wie Sie anfangen könnten und ob Sie schon einmal etwas Neues gelernt haben.",
+                "prompt": "A: Ein Hobby lernen · B: Ein Musikinstrument lernen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1828,18 +1851,19 @@
                 "preparation_minutes": 15,
                 "translations": {
                   "fr": {
-                    "prompt": "Parlez environ trois minutes du thème « Apprendre un loisir ». Dites quel loisir vous aimeriez apprendre, pourquoi, comment commencer et si vous avez déjà appris quelque chose de nouveau."
+                    "prompt": "A: Apprendre un loisir · B: Apprendre un instrument. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Speak for about three minutes on “Learning a hobby”. Say what hobby you would like to learn, why it interests you, how you could start and whether you have learned something new before."
+                    "prompt": "A: Learning a hobby · B: Learning an instrument. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "تحدث نحو ثلاث دقائق عن «تعلم هواية». قل ما الهواية التي تود تعلمها ولماذا، وكيف يمكنك البدء، وهل تعلمت شيئًا جديدًا من قبل."
+                    "prompt": "A: تعلم هواية · B: تعلم العزف على آلة. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
-            ]
+            ],
+            "editorial_topic_choices": true
           },
           {
             "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",

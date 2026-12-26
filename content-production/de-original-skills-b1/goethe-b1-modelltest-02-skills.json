@@ -1616,18 +1616,41 @@
             "translations": {
               "fr": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "Vous lisez sur un forum : les écoles devraient-elles interdire complètement les smartphones pendant les cours ? Écrivez environ 80 mots. Donnez votre avis, vos raisons, une expérience personnelle et réagissez à un autre avis."
+                "instruction": "Vous lisez sur un forum : les écoles devraient-elles interdire complètement les smartphones pendant les cours ? Écrivez environ 80 mots. Donnez votre avis, vos raisons, une expérience personnelle et réagissez à un autre avis.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Avec mon téléphone, je peux chercher rapidement une information. Une interdiction totale me paraît trop stricte."
+                ]
               },
               "en": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "You read this question in a forum: should schools completely ban smartphones during lessons? Write about 80 words. Give your opinion and reasons, describe an experience and respond to another view."
+                "instruction": "You read this question in a forum: should schools completely ban smartphones during lessons? Write about 80 words. Give your opinion and reasons, describe an experience and respond to another view.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "I can look things up quickly on my phone. A complete ban seems too strict."
+                ]
               },
               "ar": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "قرأت في منتدى: هل ينبغي للمدارس حظر الهواتف الذكية كليًا أثناء الدروس؟ اكتب نحو 80 كلمة. عبّر عن رأيك وأسبابه، واحكِ تجربة شخصية، وتفاعل مع رأي آخر."
+                "instruction": "قرأت في منتدى: هل ينبغي للمدارس حظر الهواتف الذكية كليًا أثناء الدروس؟ اكتب نحو 80 كلمة. عبّر عن رأيك وأسبابه، واحكِ تجربة شخصية، وتفاعل مع رأي آخر.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "أستطيع البحث بسرعة عن المعلومات بهاتفي. أرى أن الحظر الكامل صارم جدًا."
+                ]
               }
             },
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Mit dem Handy kann ich schnell etwas nachschlagen. Ein vollständiges Verbot finde ich zu streng."
+              }
+            ],
             "questions": [
               {
                 "id": "goethe-b1-m02-schreiben-02",
@@ -1771,26 +1794,26 @@
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
-            "instruction": "Wählen Sie: A online einkaufen oder B im Geschäft vor Ort einkaufen. Präsentieren Sie Ihre Meinung, nennen Sie Vorteile und Nachteile, berichten Sie von einer eigenen Erfahrung und schließen Sie mit einem Fazit.",
+            "instruction": "A: Einkaufen im Internet · B: Einkaufen im Geschäft. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choisissez : A faire ses achats en ligne ou B acheter dans les commerces locaux. Présentez votre avis, les avantages et inconvénients, une expérience personnelle et une conclusion."
+                "instruction": "A: Les achats en ligne · B: Les achats en magasin. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choose: A shopping online or B shopping at local stores. Present your opinion, advantages and disadvantages, a personal experience and a conclusion."
+                "instruction": "A: Online shopping · B: Shopping in a shop. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "اختر: أ التسوق عبر الإنترنت أو ب الشراء من المتاجر المحلية. اعرض رأيك والمزايا والعيوب وتجربة شخصية، ثم اختم بخلاصة."
+                "instruction": "A: التسوق عبر الإنترنت · B: التسوق في المتجر. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m02-sprechen-02",
-                "prompt": "Wählen Sie: A online einkaufen oder B im Geschäft vor Ort einkaufen. Präsentieren Sie Ihre Meinung, nennen Sie Vorteile und Nachteile, berichten Sie von einer eigenen Erfahrung und schließen Sie mit einem Fazit.",
+                "prompt": "A: Einkaufen im Internet · B: Einkaufen im Geschäft. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1802,19 +1825,20 @@
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Choisissez : A faire ses achats en ligne ou B acheter dans les commerces locaux. Présentez votre avis, les avantages et inconvénients, une expérience personnelle et une conclusion."
+                    "prompt": "A: Les achats en ligne · B: Les achats en magasin. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Choose: A shopping online or B shopping at local stores. Present your opinion, advantages and disadvantages, a personal experience and a conclusion."
+                    "prompt": "A: Online shopping · B: Shopping in a shop. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "اختر: أ التسوق عبر الإنترنت أو ب الشراء من المتاجر المحلية. اعرض رأيك والمزايا والعيوب وتجربة شخصية، ثم اختم بخلاصة."
+                    "prompt": "A: التسوق عبر الإنترنت · B: التسوق في المتجر. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
             ],
-            "recommended_minutes": 3
+            "recommended_minutes": 3,
+            "editorial_topic_choices": true
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",

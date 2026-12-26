@@ -1859,7 +1859,7 @@
           },
           {
             "title": "Teil 2 · Präsentation",
-            "instruction": "Halten Sie eine kurze Präsentation zu einem Thema. Sprechen Sie etwa drei Minuten. Gehen Sie auf alle Stichpunkte ein und beantworten Sie danach eine Rückfrage.",
+            "instruction": "A: Mehr Grün in der Stadt · B: Zu Fuß durch die Stadt. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "texts": [
               {
                 "title": "Thema: Mehr Grün in der Stadt",
@@ -1869,7 +1869,7 @@
             "questions": [
               {
                 "id": "go03-sp2",
-                "prompt": "Halten Sie eine zusammenhängende Präsentation zu den Stichpunkten und beantworten Sie danach eine Rückfrage.",
+                "prompt": "A: Mehr Grün in der Stadt · B: Zu Fuß durch die Stadt. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "response_seconds": 180,
                 "rubric": [
@@ -1882,20 +1882,20 @@
                 "notes": "Möglicher Vortrag: In meiner Stadt könnte man freie Flächen in kleine Gemeinschaftsgärten verwandeln. Das wäre gut, weil Menschen dort zusammenkommen und selbst Gemüse anbauen könnten. Ein Problem ist, dass die Beete gepflegt werden müssen. Deshalb sollte die Stadt eine Gruppe von Freiwilligen unterstützen. In meinem Viertel teilen sich die Nachbarn schon die Arbeit in einem kleinen Garten. Ich halte solche Projekte für sinnvoll, wenn alle klare Aufgaben haben.",
                 "translations": {
                   "fr": {
-                    "prompt": "Présentez le thème à partir des points et répondez ensuite à une question."
+                    "prompt": "A: Plus de verdure en ville · B: Se déplacer à pied en ville. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Give a short presentation using the prompts and answer a follow-up question."
+                    "prompt": "A: More green space in the city · B: Walking through the city. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "قدّم عرضًا قصيرًا اعتمادًا على النقاط ثم أجب عن سؤال متابعة."
+                    "prompt": "A: مزيد من المساحات الخضراء في المدينة · B: المشي في المدينة. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 }
               }
             ],
             "translations": {
               "fr": {
-                "instruction": "Présentez le thème à partir des points et répondez ensuite à une question.",
+                "instruction": "A: Plus de verdure en ville · B: Se déplacer à pied en ville. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question.",
                 "titles": [
                   "Thème : Plus de verdure en ville"
                 ],
@@ -1904,7 +1904,7 @@
                 ]
               },
               "en": {
-                "instruction": "Give a short presentation using the prompts and answer a follow-up question.",
+                "instruction": "A: More green space in the city · B: Walking through the city. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question.",
                 "titles": [
                   "Topic: More green space in the city"
                 ],
@@ -1913,7 +1913,7 @@
                 ]
               },
               "ar": {
-                "instruction": "قدّم عرضًا قصيرًا اعتمادًا على النقاط ثم أجب عن سؤال متابعة.",
+                "instruction": "A: مزيد من المساحات الخضراء في المدينة · B: المشي في المدينة. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال.",
                 "titles": [
                   "الموضوع: مساحات خضراء أكثر في المدينة"
                 ],
@@ -1922,7 +1922,8 @@
                 ]
               }
             },
-            "recommended_minutes": 3
+            "recommended_minutes": 3,
+            "editorial_topic_choices": true
           },
           {
             "title": "Teil 3 · Rückmeldung und Frage",

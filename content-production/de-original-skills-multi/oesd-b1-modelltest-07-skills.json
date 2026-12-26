@@ -1630,19 +1630,42 @@
             "translations": {
               "fr": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Un forum demande : « Vaut-il mieux vivre seul ou en colocation ? » Donnez votre avis, des raisons, un exemple personnel et un inconvénient possible. Environ 80 mots."
+                "instruction": "Un forum demande : « Vaut-il mieux vivre seul ou en colocation ? » Donnez votre avis, des raisons, un exemple personnel et un inconvénient possible. Environ 80 mots.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Seul, je peux être tranquille. En colocation, on partage en revanche les frais."
+                ]
               },
               "en": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "A forum asks: “Is it better to live alone or in a shared flat?” Give your opinion, reasons, a personal example and one possible disadvantage. About 80 words."
+                "instruction": "A forum asks: “Is it better to live alone or in a shared flat?” Give your opinion, reasons, a personal example and one possible disadvantage. About 80 words.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "Living alone gives me peace and quiet. In a shared flat, costs are shared."
+                ]
               },
               "ar": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "يسأل منتدى: «هل الأفضل العيش منفردًا أم في سكن مشترك؟» اكتب رأيك وأسبابه ومثالًا شخصيًا وعيبًا محتملًا. نحو 80 كلمة."
+                "instruction": "يسأل منتدى: «هل الأفضل العيش منفردًا أم في سكن مشترك؟» اكتب رأيك وأسبابه ومثالًا شخصيًا وعيبًا محتملًا. نحو 80 كلمة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "أستمتع بالهدوء عندما أعيش وحدي. وفي السكن المشترك نتقاسم التكاليف."
+                ]
               }
             },
             "recommended_minutes": 25,
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Allein kann ich meine Ruhe haben. In einer Wohngemeinschaft teilt man dagegen die Kosten."
+              }
+            ],
             "questions": [
               {
                 "id": "oesd-b1-modelltest-07-schreiben-02",
@@ -1793,19 +1816,19 @@
           },
           {
             "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-            "instruction": "Sprechen Sie etwa drei Minuten über „Umziehen und neu anfangen“. Erzählen Sie von einer Veränderung, die Sie erlebt haben oder erleben möchten, nennen Sie Herausforderungen und sagen Sie, was beim Ankommen hilft.",
+            "instruction": "A: Umziehen und neu anfangen · B: Ein neues Land kennenlernen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Parlez environ trois minutes de « déménager et recommencer » : racontez un changement vécu ou souhaité, les difficultés et ce qui aide à s’installer."
+                "instruction": "A: Déménager et repartir à zéro · B: Découvrir un nouveau pays. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Speak for about three minutes on “Moving and starting again”. Describe a change you experienced or would like to make, the challenges and what helps people settle in."
+                "instruction": "A: Moving and starting again · B: Getting to know a new country. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "تحدث نحو ثلاث دقائق عن «الانتقال والبداية من جديد». اذكر تغييرًا عشته أو تريده، والصعوبات، وما يساعد على التأقلم."
+                "instruction": "A: الانتقال والبدء من جديد · B: التعرف على بلد جديد. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "recommended_minutes": 3,
@@ -1813,7 +1836,7 @@
             "questions": [
               {
                 "id": "oesd-b1-modelltest-07-sprechen-02",
-                "prompt": "Sprechen Sie etwa drei Minuten über „Umziehen und neu anfangen“. Erzählen Sie von einer Veränderung, die Sie erlebt haben oder erleben möchten, nennen Sie Herausforderungen und sagen Sie, was beim Ankommen hilft.",
+                "prompt": "A: Umziehen und neu anfangen · B: Ein neues Land kennenlernen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1828,18 +1851,19 @@
                 "preparation_minutes": 15,
                 "translations": {
                   "fr": {
-                    "prompt": "Parlez environ trois minutes de « déménager et recommencer » : racontez un changement vécu ou souhaité, les difficultés et ce qui aide à s’installer."
+                    "prompt": "A: Déménager et repartir à zéro · B: Découvrir un nouveau pays. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Speak for about three minutes on “Moving and starting again”. Describe a change you experienced or would like to make, the challenges and what helps people settle in."
+                    "prompt": "A: Moving and starting again · B: Getting to know a new country. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "تحدث نحو ثلاث دقائق عن «الانتقال والبداية من جديد». اذكر تغييرًا عشته أو تريده، والصعوبات، وما يساعد على التأقلم."
+                    "prompt": "A: الانتقال والبدء من جديد · B: التعرف على بلد جديد. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
-            ]
+            ],
+            "editorial_topic_choices": true
           },
           {
             "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",

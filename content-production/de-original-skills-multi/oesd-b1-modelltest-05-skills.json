@@ -1630,19 +1630,42 @@
             "translations": {
               "fr": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Un forum demande : « Faut-il acheter des objets d’occasion ? » Donnez votre avis, des raisons, un exemple personnel et un inconvénient possible. Environ 80 mots."
+                "instruction": "Un forum demande : « Faut-il acheter des objets d’occasion ? » Donnez votre avis, des raisons, un exemple personnel et un inconvénient possible. Environ 80 mots.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "J’achète des livres d’occasion et j’économise. Pour les appareils techniques, je préfère les tester avant."
+                ]
               },
               "en": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "An online forum asks: “Should people buy second-hand items?” Give your opinion, reasons, a personal example and one possible disadvantage. About 80 words."
+                "instruction": "An online forum asks: “Should people buy second-hand items?” Give your opinion, reasons, a personal example and one possible disadvantage. About 80 words.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "I buy second-hand books and save money. I prefer to test electronic devices first."
+                ]
               },
               "ar": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "يسأل منتدى: «هل ينبغي شراء الأشياء المستعملة؟» اكتب رأيك وأسبابه ومثالًا شخصيًا وعيبًا محتملًا. نحو 80 كلمة."
+                "instruction": "يسأل منتدى: «هل ينبغي شراء الأشياء المستعملة؟» اكتب رأيك وأسبابه ومثالًا شخصيًا وعيبًا محتملًا. نحو 80 كلمة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "أشتري الكتب المستعملة وأوفر المال. وأفضل اختبار الأجهزة التقنية أولًا."
+                ]
               }
             },
             "recommended_minutes": 25,
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Ich kaufe Bücher gebraucht und spare Geld. Bei technischen Geräten möchte ich sie vorher testen."
+              }
+            ],
             "questions": [
               {
                 "id": "oesd-b1-modelltest-05-schreiben-02",
@@ -1793,19 +1816,19 @@
           },
           {
             "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-            "instruction": "Sprechen Sie etwa drei Minuten über „Feiern mit Familie und Freunden“. Beschreiben Sie ein Fest, das Sie kennen, nennen Sie wichtige Vorbereitungen und sagen Sie, was für eine gelungene Feier wichtig ist.",
+            "instruction": "A: Feiern mit Familie und Freunden · B: Feste im Wohnviertel. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Parlez environ trois minutes des fêtes en famille et entre amis : décrivez une fête connue, les préparatifs importants et les ingrédients d’une fête réussie."
+                "instruction": "A: Faire la fête en famille et entre amis · B: Les fêtes du quartier. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Speak for about three minutes on “Celebrating with family and friends”. Describe a celebration you know, important preparations and what makes it successful."
+                "instruction": "A: Celebrating with family and friends · B: Neighbourhood celebrations. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "تحدث نحو ثلاث دقائق عن «الاحتفال مع العائلة والأصدقاء». صف مناسبة تعرفها، والتحضيرات المهمة، وما يجعل الاحتفال ناجحًا."
+                "instruction": "A: الاحتفال مع الأسرة والأصدقاء · B: احتفالات الحي. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "recommended_minutes": 3,
@@ -1813,7 +1836,7 @@
             "questions": [
               {
                 "id": "oesd-b1-modelltest-05-sprechen-02",
-                "prompt": "Sprechen Sie etwa drei Minuten über „Feiern mit Familie und Freunden“. Beschreiben Sie ein Fest, das Sie kennen, nennen Sie wichtige Vorbereitungen und sagen Sie, was für eine gelungene Feier wichtig ist.",
+                "prompt": "A: Feiern mit Familie und Freunden · B: Feste im Wohnviertel. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1828,18 +1851,19 @@
                 "preparation_minutes": 15,
                 "translations": {
                   "fr": {
-                    "prompt": "Parlez environ trois minutes des fêtes en famille et entre amis : décrivez une fête connue, les préparatifs importants et les ingrédients d’une fête réussie."
+                    "prompt": "A: Faire la fête en famille et entre amis · B: Les fêtes du quartier. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Speak for about three minutes on “Celebrating with family and friends”. Describe a celebration you know, important preparations and what makes it successful."
+                    "prompt": "A: Celebrating with family and friends · B: Neighbourhood celebrations. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "تحدث نحو ثلاث دقائق عن «الاحتفال مع العائلة والأصدقاء». صف مناسبة تعرفها، والتحضيرات المهمة، وما يجعل الاحتفال ناجحًا."
+                    "prompt": "A: الاحتفال مع الأسرة والأصدقاء · B: احتفالات الحي. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
-            ]
+            ],
+            "editorial_topic_choices": true
           },
           {
             "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",

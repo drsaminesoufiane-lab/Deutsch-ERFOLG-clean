@@ -1616,18 +1616,41 @@
             "translations": {
               "fr": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "Dans un forum, on débat de la question suivante : les villes devraient-elles planter davantage d’arbres dans les rues résidentielles ? Écrivez environ 80 mots. Donnez votre avis et vos raisons, racontez une expérience personnelle et réagissez à une contribution."
+                "instruction": "Dans un forum, on débat de la question suivante : les villes devraient-elles planter davantage d’arbres dans les rues résidentielles ? Écrivez environ 80 mots. Donnez votre avis et vos raisons, racontez une expérience personnelle et réagissez à une contribution.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Dans ma rue, il manque des endroits à l’ombre. Les arbres rendraient l’été plus agréable."
+                ]
               },
               "en": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "An online forum is discussing whether cities should plant more trees on residential streets. Write about 80 words. Give your opinion and reasons, describe a personal experience and respond to a post."
+                "instruction": "An online forum is discussing whether cities should plant more trees on residential streets. Write about 80 words. Give your opinion and reasons, describe a personal experience and respond to a post.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "My street lacks shady spots. Trees would make summer more pleasant."
+                ]
               },
               "ar": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "يناقش منتدى ما إذا كان ينبغي للمدن زراعة مزيد من الأشجار في الشوارع السكنية. اكتب نحو 80 كلمة. عبّر عن رأيك وأسبابه، واحكِ تجربة شخصية، وتفاعل مع مشاركة أخرى."
+                "instruction": "يناقش منتدى ما إذا كان ينبغي للمدن زراعة مزيد من الأشجار في الشوارع السكنية. اكتب نحو 80 كلمة. عبّر عن رأيك وأسبابه، واحكِ تجربة شخصية، وتفاعل مع مشاركة أخرى.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "تفتقر شارعي إلى أماكن مظللة. ستجعل الأشجار الصيف ألطف."
+                ]
               }
             },
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "In meiner Straße fehlen Schattenplätze. Bäume würden den Sommer angenehmer machen."
+              }
+            ],
             "questions": [
               {
                 "id": "goethe-b1-m01-schreiben-02",
@@ -1771,26 +1794,26 @@
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
-            "instruction": "Wählen Sie: A öffentliche Parks in der Stadt oder B mehr Zeit für ehrenamtliche Arbeit. Präsentieren Sie Ihre Meinung, nennen Sie Vor- und Nachteile, berichten Sie von einer eigenen Erfahrung und schließen Sie mit einem Fazit.",
+            "instruction": "A: Öffentliche Parks in der Stadt · B: Ehrenamtliche Arbeit. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choisissez : A les parcs publics en ville ou B consacrer davantage de temps au bénévolat. Présentez votre avis, les avantages et inconvénients, une expérience personnelle et une conclusion."
+                "instruction": "A: Les parcs publics en ville · B: Le bénévolat. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choose: A public parks in the city or B spending more time volunteering. Present your view, pros and cons, a personal experience and a conclusion."
+                "instruction": "A: Public parks in the city · B: Voluntary work. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "اختر: أ الحدائق العامة في المدينة أو ب تخصيص وقت أكبر للتطوع. اعرض رأيك والمزايا والعيوب وتجربة شخصية، ثم اختم بخلاصة."
+                "instruction": "A: الحدائق العامة في المدينة · B: العمل التطوعي. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m01-sprechen-02",
-                "prompt": "Wählen Sie: A öffentliche Parks in der Stadt oder B mehr Zeit für ehrenamtliche Arbeit. Präsentieren Sie Ihre Meinung, nennen Sie Vor- und Nachteile, berichten Sie von einer eigenen Erfahrung und schließen Sie mit einem Fazit.",
+                "prompt": "A: Öffentliche Parks in der Stadt · B: Ehrenamtliche Arbeit. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1802,19 +1825,20 @@
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Choisissez : A les parcs publics en ville ou B consacrer davantage de temps au bénévolat. Présentez votre avis, les avantages et inconvénients, une expérience personnelle et une conclusion."
+                    "prompt": "A: Les parcs publics en ville · B: Le bénévolat. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Choose: A public parks in the city or B spending more time volunteering. Present your view, pros and cons, a personal experience and a conclusion."
+                    "prompt": "A: Public parks in the city · B: Voluntary work. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "اختر: أ الحدائق العامة في المدينة أو ب تخصيص وقت أكبر للتطوع. اعرض رأيك والمزايا والعيوب وتجربة شخصية، ثم اختم بخلاصة."
+                    "prompt": "A: الحدائق العامة في المدينة · B: العمل التطوعي. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
             ],
-            "recommended_minutes": 3
+            "recommended_minutes": 3,
+            "editorial_topic_choices": true
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",

@@ -77,18 +77,41 @@
             "translations": {
               "fr": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "Un forum pose la question suivante : est-il utile d’apprendre une langue étrangère avec une application ? Écrivez environ 80 mots : avis, raisons, expérience et réaction à une contribution."
+                "instruction": "Un forum pose la question suivante : est-il utile d’apprendre une langue étrangère avec une application ? Écrivez environ 80 mots : avis, raisons, expérience et réaction à une contribution.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Avec une application, je m’entraîne quelques minutes par jour. Pour parler, j’ai aussi besoin d’autres personnes."
+                ]
               },
               "en": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "An online forum asks whether learning a foreign language with an app is useful. Write about 80 words: give your opinion, reasons, an experience and respond to a post."
+                "instruction": "An online forum asks whether learning a foreign language with an app is useful. Write about 80 words: give your opinion, reasons, an experience and respond to a post.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "I practise for a few minutes daily with an app. For conversation I also need other people."
+                ]
               },
               "ar": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "يسأل منتدى إن كان تعلم لغة أجنبية عبر تطبيق مفيدًا. اكتب نحو 80 كلمة: رأيك وأسبابه وتجربة وردّ على مشاركة."
+                "instruction": "يسأل منتدى إن كان تعلم لغة أجنبية عبر تطبيق مفيدًا. اكتب نحو 80 كلمة: رأيك وأسبابه وتجربة وردّ على مشاركة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "أتدرب يوميًا بضع دقائق باستخدام تطبيق. وللمحادثة أحتاج أيضًا إلى أشخاص آخرين."
+                ]
               }
             },
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Mit einer App übe ich jeden Tag ein paar Minuten. Für Gespräche brauche ich zusätzlich andere Menschen."
+              }
+            ],
             "questions": [
               {
                 "id": "goethe-b1-m09-schreiben-02",
@@ -232,26 +255,26 @@
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
-            "instruction": "Wählen Sie: A in einer großen Stadt leben oder B in einer kleineren Stadt leben. Nennen Sie Ihre Meinung, Vor- und Nachteile, eine persönliche Erfahrung und ein Fazit.",
+            "instruction": "A: In einer Großstadt leben · B: In einer kleineren Stadt leben. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choisissez : A vivre dans une grande ville ou B dans une petite ville. Donnez votre avis, les avantages et inconvénients, une expérience et une conclusion."
+                "instruction": "A: Vivre dans une grande ville · B: Vivre dans une petite ville. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choose: A living in a large city or B in a smaller town. Give your view, pros and cons, a personal experience and a conclusion."
+                "instruction": "A: Living in a large city · B: Living in a smaller city. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "اختر: أ العيش في مدينة كبيرة أو ب في مدينة صغيرة. اذكر رأيك والمزايا والعيوب وتجربة شخصية وخلاصة."
+                "instruction": "A: العيش في مدينة كبيرة · B: العيش في مدينة أصغر. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m09-sprechen-02",
-                "prompt": "Wählen Sie: A in einer großen Stadt leben oder B in einer kleineren Stadt leben. Nennen Sie Ihre Meinung, Vor- und Nachteile, eine persönliche Erfahrung und ein Fazit.",
+                "prompt": "A: In einer Großstadt leben · B: In einer kleineren Stadt leben. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -263,19 +286,20 @@
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Choisissez : A vivre dans une grande ville ou B dans une petite ville. Donnez votre avis, les avantages et inconvénients, une expérience et une conclusion."
+                    "prompt": "A: Vivre dans une grande ville · B: Vivre dans une petite ville. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Choose: A living in a large city or B in a smaller town. Give your view, pros and cons, a personal experience and a conclusion."
+                    "prompt": "A: Living in a large city · B: Living in a smaller city. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "اختر: أ العيش في مدينة كبيرة أو ب في مدينة صغيرة. اذكر رأيك والمزايا والعيوب وتجربة شخصية وخلاصة."
+                    "prompt": "A: العيش في مدينة كبيرة · B: العيش في مدينة أصغر. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
             ],
-            "recommended_minutes": 3
+            "recommended_minutes": 3,
+            "editorial_topic_choices": true
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",

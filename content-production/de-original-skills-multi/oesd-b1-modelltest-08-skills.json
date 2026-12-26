@@ -1660,19 +1660,42 @@
             "translations": {
               "fr": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Dans votre groupe, on demande : « Apprend-on mieux une langue seul ou avec d’autres ? » Donnez votre avis, des raisons, un exemple et un inconvénient. Environ 80 mots."
+                "instruction": "Dans votre groupe, on demande : « Apprend-on mieux une langue seul ou avec d’autres ? » Donnez votre avis, des raisons, un exemple et un inconvénient. Environ 80 mots.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Seul, j’apprends à mon rythme. En groupe, je peux poser des questions tout de suite."
+                ]
               },
               "en": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Your study group asks: “Do people learn a language better alone or with others?” Give your opinion, reasons, an example and one disadvantage. About 80 words."
+                "instruction": "Your study group asks: “Do people learn a language better alone or with others?” Give your opinion, reasons, an example and one disadvantage. About 80 words.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "Alone I learn at my own pace. In a group I can ask questions straight away."
+                ]
               },
               "ar": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "تسأل مجموعة التعلم: «هل يتعلم المرء اللغة أفضل بمفرده أم مع الآخرين؟» اكتب رأيك وأسبابه ومثالًا وعيبًا محتملًا. نحو 80 كلمة."
+                "instruction": "تسأل مجموعة التعلم: «هل يتعلم المرء اللغة أفضل بمفرده أم مع الآخرين؟» اكتب رأيك وأسبابه ومثالًا وعيبًا محتملًا. نحو 80 كلمة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "أتعلم وحدي وفق وتيرتي. وفي المجموعة أستطيع طرح الأسئلة فورًا."
+                ]
               }
             },
             "recommended_minutes": 25,
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Allein lerne ich in meinem Tempo. In der Gruppe kann ich sofort Fragen stellen."
+              }
+            ],
             "questions": [
               {
                 "id": "oesd-b1-modelltest-08-schreiben-02",
@@ -1823,19 +1846,19 @@
           },
           {
             "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-            "instruction": "Sprechen Sie etwa drei Minuten über „Eine Sprache lernen“. Berichten Sie, wie Sie lernen, was Ihnen besonders hilft, welche Schwierigkeiten auftreten und welches Ziel Sie erreichen möchten.",
+            "instruction": "A: Eine Sprache lernen · B: Lernen mit dem Computer. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Parlez environ trois minutes de l’apprentissage d’une langue : votre méthode, ce qui vous aide, les difficultés et votre objectif."
+                "instruction": "A: Apprendre une langue · B: Apprendre avec un ordinateur. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Speak for about three minutes on “Learning a language”: how you study, what helps, difficulties and a goal you want to reach."
+                "instruction": "A: Learning a language · B: Learning with a computer. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "تحدث نحو ثلاث دقائق عن «تعلم لغة»: كيف تتعلم، وما الذي يساعدك، والصعوبات، والهدف الذي تريد تحقيقه."
+                "instruction": "A: تعلم لغة · B: التعلم باستخدام الحاسوب. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "recommended_minutes": 3,
@@ -1843,7 +1866,7 @@
             "questions": [
               {
                 "id": "oesd-b1-modelltest-08-sprechen-02",
-                "prompt": "Sprechen Sie etwa drei Minuten über „Eine Sprache lernen“. Berichten Sie, wie Sie lernen, was Ihnen besonders hilft, welche Schwierigkeiten auftreten und welches Ziel Sie erreichen möchten.",
+                "prompt": "A: Eine Sprache lernen · B: Lernen mit dem Computer. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1858,18 +1881,19 @@
                 "preparation_minutes": 15,
                 "translations": {
                   "fr": {
-                    "prompt": "Parlez environ trois minutes de l’apprentissage d’une langue : votre méthode, ce qui vous aide, les difficultés et votre objectif."
+                    "prompt": "A: Apprendre une langue · B: Apprendre avec un ordinateur. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Speak for about three minutes on “Learning a language”: how you study, what helps, difficulties and a goal you want to reach."
+                    "prompt": "A: Learning a language · B: Learning with a computer. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "تحدث نحو ثلاث دقائق عن «تعلم لغة»: كيف تتعلم، وما الذي يساعدك، والصعوبات، والهدف الذي تريد تحقيقه."
+                    "prompt": "A: تعلم لغة · B: التعلم باستخدام الحاسوب. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
-            ]
+            ],
+            "editorial_topic_choices": true
           },
           {
             "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",

@@ -1666,19 +1666,42 @@
             "translations": {
               "fr": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Votre école de langue discute : « Les écoles devraient-elles proposer davantage de projets en dehors de la classe ? » Donnez votre avis, vos raisons, un exemple personnel et un inconvénient possible. Environ 80 mots."
+                "instruction": "Votre école de langue discute : « Les écoles devraient-elles proposer davantage de projets en dehors de la classe ? » Donnez votre avis, vos raisons, un exemple personnel et un inconvénient possible. Environ 80 mots.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Une visite au musée peut rendre les cours vivants. Le trajet prend toutefois du temps."
+                ]
               },
               "en": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Your language school is discussing: “Should schools offer more projects outside the classroom?” State your opinion, give reasons and a personal example, and mention one possible disadvantage. About 80 words."
+                "instruction": "Your language school is discussing: “Should schools offer more projects outside the classroom?” State your opinion, give reasons and a personal example, and mention one possible disadvantage. About 80 words.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "A museum visit can bring lessons to life. The journey does take time, though."
+                ]
               },
               "ar": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "تناقش مدرستك اللغوية السؤال: «هل ينبغي للمدارس تقديم مشاريع أكثر خارج الصف؟» اكتب رأيك وأسبابه ومثالًا من تجربتك، واذكر عيبًا محتملًا. نحو 80 كلمة."
+                "instruction": "تناقش مدرستك اللغوية السؤال: «هل ينبغي للمدارس تقديم مشاريع أكثر خارج الصف؟» اكتب رأيك وأسبابه ومثالًا من تجربتك، واذكر عيبًا محتملًا. نحو 80 كلمة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "قد تجعل زيارة المتحف الدروس ممتعة. لكن الرحلة تستغرق وقتًا."
+                ]
               }
             },
             "recommended_minutes": 25,
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Ein Besuch im Museum kann den Unterricht lebendig machen. Die Fahrt kostet allerdings Zeit."
+              }
+            ],
             "questions": [
               {
                 "id": "oesd-b1-m01-schreiben-02",
@@ -1829,19 +1852,19 @@
           },
           {
             "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-            "instruction": "Sprechen Sie etwa drei Minuten über das Thema „Eine gute Nachbarschaft“. Erzählen Sie von einer eigenen Erfahrung, nennen Sie Möglichkeiten, wie Nachbarn einander helfen können, und sagen Sie, was für Sie besonders wichtig ist.",
+            "instruction": "A: Eine gute Nachbarschaft · B: Leben in einer neuen Stadt. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Parlez environ trois minutes du thème « Un bon voisinage ». Racontez une expérience personnelle, donnez des exemples d’entraide entre voisins et dites ce qui est particulièrement important pour vous."
+                "instruction": "A: Un bon voisinage · B: Vivre dans une nouvelle ville. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Speak for about three minutes on “A good neighbourhood”. Describe a personal experience, give ways neighbours can help one another and say what matters most to you."
+                "instruction": "A: A good neighbourhood · B: Living in a new city. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "تحدث نحو ثلاث دقائق عن «الجوار الجيد». اذكر تجربة شخصية، وطرق مساعدة الجيران بعضهم لبعض، وما الأهم بالنسبة إليك."
+                "instruction": "A: حيّ جيد · B: العيش في مدينة جديدة. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "recommended_minutes": 3,
@@ -1849,7 +1872,7 @@
             "questions": [
               {
                 "id": "oesd-b1-m01-sprechen-02",
-                "prompt": "Sprechen Sie etwa drei Minuten über das Thema „Eine gute Nachbarschaft“. Erzählen Sie von einer eigenen Erfahrung, nennen Sie Möglichkeiten, wie Nachbarn einander helfen können, und sagen Sie, was für Sie besonders wichtig ist.",
+                "prompt": "A: Eine gute Nachbarschaft · B: Leben in einer neuen Stadt. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1864,18 +1887,19 @@
                 "preparation_minutes": 15,
                 "translations": {
                   "fr": {
-                    "prompt": "Parlez environ trois minutes du thème « Un bon voisinage ». Racontez une expérience personnelle, donnez des exemples d’entraide entre voisins et dites ce qui est particulièrement important pour vous."
+                    "prompt": "A: Un bon voisinage · B: Vivre dans une nouvelle ville. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Speak for about three minutes on “A good neighbourhood”. Describe a personal experience, give ways neighbours can help one another and say what matters most to you."
+                    "prompt": "A: A good neighbourhood · B: Living in a new city. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "تحدث نحو ثلاث دقائق عن «الجوار الجيد». اذكر تجربة شخصية، وطرق مساعدة الجيران بعضهم لبعض، وما الأهم بالنسبة إليك."
+                    "prompt": "A: حيّ جيد · B: العيش في مدينة جديدة. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
-            ]
+            ],
+            "editorial_topic_choices": true
           },
           {
             "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",

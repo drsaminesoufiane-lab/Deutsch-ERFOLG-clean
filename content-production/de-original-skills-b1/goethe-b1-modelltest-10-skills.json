@@ -77,18 +77,41 @@
             "translations": {
               "fr": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "Un forum demande : faut-il aménager davantage de parcs et d’espaces verts publics ? Écrivez environ 80 mots : avis, arguments, expérience et réaction à un autre avis."
+                "instruction": "Un forum demande : faut-il aménager davantage de parcs et d’espaces verts publics ? Écrivez environ 80 mots : avis, arguments, expérience et réaction à un autre avis.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Au parc, je retrouve mes amis sans dépenser beaucoup. Je tiens à ce que les chemins soient entretenus."
+                ]
               },
               "en": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "An online forum asks whether more public parks and green spaces should be created. Write about 80 words: give your view, reasons, an experience and respond to another opinion."
+                "instruction": "An online forum asks whether more public parks and green spaces should be created. Write about 80 words: give your view, reasons, an experience and respond to another opinion.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "I meet friends in the park without spending much. Well-maintained paths matter to me."
+                ]
               },
               "ar": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "يسأل منتدى إن كان ينبغي إنشاء المزيد من الحدائق والمساحات الخضراء العامة. اكتب نحو 80 كلمة: رأيك وأسبابه وتجربة وردّ على رأي آخر."
+                "instruction": "يسأل منتدى إن كان ينبغي إنشاء المزيد من الحدائق والمساحات الخضراء العامة. اكتب نحو 80 كلمة: رأيك وأسبابه وتجربة وردّ على رأي آخر.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "ألتقي أصدقائي في الحديقة دون إنفاق الكثير. يهمني أن تكون الممرات معتنى بها."
+                ]
               }
             },
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Im Park treffe ich Freunde ohne viel Geld auszugeben. Wichtig ist mir, dass die Wege gepflegt werden."
+              }
+            ],
             "questions": [
               {
                 "id": "goethe-b1-m10-schreiben-02",
@@ -232,26 +255,26 @@
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
-            "instruction": "Wählen Sie: A regelmäßig Sport treiben oder B sich im Alltag mehr bewegen. Präsentieren Sie Ihre Meinung, Gründe, eine persönliche Erfahrung und ein Fazit.",
+            "instruction": "A: Regelmäßig Sport treiben · B: Bewegung im Alltag. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choisissez : A faire du sport régulièrement ou B bouger davantage au quotidien. Présentez votre avis, vos raisons, une expérience et une conclusion."
+                "instruction": "A: Faire régulièrement du sport · B: Bouger au quotidien. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choose: A doing sport regularly or B moving more in everyday life. Present your opinion, reasons, a personal experience and a conclusion."
+                "instruction": "A: Exercising regularly · B: Everyday exercise. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "اختر: أ ممارسة الرياضة بانتظام أو ب زيادة الحركة اليومية. اعرض رأيك وأسبابه وتجربة شخصية وخلاصة."
+                "instruction": "A: ممارسة الرياضة بانتظام · B: الحركة في الحياة اليومية. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m10-sprechen-02",
-                "prompt": "Wählen Sie: A regelmäßig Sport treiben oder B sich im Alltag mehr bewegen. Präsentieren Sie Ihre Meinung, Gründe, eine persönliche Erfahrung und ein Fazit.",
+                "prompt": "A: Regelmäßig Sport treiben · B: Bewegung im Alltag. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -263,19 +286,20 @@
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Choisissez : A faire du sport régulièrement ou B bouger davantage au quotidien. Présentez votre avis, vos raisons, une expérience et une conclusion."
+                    "prompt": "A: Faire régulièrement du sport · B: Bouger au quotidien. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Choose: A doing sport regularly or B moving more in everyday life. Present your opinion, reasons, a personal experience and a conclusion."
+                    "prompt": "A: Exercising regularly · B: Everyday exercise. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "اختر: أ ممارسة الرياضة بانتظام أو ب زيادة الحركة اليومية. اعرض رأيك وأسبابه وتجربة شخصية وخلاصة."
+                    "prompt": "A: ممارسة الرياضة بانتظام · B: الحركة في الحياة اليومية. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
             ],
-            "recommended_minutes": 3
+            "recommended_minutes": 3,
+            "editorial_topic_choices": true
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",

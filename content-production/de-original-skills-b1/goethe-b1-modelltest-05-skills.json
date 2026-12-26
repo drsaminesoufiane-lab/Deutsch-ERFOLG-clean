@@ -77,18 +77,41 @@
             "translations": {
               "fr": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "Un forum débat de la question suivante : les centres-villes devraient-ils être sans voitures un jour par semaine ? Écrivez environ 80 mots. Donnez votre avis, justifiez-le, racontez une expérience et réagissez à un autre avis."
+                "instruction": "Un forum débat de la question suivante : les centres-villes devraient-ils être sans voitures un jour par semaine ? Écrivez environ 80 mots. Donnez votre avis, justifiez-le, racontez une expérience et réagissez à un autre avis.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Une journée sans voitures serait calme, mais les commerces doivent rester accessibles."
+                ]
               },
               "en": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "An online forum is discussing whether city centres should be car-free one day a week. Write about 80 words. Give your opinion, reasons and an experience, and respond to another view."
+                "instruction": "An online forum is discussing whether city centres should be car-free one day a week. Write about 80 words. Give your opinion, reasons and an experience, and respond to another view.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "A car-free day would be quiet, but shops must remain accessible."
+                ]
               },
               "ar": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "يناقش منتدى ما إذا كان ينبغي منع السيارات من مراكز المدن يومًا أسبوعيًا. اكتب نحو 80 كلمة، وعبّر عن رأيك وأسبابه وتجربتك، وتفاعل مع رأي آخر."
+                "instruction": "يناقش منتدى ما إذا كان ينبغي منع السيارات من مراكز المدن يومًا أسبوعيًا. اكتب نحو 80 كلمة، وعبّر عن رأيك وأسبابه وتجربتك، وتفاعل مع رأي آخر.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "سيكون يوم بلا سيارات هادئًا، لكن يجب أن تظل المتاجر سهلة الوصول."
+                ]
               }
             },
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Ein autofreier Tag wäre ruhig, aber Geschäfte müssen trotzdem erreichbar bleiben."
+              }
+            ],
             "questions": [
               {
                 "id": "goethe-b1-m05-schreiben-02",
@@ -232,26 +255,26 @@
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
-            "instruction": "Wählen Sie: A Lernen mit digitalen Medien oder B Freizeit ohne Smartphone. Präsentieren Sie Ihre Meinung, Vor- und Nachteile, eine eigene Erfahrung und ein Fazit. Sprechen Sie etwa zwei Minuten.",
+            "instruction": "A: Lernen mit digitalen Medien · B: Freizeit ohne Smartphone. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choisissez : A apprendre avec les outils numériques ou B passer son temps libre sans smartphone. Présentez votre avis, les avantages et inconvénients, une expérience et une conclusion. Parlez environ deux minutes."
+                "instruction": "A: Apprendre avec les outils numériques · B: Les loisirs sans smartphone. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choose: A learning with digital media or B free time without a smartphone. Present your opinion, pros and cons, an experience and a conclusion. Speak for about two minutes."
+                "instruction": "A: Learning with digital media · B: Leisure without a smartphone. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "اختر: أ التعلم بالوسائل الرقمية أو ب وقت الفراغ دون هاتف ذكي. اعرض رأيك والمزايا والعيوب وتجربة وخلاصة. تحدث نحو دقيقتين."
+                "instruction": "A: التعلم بالوسائط الرقمية · B: وقت الفراغ دون هاتف ذكي. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m05-sprechen-02",
-                "prompt": "Wählen Sie: A Lernen mit digitalen Medien oder B Freizeit ohne Smartphone. Präsentieren Sie Ihre Meinung, Vor- und Nachteile, eine eigene Erfahrung und ein Fazit. Sprechen Sie etwa zwei Minuten.",
+                "prompt": "A: Lernen mit digitalen Medien · B: Freizeit ohne Smartphone. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -263,19 +286,20 @@
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Choisissez : A apprendre avec les outils numériques ou B passer son temps libre sans smartphone. Présentez votre avis, les avantages et inconvénients, une expérience et une conclusion. Parlez environ deux minutes."
+                    "prompt": "A: Apprendre avec les outils numériques · B: Les loisirs sans smartphone. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Choose: A learning with digital media or B free time without a smartphone. Present your opinion, pros and cons, an experience and a conclusion. Speak for about two minutes."
+                    "prompt": "A: Learning with digital media · B: Leisure without a smartphone. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "اختر: أ التعلم بالوسائل الرقمية أو ب وقت الفراغ دون هاتف ذكي. اعرض رأيك والمزايا والعيوب وتجربة وخلاصة. تحدث نحو دقيقتين."
+                    "prompt": "A: التعلم بالوسائط الرقمية · B: وقت الفراغ دون هاتف ذكي. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
             ],
-            "recommended_minutes": 3
+            "recommended_minutes": 3,
+            "editorial_topic_choices": true
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",

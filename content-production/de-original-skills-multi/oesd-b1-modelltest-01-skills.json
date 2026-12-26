@@ -1630,19 +1630,42 @@
             "translations": {
               "fr": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Dans un forum, on demande : « En vacances, vaut-il mieux être actif ou se reposer ? » Donnez votre avis, une raison, une expérience personnelle et mentionnez aussi l’autre possibilité. Environ 80 mots."
+                "instruction": "Dans un forum, on demande : « En vacances, vaut-il mieux être actif ou se reposer ? » Donnez votre avis, une raison, une expérience personnelle et mentionnez aussi l’autre possibilité. Environ 80 mots.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "En vacances, j’aime faire des randonnées, mais j’ai aussi besoin de me reposer."
+                ]
               },
               "en": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "An online forum asks: “On holiday, is it better to be active or to relax?” Give your opinion, one reason, a personal experience and mention the other option. About 80 words."
+                "instruction": "An online forum asks: “On holiday, is it better to be active or to relax?” Give your opinion, one reason, a personal experience and mention the other option. About 80 words.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "On holiday I enjoy hiking, but I also need days to rest."
+                ]
               },
               "ar": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "يسأل منتدى على الإنترنت: «هل الأفضل أن يكون المرء نشيطًا في العطلة أم أن يستريح؟» اكتب رأيك وسببًا وتجربة شخصية، واذكر الخيار الآخر أيضًا. نحو 80 كلمة."
+                "instruction": "يسأل منتدى على الإنترنت: «هل الأفضل أن يكون المرء نشيطًا في العطلة أم أن يستريح؟» اكتب رأيك وسببًا وتجربة شخصية، واذكر الخيار الآخر أيضًا. نحو 80 كلمة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "أحب المشي في العطلة، لكنني أحتاج أيضًا إلى أيام للراحة."
+                ]
               }
             },
             "recommended_minutes": 25,
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Im Urlaub wandere ich gern, brauche aber auch Tage zum Ausruhen."
+              }
+            ],
             "questions": [
               {
                 "id": "oesd-b1-modelltest-01-schreiben-02",
@@ -1793,19 +1816,19 @@
           },
           {
             "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-            "instruction": "Sprechen Sie etwa drei Minuten über das Thema „Mit dem Fahrrad unterwegs“. Berichten Sie von einer Erfahrung, nennen Sie Vorteile und Schwierigkeiten und sagen Sie, wann Sie selbst gern Fahrrad fahren.",
+            "instruction": "A: Mit dem Fahrrad unterwegs · B: Zu Fuß zur Arbeit. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Parlez environ trois minutes du thème « Se déplacer à vélo ». Racontez une expérience, donnez des avantages et des difficultés, puis dites quand vous aimez faire du vélo."
+                "instruction": "A: Se déplacer à vélo · B: Aller au travail à pied. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Speak for about three minutes on “Getting around by bicycle”. Describe an experience, mention benefits and difficulties, and say when you enjoy cycling."
+                "instruction": "A: Getting around by bicycle · B: Walking to work. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "تحدث نحو ثلاث دقائق عن «التنقل بالدراجة». اذكر تجربة ومزايا وصعوبات، وقل متى تحب ركوب الدراجة."
+                "instruction": "A: التنقل بالدراجة · B: الذهاب إلى العمل مشيًا. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "recommended_minutes": 3,
@@ -1813,7 +1836,7 @@
             "questions": [
               {
                 "id": "oesd-b1-modelltest-01-sprechen-02",
-                "prompt": "Sprechen Sie etwa drei Minuten über das Thema „Mit dem Fahrrad unterwegs“. Berichten Sie von einer Erfahrung, nennen Sie Vorteile und Schwierigkeiten und sagen Sie, wann Sie selbst gern Fahrrad fahren.",
+                "prompt": "A: Mit dem Fahrrad unterwegs · B: Zu Fuß zur Arbeit. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1828,18 +1851,19 @@
                 "preparation_minutes": 15,
                 "translations": {
                   "fr": {
-                    "prompt": "Parlez environ trois minutes du thème « Se déplacer à vélo ». Racontez une expérience, donnez des avantages et des difficultés, puis dites quand vous aimez faire du vélo."
+                    "prompt": "A: Se déplacer à vélo · B: Aller au travail à pied. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Speak for about three minutes on “Getting around by bicycle”. Describe an experience, mention benefits and difficulties, and say when you enjoy cycling."
+                    "prompt": "A: Getting around by bicycle · B: Walking to work. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "تحدث نحو ثلاث دقائق عن «التنقل بالدراجة». اذكر تجربة ومزايا وصعوبات، وقل متى تحب ركوب الدراجة."
+                    "prompt": "A: التنقل بالدراجة · B: الذهاب إلى العمل مشيًا. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
-            ]
+            ],
+            "editorial_topic_choices": true
           },
           {
             "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",

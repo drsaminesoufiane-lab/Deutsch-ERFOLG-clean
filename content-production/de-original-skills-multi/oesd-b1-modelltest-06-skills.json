@@ -1630,19 +1630,42 @@
             "translations": {
               "fr": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "En cours, on demande : « Vaut-il mieux aller au travail à vélo ou en bus ? » Donnez votre avis, des raisons, un exemple et un inconvénient de votre option. Environ 80 mots."
+                "instruction": "En cours, on demande : « Vaut-il mieux aller au travail à vélo ou en bus ? » Donnez votre avis, des raisons, un exemple et un inconvénient de votre option. Environ 80 mots.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "À vélo, je suis libre de mes horaires. Sous une forte pluie, je préfère le bus."
+                ]
               },
               "en": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Your class asks: “Is it better to commute by bicycle or by bus?” Give your opinion, reasons, an example and one disadvantage of your preferred option. About 80 words."
+                "instruction": "Your class asks: “Is it better to commute by bicycle or by bus?” Give your opinion, reasons, an example and one disadvantage of your preferred option. About 80 words.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "Cycling gives me flexibility. In heavy rain I prefer the bus."
+                ]
               },
               "ar": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "يسأل الصف: «هل الأفضل الذهاب إلى العمل بالدراجة أم بالحافلة؟» اكتب رأيك وأسبابه ومثالًا وعيبًا للخيار المفضل لديك. نحو 80 كلمة."
+                "instruction": "يسأل الصف: «هل الأفضل الذهاب إلى العمل بالدراجة أم بالحافلة؟» اكتب رأيك وأسبابه ومثالًا وعيبًا للخيار المفضل لديك. نحو 80 كلمة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "تمنحني الدراجة مرونة. وعند المطر الغزير أفضل الحافلة."
+                ]
               }
             },
             "recommended_minutes": 25,
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Mit dem Rad bin ich flexibel. Bei starkem Regen nehme ich lieber den Bus."
+              }
+            ],
             "questions": [
               {
                 "id": "oesd-b1-modelltest-06-schreiben-02",
@@ -1793,19 +1816,19 @@
           },
           {
             "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-            "instruction": "Sprechen Sie etwa drei Minuten über „Kultur und Freizeit“. Berichten Sie von einem Besuch, den Sie interessant fanden, sagen Sie, welche Angebote es in Ihrer Umgebung gibt und was Sie gern ausprobieren möchten.",
+            "instruction": "A: Kultur und Freizeit · B: Ein Besuch im Museum. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Parlez environ trois minutes de la culture et des loisirs : racontez une visite intéressante, les offres près de chez vous et ce que vous aimeriez essayer."
+                "instruction": "A: Culture et loisirs · B: Une visite au musée. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Speak for about three minutes on “Culture and free time”. Describe an interesting visit, local options and something you would like to try."
+                "instruction": "A: Culture and leisure · B: A museum visit. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "تحدث نحو ثلاث دقائق عن «الثقافة ووقت الفراغ». اذكر زيارة ممتعة والعروض المتاحة قربك وما تود تجربته."
+                "instruction": "A: الثقافة ووقت الفراغ · B: زيارة المتحف. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "recommended_minutes": 3,
@@ -1813,7 +1836,7 @@
             "questions": [
               {
                 "id": "oesd-b1-modelltest-06-sprechen-02",
-                "prompt": "Sprechen Sie etwa drei Minuten über „Kultur und Freizeit“. Berichten Sie von einem Besuch, den Sie interessant fanden, sagen Sie, welche Angebote es in Ihrer Umgebung gibt und was Sie gern ausprobieren möchten.",
+                "prompt": "A: Kultur und Freizeit · B: Ein Besuch im Museum. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1828,18 +1851,19 @@
                 "preparation_minutes": 15,
                 "translations": {
                   "fr": {
-                    "prompt": "Parlez environ trois minutes de la culture et des loisirs : racontez une visite intéressante, les offres près de chez vous et ce que vous aimeriez essayer."
+                    "prompt": "A: Culture et loisirs · B: Une visite au musée. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Speak for about three minutes on “Culture and free time”. Describe an interesting visit, local options and something you would like to try."
+                    "prompt": "A: Culture and leisure · B: A museum visit. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "تحدث نحو ثلاث دقائق عن «الثقافة ووقت الفراغ». اذكر زيارة ممتعة والعروض المتاحة قربك وما تود تجربته."
+                    "prompt": "A: الثقافة ووقت الفراغ · B: زيارة المتحف. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
-            ]
+            ],
+            "editorial_topic_choices": true
           },
           {
             "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",

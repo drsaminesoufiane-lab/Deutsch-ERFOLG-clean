@@ -1726,19 +1726,42 @@
             "translations": {
               "fr": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Un forum demande : « Les gens devraient-ils cuisiner eux-mêmes plus souvent ? » Donnez votre avis, des raisons, un exemple quotidien et un inconvénient possible. Environ 80 mots."
+                "instruction": "Un forum demande : « Les gens devraient-ils cuisiner eux-mêmes plus souvent ? » Donnez votre avis, des raisons, un exemple quotidien et un inconvénient possible. Environ 80 mots.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Cuisiner soi-même coûte peu. Après une longue journée de travail, je manque souvent de temps."
+                ]
               },
               "en": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "A forum asks: “Should people cook for themselves more often?” Give your opinion, reasons, a daily-life example and one possible disadvantage. About 80 words."
+                "instruction": "A forum asks: “Should people cook for themselves more often?” Give your opinion, reasons, a daily-life example and one possible disadvantage. About 80 words.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "Cooking for myself is inexpensive. After a long workday I often lack time, though."
+                ]
               },
               "ar": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "يسأل منتدى: «هل ينبغي للناس الطهي بأنفسهم أكثر؟» اكتب رأيك وأسبابه ومثالًا يوميًا وعيبًا محتملًا. نحو 80 كلمة."
+                "instruction": "يسأل منتدى: «هل ينبغي للناس الطهي بأنفسهم أكثر؟» اكتب رأيك وأسبابه ومثالًا يوميًا وعيبًا محتملًا. نحو 80 كلمة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "الطبخ في المنزل قليل التكلفة. لكن بعد يوم عمل طويل لا أجد الوقت غالبًا."
+                ]
               }
             },
             "recommended_minutes": 25,
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Selbst zu kochen ist günstig. Nach einem langen Arbeitstag fehlt mir aber oft die Zeit."
+              }
+            ],
             "questions": [
               {
                 "id": "oesd-b1-modelltest-10-schreiben-02",
@@ -1889,19 +1912,19 @@
           },
           {
             "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-            "instruction": "Sprechen Sie etwa drei Minuten über „Essen und Gesundheit“. Erzählen Sie, welche Essgewohnheiten Sie wichtig finden, was Sie gern essen und wie man im Alltag auf eine ausgewogene Ernährung achten kann.",
+            "instruction": "A: Essen und Gesundheit · B: Selbst kochen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Parlez environ trois minutes de l’alimentation et de la santé : habitudes importantes, plats appréciés et façons de manger équilibré au quotidien."
+                "instruction": "A: Alimentation et santé · B: Cuisiner soi-même. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Speak for about three minutes on “Food and health”: important eating habits, foods you enjoy and ways to eat a balanced diet in daily life."
+                "instruction": "A: Food and health · B: Cooking for yourself. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "تحدث نحو ثلاث دقائق عن «الطعام والصحة»: العادات الغذائية المهمة، وما تحب تناوله، وكيفية الحفاظ على توازن الغذاء يوميًا."
+                "instruction": "A: الغذاء والصحة · B: الطبخ بنفسك. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "recommended_minutes": 3,
@@ -1909,7 +1932,7 @@
             "questions": [
               {
                 "id": "oesd-b1-modelltest-10-sprechen-02",
-                "prompt": "Sprechen Sie etwa drei Minuten über „Essen und Gesundheit“. Erzählen Sie, welche Essgewohnheiten Sie wichtig finden, was Sie gern essen und wie man im Alltag auf eine ausgewogene Ernährung achten kann.",
+                "prompt": "A: Essen und Gesundheit · B: Selbst kochen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1924,18 +1947,19 @@
                 "preparation_minutes": 15,
                 "translations": {
                   "fr": {
-                    "prompt": "Parlez environ trois minutes de l’alimentation et de la santé : habitudes importantes, plats appréciés et façons de manger équilibré au quotidien."
+                    "prompt": "A: Alimentation et santé · B: Cuisiner soi-même. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Speak for about three minutes on “Food and health”: important eating habits, foods you enjoy and ways to eat a balanced diet in daily life."
+                    "prompt": "A: Food and health · B: Cooking for yourself. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "تحدث نحو ثلاث دقائق عن «الطعام والصحة»: العادات الغذائية المهمة، وما تحب تناوله، وكيفية الحفاظ على توازن الغذاء يوميًا."
+                    "prompt": "A: الغذاء والصحة · B: الطبخ بنفسك. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
-            ]
+            ],
+            "editorial_topic_choices": true
           },
           {
             "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",

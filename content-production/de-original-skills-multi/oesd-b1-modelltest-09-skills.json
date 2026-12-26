@@ -1630,19 +1630,42 @@
             "translations": {
               "fr": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "Un forum discute : « Les entreprises devraient-elles proposer davantage de télétravail ? » Donnez votre avis, des raisons, un exemple et une difficulté possible. Environ 80 mots."
+                "instruction": "Un forum discute : « Les entreprises devraient-elles proposer davantage de télétravail ? » Donnez votre avis, des raisons, un exemple et une difficulté possible. Environ 80 mots.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "En télétravail, j’économise le trajet. Les échanges avec l’équipe me manquent parfois."
+                ]
               },
               "en": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "A forum discusses: “Should companies offer more remote work?” Give your opinion, reasons, an example and one possible difficulty. About 80 words."
+                "instruction": "A forum discusses: “Should companies offer more remote work?” Give your opinion, reasons, an example and one possible difficulty. About 80 words.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "Working from home saves me the commute. Sometimes I miss talking to the team."
+                ]
               },
               "ar": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "يناقش منتدى: «هل ينبغي للشركات توفير العمل عن بُعد أكثر؟» اكتب رأيك وأسبابه ومثالًا وصعوبة محتملة. نحو 80 كلمة."
+                "instruction": "يناقش منتدى: «هل ينبغي للشركات توفير العمل عن بُعد أكثر؟» اكتب رأيك وأسبابه ومثالًا وصعوبة محتملة. نحو 80 كلمة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "يوفر لي العمل من المنزل وقت التنقل. وأفتقد أحيانًا التواصل مع الفريق."
+                ]
               }
             },
             "recommended_minutes": 25,
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Im Homeoffice spare ich den Arbeitsweg. Manchmal fehlt mir der Austausch mit dem Team."
+              }
+            ],
             "questions": [
               {
                 "id": "oesd-b1-modelltest-09-schreiben-02",
@@ -1793,19 +1816,19 @@
           },
           {
             "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-            "instruction": "Sprechen Sie etwa drei Minuten über „Arbeit und Berufswahl“. Erzählen Sie, was Ihnen bei einer Arbeit wichtig ist, wie man einen Beruf kennenlernt und welche Erfahrungen Sie gemacht haben oder machen möchten.",
+            "instruction": "A: Arbeit und Berufswahl · B: Ein Praktikum machen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Parlez environ trois minutes du travail et du choix professionnel : ce qui compte pour vous, comment découvrir un métier et vos expériences ou projets."
+                "instruction": "A: Le travail et le choix du métier · B: Faire un stage. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Speak for about three minutes on “Work and choosing a career”: what matters to you, how to learn about a job, and experiences or plans."
+                "instruction": "A: Work and career choice · B: Doing an internship. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "تحدث نحو ثلاث دقائق عن «العمل واختيار المهنة»: ما المهم لك، وكيف تتعرف إلى مهنة، وتجاربك أو خططك."
+                "instruction": "A: العمل واختيار المهنة · B: القيام بتدريب عملي. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "recommended_minutes": 3,
@@ -1813,7 +1836,7 @@
             "questions": [
               {
                 "id": "oesd-b1-modelltest-09-sprechen-02",
-                "prompt": "Sprechen Sie etwa drei Minuten über „Arbeit und Berufswahl“. Erzählen Sie, was Ihnen bei einer Arbeit wichtig ist, wie man einen Beruf kennenlernt und welche Erfahrungen Sie gemacht haben oder machen möchten.",
+                "prompt": "A: Arbeit und Berufswahl · B: Ein Praktikum machen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1828,18 +1851,19 @@
                 "preparation_minutes": 15,
                 "translations": {
                   "fr": {
-                    "prompt": "Parlez environ trois minutes du travail et du choix professionnel : ce qui compte pour vous, comment découvrir un métier et vos expériences ou projets."
+                    "prompt": "A: Le travail et le choix du métier · B: Faire un stage. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Speak for about three minutes on “Work and choosing a career”: what matters to you, how to learn about a job, and experiences or plans."
+                    "prompt": "A: Work and career choice · B: Doing an internship. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "تحدث نحو ثلاث دقائق عن «العمل واختيار المهنة»: ما المهم لك، وكيف تتعرف إلى مهنة، وتجاربك أو خططك."
+                    "prompt": "A: العمل واختيار المهنة · B: القيام بتدريب عملي. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
-            ]
+            ],
+            "editorial_topic_choices": true
           },
           {
             "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",

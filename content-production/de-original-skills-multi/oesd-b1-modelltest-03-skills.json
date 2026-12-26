@@ -1675,19 +1675,42 @@
             "translations": {
               "fr": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "En cours, on discute : « Les adultes devraient-ils faire régulièrement du sport ? » Donnez votre avis, des raisons, un exemple de votre quotidien et une difficulté possible. Environ 80 mots."
+                "instruction": "En cours, on discute : « Les adultes devraient-ils faire régulièrement du sport ? » Donnez votre avis, des raisons, un exemple de votre quotidien et une difficulté possible. Environ 80 mots.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Depuis que je marche régulièrement, je me sens plus en forme. Tout le monde n’a pas beaucoup de temps."
+                ]
               },
               "en": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "In class you discuss: “Should adults exercise regularly?” Give your opinion, reasons, a daily-life example and one difficulty some people may face. About 80 words."
+                "instruction": "In class you discuss: “Should adults exercise regularly?” Give your opinion, reasons, a daily-life example and one difficulty some people may face. About 80 words.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "Since I started walking regularly I feel fitter. Not everyone has much time for it."
+                ]
               },
               "ar": {
                 "title": "Schreiben · Aufgabe 2 · Persönliche Meinung",
-                "instruction": "يناقش الصف: «هل ينبغي للبالغين ممارسة الرياضة بانتظام؟» اكتب رأيك وأسبابه ومثالًا من حياتك اليومية وصعوبة قد تواجه البعض. نحو 80 كلمة."
+                "instruction": "يناقش الصف: «هل ينبغي للبالغين ممارسة الرياضة بانتظام؟» اكتب رأيك وأسبابه ومثالًا من حياتك اليومية وصعوبة قد تواجه البعض. نحو 80 كلمة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "منذ أن بدأت المشي بانتظام أشعر بلياقة أفضل. وليس لدى الجميع وقت كافٍ لذلك."
+                ]
               }
             },
             "recommended_minutes": 25,
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Seit ich regelmäßig zu Fuß gehe, fühle ich mich fitter. Nicht alle haben dafür viel Zeit."
+              }
+            ],
             "questions": [
               {
                 "id": "oesd-b1-modelltest-03-schreiben-02",
@@ -1838,19 +1861,19 @@
           },
           {
             "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-            "instruction": "Sprechen Sie etwa drei Minuten über „Sport im Alltag“. Erzählen Sie, welche Bewegung Ihnen gefällt, wann Sie Sport treiben können, welche Vorteile Sie sehen und berichten Sie von einer eigenen Erfahrung.",
+            "instruction": "A: Sport im Alltag · B: Gesund essen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Parlez environ trois minutes du sport au quotidien : activité préférée, moments possibles, avantages et expérience personnelle."
+                "instruction": "A: Le sport au quotidien · B: Manger sainement. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "Speak for about three minutes on “Exercise in everyday life”: your preferred activity, when you can exercise, benefits and a personal experience."
+                "instruction": "A: Sport in everyday life · B: Eating healthily. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Sprechen · Aufgabe 2 · Kurzvortrag",
-                "instruction": "تحدث نحو ثلاث دقائق عن «الرياضة في الحياة اليومية»: النشاط الذي تفضله، والأوقات المناسبة، والفوائد، وتجربة شخصية."
+                "instruction": "A: الرياضة في الحياة اليومية · B: الغذاء الصحي. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "recommended_minutes": 3,
@@ -1858,7 +1881,7 @@
             "questions": [
               {
                 "id": "oesd-b1-modelltest-03-sprechen-02",
-                "prompt": "Sprechen Sie etwa drei Minuten über „Sport im Alltag“. Erzählen Sie, welche Bewegung Ihnen gefällt, wann Sie Sport treiben können, welche Vorteile Sie sehen und berichten Sie von einer eigenen Erfahrung.",
+                "prompt": "A: Sport im Alltag · B: Gesund essen. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -1873,18 +1896,19 @@
                 "preparation_minutes": 15,
                 "translations": {
                   "fr": {
-                    "prompt": "Parlez environ trois minutes du sport au quotidien : activité préférée, moments possibles, avantages et expérience personnelle."
+                    "prompt": "A: Le sport au quotidien · B: Manger sainement. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Speak for about three minutes on “Exercise in everyday life”: your preferred activity, when you can exercise, benefits and a personal experience."
+                    "prompt": "A: Sport in everyday life · B: Eating healthily. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "تحدث نحو ثلاث دقائق عن «الرياضة في الحياة اليومية»: النشاط الذي تفضله، والأوقات المناسبة، والفوائد، وتجربة شخصية."
+                    "prompt": "A: الرياضة في الحياة اليومية · B: الغذاء الصحي. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
-            ]
+            ],
+            "editorial_topic_choices": true
           },
           {
             "title": "Sprechen · Aufgabe 3 · Rückmeldung und Frage",

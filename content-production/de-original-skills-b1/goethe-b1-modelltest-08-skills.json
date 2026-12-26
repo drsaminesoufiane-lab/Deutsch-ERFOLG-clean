@@ -77,18 +77,41 @@
             "translations": {
               "fr": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "Le forum débat de la question suivante : les écoles devraient-elles proposer davantage de projets pratiques plutôt que plus de devoirs ? Écrivez environ 80 mots : avis, raisons, expérience et réaction à une contribution."
+                "instruction": "Le forum débat de la question suivante : les écoles devraient-elles proposer davantage de projets pratiques plutôt que plus de devoirs ? Écrivez environ 80 mots : avis, raisons, expérience et réaction à une contribution.",
+                "titles": [
+                  "Message du forum"
+                ],
+                "texts": [
+                  "Un projet scolaire m’apprend à travailler en équipe. Les devoirs m’aident toutefois à m’entraîner seul."
+                ]
               },
               "en": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "The forum is discussing whether schools should offer more practical projects instead of extra homework. Write about 80 words: give your view, reasons, an experience and respond to a post."
+                "instruction": "The forum is discussing whether schools should offer more practical projects instead of extra homework. Write about 80 words: give your view, reasons, an experience and respond to a post.",
+                "titles": [
+                  "Forum post"
+                ],
+                "texts": [
+                  "A school project teaches me teamwork. Homework does help me practise on my own, though."
+                ]
               },
               "ar": {
                 "title": "Aufgabe 1 · Forumsbeitrag",
-                "instruction": "يناقش المنتدى ما إذا كان ينبغي للمدارس تقديم مشاريع عملية أكثر بدلًا من واجبات إضافية. اكتب نحو 80 كلمة: رأيك وأسبابه وتجربة وردّ على مشاركة."
+                "instruction": "يناقش المنتدى ما إذا كان ينبغي للمدارس تقديم مشاريع عملية أكثر بدلًا من واجبات إضافية. اكتب نحو 80 كلمة: رأيك وأسبابه وتجربة وردّ على مشاركة.",
+                "titles": [
+                  "مشاركة في المنتدى"
+                ],
+                "texts": [
+                  "أتعلم التعاون في المشاريع المدرسية. لكن الواجبات تساعدني على التدريب بمفردي."
+                ]
               }
             },
-            "texts": [],
+            "texts": [
+              {
+                "title": "Forumsbeitrag",
+                "body": "Bei einem Schulprojekt lerne ich viel über Zusammenarbeit. Hausaufgaben helfen mir aber beim Üben allein."
+              }
+            ],
             "questions": [
               {
                 "id": "goethe-b1-m08-schreiben-02",
@@ -232,26 +255,26 @@
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
-            "instruction": "Wählen Sie: A sich ehrenamtlich engagieren oder B die Freizeit für sich behalten. Präsentieren Sie Ihre Meinung, Vorteile und Nachteile, ein Beispiel aus Ihrem Leben und ein Fazit.",
+            "instruction": "A: Sich ehrenamtlich engagieren · B: Freizeit für sich selbst. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
             "translations": {
               "fr": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choisissez : A faire du bénévolat ou B garder son temps libre pour soi. Présentez votre avis, les avantages et inconvénients, un exemple personnel et une conclusion."
+                "instruction": "A: Faire du bénévolat · B: Du temps libre pour soi. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
               },
               "en": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "Choose: A volunteering or B keeping free time for yourself. Present your opinion, pros and cons, a personal example and a conclusion."
+                "instruction": "A: Doing voluntary work · B: Free time for yourself. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
               },
               "ar": {
                 "title": "Aufgabe 2 · Thema präsentieren",
-                "instruction": "اختر: أ التطوع أو ب الاحتفاظ بوقت الفراغ لنفسك. اعرض رأيك والمزايا والعيوب ومثالًا شخصيًا وخلاصة."
+                "instruction": "A: التطوع · B: وقت الفراغ لنفسك. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m08-sprechen-02",
-                "prompt": "Wählen Sie: A sich ehrenamtlich engagieren oder B die Freizeit für sich behalten. Präsentieren Sie Ihre Meinung, Vorteile und Nachteile, ein Beispiel aus Ihrem Leben und ein Fazit.",
+                "prompt": "A: Sich ehrenamtlich engagieren · B: Freizeit für sich selbst. Wählen Sie ein Thema. Stellen Sie das Thema und den Aufbau vor. Berichten Sie von einer eigenen Erfahrung und der Situation in Ihrem Heimatland. Nennen Sie Vor- und Nachteile, geben Sie Beispiele und Ihre Meinung. Schließen Sie die Präsentation ab. Sprechen Sie etwa drei Minuten und beantworten Sie anschließend eine Frage.",
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
@@ -263,19 +286,20 @@
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Choisissez : A faire du bénévolat ou B garder son temps libre pour soi. Présentez votre avis, les avantages et inconvénients, un exemple personnel et une conclusion."
+                    "prompt": "A: Faire du bénévolat · B: Du temps libre pour soi. Choisissez un thème. Présentez le thème et le plan. Parlez de votre expérience et de la situation dans votre pays. Donnez des avantages, des inconvénients, des exemples et votre avis. Concluez. Parlez environ trois minutes, puis répondez à une question."
                   },
                   "en": {
-                    "prompt": "Choose: A volunteering or B keeping free time for yourself. Present your opinion, pros and cons, a personal example and a conclusion."
+                    "prompt": "A: Doing voluntary work · B: Free time for yourself. Choose a topic. Introduce it and outline your talk. Describe a personal experience and the situation in your home country. Give advantages, disadvantages, examples and your opinion. Conclude. Speak for about three minutes, then answer a question."
                   },
                   "ar": {
-                    "prompt": "اختر: أ التطوع أو ب الاحتفاظ بوقت الفراغ لنفسك. اعرض رأيك والمزايا والعيوب ومثالًا شخصيًا وخلاصة."
+                    "prompt": "A: التطوع · B: وقت الفراغ لنفسك. اختر موضوعًا. قدّم الموضوع وخطة العرض. تحدث عن تجربة شخصية والوضع في بلدك. اذكر المزايا والعيوب والأمثلة ورأيك. اختم العرض. تحدث نحو ثلاث دقائق ثم أجب عن سؤال."
                   }
                 },
                 "response_seconds": 180
               }
             ],
-            "recommended_minutes": 3
+            "recommended_minutes": 3,
+            "editorial_topic_choices": true
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",
