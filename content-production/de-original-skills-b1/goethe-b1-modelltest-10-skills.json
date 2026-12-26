@@ -26,7 +26,53 @@
         "original": true,
         "parts": [
           {
-            "title": "Aufgabe 1 · Forumsbeitrag",
+            "title": "Aufgabe 1 · Persönliche E-Mail",
+            "instruction": "Dein Freund Jonas besucht einen Deutschkurs. Du möchtest auch teilnehmen, aber der Termin passt dir nicht. Schreibe ihm: Erkläre das Problem, frage nach seiner Gruppe und schlage ein Treffen vor. Etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Ton ami Jonas suit un cours d’allemand. Tu voudrais aussi y aller, mais l’horaire ne te convient pas. Écris-lui : explique le problème, demande des nouvelles de son groupe et propose une rencontre. Environ 80 mots."
+              },
+              "en": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Your friend Jonas attends a German course. You want to join, but the time does not suit you. Email him: explain the problem, ask about his group and suggest meeting. About 80 words."
+              },
+              "ar": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "يحضر صديقك يوناس دورة ألمانية. تريد المشاركة لكن الموعد لا يناسبك. اكتب له شارحًا المشكلة واسأل عن مجموعته واقترح لقاءً. نحو 80 كلمة."
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m10-schreiben-01",
+                "prompt": "Dein Freund Jonas besucht einen Deutschkurs. Du möchtest auch teilnehmen, aber der Termin passt dir nicht. Schreibe ihm: Erkläre das Problem, frage nach seiner Gruppe und schlage ein Treffen vor. Etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Ton ami Jonas suit un cours d’allemand. Tu voudrais aussi y aller, mais l’horaire ne te convient pas. Écris-lui : explique le problème, demande des nouvelles de son groupe et propose une rencontre. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your friend Jonas attends a German course. You want to join, but the time does not suit you. Email him: explain the problem, ask about his group and suggest meeting. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "يحضر صديقك يوناس دورة ألمانية. تريد المشاركة لكن الموعد لا يناسبك. اكتب له شارحًا المشكلة واسأل عن مجموعته واقترح لقاءً. نحو 80 كلمة."
+                  }
+                },
+                "max_words": 120
+              }
+            ],
+            "recommended_minutes": 20
+          },
+          {
+            "title": "Aufgabe 2 · Forumsbeitrag",
             "instruction": "Ein Forum fragt: Sollten mehr öffentliche Parks und Grünflächen gebaut werden? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, begründen Sie sie, berichten Sie von einer Erfahrung und reagieren Sie auf eine andere Meinung.",
             "translations": {
               "fr": {
@@ -45,15 +91,15 @@
             "texts": [],
             "questions": [
               {
-                "id": "goethe-b1-m10-schreiben-01",
+                "id": "goethe-b1-m10-schreiben-02",
                 "prompt": "Ein Forum fragt: Sollten mehr öffentliche Parks und Grünflächen gebaut werden? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, begründen Sie sie, berichten Sie von einer Erfahrung und reagieren Sie auf eine andere Meinung.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
                 ],
                 "translations": {
                   "fr": {
@@ -72,96 +118,50 @@
             "recommended_minutes": 25
           },
           {
-            "title": "Aufgabe 2 · Halbformelle E-Mail",
-            "instruction": "Sie möchten sich für einen Kurs anmelden, aber der Termin überschneidet sich mit Ihrer Arbeitszeit. Schreiben Sie an die Kursleiterin (circa 80 Wörter): Erklären Sie das Problem, fragen Sie nach einer anderen Gruppe, nennen Sie Ihre Vorkenntnisse und bitten Sie um eine Antwort.",
+            "title": "Aufgabe 3 · Formelle E-Mail",
+            "instruction": "Sie haben den Schlüssel zum Gruppenraum mitgenommen. Schreiben Sie dem Kursbüro: Entschuldigen Sie sich, erklären Sie die Situation und vereinbaren Sie die Rückgabe. Etwa 40 Wörter.",
             "translations": {
               "fr": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "Vous souhaitez vous inscrire à un cours, mais l’horaire coïncide avec votre travail. Écrivez à l’enseignante (environ 80 mots) : expliquez le problème, demandez s’il existe un autre groupe, indiquez vos connaissances et demandez une réponse."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "Vous avez emporté la clé de la salle de groupe. Écrivez au bureau du cours : excusez-vous, expliquez et convenez de la rendre. Environ 40 mots."
               },
               "en": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "You want to enrol in a course, but the time conflicts with work. Write to the instructor (about 80 words): explain the problem, ask about another group, describe your prior knowledge and request a reply."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "You took the key to the group room. Write to the course office: apologize, explain and arrange its return. About 40 words."
               },
               "ar": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "تريد التسجيل في دورة لكن موعدها يتعارض مع عملك. اكتب للمدرسة نحو 80 كلمة: اشرح المشكلة، واسأل عن مجموعة أخرى، واذكر خبرتك السابقة، واطلب الرد."
-              }
-            },
-            "texts": [],
-            "questions": [
-              {
-                "id": "goethe-b1-m10-schreiben-02",
-                "prompt": "Sie möchten sich für einen Kurs anmelden, aber der Termin überschneidet sich mit Ihrer Arbeitszeit. Schreiben Sie an die Kursleiterin (circa 80 Wörter): Erklären Sie das Problem, fragen Sie nach einer anderen Gruppe, nennen Sie Ihre Vorkenntnisse und bitten Sie um eine Antwort.",
-                "response_type": "text",
-                "options": [],
-                "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
-                ],
-                "translations": {
-                  "fr": {
-                    "prompt": "Vous souhaitez vous inscrire à un cours, mais l’horaire coïncide avec votre travail. Écrivez à l’enseignante (environ 80 mots) : expliquez le problème, demandez s’il existe un autre groupe, indiquez vos connaissances et demandez une réponse."
-                  },
-                  "en": {
-                    "prompt": "You want to enrol in a course, but the time conflicts with work. Write to the instructor (about 80 words): explain the problem, ask about another group, describe your prior knowledge and request a reply."
-                  },
-                  "ar": {
-                    "prompt": "تريد التسجيل في دورة لكن موعدها يتعارض مع عملك. اكتب للمدرسة نحو 80 كلمة: اشرح المشكلة، واسأل عن مجموعة أخرى، واذكر خبرتك السابقة، واطلب الرد."
-                  }
-                },
-                "max_words": 100
-              }
-            ],
-            "recommended_minutes": 25
-          },
-          {
-            "title": "Aufgabe 3 · Kurze Nachricht",
-            "instruction": "Sie haben den Schlüssel zum Gruppenraum versehentlich mitgenommen. Schreiben Sie einer Mitschülerin circa 40 Wörter. Entschuldigen Sie sich, erklären Sie die Situation und vereinbaren Sie die Rückgabe.",
-            "translations": {
-              "fr": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "Vous avez emporté par erreur la clé de la salle de groupe. Écrivez environ 40 mots à une camarade : excusez-vous, expliquez la situation et convenez de la rendre."
-              },
-              "en": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "You accidentally took the key to the group room. Write about 40 words to a classmate: apologise, explain what happened and arrange its return."
-              },
-              "ar": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "أخذت مفتاح قاعة المجموعة عن طريق الخطأ. اكتب نحو 40 كلمة لزميلتك: اعتذر، واشرح ما حدث، واتفقا على إعادته."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "أخذت مفتاح قاعة المجموعة. اكتب إلى مكتب الدورة معتذرًا واشرح الوضع واتفق على إعادته. نحو 40 كلمة."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m10-schreiben-03",
-                "prompt": "Sie haben den Schlüssel zum Gruppenraum versehentlich mitgenommen. Schreiben Sie einer Mitschülerin circa 40 Wörter. Entschuldigen Sie sich, erklären Sie die Situation und vereinbaren Sie die Rückgabe.",
+                "prompt": "Sie haben den Schlüssel zum Gruppenraum mitgenommen. Schreiben Sie dem Kursbüro: Entschuldigen Sie sich, erklären Sie die Situation und vereinbaren Sie die Rückgabe. Etwa 40 Wörter.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–4 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz: 0–6 Punkte",
+                  "Strukturen: 0–6 Punkte"
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Vous avez emporté par erreur la clé de la salle de groupe. Écrivez environ 40 mots à une camarade : excusez-vous, expliquez la situation et convenez de la rendre."
+                    "prompt": "Vous avez emporté la clé de la salle de groupe. Écrivez au bureau du cours : excusez-vous, expliquez et convenez de la rendre. Environ 40 mots."
                   },
                   "en": {
-                    "prompt": "You accidentally took the key to the group room. Write about 40 words to a classmate: apologise, explain what happened and arrange its return."
+                    "prompt": "You took the key to the group room. Write to the course office: apologize, explain and arrange its return. About 40 words."
                   },
                   "ar": {
-                    "prompt": "أخذت مفتاح قاعة المجموعة عن طريق الخطأ. اكتب نحو 40 كلمة لزميلتك: اعتذر، واشرح ما حدث، واتفقا على إعادته."
+                    "prompt": "أخذت مفتاح قاعة المجموعة. اكتب إلى مكتب الدورة معتذرًا واشرح الوضع واتفق على إعادته. نحو 40 كلمة."
                   }
                 },
-                "max_words": 50
+                "max_words": 60
               }
             ],
-            "recommended_minutes": 10
+            "recommended_minutes": 15
           }
         ]
       }
@@ -175,7 +175,7 @@
       "free_access": false,
       "content": {
         "title": "Goethe B1 · Sprechen · Modelltest 10",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "skill": "sprechen",
         "catalog_number": 10,
@@ -208,10 +208,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -224,10 +225,10 @@
                     "prompt": "نظما أمسية تعريفية للملتحقين الجدد بالدورة. ناقشا القاعة والبرنامج والضيافة والاستقبال والمهام."
                   }
                 },
-                "response_seconds": 240
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
@@ -254,10 +255,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
+                  "Erfüllung: 0–12 Punkte",
                   "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -270,10 +272,10 @@
                     "prompt": "اختر: أ ممارسة الرياضة بانتظام أو ب زيادة الحركة اليومية. اعرض رأيك وأسبابه وتجربة شخصية وخلاصة."
                   }
                 },
-                "response_seconds": 120
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",
@@ -300,10 +302,8 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -319,7 +319,7 @@
                 "response_seconds": 120
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 2
           }
         ]
       }

@@ -1,0 +1,245 @@
+{
+  "package_id": "telc-b1-modelltest-01",
+  "provider": "telc",
+  "level": "b1",
+  "catalog_number": 1,
+  "status": "partial-content",
+  "original": true,
+  "editorial_note": "Originale Schreib- und Sprechaufgaben für das zertifizierungsspezifische Format. Lesen bleibt unverändert und ist separat zu verknüpfen; Hören-Skripte werden noch ergänzt. Keine Audios generiert.",
+  "revisions": [
+    {
+      "model": "telc-b1-m01-schreiben",
+      "providers": [
+        "telc"
+      ],
+      "level": "b1",
+      "free_access": false,
+      "content": {
+        "title": "TELC B1 · Schreiben · Modelltest 01",
+        "minutes": 30,
+        "pass": 60,
+        "skill": "schreiben",
+        "catalog_number": 1,
+        "exam_group_id": "telc-b1-modelltest-01",
+        "rubric_notice": "Bewertung nur als pädagogische Schätzung.",
+        "preparation_minutes": null,
+        "parts": [
+          {
+            "title": "Schreiben · E-Mail",
+            "instruction": "Sie haben eine Einladung zu einer Geburtstagsfeier bekommen, können aber nicht kommen. Schreiben Sie eine E-Mail an Ihren Freund Amir. Bedanken Sie sich für die Einladung, erklären Sie den Grund, gratulieren Sie und schlagen Sie ein Treffen vor. Bearbeiten Sie alle vier Leitpunkte. Dauer: 30 Minuten.",
+            "translations": {
+              "fr": {
+                "title": "Schreiben · E-Mail",
+                "instruction": "Vous avez été invité à un anniversaire mais ne pouvez pas venir. Écrivez à votre ami Amir : remerciez-le, expliquez votre absence, félicitez-le et proposez une rencontre. Traitez les quatre points. 30 minutes."
+              },
+              "en": {
+                "title": "Schreiben · E-Mail",
+                "instruction": "You were invited to a birthday party but cannot attend. Write to your friend Amir: thank him, explain why you cannot come, send your congratulations and suggest meeting. Cover all four points. 30 minutes."
+              },
+              "ar": {
+                "title": "Schreiben · E-Mail",
+                "instruction": "تلقيت دعوة لحفلة عيد ميلاد لكنك لا تستطيع الحضور. اكتب إلى صديقك أمير: اشكره، واشرح سبب غيابك، وهنئه، واقترح لقاءً. تناول النقاط الأربع. 30 دقيقة."
+              }
+            },
+            "recommended_minutes": 30,
+            "texts": [],
+            "questions": [
+              {
+                "id": "telc-b1-m01-schreiben-01",
+                "prompt": "Sie haben eine Einladung zu einer Geburtstagsfeier bekommen, können aber nicht kommen. Schreiben Sie eine E-Mail an Ihren Freund Amir. Bedanken Sie sich für die Einladung, erklären Sie den Grund, gratulieren Sie und schlagen Sie ein Treffen vor. Bearbeiten Sie alle vier Leitpunkte. Dauer: 30 Minuten.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: all four prompt points",
+                  "Kommunikative Gestaltung: suitable informal email",
+                  "Wortschatz: clear B1 range",
+                  "Sprachrichtigkeit: grammar and spelling"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": null,
+                "translations": {
+                  "fr": {
+                    "prompt": "Vous avez été invité à un anniversaire mais ne pouvez pas venir. Écrivez à votre ami Amir : remerciez-le, expliquez votre absence, félicitez-le et proposez une rencontre. Traitez les quatre points. 30 minutes."
+                  },
+                  "en": {
+                    "prompt": "You were invited to a birthday party but cannot attend. Write to your friend Amir: thank him, explain why you cannot come, send your congratulations and suggest meeting. Cover all four points. 30 minutes."
+                  },
+                  "ar": {
+                    "prompt": "تلقيت دعوة لحفلة عيد ميلاد لكنك لا تستطيع الحضور. اكتب إلى صديقك أمير: اشكره، واشرح سبب غيابك، وهنئه، واقترح لقاءً. تناول النقاط الأربع. 30 دقيقة."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "draft-content"
+      }
+    },
+    {
+      "model": "telc-b1-m01-sprechen",
+      "providers": [
+        "telc"
+      ],
+      "level": "b1",
+      "free_access": false,
+      "content": {
+        "title": "TELC B1 · Sprechen · Modelltest 01",
+        "minutes": 15,
+        "pass": 60,
+        "skill": "sprechen",
+        "catalog_number": 1,
+        "exam_group_id": "telc-b1-modelltest-01",
+        "rubric_notice": "Bewertung nur als pädagogische Schätzung.",
+        "preparation_minutes": 20,
+        "parts": [
+          {
+            "title": "Sprechen · Teil 1 · Einander kennenlernen",
+            "instruction": "Stellen Sie sich kurz vor und sprechen Sie mit Ihrer Partnerin oder Ihrem Partner über Wohnort, Alltag, Arbeit oder Studium und Freizeit. Stellen Sie auch eine Rückfrage.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Teil 1 · Einander kennenlernen",
+                "instruction": "Présentez-vous brièvement et échangez avec votre partenaire sur votre lieu de vie, le quotidien, le travail ou les études et les loisirs. Posez aussi une question."
+              },
+              "en": {
+                "title": "Sprechen · Teil 1 · Einander kennenlernen",
+                "instruction": "Introduce yourself briefly and talk with your partner about where you live, everyday life, work or studies, and free time. Ask a follow-up question too."
+              },
+              "ar": {
+                "title": "Sprechen · Teil 1 · Einander kennenlernen",
+                "instruction": "قدّم نفسك باختصار وتحدث مع شريكك عن مكان السكن والحياة اليومية والعمل أو الدراسة ووقت الفراغ. واطرح سؤالًا أيضًا."
+              }
+            },
+            "recommended_minutes": 3,
+            "texts": [],
+            "questions": [
+              {
+                "id": "telc-b1-m01-sprechen-01",
+                "prompt": "Stellen Sie sich kurz vor und sprechen Sie mit Ihrer Partnerin oder Ihrem Partner über Wohnort, Alltag, Arbeit oder Studium und Freizeit. Stellen Sie auch eine Rückfrage.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: relevant personal information",
+                  "Interaktion: ask and answer naturally",
+                  "Wortschatz/Strukturen: clear B1 language",
+                  "Aussprache: intelligibility"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 20,
+                "translations": {
+                  "fr": {
+                    "prompt": "Présentez-vous brièvement et échangez avec votre partenaire sur votre lieu de vie, le quotidien, le travail ou les études et les loisirs. Posez aussi une question."
+                  },
+                  "en": {
+                    "prompt": "Introduce yourself briefly and talk with your partner about where you live, everyday life, work or studies, and free time. Ask a follow-up question too."
+                  },
+                  "ar": {
+                    "prompt": "قدّم نفسك باختصار وتحدث مع شريكك عن مكان السكن والحياة اليومية والعمل أو الدراسة ووقت الفراغ. واطرح سؤالًا أيضًا."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Teil 2 · Über ein Thema sprechen",
+            "instruction": "Sprechen Sie über das Thema „Einen Ausflug planen“. Berichten Sie von einer eigenen Erfahrung, beschreiben Sie eine Möglichkeit für einen Ausflug und nennen Sie Vorteile und Nachteile. Reagieren Sie auf die Beiträge Ihrer Partnerin oder Ihres Partners.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Teil 2 · Über ein Thema sprechen",
+                "instruction": "Parlez du thème « Organiser une excursion ». Racontez une expérience, présentez une possibilité d’excursion, puis ses avantages et inconvénients. Réagissez aux propos de votre partenaire."
+              },
+              "en": {
+                "title": "Sprechen · Teil 2 · Über ein Thema sprechen",
+                "instruction": "Speak about “Planning a day trip”. Describe a personal experience, suggest one type of trip and mention its advantages and disadvantages. Respond to your partner’s contribution."
+              },
+              "ar": {
+                "title": "Sprechen · Teil 2 · Über ein Thema sprechen",
+                "instruction": "تحدث عن «التخطيط لرحلة يومية». اذكر تجربة شخصية، واقترح نوعًا من الرحلات مع مزاياه وعيوبه، وتفاعل مع كلام الشريك."
+              }
+            },
+            "recommended_minutes": 5,
+            "texts": [],
+            "questions": [
+              {
+                "id": "telc-b1-m01-sprechen-02",
+                "prompt": "Sprechen Sie über das Thema „Einen Ausflug planen“. Berichten Sie von einer eigenen Erfahrung, beschreiben Sie eine Möglichkeit für einen Ausflug und nennen Sie Vorteile und Nachteile. Reagieren Sie auf die Beiträge Ihrer Partnerin oder Ihres Partners.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: experience, idea and evaluation",
+                  "Kohärenz: connected short contribution",
+                  "Interaktion: respond to partner",
+                  "Wortschatz/Grammatik/Aussprache: understandable B1 performance"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 20,
+                "translations": {
+                  "fr": {
+                    "prompt": "Parlez du thème « Organiser une excursion ». Racontez une expérience, présentez une possibilité d’excursion, puis ses avantages et inconvénients. Réagissez aux propos de votre partenaire."
+                  },
+                  "en": {
+                    "prompt": "Speak about “Planning a day trip”. Describe a personal experience, suggest one type of trip and mention its advantages and disadvantages. Respond to your partner’s contribution."
+                  },
+                  "ar": {
+                    "prompt": "تحدث عن «التخطيط لرحلة يومية». اذكر تجربة شخصية، واقترح نوعًا من الرحلات مع مزاياه وعيوبه، وتفاعل مع كلام الشريك."
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "title": "Sprechen · Teil 3 · Gemeinsam planen",
+            "instruction": "Planen Sie gemeinsam ein Willkommensfest für neue Kursteilnehmende. Sprechen Sie über Datum, Ort, Essen und Getränke, Aufgaben und eine Einladung. Treffen Sie zusammen Entscheidungen.",
+            "translations": {
+              "fr": {
+                "title": "Sprechen · Teil 3 · Gemeinsam planen",
+                "instruction": "Organisez ensemble une fête de bienvenue pour les nouveaux participants au cours. Discutez de la date, du lieu, de la nourriture, des tâches et de l’invitation. Prenez les décisions à deux."
+              },
+              "en": {
+                "title": "Sprechen · Teil 3 · Gemeinsam planen",
+                "instruction": "Plan a welcome party for new course participants together. Discuss the date, venue, food and drinks, tasks and invitation. Make the decisions jointly."
+              },
+              "ar": {
+                "title": "Sprechen · Teil 3 · Gemeinsam planen",
+                "instruction": "خطط معًا لحفل ترحيب بالمشاركين الجدد في الدورة. ناقشا التاريخ والمكان والطعام والمهام والدعوة، واتخذا القرارات معًا."
+              }
+            },
+            "recommended_minutes": 7,
+            "texts": [],
+            "questions": [
+              {
+                "id": "telc-b1-m01-sprechen-03",
+                "prompt": "Planen Sie gemeinsam ein Willkommensfest für neue Kursteilnehmende. Sprechen Sie über Datum, Ort, Essen und Getränke, Aufgaben und eine Einladung. Treffen Sie zusammen Entscheidungen.",
+                "response_type": "audio",
+                "options": [],
+                "rubric": [
+                  "Aufgabenerfüllung: practical plan and decisions",
+                  "Interaktion: suggest, negotiate and agree",
+                  "Wortschatz: planning language",
+                  "Strukturen/Aussprache: clear B1 communication"
+                ],
+                "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
+                "max_words": null,
+                "preparation_minutes": 20,
+                "translations": {
+                  "fr": {
+                    "prompt": "Organisez ensemble une fête de bienvenue pour les nouveaux participants au cours. Discutez de la date, du lieu, de la nourriture, des tâches et de l’invitation. Prenez les décisions à deux."
+                  },
+                  "en": {
+                    "prompt": "Plan a welcome party for new course participants together. Discuss the date, venue, food and drinks, tasks and invitation. Make the decisions jointly."
+                  },
+                  "ar": {
+                    "prompt": "خطط معًا لحفل ترحيب بالمشاركين الجدد في الدورة. ناقشا التاريخ والمكان والطعام والمهام والدعوة، واتخذا القرارات معًا."
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "editorial_status": "draft-content"
+      }
+    }
+  ]
+}

@@ -1,8 +1,10 @@
 'use client'
 
+import {isExamOverride,examRefocusMessage} from './exam-guard'
 import { supabase } from '@/lib/supabase'
 import {notifyCoinPayment,COIN_CHANGE} from '@/lib/de-coin/client'
 import type { SpeakingMode } from './topics'
+import {pcm16ToExamWav,MAX_AUDIO_SECONDS} from '@/lib/exams/speaking-audio'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import {
   GoogleGenAI,
@@ -21,7 +23,8 @@ type StartOptions = {
   voiceGender: 'male' | 'female'
   mode: SpeakingMode
   expectedCost: number
-  examContext?:{attempt:string;question:string}
+  examContext?:{attempt:string;question:string;consentToken?:string}
+  captureExamAudio?:boolean
 }
 
 // Runs in an AudioWorklet: converts mic samples to 16-bit PCM chunks (2048 samples).
@@ -101,6 +104,9 @@ export function useGeminiLive() {
   const lastRoleRef = useRef<TranscriptLine['role'] | null>(null)
   const coachRef=useRef({started:0,lastActivity:0,pending:false,stage:0,final:0})
   const coachTimer=useRef<ReturnType<typeof setInterval>|null>(null)
+  const [examSettings,setExamSettings]=useState<{part:number;seconds:number;mode:string}|null>(null)
+  const examGuard=useRef({enabled:false,buffer:'',pending:false,lastSent:0})
+  const audioCapture=useRef<{chunks:Int16Array[];samples:number;enabled:boolean}>({chunks:[],samples:0,enabled:false})
   const rewardRef=useRef({ticket:"",started:0,duration:0,voice:0})
 
   const stopPlayback = useCallback(() => {
@@ -118,6 +124,8 @@ export function useGeminiLive() {
     if(coachTimer.current!==null){clearInterval(coachTimer.current);coachTimer.current=null}
     coachRef.current={started:0,lastActivity:0,pending:false,stage:0,final:0}
     attemptRef.current++
+    examGuard.current={enabled:false,buffer:'',pending:false,lastSent:0}
+    audioCapture.current={chunks:[],samples:0,enabled:false}
     startingRef.current=false
     try {
       sessionRef.current?.close()
@@ -181,32 +189,48 @@ export function useGeminiLive() {
       if(content.modelTurn?.parts?.length){coach.pending=true;coach.lastActivity=Date.now()}
 
       for (const part of content.modelTurn?.parts ?? []) {
-        if (part.inlineData?.data) playChunk(part.inlineData.data)
+        if (part.inlineData?.data && !examGuard.current.pending) playChunk(part.inlineData.data)
       }
 
       if (content.inputTranscription?.text) {
         coach.lastActivity=Date.now();coach.stage=0
+        const guard=examGuard.current
+        if(guard.enabled){
+          guard.buffer=(guard.buffer+' '+content.inputTranscription.text).slice(-500)
+          if(isExamOverride(guard.buffer)&&Date.now()-guard.lastSent>5000){
+            guard.pending=true
+            stopPlayback()
+          }
+        }
         appendTranscript('student', content.inputTranscription.text)
       }
-      if (content.outputTranscription?.text) {
+      if (content.outputTranscription?.text && !examGuard.current.pending) {
         appendTranscript('examiner', content.outputTranscription.text)
       }
-      if (content.turnComplete) {lastRoleRef.current = null;coach.pending=false;coach.lastActivity=Date.now()}
+      if (content.turnComplete) {
+        lastRoleRef.current = null;coach.pending=false;coach.lastActivity=Date.now()
+        const guard=examGuard.current
+        if(guard.enabled&&guard.pending){
+          guard.pending=false;guard.buffer='';guard.lastSent=Date.now()
+          try{sessionRef.current?.sendRealtimeInput({text:examRefocusMessage})}catch{}
+        }else guard.buffer=''
+      }
     },
     [appendTranscript, playChunk, stopPlayback],
   )
 
   const start = useCallback(
-    async ({ level, topic, voiceGender,mode,expectedCost,examContext }: StartOptions): Promise<boolean> => {
+    async ({ level, topic, voiceGender,mode,expectedCost,examContext,captureExamAudio }: StartOptions): Promise<boolean> => {
       // DE_SPEAKING_START_V54 — keep the user gesture for Safari, request token after mic readiness.
       if(startingRef.current||sessionRef.current)return false
       cleanup()
+      audioCapture.current={chunks:[],samples:0,enabled:Boolean(captureExamAudio&&examContext?.consentToken)}
       rewardRef.current={ticket:"",started:0,duration:0,voice:0}
       const attempt=attemptRef.current
       startingRef.current=true
       const active=()=>attempt===attemptRef.current
       const check=()=>{if(!active())throw new Error('CANCELLED')}
-      setError('');setDiagnostic('');setTranscript([])
+      setError('');setDiagnostic('');setTranscript([]);setExamSettings(null)
       lastRoleRef.current=null;setStatus('connecting')
       let stage='AUDIO_CONTEXT'
       let setupTimer:ReturnType<typeof setTimeout>|undefined
@@ -242,6 +266,8 @@ export function useGeminiLive() {
           throw new Error(stage)
         }
         const {token,model}=payload||{}
+        if(payload?.examSettings)setExamSettings(payload.examSettings)
+        examGuard.current.enabled=Boolean(payload?.examSettings)
         rewardRef.current.ticket=typeof payload?.rewardTicket==='string'?payload.rewardTicket:''
         if(typeof token!=='string'||!token||typeof model!=='string'||!model){stage='INVALID_TOKEN';throw new Error(stage)}
         if(payload.payment&&typeof payload.payment.charged==='number'&&payload.payment.charged>0)notifyCoinPayment(payload.payment)
@@ -272,6 +298,11 @@ export function useGeminiLive() {
           if(!active()||failed)return
           // Conservative local voice activity estimate: do not nudge while the learner speaks.
           const samples=new Int16Array(event.data);let energy=0
+          const capture=audioCapture.current
+          if(capture.enabled&&capture.samples<16000*MAX_AUDIO_SECONDS){
+            const chunk=samples.slice(0,16000*MAX_AUDIO_SECONDS-capture.samples)
+            capture.chunks.push(chunk);capture.samples+=chunk.length
+          }
           for(let i=0;i<samples.length;i+=4){const x=samples[i]/32768;energy+=x*x}
           if(samples.length&&Math.sqrt(energy/Math.ceil(samples.length/4))>.022){coachRef.current.lastActivity=Date.now();if(rewardRef.current.started&&playCtx.currentTime>=nextTimeRef.current)rewardRef.current.voice=Math.min(600,rewardRef.current.voice+samples.length/16000)}
           try{sessionRef.current?.sendRealtimeInput({audio:{data:toBase64(event.data),mimeType:'audio/pcm;rate=16000'}})}catch{failSocket('LIVE_STREAM_ERROR')}
@@ -281,9 +312,10 @@ export function useGeminiLive() {
         stage='LIVE_GREETING'
         const now=Date.now();rewardRef.current.started=now;coachRef.current={started:now,lastActivity:now,pending:true,stage:0,final:0}
         try{nextTimeRef.current=de70Tone(playCtx,false)}catch{}
-        session.sendRealtimeInput({text:'Die mündliche Prüfungssimulation beginnt jetzt. Begrüße mich als Prüfer oder Prüferin mit deinem festgelegten Namen. Bitte mich zuerst, mich kurz vorzustellen, und warte auf meine Antwort. Erst danach leite zum ausgewählten Thema und ersten Schritt über.'})
+        if(payload?.examSettings)session.sendRealtimeInput({text:'Die Prüfungsaufgabe beginnt jetzt. Führen Sie den im System vorgegebenen Prüfungsteil durch.'})
+        else session.sendRealtimeInput({text:'Die mündliche Prüfungssimulation beginnt jetzt. Begrüße mich als Prüfer oder Prüferin mit deinem festgelegten Namen. Bitte mich zuerst, mich kurz vorzustellen, und warte auf meine Antwort. Erst danach leite zum ausgewählten Thema und ersten Schritt über.'})
         coachTimer.current=setInterval(()=>{
-          if(!active()||failed||startingRef.current)return
+          if(!active()||failed||startingRef.current||payload?.examSettings)return
           const c=coachRef.current, now=Date.now(), elapsed=now-c.started
           if(!c.started||elapsed>=600000)return
           // Never talk over queued examiner audio or recently detected student audio.
@@ -331,8 +363,13 @@ export function useGeminiLive() {
   // Close everything when the student leaves the page.
   useEffect(() => cleanup, [cleanup])
 
+  const takeExamAudio=useCallback(()=>{
+    const capture=audioCapture.current
+    audioCapture.current={chunks:[],samples:0,enabled:false}
+    return capture.samples>=4000?pcm16ToExamWav(capture.chunks):null
+  },[])
   const getRewardEvidence=useCallback(()=>({ticket:rewardRef.current.ticket,duration:Math.floor(rewardRef.current.duration),voice:Math.floor(rewardRef.current.voice)}),[])
-  return { status, error, diagnostic, transcript, start, stop, sendText,getRewardEvidence }
+  return { status, error, diagnostic, transcript, start, stop, sendText,getRewardEvidence,examSettings,takeExamAudio }
 }
 // DE_V65_PRUEFER
 

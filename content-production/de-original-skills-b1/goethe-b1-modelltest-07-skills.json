@@ -26,7 +26,53 @@
         "original": true,
         "parts": [
           {
-            "title": "Aufgabe 1 · Forumsbeitrag",
+            "title": "Aufgabe 1 · Persönliche E-Mail",
+            "instruction": "Dein Freund Tom bittet dich, ihm am Sonntag beim Umzug zu helfen. Du kannst nicht. Schreibe ihm: Entschuldige dich, erkläre warum und biete eine andere Hilfe an. Etwa 80 Wörter.",
+            "translations": {
+              "fr": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Ton ami Tom te demande de l’aider à déménager dimanche. Tu ne peux pas. Écris-lui : excuse-toi, explique pourquoi et propose une autre aide. Environ 80 mots."
+              },
+              "en": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "Your friend Tom asks for help moving on Sunday. You cannot help then. Email him: apologize, explain why and offer another way to help. About 80 words."
+              },
+              "ar": {
+                "title": "Aufgabe 1 · Persönliche E-Mail",
+                "instruction": "يطلب منك صديقك توم مساعدته في الانتقال يوم الأحد ولا تستطيع. اكتب له معتذرًا وموضحًا السبب ومقترحًا مساعدة أخرى. نحو 80 كلمة."
+              }
+            },
+            "texts": [],
+            "questions": [
+              {
+                "id": "goethe-b1-m07-schreiben-01",
+                "prompt": "Dein Freund Tom bittet dich, ihm am Sonntag beim Umzug zu helfen. Du kannst nicht. Schreibe ihm: Entschuldige dich, erkläre warum und biete eine andere Hilfe an. Etwa 80 Wörter.",
+                "response_type": "text",
+                "options": [],
+                "rubric": [
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
+                ],
+                "translations": {
+                  "fr": {
+                    "prompt": "Ton ami Tom te demande de l’aider à déménager dimanche. Tu ne peux pas. Écris-lui : excuse-toi, explique pourquoi et propose une autre aide. Environ 80 mots."
+                  },
+                  "en": {
+                    "prompt": "Your friend Tom asks for help moving on Sunday. You cannot help then. Email him: apologize, explain why and offer another way to help. About 80 words."
+                  },
+                  "ar": {
+                    "prompt": "يطلب منك صديقك توم مساعدته في الانتقال يوم الأحد ولا تستطيع. اكتب له معتذرًا وموضحًا السبب ومقترحًا مساعدة أخرى. نحو 80 كلمة."
+                  }
+                },
+                "max_words": 120
+              }
+            ],
+            "recommended_minutes": 20
+          },
+          {
+            "title": "Aufgabe 2 · Forumsbeitrag",
             "instruction": "In einem Forum lesen Sie: Sollte man gebrauchte Dinge kaufen statt neue? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, nennen Sie Gründe, berichten Sie von einer eigenen Erfahrung und reagieren Sie auf eine andere Meinung.",
             "translations": {
               "fr": {
@@ -45,15 +91,15 @@
             "texts": [],
             "questions": [
               {
-                "id": "goethe-b1-m07-schreiben-01",
+                "id": "goethe-b1-m07-schreiben-02",
                 "prompt": "In einem Forum lesen Sie: Sollte man gebrauchte Dinge kaufen statt neue? Schreiben Sie circa 80 Wörter. Äußern Sie Ihre Meinung, nennen Sie Gründe, berichten Sie von einer eigenen Erfahrung und reagieren Sie auf eine andere Meinung.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–10 Punkte",
+                  "Kohärenz: 0–10 Punkte",
+                  "Wortschatz: 0–10 Punkte",
+                  "Strukturen: 0–10 Punkte"
                 ],
                 "translations": {
                   "fr": {
@@ -72,96 +118,50 @@
             "recommended_minutes": 25
           },
           {
-            "title": "Aufgabe 2 · Halbformelle E-Mail",
-            "instruction": "Ihr Freund hat Sie gebeten, ihm beim Umzug am Sonntag zu helfen. Sie sind an diesem Tag verhindert. Schreiben Sie circa 80 Wörter: Entschuldigen Sie sich, erklären Sie warum, bieten Sie eine andere Hilfe an und fragen Sie nach dem neuen Termin.",
+            "title": "Aufgabe 3 · Formelle E-Mail",
+            "instruction": "Sie haben ein Buch aus der Bibliothek verloren. Schreiben Sie an die Bibliothek: Entschuldigen Sie sich, erklären Sie die Situation und fragen Sie nach dem weiteren Vorgehen. Etwa 40 Wörter.",
             "translations": {
               "fr": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "Votre ami vous a demandé de l’aider à déménager dimanche, mais vous n’êtes pas libre. Écrivez environ 80 mots : excusez-vous, expliquez pourquoi, proposez une autre aide et demandez la nouvelle date."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "Vous avez perdu un livre de la bibliothèque. Écrivez à la bibliothèque : excusez-vous, expliquez la situation et demandez la marche à suivre. Environ 40 mots."
               },
               "en": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "Your friend asked you to help with his move on Sunday, but you are unavailable. Write about 80 words: apologise, explain why, offer another kind of help and ask about the new date."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "You lost a library book. Write to the library: apologize, explain the situation and ask what to do next. About 40 words."
               },
               "ar": {
-                "title": "Aufgabe 2 · Halbformelle E-Mail",
-                "instruction": "طلب منك صديقك مساعدته في الانتقال يوم الأحد، لكنك غير متفرغ. اكتب نحو 80 كلمة: اعتذر، واشرح السبب، واعرض مساعدة أخرى، واسأل عن الموعد الجديد."
-              }
-            },
-            "texts": [],
-            "questions": [
-              {
-                "id": "goethe-b1-m07-schreiben-02",
-                "prompt": "Ihr Freund hat Sie gebeten, ihm beim Umzug am Sonntag zu helfen. Sie sind an diesem Tag verhindert. Schreiben Sie circa 80 Wörter: Entschuldigen Sie sich, erklären Sie warum, bieten Sie eine andere Hilfe an und fragen Sie nach dem neuen Termin.",
-                "response_type": "text",
-                "options": [],
-                "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
-                ],
-                "translations": {
-                  "fr": {
-                    "prompt": "Votre ami vous a demandé de l’aider à déménager dimanche, mais vous n’êtes pas libre. Écrivez environ 80 mots : excusez-vous, expliquez pourquoi, proposez une autre aide et demandez la nouvelle date."
-                  },
-                  "en": {
-                    "prompt": "Your friend asked you to help with his move on Sunday, but you are unavailable. Write about 80 words: apologise, explain why, offer another kind of help and ask about the new date."
-                  },
-                  "ar": {
-                    "prompt": "طلب منك صديقك مساعدته في الانتقال يوم الأحد، لكنك غير متفرغ. اكتب نحو 80 كلمة: اعتذر، واشرح السبب، واعرض مساعدة أخرى، واسأل عن الموعد الجديد."
-                  }
-                },
-                "max_words": 100
-              }
-            ],
-            "recommended_minutes": 25
-          },
-          {
-            "title": "Aufgabe 3 · Kurze Nachricht",
-            "instruction": "Sie haben ein Buch aus der Bibliothek verloren. Schreiben Sie eine Nachricht an die Bibliothek (circa 40 Wörter). Entschuldigen Sie sich, erklären Sie die Situation und fragen Sie, wie Sie das Problem lösen können.",
-            "translations": {
-              "fr": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "Vous avez perdu un livre de la bibliothèque. Écrivez un message d’environ 40 mots : excusez-vous, expliquez la situation et demandez comment résoudre le problème."
-              },
-              "en": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "You have lost a library book. Write a message of about 40 words: apologise, explain what happened and ask how you can resolve the problem."
-              },
-              "ar": {
-                "title": "Aufgabe 3 · Kurze Nachricht",
-                "instruction": "أضعت كتابًا من المكتبة. اكتب رسالة بنحو 40 كلمة: اعتذر، واشرح ما حدث، واسأل كيف يمكنك حل المشكلة."
+                "title": "Aufgabe 3 · Formelle E-Mail",
+                "instruction": "فقدت كتابًا من المكتبة. اكتب إلى المكتبة معتذرًا واشرح الوضع واسأل عما ينبغي فعله. نحو 40 كلمة."
               }
             },
             "texts": [],
             "questions": [
               {
                 "id": "goethe-b1-m07-schreiben-03",
-                "prompt": "Sie haben ein Buch aus der Bibliothek verloren. Schreiben Sie eine Nachricht an die Bibliothek (circa 40 Wörter). Entschuldigen Sie sich, erklären Sie die Situation und fragen Sie, wie Sie das Problem lösen können.",
+                "prompt": "Sie haben ein Buch aus der Bibliothek verloren. Schreiben Sie an die Bibliothek: Entschuldigen Sie sich, erklären Sie die Situation und fragen Sie nach dem weiteren Vorgehen. Etwa 40 Wörter.",
                 "response_type": "text",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: 0–4 Punkte",
-                  "Kohärenz und Textaufbau: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und sprachliche Richtigkeit: 0–6 Punkte"
+                  "Erfüllung: 0–4 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz: 0–6 Punkte",
+                  "Strukturen: 0–6 Punkte"
                 ],
                 "translations": {
                   "fr": {
-                    "prompt": "Vous avez perdu un livre de la bibliothèque. Écrivez un message d’environ 40 mots : excusez-vous, expliquez la situation et demandez comment résoudre le problème."
+                    "prompt": "Vous avez perdu un livre de la bibliothèque. Écrivez à la bibliothèque : excusez-vous, expliquez la situation et demandez la marche à suivre. Environ 40 mots."
                   },
                   "en": {
-                    "prompt": "You have lost a library book. Write a message of about 40 words: apologise, explain what happened and ask how you can resolve the problem."
+                    "prompt": "You lost a library book. Write to the library: apologize, explain the situation and ask what to do next. About 40 words."
                   },
                   "ar": {
-                    "prompt": "أضعت كتابًا من المكتبة. اكتب رسالة بنحو 40 كلمة: اعتذر، واشرح ما حدث، واسأل كيف يمكنك حل المشكلة."
+                    "prompt": "فقدت كتابًا من المكتبة. اكتب إلى المكتبة معتذرًا واشرح الوضع واسأل عما ينبغي فعله. نحو 40 كلمة."
                   }
                 },
-                "max_words": 50
+                "max_words": 60
               }
             ],
-            "recommended_minutes": 10
+            "recommended_minutes": 15
           }
         ]
       }
@@ -175,7 +175,7 @@
       "free_access": false,
       "content": {
         "title": "Goethe B1 · Sprechen · Modelltest 07",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "skill": "sprechen",
         "catalog_number": 7,
@@ -208,10 +208,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -224,10 +225,10 @@
                     "prompt": "خططا معًا لزيارة معرض مع الصف. ناقشا المعرض والموعد والتذاكر والتنقل والمهام. قدّما اقتراحات وتفاعلا معًا."
                   }
                 },
-                "response_seconds": 240
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 2 · Thema präsentieren",
@@ -254,10 +255,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
+                  "Erfüllung: 0–12 Punkte",
                   "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -270,10 +272,10 @@
                     "prompt": "اختر: أ استعمال النقل العام أو ب التنقل بالسيارة. اعرض رأيك والمزايا والعيوب وتجربة شخصية وخلاصة."
                   }
                 },
-                "response_seconds": 120
+                "response_seconds": 180
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 3
           },
           {
             "title": "Aufgabe 3 · Rückmeldung und Frage",
@@ -300,10 +302,8 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung und Interaktion: 0–4 Punkte",
-                  "Kohärenz: 0–4 Punkte",
-                  "Wortschatz und Register: 0–6 Punkte",
-                  "Strukturen und Aussprache: 0–6 Punkte"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "translations": {
                   "fr": {
@@ -319,7 +319,7 @@
                 "response_seconds": 120
               }
             ],
-            "recommended_minutes": 5
+            "recommended_minutes": 2
           }
         ]
       }

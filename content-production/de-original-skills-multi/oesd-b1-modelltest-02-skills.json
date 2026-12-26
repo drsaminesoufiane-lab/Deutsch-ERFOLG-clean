@@ -1733,7 +1733,7 @@
       "free_access": true,
       "content": {
         "title": "ÖSD B1 · Sprechen · Modelltest 02",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "skill": "sprechen",
         "catalog_number": 2,
@@ -1758,7 +1758,7 @@
                 "instruction": "تريد تنظيم رحلة يوم واحد لمجموعة الألمانية مع شريكك. ناقشا الوجهة ووسيلة النقل ومكان اللقاء والطعام والتكاليف، واتفقا على خطة."
               }
             },
-            "recommended_minutes": 4,
+            "recommended_minutes": 3,
             "texts": [],
             "questions": [
               {
@@ -1767,10 +1767,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: alle Leitpunkte und passende Beispiele",
-                  "Interaktion/Struktur: klar, zusammenhängend und adressatengerecht",
-                  "Wortschatz/Grammatik: verständlich und dem Niveau B1 angemessen",
-                  "Aussprache/Flüssigkeit: gut verständlich"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1785,7 +1786,8 @@
                   "ar": {
                     "prompt": "تريد تنظيم رحلة يوم واحد لمجموعة الألمانية مع شريكك. ناقشا الوجهة ووسيلة النقل ومكان اللقاء والطعام والتكاليف، واتفقا على خطة."
                   }
-                }
+                },
+                "response_seconds": 180
               }
             ]
           },
@@ -1815,10 +1817,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: alle Leitpunkte und passende Beispiele",
-                  "Interaktion/Struktur: klar, zusammenhängend und adressatengerecht",
-                  "Wortschatz/Grammatik: verständlich und dem Niveau B1 angemessen",
-                  "Aussprache/Flüssigkeit: gut verständlich"
+                  "Erfüllung: 0–12 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1833,7 +1836,8 @@
                   "ar": {
                     "prompt": "تحدث نحو ثلاث دقائق عن «تعلم هواية». قل ما الهواية التي تود تعلمها ولماذا، وكيف يمكنك البدء، وهل تعلمت شيئًا جديدًا من قبل."
                   }
-                }
+                },
+                "response_seconds": 180
               }
             ]
           },
@@ -1863,10 +1867,8 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: alle Leitpunkte und passende Beispiele",
-                  "Interaktion/Struktur: klar, zusammenhängend und adressatengerecht",
-                  "Wortschatz/Grammatik: verständlich und dem Niveau B1 angemessen",
-                  "Aussprache/Flüssigkeit: gut verständlich"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1881,7 +1883,8 @@
                   "ar": {
                     "prompt": "استمع إلى عرض شريكك. علّق بما يناسب واطرح سؤالًا عن الهواية المعروضة."
                   }
-                }
+                },
+                "response_seconds": 120
               }
             ]
           }

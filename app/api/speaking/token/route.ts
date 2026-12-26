@@ -4,6 +4,8 @@ import {createClient} from '@supabase/supabase-js'
 import { coinAccount, CoinError } from '@/lib/de-coin/server'
 import {isValidTopic,isValidMode, isValidLevel} from '@/lib/speaking/topics'
 import { buildExaminerPrompt } from '@/lib/speaking/prompt'
+import {isModularB1,speakingSeconds,composeB1Task} from '@/lib/exams/productive-b1'
+import {verifySpeakingConsent} from '@/lib/exams/speaking-audio-server'
 import {speakingRewardTicket} from '@/lib/speaking/reward-server'
 
 export const runtime = 'nodejs'
@@ -24,7 +26,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'missing_gemini_key' }, { status: 503 })
   }
 
-  let body: { level?: unknown; topic?: unknown; voiceGender?: unknown; mode?:unknown; expectedCost?:unknown;attempt?:unknown;question?:unknown }
+  let body: { level?: unknown; topic?: unknown; voiceGender?: unknown; mode?:unknown; expectedCost?:unknown;attempt?:unknown;question?:unknown;consentToken?:unknown }
   try {
     body = await req.json()
   } catch {
@@ -41,6 +43,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Invalid topic' }, { status: 400 })
   }
   let examTask:string|undefined
+  let examSettings:{part:number;seconds:number;mode:string;remaining?:number}|undefined
   if(body.attempt!==undefined||body.question!==undefined){
     if(typeof body.attempt!=='string'||typeof body.question!=='string')return NextResponse.json({error:'invalid_exam_task'},{status:400})
     const bearer=req.headers.get('authorization')?.match(/^Bearer (\S+)$/i)?.[1]
@@ -50,6 +53,27 @@ export async function POST(req: Request) {
     const {data:context,error}=await userDb.rpc('de_exam_v8_open_context',{p_attempt:body.attempt,p_question:body.question})
     if(error||context?.skill!=='sprechen'||context?.response_type!=='audio'||context?.finished||String(context.level).toLowerCase()!==String(level).toLowerCase())return NextResponse.json({error:'exam_task_unavailable'},{status:error?.code==='42501'?403:409})
     examTask=String(context.prompt||'').slice(0,4000)
+    if(isModularB1(context.provider,context.level)){
+      if(!verifySpeakingConsent(body.consentToken,{user:account.user,attempt:body.attempt,question:body.question}))return NextResponse.json({error:'consent_required'},{status:403})
+      const {data:catalog,error:catalogError}=await userDb.rpc('de_exam_v8_open_tasks',{p_attempt:body.attempt})
+      const task=!catalogError&&Array.isArray(catalog?.tasks)?catalog.tasks.find((t:{id:string})=>t.id===body.question):null
+      if(!task||!Number.isInteger(task.part)||task.part<0||task.part>2)return NextResponse.json({error:'exam_task_unavailable'},{status:409})
+      // Refresh the server-owned attempt deadline before granting a live session.
+      const {data:attemptState,error:stateError}=await userDb.rpc('de_exam_v8',{action:'read',arg:{attempt:body.attempt}})
+      if(stateError||!attemptState||attemptState.finished||!['exam','practice'].includes(attemptState.mode))return NextResponse.json({error:'exam_task_unavailable'},{status:409})
+      const now=Date.parse(attemptState.now),started=Date.parse(attemptState.started)
+      const deadline=attemptState.deadline?Date.parse(attemptState.deadline):Infinity
+      if(!Number.isFinite(now)||!Number.isFinite(started)||Number.isNaN(deadline))return NextResponse.json({error:'exam_task_unavailable'},{status:409})
+      if(attemptState.mode==='exam'&&now<started+15*60*1000)return NextResponse.json({error:'preparation_in_progress'},{status:409})
+      const part=Array.isArray(attemptState.parts)?attemptState.parts[task.part]:null
+      if(!part?.questions?.some((q:{id:string})=>q.id===body.question))return NextResponse.json({error:'exam_task_unavailable'},{status:409})
+      examTask=composeB1Task(part,examTask)
+      const remaining=Math.floor((deadline-now)/1000)
+      if(remaining<=0)return NextResponse.json({error:'exam_task_unavailable'},{status:409})
+      examSettings={part:task.part,seconds:Math.min(speakingSeconds(task.part),remaining),mode:attemptState.mode}
+
+    }
+
   }
   const voice = voiceGender === 'female' ? VOICES.female : VOICES.male
   const expectedCost=body.expectedCost
@@ -72,6 +96,7 @@ export async function POST(req: Request) {
     const now = Date.now()
     const token = await client.authTokens.create({
       config: {
+        ...(examSettings?{lockAdditionalFields:[]}:{}), // lock the exam system instruction and voice configuration
         uses: 1, // one session only
         expireTime: new Date(now + 12 * 60 * 1000).toISOString(), // 10 min exam + margin
         newSessionExpireTime: new Date(now + 60 * 1000).toISOString(), // must connect within 1 min
@@ -81,7 +106,7 @@ export async function POST(req: Request) {
           model: MODEL,
           config: {
             responseModalities: [Modality.AUDIO],
-            systemInstruction: buildExaminerPrompt({ level, topic, mode, voiceGender: voiceGender === 'female' ? 'female' : 'male', taskPrompt:examTask }),
+            systemInstruction: buildExaminerPrompt({ level, topic, mode, voiceGender: voiceGender === 'female' ? 'female' : 'male', taskPrompt:examTask,examPart:examSettings?.part }),
             speechConfig: {
               voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } },
             },
@@ -96,7 +121,7 @@ export async function POST(req: Request) {
     if (!token.name) throw Error('missing_token')
     const wallet=await account.finalize(reservation,true)
     issued=true
-    return NextResponse.json({token:token.name,model:MODEL,rewardTicket:speakingRewardTicket({user:account.user,session:reservation,level,mode,topic,issued:Date.now()}),payment:{charged:wallet.charged,balance:wallet.balance}},{headers:{'Cache-Control':'no-store'}})
+    return NextResponse.json({token:token.name,model:MODEL,examSettings,rewardTicket:speakingRewardTicket({user:account.user,session:reservation,level,mode,topic,issued:Date.now()}),payment:{charged:wallet.charged,balance:wallet.balance}},{headers:{'Cache-Control':'no-store'}})
   } catch (error) {
     if(!issued){try{await account.finalize(reservation,false)}catch{console.warn('[DE Coin] reservation recovery pending')}}
     const status = Number((error as {status?:unknown})?.status)

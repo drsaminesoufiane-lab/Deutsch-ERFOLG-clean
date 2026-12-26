@@ -1733,7 +1733,7 @@
       "free_access": true,
       "content": {
         "title": "ÖSD B1 · Sprechen · Modelltest 06",
-        "minutes": 15,
+        "minutes": 30,
         "pass": 60,
         "skill": "sprechen",
         "catalog_number": 6,
@@ -1758,7 +1758,7 @@
                 "instruction": "نظّما زيارة جماعية لمعرض. ناقشا المعرض والموعد ووسيلة النقل والتذاكر ولقاءً بعد الزيارة."
               }
             },
-            "recommended_minutes": 4,
+            "recommended_minutes": 3,
             "texts": [],
             "questions": [
               {
@@ -1767,10 +1767,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: relevant content and examples",
-                  "Kohärenz: clear and connected presentation",
-                  "Wortschatz/Grammatik: understandable B1 range and control",
-                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                  "Erfüllung: 0–8 Punkte",
+                  "Interaktion: 0–4 Punkte",
+                  "Wortschatz und Register: 0–8 Punkte",
+                  "Strukturen: 0–8 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1785,7 +1786,8 @@
                   "ar": {
                     "prompt": "نظّما زيارة جماعية لمعرض. ناقشا المعرض والموعد ووسيلة النقل والتذاكر ولقاءً بعد الزيارة."
                   }
-                }
+                },
+                "response_seconds": 180
               }
             ]
           },
@@ -1815,10 +1817,11 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: relevant content and examples",
-                  "Kohärenz: clear and connected presentation",
-                  "Wortschatz/Grammatik: understandable B1 range and control",
-                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                  "Erfüllung: 0–12 Punkte",
+                  "Kohärenz: 0–4 Punkte",
+                  "Wortschatz und Register: 0–12 Punkte",
+                  "Strukturen: 0–12 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1833,7 +1836,8 @@
                   "ar": {
                     "prompt": "تحدث نحو ثلاث دقائق عن «الثقافة ووقت الفراغ». اذكر زيارة ممتعة والعروض المتاحة قربك وما تود تجربته."
                   }
-                }
+                },
+                "response_seconds": 180
               }
             ]
           },
@@ -1863,10 +1867,8 @@
                 "response_type": "audio",
                 "options": [],
                 "rubric": [
-                  "Aufgabenerfüllung: relevant content and examples",
-                  "Kohärenz: clear and connected presentation",
-                  "Wortschatz/Grammatik: understandable B1 range and control",
-                  "Aussprache/Flüssigkeit: intelligible delivery and interaction"
+                  "Erfüllung: 0–16 Punkte",
+                  "Aussprache: gesondert 0–16 Punkte; in der Textauswertung nicht bewertet"
                 ],
                 "rubric_notice": "Pädagogische KI-Einschätzung, keine offizielle Prüfungsnote.",
                 "max_words": null,
@@ -1881,7 +1883,8 @@
                   "ar": {
                     "prompt": "استمع إلى عرض شريكك عن الثقافة ووقت الفراغ. علّق بما يناسب واطرح سؤالًا."
                   }
-                }
+                },
+                "response_seconds": 120
               }
             ]
           }

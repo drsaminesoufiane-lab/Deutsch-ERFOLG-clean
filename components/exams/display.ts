@@ -1,12 +1,5 @@
-/** Read the editorial Modelltest number from its human-facing title. */
-export function modelltestNumber(input: string | { title?: string; catalog_number?: number | null }): number | null {
-  if (typeof input !== 'string' && Number.isInteger(input.catalog_number) && Number(input.catalog_number) > 0) return Number(input.catalog_number)
-  const title = typeof input === 'string' ? input : input.title || ''
-  const named = title.match(/\bmodelltest\s*(?:nr\.?\s*)?0*(\d+)\b/i)
-  if (named) return Number(named[1])
-  const trailing = title.match(/\b0*(\d+)\s*$/)
-  return trailing ? Number(trailing[1]) : null
-}
+import {modelltestNumber} from '../../lib/exams/model-navigation'
+export {modelltestNumber} from '../../lib/exams/model-navigation'
 
 /** Stable catalogue order based on the displayed test number, then title. */
 export function compareModelltests<T extends { title: string }>(a: T, b: T): number {

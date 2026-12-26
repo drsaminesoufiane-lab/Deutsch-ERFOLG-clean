@@ -1,5 +1,7 @@
 import {supabase} from '@/lib/supabase'
 import {previewExam} from './preview'
+import {revisionSkill} from '@/lib/exams/model-navigation'
+import {skillsForCertification} from '@/lib/exams/certification'
 import {useLanguage} from '@/contexts/LanguageContext'
 export const base=process.env.NEXT_PUBLIC_DE_EXAM_V8_PREVIEW==='1'?'/demo/examens-v8':'/espace-etudiant/examens'
 export const providers={goethe:'Goethe-Zertifikat',telc:'telc Deutsch',oesd:'ÖSD'}
@@ -8,8 +10,8 @@ export type Level='b1'|'b2'
 export type Skill='lesen'|'hoeren'|'schreiben'|'sprechen'|'sprachbausteine'
 export type Model={resume:{id:string;mode:string}|null;id:string;model:string;title:string;parts:number;count:number;minutes:number;best:number|null;progress:number|null;skill?:Skill;locked?:boolean}
 export type History={id:string;provider:Provider;level:Level;title:string;mode:string;points:number;finished:string}
-export type OpenEvaluation={score:number;label?:string;summary?:string;criteria:{name:string;score:number;feedback:string}[]|Record<string,number>;strengths?:string[];corrections?:{original:string;corrected:string;explanation:string}[];errors?:{original:string;corrected:string;explanation:string}[];nextSteps?:string[]}
-export type Question={id:string;prompt:string;response_type?:'choice'|'text'|'audio';options:string[];answer?:number;weight?:number;why?:string;evidence?:string;notes?:string;rationales?:Record<string,string[]>;rubric?:string[];max_words?:number;response_seconds?:number;evaluation?:OpenEvaluation;translations?:Record<string,{prompt?:string;options?:string[];notes?:string;why?:string}>}
+export type OpenEvaluation={score:number;points?:number;maximum?:number;part?:number;provider?:string;dimensions?:Record<string,string>;acoustic?:{pronunciation:{score:number;maxScore:number;feedback:string};intonation:string;fluency:string};label?:string;summary?:string;criteria:{name:string;score:number;maxScore?:number;feedback:string}[]|Record<string,number>;strengths?:string[];corrections?:{original:string;corrected:string;explanation:string}[];errors?:{original:string;corrected:string;explanation:string}[];nextSteps?:string[]}
+export type Question={id:string;prompt:string;response_type?:'choice'|'text'|'audio';options:string[];answer?:number;unique?:boolean;none?:number;weight?:number;why?:string;evidence?:string;notes?:string;rationales?:Record<string,string[]>;rubric?:string[];max_words?:number;response_seconds?:number;evaluation?:OpenEvaluation;translations?:Record<string,{prompt?:string;options?:string[];notes?:string;why?:string}>}
 export type AudioTurn={speaker:string;text:string;style?:string}
 export type AudioSpeaker={speaker:string;voice:string}
 export type Part={title:string;instruction:string;audio_url?:string;audio_script?:{turns:AudioTurn[];speakers:AudioSpeaker[];style?:string};audio_transcript?:string;audio_translations?:Record<string,string>;audio_exam?:{listen_count?:number;preparation_seconds?:number;auto_play?:boolean};texts:{title:string;body:string}[];questions:Question[];translations?:Record<string,{instruction?:string;titles?:string[];texts?:string[]}>}
@@ -28,3 +30,16 @@ export async function openTasks(attempt:string):Promise<{part:number;id:string;r
 export async function saveOpenAnswer(attempt:string,question:string,response:string):Promise<void>{const {error}=await supabase.rpc('de_exam_v8_open_answer',{p_attempt:attempt,p_question:question,p_response:response});if(error)throw new Error(error.message)}
 export function useWords(){const {language}=useLanguage();return (fr:string,de:string,en:string,ar:string)=>({fr,de,en,ar})[language]}
 export const sessionPath=(id:string,mode:string,skill?:Skill)=>base+'/session/'+(mode==='exam'?'simulation':'training')+'/'+id+(skill?'?skill='+encodeURIComponent(skill):'')
+
+// Older attempt responses do not include the skill. Resolve it only for legacy
+// links without a skill, using the existing authorized catalogue.
+export async function resolveAttemptSkill(attempt:Pick<Attempt,'revision'|'provider'|'level'|'id'>):Promise<Skill|undefined>{
+ const catalogs=await Promise.all(skillsForCertification(attempt.provider).map(async skill=>({
+  skill,rows:await skillCatalog({provider:attempt.provider,level:attempt.level,skill}).catch(()=>[] as Model[])
+ })))
+ const found=revisionSkill(attempt.revision,catalogs)
+ if(found)return found
+ // Open productions can still be resumed after their revision is archived.
+ const {data,error}=await supabase.rpc('de_exam_v8_open_tasks',{p_attempt:attempt.id})
+ return !error&&(data?.skill==='schreiben'||data?.skill==='sprechen')?data.skill:undefined
+}
