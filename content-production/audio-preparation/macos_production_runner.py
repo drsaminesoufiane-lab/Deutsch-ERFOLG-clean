@@ -101,6 +101,16 @@ def main():
         # A failed push can be safely retried at the next run, without force.
         elif git("rev-parse", "HEAD") != git("rev-parse", "refs/remotes/origin/" + BRANCH):
             command(["git", "push", "origin", "HEAD:refs/heads/" + BRANCH])
+        # Synchronize metadata only, using the existing exclusive producer lock.
+        # Fail closed and retry next run if the endpoint or network is unavailable.
+        sync_config = json.loads((LOCAL / "catalog-sync-config.json").read_text())
+        sync_env = {**ENVIRONMENT, **sync_config}
+        sync_result = subprocess.run([sys.executable, str(ROOT / "sync_availability.py")],
+                                     cwd=REPO, env=sync_env, capture_output=True, text=True)
+        if sync_result.returncode:
+            print("Synchronisation des métadonnées différée.", flush=True)
+        else:
+            print("Synchronisation des métadonnées terminée.", flush=True)
         final = state()
         print(json.dumps(final), flush=True)
         if final["complete"]:
